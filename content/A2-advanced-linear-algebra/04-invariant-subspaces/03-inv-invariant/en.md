@@ -5,9 +5,9 @@ quote: "A shut door is only an opinion until something bumps into it."
 by: "Dunmirra, forewoman of the Dark Works"
 ---
 
-Dunmirra has one rule about doors, and it hangs in all the halls: *A door may be closed only if nothing passes through it while the machine runs.* It was written after an afternoon of which nobody likes to speak.
+Dunmirra has one rule about doors, and it hangs in all the halls: *A door may be closed only if nothing inside bumps into it while the machine runs.* It was written after an afternoon of which nobody likes to speak.
 
-In the third hall a machine moves crates. It has long arms and works in the dark, and at each beat every crate goes to a new place at once. A place here has three numbers: right, forward, and height above the floor. The lamp hangs at $(0,0,0)$. The crate that stood at $\mathbf v$ stands at $T\mathbf v$ after the beat, and Oliver copied the plate of $T$:
+In the third hall a machine moves crates. It has long arms and works in the dark, and at each beat every crate goes to a new place at once. A place here has three numbers: right, forward, and height above the floor. The lamp stands on the floor, at $(0,0,0)$. The crate that stood at $\mathbf v$ stands at $T\mathbf v$ after the beat, and Oliver copied the plate of $T$:
 
 $$T=\begin{bmatrix}1&-1&1\\1&1&0\\0&0&2\end{bmatrix}$$
 
@@ -32,7 +32,7 @@ The mark goes round the lamp and gets farther from it, and it is never twice at 
 
 Is this true for ever, or only for three beats? The last row of the plate answers. It is $0\ \ 0\ \ 2$, so the new height is $0\cdot x+0\cdot y+2z$, twice the old height. Twice nothing is nothing. A crate on the floor stays on the floor, whichever crate it is and however long the machine runs.
 
-Such a subspace is called **invariant** under $T$: each vector of it goes to a vector of it. The word sounds as if everything in there stood still, and this is wrong. Everything on this floor moves. What does not change is the room.
+Such a subspace is called **invariant** under $T$: each vector of it goes to a vector of it. The word sounds as if everything in there stood still, and this is wrong. Every crate on this floor moves, and only the room stays the same.
 
 ::: {.verse}
 **A Safe Room**
@@ -65,13 +65,17 @@ One good mark is no proof. How many marks does one need? There are endlessly man
 
 $$T(1,0,0)=(1,1,0),\qquad T(0,1,0)=(-1,1,0)$$
 
-Both are on the floor, and the test is over. For the sheet of Oliver one tests $(0,1,0)$ and $(0,0,1)$. The first goes to $(-1,1,0)$, and that is outside. His crate at $(0,1,1)$ was a mixture of the two, and in the first beat the $-1$ of the one and the 1 of the other had cancelled.
+Both are on the floor, and the test is over. For the sheet of Oliver one tests $(0,1,0)$ and $(0,0,1)$. The first goes to $(-1,1,0)$ and the second to $(1,0,2)$, and both are outside. His crate at $(0,1,1)$ was the sum of the two, and in the first beat the $-1$ of the one and the 1 of the other had cancelled.
 
 ## A line that keeps itself
 
 A plane was found. Is there also a line? A line has only one rod $\mathbf v$, so there is one thing to test: $T\mathbf v$ must lie on the line again, which means $T\mathbf v=\lambda\mathbf v$ for some number $\lambda$. This is an old friend, the eigenvector of A1, Chapter 8. The invariant lines of a machine are the lines along its eigenvectors.
 
-On the floor there is none. There $(x,y)$ goes to $(x-y,\,x+y)$. If this were $\lambda(x,y)$, then $(x-y)\,y$ and $(x+y)\,x$ would both be $\lambda xy$, so their difference $-x^2-y^2$ would be 0. For real numbers this happens only at the lamp. The picture says the same: at each beat the mark turns by an eighth of a full turn.
+On the floor there is none. There $(x,y)$ goes to $(x-y,\,x+y)$. Suppose that this is $\lambda(x,y)$. Then $x-y=\lambda x$ and $x+y=\lambda y$. Multiply the first equation by $y$ and the second by $x$. Now both right sides are $\lambda xy$, so the left sides are equal:
+
+$$xy-y^2=x^2+xy$$
+
+Take away $xy$ on both sides, and $x^2+y^2=0$ is left. For real numbers this happens only at the lamp. The picture says the same: at each beat the mark turns by an eighth of a full turn.
 
 Above the floor the height doubles, so $\lambda$ can only be 2. The second row then asks for $x+y=2y$, so $x=y$. The first row asks for $x-y+z=2x$, so $z=2x$. This gives $(1,1,2)$, and indeed
 
@@ -103,9 +107,9 @@ The mark at $(0,0,1)$, straight above the lamp, wanders. Its first three places 
 
 ## In, but not out
 
-The rule forbids things to leave. It does not forbid them to come in. The derivative is a machine for recipes, that is, for polynomials, and it lowers the degree: $x^3$ goes to $3x^2$, then to $6x$, then to 6, then to 0. All recipes of degree at most 2 form a room. Nothing leaves it, but $x^3$ comes in from outside with the first beat. All recipes of degree at most 1 form a smaller room inside it, and the constants a still smaller one.
+All doors in the Dark Works open inwards. Whatever comes from outside pushes such a door open and is in. Only what is inside bumps into it. So the rule forbids things to leave, and it does not forbid them to come in. The derivative is a machine of this kind. It takes polynomials and lowers the degree: $x^3$ goes to $3x^2$, then to $6x$, then to 6, then to 0. All polynomials of degree at most 2 form a room. Nothing leaves it, but $x^3$ comes in from outside with the first beat. All polynomials of degree at most 1 form a smaller room inside it, and the constants a still smaller one.
 
-![Figure 5. The derivative and its rooms, one inside the other. One can come in from outside, but nobody goes out.](figs/05-en.svg)
+![Figure 5. The derivative and its rooms, one inside the other. All arrows lead inwards.](figs/05-en.svg)
 
 Some rooms come with each machine, and one need not search for them.
 
@@ -116,7 +120,7 @@ Some rooms come with each machine, and one need not search for them.
 | The image | Whatever goes in, what comes out lies in the image |
 | An eigenspace | $\mathbf v$ goes to $\lambda\mathbf v$, a multiple of itself |
 
-With two rooms $U$ and $W$ one gets two more: what they have in common is a room, and their sum is one.
+With two rooms $U$ and $W$ one gets two more. What they have in common is a room: a vector that lies in both arrives in $U$ and arrives in $W$, so it arrives in both. Their sum is a room too: $\mathbf u+\mathbf w$ goes to $T\mathbf u+T\mathbf w$, which is again a vector of $U$ plus a vector of $W$.
 
 What is a closed door good for? Behind it the machine is a machine of its own, and a smaller one. On the floor the third number is always 0, so one can leave it out. What remains is called the **restriction** of $T$ to the floor, and its plate has two rows instead of three:
 
@@ -158,7 +162,7 @@ On the way back they passed the plate of the crate machine once more. Alice stop
 >
 > **Lines.** For $\mathbf v\ne\mathbf 0$ the line along $\mathbf v$ is invariant if and only if $\mathbf v$ is an eigenvector of $T$.
 >
-> **The smallest invariant subspace with $\mathbf v$.** Let $V$ have finite dimension and let $\mathbf v\ne\mathbf 0$. Let $d$ be the first number for which $T^d\mathbf v$ is a combination of $\mathbf v,T\mathbf v,\dots,T^{d-1}\mathbf v$. These $d$ vectors are a basis of an invariant subspace, and each invariant subspace that contains $\mathbf v$ contains it.
+> **The smallest invariant subspace with $\mathbf v$.** Let $V$ have finite dimension and let $\mathbf v\ne\mathbf 0$. Let $d$ be the smallest positive whole number for which $T^d\mathbf v$ is a combination of $\mathbf v,T\mathbf v,\dots,T^{d-1}\mathbf v$. These $d$ vectors are a basis of an invariant subspace, and each invariant subspace that contains $\mathbf v$ contains it.
 >
 > **Always invariant:** $\{\mathbf 0\}$, $V$, $\ker T$, $\operatorname{im}T$, each eigenspace. If $U$ and $W$ are invariant, then so are $U+W$ and $U\cap W$.
 >
@@ -193,6 +197,6 @@ $T^2\mathbf v$ means $T(T\mathbf v)$, the place after two beats, and $T^d\mathbf
 
 *Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)", MacTutor, University of St Andrews.*
 
-**Has each machine a room?** In endless spaces one asks for closed rooms, which contain the limits of their sequences. Per Enflo built an operator on a Banach space that has no closed room except $\{\mathbf 0\}$ and the whole space. His work went round from the middle of the 1970s and was printed in 1987. For Hilbert spaces, where one can measure angles, the question stayed open longer. In December 2026 Terence Tao put a preprint on arXiv that explains a proof found shortly before with the help of artificial intelligence: there too, an operator without such a room exists. When this note was written, in January 2027, the proof was only a few weeks old.
+**Has each machine a room?** In spaces without a finite basis one asks for rooms that are *closed*. This word has nothing to do with doors here: a closed room contains the limits of its sequences. Per Enflo built a bounded operator, that is, a continuous one, on a Banach space, and it has no closed room except $\{\mathbf 0\}$ and the whole space. His work went round from the middle of the 1970s and was printed in 1987. For Hilbert spaces, where one can measure angles, the question stayed open longer. In December 2026 Terence Tao put an article on arXiv about a recent negative answer. Its summary says that the answer is a bounded operator on a Hilbert space without such a room, and that the article explains the ideas behind it. The article is new, and arXiv shows articles without the review of a journal. This note was written in January 2027.
 
 *Source: T. Tao, "A motivated explanation of the negative solution to the invariant subspace problem", arXiv 2612.21477, December 2026.*

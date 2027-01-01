@@ -5,31 +5,31 @@ from sums import ABOVE, OLIVER, ON_FLOOR, ON_LINE, T, knock, marks, room
 LAMP = '#e8c24a'
 TEXT = {
     'en': dict(
-        sep=', ', beat='beat', beats='after beat', lamp='lamp', first='first number', height='height', door='the door', floor='the floor', line='the line of (1, 1, 2)', forward='forward', right='right',
+        sep=', ', beat='beat', beats='after beat', lamp='lamp', first='first number', height='height', door='the sheet', floor='the floor', line='the line of (1, 1, 2)', forward='forward', right='right',
         size='size', bag='in the bag', mix='from the bag:', whole='the whole space', fine='the first two', out='outside',
         deg=['constants', 'degree up to 1', 'degree up to 2', 'degree up to 3'], dial='dial',
-        road=[('A mark', 'follow it'), ('The rods', 'do all arrive inside?'), ('Invariant', 'close the door'), ('One rod', 'an eigenvector'),
-              ('One mark', 'fill the bag'), ('Restriction', 'a smaller machine')],
+        road=[('Follow a mark', 'does it get out?'), ('The rods', 'do all arrive inside?'), ('Invariant', 'close the door'), ('One rod', 'an eigenvector'),
+              ('The smallest room', 'fill the bag'), ('Restriction', 'a smaller machine')],
         titles=['The floor from above: a mark goes from (1, 0) to (1, 1), (0, 2) and (−2, 2), always farther from the lamp',
-                'The hall from the front: a mark at first number 0 and height 1 goes to height 2 in the same sheet and then to first number 1 and height 4, through the door',
+                'The hall from the front: a mark at first number 0 and height 1 goes to height 2 in the same sheet and then to first number 1 and height 4, out of the sheet',
                 'The space with the floor as a pale plane, a turning mark on it, and a line that rises through the lamp with a mark at (1, 1, 2) and one at (2, 2, 4)',
                 'Three bags: the mark (1, 1, 2) fills one place, the mark (1, 0, 0) two places, the mark (0, 0, 1) three places',
                 'Four boxes, one inside the other, with x³, 3x², 6x and 6, and arrows that lead inwards',
                 'Eight dials in five rows for the beats 0 to 4: only the dials 5 and 6 show something, 1, 1, −1, −1, 1 in turn',
-                'Six boxes: a mark, the rods, invariant, one rod, one mark, restriction']),
+                'Six boxes: follow a mark, the rods, invariant, one rod, the smallest room, restriction']),
     'vi': dict(
-        sep='; ', beat='nhịp', beats='sau nhịp', lamp='đèn', first='số thứ nhất', height='độ cao', door='cánh cửa', floor='mặt sàn', line='đường thẳng theo (1; 1; 2)', forward='tới trước', right='sang phải',
+        sep='; ', beat='nhịp', beats='sau nhịp', lamp='đèn', first='số thứ nhất', height='độ cao', door='tấm phẳng', floor='mặt sàn', line='đường thẳng theo (1; 1; 2)', forward='tới trước', right='sang phải',
         size='cỡ', bag='trong túi', mix='pha từ túi:', whole='cả không gian', fine='hai chỗ đầu', out='bên ngoài',
         deg=['hằng số', 'bậc không quá 1', 'bậc không quá 2', 'bậc không quá 3'], dial='mặt số',
-        road=[('Một vết phấn', 'đi theo'), ('Các thanh', 'có về hết trong phòng?'), ('Bất biến', 'đóng cửa được'), ('Một thanh', 'vector riêng'),
-              ('Một vết phấn', 'bỏ dần vào túi'), ('Thu hẹp', 'cỗ máy nhỏ hơn')],
+        road=[('Theo vết phấn', 'có ra khỏi phòng?'), ('Các thanh', 'có về hết trong phòng?'), ('Bất biến', 'đóng cửa được'), ('Một thanh', 'vector riêng'),
+              ('Phòng nhỏ nhất', 'bỏ dần vào túi'), ('Thu hẹp', 'cỗ máy nhỏ hơn')],
         titles=['Mặt sàn nhìn từ trên xuống: vết phấn đi từ (1; 0) sang (1; 1), (0; 2) và (−2; 2), mỗi lúc một xa đèn',
-                'Gian hầm nhìn từ phía trước: vết phấn ở số thứ nhất 0, độ cao 1, lên độ cao 2 trong cùng tấm phẳng, rồi sang số thứ nhất 1, độ cao 4, xuyên qua cửa',
+                'Gian hầm nhìn từ phía trước: vết phấn ở số thứ nhất 0, độ cao 1, lên độ cao 2 trong cùng tấm phẳng, rồi sang số thứ nhất 1, độ cao 4, ra ngoài tấm phẳng',
                 'Không gian với mặt sàn là một mặt phẳng nhạt màu, trên đó có vết phấn quay vòng, và một đường thẳng đi lên qua đèn với hai vết phấn ở (1; 1; 2) và (2; 2; 4)',
                 'Ba cái túi: vết phấn (1; 1; 2) cần một chỗ, vết phấn (1; 0; 0) cần hai chỗ, vết phấn (0; 0; 1) cần ba chỗ',
                 'Bốn ô lồng vào nhau với x³, 3x², 6x và 6, các mũi tên đều hướng vào trong',
                 'Tám mặt số, năm hàng cho các nhịp từ 0 đến 4: chỉ mặt số 5 và 6 có số, lần lượt 1, 1, −1, −1, 1',
-                'Sáu ô: một vết phấn, các thanh, bất biến, một thanh, một vết phấn, thu hẹp']),
+                'Sáu ô: theo vết phấn, các thanh, bất biến, một thanh, phòng nhỏ nhất, thu hẹp']),
 }
 
 
@@ -44,7 +44,11 @@ def lamp(s, x, y, r=9):
 
 def from_above(t, num):
     s = Sheet(700, 330)
-    p = s.plane(350, 255, 95, (-2, 2), (0, 2), num=lambda v: str(v).replace('-', '\u2212'))
+    p = s.plane(350, 255, 95, (-2, 2), (0, 2), numbers=False)
+    for i in (-2, -1, 1, 2):
+        s.text(p(i, 0)[0], 275, str(i).replace('-', '\u2212'), GREY, size=14)
+    for j, dy in ((1, 5), (2, 22)):  # the 2 stands lower, the dashed way runs at its height
+        s.text(340, p(0, j)[1] + dy, j, GREY, at='end', size=14)
     way = marks(T, ON_FLOOR, 3)
     for a, b in zip(way, way[1:], strict=False):
         s.arrow(*p(*a[:2]), *p(*b[:2]), GREY, 2, '6 5')
@@ -53,7 +57,7 @@ def from_above(t, num):
         s.dot(x, y, ORANGE, 13, str(k))
         s.text(x + dx, y + dy, name(t, v), at=at, bold=True)
     lamp(s, *p(0, 0))
-    s.text(350, 318, f"{t['right']}", at='middle', size=15)
+    s.text(p(2, 0)[0] + 26, 260, t['right'], at='start', size=15)
     s.text(p(0, 1)[0] - 14, p(0, 2.42)[1], t['forward'], at='end', size=15)
     return s
 
@@ -66,13 +70,13 @@ def bang(t, num):
         return x0 + u * x, y0 - h * z
     for x in range(-1, 3):
         s.line(*p(x, 0), *p(x, 4.3), PALE, 1)
-        s.text(p(x, 0)[0], y0 + 22, str(x).replace('-', '\u2212'), size=14)
+        s.text(p(x, 0)[0], y0 + 28, str(x).replace('-', '\u2212'), size=14)
     for z in range(5):
         s.line(*p(-1, z), *p(2, z), PALE, 1)
         s.text(p(-1, z)[0] - 14, p(0, z)[1] + 5, z, size=14)
     s.rect(p(0, 0)[0] - 22, p(0, 4.4)[1], 44, 4.4 * h, BLUE, BLUE, 2, 4, .12)
     s.text(p(0, 0)[0], p(0, 4.4)[1] - 10, t['door'], bold=True)
-    s.text(p(2, 0)[0], y0 + 44, t['first'], at='end', size=15)
+    s.text(p(2, 0)[0], y0 + 50, t['first'], at='end', size=15)
     s.text(p(-1, 4)[0] - 14, p(0, 4.4)[1] - 10, t['height'], at='middle', size=15)
     way = [(v[0], v[2]) for v in marks(T, OLIVER, 2)]
     for a, b in zip(way, way[1:], strict=False):
@@ -138,14 +142,14 @@ def nested(t, num):
     for (x, y, w, h, _), op in zip(boxes, (.05, .12, .2, .3), strict=True):
         s.rect(x, y, w, h, BLUE, BLUE, 2, 12, op)
         s.rect(x, y, w, h, 'none', BLUE, 1.5, 12)
-    mids = [105, 270, 425, 569]
+    mids = [105, 270, 425, 542]
     for (x, y, _, h, word), m, note in zip(boxes, mids, reversed(t['deg']), strict=True):
         s.text(x + 14, y + h - 10, note, at='start', size=14)
         s.text(m, 152, word.replace('1x', 'x'), bold=True, size=22)
     for a, b in zip(mids, mids[1:], strict=False):
         s.arrow(a + 26, 145, b - 28, 145, ORANGE, 3, head=13)
-    s.arrow(588, 145, 620, 145, ORANGE, 3, head=13)
-    s.text(629, 152, '0', bold=True, size=18)
+    s.arrow(558, 145, 596, 145, ORANGE, 3, head=13)
+    s.text(609, 152, '0', bold=True, size=20)
     return s
 
 

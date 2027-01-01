@@ -5,9 +5,9 @@ quote: "Cửa đóng mới chỉ là một ý kiến, cho đến khi có thứ g
 by: "Dunmirra, quản đốc Xưởng Tối"
 ---
 
-Bà Dunmirra có đúng một quy định về cửa, treo ở khắp các gian hầm: *Chỉ được đóng cửa nếu trong lúc máy chạy không có gì đi qua cửa.* Quy định ấy ra đời sau một buổi chiều mà không ai thích nhắc lại.
+Bà Dunmirra có đúng một quy định về cửa, treo ở khắp các gian hầm: *Chỉ được đóng cửa nếu trong lúc máy chạy không có gì ở bên trong đâm vào cửa.* Quy định ấy ra đời sau một buổi chiều mà không ai thích nhắc lại.
 
-Ở gian thứ ba có một cỗ máy chuyển thùng hàng. Máy có những cánh tay dài, làm việc trong bóng tối, và cứ mỗi nhịp thì mọi thùng hàng cùng lúc sang chỗ mới. Mỗi chỗ ở đây có ba con số: sang phải, tới trước, và độ cao so với mặt sàn. Ngọn đèn treo ở $(0;\ 0;\ 0)$. Thùng hàng đang ở $\mathbf v$ thì sau một nhịp sẽ ở $T\mathbf v$, và Oliver đã chép lại tấm biển của $T$:
+Ở gian thứ ba có một cỗ máy chuyển thùng hàng. Máy có những cánh tay dài, làm việc trong bóng tối, và cứ mỗi nhịp thì mọi thùng hàng cùng lúc sang chỗ mới. Mỗi chỗ ở đây có ba con số: sang phải, tới trước, và độ cao so với mặt sàn. Ngọn đèn đặt trên sàn, ở $(0;\ 0;\ 0)$. Thùng hàng đang ở $\mathbf v$ thì sau một nhịp sẽ ở $T\mathbf v$, và Oliver đã chép lại tấm biển của $T$:
 
 $$T=\begin{bmatrix}1&-1&1\\1&1&0\\0&0&2\end{bmatrix}$$
 
@@ -32,7 +32,7 @@ Vết phấn vòng quanh ngọn đèn, mỗi lúc một xa hơn, không lần n�
 
 Mãi mãi như thế, hay chỉ trong ba nhịp? Hàng cuối của tấm biển trả lời. Hàng ấy là $0\ \ 0\ \ 2$, nên độ cao mới bằng $0\cdot x+0\cdot y+2z$, tức là gấp đôi độ cao cũ. Gấp đôi số 0 vẫn là số 0. Thùng nào đang ở trên sàn thì sẽ ở lại trên sàn, bất kể thùng nào và bất kể máy chạy bao lâu.
 
-Một không gian con như thế gọi là **bất biến** đối với $T$: vector nào thuộc không gian con ấy cũng được đưa tới một vector vẫn thuộc không gian con ấy. Nghe chữ "bất biến", ta dễ tưởng mọi thứ trong đó đứng yên. Không phải thế. Trên mặt sàn này cái gì cũng di chuyển, chỉ có căn phòng là không đổi.
+Một không gian con như thế gọi là **bất biến** đối với $T$: vector nào thuộc không gian con ấy cũng được đưa tới một vector vẫn thuộc không gian con ấy. Nghe chữ "bất biến", ta dễ tưởng mọi thứ trong đó đứng yên. Không phải thế. Trên mặt sàn này thùng nào cũng di chuyển, chỉ có căn phòng là không đổi.
 
 ::: {.verse}
 **Căn phòng kín**
@@ -47,7 +47,7 @@ Một không gian con như thế gọi là **bất biến** đối với $T$: ve
 
 ## Oliver đóng một cánh cửa
 
-Oliver muốn có cánh cửa của riêng mình. Cậu chọn tấm phẳng gồm mọi chỗ có số thứ nhất bằng 0, dựng đứng giữa phòng. Ở đó cậu đánh dấu thùng hàng tại $(0;\ 1;\ 1)$. Sau một nhịp, thùng ở $(0;\ 1;\ 2)$. Số thứ nhất vẫn là 0. Oliver đóng cửa.
+Oliver muốn có cánh cửa của riêng mình. Cậu chọn tấm phẳng gồm mọi chỗ có số thứ nhất bằng 0, tức là một mặt phẳng dựng đứng giữa phòng. Ở đó cậu đánh dấu thùng hàng tại $(0;\ 1;\ 1)$. Sau một nhịp, thùng ở $(0;\ 1;\ 2)$. Số thứ nhất vẫn là 0. Oliver đóng cửa.
 
 Đến nhịp sau thì có tiếng rầm. Thùng hàng sang $(1;\ 1;\ 4)$, mà cánh cửa lại đứng chắn ở giữa.
 
@@ -57,15 +57,19 @@ Một vết phấn đẹp chưa chứng minh được gì. Vậy cần bao nhiê
 
 $$T(1;\ 0;\ 0)=(1;\ 1;\ 0),\qquad T(0;\ 1;\ 0)=(-1;\ 1;\ 0)$$
 
-Cả hai vẫn ở trên sàn, thế là thử xong. Với tấm phẳng của Oliver, ta thử $(0;\ 1;\ 0)$ và $(0;\ 0;\ 1)$. Vector đầu sang $(-1;\ 1;\ 0)$, tức là ra ngoài. Thùng hàng ở $(0;\ 1;\ 1)$ là tổng của hai vector này, và ở nhịp đầu, số $-1$ của vector này đã triệt tiêu với số 1 của vector kia.
+Cả hai vẫn ở trên sàn, thế là thử xong. Với tấm phẳng của Oliver, ta thử $(0;\ 1;\ 0)$ và $(0;\ 0;\ 1)$. Vector đầu sang $(-1;\ 1;\ 0)$, vector sau sang $(1;\ 0;\ 2)$, cả hai đều ra ngoài. Thùng hàng ở $(0;\ 1;\ 1)$ là tổng của hai vector này, và ở nhịp đầu, số $-1$ của vector này đã triệt tiêu với số 1 của vector kia.
 
 ## Đường thẳng tự giữ mình
 
-Mặt phẳng thì tìm được rồi. Có đường thẳng nào không? Đường thẳng chỉ có một thanh $\mathbf v$, nên chỉ phải thử một điều: $T\mathbf v$ phải nằm lại trên đường thẳng ấy, nghĩa là $T\mathbf v=\lambda\mathbf v$ với một số $\lambda$ nào đó. Đây là người quen cũ, vector riêng ở A1, Chương 8. Các đường thẳng bất biến của một cỗ máy là những đường thẳng theo các vector riêng.
+Mặt phẳng thì tìm được rồi. Có đường thẳng nào không? Đường thẳng chỉ có một thanh $\mathbf v$, nên chỉ phải thử một điều: $T\mathbf v$ phải nằm lại trên đường thẳng ấy, nghĩa là $T\mathbf v=\lambda\mathbf v$ với một số $\lambda$ nào đó. Đây là người quen cũ, vector riêng ở A1, Chương 8. Đường thẳng bất biến chính là đường thẳng do một vector riêng sinh ra.
 
-Trên mặt sàn không có đường nào. Ở đó $(x;\ y)$ sang $(x-y;\ x+y)$. Nếu chỗ mới bằng $\lambda(x;\ y)$ thì $(x-y)\,y$ và $(x+y)\,x$ cùng bằng $\lambda xy$, nên hiệu của chúng là $-x^2-y^2$ phải bằng 0. Với số thực, điều ấy chỉ xảy ra ở ngọn đèn. Hình vẽ cũng nói vậy: cứ mỗi nhịp vết phấn lại quay một phần tám vòng.
+Trên mặt sàn không có đường nào. Ở đó $(x;\ y)$ sang $(x-y;\ x+y)$. Giả sử chỗ mới bằng $\lambda(x;\ y)$. Khi ấy $x-y=\lambda x$ và $x+y=\lambda y$. Nhân đẳng thức thứ nhất với $y$, nhân đẳng thức thứ hai với $x$. Bây giờ cả hai vế phải đều là $\lambda xy$, nên hai vế trái bằng nhau:
 
-Ở trên cao, mỗi nhịp độ cao tăng gấp đôi, nên $\lambda$ chỉ có thể là 2. Khi ấy hàng thứ hai đòi $x+y=2y$, tức là $x=y$. Hàng thứ nhất đòi $x-y+z=2x$, tức là $z=2x$. Ta được $(1;\ 1;\ 2)$, và đúng là
+$$xy-y^2=x^2+xy$$
+
+Bớt $xy$ ở cả hai vế, còn lại $x^2+y^2=0$. Với số thực, điều ấy chỉ xảy ra ở ngọn đèn. Hình vẽ cũng nói vậy: cứ mỗi nhịp vết phấn lại quay một phần tám vòng.
+
+Ra khỏi mặt sàn thì mỗi nhịp độ cao tăng gấp đôi, nên $\lambda$ chỉ có thể là 2. Khi ấy hàng thứ hai đòi $x+y=2y$, tức là $x=y$. Hàng thứ nhất đòi $x-y+z=2x$, tức là $z=2x$. Ta được $(1;\ 1;\ 2)$, và đúng là
 
 $$T(1;\ 1;\ 2)=(2;\ 2;\ 4)=2\cdot(1;\ 1;\ 2)$$
 
@@ -77,7 +81,7 @@ Bà Dunmirra cho dựng một cánh cửa hẹp quanh đường thẳng này, v�
 
 Alice lật ngược câu hỏi. Cho trước một vết phấn. Căn phòng nhỏ nhất chứa vết phấn ấy mà vẫn đóng cửa được là phòng nào?
 
-Phòng nào chứa $\mathbf v$ và đóng cửa được thì phải chứa cả $T\mathbf v$, cả $T^2\mathbf v$, và mọi chỗ về sau. Vậy ta lần lượt bỏ các vector này vào túi. Khi nào thì được dừng? Khi vector mới pha được từ những vector đã có trong túi. Với vết phấn $(1;\ 0;\ 0)$, chuyện đó xảy ra ở vector thứ ba:
+Đã chứa $\mathbf v$ mà muốn đóng cửa được thì phòng phải chứa cả $T\mathbf v$, cả $T^2\mathbf v$, và mọi chỗ về sau. Vậy ta lần lượt bỏ các vector này vào túi. Khi nào thì được dừng? Khi vector mới pha được từ những vector đã có trong túi. Với vết phấn $(1;\ 0;\ 0)$, chuyện đó xảy ra ở vector thứ ba:
 
 $$(0;\ 2;\ 0)=2\cdot(1;\ 1;\ 0)-2\cdot(1;\ 0;\ 0)$$
 
@@ -95,9 +99,9 @@ Vết phấn ở $(0;\ 0;\ 1)$, ngay phía trên ngọn đèn, thì đi lang tha
 
 ## Vào thì được, ra thì không
 
-Quy định cấm ra. Quy định không cấm vào. Phép lấy đạo hàm là một cỗ máy làm việc trên các công thức, tức là các đa thức, và làm bậc giảm đi: $x^3$ thành $3x^2$, rồi thành $6x$, rồi thành 6, rồi thành 0. Các công thức có bậc không quá 2 làm thành một căn phòng. Không có gì ra khỏi phòng ấy, nhưng ngay ở nhịp đầu, $x^3$ từ ngoài đi vào. Các công thức có bậc không quá 1 là một phòng nhỏ hơn nằm bên trong, còn các hằng số là phòng nhỏ hơn nữa.
+Cửa nào trong Xưởng Tối cũng mở vào trong. Thứ gì từ ngoài tới thì đẩy cửa mà vào. Chỉ thứ ở bên trong mới đâm vào cửa. Vậy quy định cấm ra, chứ không cấm vào. Phép lấy đạo hàm là một cỗ máy như thế. Máy nhận các đa thức và làm bậc giảm đi: $x^3$ thành $3x^2$, rồi thành $6x$, rồi thành 6, rồi thành 0. Các đa thức có bậc không quá 2 làm thành một căn phòng. Không có gì ra khỏi phòng ấy, nhưng ngay ở nhịp đầu, $x^3$ từ ngoài đi vào. Các đa thức có bậc không quá 1 là một phòng nhỏ hơn nằm bên trong, còn các hằng số là phòng nhỏ hơn nữa.
 
-![Hình 5. Phép lấy đạo hàm và các phòng lồng vào nhau. Từ ngoài có thể đi vào, nhưng không ai đi ra.](figs/05-vi.svg)
+![Hình 5. Phép lấy đạo hàm và các phòng lồng vào nhau. Mũi tên nào cũng hướng vào trong.](figs/05-vi.svg)
 
 Có những căn phòng mà cỗ máy nào cũng có sẵn, khỏi phải tìm.
 
@@ -108,7 +112,7 @@ Có những căn phòng mà cỗ máy nào cũng có sẵn, khỏi phải tìm.
 | Ảnh | Đưa gì vào máy thì thứ đi ra cũng thuộc ảnh |
 | Không gian riêng | $\mathbf v$ thành $\lambda\mathbf v$, một bội của chính $\mathbf v$ |
 
-Có hai phòng $U$ và $W$ thì có thêm hai phòng nữa: phần chung của chúng là một phòng, và tổng của chúng cũng là một phòng.
+Có hai phòng $U$ và $W$ thì có thêm hai phòng nữa. Phần chung của hai phòng là một phòng: vector nằm trong cả hai thì về lại trong $U$ và cũng về lại trong $W$, nên vẫn nằm trong phần chung. Tổng của hai phòng cũng là một phòng: $\mathbf u+\mathbf w$ sang $T\mathbf u+T\mathbf w$, lại là một vector của $U$ cộng với một vector của $W$.
 
 Đóng được cửa thì lợi gì? Sau cánh cửa ấy, cỗ máy là một cỗ máy riêng, và nhỏ hơn. Trên mặt sàn số thứ ba luôn bằng 0, nên bỏ số ấy đi cũng được. Phần còn lại gọi là **thu hẹp** của $T$ trên mặt sàn, và tấm biển chỉ còn hai hàng thay vì ba:
 
@@ -150,7 +154,7 @@ Trên đường về, họ lại đi ngang tấm biển của máy chuyển thù
 >
 > **Đường thẳng.** Với $\mathbf v\ne\mathbf 0$, đường thẳng theo $\mathbf v$ bất biến khi và chỉ khi $\mathbf v$ là vector riêng của $T$.
 >
-> **Không gian con bất biến nhỏ nhất chứa $\mathbf v$.** Cho $V$ hữu hạn chiều và $\mathbf v\ne\mathbf 0$. Gọi $d$ là số đầu tiên sao cho $T^d\mathbf v$ là tổ hợp tuyến tính của $\mathbf v,T\mathbf v,\dots,T^{d-1}\mathbf v$. Khi ấy $d$ vector này là cơ sở của một không gian con bất biến, và mọi không gian con bất biến chứa $\mathbf v$ đều chứa không gian con này.
+> **Không gian con bất biến nhỏ nhất chứa $\mathbf v$.** Cho $V$ hữu hạn chiều và $\mathbf v\ne\mathbf 0$. Gọi $d$ là số nguyên dương nhỏ nhất sao cho $T^d\mathbf v$ là tổ hợp tuyến tính của $\mathbf v,T\mathbf v,\dots,T^{d-1}\mathbf v$. Khi ấy $d$ vector này là cơ sở của một không gian con bất biến, và mọi không gian con bất biến chứa $\mathbf v$ đều chứa không gian con này.
 >
 > **Luôn bất biến:** $\{\mathbf 0\}$, $V$, $\ker T$, $\operatorname{im}T$, mỗi không gian riêng. Nếu $U$ và $W$ bất biến thì $U+W$ và $U\cap W$ cũng bất biến.
 >
@@ -181,10 +185,10 @@ $T^2\mathbf v$ nghĩa là $T(T\mathbf v)$, chỗ tới được sau hai nhịp, 
 
 ## Ghi chú lịch sử
 
-**Một từ có từ năm 1851.** James Joseph Sylvester đưa từ "invariant" (bất biến) vào toán học, trong một bài báo trên tạp chí Philosophical Magazine năm 1851. Khi ấy ông đang viết về các dạng chính tắc, tức là hình dạng đơn giản nhất mà ta có thể đưa một công thức về.
+**Một từ ra đời năm 1851.** James Joseph Sylvester đưa từ "invariant" (bất biến) vào toán học, trong một bài báo trên tạp chí Philosophical Magazine năm 1851. Khi ấy ông đang viết về các dạng chính tắc, tức là hình dạng đơn giản nhất mà ta có thể đưa một công thức về.
 
 *Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)", MacTutor, Đại học St Andrews.*
 
-**Có phải cỗ máy nào cũng có phòng?** Trong không gian vô hạn chiều, người ta đòi hỏi các phòng phải đóng, tức là chứa mọi giới hạn của các dãy nằm trong phòng. Per Enflo đã dựng một toán tử trên một không gian Banach không có phòng đóng nào ngoài $\{\mathbf 0\}$ và cả không gian. Công trình của ông được truyền tay từ giữa những năm 1970 và được in năm 1987. Với không gian Hilbert, nơi đo được góc, câu hỏi còn bỏ ngỏ lâu hơn. Tháng 12 năm 2026, Terence Tao đưa lên arXiv một bản thảo giải thích một chứng minh vừa được tìm ra trước đó ít lâu với sự trợ giúp của trí tuệ nhân tạo: ở đó cũng có toán tử không có phòng nào như vậy. Khi ghi chú này được viết, vào tháng 1 năm 2027, chứng minh ấy mới ra đời được vài tuần.
+**Có phải cỗ máy nào cũng có phòng?** Trong không gian vô hạn chiều, người ta hỏi về những phòng *đóng*. Chữ này không dính gì đến cánh cửa: phòng đóng là phòng chứa mọi giới hạn của các dãy nằm trong phòng. Per Enflo đã dựng một toán tử bị chặn, tức là liên tục, trên một không gian Banach, và toán tử ấy không có phòng đóng nào ngoài $\{\mathbf 0\}$ và cả không gian. Công trình của ông được truyền tay từ giữa những năm 1970 và được in năm 1987. Với không gian Hilbert, nơi đo được góc, câu hỏi còn bỏ ngỏ lâu hơn. Tháng 12 năm 2026, Terence Tao đưa lên arXiv một bài viết về một câu trả lời phủ định mới có gần đây. Theo phần tóm tắt, đó là một toán tử bị chặn trên một không gian Hilbert không có phòng nào như vậy, và bài viết giải thích những ý tưởng đằng sau. Bài viết còn mới, mà arXiv thì đăng bài không qua phản biện của tạp chí. Ghi chú này viết vào tháng 1 năm 2027.
 
 *Nguồn: T. Tao, "A motivated explanation of the negative solution to the invariant subspace problem", arXiv 2612.21477, tháng 12 năm 2026.*
