@@ -102,7 +102,7 @@ def olivers_game(t, num):
         else:
             s.line(x - 30, 82, x + 30, 82, GREY, 2, dash='5 5')
         s.text(x, 114, n, size=22, bold=True)
-    for k, (x1, x2) in enumerate(zip(xs, xs[1:])):
+    for k, (x1, x2) in enumerate(zip(xs, xs[1:], strict=False)):
         who, colour = (t['oliver'], BLUE) if k % 2 == 0 else (t['champion'], ORANGE)
         s.arrow(x1 + 24, 108, x2 - 24, 108, colour, 2.4)
         m = (x1 + x2) / 2
