@@ -25,7 +25,7 @@ Nell looks at the tray. She lies down on the floor again and pokes about under t
 
 "For the others," says Nell. "Before I found any, I had 108. Now I have 81. Where are they?"
 
-Oliver becomes a little red. Before, there were fewer buttons than now, and not more.
+Oliver goes a little red. Before, there were fewer buttons than now, and not more.
 
 So they ask the paper. Nell tears one strip for the 81 buttons and one strip for the 27.
 
@@ -35,9 +35,13 @@ So they ask the paper. Nell tears one strip for the 81 buttons and one strip for
 
 The long one! It is for all the buttons on the tray, the old ones and the found ones. So the 27 are on the long strip already. They are a part of it.
 
-Oliver lays the short strip on the end of the long one. Then he takes the short strip away and folds that end under.
+Oliver lays the short strip on the end of the long one.
 
-![The found buttons are folded away. Which buttons do you still see?](figs/04-en.svg)
+![Where must he fold the long strip, so that the found buttons go away?](figs/04-en.svg)
+
+He folds just where the short strip begins. So both ends go under together.
+
+![The found buttons are folded away. Which buttons do you still see?](figs/05-en.svg)
 
 What is left? Those are the buttons that Nell had before.
 
@@ -49,24 +53,24 @@ Eighty-one take away twenty is sixty-one. Take away seven more, and that is fift
 
 Oliver opens the strip again, to be sure. Here lie the 54 that she had, and here lie the 27 that she found. Together they make 81.
 
-![Point to what Nell had. Point to what she found. Point to what she has now.](figs/05-en.svg)
+![Point to what Nell had. Point to what she found. Point to what she has now.](figs/06-en.svg)
 
-Nell did find some buttons. That is true. But the word "found" does not tell you what to do. The strip does.
+Nell did find some buttons. That is true. But the word "found" does not tell you what to do. First you must know which number is the whole, and a strip helps you to see it.
 
-*Which strip is the whole one?* Ask this first, and then you know.
+*Which strip is the whole one?* Ask this first.
 
 ::: {.verse}
 **Under the Cupboard**
 
 | All the buttons, new and old,
 | make one strip that we can fold.
-| Fold the new ones out of sight:
-| what she had lies there in white.
+| Fold the new ones out of view:
+| what she had looks up at you.
 :::
 
-In the evening the room is quiet. Euclid, the cat, puts out one paw.
+In the evening the room is quiet. Euclid, the cat, puts out one paw. A button rolls away from the tray, and it rolls and rolls.
 
-![Who will have to look for this button?](figs/06-en.svg)
+![Where is the button now? Who will have to look for it?](figs/07-en.svg)
 
 Nobody has seen it. Only you.
 
@@ -74,14 +78,14 @@ Nobody has seen it. Only you.
 
 You need a strip of paper, and two people. Draw 10 buttons in a row on the strip.
 
-![There are 10 buttons on this strip. How many are folded away?](figs/07-en.svg)
+![There are 10 buttons on this strip. You still see the old ones. How many were found?](figs/08-en.svg)
 
-1. One of you folds some of the buttons under, and nobody may look at the back.
-2. Then tell the story: "I had some buttons. I found these here under the cupboard. Now I have 10." Say how many you can see, and say that these are the ones that you found.
-3. The other one says how many buttons you had before. They are the ones at the back.
-4. Open the strip and count. Then change places.
+1. One of you takes the strip behind the back, where nobody can see it, and folds a few buttons under. Fold 5 or fewer, or the end will stick out on the other side. These are the buttons that you found.
+2. Now tell the story with your own number: "I had some buttons. I found 4 under the cupboard. Now I have 10. How many did I have before?"
+3. The other one says a number. Then show the front of the strip. The buttons that you still see are the old ones.
+4. Open the strip and count them all. Then change places.
 
-In the picture 4 buttons are folded away, because 6 and 4 make 10. When this is easy, take a strip with 20 buttons.
+In the picture 4 buttons were found, because 6 and 4 make 10. When this is easy, take a strip with 20 buttons, and fold 10 or fewer.
 
 ## The mathematical secret
 
@@ -96,7 +100,7 @@ To find a part, you **subtract**: 81 − 27 = 54.
 3. How many brown buttons does Nell have on her tray after this evening?
 
 ::: {.answers}
-**Answers.** 1. The whole is what she had before. The 12 and the 30 are its two parts, so one must add: 42. And yet she gave some away! 2. There are 30 blue ones. The 50 are the whole, and the 20 are a part of it. 3. There are 80. One has gone back under the cupboard.
+**Answers.** 1. The whole is what she had before. The 12 and the 30 are its two parts, so one must add: 42. And yet she gave some away! 2. There are 30 blue ones. The 50 are the whole, and the 20 are a part of it. 3. There are 80, because 81 − 1 = 80. One has rolled back under the cupboard.
 :::
 
 ## For the grown-up
@@ -109,6 +113,6 @@ To find a part, you **subtract**: 81 − 27 = 54.
 
 ## History notes
 
-**A number that hides.** About 3600 years ago Ahmes, a scribe in Egypt, wrote puzzles on a roll. One goes like this. A number is hidden. Somebody adds a quarter of it, and now it is 15. What was it before? Ahmes first tried a number to see what comes out. He took 4. A quarter of 4 is 1, and together that is 5. This is three times too small. So he took three fours, and that is 12. He was right, for 12 and 3 are 15.
+**A number that hides.** About 3600 years ago Ahmes, a scribe in Egypt, copied a roll with puzzles that was older still. One goes like this. A number is hidden. Somebody adds a quarter of it, and now it is 15. What was it before? The roll first tries a number, to see what comes out. It takes 4. A quarter of 4 is 1, and together that is 5. But 15 is three times 5. So the hidden number is three times 4, and that is 12. Try it: a quarter of 12 is 3, and 12 and 3 are 15.
 
 *Source: J J O'Connor and E F Robertson, "Mathematics in Egyptian Papyri" and "Ahmes", MacTutor History of Mathematics Archive, University of St Andrews, opened on 1 January 2027.*
