@@ -93,7 +93,7 @@ Thêm vài nhát cắt nữa là có độ dốc theo tám hướng, xòe ra nh�
 | Chưa từng hỏi khách: khách ơi, hướng nào?
 :::
 
-## Khi chữ kia ở lại
+## Khi biến kia ở lại
 
 Trên ngọn núi, chữ nào đứng yên thì biến mất khỏi phép tính. Không phải lúc nào cũng vậy. Ông Edmund gói các lát núi trong những chiếc hộp đáy vuông. Với chiếc hộp, $x$ và $y$ mang nghĩa mới: $x$ bây giờ là chiều cao của hộp, $y$ là cạnh đáy, đều tính bằng đềximét. Thể tích là $xy^2$. Chiếc hộp cao $2$, cạnh đáy $3$, chứa được $18$ đềximét khối. Nới chiều cao hay nới cạnh đáy thì hộp to ra nhanh hơn?
 
@@ -103,7 +103,7 @@ $$\frac{\partial(xy^2)}{\partial x}=y^2\qquad\frac{\partial(xy^2)}{\partial y}=2
 
 ![Hình 6. Một chiếc hộp, hai cách lớn lên. Cao thêm một chút là thêm một tấm mỏng diện tích 9 ở trên nắp. Cạnh đáy dài thêm một chút là thêm hai tấm mỏng diện tích 6 ở hai bên.](figs/06-vi.svg)
 
-Chữ nào đứng yên thì cứ coi như một số cố định. Trong phép cộng nó biến mất, trong phép nhân nó ở lại làm thừa số.
+Biến nào đứng yên thì cứ coi như một số cố định. Trong phép cộng nó biến mất, trong phép nhân nó ở lại làm thừa số.
 
 | Ta hỏi | Ta đi | Tại căn nhà gỗ |
 |---|---|---:|
@@ -130,7 +130,7 @@ Chiếc hộp cũng thế. Phép cộng cho $0{,}6\cdot9+0{,}8\cdot12=15$. Còn 
 
 > Cho $f$ gắn với mỗi chỗ một số $f(x;y)$, và $(a;b)$ là một chỗ nằm phía trong bản đồ của $f$.
 >
-> **Đạo hàm riêng:** giữ một chữ đứng yên, lấy đạo hàm theo chữ kia,
+> **Đạo hàm riêng:** giữ một biến đứng yên, lấy đạo hàm theo biến kia,
 >
 > $$\frac{\partial f}{\partial x}(a;b)=\lim_{t\to0}\frac{f(a+t;\,b)-f(a;b)}{t}$$
 >
@@ -149,10 +149,10 @@ Cách đọc các ký hiệu: $\lim_{t\to0}$ là số mà thương tiến về k
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Đạo hàm riêng | Mép của một nhát cắt, về đông hoặc về bắc | Xem riêng một chữ làm kết quả đổi thế nào |
-| Chữ d tròn | Mọi chữ khác đứng yên | Biết chữ nào đang thay đổi |
+| Chữ d tròn | Mọi biến khác đứng yên | Biết biến nào đang thay đổi |
 | Đạo hàm theo hướng | Nhát cắt theo mũi tên dài 1 | Biết độ dốc theo hướng tùy ý |
 | Mũi tên dài quá | Con bò trên bức tường | Nhớ chia cho độ dài |
-| Chữ cố định làm thừa số | Cái đáy của chiếc hộp | Không đánh rơi nó |
+| Biến cố định làm thừa số | Cái đáy của chiếc hộp | Không đánh rơi nó |
 
 ## Thử nghĩ xem
 

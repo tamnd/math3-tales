@@ -96,9 +96,9 @@ A few more cuts gave the slopes in eight directions, like the spokes of a wheel.
 |     And so it got no credit.
 :::
 
-## When the other letter stays
+## When the other variable stays
 
-On the mountain, the letter that stood still dropped out of the sum. That is not always so. Edmund packed his slices in boxes with a square bottom. For these boxes $x$ and $y$ get a new meaning: $x$ is now the height of the box and $y$ the side of the square, both in decimetres. The volume is $xy^2$. A box of height $2$ on a square with side $3$ holds $18$ cubic decimetres. What makes it grow faster, more height or more side?
+On the mountain, the variable that stood still dropped out of the sum. That is not always so. Edmund packed his slices in boxes with a square bottom. For these boxes $x$ and $y$ get a new meaning: $x$ is now the height of the box and $y$ the side of the square, both in decimetres. The volume is $xy^2$. A box of height $2$ on a square with side $3$ holds $18$ cubic decimetres. What makes it grow faster, more height or more side?
 
 If only the height grows, from $2$ to $2.01$, the volume becomes $2.01\cdot9=18.09$. That is $0.09$ more for $0.01$, so the slope is $9$. The square below it has stood still, but it stays in the answer as the factor $y^2=9$. If only the side grows, from $3$ to $3.01$, the volume becomes $2\cdot9.0601=18.1202$, and the slope comes near to $12$. So the side wins, and this time the height stays as a factor:
 
@@ -106,7 +106,7 @@ $$\frac{\partial(xy^2)}{\partial x}=y^2\qquad\frac{\partial(xy^2)}{\partial y}=2
 
 ![Figure 6. One box, two ways to grow. A little more height puts a thin plate of area 9 on the top. A little more side puts two thin plates of area 6 on two sides.](figs/06-en.svg)
 
-A letter that stands still is treated like a fixed number. In a sum it vanishes, and in a product it stays as a factor.
+A variable that stands still is treated like a fixed number. In a sum it vanishes, and in a product it stays as a factor.
 
 | What one asks | Where one walks | At the hut |
 |---|---|---:|
@@ -131,7 +131,7 @@ Is that a law, or is this only a polite mountain? The answer came with the next 
 
 > Let $f$ give one number $f(x,y)$ to each place, and let $(a,b)$ be a place inside its map.
 >
-> **Partial derivatives:** hold one letter still and differentiate with respect to the other,
+> **Partial derivatives:** hold one variable still and differentiate with respect to the other,
 >
 > $$\frac{\partial f}{\partial x}(a,b)=\lim_{t\to0}\frac{f(a+t,\,b)-f(a,b)}{t}$$
 >
@@ -149,11 +149,11 @@ How to read the signs: $\lim_{t\to0}$ is the number to which the quotient goes w
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Partial derivative | The edge of one cut, to the east or to the north | See how one letter alone changes the result |
-| The round d | All other letters stand still | Know who moves |
+| Partial derivative | The edge of one cut, to the east or to the north | See how one variable alone changes the result |
+| The round d | All other variables stand still | Know who moves |
 | Directional derivative | A cut along an arrow of length 1 | Know the slope in any direction |
 | An arrow that is too long | A cow on a wall | Divide by the length |
-| A fixed letter as a factor | The bottom of the box | Do not lose it |
+| A fixed variable as a factor | The bottom of the box | Do not lose it |
 
 ## Think about it
 

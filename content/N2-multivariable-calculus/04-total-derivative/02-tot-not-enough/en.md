@@ -27,7 +27,7 @@ $$z=\frac{xy}{x^2+y^2}\ \text{ for }(x,y)\ne(0,0),\qquad z=0\ \text{ at the midd
 
 Oliver walked over it with a ruler. To the east $y$ is $0$, so the numerator is $0$, and the height is $0$ all the way. To the north $x$ is $0$, and the same happens. On the way to the northeast $x$ and $y$ are the same number $t$. Then the height is $\dfrac{t^2}{2t^2}=\dfrac12$, whatever $t$ is, and half a unit is five centimetres. To the southeast one of the two numbers has the other sign, and the height is $-\frac12$.
 
-| Change of each letter that moves | To the east | To the north | To the northeast | To the southeast |
+| Change of each variable that moves | To the east | To the north | To the northeast | To the southeast |
 |---|---:|---:|---:|---:|
 | 10 cm | 0 | 0 | 5 cm | −5 cm |
 | 1 cm | 0 | 0 | 5 cm | −5 cm |
@@ -63,7 +63,7 @@ But one can do it on paper, with one calculation for all lines. The rule of the 
 
 $$z=\frac{x^2y}{x^4+y^2}\ \text{ for }(x,y)\ne(0,0),\qquad z=0\ \text{ at the middle}$$
 
-To the east and to the north the numerator is $0$ again, so these two slopes are $0$. On the diagonal one puts $t$ for both letters. Then the height is $\dfrac{t^3}{t^4+t^2}$, and after one divides above and below by $t^2$ it is $\dfrac{t}{t^2+1}$. For $t=0.1$ this is about $0.099$, and for $t=0.01$ about $0.01$. So the height goes down to $0$, and there is no jump on this line. Divided by $t$, it is $\dfrac1{t^2+1}$, and this goes to $1$. For each step $(1,1)$ the ground rises by $1$.
+To the east and to the north the numerator is $0$ again, so these two slopes are $0$. On the diagonal one puts $t$ for both variables. Then the height is $\dfrac{t^3}{t^4+t^2}$, and after one divides above and below by $t^2$ it is $\dfrac{t}{t^2+1}$. For $t=0.1$ this is about $0.099$, and for $t=0.01$ about $0.01$. So the height goes down to $0$, and there is no jump on this line. Divided by $t$, it is $\dfrac1{t^2+1}$, and this goes to $1$. For each step $(1,1)$ the ground rises by $1$.
 
 The same works for a step $(u_1,u_2)$ in any direction with $u_2$ not $0$. After $t$ such steps $x$ is $tu_1$ and $y$ is $tu_2$. One puts this into the rule and divides above and below by $t^2$. Then one divides the height by $t$:
 

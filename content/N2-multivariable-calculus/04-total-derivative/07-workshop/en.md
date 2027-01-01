@@ -21,7 +21,7 @@ You need a stiff square board, for example a piece of thick card, $20$ centimetr
 2. Lay a round pencil on the board. In most directions it rolls away. In which direction does it stay? Calculate the arrow of the board first, and draw it.
 3. Exchange the two stacks. What becomes of the arrow?
 
-The pencil is the one from the end of 4.6. In Figure 1 it lies from west to east, so it can roll only to the north or to the south. It rolls, because the board has a slope in this direction. Turn the pencil, and the direction in which it can roll turns too. Look for the place at which the slope in the rolling direction is $0$.
+The pencil is the one from the end of 4.6. In Figure 1 it lies from west to east, so it can roll only to the north or to the south. It rolls, because the board has a slope in this direction. Turn the pencil, and the direction in which it can roll turns too. Look for the position in which the slope in the rolling direction is $0$.
 
 ### Second experiment: the arrow in the fog
 
