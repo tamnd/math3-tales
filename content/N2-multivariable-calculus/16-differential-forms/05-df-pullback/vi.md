@@ -95,7 +95,7 @@ Khi lật úp, đông thành tây, nên phép đặt là $(x;y)\mapsto(-x;y)$, v
 
 Còn một điều nữa phải chắc chắn. Cỗ máy của Truyện 16.4, chiếc cối xay, đứng trong bếp. Xay ở ngoài kia rồi mang bột về, hay mang hạt về rồi xay ở đây, hai cách có khác nhau không?
 
-Alice thử với độ cao $x^2y$ tại đúng chỗ lúc nãy, $r=2$. *Xay trước:* ta được $2xy\,dx+x^2\,dy$, tại $(1{,}2;\,1{,}6)$ là $3{,}84\,dx+1{,}44\,dy$. Mang về, nó thành $3{,}84\,(0{,}6\,dr-1{,}6\,d\theta)+1{,}44\,(0{,}8\,dr+1{,}2\,d\theta)=3{,}456\,dr-4{,}416\,d\theta$. *Mang về trước:* độ cao là $r^3\cos^2\theta\sin\theta$. Độ dốc theo $r$ của nó là $3r^2\cos^2\theta\sin\theta=3{,}456$, độ dốc theo $\theta$ là $r^3(\cos^3\theta-2\cos\theta\sin^2\theta)=-4{,}416$.
+Alice thử với độ cao $x^2y$ tại đúng chỗ lúc nãy, $r=2$. *Xay trước:* ta được $2xy\,dx+x^2\,dy$, tại $(1{,}2;\,1{,}6)$ là $3{,}84\,dx+1{,}44\,dy$. Mang về, nó thành $3{,}84\,(0{,}6\,dr-1{,}6\,d\theta)+1{,}44\,(0{,}8\,dr+1{,}2\,d\theta)$, tức là $3{,}456\,dr-4{,}416\,d\theta$. *Mang về trước:* độ cao là $r^3\cos^2\theta\sin\theta$. Độ dốc theo $r$ của nó là $3r^2\cos^2\theta\sin\theta=3{,}456$, độ dốc theo $\theta$ là $r^3(\cos^3\theta-2\cos\theta\sin^2\theta)=-4{,}416$.
 
 ![Hình 5. Hai lối đi từ độ cao trên núi đến các độ dốc trên giấy. Cả hai dừng ở cùng một dạng.](figs/05-vi.svg)
 
@@ -127,7 +127,7 @@ Góc trắng cuối cùng đã có con số của nó, $9{,}42$, và vũng nư�
 
 > **Kéo lùi:** cho $\boldsymbol\varphi=(\varphi_1;\dots;\varphi_n)$ là ánh xạ trơn từ $U\subseteq\mathbb R^m$ vào $V\subseteq\mathbb R^n$. Với $\omega=\sum_I a_I\,dy_I$ trên $V$, ta đặt $\boldsymbol\varphi^*\omega=\sum_I a_I(\boldsymbol\varphi(\mathbf x))\,d\varphi_{i_1}\wedge\dots\wedge d\varphi_{i_k}$.
 >
-> **Ý nghĩa:** với các bước $\mathbf v_1,\dots,\mathbf v_k$ tại $\mathbf x$, dạng $\boldsymbol\varphi^*\omega$ cho đúng con số mà $\omega$ cho tại $\boldsymbol\varphi(\mathbf x)$ với các bước $D\boldsymbol\varphi(\mathbf x)\,\mathbf v_1,\dots,D\boldsymbol\varphi(\mathbf x)\,\mathbf v_k$.
+> **Ý nghĩa:** với các bước $\mathbf v_1,\dots,\mathbf v_k$ tại $\mathbf x$, dạng $\boldsymbol\varphi^*\omega$ cho đúng con số mà $\omega$ cho tại $\boldsymbol\varphi(\mathbf x)$ với các bước $D\boldsymbol\varphi(\mathbf x)\,\mathbf v_1$ đến $D\boldsymbol\varphi(\mathbf x)\,\mathbf v_k$.
 >
 > **Bản đồ tròn:** $\mathbf P^*(dx\wedge dy)=r\,dr\wedge d\theta$.
 >

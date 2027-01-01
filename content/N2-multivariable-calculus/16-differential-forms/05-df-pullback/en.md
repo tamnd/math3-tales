@@ -95,7 +95,7 @@ In Chapter 11 there were bars round the determinant, and they threw away such a 
 
 One more thing must be certain. The mill from Tale 16.4 stands in the kitchen. Does it make a difference whether one grinds out there and carries the flour in, or whether one carries the grain in and grinds here?
 
-Alice tried it with the height $x^2y$ at the same place as before, $r=2$. *First grind:* this gives $2xy\,dx+x^2\,dy$, and at $(1.2,\,1.6)$ it is $3.84\,dx+1.44\,dy$. Carried in, this becomes $3.84\,(0.6\,dr-1.6\,d\theta)+1.44\,(0.8\,dr+1.2\,d\theta)=3.456\,dr-4.416\,d\theta$. *First carry in:* the height is $r^3\cos^2\theta\sin\theta$. Its slope by $r$ is $3r^2\cos^2\theta\sin\theta=3.456$, and its slope by $\theta$ is $r^3(\cos^3\theta-2\cos\theta\sin^2\theta)=-4.416$.
+Alice tried it with the height $x^2y$ at the same place as before, $r=2$. *First grind:* this gives $2xy\,dx+x^2\,dy$, and at $(1.2,\,1.6)$ it is $3.84\,dx+1.44\,dy$. Carried in, this becomes $3.84\,(0.6\,dr-1.6\,d\theta)+1.44\,(0.8\,dr+1.2\,d\theta)$, and that is $3.456\,dr-4.416\,d\theta$. *First carry in:* the height is $r^3\cos^2\theta\sin\theta$. Its slope by $r$ is $3r^2\cos^2\theta\sin\theta=3.456$, and its slope by $\theta$ is $r^3(\cos^3\theta-2\cos\theta\sin^2\theta)=-4.416$.
 
 ![Figure 5. Two ways from the height on the mountain to the slopes on the paper. Both end at the same form.](figs/05-en.svg)
 
@@ -132,7 +132,7 @@ Now it was past midnight, and everything that was bent out there could be brough
 
 > **Pullback:** let $\boldsymbol\varphi=(\varphi_1,\dots,\varphi_n)$ be a smooth map from $U\subseteq\mathbb R^m$ into $V\subseteq\mathbb R^n$. For $\omega=\sum_I a_I\,dy_I$ on $V$ is $\boldsymbol\varphi^*\omega=\sum_I a_I(\boldsymbol\varphi(\mathbf x))\,d\varphi_{i_1}\wedge\dots\wedge d\varphi_{i_k}$.
 >
-> **What it says:** for the steps $\mathbf v_1,\dots,\mathbf v_k$ at $\mathbf x$ the form $\boldsymbol\varphi^*\omega$ gives the number that $\omega$ gives at $\boldsymbol\varphi(\mathbf x)$ for the steps $D\boldsymbol\varphi(\mathbf x)\,\mathbf v_1,\dots,D\boldsymbol\varphi(\mathbf x)\,\mathbf v_k$.
+> **What it says:** for the steps $\mathbf v_1,\dots,\mathbf v_k$ at $\mathbf x$ the form $\boldsymbol\varphi^*\omega$ gives the number that $\omega$ gives at $\boldsymbol\varphi(\mathbf x)$ for the steps $D\boldsymbol\varphi(\mathbf x)\,\mathbf v_1$ to $D\boldsymbol\varphi(\mathbf x)\,\mathbf v_k$.
 >
 > **Round map:** $\mathbf P^*(dx\wedge dy)=r\,dr\wedge d\theta$.
 >
