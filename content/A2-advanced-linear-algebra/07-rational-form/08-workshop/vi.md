@@ -23,27 +23,21 @@ $$\begin{pmatrix}2&1&0\\0&2&0\\0&0&3\end{pmatrix}\qquad\begin{pmatrix}2&1&0\\0&2
 Trên giấy thì làm thế này. Viết cú gõ thành một cột, rồi cho máy chạy hai nhịp, được ba cột đứng cạnh nhau. Nếu cả ba cùng là bội của một cột thì căn phòng có một chiều. Nếu chúng nằm trong một mặt phẳng thì có hai. Nếu định thức khác $0$ thì có ba. Mỗi tấm biển có bảy cú gõ với $0$ và $1$, nên hai người có thể chia nhau làm.
 :::
 
-Cả mười bốn trường hợp được in ở cuối trang. Hãy thử tìm cho tấm biển thứ nhất một cú gõ dùng được mà lười nhất có thể. Rồi tìm một cú cho tấm thứ hai, và đừng bỏ cuộc sớm quá.
+Cả mười bốn trường hợp được in ở cuối trang, cùng với kết quả của hai thí nghiệm kia. Hãy thử tìm cho tấm biển thứ nhất một cú gõ dùng được mà lười nhất có thể. Rồi tìm một cú cho tấm thứ hai, và đừng bỏ cuộc sớm quá.
 
 ### 2. Hạt đậu trong khay nướng bánh
 
 Bạn cần một khay nướng bánh có $3$ hàng, mỗi hàng $4$ ô, và một nắm đậu khô. Vẽ mười hai ô lên giấy cũng được. Đặt một hạt đậu vào ô trên cùng bên trái. Từ đó, mỗi bước đi xuống một ô và sang phải một ô, rồi bỏ vào một hạt. Đi quá mép thì vòng lại từ mép đối diện. Gặp ô đã có đậu thì dừng.
 
-Sẽ có bao nhiêu ô có đậu? Hãy đoán trước đã. Sau đó lấy khăn bếp che đi một hàng, còn lại $2$ hàng, mỗi hàng $4$ ô, và làm lại từ đầu.
+Sẽ có bao nhiêu ô có đậu? Hãy đoán trước đã. Sau đó lấy khăn bếp che đi một hàng, còn lại $2$ hàng, mỗi hàng $4$ ô, và làm lại từ đầu. Lần này bạn đoán bao nhiêu?
 
 ![Hình 1. Mấy bước đầu trong hai cái khay. Phần còn lại là của bạn.](figs/02-vi.svg)
 
-Ở khay lớn, đi một mạch là kín cả $12$ ô. Ở khay nhỏ, sau $4$ hạt đã về chỗ cũ, một nửa số ô vẫn trống. Bạn cũng có thể chọn bước khác, chẳng hạn lần nào cũng chỉ sang phải một ô. Trong khay nhỏ, hễ bước nào cũng như bước nào thì không thể tới quá $4$ ô. Vì sau bốn bước, ta đã đi xuống bốn lần như nhau, với $2$ hàng thì bằng không đi, và sang phải bốn lần như nhau, với $4$ cột thì cũng bằng không đi.
-
-Đây chính là việc dọn dẹp ở mục 7.3, làm bằng đậu. Bảng có $3$ và $4$ trên đường chéo dọn xong thành $1$ và $12$: đi một mạch là đủ, và mạch ấy có $12$ bước. Bảng có $2$ và $4$ thì gọn sẵn rồi, vì $4$ chia hết cho $2$. Còn lại hai con số khác $1$, nên phải có hai kiểu bước, và mạch dài nhất có $4$ bước. Thay con số bằng đa thức thì cũng thế. Không có ước chung thì nhập được thành một mạch, có ước chung thì phải ở riêng.
-
 ### 3. Bày bừa cho người khác đoán
 
-Trò này hai người chơi. Một người viết lên bảng một bảng số gọn gàng có hai hàng, chẳng hạn với $2$ và $6$ trên đường chéo. Rồi người ấy lén bày bừa ra bằng những phép được phép làm: cộng một bội của hàng này vào hàng kia, hoặc làm vậy với cột. Sau ba bốn lần như thế, người kia nhận bảng và phải nói ra hai con số ban đầu. Lần ngược lại từng bước thì lâu lắm. Có cách nào nhanh hơn không?
+Trò này hai người chơi. Một người viết lên bảng một bảng số gọn gàng có hai hàng, chẳng hạn với $2$ và $6$ trên đường chéo. Rồi người ấy lén bày bừa ra bằng những phép được phép làm: cộng một bội của hàng này vào hàng kia, hoặc làm vậy với cột. Sau ba bốn lần như thế, người kia nhận bảng và phải nói ra hai con số ban đầu. Lần ngược lại từng bước thì lâu lắm. Có một cách nhanh hơn, chẳng phải động vào bảng lần nào. Từ cái mớ ấy, bạn sẽ tính hai con số nào?
 
 ![Hình 2. Một bảng gọn gàng, và cái mớ có được sau ba lần bày bừa.](figs/03-vi.svg)
-
-Có, mà không phải động vào bảng lần nào. Ước chung lớn nhất của bốn con số là số thứ nhất. Lấy định thức, bỏ dấu đi rồi chia cho số ấy thì được số thứ hai. Trong hình, cả $8,6,22,18$ đều chia hết cho $2$, và không chia hết cho số nào lớn hơn. Định thức là $8\cdot18-6\cdot22=12$, và $12:2=6$. Chỉ định thức thôi thì chưa đủ, vì $1$ và $12$ cũng cho ra như vậy. Muốn thắng thì phải giấu cho kỹ cái ước chung, mà đó lại đúng là thứ không giấu được bằng những phép được phép làm.
 
 ## Câu đố
 
@@ -112,9 +106,13 @@ Muốn gửi trả mũi tên thì phải có hộp, muốn có hộp thì phải
 
 Ta đã cho phép dùng những con số biết quay. Mũi tên có tọa độ là những số như thế thì dài bao nhiêu?
 
-## Mọi cú gõ của thí nghiệm thứ nhất
+## Kết quả các thí nghiệm
 
-Hãy đọc sau khi đã đoán. Trong bảng là số chiều của căn phòng.
+Hãy đọc sau khi đã đoán.
+
+### Mười bốn cú gõ
+
+Trong bảng là số chiều của căn phòng.
 
 | Cú gõ | Biển có $2,2,3$ | Biển có $2,2,2$ |
 |---|---:|---:|
@@ -127,3 +125,13 @@ Hãy đọc sau khi đã đoán. Trong bảng là số chiều của căn phòng
 | $(1,1,1)$ | **3** | 2 |
 
 Với tấm thứ nhất, bỏ qua mặt số 1 cũng được, vì cứ mỗi nhịp mặt số 2 lại chuyền sang đó một ít. Mặt số 2 và mặt số 3 thì chẳng được ai chuyền cho, nên phải gõ vào. Với tấm thứ hai, không cú gõ nào tới được ba chiều, lấy số gì cũng vậy chứ không riêng $0$ và $1$. Ở máy ấy, công thức $(x-2)^2$ biến mọi mũi tên thành $\mathbf 0$, mà bậc chỉ là $2$. Hai tấm nhãn cũng nói thế: $(x-2)^2(x-3)$ có một mục, còn $x-2,\ (x-2)^2$ có hai.
+
+### Những hạt đậu
+
+Ở khay lớn, đi một mạch là kín cả $12$ ô. Ở khay nhỏ, sau $4$ hạt đã về chỗ cũ, một nửa số ô vẫn trống. Bạn cũng có thể chọn bước khác, chẳng hạn lần nào cũng chỉ sang phải một ô. Trong khay nhỏ, hễ bước nào cũng như bước nào thì không thể tới quá $4$ ô. Vì sau bốn bước, ta đã đi xuống bốn lần như nhau, với $2$ hàng thì bằng không đi, và sang phải bốn lần như nhau, với $4$ cột thì cũng bằng không đi.
+
+Đây chính là việc dọn dẹp ở mục 7.3, làm bằng đậu. Bảng có $3$ và $4$ trên đường chéo dọn xong thành $1$ và $12$: đi một mạch là đủ, và mạch ấy có $12$ bước. Bảng có $2$ và $4$ thì gọn sẵn rồi, vì $4$ chia hết cho $2$. Còn lại hai con số khác $1$, nên phải có hai kiểu bước, và mạch dài nhất có $4$ bước. Thay con số bằng đa thức thì cũng thế. Không có ước chung thì nhập được thành một mạch, có ước chung thì phải ở riêng.
+
+### Hai con số dưới đống bừa
+
+Ước chung lớn nhất của bốn con số là số thứ nhất. Lấy định thức, bỏ dấu đi rồi chia cho số ấy thì được số thứ hai. Trong hình, cả $8,6,22,18$ đều chia hết cho $2$, và không chia hết cho số nào lớn hơn. Định thức là $8\cdot18-6\cdot22=12$, và $12:2=6$. Chỉ định thức thôi thì chưa đủ, vì $1$ và $12$ cũng cho ra như vậy. Muốn thắng thì phải giấu cho kỹ cái ước chung, mà đó lại đúng là thứ không giấu được bằng những phép được phép làm.

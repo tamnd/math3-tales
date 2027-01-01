@@ -23,27 +23,21 @@ $$\begin{pmatrix}2&1&0\\0&2&0\\0&0&3\end{pmatrix}\qquad\begin{pmatrix}2&1&0\\0&2
 On paper it goes like this. Write the knock as a column, and let the machine work twice. Three columns stand side by side. If all of them are multiples of one, the room has one dimension. If they lie in one plane, it has two. If their determinant is not $0$, it has three. There are seven knocks with $0$ and $1$ for each plate, so two people can share the work.
 :::
 
-All fourteen cases are printed at the end of this page. Try to find one knock that works on the first plate and is as lazy as possible. Then look for one on the second plate, and do not give up too early.
+All fourteen cases are printed at the end of this page, and so are the results of the other two experiments. Try to find one knock that works on the first plate and is as lazy as possible. Then look for one on the second plate, and do not give up too early.
 
 ### 2. Peas in a muffin tin
 
 You need a muffin tin with $3$ rows of $4$ cups and a handful of dried peas. Twelve cups drawn on paper will do as well. Put a pea into the cup at the top left. From then on go one cup down and one to the right each time, and put in a pea. Who walks over the edge comes in again on the opposite side. Stop when you get to a cup that already has one.
 
-How many cups will have a pea? Guess first. After that, cover one row with a tea towel, so that $2$ rows of $4$ cups are left, and do it again.
+How many cups will have a pea? Guess first. After that, cover one row with a tea towel, so that $2$ rows of $4$ cups are left, and do it again. What is your guess this time?
 
 ![Figure 1. The first steps of the walk in both tins. After that it is your turn.](figs/02-en.svg)
 
-In the large tin the walk fills all $12$ cups. In the small one it is back at the start after $4$ peas, and half of the cups stay empty. You may also choose other steps, for example always one to the right only. In the small tin no step that stays the same reaches more than $4$ cups. For after four steps one has gone four times down, which changes nothing with $2$ rows, and four times to the right, which changes nothing with $4$ columns.
-
-This is the tidying of 7.3, with peas. The table with $3$ and $4$ on the diagonal becomes $1$ and $12$: one walk is enough, and it has $12$ steps. The table with $2$ and $4$ is already tidy, because $2$ divides $4$. Two numbers that are not $1$ are left, so one needs two kinds of steps, and the longest walk has $4$. With recipes in place of numbers it is the same. What has no common factor joins into one walk, and what has one stays apart.
-
 ### 3. The messed up table
 
-A game for two. One player writes a tidy table of two rows on a slate, for example with $2$ and $6$ on the diagonal. Then, without being watched, the player makes a mess of it with allowed moves: add a multiple of a row to another row, or the same with columns. After three or four moves the other player gets the slate and has to name the two numbers from the start. May he or she take back the moves? That takes a long time. Is there a quicker way?
+A game for two. One player writes a tidy table of two rows on a slate, for example with $2$ and $6$ on the diagonal. Then, without being watched, the player makes a mess of it with allowed moves: add a multiple of a row to another row, or the same with columns. After three or four moves the other player gets the slate and has to name the two numbers from the start. May he or she take back the moves? That takes a long time. There is a quicker way, and it does not need a single move. Which two numbers would you calculate from the mess?
 
 ![Figure 2. A tidy table, and what three moves make of it.](figs/03-en.svg)
-
-There is one, without a single move. The greatest common divisor of the four numbers is the first number, and the determinant without its sign, divided by it, is the second. In the picture $2$ divides all of $8,6,22,18$, and no larger number does. The determinant is $8\cdot18-6\cdot22=12$, and $12:2=6$. The determinant alone would not be enough, for $1$ and $12$ give the same. Whoever wants to win must therefore hide the common divisor well, and that is just what cannot be done with allowed moves.
 
 ## Puzzles
 
@@ -117,9 +111,13 @@ An arrow that is to be sent back needs a parcel, and a parcel needs a length. Al
 
 We allow numbers that turn. How long is an arrow if its entries are such numbers?
 
-## All knocks of the first experiment
+## What comes out of the experiments
 
-Read this after your guesses. The table gives the dimensions of the room.
+Read this after your guesses.
+
+### The fourteen knocks
+
+The table gives the dimensions of the room.
 
 | Knock | Plate with $2,2,3$ | Plate with $2,2,2$ |
 |---|---:|---:|
@@ -132,3 +130,13 @@ Read this after your guesses. The table gives the dimensions of the room.
 | $(1,1,1)$ | **3** | 2 |
 
 On the first plate one may leave out dial 1, because dial 2 passes something on to it at each beat. Dials 2 and 3 get nothing from others, so they must be pushed. On the second plate no knock reaches three dimensions, whatever numbers one takes, and not only with $0$ and $1$. The recipe $(x-2)^2$ makes $\mathbf 0$ of each arrow there, and it has degree $2$. The labels say the same: $(x-2)^2(x-3)$ has one entry, and $x-2,\ (x-2)^2$ has two.
+
+### The peas
+
+In the large tin the walk fills all $12$ cups. In the small one it is back at the start after $4$ peas, and half of the cups stay empty. You may also choose other steps, for example always one to the right only. In the small tin no step that stays the same reaches more than $4$ cups. For after four steps one has gone four times down, which changes nothing with $2$ rows, and four times to the right, which changes nothing with $4$ columns.
+
+This is the tidying of 7.3, with peas. The table with $3$ and $4$ on the diagonal becomes $1$ and $12$: one walk is enough, and it has $12$ steps. The table with $2$ and $4$ is already tidy, because $2$ divides $4$. Two numbers that are not $1$ are left, so one needs two kinds of steps, and the longest walk has $4$. With recipes in place of numbers it is the same. What has no common factor joins into one walk, and what has one stays apart.
+
+### The two numbers under the mess
+
+The greatest common divisor of the four numbers is the first number, and the determinant without its sign, divided by it, is the second. In the picture $2$ divides all of $8,6,22,18$, and no larger number does. The determinant is $8\cdot18-6\cdot22=12$, and $12:2=6$. The determinant alone would not be enough, for $1$ and $12$ give the same. Whoever wants to win must therefore hide the common divisor well, and that is just what cannot be done with allowed moves.

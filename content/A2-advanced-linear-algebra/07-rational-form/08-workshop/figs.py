@@ -1,13 +1,13 @@
 """The pictures of the workshop of A2 Chapter 7, drawn from the numbers of sums.py."""
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import MESS, WITH_3, det, tidy, walk
+from sums import MESS, WITH_3, walk
 
 BRASS, GREEN = '#d9b36c', '#2f8a57'
 TEXT = {
     'en': dict(
         plate='the plate', heads=['the knock', 'after 1 beat', 'after 2 beats'], dial='dial',
         tins=['3 rows of 4', '2 rows of 4'], towel='tea towel', step='one down, one right',
-        moves=['add row 2 to row 1', 'add column 2 to column 1', 'add 2 times row 1 to row 2'], divisor='common divisor', det='determinant',
+        moves=['add row 2 to row 1', 'add column 2 to column 1', 'add 2 times row 1 to row 2'],
         label='the label', entries=['d₁', '', 'dₛ'],
         facts=[('how many entries', 'how many knocks'), ('the last entry', 'the shortest recipe m'), ('the product', 'the full recipe χ'), ('equal labels', 'one machine')],
         titles=['A plate with three rows, three dials with 1, 0, 0, and two beats that are still hidden',
@@ -17,7 +17,7 @@ TEXT = {
     'vi': dict(
         plate='tấm biển', heads=['cú gõ', 'sau 1 nhịp', 'sau 2 nhịp'], dial='mặt số',
         tins=['3 hàng, mỗi hàng 4 ô', '2 hàng, mỗi hàng 4 ô'], towel='khăn bếp', step='xuống một ô, sang phải một ô',
-        moves=['cộng hàng 2 vào hàng 1', 'cộng cột 2 vào cột 1', 'cộng 2 lần hàng 1 vào hàng 2'], divisor='ước chung', det='định thức',
+        moves=['cộng hàng 2 vào hàng 1', 'cộng cột 2 vào cột 1', 'cộng 2 lần hàng 1 vào hàng 2'],
         label='tấm nhãn', entries=['d₁', '', 'dₛ'],
         facts=[('có mấy mục', 'cần mấy cú gõ'), ('mục cuối', 'đa thức tối tiểu m'), ('tích các mục', 'đa thức đặc trưng χ'), ('hai nhãn giống nhau', 'cùng một máy')],
         titles=['Tấm biển ba hàng, ba mặt số ghi 1, 0, 0 và hai nhịp còn che kín',
@@ -72,7 +72,7 @@ def tin(t, num):
 
 
 def mess(t, num):
-    s = Sheet(700, 250)
+    s = Sheet(700, 196)
     for k, (_, m) in enumerate(MESS):
         x = 26 + 180 * k
         ends = k in (0, len(MESS) - 1)
@@ -83,9 +83,7 @@ def mess(t, num):
             half = (len(words) + 1) // 2
             s.text(x - 40, 160, ' '.join(words[:half]), BLUE, size=15, bold=True)
             s.text(x - 40, 180, ' '.join(words[half:]), BLUE, size=15, bold=True)
-    for x, m in ((78, MESS[0][1]), (618, MESS[-1][1])):
-        s.text(x, 212, f"{t['divisor']} {num(tidy(m)[0])}", ORANGE, size=15, bold=True)
-        s.text(x, 234, f"{t['det']} {num(det(m))}", ORANGE, size=15, bold=True)
+
     return s
 
 
