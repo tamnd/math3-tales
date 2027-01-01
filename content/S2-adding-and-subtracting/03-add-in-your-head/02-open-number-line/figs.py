@@ -31,10 +31,10 @@ assert sum(HOME_HOPS) == HOME[1] and feet(HOME[0], HOME_HOPS) == [38, 40, 60, 63
 TREES = ((60, .95), (640, 1.0))
 
 TEXT = {
-    'en': dict(bare='Jonas with a basket on each arm scratches a long line into the dust with his boot; Oliver looks for numbers and finds none', ticks='Only the number 46 stands on the line; Oliver has scratched nine small marks after it and holds his foot',
+    'en': dict(bare='Jonas with a basket on each arm scratches a long line into the dust with his boot; Oliver looks for numbers and finds none', ticks='Only the number 46 stands on the line; Oliver has scratched nine small marks after it',
                oliver='From 46 Oliver makes a hop of 20 and a hop of 7 to the right, and a question mark stands where he lands', alice='From 46 Alice makes a hop of 4, one of 20 and one of 3, and a question mark stands under each landing',
                two='The same line: the hops of Oliver above it, 20 and 7, the hops of Alice below it, 4, 20 and 3; both end at 73', short='Jonas stands at 66 after one hop of 20, and three apples roll out of his basket; Oliver and Alice stand at 73', home='A string on the table with a slip of paper with 38; a toy duck hops 2, 20 and 3, and the last slip has a question mark'),
-    'vi': dict(bare='Bác Jonas hai tay đeo hai giỏ, lấy mũi ủng vạch một đường dài trên đất; Oliver tìm mãi không thấy số nào', ticks='Trên đường kẻ chỉ có số 46; Oliver đã vạch thêm chín vạch nhỏ và đang ôm chân',
+    'vi': dict(bare='Bác Jonas hai tay đeo hai giỏ, lấy mũi ủng vạch một đường dài trên đất; Oliver tìm mãi không thấy số nào', ticks='Trên đường kẻ chỉ có số 46; Oliver đã vạch thêm chín vạch nhỏ',
                oliver='Từ 46 Oliver nhảy 20 rồi nhảy 7 sang phải, chỗ đáp xuống có dấu hỏi', alice='Từ 46 Alice nhảy 4, rồi 20, rồi 3, dưới mỗi chỗ đáp xuống có một dấu hỏi',
                two='Vẫn đường kẻ ấy: phía trên là bước nhảy của Oliver, 20 và 7, phía dưới là bước nhảy của Alice, 4, 20 và 3; cả hai dừng ở 73', short='Bác Jonas nhảy một bước 20 rồi đứng ở 66, ba quả táo lăn ra khỏi giỏ; Oliver và Alice đứng ở 73', home='Sợi dây trên bàn, đầu dây có mẩu giấy ghi 38; con vịt đồ chơi nhảy 2, 20, rồi 3, mẩu giấy cuối có dấu hỏi'),
 }
@@ -47,9 +47,9 @@ def line(s, y, marks, size=24):
 def draw(lang, t, num):
     s = Sheet(700, 400)
     grove(s, 140, TREES)
-    open_line(s, 300, 362, 340, 0, 1, dust=False)
+    open_line(s, 250, 362, 390, 0, 1, dust=False)
     s.add(jonas(190, 352, 1.65), kit.person('oliver', 420, 350, 1.3, 1, 35), kit.person('alice', 560, 350, 1.3, -1))
-    s.line(203, 348, 284, 361, INK, 8)
+    s.line(205, 346, 226, 356, '#3b3a46', 13)
     s.save('01', lang, t['bare'])
 
     s = Sheet(700, 380)
@@ -57,7 +57,7 @@ def draw(lang, t, num):
     at = line(s, 300, [START])
     for i in range(1, TICKS + 1):
         s.line(at(START + i), 293, at(START + i), 307, INK, 3)
-    s.add(kit.person('oliver', at(START + TICKS) + 26, 292, 1.35, -1, -88), kit.person('alice', 560, 292, 1.35, -1), kit.cat(660, 340, 1.0, '#26241f', -1))
+    s.add(kit.person('oliver', at(START + TICKS) + 26, 292, 1.35, -1, -88), kit.person('alice', 560, 292, 1.35, -1), kit.cat(655, 368, 1.0, '#26241f', -1))
     s.save('02', lang, t['ticks'])
 
     s = Sheet(700, 330)
