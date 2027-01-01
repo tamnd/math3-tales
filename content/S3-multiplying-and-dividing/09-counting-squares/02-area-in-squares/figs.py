@@ -11,23 +11,24 @@ def cells(*rows):
 
 
 HEN = cells('....#.', '##..##', '#####.', '.####.')
-BOAT = cells('...##...', '########', '..####..')
+BOAT = cells('....#.....', '...###....', '##########')
 SNAKE = cells('#' * 14)
+REST = SNAKE - {(1, 14)}                                                         # the brown hen has taken the last square of the tail
 DOG = cells('....##.', '#...###', '######.', '#....#.')
 WHALE = cells('..##...', '.####.#', '#######')
 GIRAFFE = cells('##....', '.#....', '.#....', '.#####', '.#...#', '.#...#')
 BACK = {(4, 2), (4, 3), (4, 4), (4, 5), (3, 1), (3, 2), (3, 3), (3, 4), (3, 5)}     # these squares are in the hen again
-STILL = {(1, 4), (1, 5), (2, 6), (2, 7), (2, 8)}                                  # these are still in the boat
-assert [len(c) for c in (HEN, BOAT, SNAKE, DOG, WHALE, GIRAFFE)] == [14, 14, 14, 14, 14, 13]
+STILL = {(3, 6), (3, 7), (3, 8), (3, 9), (3, 10)}                                 # these are still in the boat
+assert [len(c) for c in (HEN, BOAT, SNAKE, REST, DOG, WHALE, GIRAFFE)] == [14, 14, 14, 13, 14, 14, 13]
 assert BACK < HEN and STILL < BOAT and len(BACK) == 9 and len(STILL) == 5 and len(BACK) + len(STILL) == 14
 
 TEXT = {
-    'en': dict(a='A hen of felt squares with an eye and legs of chalk', b='A boat of felt squares on waves of chalk', c='The chalk line round the hen, empty, and the boat of felt squares beside it',
-               d='Some squares lie in the chalk line of the hen again, and some are still in the boat', e='The snake of felt squares', f='A brown hen with a green square in her beak',
-               g='Three animals of squares: a dog, a whale and a giraffe'),
-    'vi': dict(a='Cô gà ghép bằng ô nỉ, mắt và chân vẽ bằng phấn', b='Con thuyền ghép bằng ô nỉ trên sóng vẽ bằng phấn', c='Nét phấn quanh cô gà, bên trong trống không, và con thuyền ghép bằng ô nỉ ở bên cạnh',
-               d='Mấy ô đã nằm trong nét phấn của cô gà, mấy ô còn ở con thuyền', e='Con rắn ghép bằng ô nỉ', f='Một cô gà nâu ngậm một ô nỉ xanh lá trong mỏ',
-               g='Ba con vật ghép bằng ô vuông: chó, cá voi và hươu cao cổ'),
+    'en': dict(a='A hen of felt squares in a chalk line, with an eye and legs of chalk', b='The empty chalk line of the hen with its legs, and a boat of felt squares on waves of chalk',
+               d='Some squares lie in the chalk line of the hen again, and some are still in the boat', e='The snake of felt squares',
+               f='A brown hen with a green square in her beak, and the snake on the table', g='Three animals of squares: a dog, a whale and a giraffe'),
+    'vi': dict(a='Cô gà ghép bằng ô nỉ nằm trong nét phấn, mắt và chân vẽ bằng phấn', b='Nét phấn và hai chân của cô gà, bên trong trống không, và con thuyền ghép bằng ô nỉ trên sóng vẽ bằng phấn',
+               d='Mấy ô đã nằm trong nét phấn của cô gà, mấy ô còn ở con thuyền', e='Con rắn ghép bằng ô nỉ',
+               f='Một cô gà nâu ngậm một ô nỉ xanh lá trong mỏ, và con rắn trên bàn', g='Ba con vật ghép bằng ô vuông: chó, cá voi và hươu cao cổ'),
 }
 
 
@@ -50,55 +51,62 @@ def waves(s, x1, x2, y):
     s.path(f'M{x1} {y} ' + 'q14 -16 28 0 t28 0 ' * ((x2 - x1) // 56), stroke=CHALK, width=4.5, opacity=0, extra='stroke-linecap="round"')
 
 
+def eye(s, x, y, place, u, look=1):
+    """The chalk eye. It is on one square of felt, and it goes where this square goes."""
+    a, b = x + (place[1] - .5) * u, y + (place[0] - .55) * u
+    s.dot(a, b, CHALK, u * .15)
+    s.dot(a + look * u * .04, b, INK, u * .07)
+
+
+def legs(s, x, y, u):
+    for j in (2, 4):
+        a, b = x + j * u, y + 4 * u + 4
+        s.path(f'M{a} {b} V{b + u * .9:.0f} m{-u * .24:.0f} 0 h{u * .56:.0f}', stroke=CHALK, width=5, opacity=0, extra='stroke-linecap="round"')
+
+
 def draw(lang, t, num):
     s = Sheet(700, 330)
     cloth(s, BOARD)
     u = 50
     put(s, 200, 42, HEN, u)
-    s.dot(200 + 4.5 * u, 42 + .45 * u, CHALK, 7)
-    s.dot(200 + 4.5 * u + 2, 42 + .45 * u, INK, 3.4)
-    s.path('M300 246 V296 m-12 0 h28 M400 246 V296 m-12 0 h28', stroke=CHALK, width=5, opacity=0, extra='stroke-linecap="round"')
+    chalk(s, 200, 42, HEN, u)
+    eye(s, 200, 42, (1, 5), u)
+    legs(s, 200, 42, u)
     s.save('01', lang, t['a'])
 
-    s = Sheet(700, 290)
-    cloth(s, BOARD)
-    put(s, 150, 54, BOAT, u)
-    waves(s, 70, 630, 232)
-    waves(s, 98, 602, 256)
-    s.save('02', lang, t['b'])
-
-    u = 38
-    s = Sheet(700, 250)
-    cloth(s, BOARD)
-    chalk(s, 46, 46, HEN, u)
-    put(s, 340, 64, BOAT, u)
-    s.save('03', lang, t['c'])
-
-    s = Sheet(700, 250)
-    cloth(s, BOARD)
-    put(s, 46, 46, BACK, u)
-    chalk(s, 46, 46, HEN, u)
-    put(s, 340, 64, STILL, u)
-    s.save('04', lang, t['d'])
+    u = 36
+    for name, there, form in (('02', set(), BOAT), ('03', BACK, STILL)):
+        s = Sheet(700, 260)
+        cloth(s, BOARD)
+        put(s, 40, 40, there, u)
+        chalk(s, 40, 40, HEN, u)
+        legs(s, 40, 40, u)
+        put(s, 300, 60, form, u)
+        eye(s, 300, 60, (3, 10), u)
+        waves(s, 300, 664, 194)
+        s.save(name, lang, t['b' if name == '02' else 'd'])
 
     s = Sheet(700, 170)
     cloth(s, BOARD)
     u = 45
     put(s, 35, 62, SNAKE, u)
-    s.dot(35 + .45 * u, 62 + .4 * u, CHALK, 6.5)
-    s.dot(35 + .45 * u - 2, 62 + .4 * u, INK, 3)
+    eye(s, 35, 62, (1, 1), u, -1)
     s.path('M31 86 h-14 m0 0 l-7 -6 m7 6 l-7 6', stroke='#c0392b', width=3, opacity=0)
-    s.save('05', lang, t['e'])
+    s.save('04', lang, t['e'])
 
-    s = Sheet(700, 300)
-    s.rect(0, 0, 700, 300, '#f6efe2')
-    s.rect(0, 250, 700, 50, '#b9bcbb')
-    s.rect(70, 20, 130, 232, '#cfe6ee', '#704f2b', 7)                    # the open door
-    s.path('M200 20 L262 34 V268 L200 252 Z', fill='#a9794c', stroke='#704f2b', width=4)
-    s.add(hen(390, 276, 2, -1))
-    s.add(f'<rect x="247" y="146" width="44" height="44" rx="2" fill="{FELT}" stroke="{EDGE}" stroke-width="2.6" transform="rotate(8 269 168)"/>')
-    s.add(kit.person('alice', 600, 282, 1.5, -1, 20))
-    s.save('06', lang, t['f'])
+    s = Sheet(700, 370)
+    s.rect(0, 0, 700, 250, '#f6efe2')
+    s.rect(0, 200, 700, 50, '#b9bcbb')
+    s.rect(70, 14, 110, 188, '#cfe6ee', '#704f2b', 7)                    # the open door
+    s.path('M180 14 L234 26 V216 L180 202 Z', fill='#a9794c', stroke='#704f2b', width=4)
+    s.add(hen(340, 226, 1.5, -1))
+    s.add(f'<rect x="239" y="128" width="31" height="31" rx="2" fill="{FELT}" stroke="{EDGE}" stroke-width="2.4" transform="rotate(8 254 143)"/>')
+    s.add(kit.person('alice', 580, 232, 1.5, -1, 20))
+    s.rect(0, 250, 700, 120, BOARD, '#704f2b', 3)                         # the table from above
+    put(s, 35, 290, REST, u)
+    eye(s, 35, 290, (1, 1), u, -1)
+    s.path('M31 314 h-14 m0 0 l-7 -6 m7 6 l-7 6', stroke='#c0392b', width=3, opacity=0)
+    s.save('05', lang, t['f'])
 
     s = Sheet(700, 300)
     cloth(s)
@@ -107,7 +115,7 @@ def draw(lang, t, num):
         rows = max(i for i, _ in form)
         put(s, x, 226 - rows * u, form, u, CREAM, '#5d7f99')
         s.text(x + max(j for _, j in form) * u / 2, 266, letter, size=26, bold=True)
-    s.save('07', lang, t['g'])
+    s.save('06', lang, t['g'])
 
 
 both(draw, TEXT)

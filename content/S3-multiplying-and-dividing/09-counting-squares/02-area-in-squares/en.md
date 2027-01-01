@@ -1,8 +1,8 @@
 ---
 title: The Hen Made of Squares
 form: 2
-quote: "Nobody asked us first whether we could swim."
-by: "Fourteen squares of felt"
+quote: "We lay quite neatly. Then somebody pushed."
+by: "Some squares of felt"
 ---
 
 What can one do with the small squares of felt that are left over? All of them are the same size. Nora pushes them together on the long table, edge to edge, and she hums.
@@ -13,43 +13,41 @@ Suddenly a hen is lying there. Nora goes round her with a piece of chalk. Then t
 
 It took fourteen squares. Nora is pleased, and she goes to the yard to fetch glue.
 
-Oliver does not touch the hen. For a little while he does not touch her. Then he pushes one square, only one, and now the tail looks wrong, so he must push the next one too. He pushes and pushes. When he stops, the hen has gone to sea.
+Oliver does not touch the hen. For a little while he does not touch her. Then he pushes one square, only one, and now the tail looks wrong, so he must push the next one too. He pushes and pushes. When he stops, he draws a few waves with the chalk, and the hen has gone to sea. Only her legs have stayed behind.
 
-![What has become of the hen?](figs/02-en.svg)
+![What has become of the hen? And what covers more, the boat or the hen?](figs/02-en.svg)
 
 The door opens, and Alice comes in. She looks at the boat, and she looks at the empty chalk line beside it.
 
 "You took some felt from the shelf," she says. "The boat needs more than the hen. Look how long it is!"
 
-![The chalk line shows where the hen was. Is the boat larger than the hen was?](figs/03-en.svg)
-
 Oliver has not been near the shelf. He only pushed.
 
 So they count. Alice counts the squares of the boat with her finger, and there are fourteen. She counts again, this time from the other end. There are still fourteen. How can that be? The boat is so much longer!
 
-It is longer, yes. But it is also lower. What it has gained in one place it has lost in another.
-
 Oliver has a better idea than counting. He pushes the squares back into the chalk line, one after the other.
 
-![Nine squares are back in the hen. Will the rest be enough for the holes?](figs/04-en.svg)
+![Nine squares are back in the hen. Will the rest be enough for the holes?](figs/03-en.svg)
 
 There are five places in the chalk line, and five squares are waiting. Each square finds a place. No place stays empty, and no square is left over.
 
 *Not one came, not one went.*
 
-Nora is back with the glue. "There is a word for what you have found," she says. "How many squares cover a thing, that is its area."
+"So it was longer," says Alice, "but it was lower too."
 
-The hen has an area of fourteen squares, and so has the boat. Long or short, high or low, that is how a thing looks. Its area tells how much it covers.
+Nora is back with the glue. "There is a word for what you have found," she says. "How many squares does it take to cover a thing? That number is its area."
 
-"Then I can make one as well," says Alice. She puts all the squares in one single row, and at the front she draws an eye.
+The hen has an area of fourteen squares, and so has the boat.
 
-![Here is the longest animal of all. How large is its area?](figs/05-en.svg)
+"Then I can make one as well," says Alice. She puts all the squares in one single row, and the square with the eye goes to the front.
+
+![Here is the longest animal of all. How large is its area?](figs/04-en.svg)
 
 Fourteen! This time nobody has to count.
 
-They should have shut the door. A hen walks in from the yard, a brown one with feathers. She looks at the green snake. She takes the end of its tail in her beak, and she walks out again.
+They should have shut the door. A hen walks in from the yard, a brown one with feathers. She looks at the green snake. She takes the last square of its tail in her beak, only that one, and she walks out again.
 
-![And how large is the area of the snake now?](figs/06-en.svg)
+![And how large is the area of the snake now?](figs/05-en.svg)
 
 ::: {.verse}
 **The Hen at Sea**
@@ -59,16 +57,16 @@ They should have shut the door. A hen walks in from the yard, a brown one with f
 | push some more: a snake so thin,
 | fourteen squares from tail to chin.
 | Push them high or push them wide,
-| there are fourteen still inside,
+| fourteen squares lie side by side,
 | till a beak comes in to borrow.
 | Will she bring it back tomorrow?
 :::
 
 ## Now you
 
-You need fourteen paper squares of one size. Cut them from squared paper, four small squares to each one, or a grown-up cuts them for you.
+You need fourteen paper squares, all of one size, each about as wide as two fingers. Cut them from squared paper, or a grown-up cuts them for you.
 
-![Two of these animals are made of fourteen squares. Which one is not?](figs/07-en.svg)
+![Two of these animals are made of fourteen squares. Which one is not?](figs/06-en.svg)
 
 1. Lay an animal from all fourteen squares, edge to edge. None may lie on top of another.
 2. Draw a line round it on a large sheet of paper.
@@ -88,7 +86,7 @@ The hen: 14 squares. The boat: 14 squares. They do not look alike, but they have
 3. Alice lays one square of the boat on top of another one. Not one came, and not one went. Does the boat still cover as much of the table as before?
 
 ::: {.answers}
-**Answers.** *In the story.* The hen with the feathers took one square, so the area of the snake is now 13 squares. *Now you.* The giraffe, C, has only 13 squares. 1. Seven rows, for 7 × 2 = 14. Its area is still 14 squares. 2. The snake is longer. The block has the larger area, 12 squares against 11. 3. No. Now it covers only 13 squares of the table. The fourteenth square lies on felt and not on the table.
+**Answers.** *In the story.* The hen with the feathers took one square, so the area of the snake is now 13 squares. *Now you.* The giraffe, C, has only 13 squares. Your two animals have the same area. *Think about it.* 1. Seven rows, for 7 × 2 = 14. Its area is still 14 squares. 2. The snake is longer. The block has the larger area, 12 squares against 11. 3. No. Now it covers only 13 squares of the table. The fourteenth square lies on felt and not on the table.
 :::
 
 ## For the grown-up
