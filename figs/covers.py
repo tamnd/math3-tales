@@ -1,7 +1,7 @@
 """The covers of the volumes, one for each language. The title and the colour come from volume.yaml."""
 import os
 import re
-from math import cos, radians, sin
+from math import cos, pi, radians, sin
 from pathlib import Path
 
 import yaml
@@ -387,7 +387,62 @@ def scene_s4(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S2': scene_s2, 'S3': scene_s3, 'S4': scene_s4, 'T1': scene_t1}
+def star(x, y, r, fill, turn=0, w=4):
+    """A star biscuit with five points; turn is a part of the full turn."""
+    pts = ((x + (r if k % 2 == 0 else r * .5) * sin(2 * pi * (k / 10 + turn)), y - (r if k % 2 == 0 else r * .5) * cos(2 * pi * (k / 10 + turn))) for k in range(10))
+    return f'<polygon points="{" ".join(f"{u:.1f},{v:.1f}" for u, v in pts)}" fill="{fill}" stroke="{INK}" stroke-width="{w}" stroke-linejoin="round"/>'
+
+
+def wheel(x, y, r):
+    """A cart wheel with eight spokes."""
+    b = f'<circle cx="{x}" cy="{y}" r="{r}" fill="#f6ead0" stroke="{INK}" stroke-width="{r * .3:.1f}"/><circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{WOOD}" stroke-width="{r * .2:.1f}"/>'
+    b += ''.join(line(x, y, x + r * .88 * cos(k * pi / 4), y + r * .88 * sin(k * pi / 4), INK, r * .08) for k in range(8))
+    return b + f'<circle cx="{x}" cy="{y}" r="{r * .18:.1f}" fill="{WOOD}" stroke="{INK}" stroke-width="3"/>'
+
+
+def scene_s7(colour):
+    """The tile yard: the sign OTTO, which a mirror does not change, a star biscuit above its hole, and the tortoise on the edge of 15 tiles."""
+    b = [f'<rect y="560" width="{W}" height="1240" fill="#f3e3c4"/>', f'<rect y="820" width="{W}" height="490" fill="#f8efdb"/>']
+    b += [f'<path d="M0 850 V690 L70 610 H1130 L1200 690 V850 Z" fill="{colour}" stroke="{INK}" stroke-width="5"/>']
+    for k in range(4):  # the roof tiles: four rows, each half a tile further
+        b += [f'<path d="M{x} {660 + 48 * k} v26 a30 22 0 0 0 60 0 v-26" fill="{RED}" stroke="{INK}" stroke-width="3"/>' for x in range(60 - 30 * (k % 2) - 60 * (k > 0), 1200 if k else 1100, 60)]
+    b += [f'<rect x="{x}" y="862" width="34" height="450" fill="{WOOD}" stroke="{INK}" stroke-width="4"/>' for x in (20, 590, 1146)]
+    b += [f'<rect y="846" width="{W}" height="22" fill="{WOOD}" stroke="{INK}" stroke-width="4"/>']
+    # the sign of the wheel shed: the same from the left and from the right
+    b += [line(190, 868, 190, 905, INK, 5), line(450, 868, 450, 905, INK, 5), f'<rect x="68" y="905" width="504" height="140" rx="12" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>']
+    b += [wheel(122, 975, 32), wheel(518, 975, 32), wheel(400, 1205, 98), f'<path d="M220 1008 V946 M192 946 H248" transform="translate(66 0)" stroke="{INK}" stroke-width="13" fill="none"/>', f'<path d="M220 1008 V946 M192 946 H248" transform="translate(134 0)" stroke="{INK}" stroke-width="13" fill="none"/>']
+    b += [f'<ellipse cx="{x}" cy="977" rx="25" ry="31" fill="none" stroke="{INK}" stroke-width="13"/>' for x in (217, 423)]
+    # the warm wall with the dough: the biscuit is a fifth of a turn away from its hole
+    b += [f'<path d="M654 {y} H1146" stroke="#dcc9a2" stroke-width="5"/>' for y in (930, 1000, 1070, 1140)]
+    b += [f'<path d="M{x} {y} v70" stroke="#dcc9a2" stroke-width="5"/>' for y, xs in ((930, (760, 900, 1040)), (1000, (690, 830, 970, 1110)), (1070, (760, 900, 1040))) for x in xs]
+    b += [f'<rect x="660" y="1236" width="470" height="26" fill="{WOOD}" stroke="{INK}" stroke-width="4"/>']
+    b += [f'<path d="M0 1310 H{W} V1800 H0 Z" fill="#efe6d0"/>', line(0, 1310, W, 1310, INK, 4)]
+    b += [f'<path d="M700 1262 V1420 M1090 1262 V1420" stroke="{INK}" stroke-width="16"/><path d="M700 1264 V1418 M1090 1264 V1418" stroke="{WOOD}" stroke-width="9"/>']
+    b += [f'<rect x="790" y="1010" width="230" height="226" rx="22" fill="#f0d9a8" stroke="{INK}" stroke-width="4"/>', star(905, 1130, 84, '#8a5a2b'), star(905, 1130, 72, PAPER, 0, 2)]
+    # the patch of 5 by 3 tiles; the depth is drawn with two slanting sides
+    far, near, top, low = (330, 870), (210, 990), 1470, 1668
+    def at(u, v):
+        y = top + (low - top) * v
+        left, right = (far[i] + (near[i] - far[i]) * v for i in (0, 1))
+        return left + (right - left) * u, y
+    tones = (RED, '#d9774a', colour)
+    for i in range(5):
+        for j in range(3):
+            pts = [at((i + a) / 5, (j + c) / 3) for a, c in ((0, 0), (1, 0), (1, 1), (0, 1))]
+            b += [f'<polygon points="{" ".join(f"{u:.1f},{v:.1f}" for u, v in pts)}" fill="{tones[(i + 2 * j) % 3]}" stroke="{PAPER}" stroke-width="6" stroke-linejoin="round"/>']
+    return b + [tortoise(560, 1690, 1.5), person('abel', 150, 1560, 2.3, 1, 20), person('alice', 1085, 1600, 2.5, -1, 62), person('oliver', 625, 1450, 2.3, 1, 62), star(712, 1126, 72, '#e0a95c', .1), cat(430, 1440, 1.8)]
+
+
+def tortoise(x, y, s):
+    """The tortoise without a name; (x, y) is the ground below her middle. She looks to the right."""
+    g = f'<g transform="translate({x} {y}) scale({s})" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round">'
+    g += ''.join(f'<path d="M{u} -14 v11 q0 3 4 3 h9 v-14 Z" fill="#a9a36a"/>' for u in (-34, 16)) + '<path d="M-44 -14 l-14 6 l15 1 Z" fill="#a9a36a"/>'
+    g += '<path d="M38 -16 C52 -18 50 -40 64 -42 C80 -42 80 -24 68 -20 C58 -16 54 -8 38 -8 Z" fill="#a9a36a"/><path d="M-48 -12 C-46 -62 42 -62 46 -12 Z" fill="#8a6a3c"/>'
+    g += '<path d="M-20 -49 L-12 -30 L14 -30 L20 -48 M-12 -30 L-22 -12 M14 -30 L24 -12" fill="none"/></g>'
+    return g + f'<circle cx="{x + 68 * s:.1f}" cy="{y - 33 * s:.1f}" r="{2.2 * s:.1f}" fill="{INK}"/>'
+
+
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S2': scene_s2, 'S3': scene_s3, 'S4': scene_s4, 'S7': scene_s7, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
