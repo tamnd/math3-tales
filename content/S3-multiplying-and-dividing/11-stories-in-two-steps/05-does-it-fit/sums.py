@@ -30,6 +30,5 @@ if __name__ == '__main__':
     assert untie(20, other) == [20, 10, 4] and tie(4, other) == [4, 10, 20]
     assert untie(12, [('times', 2), ('plus', 2)])[-1] == 5
     assert 100 - 1 == 99
-    for right, wrong in ((6, 8),):                    # a misread label fits itself
-        mine = [('times', 2), ('plus', wrong)]
-        assert tie(untie(20, mine)[-1], mine)[-1] == 20 and tie(untie(20, mine)[-1], label)[-1] != 20
+    mine = [('times', 2), ('plus', 8)]                # a misread label fits itself
+    assert tie(untie(20, mine)[-1], mine)[-1] == 20 and tie(untie(20, mine)[-1], label)[-1] != 20

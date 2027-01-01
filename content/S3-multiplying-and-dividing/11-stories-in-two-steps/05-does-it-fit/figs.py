@@ -3,7 +3,7 @@ import runpy
 from pathlib import Path
 
 import kit
-from market import DARK, GOLD, INK, brace, cloth, hall, label, market_goose, strip, table
+from market import DARK, GOLD, INK, brace, cloth, hall, label, strip, table
 from sheet import Sheet, both
 
 P = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'post.py'))
@@ -63,7 +63,7 @@ def way(s, y, cards, t, xs=(96, 350, 604)):
         s.path(f'M{b - 68} {y - 12} L{b - 50} {y} L{b - 68} {y + 12} Z', fill=colour, stroke=INK, width=1.8)
         s.add(bow((a + b) / 2, y, colour, .9))
         s.text((a + b) / 2, y - 34, words, size=26, bold=True)
-    for x, words in zip(xs, cards):
+    for x, words in zip(xs, cards, strict=True):
         card(s, x, y, words)
 
 
