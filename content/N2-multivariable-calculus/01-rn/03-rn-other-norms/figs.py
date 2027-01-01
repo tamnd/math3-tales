@@ -1,103 +1,208 @@
-"""The pictures of N2 1.3. All places are the numbers of sums.py, and one square is one length of a hundred metres."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SKIN, SOFT, WOOD, line, person, save, text
+"""The seven pictures of N2 1.3, drawn from the numbers in sums.py."""
+import math
 
-FUR, FROST = '#8a7768', '#c3c8cc'
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import DRIFTS, POINTS, ROAD, crow, mule, no_root, shovels, snow, times
 
-
-def folk(x, y, s, look, h, w, coat, arm, hair, back='', front=''):
-    """A person of this chapter in a winter coat: h is the height, w the half width, arm the place of the hand."""
-    top, (ax, ay) = -h + 17, arm
-    g = back + '<path d="M-7 -20 V-4 H1 M7 -20 V-4 H15" fill="none" stroke="#4b3a2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M{-w*.75:.0f} {top+21} H{w*.75:.0f} L{w} -18 H{-w} Z" fill="{coat}" stroke="{coat}" stroke-width="8" stroke-linejoin="round"/>' + front
-    g += f'<path d="M6 {top+27} L{ax} {ay}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><path d="M6 {top+27} L{ax} {ay}" stroke="{coat}" stroke-width="9" stroke-linecap="round"/><circle cx="{ax}" cy="{ay}" r="5" fill="{SKIN}"/>'
-    g += f'<circle cx="0" cy="{top}" r="15" fill="{SKIN}"/><g transform="translate(0 {top})">{hair}</g><circle cx="5" cy="{top-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{top-1}" r="1.7" fill="{INK}"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def barsev(x, y, s=1.0, look=1, arm=(32, -70)):
-    """The mule driver: broad, with a felt hat and a short beard."""
-    hair = '<path d="M-14 1 C-14 14 -4 20 5 18 C14 17 16 8 14 3 C8 7 0 7 -6 3 Z" fill="#7b5a3a"/><path d="M-14 -5 C-13 -24 12 -26 14 -6 Z" fill="#4d5a3a"/><path d="M-22 -5 H22" stroke="#4d5a3a" stroke-width="5" stroke-linecap="round"/>'
-    front = f'<path d="M0 -100 V-20" stroke="{INK}" stroke-width="1.3"/><path d="M-17 -56 H17" stroke="#c9a66b" stroke-width="5"/>'
-    return folk(x, y, s, look, 140, 19, '#8a5a3b', arm, hair, '', front)
-
-
-def clearer(x, y, s=1.0, look=1, up=False):
-    """A snow clearer of the railway: flat cap, sash, and a shovel that he holds level or upright."""
-    hair = '<path d="M-15 -4 C-14 -20 12 -20 15 -5 Z" fill="#26365e"/><path d="M8 -5 H22" stroke="#26365e" stroke-width="4" stroke-linecap="round"/>' + f'<path d="M3 7 H11" stroke="{INK}" stroke-width="1.4"/>'
-    front = f'<path d="M-9 -84 L13 -30" stroke="{GOLD}" stroke-width="6"/>'
-    shovel = '<g transform="translate(26 -58)">' + ('<path d="M0 34 V-40" stroke="#8a6a48" stroke-width="5" stroke-linecap="round"/><path d="M-11 -68 H11 V-46 Q0 -34 -11 -46 Z" fill="#7d8790"/>' if up else '<path d="M-24 4 L30 -2" stroke="#8a6a48" stroke-width="5" stroke-linecap="round"/><path d="M28 -14 L54 -16 V10 L30 10 Q24 -2 28 -14 Z" fill="#7d8790"/>') + '</g>'
-    return folk(x, y, s, look, 124, 14, '#36508a' if up else '#5b6f9a', (26, -58), hair) + f'<g transform="translate({x} {y}) scale({s*look} {s})">{front}{shovel}</g>'
-
-
-def mule(x, y, s=1.0, look=1, sit=False, load=True):
-    """Perhaps, the lead mule. (x, y) is on the ground under her middle. She stands, or she sits like a dog."""
-    leg = lambda a, b, c, d: f'<path d="M{a} {b} L{c} {d}" stroke="{FUR}" stroke-width="8" stroke-linecap="round"/><path d="M{c} {d-3} V{d}" stroke="{INK}" stroke-width="8" stroke-linecap="butt"/>'  # noqa: E731
-    if sit:
-        g = f'<path d="M-46 -8 C-62 -6 -66 -18 -60 -26" stroke="{FUR}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-46 0 C-58 -26 -34 -44 -12 -58 C8 -70 30 -72 34 -58 C38 -42 22 -30 10 -14 C2 -2 -10 0 -46 0 Z" fill="{FUR}"/>'
-        g += leg(24, -46, 27, 0) + leg(14, -44, 15, 0) + f'<path d="M-34 -4 H-6" stroke="{FUR}" stroke-width="10" stroke-linecap="round"/><path d="M-6 -4 H2" stroke="{INK}" stroke-width="9" stroke-linecap="round"/>'
-        hx, hy = 24, -62
-    else:
-        g = f'<path d="M-46 -58 C-58 -50 -56 -36 -54 -28" stroke="{FUR}" stroke-width="5" fill="none" stroke-linecap="round"/>' + leg(-36, -40, -40, 0) + leg(-26, -40, -24, 0) + leg(24, -40, 22, 0) + leg(34, -40, 38, 0)
-        g += f'<path d="M-48 -52 C-46 -72 34 -72 42 -58 C46 -40 30 -34 0 -34 C-30 -32 -48 -34 -48 -52 Z" fill="{FUR}"/>'
-        hx, hy = 34, -60
-    g += f'<path d="M{hx-10} {hy+4} L{hx+14} {hy-40} L{hx+30} {hy-34} L{hx+10} {hy+16} Z" fill="{FUR}" stroke="{FUR}" stroke-width="4" stroke-linejoin="round"/><path d="M{hx+12} {hy-46} C{hx+30} {hy-52} {hx+44} {hy-36} {hx+54} {hy-24} C{hx+52} {hy-14} {hx+40} {hy-16} {hx+18} {hy-28} Z" fill="{FUR}"/>'
-    g += f'<path d="M{hx+45} {hy-31} L{hx+54} {hy-23} C{hx+52} {hy-15} {hx+46} {hy-15} {hx+40} {hy-17} Z" fill="#e6d9cc"/><circle cx="{hx+29}" cy="{hy-38}" r="2" fill="{INK}"/>'
-    g += ''.join(f'<path d="M{hx+a} {hy-44} C{hx+a-8} {hy-60} {hx+a-4} {hy-74} {hx+a+2} {hy-78} C{hx+a+10} {hy-66} {hx+a+9} {hy-54} {hx+a+8} {hy-46} Z" fill="{FUR}" stroke="{INK}" stroke-width=".8"/>' for a in (9, 19))
-    if load: g += (f'<g transform="translate(-4 -62) rotate({-32 if sit else 0})">' + f'<rect x="-24" y="-26" width="44" height="28" rx="4" fill="#d9b878" stroke="{INK}"/><path d="M-24 -12 H20 M-10 -26 V2 M8 -26 V2" stroke="#8a6a48" stroke-width="2.4"/><rect x="-17" y="0" width="30" height="22" rx="5" fill="{RED}" stroke="{INK}"/></g>')
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
+TEXT = {
+    'en': dict(
+        east='east', north='north', crow='the crow', mule='the mule', men='two men', hours='{} hours', root='whole road', half='with a stop', sum='Sum', euclid='Euclidean', most='Largest number',
+        one='at most 1', two='at most 2', snow='snow', high='height 1', up='up',
+        road=[('Three bills', '5, 7 and 4 for one road'), ('Three rules', 'what an honest ruler does'), ('Two that lie', 'the landlord buys one'),
+              ('One from here', 'disc and two squares'), ('Near is near', 'each lies in the next'), ('Endless directions', 'a thin drift stays high')],
+        titles=['The walk (3, 4) as a straight string of length 5, as a way between walls of length 7, and as two bars of 3 and 4 hours',
+                'A square of side 5 with area 25, and two squares of side 2.5 with area 6.25 each',
+                'Three unit balls on squared paper: a square on its corner, a disc and a level square, each with the points (1, 0), (0.6, 0.8), (0.5, 0.5) and (1, 1)',
+                'An octahedron, a ball and a cube',
+                'A square on its corner inside a disc inside a level square inside a square on its corner of twice the size',
+                'The curves of x, x to the 4th and x to the 20th from 0 to 1, with the areas 0.5, 0.2 and 0.048 under them',
+                'Six boxes: three bills, three rules, two rulers that lie, one from here, near is near, endless directions']),
+    'vi': dict(
+        east='đông', north='bắc', crow='con quạ', mule='con la', men='hai anh xúc tuyết', hours='{} giờ', root='cả con đường', half='nghỉ chân ở giữa', sum='Tổng', euclid='Euclid', most='Số lớn nhất',
+        one='không quá 1', two='không quá 2', snow='tuyết', high='cao 1', up='lên cao',
+        road=[('Ba tờ tính tiền', '5, 7 và 4 cho một đường'), ('Ba quy tắc', 'của cái thước thật thà'), ('Hai cái nói dối', 'chủ quán mua một cái'),
+              ('Cách không quá một', 'hình tròn, hai hình vuông'), ('Gần vẫn là gần', 'hình này trong hình kia'), ('Vô số hướng', 'tuyết mỏng mà vẫn cao')],
+        titles=['Chuyến đi (3; 4) là sợi dây thẳng dài 5, là lối đi giữa các bức tường dài 7, và là hai thanh 3 giờ và 4 giờ',
+                'Hình vuông cạnh 5 có diện tích 25, và hai hình vuông cạnh 2,5 có diện tích 6,25 mỗi hình',
+                'Ba hình cầu đơn vị trên giấy kẻ ô: hình vuông đứng trên đỉnh, hình tròn và hình vuông ngay ngắn, mỗi hình có các điểm (1; 0), (0,6; 0,8), (0,5; 0,5) và (1; 1)',
+                'Khối tám mặt, khối cầu và khối lập phương',
+                'Hình vuông đứng trên đỉnh nằm trong hình tròn, hình tròn nằm trong hình vuông ngay ngắn, tất cả nằm trong hình vuông đứng trên đỉnh to gấp đôi',
+                'Các đường cong x, x mũ 4 và x mũ 20 từ 0 đến 1, với các diện tích 0,5; 0,2 và 0,048 ở dưới',
+                'Sáu ô: ba tờ tính tiền, ba quy tắc, hai cái thước nói dối, cách không quá một, gần vẫn là gần, vô số hướng']),
+}
 
 
+def pair(v, num):
+    return '(' + ('; ' if num(.5) == '0,5' else ', ').join(num(float(x)) for x in v) + ')'
 
 
-SKY, SNOW, ICE = '#cfe3f3', '#f7fafb', '#b9c6cf'
-def dot(x, y, c, r=6): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" stroke="{PAPER}" stroke-width="1.5"/>'
-def hut(x, y, c=INK, s=1.0): return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M-20 9 L0 -9 L20 9 Z" fill="#fff" stroke="{c}" stroke-width="2.4" stroke-linejoin="round"/><rect x="-5" y="-17" width="10" height="16" fill="#a5533a" stroke="{INK}"/></g>'
-def bale(x, y, s=1.0): return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><rect x="-22" y="-26" width="44" height="26" rx="4" fill="#e3b84c" stroke="{INK}" stroke-width="1.6"/><path d="M-10 -26 V0 M10 -26 V0" stroke="{RED}" stroke-width="2.4"/><path d="M-20 -8 l7 -5 M-6 -8 l9 -6 M13 -6 l7 -6 M-4 -20 l8 3 M-19 -20 l6 3" stroke="#9a6b12" stroke-width="1.4"/></g>'
-def bold(x, y, s, size, c, anchor='middle'): return text(x, y, s, size, c, anchor, 'font-weight="bold"')
+def bills(t, num):
+    s = Sheet(700, 310)
+    u = 46
+    for k, name in enumerate(('crow', 'mule', 'men')):
+        x0, y0 = 50 + 236 * k, 250
+
+        def at(x, y, x0=x0):
+            return x0 + u * x, y0 - u * y
+        s.text(x0 + 1.5 * u, 28, t[name], bold=True)
+        for i in range(4):
+            s.line(*at(i, 0), *at(i, 4), PALE, 1)
+        for j in range(5):
+            s.line(*at(0, j), *at(3, j), PALE, 1)
+        if name == 'crow':
+            s.line(*at(0, 0), *at(3, 4), ORANGE, 4)
+            x, y = at(1.9, 2.55)
+            s.path(f'M{x - 26} {y - 32}q13 -16 26 0q13 -16 26 0q-13 -7 -26 6q-13 -13 -26 -6z', INK)
+            s.text(*at(1.95, 1.75), '5', bold=True, size=20)
+        elif name == 'mule':
+            for a, b, c, d in ((.25, .3, 2.7, .3), (.25, .3, .25, 3.9), (3.25, .0, 3.25, 4), (2.7, .3, 2.7, 3.9)):
+                if a == .25 and c == .25:
+                    continue
+                s.line(*at(a, b), *at(c, d), GREY, 6, '11 3')
+            s.line(*at(0, -.3), *at(3.25, -.3), GREY, 6, '11 3'), s.line(*at(3.25, -.3), *at(3.25, 0), GREY, 6)
+            s.line(*at(0, 0), *at(3, 0), ORANGE, 4), s.arrow(*at(3, 0), *at(3, 3.9), ORANGE, 4, head=13)
+            s.text(*at(1.5, 1.75), '3 + 4 = 7', bold=True, size=18)
+        else:
+            s.line(*at(0, 0), *at(3, 0), BLUE, 9), s.line(*at(3, 0), *at(3, 4), ORANGE, 9)
+            s.text(*at(1.4, .35), t['hours'].format(3)), s.text(*at(2.75, 2.2), t['hours'].format(4), at='end', bold=True, size=18)
+        s.dot(*at(0, 0), INK, 5), s.dot(*at(3, 4), INK, 5)
+        s.text(at(0, 0)[0] - 8, y0 + 34, pair((1, 2), num), size=14), s.text(at(3, 4)[0], at(3, 4)[1] - 10, pair((4, 6), num), size=14)
+    return s
 
 
-# ---- 1: three ways to the rock
-u, X, Y = 128, 92, 452
-P = lambda a, b: (X+a*u, Y-b*u)  # noqa: E731
-b = [f'<rect width="760" height="540" fill="{SNOW}"/>']+[line(X+i*u, 20, X+i*u, 520, '#e3e8ea', 1.4) for i in range(6)]+[line(20, Y-j*u, 740, Y-j*u, '#e3e8ea', 1.4) for j in range(4)]
-b += [f'<path d="M{X-34} {Y} H{X+4*u} V{Y-3*u}" fill="none" stroke="#dfe6ea" stroke-width="58" stroke-linejoin="round" stroke-linecap="round"/>', f'<path d="M{X} {Y} H{X+4*u} V{Y-3*u}" fill="none" stroke="{GREEN}" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/>']
-b += [line(*P(.22, .165), *P(3.72, 2.79), BLUE, 4, 'stroke-dasharray="14 9"'), f'<path d="M{X+1.9*u:.0f} {Y-1.62*u:.0f} q12 -20 26 -2 q15 -18 30 -2 q-18 -2 -27 16 q-10 -14 -29 -12 Z" fill="{INK}"/>']
-b += [f'<path d="M{X+4*u-46} {Y-3*u+12} C{X+4*u-60} {Y-3*u-52} {X+4*u+50} {Y-3*u-66} {X+4*u+92} {Y-3*u-24} L{X+4*u+84} {Y-3*u+12} L{X+4*u+46} {Y-3*u+8} C{X+4*u+30} {Y-3*u-24} {X+4*u-18} {Y-3*u-26} {X+4*u-24} {Y-3*u+12} Z" fill="#8b939b" stroke="{INK}" stroke-width="2"/>', bale(X+4*u+8, Y-3*u+14)]
-b += [hut(X, Y-4, GREEN, 1.35), mule(X+1.32*u, Y+20, .86, 1), clearer(X+3.3*u, Y+22, .72, -1), clearer(X+4*u+4, Y-1.55*u, .72, 1, True)]
-b += [bold(X, Y+46, 'First Hut', 17, INK), bold(X+2.35*u, Y+56, 'along: 4', 21, GREEN), bold(X+4*u+44, Y-.85*u, 'up: 3', 21, GREEN, 'start'), bold(X+1.62*u, Y-1.55*u, 'crow: 5', 21, BLUE, 'end'), bold(24, 50, 'mule: 4 + 3 = 7', 21, GREEN, 'start'), bold(24, 80, 'clearers: 4, the longer piece', 21, RED, 'start')]
-save('3-ways.svg', 760, 540, b, 'The hut, the terrace, the ramp and the rock with the hay, four to the east and three to the north')
-
-# ---- 2: Perhaps sits
-b = [f'<rect width="800" height="430" fill="{SKY}"/><circle cx="118" cy="66" r="30" fill="#ffd95a"/><path d="M0 210 L90 120 L160 190 L260 90 L352 200 L430 140 L520 220 L640 110 L800 220 V430 H0 Z" fill="#e6eef3" stroke="{ICE}" stroke-width="2"/>']
-b += [f'<path d="M0 300 H520 C580 296 640 210 700 150 H800 V430 H0 Z" fill="{SNOW}" stroke="{ICE}" stroke-width="2"/>', '<path d="M560 430 C600 340 690 250 716 158 L772 158 C770 260 760 340 750 430 Z" fill="#dfe6ea"/>', '<path d="M0 352 H612 V430 H0 Z" fill="#dfe6ea"/>']
-b += [f'<path d="M672 150 C664 78 724 58 800 74 V150 H784 C780 112 712 108 704 150 Z" fill="#8b939b" stroke="{INK}" stroke-width="2"/>', bale(744, 152, 1.05)]
-b += [line(x, 352, x, 292, '#a56a35', 5) for x in (66, 206)]+[line(700, 300, 700, 252, '#a56a35', 5), line(724, 218, 724, 180, '#a56a35', 4)]
-b += [mule(648, 402, 1.25, -1, True), barsev(424, 404, 1.12, 1, (24, -98)), f'<path d="M452 293 q10 6 16 -3 v-6 h8 v9 q-8 12 -24 5" fill="{WOOD}" stroke="{INK}"/>', person('oliver', 512, 404, 1.12, 1, 20), person('alice', 338, 404, 1.12, 1, -35)]
-b += [f'<path d="M86 404 H266 V366 Z" fill="none" stroke="{BLUE}" stroke-width="3.4" stroke-linejoin="round"/><path d="M255 404 V393 H266" fill="none" stroke="{BLUE}" stroke-width="2"/>', bold(176, 424, '4', 18, BLUE), bold(280, 392, '1', 18, BLUE), bold(164, 376, '4.1', 18, BLUE), bold(700, 208, '2 more', 17, RED, 'end')]
-save('3-sits.svg', 800, 430, b, 'A mule with a load sits on the ramp. A boy explains a triangle to her, and the hay lies further up under a rock')
+def square(t, num):
+    s = Sheet(700, 300)
+    u = 42
+    for x0, parts, label in ((60, 1, t['root']), (400, 2, t['half'])):
+        side = 5 / parts
+        for k in range(parts):
+            x = x0 + k * side * u
+            s.rect(x, 250 - side * u, side * u, side * u, SAND if parts == 1 else '#f2d3b8', GREY, 1.5)
+            value = float(no_root(times(1 / parts, ROAD)))
+            s.text(x + side * u / 2, 250 - side * u / 2 + 7, num(value), bold=True, size=20)
+            s.text(x + side * u / 2, 244, num(side), size=14)
+        s.line(x0, 250, x0 + 5 * u, 250, ORANGE, 6)
+        for k in range(parts + 1):
+            s.dot(x0 + k * side * u, 250, INK, 5)
+        s.text(x0 + 2.5 * u, 282, label)
+    s.text(505, 120, f'{num(6.25)} + {num(6.25)} = {num(12.5)}', bold=True, size=18)
+    return s
 
 
-# ---- 3 and 4: the shapes
-def shapes(u, X, Y, small=False):
-    q = lambda r: f'M{X+r*u} {Y} L{X} {Y-r*u} L{X-r*u} {Y} L{X} {Y+r*u} Z'  # noqa: E731
-    g = [f'<rect x="{X-5*u}" y="{Y-5*u}" width="{10*u}" height="{10*u}" fill="#fbe3da" stroke="{RED}" stroke-width="4" stroke-dasharray="14 7"/>', f'<circle cx="{X}" cy="{Y}" r="{5*u}" fill="#dfe8fb" stroke="{BLUE}" stroke-width="4"/>', f'<path d="{q(5)}" fill="#dcebdf" stroke="{GREEN}" stroke-width="5" stroke-linejoin="round"/>']
-    if small: g += [f'<rect x="{X-2.5*u}" y="{Y-2.5*u}" width="{5*u}" height="{5*u}" fill="#fbe3da" stroke="{RED}" stroke-width="4" stroke-dasharray="14 7"/>']
-    return g
-u, X, Y = 36, 224, 216
-b = [f'<rect x="{X-5.8*u:.0f}" y="{Y-5.8*u:.0f}" width="{11.6*u:.0f}" height="{11.6*u:.0f}" fill="{SNOW}"/>']+shapes(u, X, Y)
-b += [dot(X+i*u, Y-j*u, GREEN, 5) if abs(i)+abs(j) == 5 else f'<circle cx="{X+i*u}" cy="{Y-j*u}" r="2" fill="#8a9398"/>' for i in range(-5, 6) for j in range(-5, 6)]
-b += [hut(X, Y+2, INK, .9)]
-for y, c, s, (px, py) in ((62, RED, 'clearers: the longer one is 5', (X+5*u, Y-4.3*u)), (128, BLUE, 'crow: the straight way is 5', (X+4*u, Y-3*u)), (216, GREEN, 'mule: along and up make 5', (X+4.0*u, Y-1*u))): b += [line(px+6, py, 446, y-5, c, 1.8), bold(452, y, s, 18, c, 'start')]
-save('3-shapes.svg', 716, 432, b, 'A square on its corner in a circle in a square, all with the hut in the middle')
+SHAPES = (('mule', mule, ORANGE), ('crow', crow, BLUE), ('men', shovels, GREY))
 
-u, X, Y = 34, 200, 196
-b = shapes(u, X, Y, True)+[hut(X, Y+2, INK, .9)]
-for y, c, s, (px, py) in ((46, RED, 'clearers say 5', (X+5*u, Y-4.7*u)), (100, BLUE, 'crow says 5', (X+4*u, Y-3*u)), (156, GREEN, 'mule says 5', (X+4.1*u, Y-.9*u)), (252, RED, 'clearers say 2.5', (X+2.5*u, Y+1.6*u))): b += [line(px+4, py, 398, y-5, c, 1.8), bold(404, y, s, 19, c, 'start')]
-b += [dot(X+2.5*u, Y-2.5*u, INK, 6), text(404, 312, 'Near for the clearers,', 17, INK, 'start'), text(404, 335, 'twice as near as needed:', 17, INK, 'start'), text(404, 358, 'then she arrives.', 17, INK, 'start')]
-save('3-nested.svg', 620, 392, b, 'A small square in a square on its corner, in a circle, in a big square')
 
-# ---- the still picture of the play
-u, X, Y = 17, 205, 98
-b = [f'<rect x="{X-5.5*u}" y="{Y-5.5*u}" width="{11*u}" height="{11*u}" fill="{SNOW}"/>']+[line(X+i*u, Y-5.5*u, X+i*u, Y+5.5*u, SOFT, 1) for i in range(-5, 6)]+[line(X-5.5*u, Y+i*u, X+5.5*u, Y+i*u, SOFT, 1) for i in range(-5, 6)]
-b += [f'<path d="M{X} {Y} H{X+4*u} V{Y-3*u}" fill="none" stroke="{GREEN}" stroke-width="4" stroke-dasharray="1 7" stroke-linecap="round"/>', line(X, Y, X+4*u, Y-3*u, BLUE, 3, 'stroke-dasharray="9 6"'), hut(X, Y, INK, .8), bale(X+4*u, Y-3*u+8, .6)]
-save('play-still.svg', 410, 196, b, 'Squares of snow with a hut in the middle and a bale of hay at four east and three north')
+def outline(name, r=1):
+    if name == 'mule':
+        return [(r, 0), (0, r), (-r, 0), (0, -r)]
+    if name == 'men':
+        return [(r, r), (-r, r), (-r, -r), (r, -r)]
+    return [(r * math.cos(math.radians(a)), r * math.sin(math.radians(a))) for a in range(0, 360, 4)]
+
+
+def balls(t, num):
+    s = Sheet(700, 290)
+    u = 72
+    for k, (name, ruler, colour) in enumerate(SHAPES):
+        cx, cy = 120 + 230 * k, 160
+
+        def at(q, cx=cx):
+            return cx + u * float(q[0]), cy - u * float(q[1])
+        s.text(cx, 26, t[name], bold=True)
+        s.poly([at(q) for q in outline(name)], colour, colour, 2.5, opacity=.28)
+        s.poly([at(q) for q in outline(name)], 'none', colour, 3)
+        s.line(cx - 92, cy, cx + 92, cy, INK, 1.2), s.line(cx, cy + 92, cx, cy - 92, INK, 1.2)
+        s.text(cx + u + 9, cy + 20, '1', size=14), s.text(cx - 9, cy - u - 6, '1', size=14)
+        for q in POINTS:
+            inside = ruler(q) <= 1 + 1e-9
+            if inside:
+                s.dot(*at(q), INK, 5)
+            else:
+                s.dot(*at(q), 'white', 5), s.ring(*at(q), 5, 5, INK, 2, dash='')
+    return s
+
+
+def solids(t, num):
+    s = Sheet(700, 280)
+    u = 72
+
+    def view(q):
+        x, y, z = q
+        c, d = math.cos(math.radians(20)), math.sin(math.radians(20))
+        return c * y - d * x, c * z - d * (c * x + d * y)
+    for k, name in enumerate(('mule', 'crow', 'men')):
+        cx, cy = 120 + 230 * k, 150
+
+        def at(q, cx=cx):
+            a, b = view(q)
+            return cx + u * a, cy - u * b
+        s.text(cx, 22, t[{'mule': 'sum', 'crow': 'euclid', 'men': 'most'}[name]], bold=True)
+        if name == 'mule':
+            for y, z, op in ((1, 1, .25), (-1, 1, .15), (1, -1, .6), (-1, -1, .45)):
+                s.poly([at((1, 0, 0)), at((0, y, 0)), at((0, 0, z))], ORANGE, INK, 2, opacity=op)
+            for q in ((0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)):
+                s.line(*at((-1, 0, 0)), *at(q), INK, 1.2, '4 5')
+        elif name == 'crow':
+            s.ring(cx, cy, u, u, BLUE, 3, dash='')
+            s.poly([(cx + u * math.cos(math.radians(a)), cy + u * math.sin(math.radians(a))) for a in range(0, 360, 4)], BLUE, None, 0, opacity=.25)
+            s.ring(cx, cy, u, .34 * u, BLUE, 1.5)
+        else:
+            s.poly([at(q) for q in ((1, -1, 1), (1, 1, 1), (-1, 1, 1), (-1, -1, 1))], GREY, INK, 2, opacity=.2)
+            s.poly([at(q) for q in ((1, 1, 1), (-1, 1, 1), (-1, 1, -1), (1, 1, -1))], GREY, INK, 2, opacity=.4)
+            s.poly([at(q) for q in ((1, -1, 1), (1, 1, 1), (1, 1, -1), (1, -1, -1))], GREY, INK, 2, opacity=.6)
+            for face in (((1, -1, 1), (1, 1, 1), (-1, 1, 1), (-1, -1, 1)), ((1, 1, 1), (-1, 1, 1), (-1, 1, -1), (1, 1, -1)), ((1, -1, 1), (1, 1, 1), (1, 1, -1), (1, -1, -1))):
+                s.poly([at(q) for q in face], 'none', INK, 2)
+    return s
+
+
+def nested(t, num):
+    s = Sheet(700, 360)
+    u, cx, cy = 80, 350, 180
+
+    def at(q):
+        return cx + u * q[0], cy - u * q[1]
+    for name, r, colour, fill in (('mule', 2, ORANGE, 'white'), ('men', 1, GREY, '#e9e9e9'), ('crow', 1, BLUE, '#dbe8f7'), ('mule', 1, ORANGE, 'white')):
+        s.poly([at(q) for q in outline(name, r)], fill, colour, 3)
+    s.line(cx - 190, cy, cx + 190, cy, INK, 1.2), s.line(cx, 8, cx, 352, INK, 1.2)
+    for v in (1, 2):
+        s.text(cx + u * v + 10, cy + 20, str(v), size=14)
+    for y, words, q in ((84, f"{t['mule']}, {t['one']}", (.55, .45)), (124, f"{t['crow']}, {t['one']}", (.87, .5)), (34, f"{t['men']}, {t['one']}", (-1, .75)),
+                                (290, f"{t['mule']}, {t['two']}", (1, -1))):
+        if q[0] < 0:
+            s.text(20, y, words, at='start'), s.line(110, y + 8, *at(q), INK, 1.2)
+        else:
+            s.text(536, y, words, at='start'), s.line(530, y - 5, *at(q), INK, 1.2)
+        s.dot(*at(q), INK, 3.5)
+    return s
+
+
+def drifts(t, num):
+    s = Sheet(700, 260)
+    u = 170
+    for k, p in enumerate(DRIFTS):
+        x0, y0 = 40 + 226 * k, 215
+        pts = [(x0 + u * i / 60, y0 - u * (i / 60) ** p) for i in range(61)]
+        s.poly([*pts, (x0 + u, y0)], BLUE, None, 0, opacity=.3)
+        s.line(x0 + u, y0, x0 + u, y0 - u - 6, GREY, 6)
+        s.curve(pts, BLUE, 3)
+        s.line(x0, y0, x0 + u + 8, y0, INK, 2)
+        s.line(x0, y0 - u, x0 + u - 5, y0 - u, INK, 1.2, '4 5')
+        s.text(x0, y0 + 20, '0', size=14), s.text(x0 + u, y0 + 20, '1', size=14)
+        s.text(x0 + 6, y0 - u - 8, t['high'], at='start', size=14)
+        s.add(f'<text x="{x0 + 62}" y="{y0 - 96}" font-size="18" fill="{INK}" text-anchor="middle" font-weight="bold">x<tspan dy="-7" font-size="14">{p if p > 1 else ""}</tspan></text>')
+        s.text(x0 + 76, y0 + 38, f"{t['snow']} {num(snow(p), 3 if p == 20 else None)}")
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((bills, square, balls, solids, nested, drifts, road)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

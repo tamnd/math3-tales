@@ -1,232 +1,175 @@
 ---
 title: How to Add Two Shadows
+form: 2
+quote: "The saw is not needed for this task. Please bring back the saw."
+by: "A note on the door of the tool room, Tuesday"
 ---
 
-::: sofar
-**The story so far.** The boiler of the Dark Works has blown off, and the gallery is full of steam. The stoker stands at the valve on the far side. An order can go there only as a shadow: a pin stands in a table with sixty holes, a lamp shines on it, and the shadow falls on a number. All pins that stand along the light throw the same shadow. They make one slat of a blind.
+Two people can follow the same instruction, both without a mistake, and end so far apart that they have to shout.
+
+This happened to Oliver and Alice on Tuesday, in the boiler gallery of the Dark Works, where a lamp throws the shadow of everything on a blind with numbered slats. Gessolk the stoker reads the shadows. She had given them two slips of paper. The first said "a walk to slat 1" and the second said "a walk to slat 4". They were to do one after the other, starting at the brass nail in the floor, and to tell her the slat of the place where they ended.
+
+Each slip counts from the nail: a walk to slat 4 is one that ends on slat 4 if it starts at the nail. Whoever is already somewhere else takes the same steps from there.
+
+A walk to slat 1 can end at many places, because each slat gets the light of a whole line on the floor. So each of the two chose a place, and each chose another one. Is there then one answer at all?
+
+## Two walks, two ends
+
+Oliver liked it short. He walked $(1,1)$, that is one step away from the blind and one step along it, and from there he walked $(0,2)$. Alice had more time. She walked $(3,2)$ and then $(4,4)$. The slat of a place $(x,y)$ has the number $2y-x$, because the light runs along $(2,1)$, so both could check their slips. And now they stood in the steam and called to each other.
+
+![Figure 1. The floor from above, with the blind at the left. Oliver's walks are blue and Alice's are orange. The two ends lie on the dark line, and its light goes to slat 5.](figs/01-en.svg)
+
+| Who | Walk to slat 1 | Walk to slat 4 | End | $2y-x$ |
+|---|---|---|---|---:|
+| Oliver | $(1,1)$ | $(0,2)$ | $(1,3)$ | $6-1=5$ |
+| Alice | $(3,2)$ | $(4,4)$ | $(7,6)$ | $12-7=5$ |
+
+Oliver had taken 4 steps in all, and Alice 13. They were six steps apart in one direction and three in the other, and they had the same slat. Gessolk wrote down 5 and was not surprised.
+
+One can see the reason in the differences. Alice's first walk had $(2,1)$ more than Oliver's. Her second walk had $(4,2)$ more. At the end she was ahead by the sum:
+
+$$(2,1)+(4,2)=(6,3)=3\,(2,1)$$
+
+Each part lies along the light, so the sum lies along the light too. We called the set of all these differences $W$, the line of all multiples of $(2,1)$. The blind does not show them, and since $W$ is a subspace, two of them together are again one of them.
+
+![Figure 2. What Alice has more than Oliver: first (2, 1), then (4, 2), together (6, 3). All of it lies in W.](figs/02-en.svg)
+
+## The rule for lines
+
+The set of all places with one shadow is a **coset**, and we write it $v+W$: start at $v$ and add everything in $W$. The two slips asked for the sum of two cosets, and the walkers found the rule for it. Take a point of each line, add the points, and take the line through the result:
+
+$$(u+W)+(v+W)=(u+v)+W$$
+
+For stretching it is the same: $c\,(v+W)=cv+W$. Three times Oliver's first walk is $(3,3)$, three times Alice's is $(9,6)$, and both have the slat $3$.
+
+But look at the rule with a little mistrust. On the left stand two lines. On the right one needs two points $u$ and $v$, and these were picked by somebody. A rule of this kind is called **well defined** if the result is the same for every choice. This is something to be checked each time. Here is the check for all vectors at once. If $u'$ and $v'$ are other points of the same lines, then $u'=u+w$ and $v'=v+w'$ with $w$ and $w'$ in $W$. So
+
+$$u'+v'=(u+v)+(w+w'),\qquad cu'=cu+cw$$
+
+and since $w+w'$ and $cw$ lie in $W$, the new results are on the old lines.
+
+## A rule that goes wrong
+
+Oliver now thought that one can do with lines whatever one can do with points. He proposed the exchange: swap the two numbers of a walk. He tried it on slat 1 with his own point and got $(1,1)$ again, which is slat 1. Alice tried it with $(3,2)$ and got $(2,3)$, and this is slat $6-2=4$.
+
+![Figure 3. The exchange of the two numbers. Before it, both points lie on one line. After it, they lie on two.](figs/03-en.svg)
+
+So what is the exchange of slat 1? There is no answer, because it depends on who does it. One sees what went wrong if one lets the exchange work on the light itself. It turns $(2,1)$ into $(1,2)$, and this step is not in $W$. A difference that we had agreed not to see came back as one that everybody sees.
+
+In the table, two people stand $(2,1)$ apart and both follow the rule. How far apart are they after it?
+
+| Rule for points | What becomes of the difference $(2,1)$ | Is it a rule for lines? |
+|---|---|---|
+| add one fixed walk to each place | it stays $(2,1)$, in $W$ | yes |
+| stretch by $3$ | $(6,3)$, in $W$ | yes |
+| exchange the numbers | $(1,2)$, not in $W$ | no |
+
+The first rule is not linear, for it moves the nail. The other two are linear, and for a linear rule $T$ one has to ask only one question: does $T$ send all of $W$ into $W$? If $T$ sends all of $W$ into $W$, then $T(u+w)=T(u)+T(w)$ is on the line of $T(u)$ for each $w$ in $W$. If $T$ sends one $w$ out of $W$, then the nail and $w$ lie on one line and their results do not.
+
+::: {.verse}
+**Two Walkers**
+
+| "I walked thirteen and you walked four,
+| So one of us went wrong."
+| "Look at the slat, not at the floor,"
+| Came back the stoker's song.
+|
+| They looked. His shadow and her own
+| Fell both on number five.
+| It is one line of light alone
+| On which they both arrive.
 :::
 
-Sunday does not exist below the ground. Nobody has forbidden it. It has just never come down.
+## A space whose vectors are lines
 
-The lift had stopped, the jug on the landing was full, and Gerdisk had written "Sunday" into his book and struck it out again. The steam stood as it had stood the day before. Perhaps it was a little thinner. One could see four steps now.
+Now we have things that one can add and stretch. In the first chapter of this book a collection of things with these two operations was called a vector space if ten laws hold. Our lines obey them too. The sum of two lines is again a line, and so is a multiple. The other laws come from the points. For example $u+v=v+u$ holds for the points, so $(u+W)+(v+W)$ and $(v+W)+(u+W)$ are the line through the same point.
 
-The giant was not on the steam this morning. But the knocks came when they should, one for each turn, so somebody was awake over there.
+The space of all cosets of $W$ is called the **quotient space** of $V$ by $W$. One writes $V/W$ and reads it "$V$ modulo $W$". Here $V$ is the floor.
 
-"She is down by a third," said Dunmirra, who had her ear on the wall. "One order an hour, not more. She does not like to be hurried."
+Oliver had brought a saw. He had heard that one would take $W$ out of $V$, and he wanted to begin at the nail. But nothing is taken out of the floor. All the lines are still there, also $W$. What changes is what we call one vector: it is now a whole line.
 
-That worked well until ten o'clock.
+| | On the floor $V$ | In $V/W$ |
+|---|---|---|
+| One vector | a place | a whole line |
+| The zero vector | the nail | the line $W$ through the nail |
+| The sum | walk after walk | the line of the end, whoever walks |
+| The opposite of slat 1 | $(-1,-1)$ | the line with slat $-1$ |
 
-## Two tubes
+The change from a place to its line is itself a map. It is called the **quotient map** $q$, and $q(v)=v+W$. Our rule says that $q(u+v)=q(u)+q(v)$ and $q(cv)=c\,q(v)$, so $q$ is linear. It reaches each line. And it sends to zero exactly the vectors with $v+W=W$, which are those in $W$. So $W$ is the kernel of $q$, that is the set of everything that $q$ sends to zero.
 
-At ten o'clock both speaking tubes whistled at once.
+![Figure 4. The quotient map. Each line on the floor becomes one point with the number of its slat, and W becomes the zero.](figs/04-en.svg)
 
-"Three," said the tube from the pumps. "Two," said the tube from the furnace. And both of them said: "Open."
+How large is $V/W$? The line of slat $n$ meets the blind at the place $(0,\frac n2)$, so it is $\frac n2$ times the line of $(0,1)$. One vector is enough to build all of them. The floor has dimension $2$, and $V/W$ has dimension $1$.
 
-"One pin," said Gilmirk from his place at the wall. "One hour. So one of the two must wait."
+## A tune without its height
 
-"Then the pumps run dry, or the fire goes out," said Dunmirra. "Which would you like?"
+Is the size always found by a subtraction? Look at something with three numbers. When she stirs, Gessolk hums tunes of three notes. We write for each note how many keys of a piano it lies above the lowest key, and between two keys we allow all the notes in between. On Monday she hummed $(2,3,5)$ and on Tuesday $(4,5,7)$, and everybody said that it was the same tune, only two keys higher.
 
-Nobody would have liked either of them.
+So here one agrees not to hear how high a tune begins, and $W$ is the line of all multiples of $(1,1,1)$. To get a name for the tune, let it begin with $0$: subtract the first number from all three.
 
-"We send both," said Oliver. "In one. Three and two are five. That's not even difficult."
+$$(2,3,5)-2\,(1,1,1)=(0,1,3)=(4,5,7)-4\,(1,1,1)$$
 
-"And which hole is that?" asked Gerdisk. He had his pencil ready. "The three has four holes, and the two has four holes. I must write down which three and which two. Otherwise I don't know what we have added."
+![Figure 5. Two tunes of three notes, and the name that both have when they begin with 0.](figs/05-en.svg)
 
-He was right that one could not add numbers here. There were no numbers on the table. There were only holes, and the numbers hung on the other side in the steam.
+This member of the coset is called its **normal form**. Two tunes are the same exactly when their normal forms are the same. In a normal form two numbers are free, and any tune is built from $(0,1,0)$, $(0,0,1)$ and a multiple of $(1,1,1)$, which we have agreed not to hear. So the dimension is $2$, which is $3-1$. That the first note is the one to become $0$ was our choice. One could take the last one as well and get $(-3,-2,0)$, another name for the same tune.
 
-"Then I add holes," said Oliver. "To the right and to the right, back and back." He took one pin of each order. For the three he took $(5,1)$, his old friend from yesterday. For the two he took $(2,0)$. "Five and two is seven. One and nought is one. Hole seven, one."
+In general it goes like this. Take a basis of $W$, for example $w_1$ to $w_k$, and add vectors $v_1$ to $v_m$ until you have a basis of $V$. Each vector is a linear combination of all these. In $V/W$ the part with the $w$ falls away, so the cosets of $v_1$ to $v_m$ build everything. And none of them is superfluous: if a linear combination of the $v$ is zero in $V/W$, it lies in $W$, so it is also a linear combination of the $w$. In a basis this happens only if all its numbers are $0$. So
 
-Alice had done it as well, at the other end of the table. She had begun with $(3,0)$ and $(6,2)$. "Nine, two," she said.
+$$\dim V/W=\dim V-\dim W$$
 
-Then they looked at each other.
+for each space $V$ of finite dimension.
 
-"One of you is wrong," said Gerdisk, almost happily.
+## Why it is called a quotient
 
-![Figure 1. Two orders, two ways. Oliver adds the blue pins, and Alice adds the green ones. They get two different holes on the same slat.](figs/1-two-ways.svg)
+If one subtracts the dimensions, why does the name speak of division? For this one must count vectors, and on the endless floor one cannot. But on the clock with five hours from Chapter 1 one can. There one counts $0,1,2,3,4$ and then again $0$. Five is a prime number, so each hour except $0$ has a reciprocal, and the hours are a field. The pairs of hours are a small floor with $5\cdot5=25$ places.
 
-## The floor
+Let $W$ be the multiples of $(1,2)$. There are five: $(0,0)$, $(1,2)$, $(2,4)$, $(3,1)$ and $(4,3)$. To get the normal form of $(x,y)$ we subtract $x\,(1,2)$, and this leaves $(0,y-2x)$. So $(1,4)$ has the name $(0,2)$. And $(3,3)$ has the name $(0,3-6)$. Three hours back from $0$ is $2$, so this is $(0,2)$ as well.
 
-Oliver put the pin into his own hole. The shadow stopped on five. Then he put it into Alice's hole, a bit too fast, because he wanted to see her lose.
+![Figure 6. The 25 places, coloured by their coset. The number in a dot is y - 2x on this clock. Each coset has one member in the first column, marked with a ring, and this is its name.](figs/06-en.svg)
 
-The shadow stopped on five.
+The $25$ places fall into $5$ cosets with $5$ members each, and $25/5=5$. The number of vectors is divided. With $5^2$ and $5^1$ this gives $5^{2-1}$, and in the exponent it is again a subtraction.
 
-"That's an accident," he said.
+## The road so far
 
-"Then take worse ones," said the professor.
+![Figure 7. From two walks to the size of the quotient.](figs/07-en.svg)
 
-They took the worst ones they could find. For the three that was $(9,3)$, right at the edge, and for the two it was $(8,3)$. This made seventeen to the right and six back. The table has only nine to the right, and there is no row six.
+Gessolk needed a new wooden grip for the hatch of the boiler, and Oliver sawed it. Behind the hatch, she said, there is a dial. Whatever one shovels in, it shows one number.
 
-"It does not exist," said Gerdisk, and he closed the book.
-
-Dunmirra took the chalk out of her apron. She knelt down on the floor beside the table, which took some time, because there was a lot of her. She drew the table further, hole after hole, to the right and to the back, over the iron plates of the floor and under Gilmirk's shoes. He lifted them, one after the other. In the hole seventeen, six she made a cross. Then she laid her long ruler along the light, and they all followed it with their eyes, over the floor, up to the table, over the table and up to the steam.
-
-"Five," said Alice.
-
-![Figure 2. The hole (17, 6) is on the floor, far beside the table. The light that goes over it arrives at five as well.](figs/2-floor.svg)
-
-*Tock*, five times. The stoker, at least, had never doubted it.
-
-## Oliver finds out why
-
-There are four pins for the three and four for the two. That is sixteen ways to do the sum, and Gerdisk wanted to try them all. He had got to the ninth when Oliver took the pencil out of his hand, quite politely.
-
-"You can stop," he said. "I know why. It's like yesterday, only twice."
-
-He had chalk on his nose. He did not know that, and it did not harm the proof.
-
-"Alice took another three than I did. But hers and mine stand along the light. So from hers to mine it's a walk along the light. And with the two it's the same, another walk along the light. When you add, you add the two walks as well. And a walk along the light and then another walk along the light" He stopped and looked at his own two hands, which had gone off in the same direction. "That's a walk along the light. The shadow doesn't notice it. It can't."
-
-He was quiet for a moment.
-
-"That's it," he said. "That's all it is."
-
-"Write it down," said the professor to Gerdisk. But Gerdisk was writing already.
-
-Dunmirra made a song of it, or what she thought was a song. She said it to the table and not to the people.
-
-::: verse
-| Take whom you like from the one slat,
-| take whom you like from the other.
-| Their sum may stand in a different hole.
-| Its shadow is always the brother.
-:::
-
-At eleven o'clock the tubes whistled again. The pumps wanted four, open. The furnace wanted one, *close*. That is minus one. Take a pin for the four and a pin for the minus one, whichever you like, and add them. Where does the shadow fall? And can you take two for which it goes wrong?
-
-::: {.play #two-orders}
-![](figs/play-still.svg)
-
-**Two orders, one pin.** Choose one pin from each order, and the machine adds them. In the first job you look for three different sums. In the second one you try to make it go wrong. In the third job Gilmirk has made the rule, and the light has not. On paper, write the holes of each slat on small pieces of paper and draw one from each heap.
-:::
-
-## Gilmirk's rule
-
-"Three," said Oliver, when it had been sent. "Four and minus one. All of them."
-
-"You are doing far too much work," said Gilmirk. He said it kindly. "I have been forgetting things for years, without a table. Look here. Nought or one, who can tell them apart in this light? For me that is nought. Two or three, that is two. Four or five is four. I have half as many signals as you, and nobody has complained."
-
-"Is that allowed?" asked Oliver. "He throws things into one pot as well. Just like the slats."
-
-It did look the same. Alice did not like it, and she did not know why. So she did what one does then, and she tried it.
-
-"The pumps say one," she said. "The furnace says three. What do you send?"
-
-"One is nought," said Gilmirk. "Three is two. Nought and two is two. I send two."
-
-"But it's four," said Alice.
-
-![Figure 3. Gilmirk's pots. It depends on whom one takes out of a pot whether the sum is two or four, and these are two different pots.](figs/3-pots.svg)
-
-"Near enough," said Gilmirk, but he looked at the wall when he said it.
-
-"If I take the nought and the two out of your pots, I get two. If I take the one and the three, I get four. They're the same pots, and the sums lie in different ones." She was speaking slowly, because she was finding it out while she spoke. "With the slats it doesn't matter whom I take. With you it does. You mayn't throw things into one pot because they're small. You can only do it if the difference stays forgotten when you add."
-
-"And small things don't," said Oliver. "They come to more."
-
-It was a sentence like many others. But Gilmirk left his wall. Nobody had seen him do that before, and there was a dry patch on the bricks where he had been.
-
-## Thirty turns
-
-"It was the pumps," he said. "Last Monday. They wanted a quarter of a turn more. The table has only whole turns. Nobody can hang a quarter on that chain. So I thought: a quarter, that is nothing."
-
-"And then?" asked Dunmirra.
-
-"Then an hour later they wanted another quarter. And I thought, a quarter, that is nothing."
-
-It was very quiet. Even the drip on the landing seemed to wait.
-
-"How long?" asked Dunmirra.
-
-"Until Saturday."
-
-Gerdisk did not say a word. He opened book forty-one and looked for the place. There was no place. Where nothing had been sent, he had written nothing down.
-
-It was Oliver who did the sum, on the floor, with the last bit of the chalk. Five days and nights are a hundred and twenty hours. In each hour a quarter was forgotten. He drew a small square for each hour, and four squares made one turn.
-
-"Thirty," he said. "Thirty turns of the valve."
-
-Dunmirra shut her eyes and laid her hand on the wall, as if someone were ill behind it.
-
-![Figure 4. Five days. Each square is one hour with a forgotten quarter turn, and each block of four is a whole turn. There are thirty blocks.](figs/4-quarters.svg)
-
-"One whole turn in every fourth hour," said Alice quietly. "That would have been all."
-
-"Yes," said Gilmirk. "I have got so far myself, since Saturday. I have had time, standing there." He took off his cap. He turned it round once and put it on again. "I am the one who blew her up."
-
-Then something odd happened. Gerdisk took his pencil, licked it, and began a new page. At the top he wrote *Quarters*. He drew four columns, and he pushed the book over the table to Gilmirk.
-
-"You do that," he said. "I never saw the quarters. You did."
+How much of what goes in can one learn from it?
 
 ## The mathematical secret
 
-Let $V$ be a vector space and $W$ a subspace, all the things that you want to forget. The slats $\mathbf v+W$ are now the things that you calculate with. One adds them by taking one from each:
+> **Definition.** Let $W$ be a subspace of a vector space $V$ over a field $F$. The quotient space $V/W$ is the set of all cosets $v+W$ with $(u+W)+(v+W)=(u+v)+W$ and $c\,(v+W)=cv+W$. These rules do not depend on the representatives. The zero of $V/W$ is $W$.
+>
+> **The quotient map.** $q:V\to V/W$, $q(v)=v+W$, is linear and onto, and $\ker q=W$.
+>
+> **The dimension.** If one completes a basis of $W$ to a basis of $V$, the cosets of the new vectors are a basis of $V/W$. If $V$ has finite dimension, then $\dim V/W=\dim V-\dim W$.
 
-$$(\mathbf u+W)+(\mathbf v+W)=(\mathbf u+\mathbf v)+W$$
+The slash in $V/W$ is a name and asks for no division. A representative is any point of a coset. "Onto" means that each coset is reached, and $\ker q$ is the kernel. The two operations, the map and the sentence about the bases hold over every field and also for spaces without finite dimension. Only the subtraction needs finite numbers.
 
-This rule has a danger in it, because it says "take one". It must not matter which one. If you take $\mathbf u+\mathbf w$ and $\mathbf v+\mathbf w'$ instead, then the sum changes by $\mathbf w+\mathbf w'$. This lies in $W$ again, because $W$ is a subspace, and so the slat stays the same. One says that the sum is **well-defined**. For multiples it is the same.
+## Alice's notebook
 
-So the slats are a vector space of their own. It is called the **quotient space** $V/W$, "V modulo W". It is what is left of $V$ when you have decided to forget $W$. Its zero is not a point but the whole slat $W$. And its size is easy to remember: what you forget is taken away.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Sum of cosets | Two walks, whoever takes them | Calculate with lines |
+| Well defined | Two people choose and compare | Find rules that break |
+| Zero of $V/W$ | The line through the nail | Know when a thing counts as nothing |
+| Quotient map $q$ | From the floor to the blind | Forget exactly $W$ |
+| Normal form | The tune begins with 0 | Give each coset one name |
+| $\dim V/W$ | Three notes less the height | Count what is left |
 
-$$\dim(V/W)=\dim V-\dim W$$
+## Think about it
 
-On the table this is $2-1=1$. The table has two directions, the light eats one, and what is left is one row of numbers on a chain.
+1. Oliver has another rule. It gives for each walk its first number. Two people take walks to slat 1. Must they get the same number? So can one say "the number of slat 1"?
+2. Which of the tunes $(5,4,9)$, $(1,0,5)$ and $(3,2,6)$ are the same?
+3. In space let $W$ be the plane of all $(x,y,0)$. What is a vector of $\mathbb R^3/W$, what is its zero, and what is the dimension?
 
-It is good to have one fixed name for each slat. For the slats from 0 to 9 one can take the hole in the front row, $(s,0)$. Such a chosen one is called a **normal form**. For the marks below nought one would have to make the front row longer, to the left.
-
-## Puzzles
-
-1. The orders are "four" and "three". Take $(4,0)$ and $(5,1)$. Which hole do you get, and where is the shadow? Then do it with two other pins.
-2. The pumps say "nought". Which holes can one take for it, and what happens when one of them is added to $(4,0)$?
-3. A clerk forgets everything about a number except its last digit. Can he still add? Try it with 34 and 58, and compare him with Gilmirk.
-
-::: answers
-**1.** You get $(9,1)$, and the shadow falls on 7. With $(6,1)$ and $(3,0)$ it is $(9,1)$ again, and with $(4,0)$ and $(3,0)$ it is $(7,0)$, also on 7. **2.** One can take $(0,0)$, $(2,1)$, $(4,2)$, $(6,3)$ and $(8,4)$. With $(6,3)$ one gets $(10,3)$, one step beside the table, and its shadow falls on 4, as before. **3.** Yes. $34+58=92$ ends with 2, and $4+8=12$ ends with 2 as well. What he forgets are whole tens, and tens added to tens are tens again. What Gilmirk forgets is a one, and one and one are two.
+::: {.answers}
+**Answers.** 1. No. The walk $(1,1)$ gives $1$ and the walk $(3,2)$ gives $3$, and both go to slat 1. So the rule gives no number to the line, and it is not well defined there. 2. The normal forms are $(0,-1,4)$, $(0,-1,4)$ and $(0,-1,3)$. So the first two are the same tune. 3. A vector is a whole horizontal plane, the set of all points with one height $z$. The zero is the plane $z=0$, which is $W$. One number names a plane, so the dimension is $1=3-2$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A valve is not as simple as this. If you open it by three and by two turns, then five turns do not let through exactly as much steam as three and two together. We let the stoker count turns and nothing else. And the quarters did not blow up the boiler all alone. A real boiler has a safety valve which opens before it is too late. The Dark Works have one too, by the way. It is the one that made all this steam.
+**Neither new nor difficult.** In a paper of 1889 Otto Hölder explained what one gets if one puts the members of a group, a set with one operation and three rules for it, into classes and calculates with the classes. He said that the idea was neither new nor difficult, but that it was not valued enough. The name quotient for it was in use a few years later. In the same year Tübingen offered him a post, but he had had a mental collapse and lay in a clinic, where he could not answer. His brother Eduard, a professor of law, accepted for him. Otto recovered and gave his first lecture there in June 1890. With a subspace in the place of his subgroup, his classes are our lines of light.
 
-## On the landing
-
-In the evening there were thirteen cups. It was Oliver's week, and he went to the bucket without a word. But somebody stood there already with his sleeves rolled up, round and sleepy, and dried what had not been washed yet.
-
-"I did not bet," said Gilmirk. "I only thought I would do it."
-
-The professor had drawn two slats on the lid of the tea tin, with a line between them. "There is a word for it," he said. "When you share things out into equal heaps and then count the heaps instead of the things, the result is called a quotient. These here are heaps too. So one calls it that. The word is worse than the thing."
-
-"Quotient," said Alice to the cat. It did not sound like anything.
-
-Dunmirra came down the steps, stooping. She did not sit down.
-
-"The valve is right," she said. "Now the draught is wrong. The fire pulls to one side. It hangs on a box with three levers, and one of them is stuck." She looked at them, one after the other, and stopped at the children. "It has to be tonight. And one needs small hands."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The index that shrank**
-
-Early in the 1980s the stock exchange in Vancouver began a new index. It started at 1000.000 and was brought up to date after each sale. Twenty-two months later it had fallen to 520. The cause was not the business of the exchange. The computer did not round its results. It cut off the last digits, each time, and so each time the result was a little too small. That was less than one thousandth, and nobody misses that. But there were a great many sales. A calculation with proper rounding gave 1098.892. The index had lost more than half of itself, in crumbs.
-
-*Source: "Disasters due to rounding error", page of T. Arbogast, University of Texas at Austin, after The Wall Street Journal of 8 November 1983.*
-:::
-
-::: card
-**Where the word comes from · Quotient**
-
-The Latin word *quotiens* means "how many times". About 1350 Joannes de Muris wrote *numerus quociens*, the number that says how many times. In 1492 Pellos wrote *quocient*. For more than five hundred years this was the result of a division of numbers. Then, in 1893, Arthur Cayley wrote a "Note on the so-called quotient G/H in the theory of groups". There one no longer divides a number by a number, but a whole collection by a part of it. The words "so-called" are his own.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter Q, MacTutor.*
-:::
-
-::: links
-**Next tale:** 2.3, *What Comes Out Is What Was Not Forgotten*, with a box, three levers and a night without sleep.
-
-**Look back:** 2.1, *All on One Slat*, where Alice found the slats. And N1, where small things are added until they are large, but there somebody counts them.
-
-**A postcard from the station N7** (Functional Analysis): *"Dear Oliver, here we throw two curves into one pot if they differ only in places that weigh nothing. We checked first that nothing plus nothing is nothing. We weighed it twice. Edmund & Sons, Pot and Pan Branch."*
-
-**In the Math3 Handbook:** A2, section 2.2, proposition `prop:quo-well-defined`, definitions `def:quo-quotient-space` and `def:quo-quotient-map`, theorem `thm:quo-dimension`, example `ex:quo-normal-form-f5`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Otto Ludwig Hölder", and Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (Q)", MacTutor History of Mathematics Archive.*
