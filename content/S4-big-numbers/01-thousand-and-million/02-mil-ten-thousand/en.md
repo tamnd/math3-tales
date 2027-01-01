@@ -54,7 +54,7 @@ All at once it is very still before the door. Five wheels have moved for one bla
 
 *Full, and pass one on.*
 
-Now there is a 1, and after it there are four 0s. Ten ones were passed on as one ten, ten tens as one hundred, ten hundreds as one thousand. And ten thousands have been passed on as well, to a wheel that has never moved before.
+Now there is a 1, and after it four 0s. Ten ones were passed on as one ten, ten tens as one hundred, ten hundreds as one thousand. And ten thousands have been passed on as well, to a wheel that has never moved before.
 
 ![Each lighthouse has 1000 steps. How many steps do all of them have together?](figs/05-en.svg)
 
@@ -70,7 +70,7 @@ Oliver looks at the wheel at the very left. It still has its 0. When does *that*
 
 ![It will look like this. And then comes one more visitor. What do the six windows show now?](figs/06-en.svg)
 
-That takes a while. Ninety thousand more visitors have to come first.
+Ninety thousand more visitors have to come first.
 
 Nobody has to be the next one now, and so it goes quickly. The woman goes in, then the tall man, then the man with the hat, and then Oliver and Alice. 10 001, 10 002, 10 003, 10 004, 10 005.
 
