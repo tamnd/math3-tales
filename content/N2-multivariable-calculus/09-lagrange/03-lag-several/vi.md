@@ -1,7 +1,7 @@
 ---
 title: Hai hàng rào
 form: 2
-quote: "Lúc tôi ra về thì cái tháp vẫn thẳng. Tôi chỉ có thế để nói."
+quote: "Lúc tôi ra về thì cái tháp vẫn thẳng. Tôi chỉ nói được đến thế."
 by: "Người thợ xây, trả lời tờ báo của thung lũng"
 ---
 
@@ -9,7 +9,7 @@ Không ai hiểu con mèo lên đó bằng cách nào. Euclid đi dọc mép th�
 
 Cái tháp đứng sau ga cuối cùng. Nó tròn, tường dựng thẳng đứng, và một người thợ xây cẩu thả đã cưa nó theo đường chéo, thành ra mép tháp có phía cao, phía thấp. Bây giờ phải dựng một cột thu lôi ở chỗ cao nhất của mép ấy. Người mang cột tới là bác sửa đường, vì mép tường cũng là một con đường, nếu ta là mèo.
 
-Trong tay bác có bản vẽ của người thợ. Mọi độ dài tính bằng mét, kể từ một cái mốc ở chính giữa tháp: $x$ về phía đông, $y$ về phía bắc và $z$ lên cao. Chỗ nào trên tường cũng thỏa mãn
+Trong tay bác có bản vẽ của người thợ. Mọi độ dài tính bằng mét, kể từ một cái mốc ở chính giữa tháp, cách sàn một quãng: $x$ về phía đông, $y$ về phía bắc và $z$ lên cao. Chỗ nào trên tường cũng thỏa mãn
 
 $$x^2+y^2=1$$
 
@@ -23,7 +23,7 @@ Mép tháp gồm những chỗ thỏa mãn cả hai quy định. Trên đó, ch�
 
 ## Hỏi từng quy định một
 
-"Tường là một hàng rào, ván là hàng rào thứ hai," Oliver nói. "Tớ sẽ hỏi từng cái một." Riêng bức tường thì dựng đứng lên cao bao nhiêu cũng được, nên không có chỗ cao nhất. Riêng tấm ván thì cứ lên mãi về phía tây nam. Đi theo nó, trong tưởng tượng cậu ra khỏi tháp, qua sân, qua cây mận nhà hàng xóm, và mỗi bước lại thêm cao. Không hàng rào nào có câu trả lời. Phải cả hai cùng giữ thì mới có mép tháp.
+"Tường là một hàng rào, ván là hàng rào thứ hai," Oliver nói. "Tớ sẽ hỏi từng cái một." Riêng bức tường thì dựng đứng lên cao bao nhiêu cũng được, nên không có chỗ cao nhất. Riêng tấm ván thì cứ lên mãi về phía tây nam. Cậu tưởng tượng mình đi theo tấm ván, ra khỏi tháp, qua sân, qua cây mận nhà hàng xóm, và mỗi bước lại lên cao hơn. Không hàng rào nào có câu trả lời. Phải cả hai cùng giữ thì mới có mép tháp.
 
 Cô bé Alice bèn đi vòng quanh tháp. Trên mép tháp, độ cao là $z=1-x-y$, và ở vài chỗ thì tính rất nhanh.
 
@@ -35,23 +35,25 @@ Cô bé Alice bèn đi vòng quanh tháp. Trên mép tháp, độ cao là $z=1-x
 | $x=-0{,}6,\ y=-0{,}8$ | giữa tây và nam | **2,4** |
 | $x=0,\ y=-1$ | nam | 2 |
 
-Chỗ tốt nhất trong bảng nằm đâu đó giữa tây và nam. Nhưng nó có phải là chỗ tốt nhất trong tất cả không?
+![Hình 2. Đi một vòng quanh tháp: độ cao của mép tháp ở mọi phía.](figs/02-vi.svg)
+
+Từ phía đông, mép tháp thoạt đầu xuống thấp hơn cái mốc một chút, rồi mới lên. Chỗ tốt nhất trong bảng nằm đâu đó giữa tây và nam. Nhưng nó có phải là chỗ tốt nhất trong tất cả không?
 
 ## Mũi tên pha từ hai mũi tên
 
-Trên bản đồ quanh nhà gỗ, tại chỗ cao nhất của con đường, mũi tên của độ cao vuông góc với đường, nếu không thì nhích một bước dọc đường sẽ lên được nữa. Lý lẽ ấy không hỏi con đường nằm trên bản đồ hay ở giữa không trung. Độ cao là $f=z$, với mũi tên $(0;0;1)$ chỉ thẳng lên trời. Tại chỗ cao nhất, mũi tên này phải vuông góc với chiếc vòng.
+Trên bản đồ quanh nhà gỗ, tại chỗ cao nhất của con đường, mũi tên của độ cao vuông góc với đường, nếu không thì nhích một bước dọc đường sẽ lên được nữa. Lý lẽ ấy vẫn đúng với một con đường lơ lửng giữa không trung. Độ cao là $f=z$, với mũi tên $(0;0;1)$ chỉ thẳng lên trời. Tại chỗ cao nhất, mũi tên này phải vuông góc với chiếc vòng.
 
 Nhưng trong không gian có rất nhiều mũi tên vuông góc với một con đường. Tại một chỗ trên vòng, chúng lấp đầy cả một mặt phẳng, như các nan hoa quanh trục bánh xe. Ta đã biết hai trong số đó. Mũi tên của tường là $(2x;2y;0)$, chỉ thẳng ra ngoài. Mũi tên của ván là $(1;1;1)$. Mỗi mũi tên vuông góc với bề mặt của nó, mà chiếc vòng thì nằm trên cả hai bề mặt.
 
-![Hình 2. Mọi mũi tên vuông góc với chiếc vòng lấp đầy một mặt phẳng. Mũi tên của tường và của ván nằm trong đó, và ở chỗ cao nhất thì mũi tên thẳng đứng cũng nằm trong đó.](figs/02-vi.svg)
+![Hình 3. Mọi mũi tên vuông góc với chiếc vòng lấp đầy một mặt phẳng. Bên trái: một đoạn rất ngắn của chiếc vòng, trông như thẳng, và các mũi tên quanh nó. Bên phải: mũi tên nâu mảnh là trọn mũi tên của tường, phần đậm là 0,707 lần mũi tên ấy. Cộng với mũi tên của ván, nó cho mũi tên thẳng đứng.](figs/03-vi.svg)
 
-Nếu hai mũi tên này không cùng nằm trên một đường thẳng thì mọi mũi tên của mặt phẳng đều pha được từ chúng, như pha màu: bấy nhiêu phần mũi tên này, bấy nhiêu phần mũi tên kia. Tại chỗ cao nhất, mũi tên của độ cao cũng pha được như vậy. Có hai số $\lambda$ và $\mu$ (chữ thứ hai cũng là chữ Hy Lạp, đọc là "muy") sao cho
+Nếu hai mũi tên này không cùng nằm trên một đường thẳng thì mọi mũi tên của mặt phẳng đều pha được từ chúng, như pha màu: bấy nhiêu phần mũi tên này, bấy nhiêu phần mũi tên kia. Đại số tuyến tính gọi thứ pha được ấy là một **tổ hợp tuyến tính**. Tại chỗ cao nhất, mũi tên của độ cao cũng pha được như vậy. Có hai số $\lambda$ và $\mu$ (chữ thứ hai cũng là chữ Hy Lạp, đọc là "muy") sao cho
 
 $$(0;0;1)=\lambda\,(2x;2y;0)+\mu\,(1;1;1)$$
 
-Hai quy định thì có hai **nhân tử**. Con số trong truyện trước không thuộc riêng về hàng rào nào. Mỗi hàng rào có con số của nó.
+Cuối truyện trước, ta đã hỏi con số sẽ thuộc về quy định nào. Câu trả lời là mỗi quy định có một con số riêng, vậy ở đây có hai **nhân tử**.
 
-Ở phía tây, tại $(-1;0;2)$, không pha được như thế. Hai mũi tên ở đó là $(-2;0;0)$ và $(1;1;1)$. Muốn có số $1$ ở cuối thì phải lấy $\mu=1$, nhưng khi ấy ở giữa cũng có một số $1$, mà tường thì không khử nó đi được. Vậy tại đó mép tháp chưa ngang. Nhích một bước về phía nam là lên.
+Ở phía tây, tại $(-1;0;2)$, không pha được như thế. Hai mũi tên ở đó là $(-2;0;0)$ và $(1;1;1)$. Muốn có số $1$ ở cuối thì phải lấy $\mu=1$, nhưng khi ấy ở giữa cũng có một số $1$. Mũi tên của tường có số $0$ ở giữa, nên nhân nó với số nào cũng không khử được số $1$ này. Vậy tại đó mép tháp chưa ngang. Nhích một bước về phía nam là lên.
 
 ## Chỗ cao nhất
 
@@ -72,21 +74,19 @@ Hai con số này cũng là những cái giá. Nếu tường theo quy định $
 
 Giáo sư Abel đứng dưới đường ngắm cái tháp, ngắm tấm ván, ngắm hai chữ Hy Lạp, rồi hỏi liệu có cách nào đỡ tốn hơn không. Ở đây thì có. Nhìn thẳng từ trên xuống, mép tháp là đường tròn $x^2+y^2=1$, và độ cao ở mỗi chỗ là $1-x-y$. Tấm ván đã được dùng hết để khử $z$. Còn lại là một bản đồ với một con đường, y như trên núi.
 
-![Hình 3. Vẫn mép tháp ấy, nhìn từ trên xuống. Các đường mức của tấm ván là đường thẳng, và có hai đường chỉ chạm vào đường tròn.](figs/03-vi.svg)
+![Hình 4. Vẫn mép tháp ấy, nhìn từ trên xuống. Các đường mức của tấm ván là đường thẳng, và có hai đường chỉ chạm vào đường tròn.](figs/04-vi.svg)
 
-Nếu một quy định giải được theo một chữ của nó thì có thể đem thay vào, và ta bớt được một quy định. Cách ấy ngắn hơn, nhưng có hai cái dở. Nhiều quy định không giải ra được, và cái giá của quy định đã dùng hết thì không còn hiện ra nữa.
-
-![Hình 4. Đi một vòng quanh tháp: độ cao của mép tháp ở mọi phía.](figs/04-vi.svg)
+Nếu từ một quy định tính được một ẩn theo các ẩn kia thì có thể đem thay vào, và ta bớt được một quy định. Cách ấy ngắn hơn, nhưng có hai cái dở. Từ nhiều quy định ta không tính ra được ẩn nào, và cái giá của quy định đã dùng hết thì không còn hiện ra nữa.
 
 ## Khi hai hàng rào vẫn chưa đủ
 
-Muốn pha được thì phải có một điều kiện: hai mũi tên không cùng nằm trên một đường thẳng. Gần tháp có một tấm ván cũ chỉ dựng tựa vào tường, theo quy định $x=1$. Bức tường và tấm ván này có chung một đường thẳng đứng, gồm các chỗ $(1;0;z)$. Trên đó, chỗ nào nằm xa nhất về phía bắc?
+Muốn pha được thì phải có một điều kiện: hai mũi tên không cùng nằm trên một đường thẳng. Có một tấm ván cũ dựng thẳng đứng, áp sát tường tháp ở phía đông, theo quy định $x=1$. Bức tường và tấm ván này có chung một đường thẳng đứng, gồm các chỗ $(1;0;z)$. Ta thử tìm trên đó chỗ nằm xa nhất về phía bắc.
 
-![Hình 5. Tấm ván đứng chỉ tựa vào tường. Cả hai mũi tên đều chỉ về đông, pha cách nào cũng không ra mũi tên chỉ về bắc.](figs/05-vi.svg)
+![Hình 5. Tấm ván đứng chạm tường theo một đường thẳng. Cả hai mũi tên đều chỉ về đông, pha cách nào cũng không ra mũi tên chỉ về bắc.](figs/05-vi.svg)
 
-Chẳng chỗ nào xa hơn chỗ nào. Trên cả đường thẳng ấy, $f=y$ bằng $0$, nên chỗ nào cũng là chỗ tốt nhất. Nhưng hãy nhìn các mũi tên. Tường có $(2;0;0)$, ván có $(1;0;0)$, còn $f$ có $(0;1;0)$. Pha hai mũi tên cùng chỉ về đông thì không bao giờ được mũi tên chỉ về bắc. Có chỗ tốt nhất mà không có nhân tử. Hai mũi tên trên cùng một đường thẳng chỉ lấp được đường thẳng ấy, chứ không lấp được cả mặt phẳng vuông góc với con đường.
+Câu hỏi này hơi lạ, vì chẳng chỗ nào xa hơn chỗ nào. Trên cả đường thẳng ấy, $f=y$ bằng $0$, nên chỗ nào cũng là chỗ tốt nhất. Nhưng hãy nhìn các mũi tên. Tường có $(2;0;0)$, ván có $(1;0;0)$, còn $f$ có $(0;1;0)$. Pha hai mũi tên cùng chỉ về đông thì không bao giờ được mũi tên chỉ về bắc. Có chỗ tốt nhất mà không có nhân tử. Hai mũi tên trên cùng một đường thẳng chỉ lấp được đường thẳng ấy, chứ không lấp được cả mặt phẳng vuông góc với con đường.
 
-Có ba quy định hay nhiều hơn thì cách làm vẫn thế. Mỗi quy định góp một mũi tên và một con số, và không mũi tên nào được là thứ pha từ những mũi tên còn lại. Trong cơ học, đây là việc thường ngày. Một hạt cườm nhẵn bị một bức tường và một tấm ván cùng giữ thì bị cả hai đẩy, mỗi bên đẩy vuông góc với bề mặt của mình, và các nhân tử cho biết đẩy mạnh chừng nào.
+Có ba quy định hay nhiều hơn thì cách làm vẫn thế. Mỗi quy định góp một mũi tên và một con số, và không mũi tên nào được phép pha ra từ các mũi tên còn lại. Trong cơ học, những con số ấy gắn với các lực. Hãy hình dung một hạt cườm nặng và nhẵn nằm yên ở chỗ có một bức tường và một tấm ván cùng giữ nó. Cả hai đều đẩy hạt cườm, mỗi bên đẩy vuông góc với bề mặt của mình. Nếu $f$ là trọng lượng hạt cườm nhân với độ cao của nó thì lực đẩy của mỗi bên lớn bằng nhân tử nhân với độ dài mũi tên.
 
 ## Con đường đã đi
 
@@ -100,15 +100,15 @@ Cột thu lôi được bắt vít cách chỗ cao nhất một gang tay. Bác s
 | Tường bảo: cứ lên cao
 | Cao chừng nào cũng được.
 | Ván bảo: cứ cất bước
-| Qua cây mận, bờ ao.
+| Qua cây mận, bờ rào.
 |
 | Nơi ván gặp bức tường
 | Còn một vòng đá nhỏ.
 | Chỗ cao nhất trên đường
-| Có cục đen nằm đó.
+| Mèo đen nằm ngủ đó.
 :::
 
-Trên đường về, mọi người đi ngang qua bảo tàng. Trong vườn bảo tàng có một quả trứng đá rất lớn, nằm đó đã nhiều năm. Trứng rỗng ruột, và bà giám đốc từ lâu đã muốn đặt vào trong một cái hộp đựng đồ nghề. Bà muốn cái hộp lớn nhất. Trong một quả trứng thì cái hộp lớn được đến đâu?
+Trên đường về, mọi người đi ngang qua bảo tàng. Trong vườn bảo tàng có một quả trứng đá rất lớn, nằm đó đã nhiều năm. Trứng rỗng ruột, và bà giám đốc từ lâu đã muốn đặt vào lòng trứng một cái hộp đựng đồ nghề. Bà muốn cái hộp lớn nhất. Trong một quả trứng thì cái hộp lớn được đến đâu?
 
 ## Bí mật toán học
 
@@ -125,8 +125,8 @@ Cách đọc các ký hiệu: $\mathbb R^n$ là không gian có $n$ tọa độ,
 | Mũi tên vuông góc với đường | Nan hoa quanh trục bánh xe | Thấy những mũi tên nào có thể có |
 | Mũi tên pha | Mấy phần tường, mấy phần ván | Viết chỗ tốt nhất thành phương trình |
 | Hai nhân tử | 0,707 cho tường, 1 cho ván | Biết cái giá của từng quy định |
-| Thay một quy định vào | Cái tháp nhìn từ trên xuống | Bớt một quy định, nếu giải được nó |
-| Mũi tên độc lập | Tấm ván chỉ tựa vào tường | Biết khi nào được dùng quy tắc |
+| Thay một quy định vào | Cái tháp nhìn từ trên xuống | Bớt một quy định, nếu tính ra được một ẩn |
+| Mũi tên độc lập | Tấm ván cũ áp sát tường | Biết khi nào được dùng quy tắc |
 
 ## Thử nghĩ xem
 
@@ -140,6 +140,6 @@ Cách đọc các ký hiệu: $\mathbb R^n$ là không gian có $n$ tọa độ,
 
 ## Ghi chú lịch sử
 
-**Một quy tắc cực kỳ đơn giản.** Trong cuốn sách năm 1788, Lagrange hỏi khi nào thì những vật bị ràng buộc với nhau bởi nhiều điều kiện sẽ đứng yên. Ông trả lời bằng một quy tắc mà chính ông gọi là cực kỳ đơn giản. Lấy tổng ứng với các lực, cộng thêm cho mỗi điều kiện một số hạng, nhân với một hệ số chưa biết. Rồi xử lý tất cả như một bài toán tìm giá trị lớn nhất và nhỏ nhất bình thường, và cuối cùng khử các hệ số chưa biết khỏi những phương trình. Ít trang sau, ông cho các hệ số ấy một ý nghĩa: có thể xem những số hạng thêm vào như các lực tác dụng vuông góc với bề mặt của các điều kiện. Với ông, tường và ván hẳn là hai vật đang đẩy.
+**Một quy tắc cực kỳ đơn giản.** Trong cuốn sách năm 1788, Lagrange hỏi khi nào thì những vật bị ràng buộc với nhau bởi nhiều điều kiện sẽ đứng yên. Ông trả lời bằng một quy tắc mà chính ông gọi là cực kỳ đơn giản. Lấy tổng ứng với các lực, rồi mỗi điều kiện góp thêm một số hạng, có kèm một hệ số chưa biết. Sau đó xử lý tất cả như một bài toán tìm giá trị lớn nhất và nhỏ nhất bình thường, và cuối cùng khử các hệ số chưa biết khỏi những phương trình. Vài trang sau, ông cho các hệ số ấy một ý nghĩa: có thể xem những số hạng thêm vào như các lực tác dụng vuông góc với bề mặt của các điều kiện. Với ông, tường và ván hẳn là hai vật đang đẩy.
 
 *Nguồn: J.-L. Lagrange, "Méchanique analitique", Paris 1788, phần thứ nhất, trang 45 đến 48, bản chụp tại archive.org.*

@@ -1,4 +1,4 @@
-"""Pictures of N2 9.3: the tower with the slanted edge, the mixed arrow, the edge from above and unrolled, and the board that only leans."""
+"""Pictures of N2 9.3: the tower with the slanted edge, the mixed arrow, the edge from above and unrolled, and the old board close against the wall."""
 from math import cos, pi, radians, sin, sqrt
 
 import kit
@@ -55,7 +55,8 @@ def mixing(t, num):
     s.line(X + 62, Y - 15.5, X + 125, Y - 31, ORANGE, 6)
     s.line(X, Y, X + 62, Y - 15.5, ORANGE, 3, '7 6')
     s.dot(X, Y, INK, 7)
-    s.text(X - 138, Y + 58, t['ring'], at='start', size=15)
+    s.text(X - 138, 30, t['ring'], at='start', size=15)
+    s.line(X - 118, 40, X - 118, Y + 20, GREY, 1.2)
     s.text(X, 316, t['plane'], size=15)
     # right: the plane at the highest place, seen along the ring. To the left is southwest, outwards
     X, Y, k = 530, 250, 92
@@ -150,25 +151,25 @@ def road(t, num):
 
 
 TEXT = {
-    'en': {'high': 'highest place', 'low': 'lowest place', 'SW': 'southwest', 'NE': 'northeast', 'wall': 'wall', 'board': 'slanted board', 'ring': 'the ring', 'plane': 'all arrows square to the ring', 'aw': 'arrow of the wall',
+    'en': {'high': 'highest place', 'low': 'lowest place', 'SW': 'southwest', 'NE': 'northeast', 'wall': 'wall', 'board': 'slanted board', 'ring': 'a small piece of the ring', 'plane': 'all arrows square to the ring', 'aw': 'arrow of the wall',
            'ab': 'arrow of the board', 'ah': 'arrow of the height', 'of': 'times', 'at': 'at the highest place, seen along the ring', 'num': 'The numbers at the lines', 'num2': 'are the heights 1 \u2212 x \u2212 y.', 'N': 'N',
-           'EN': ['east', 'north', 'west', 'south', 'east'], 'height': 'height z', 'af': 'arrow of f = y', 'lean': 'leaning board', 'top': 'seen from above',
-           'road': [('the edge', 'two rules at once'), ('one rule', 'gives no answer'), ('a mixed arrow', 'so much wall and board'), ('the best place', '2.414, in the southwest'), ('two prices', 'one for each rule'), ('a board that leans', 'no mixture')],
-           'titles': ['A round tower cut by a slanted board; the cat sits at the highest place of the ring, in the southwest', 'Left: arrows like spokes round the ring. Right: the upright arrow is the sum of 0.707 times the arrow of the wall and the arrow of the board',
-                      'A circle from above with five straight contour lines; the lines -0.414 and 2.414 only touch it', 'A wave: the height of the edge from east through north, west and south back to east',
+           'EN': ['east', 'north', 'west', 'south', 'east'], 'height': 'height z', 'af': 'arrow of f = y', 'lean': 'old board', 'top': 'seen from above',
+           'road': [('the edge', 'two rules at once'), ('one rule', 'gives no answer'), ('a mixed arrow', 'so much wall and board'), ('the best place', '2.414, in the southwest'), ('two prices', 'one for each rule'), ('the old board', 'no mixture')],
+           'titles': ['A round tower cut by a slanted board; the cat sits at the highest place of the ring, in the southwest', 'A wave: the height of the edge from east through north, west and south back to east', 'Left: arrows like spokes round the ring. Right: the upright arrow is the sum of 0.707 times the arrow of the wall and the arrow of the board',
+                      'A circle from above with five straight contour lines; the lines -0.414 and 2.414 only touch it',
                       'From above: a circle, a board that touches it in the east, two arrows to the east and one to the north', 'Six boxes with the steps of the tale']},
-    'vi': {'high': 'chỗ cao nhất', 'low': 'chỗ thấp nhất', 'SW': 'tây nam', 'NE': 'đông bắc', 'wall': 'tường', 'board': 'ván nghiêng', 'ring': 'chiếc vòng', 'plane': 'mọi mũi tên vuông góc với vòng', 'aw': 'mũi tên của tường',
+    'vi': {'high': 'chỗ cao nhất', 'low': 'chỗ thấp nhất', 'SW': 'tây nam', 'NE': 'đông bắc', 'wall': 'tường', 'board': 'ván nghiêng', 'ring': 'một đoạn ngắn của vòng', 'plane': 'mọi mũi tên vuông góc với vòng', 'aw': 'mũi tên của tường',
            'ab': 'mũi tên của ván', 'ah': 'mũi tên của độ cao', 'of': 'lần', 'at': 'tại chỗ cao nhất, nhìn dọc theo vòng', 'num': 'Số ghi ở mỗi đường', 'num2': 'là độ cao 1 \u2212 x \u2212 y.', 'N': 'B',
-           'EN': ['đông', 'bắc', 'tây', 'nam', 'đông'], 'height': 'độ cao z', 'af': 'mũi tên của f = y', 'lean': 'ván dựng tựa', 'top': 'nhìn từ trên xuống',
-           'road': [('mép tháp', 'hai quy định một lúc'), ('một quy định', 'không có câu trả lời'), ('mũi tên pha', 'mấy phần tường và ván'), ('chỗ cao nhất', '2,414, ở phía tây nam'), ('hai cái giá', 'mỗi quy định một giá'), ('ván dựng tựa', 'không pha được')],
-           'titles': ['Cái tháp tròn bị cắt bởi tấm ván nghiêng; con mèo ngồi ở chỗ cao nhất của chiếc vòng, phía tây nam', 'Bên trái: các mũi tên như nan hoa quanh chiếc vòng. Bên phải: mũi tên thẳng đứng là tổng của 0,707 lần mũi tên của tường và mũi tên của ván',
-                      'Đường tròn nhìn từ trên xuống với năm đường mức thẳng; hai đường -0,414 và 2,414 chỉ chạm vào nó', 'Một đường sóng: độ cao của mép tháp từ đông qua bắc, tây, nam rồi trở về đông',
+           'EN': ['đông', 'bắc', 'tây', 'nam', 'đông'], 'height': 'độ cao z', 'af': 'mũi tên của f = y', 'lean': 'tấm ván cũ', 'top': 'nhìn từ trên xuống',
+           'road': [('mép tháp', 'hai quy định một lúc'), ('một quy định', 'không có câu trả lời'), ('mũi tên pha', 'mấy phần tường và ván'), ('chỗ cao nhất', '2,414, ở phía tây nam'), ('hai cái giá', 'mỗi quy định một giá'), ('tấm ván cũ', 'không pha được')],
+           'titles': ['Cái tháp tròn bị cắt bởi tấm ván nghiêng; con mèo ngồi ở chỗ cao nhất của chiếc vòng, phía tây nam', 'Một đường sóng: độ cao của mép tháp từ đông qua bắc, tây, nam rồi trở về đông', 'Bên trái: các mũi tên như nan hoa quanh chiếc vòng. Bên phải: mũi tên thẳng đứng là tổng của 0,707 lần mũi tên của tường và mũi tên của ván',
+                      'Đường tròn nhìn từ trên xuống với năm đường mức thẳng; hai đường -0,414 và 2,414 chỉ chạm vào nó',
                       'Nhìn từ trên xuống: đường tròn, tấm ván chạm nó ở phía đông, hai mũi tên chỉ về đông và một mũi tên chỉ về bắc', 'Sáu ô ghi các bước của truyện']},
 }
 
 
 def draw(lang, t, num):
-    for n, picture in enumerate((tower, mixing, above, unrolled, leaning, road), 1):
+    for n, picture in enumerate((tower, unrolled, mixing, above, leaning, road), 1):
         picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
 
 
