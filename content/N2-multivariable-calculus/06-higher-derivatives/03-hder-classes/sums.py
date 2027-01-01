@@ -63,8 +63,11 @@ if __name__ == '__main__':
         assert abs((g(x + d, y) - g(x - d, y)) / 2 / d - g_east(x, y)) < 1e-7
         assert abs((g_east(x, y + d) - g_east(x, y - d)) / 2 / d - g_mixed(x, y)) < 1e-6
     ring = [(cos(k * pi / 500), sin(k * pi / 500)) for k in range(1000)]
-    assert max(abs(g_east(x, y)) for x, y in ring) <= 1.25 and g_mixed(1, 0) == 1 and g_mixed(0, 1) == -1 and g_mixed(1, 1) == 0
+    assert max(abs(g_east(x, y)) for x, y in ring) <= 1 and g_east(0, 1) == -1 and g_mixed(1, 0) == 1 and g_mixed(0, 1) == -1 and g_mixed(1, 1) == 0
     assert abs(g_mixed(.001, .0005) - g_mixed(2, 1)) < 1e-12
+    # the table: twice as far from the middle in the direction 2 : 1
+    near, far = ([h(x, y) for h in (g, g_east, g_mixed)] for x, y in ((1, .5), (2, 1)))
+    assert [round(v, 2) for v in near] == [.3, .62, 1.37] and [round(v, 2) for v in far] == [1.2, 1.24, 1.37]
     # answer: |x| x / 2 has the bend -1 before the joint and 1 behind it
     w = lambda x: abs(x) * x / 2
     assert [(w(t + .01) - 2 * w(t) + w(t - .01)) / 1e-4 // .999 for t in (.5,)] == [1] and (w(-.5 + .01) - 2 * w(-.5) + w(-.5 - .01)) / 1e-4 < -.999

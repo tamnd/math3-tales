@@ -6,7 +6,7 @@ from sums import RUNS, g_mixed, slope, tremble, tremble_slope, value
 
 TEXT = {
     'en': dict(
-        level='level part', bank='bank', joint='joint', metre='1 m', step='step', edge='edge', jump='the bend jumps', nothing='no jump', who=['the hand complains', 'the ski complains', 'the soup complains', 'nobody complains'], height='height', slope='slope', bend='bend', same='both look alike', jumps='jumps by 1/2', calm='starts at 0',
+        level='level part', bank='bank', joint='joint', metre='1 m', step='step', edge='edge', jump='the bend jumps', nothing='no jump', who=['the hand complains', 'the ski complains', 'the soup complains', 'nobody complains'], height='height', slope='slope', bend='bend', same='the joints look alike', then='0, then ', jumps='jumps by 1/2', calm='starts at 0',
         board='a flat board fits', path='the path', slopes='its slope', e='east', n='north', all='smooth', fence='fence', section='from the side', above='from above', every='every derivative exists', none='no slope here',
         road=[('Oliver’s run', 'the soup jumps'), ('Height, slope, bend', 'hand, ski, soup'), ('Four banks', 'each stops elsewhere'), ('Class with number k', 'k derivatives, no jump'), ('Rules and a fence', 'judge the parts'), ('Ticket', 'theorems ask for it')],
         titles=['A level track and after it a bank of the height x squared over 4. A sledge with a professor, a book and a bowl of soup comes from the left',
@@ -18,13 +18,13 @@ TEXT = {
                 'The funnel cut through the middle with the slopes -1 and 1, and its map with a small fence round the middle',
                 'Six steps: the run, height, slope and bend, four banks, the class, rules and a fence, the ticket']),
     'vi': dict(
-        level='quãng nằm ngang', bank='dốc', joint='chỗ nối', metre='1 m', step='bậc', edge='gờ', jump='độ cong nhảy', nothing='không nhảy', who=['bàn tay chê', 'ván trượt chê', 'bát canh chê', 'không ai chê'], height='độ cao', slope='độ dốc', bend='độ cong', same='trông giống nhau', jumps='nhảy lên 1/2', calm='bắt đầu từ 0',
-        board='đặt khít tấm ván phẳng', path='con đường', slopes='độ dốc', e='đông', n='bắc', all='hàm trơn', fence='hàng rào', section='nhìn từ bên cạnh', above='nhìn từ trên xuống', every='đạo hàm nào cũng có', none='ở đây không có độ dốc',
+        level='quãng nằm ngang', bank='dốc', joint='chỗ nối', metre='1 m', step='bậc', edge='gờ', jump='độ cong nhảy', nothing='không nhảy', who=['bàn tay chê', 'ván trượt chê', 'bát canh chê', 'không ai chê'], height='độ cao', slope='độ dốc', bend='độ cong', same='hai chỗ nối trông giống nhau', then='0, rồi ', jumps='nhảy lên 1/2', calm='bắt đầu từ 0',
+        board='đặt khít được ván phẳng', path='con đường', slopes='độ dốc', e='đông', n='bắc', all='hàm trơn', fence='hàng rào', section='nhìn từ bên cạnh', above='nhìn từ trên xuống', every='đạo hàm nào cũng có', none='ở đây không có độ dốc',
         road=[('Đường xe trượt', 'canh nảy khỏi bát'), ('Cao, dốc, cong', 'tay, ván trượt, canh'), ('Bốn con dốc', 'mỗi dốc dừng một nơi'), ('Lớp mang số k', 'k đạo hàm, không nhảy'), ('Quy tắc, hàng rào', 'xét từng phần'), ('Tấm vé', 'định lý đòi xem')],
         titles=['Một quãng nằm ngang rồi đến con dốc có độ cao x bình phương chia 4. Chiếc xe trượt chở giáo sư, cuốn sách và bát canh đi từ bên trái sang',
-                'Bốn con dốc nối tiếp cùng một quãng nằm ngang: có bậc, có gờ, có độ cong nhảy, và không có gì nhảy',
+                'Bốn con dốc, dốc nào cũng nối vào một quãng nằm ngang như nhau: có bậc, có gờ, có độ cong nhảy, và không có gì nhảy',
                 'Đồ thị độ cao, độ dốc và độ cong của hai con dốc. Bên trái độ cong nhảy từ 0 lên một phần hai, bên phải độ cong bắt đầu từ 0',
-                'Các vòng lồng nhau: C0, đặt khít tấm ván phẳng, C1, C2 và hàm trơn, mỗi vòng có một ví dụ',
+                'Các vòng lồng nhau: C0, đặt khít được ván phẳng, C1, C2 và hàm trơn, mỗi vòng có một ví dụ',
                 'Đồ thị của x bình phương nhân sin của 1 chia x nằm giữa hai parabol, bên dưới là độ dốc dao động giữa -1 và 1',
                 'Hình tròn có màu đổi theo hướng: 1 dọc trục đông, -1 dọc trục bắc, 0 dọc hai đường chéo',
                 'Cái phễu cắt qua tâm với hai độ dốc -1 và 1, và bản đồ có hàng rào nhỏ quanh tâm',
@@ -117,7 +117,7 @@ def stacked(t, num):
 
 def rings(t, num):
     s = Sheet(700, 400)
-    steps = [('C⁰', 'x/2'), (t['board'], 'x² sin(1/x)'), ('C¹', 'x²/4'), ('C²', 'x³/12'), ('C∞', 'eˣ cos y')]
+    steps = [('C⁰', t['then'] + 'x/2'), (t['board'], 'x² sin(1/x)'), ('C¹', t['then'] + 'x²/4'), ('C²', t['then'] + 'x³/12'), ('C∞', 'eˣ cos y')]
     for k, (name, example) in enumerate(steps):
         x, y, w, h = 14 + 24 * k, 12 + 58 * k, 672 - 48 * k, 376 - 68 * k
         s.rect(x, y, w, h, BLUE, INK, 1.5, r=26, opacity=.07 if k else .04)
@@ -183,7 +183,7 @@ def directions(t, num):
 
 
 def funnel(t, num):
-    s = Sheet(700, 340)
+    s = Sheet(700, 360)
     x0, y0, u = 180, 230, 130
     s.text(x0, 30, t['section'], size=15)
     s.line(x0 - 150, y0, x0 + 150, y0, GREY, 1.2)
