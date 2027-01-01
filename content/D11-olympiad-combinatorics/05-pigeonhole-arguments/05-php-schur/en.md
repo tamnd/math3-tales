@@ -81,7 +81,7 @@ So $1$ and $10$ have only the third crate, and there they lie. One last time Ali
 
 Not in the third crate, because $1+9=10$. Not in the second, for $9=15-6$, and both of these lie in the second. Not in the first, for $9=17-8$, and both of these lie in the first. But $9$ is a tag like all others and has to lie somewhere. In Oliver's filling it lies in the third crate, next to the $1$ and the $10$. That was the mistake.
 
-![Figure 6. The three rounds: six tags, then three, then two, then one. The last tag is barred from all three crates.](figs/06-en.svg)
+![Figure 6. The three rounds: six tags, then three, then two, then one. In each of the upper three rows the two coloured tags are 9 apart, so the 9 is barred from all three crates.](figs/06-en.svg)
 
 With another filling the numbers are others, and perhaps the crates change their places. But at least six, then at least three, then two, then one: this always comes, and the last tag never has a crate. It can also happen that a tag is just the double of the smallest one. Then the difference is the smallest itself, and it is barred all the same. That is why the rule also names a number that is taken twice.
 
@@ -96,17 +96,19 @@ With another filling the numbers are others, and perhaps the crates change their
 | The third said, "One and Ten are mine."
 |     So on the stairs sat down the Nine.
 | "Three doors," it sighed, "and every door
-|     Has done its sums. I'll wait for four."
+|     Has done its sums. I need one more."
 :::
 
 ## One crate more, one crate less
 
-How many tags did Alice need? Two tags in one crate are too many already: $1$ and $2$, because $1+1=2$. With two crates one wants one crate to have at least three, so that two differences remain for the other. For that $2\cdot2+1=5$ tags are enough. With three crates one wants at least six in one, and $3\cdot5+1=16$ tags are enough. Jorlisk had seventeen, one more than this argument asks for. With four crates one needs at least $17$ in one, and $4\cdot16+1=65$ tags are enough.
+How many tags did Alice need? With one crate two tags are too many already: $1$ and $2$, because $1+1=2$. With two crates one of them must hold three, so that two differences remain for the other. For that $2\cdot2+1=5$ tags are enough. With three crates one of them must hold six, so that five differences remain for the other two.
+
+But the five differences need not be $1$, $2$, $3$, $4$, $5$. Why are any five as good? Look at what the second and the third round used. The five numbers were different. Subtracting them from one another gave tags again. And each such result was also a difference of two tags in the closed crate, so nothing could go back there. All this holds for any five differences from one crate. So three crates need only one crate with $5+1=6$ tags, and $3\cdot5+1=16$ tags are enough. Jorlisk had seventeen, one more than this argument asks for. The next step is the same: four crates need one crate with $16+1=17$ tags, and $4\cdot16+1=65$ tags are enough.
 
 | Crates | Enough by Alice's way | The last number that one can really reach |
 |---|---|---|
 | 1 | 2 | 1 |
-| 2 | 5 | 4, with 1, 4 and 2, 3 |
+| 2 | 5 | 4, in the crates {1, 4} and {2, 3} |
 | 3 | 16 | 13 |
 | 4 | 65 | 44 (on trust) |
 
@@ -114,15 +116,15 @@ The last column is another question, and the boxes do not answer it. With thirte
 
 ![Figure 7. Thirteen tags without a mistake. Under each crate stands why the 14 does not fit in.](figs/07-en.svg)
 
-The sign for this way: **the boxes leave behind a smaller problem of the same kind**. Then one may use them again. One only has to take care that nothing slips back into a box that is already closed.
+When **the boxes leave behind a smaller problem of the same kind**, one may use them again. One only has to take care that nothing slips back into a box that is already closed.
 
 ## The road so far
 
 ![Figure 8. From Oliver's two tags to the tag without a crate.](figs/08-en.svg)
 
-Oliver carried thirteen tags to their crates and came back with $14$, $15$, $16$ and $17$. Jorlisk pulled a fourth crate out from under the stairs. In this one they could all lie together, for even the two smallest make $28$. He asked why she had not said that there was a fourth. "You never asked for it," she said. "You asked whether it goes into three."
+Oliver carried thirteen tags to their crates and came back with $14$, $15$, $16$ and $17$. Jorlisk pulled a fourth crate out from under the stairs. In this one they could all lie together, for even $14$ taken twice makes $28$. He asked why she had not said that there was a fourth. "You never asked for it," she said. "You asked whether it goes into three."
 
-Above them somebody had begun to hammer. Five new nails were to go into a board, and nobody had painted any crates or any rule on it. What does one put into which box if there is only a board with five nails?
+In the morning a carpenter was to come and hang a picture upstairs. There would be no crates there and no rule on the wall. What does one put into which box if there is only a board with a few nails?
 
 ## The mathematical secret
 
@@ -134,7 +136,7 @@ Above them somebody had begun to hammer. Five new nails were to go into a board,
 >
 > **Third round.** So both lie in the last crate. Their difference lies in none of the three, and that cannot be.
 >
-> **In general.** For $k$ crates let $N_1=2$ and $N_k=k\cdot N_{k-1}+1$. Then $N_k$ tags are enough: $2$, $5$, $16$, $65$ and so on.
+> **In general.** For $k$ crates let $N_1=2$ and $N_k=k\cdot N_{k-1}+1$. Then $N_k$ tags are enough: $2$, $5$, $16$, $65$ and so on. For with so many tags one crate holds at least $N_{k-1}+1$. That gives $N_{k-1}$ differences for the other $k-1$ crates, and the rounds for $k-1$ crates work with any $N_{k-1}$ differences.
 
 How to read the signs: $x$ and $y$ are numbers on tags. The letter $s$ is the smallest number in the fullest crate, and $a$ and $b$ are two others from it. The small $k$ in $N_k$ says for how many crates the number $N_k$ is meant.
 
@@ -155,15 +157,15 @@ How to read the signs: $x$ and $y$ are numbers on tags. The letter $s$ is the sm
 3. What if one has only two crates and the tags $1$ to $5$? Follow Alice's rounds with any filling you like.
 
 ::: {.answers}
-**Answers.** 1. The smallest is the only one that one can take away from all the others and always get a tag, that is, a number from $1$ on. With the largest one could also do it the other way round and subtract all others from it. That works too: $17-2$, $17-7$ and so on. With one from the middle two differences can have the same size, such as $7-2=5$ and $12-7=5$, and then there are fewer than five new tags. 2. If a tag is double the smallest one, the difference is the smallest itself, as with $2$ and $4$. Then no forbidden sum of two different tags arises, and the difference may lie in the same crate. So in each round one difference can be lost, and the argument needs more tags. 3. For instance $1$, $4$, $5$ and $2$, $3$. The first crate has three, and the differences from $1$ are $3$ and $4$. The $4$ lies in the first crate, and there is the mistake at once: $1+4=5$. If both differences lie in the second crate, their difference fits nowhere.
+**Answers.** 1. The smallest is the only one that one can take away from all the others and always get a tag, that is, a number from $1$ on. With the largest one could also do it the other way round and subtract all others from it. That works too: $17-2$, $17-7$ and so on. With one from the middle two differences can have the same size, such as $7-2=5$ and $12-7=5$, and then there are fewer than five new tags. 2. If a tag is double the smallest one, the difference is the smallest itself, as with $2$ and $4$. Then no forbidden sum of two different tags arises, and the difference may lie in the same crate. So the first round can lose a difference. The second round can even lose two, one because of the second crate and one because of the first. Then seventeen tags are too few for the argument. In fact, with this weaker rule one can lay the tags $1$ to $17$ into three crates, and a program that goes through all ways gets as far as $23$. 3. For instance $1$, $4$, $5$ and $2$, $3$. The first crate has three, and the differences from $1$ are $3$ and $4$. The $4$ lies in the first crate, and there is the mistake at once: $1+4=5$. If both differences lie in the second crate, their difference fits nowhere.
 :::
 
 ## History notes
 
-**Six countries.** At the mathematical olympiad of 1978 the sixth problem was about a society with members from six countries. Its list has $1978$ names, numbered from $1$ to $1978$. One has to show that there is a member whose number is the sum of the numbers of two members from his own country, or twice the number of one of them. The countries are crates, and the six rounds go just like ours. By the rule in the secret box $1957$ names would have been enough for six countries. The other twenty-one probably came to the party because of the year.
+**Six countries.** At the mathematical olympiad of 1978 the sixth problem was about a society with members from six countries. Its list has $1978$ names, numbered from $1$ to $1978$. One has to show that there is a member whose number is the sum of the numbers of two members from his own country, or twice the number of one of them. The countries are crates, and the six rounds go just like ours. By the rule in the secret box $1957$ names would have been enough for six countries. The problem probably has $1978$ names only because it was set in 1978.
 
 *Source: [20th International Mathematical Olympiad, 1978](https://www.imo-official.org/assets/documents/problems/1978/1978_eng.pdf), problem 6.*
 
-**Two petabytes for five crates.** Issai Schur published the theorem about the sums at the beginning of the twentieth century. It says that for each number of crates there is an end. Where exactly the end comes is hard to say. For four crates it is $44$; a paper of 1965 has the computation. For five crates Marijn Heule found in 2017 that the last number is $160$. The machines went through cases for more than fourteen years of computing time, and the written proof fills over two petabytes. Alice's way gives $326$ for five crates, and it fits on a tag.
+**Two petabytes for five crates.** Issai Schur published the theorem about the sums at the beginning of the twentieth century. It says that for each number of crates there is a last number that one can reach. These last numbers are called **Schur numbers**, and they are hard to find. For four crates it is $44$; a paper of 1965 has the computation. For five crates Marijn Heule found in 2017 that the last number is $160$. The computing time of all processors together was more than fourteen years, and the written proof fills over two petabytes. Alice's way gives $326$ for five crates, and it fits on a tag.
 
 *Source: M. Heule, [Schur Number Five](https://arxiv.org/abs/1711.08076), 2017, where the older results are named too.*

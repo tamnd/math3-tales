@@ -17,16 +17,16 @@ TEXT = {
                        'Four rows with six, three, two and one tag. The last is the 9, barred from all crates',
                        'Three crates with the tags 1 to 13 and the sums that keep the 14 out',
                        'Six steps from seventeen tags to the tag without a crate']),
-    'vi': dict(crates=['thùng thứ nhất', 'thùng thứ hai', 'thùng thứ ba'], forbidden='bị cấm:', also='cũng bị cấm:', hand='còn trên tay', lie=['ở thùng thứ hai', 'ở thùng thứ ba'], origin='từ 15 − 5',
-               first='thùng thứ nhất', rows=['sáu tấm thẻ của thùng thứ nhất', 'những hiệu với 2 nằm ở thùng thứ hai', 'hiệu với 5: chỉ còn thùng thứ ba', 'hiệu cuối cùng'], bars=['thùng thứ nhất cấm', 'thùng thứ hai cấm', 'thùng thứ ba cấm'],
+    'vi': dict(crates=['thùng thứ nhất', 'thùng thứ hai', 'thùng thứ ba'], forbidden='sai quy tắc:', also='cũng sai:', hand='còn trên tay', lie=['ở thùng thứ hai', 'ở thùng thứ ba'], origin='từ 15 − 5',
+               first='thùng thứ nhất', rows=['sáu tấm thẻ của thùng thứ nhất', 'những hiệu với 2 nằm ở thùng thứ hai', 'hiệu với 5: chỉ còn thùng thứ ba', 'hiệu cuối cùng'], bars=['thùng thứ nhất có', 'thùng thứ hai có', 'thùng thứ ba có'],
                road=[('Mười bảy vào ba', 'không có a + b = c?'), ('Lần lượt từng tấm', 'hỏng: thừa 8 và 16'), ('Thùng đầy nhất', 'có ít nhất sáu tấm'),
                      ('Trừ số nhỏ nhất', 'năm tấm cho hai thùng'), ('Trừ thêm lần nữa', 'hai tấm cho một thùng'), ('Hiệu cuối cùng', 'không thùng nào nhận')],
-               titles=['Mười bảy tấm thẻ có số, ba cái thùng trống, và hai thùng nhỏ với những thẻ bị cấm 3, 5, 8 và 4, 8',
+               titles=['Mười bảy tấm thẻ có số, ba cái thùng trống, và hai thùng nhỏ sai quy tắc với các thẻ 3, 5, 8 và 4, 8',
                        'Ba cái thùng với mười lăm tấm thẻ, hai tấm 8 và 16 ở ngoài',
                        'Ba cái thùng với cả mười bảy tấm thẻ',
                        'Các tấm 2, 7, 8, 11, 12 và 17 trên một hàng số, với các bước 5, 6, 9, 10 và 15 đi từ số 2',
                        'Các thanh từ 2 đến 17 và từ 2 đến 7. Bỏ phần chung 5 thì còn bước 10 từ 7 đến 17',
-                       'Bốn hàng với sáu, ba, hai và một tấm thẻ. Tấm cuối là số 9, bị cả ba thùng cấm',
+                       'Bốn hàng với sáu, ba, hai và một tấm thẻ. Tấm cuối là số 9, không thùng nào nhận',
                        'Ba cái thùng với các tấm từ 1 đến 13 và những tổng không cho số 14 vào',
                        'Sáu bước từ mười bảy tấm thẻ đến tấm thẻ không có thùng']),
 }
@@ -106,7 +106,7 @@ def fifth(s, t):
 
 
 def sixth(s, t):
-    rows = ((FILLED[0], (7, 8, 17)), (TWO, ()), (THREE, ()), ([LAST], (LAST,)))
+    rows = ((FILLED[0], (8, 17)), (TWO, (6, 15)), (THREE, (1, 10)), ([LAST], ()))  # coloured: the two tags that are 9 apart
     for k, (tags, marked) in enumerate(rows):
         y = 26 + 62 * k
         for j, n in enumerate(tags):

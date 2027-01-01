@@ -19,8 +19,10 @@ for n in range(1, 18):
         LEFT.append(n)
 
 
-def most(crates):
-    """The largest n for which the tags 1 to n lie in the crates without a fault. All cases."""
+def most(crates, twice=True):
+    """The largest n for which the tags 1 to n lie in the crates without a fault. All cases.
+
+    Without twice the rule speaks only of sums of two different tags."""
     best = 0
     boxes = [set() for _ in range(crates)]
 
@@ -28,7 +30,7 @@ def most(crates):
         nonlocal best
         best = max(best, n - 1)
         for k, box in enumerate(boxes):
-            if all(n - a not in box for a in box):
+            if all(n - a not in box or (2 * a == n and not twice) for a in box):
                 box.add(n)
                 lay(n + 1)
                 box.remove(n)
@@ -66,5 +68,9 @@ if __name__ == '__main__':
     assert [faults(c) for c in THIRTEEN] == [[], [], []] and sorted(sum(THIRTEEN, [])) == list(range(1, 14))
     assert all(faults([*c, 14]) for c in THIRTEEN) and not faults([14, 15, 16, 17])
     assert [most(k) for k in (1, 2, 3)] == [1, 4, 13]
+    assert most(3, twice=False) == 23
+    # in the weaker rule the second round can lose two differences, 2d and 2d + s
+    s, d = 2, 5
+    assert 2 * d - d == d and (2 * d + s) - d == d + s and d + s + (d + s) == s + (2 * d + s)
     assert [enough(k) for k in (1, 2, 3, 4, 5, 6)] == [2, 5, 16, 65, 326, 1957] and 16 == 3 * 5 + 1 and 5 == 2 * 2 + 1
     print('ok')
