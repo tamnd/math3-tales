@@ -1,4 +1,4 @@
-"""The pictures of S1 8.3: nine loose reeds against one bundle, 29 against 31, and a red band that is too wide for nine.
+"""The pictures of S1 8.3: nine loose reeds against one bundle, 29 against 31, and a red band that has room for ten and holds only nine.
 
 HAVE says how many bundles and how many loose reeds each one has.
 """
@@ -40,31 +40,52 @@ def rows(s, upper, lower):
         s.line(COLUMNS[i], 206, COLUMNS[i], 262, RUST, 5)
 
 
+def nine(s, x, y, k):
+    """Nine reeds in a band that is tied for ten. It is the bundle of landing.py with one place empty: the last one in the row of four.
+    (x, y) and k are those of a bundle. The band has slipped down on the side of the empty place."""
+    tips = [(-24 + 16 * i, -118) for i in range(3)] + [(-16 + 16 * i, -129) for i in range(3)] + [(-8 + 16 * i, -140) for i in range(2)] + [(0, -151)]
+    assert len(tips) == HAVE['oliver'][1] == 9
+    g = f'<g transform="translate({x} {y}) scale({k})"><path d="M-33 -46 Q0 -58 34 -30" fill="none" stroke="#8f2d22" stroke-width="9"/><path d="M-30 0 L-31 -118 H15 L14 0 Z" fill="#dcc177" stroke="#8d7434" stroke-width="2" stroke-linejoin="round"/>'
+    g += ''.join(f'<path d="M{a} -2 V-116" stroke="#8d7434" stroke-width="1.6"/>' for a in (-16, 0))
+    g += ''.join(f'<circle cx="{a}" cy="{b}" r="7.4" fill="#eedca0" stroke="#8d7434" stroke-width="1.8"/>' for a, b in reversed(tips))
+    for colour, width in (('#8f2d22', 15), ('#cf4a3c', 12)):
+        g += f'<path d="M-33 -46 Q4 -16 34 -30" fill="none" stroke="{colour}" stroke-width="{width}" stroke-linecap="round"/>'
+    s.add(g + '<path d="M30 -28 q16 -12 18 2 q-8 8 -18 -2 q14 4 15 16" fill="none" stroke="#8f2d22" stroke-width="3" stroke-linecap="round"/></g>')
+
+
+def fist(x, y, k, full):
+    """A closed hand with its fingers round the reeds."""
+    w, h = (17 * k, 15 * k) if full else (11 * k, 13 * k)
+    g = f'<g stroke="{INK}" stroke-width="1.5"><rect x="{x - w / 2:.1f}" y="{y - h / 2:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{4.6 * k:.1f}" fill="{kit.SKIN}"/>'
+    return g + ''.join(f'<path d="M{x - w * .32:.1f} {y - h / 2 + h * i / 4:.1f} H{x + w * .5:.1f}"/>' for i in (1, 2, 3)) + '</g>'
+
+
 def straw(x, y, length, colour):
     return f'<path d="M{x} {y} h{length}" stroke="{INK}" stroke-width="10.5" stroke-linecap="round"/><path d="M{x} {y} h{length}" stroke="{colour}" stroke-width="7.5" stroke-linecap="round"/>'
 
 
 TEXT = {
-    'en': dict(fists='Oliver holds up a fist full of loose reeds, and Alice holds up a single reed', rows='The bundles of Alice and Oliver stand in two rows, one against the other, and the loose reeds stand behind them',
-               band='A red band hangs low and wide round some loose reeds. Beside them stands a bundle with a tight band', benno='The bundles of Alice and Benno stand one against the other, and the loose reeds stand behind them',
+    'en': dict(fists='Oliver holds up a fist full of loose reeds, and Alice holds up a single reed. Their bundles stand in the grass behind them', rows='The bundles of Alice and Oliver stand in two rows, one against the other, and the loose reeds stand behind them',
+               band='A red band slips down round nine reeds, because one place in it is empty. Beside them stands a bundle with a tight band', benno='The bundles of Alice and Benno stand one against the other, and the loose reeds stand behind them',
                duck='Oliver looks for something in the grass, and behind him the duck stands on a reed', cloth='Two rows of straws on a table. A cloth lies over the left part, and only the loose straws at the right can be seen'),
-    'vi': dict(fists='Oliver giơ cao một nắm sậy lẻ, Alice giơ lên một cây sậy', rows='Các bó sậy của Alice và Oliver đứng thành hai dãy, bó này đối diện bó kia, sậy lẻ đứng ở cuối dãy',
-               band='Sợi dây đỏ trễ xuống, rộng thùng thình quanh mấy cây sậy lẻ. Bên cạnh là một bó sậy buộc chặt', benno='Các bó sậy của Alice và bác Benno đứng đối diện nhau, sậy lẻ đứng ở cuối dãy',
+    'vi': dict(fists='Oliver giơ cao một nắm sậy lẻ, Alice giơ lên một cây sậy. Các bó của hai bạn dựng trong cỏ phía sau', rows='Các bó sậy của Alice và Oliver đứng thành hai dãy, bó này đối diện bó kia, sậy lẻ đứng ở cuối dãy',
+               band='Sợi dây đỏ tụt xuống quanh chín cây sậy, vì bên trong còn trống một chỗ. Bên cạnh là một bó sậy buộc chặt', benno='Các bó sậy của Alice và bác Benno đứng đối diện nhau, sậy lẻ đứng ở cuối dãy',
                duck='Oliver tìm gì đó trong cỏ, còn sau lưng cậu vịt đứng trên một cây sậy', cloth='Hai dãy ống hút trên bàn. Tấm khăn phủ phần bên trái, chỉ còn thấy các ống hút lẻ ở bên phải'),
 }
 
 
 def draw(lang, t, num):
-    # 1: the two fists
+    # 1: the two fists, and behind them all the bundles in the grass
     s = Sheet(700, 430)
     meadow(s, 200)
-    for name, x, look, arm, height in (('oliver', 170, 1, 30, 118), ('alice', 540, -1, 48, 104)):
+    lying = HAVE['oliver'][0] + HAVE['alice'][0]
+    s.add(*(bundle(262 + 44 * i + (34 if i >= HAVE['oliver'][0] else 0), 400, .56) for i in range(lying)))
+    for name, x, look, arm, height in (('oliver', 130, 1, 30, 118), ('alice', 590, -1, 48, 104)):
         k = 2.3
         hx, hy = hand(x, 470, k, look, arm, height)
         ones = HAVE[name][1]
         s.add(*(reed(hx - (16 if ones > 1 else 0) + 5 * (i - (ones - 1) / 2), hy + 66, 1.75, (16 if ones > 1 else 0) + 6.5 * (i - (ones - 1) / 2)) for i in range(ones)))
-        s.add(kit.person(name, x, 470, k, look, arm))
-        s.add(f'<ellipse cx="{hx}" cy="{hy}" rx="{26 if ones > 1 else 13}" ry="13" fill="{kit.SKIN}" stroke="{INK}" stroke-width="1.5"/>')
+        s.add(kit.person(name, x, 470, k, look, arm), fist(hx, hy, k, ones > 1))
     s.save('01', lang, t['fists'])
 
     # 2: bundle against bundle
@@ -78,15 +99,10 @@ def draw(lang, t, num):
     s = Sheet(700, 430)
     s.rect(0, 0, 700, 430, '#bcd6a0')
     s.rect(0, 392, 700, 38, '#a6c68b')
-    n = HAVE['oliver'][1]
-    s.path('M110 332 C110 306 390 306 390 332', stroke='#8f2d22', width=20, opacity=0)
-    s.add(*(reed(250 + 23 * (i - (n - 1) / 2), 400, 2.5, 1.6 * (i - (n - 1) / 2)) for i in range(n)))
-    d = 'M110 332 C110 372 390 372 390 332'
-    s.path(d, stroke='#8f2d22', width=24, opacity=0, extra='stroke-linecap="round"')
-    s.path(d, stroke='#cf4a3c', width=19, opacity=0, extra='stroke-linecap="round"')
-    for x in (84, 416):
-        s.arrow(x, 206, x, 300, RUST, 5, head=18)
-    s.add(bundle(560, 400, 2.1))
+    nine(s, 216, 404, 2.35)
+    for x in (110, 334):
+        s.arrow(x, 176, x, 262, RUST, 5, head=18)
+    s.add(bundle(520, 404, 2.35))
     s.save('03', lang, t['band'])
 
     # 4: Alice and Benno
