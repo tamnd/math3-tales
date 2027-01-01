@@ -206,7 +206,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 12.3 | Can It Get Everywhere? | Nó có tới được khắp nơi? | A walk that only goes around the ring is on even places on even nights. The garden, where it may stay, breaks this rhythm |
 | 12.4 | How Long until the Garden? | Bao lâu thì tới vườn? | They look only at the first step and get the answer from itself |
 | 12.5 | Does It Come Back? | Nó có trở lại không? | On a street a fair walk comes back for sure, and on a net of streets too. With one direction more it can get lost |
-| 12.6 | Weights That Stay | Những trọng lượng đứng yên | They look for five weights that a night does not change. 2/5 for the garden, and 3/20 for each of the others |
+| 12.6 | Weights That Stay | Những trọng số đứng yên | They look for five weights that a night does not change. 2/5 for the garden, and 3/20 for each of the others |
 | 12.7 | Two Paper Tigers | Hai con cọp giấy | They let two paper tigers walk, one from the garden and one from the long run. Once they meet, they go on together. So the beginning is forgotten |
 | 12.8 | Three Nights, One Bowl of Milk | Ba đêm, một bát sữa | Forward and backward the long run looks the same. Murloda wants to leave a bowl of milk for three nights. They compare all plans, and the best one has no running in it |
 
