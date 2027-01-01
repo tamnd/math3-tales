@@ -131,7 +131,7 @@ Viên hải quan kẻ thêm hai ô trống vào sổ và trả tiền cho cả b
 ::: {.verse}
 **Cái thước thật thà**
 
-| Đứng yên thì thước báo không,
+| Đứng yên, thước báo số không,
 | Rời đi một bước, số trong thước đầy.
 | Nhân đôi chuyến, số nhân ngay,
 | Đường về cũng chỉ dài tày đường đi.
