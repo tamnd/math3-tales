@@ -117,7 +117,7 @@ def draw(lang, t, num):
     s = Sheet(700, 530)
     cloth(s)
     at = board(s)
-    a, b = at(2, 1)[1] - 26.5 * K, Y + h / 2 + 26
+    a, b = at(2, 1)[1] - 24 * K, Y + h / 2 + 26
     assert a > at(1, 1)[1] + 19.5 * K
     s.add(above(X, (a + b) / 2 + 2, w + 40, b - a, 180))
     s.save('05', lang, t['turned'])
