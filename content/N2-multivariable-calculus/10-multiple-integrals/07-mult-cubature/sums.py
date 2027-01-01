@@ -77,6 +77,13 @@ if __name__ == '__main__':
     # one grain says 12 or 0, and the lake has 5
     assert (5 * 7**2 + 7 * 5**2) / 12 == 35 and round(sqrt(35), 1) == 5.9
     assert [round(usual(n), 2) for n in (100, 400, 1600, 6400)] == [.59, .3, .15, .07]
+    assert 5 * 7 * 7 - 7 * 7 * 5 == 0 == 5 * -5 * 7 + 7 * 5 * 5
+    # the grains alone: the share p instead of 5/12
+    assert round(12 * sqrt(.4 * .6 / 100), 2) == .59
+    assert all(isclose(p * (12 * (1 - p))**2 + (1 - p) * (12 * p)**2, 144 * p * (1 - p)) for p in (.4, .38, 5 / 12))
+    # Figure 2: nine of the first twenty throws lie outside the band
+    r = random.Random(7)
+    assert sum(abs(area(100, sum(wet(*s) for s in throw(r, 100))) - 5) > usual(100) for _ in range(20)) == 9
     # twenty throws of each size: about two thirds lie within one usual mistake
     near = [abs(area(n, sum(wet(*s) for s in throw(r, n))) - 5) < usual(n) for r in (random.Random(s) for s in range(100, 200)) for n in (100, 400)]
     assert 120 < sum(near) < 150
@@ -90,6 +97,11 @@ if __name__ == '__main__':
     grid = [100 * exp((i + .5) / 400 + (j + .5) / 400) for i in range(400) for j in range(400)]
     mean = sum(grid) / len(grid)
     assert isclose(sqrt(sum((g - mean)**2 for g in grid) / len(grid)), SPREAD, rel_tol=1e-3)
+    # the fullest of ten rooms: a hundred winters, and the exact mean 10/11
+    r = random.Random(SEED)
+    full = [max(r.random() for _ in range(10)) for _ in range(100)]
+    mean = sum(full) / 100
+    assert round(mean, 2) == .91 == round(10 / 11, 2) and round(sqrt(sum((h - mean)**2 for h in full) / 100) / 10, 2) == .01
     # many directions
     assert [2**n for n in (1, 2, 3, 10, 20)] == [2, 4, 8, 1024, 1048576]
     assert [2**(n // 2) for n in (2, 4, 10, 20)] == [2, 4, 32, 1024]

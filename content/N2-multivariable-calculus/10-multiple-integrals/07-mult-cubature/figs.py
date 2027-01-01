@@ -14,14 +14,14 @@ TEXT = {
     'en': dict(
         east='km to the east, x', north='km to the north, y', hits='{} on the lake', alice='even throw', oliver='hand low in the middle', truth='5.00', grains='{} grains', area='area, km²',
         less='too little', more='too much', gap='the gap', board='board', snow='snow', line='line', square='square', cube='cube', dirs='{} directions', net='net', throw='throw',
-        road=[('Grain on a map', 'share of the grains'), ('Monte Carlo', 'mean height × floor'), ('Usual mistake', 'σ divided by √N'), ('An even hand', 'else it goes wrong'),
+        road=[('Grain on a map', 'share of the grains'), ('Monte Carlo', 'mean height × floor'), ('Usual mistake', 'shrinks like 1/√N'), ('An even hand', 'else it goes wrong'),
               ('Middle points', 'only the bend is left'), ('Many directions', 'now the throw is cheap')],
         titles=['A hundred grains on the map of the lake', 'The band of the usual mistake', 'An even throw and an uneven throw', 'The slant cancels in each field', 'Two rods in each direction',
                 'The price of half the mistake', 'The road of the tale']),
     'vi': dict(
         east='km về đông, x', north='km về bắc, y', hits='{} hạt trên hồ', alice='ném đều', oliver='tay giữ thấp ở giữa', truth='5,00', grains='{} hạt', area='diện tích, km²',
         less='thiếu', more='thừa', gap='khe hở', board='tấm ván', snow='mặt tuyết', line='đoạn thẳng', square='hình vuông', cube='hình lập phương', dirs='{} hướng', net='lưới', throw='ném',
-        road=[('Thóc trên bản đồ', 'tỉ lệ hạt trúng hồ'), ('Monte Carlo', 'cao trung bình × sàn'), ('Sai số thường gặp', 'σ chia cho √N'), ('Rơi cho đều', 'nếu không là sai'),
+        road=[('Thóc trên bản đồ', 'tỉ lệ hạt trúng hồ'), ('Monte Carlo', 'cao trung bình × sàn'), ('Sai số thường gặp', 'nhỏ dần như 1/√N'), ('Rơi cho đều', 'nếu không là sai'),
               ('Các điểm giữa', 'chỉ còn lại độ cong'), ('Nhiều hướng', 'giờ thì ném rẻ hơn')],
         titles=['Một trăm hạt thóc trên bản đồ cái hồ', 'Dải sai số thường gặp', 'Ném đều và ném không đều', 'Trong mỗi ô, độ nghiêng tự bù trừ', 'Mỗi hướng hai que',
                 'Cái giá để sai số còn một nửa', 'Con đường của truyện']),
@@ -123,7 +123,7 @@ def twos(t, num):
     for i in (.25, .75):
         for j in (.25, .75):
             s.dot(*m(i, j), ORANGE, 7)
-    r = Room(s, 490, 168, 90, 100)
+    r = Room(s, 493, 173, 90, 100, tilt=19)
     r.box(0, 0, 1, 1, 1, opacity=.35, colour=BLUE, strength=.1)
     for i in (.25, .75):
         for j in (.75, .25):
