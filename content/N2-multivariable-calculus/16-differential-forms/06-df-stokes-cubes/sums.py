@@ -45,7 +45,8 @@ def mid(f, n=400):
 if __name__ == '__main__':
     # square: x^2 y dy, and x y^2 dx with the minus
     assert isclose(mid(lambda y: mid(lambda x: 2 * x * y, 40), 40), .5) and isclose(mid(lambda y: y), .5)
-    assert [F(y, 4) for y in (1, 2, 3)] == [.25, .5, .75]
+    # a row with both ends kept: f = (1 + x) y, slope y in the direction of x
+    assert all(F(2) * y - 1 * y == y for y in (F(1, 4), F(1, 2), F(3, 4)))
     assert isclose(-mid(lambda x: x), -.5)
     # the sign of each side, in the order of the directions left over, is (-1)^(i + a)
     e = ((1, 0, 0), (0, 1, 0), (0, 0, 1))

@@ -9,10 +9,11 @@ TEXT = {
         gone='the middle goes', inside='inside', edge='edge', left='+ right end, − left end',
         corner='lifted by 1', walked='t = 1, walked backwards',
         tray='the tray', disc='outside', names=('r', 'θ'), sides=('r = 1', 'θ = 2π', 'r = 0', 'θ = 0'), cancel='cancel', point='r = 0: a point', circle='r = 1: the circle',
+        front='in front', back='behind',
         rods='24 entries, 12 rods', out='seen from outside',
-        road=[('Rows', 'only the ends remain'), ('One pair of sides', 'at a time'), ('Six signs', '(−1)^(i + α)'), ('Bent things', 'proved on flat paper'), ('The whole piece', 'no place missing'), ('Twelve rods', 'there and back')],
+        road=[('Rows', 'only the ends remain'), ('One pair of sides', 'at a time'), ('Six signs', '(−1)^(i + a)'), ('Bent things', 'proved on flat paper'), ('The whole piece', 'no place missing'), ('Twelve rods', 'there and back')],
         titles=['Left a square with five rows, each with a minus at its left end and a plus at its right end; right the edge of the square, walked counterclockwise, with one half on the right side and 0 on the others',
-                'A cube pulled apart into six sides with their signs: plus for x = 1, y = 0 and z = 1, minus for x = 0, y = 1 and z = 0',
+                'On the left a cube with the three sides in front, x = 1 with plus, y = 1 with minus and z = 1 with plus; on the right the same cube without them, and inside it the sides x = 0 with minus, y = 0 with plus and z = 0 with minus',
                 'A square net bent in space with one corner lifted; its edge has arrows, and the edge at the back is coloured',
                 'Left a rectangle with four sides in different colours, right a disc: the right side becomes the circle, bottom and top lie on one spoke with two arrows, the left side is the middle point',
                 'The unfolded cube: six squares with four arrows each, walked counterclockwise, and the numbers 1 to 12, each of them on two squares with opposite arrows',
@@ -21,10 +22,11 @@ TEXT = {
         gone='khúc giữa mất đi', inside='phía trong', edge='biên', left='+ đầu phải, − đầu trái',
         corner='được nâng lên 1', walked='t = 1, đi ngược',
         tray='cái khay', disc='ngoài kia', names=('r', 'θ'), sides=('r = 1', 'θ = 2π', 'r = 0', 'θ = 0'), cancel='triệt tiêu', point='r = 0: một điểm', circle='r = 1: đường tròn',
+        front='phía trước', back='phía sau',
         rods='24 dòng, 12 cạnh', out='nhìn từ ngoài vào',
-        road=[('Từng hàng', 'chỉ còn lại hai đầu'), ('Một cặp mặt', 'cho mỗi lần'), ('Sáu dấu', '(−1)^(i + α)'), ('Vật cong', 'chứng minh trên giấy phẳng'), ('Cả mảnh', 'không thiếu chỗ nào'), ('Mười hai cạnh', 'một lượt đi, một lượt về')],
+        road=[('Từng hàng', 'chỉ còn lại hai đầu'), ('Từng cặp mặt', 'mỗi lần một cặp'), ('Sáu dấu', '(−1)^(i + a)'), ('Vật cong', 'chứng minh trên giấy phẳng'), ('Cả mảnh', 'không thiếu chỗ nào'), ('Mười hai cạnh', 'một lượt đi, một lượt về')],
         titles=['Bên trái là hình vuông với năm hàng, mỗi hàng có dấu trừ ở đầu trái và dấu cộng ở đầu phải; bên phải là biên của hình vuông, đi ngược chiều kim đồng hồ, với một phần hai ở cạnh phải và 0 ở các cạnh khác',
-                'Khối lập phương tách thành sáu mặt với dấu của chúng: cộng cho x = 1, y = 0 và z = 1, trừ cho x = 0, y = 1 và z = 0',
+                'Bên trái là khối lập phương với ba mặt phía trước, x = 1 dấu cộng, y = 1 dấu trừ và z = 1 dấu cộng; bên phải là khối ấy khi đã bỏ ba mặt này, bên trong thấy các mặt x = 0 dấu trừ, y = 0 dấu cộng và z = 0 dấu trừ',
                 'Tấm lưới vuông uốn cong trong không gian với một góc được nâng lên; biên có các mũi tên, và cạnh phía sau được tô màu',
                 'Bên trái là hình chữ nhật với bốn cạnh khác màu, bên phải là đĩa tròn: cạnh phải thành đường tròn, cạnh dưới và cạnh trên nằm trên một nan hoa với hai mũi tên, cạnh trái là điểm giữa',
                 'Khối lập phương trải phẳng: sáu hình vuông, mỗi hình có bốn mũi tên đi ngược chiều kim đồng hồ, và các số từ 1 đến 12, mỗi số nằm ở hai hình vuông với mũi tên ngược nhau',
@@ -64,17 +66,17 @@ def rows(t, num):
 
 
 def lump(t, num):
-    s = Sheet(700, 420)
-    at, g = view(345, 226, 104), .88
-    order = ((0, 0), (1, 0), (2, 0), (0, 1), (1, 1), (2, 1))
-    for i, a in order:
-        corner, u, v = NET[i, a]
-        move = tuple((g if a else -g) * (j == i) for j in range(3))
-        q = [add(add(corner, move), w) for w in ((0, 0, 0), u, add(u, v), v)]
-        plus = (i + a) % 2 == 1
-        s.poly([at(*p) for p in q], '#fbe6d2' if plus else '#dfe9f2', INK, 1.5, opacity=.94)
-        m = at(*(sum(p[j] for p in q) / 4 for j in range(3)))
-        s.text(m[0], m[1] + 2, f"{'xyz'[i]} = {a}", bold=True, size=17), s.text(m[0], m[1] + 26, '+' if plus else '−', ORANGE if plus else BLUE, bold=True, size=26)
+    s = Sheet(700, 330)
+    for x0, a, name in ((190, 1, 'front'), (510, 0, 'back')):
+        at = view(x0, 205, 165)
+        for i in range(3):
+            corner, u, v = NET[i, a]
+            q = [add(corner, w) for w in ((0, 0, 0), u, add(u, v), v)]
+            plus = (i + a) % 2 == 1
+            s.poly([at(*p) for p in q], '#fbe6d2' if plus else '#dfe9f2', INK, 2)
+            m = at(*(sum(p[j] for p in q) / 4 for j in range(3)))
+            s.text(m[0], m[1] - 2, f"{'xyz'[i]} = {a}", bold=True, size=18), s.text(m[0], m[1] + 24, '+' if plus else '−', ORANGE if plus else BLUE, bold=True, size=28)
+        s.text(x0 + 10, 26, t[name], bold=True, size=18)
     return s
 
 
@@ -147,10 +149,9 @@ def slips(t, num):
         hidden = (0, 0, 0) in (p, q)
         s.line(*at(*p), *at(*q), GREY if hidden else INK, 1.3 if hidden else 2, dash='4 4' if hidden else '')
     for k, (p, q) in enumerate(RODS):
-        if (0, 0, 0) in (p, q):
-            continue
-        x, y = at(*((b + c) / 2 for b, c in zip(p, q, strict=True)))
-        s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="10" fill="#fff"/>'), s.text(x, y + 5, str(k + 1), size=14, bold=True)
+        w = {0: .3, 1: .74}.get(k, .5)
+        x, y = at(*(b + w * (c - b) for b, c in zip(p, q, strict=True)))
+        s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="10" fill="#fff"/>'), s.text(x, y + 5, str(k + 1), GREY if (0, 0, 0) in (p, q) else INK, size=14, bold=True)
     return s
 
 
