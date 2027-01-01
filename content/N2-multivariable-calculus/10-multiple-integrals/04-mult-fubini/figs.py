@@ -17,12 +17,12 @@ TEXT = {
         titles=['The long room and two ways to cut', 'Three cuts to the north', 'The volume as the area under A(x)', 'Three cuts to the east', 'The areas of the cuts between two sums',
                 'Cuts of one shape through the blue room', 'A heap and a pit at one corner', 'The road of the tale']),
     'vi': dict(
-        east='về đông, x', north='về bắc, y', map='Sàn nhìn từ trên', alice='Alice', oliver='Oliver', paper='các nhát cắt trên giấy', area='diện tích nhát cắt, A(x)', areab='diện tích nhát cắt, B(y)',
+        east='về đông, x', north='về bắc, y', map='Sàn phòng nhìn từ trên', alice='Alice', oliver='Oliver', paper='các mặt cắt trên giấy', area='diện tích mặt cắt, A(x)', areab='diện tích mặt cắt, B(y)',
         below='các hộp dưới', above='các hộp trên', total='diện tích 2,8', at='x = {}', aty='y = {}', square='{} m²', f='chiều cao, dm', snow='tuyết', pit='hố',
-        road=[('Một nhát cắt', 'x đứng yên, y chạy'), ('Diện tích A(x)', 'tích phân bình thường'), ('Cộng các lát', 'tích phân lặp'), ('Cộng hàng hay cột', 'cùng một tổng'),
+        road=[('Một mặt cắt', 'x đứng yên, y chạy'), ('Diện tích A(x)', 'tích phân bình thường'), ('Cộng các lát', 'tích phân lặp'), ('Cộng hàng hay cột', 'cùng một tổng'),
               ('Định lý Fubini', 'hai thứ tự, một số'), ('Không bị chặn', 'phải coi chừng thứ tự')],
-        titles=['Căn phòng dài và hai cách cắt', 'Ba nhát cắt về phía bắc', 'Thể tích là diện tích dưới A(x)', 'Ba nhát cắt về phía đông', 'Diện tích các nhát cắt nằm giữa hai tổng',
-                'Các nhát cắt cùng một dáng qua căn phòng xanh', 'Một đống tuyết và một cái hố ở cùng một góc', 'Con đường của truyện']),
+        titles=['Căn phòng dài và hai cách cắt', 'Ba mặt cắt theo hướng bắc', 'Thể tích là diện tích dưới A(x)', 'Ba mặt cắt theo hướng đông', 'Diện tích các mặt cắt nằm giữa hai tổng',
+                'Các mặt cắt cùng một dáng của căn phòng xanh', 'Một đống tuyết và một cái hố ở cùng một góc', 'Con đường của truyện']),
 }
 
 
@@ -124,9 +124,9 @@ def cuts_east(t, num):
     s.poly([at(0, 0), *curve, at(1, 0)], ORANGE, None, 0, .28)
     s.curve(curve, ORANGE, 3)
     for y in (.5, 1):
-        s.line(*at(y, 0), *at(y, area_east(y)), INK, 1, '4 4')
+        s.line(*at(y, 1.25 if y < 1 else 0), *at(y, area_east(y)), INK, 1, '4 4')
         s.line(*at(0, area_east(y)), *at(y, area_east(y)), INK, 1, '4 4')
-    s.text(at(.25, 0)[0], at(0, 1)[1], t['total'], bold=True)
+    s.text(at(.5, 0)[0], at(0, .75)[1], t['total'], bold=True)
     s.text(442, 48, t['areab'], at='start', size=15)
     s.text(684, 305, 'y', italic=True, at='start')
     return s
@@ -188,6 +188,8 @@ def corner(t, num):
         s.curve(curve, colour, 2.6)
         s.text(at(.45, 0)[0], at(0, sign * .36)[1] + 5, name + (': π/4' if sign > 0 else ': −π/4'), bold=True)
     s.text(at(1, 0)[0] + 8, 206, num(1), GREY, at='start', size=14)
+    s.text(at(1, 0)[0] + 27, 178, 'x', BLUE, italic=True, bold=True)
+    s.text(at(1, 0)[0] + 27, 209, 'y', ORANGE, italic=True, bold=True)
     return s
 
 

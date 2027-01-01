@@ -33,7 +33,7 @@ $$A(x)=\int_0^1(1.2+0.4x-0.6y^2)\,dy=1+0.4x$$
 |---|---:|---:|---:|---:|---:|
 | Area $A(x)$ in square metres | 1 | 1.2 | 1.4 | 1.6 | 1.8 |
 
-![Figure 2. Three cuts to the north, at x = 0, x = 1 and x = 2. On the right the same three outlines on paper, with their areas.](figs/02-en.svg)
+![Figure 2. Three cuts to the north, at x = 0, x = 1 and x = 2. On the right the same three outlines on paper, with their areas A(x).](figs/02-en.svg)
 
 "Very pretty," said the milkman. "But a cut has no thickness, so it holds no snow. How many nothings do I have to add until I get a room?"
 
@@ -75,13 +75,15 @@ She went back to the boxes. Draw a small net with two strips to the east and two
 | $y$ from $0$ to $\frac12$ | 0.525 and 0.800 | 0.725 and 1.000 | 1.250 and 1.800 |
 | Column together | 0.825 and 1.525 | 1.225 and 1.925 | 2.050 and 3.450 |
 
-Look at the first column. It is the slab from $x=0$ to $x=1$. Each of Alice's cuts in this slab goes through the two boxes below, and it lies inside the two boxes above. The slab is $1$ metre thick, so the boxes have the same number of cubic metres as a cut through them has square metres. Whatever $x$ she chooses there, the area $A(x)$ is at least $0.825$ and at most $1.525$. In the second column $A(x)$ lies between $1.225$ and $1.925$. If one adds the slices, the sum is therefore caught between the sums of the columns, and these make the lower and the upper sum of the whole net:
+Look at the first column. It is the slab from $x=0$ to $x=1$. Each of Alice's cuts in this slab goes through the two boxes below, and it lies inside the two boxes above. The slab is $1$ metre thick, so the boxes have the same number of cubic metres as a cut through them has square metres. Whatever $x$ she chooses there, the area $A(x)$ is at least $0.825$ and at most $1.525$. So the area under the line $A(x)$ above this strip, which is $1$ wide, also lies between $0.825$ and $1.525$. In the second column everything lies between $1.225$ and $1.925$. Now add the two columns:
 
-$$2.05\le\int_0^2A(x)\,dx\le3.45$$
+$$1\cdot0.825+1\cdot1.225=2.05\ \le\ \int_0^2A(x)\,dx\ \le\ 1\cdot1.525+1\cdot1.925=3.45$$
+
+These two numbers are the lower and the upper sum of the whole net.
 
 ![Figure 5. The areas A(x) between the two columns of boxes. In each strip the line stays above the lower step and below the upper step.](figs/05-en.svg)
 
-Oliver's cuts run through the rows. His sum is caught between the sums of the rows, and these too make $2.05$ and $3.45$, because a table has the same total whether one adds it by rows or by columns. Nobody doubts this in a shop.
+Oliver's cuts run through the rows. His sum is caught between the sums of the rows, and these too make $2.05$ and $3.45$, because a table has the same total whether one adds it by rows or by columns.
 
 Now take finer and finer nets. In each of them the volume, Alice's sum and Oliver's sum lie between the same two numbers. If $f$ is integrable, these numbers come as close together as one likes. There is no room for three different values, so all three are equal. This is **Fubini's theorem**. It asks for two things: that $f$ is integrable, and that each cut has an area. For a continuous height both are true.
 
@@ -92,7 +94,7 @@ The milkman had remembered it at last: it agrees with both.
 
 | "We cut to the north!" "No, we cut to the east!"
 |     They pulled, and the knife did not go.
-| The cat looked at both of them, moved not the least,
+| The cat had expected a slice for a feast,
 |     And slept on the uncut snow.
 |
 | So first they went one way, and then they went back,
@@ -129,11 +131,13 @@ On the side of the diagonal where $x$ is larger there is snow, and on the other 
 | $(0.2,\ 0.1)$ | 12 | $(0.1,\ 0.2)$ | $-12$ |
 | $(0.1,\ 0)$ | 100 | $(0,\ 0.1)$ | $-100$ |
 
-Alice cuts to the north. At a place $x>0$ the area of her cut is $\frac1{1+x^2}$. You can check this: the function $\frac y{x^2+y^2}$ has the derivative $f(x,y)$ with respect to $y$, and it grows from $0$ to $\frac1{x^2+1}$. All her cuts are positive, and together they give $\int_0^1\frac{dx}{1+x^2}=\frac\pi4\approx0.785$. Oliver cuts to the east. He sees the mirror image, so all his cuts are negative, and together they give $-\frac\pi4$. Each of them has calculated correctly.
+Alice cuts to the north. At a place $x>0$ the area of her cut is $\frac1{1+x^2}$. You can check this: the function $\frac y{x^2+y^2}$ has the derivative $f(x,y)$ with respect to $y$. It is $0$ at $y=0$ and $\frac1{x^2+1}$ at $y=1$, and the area is the difference of these two values. All her cuts are positive, and together they give $\int_0^1\frac{dx}{1+x^2}=\frac\pi4\approx0.785$. Oliver cuts to the east. He sees the mirror image, so all his cuts are negative, and together they give $-\frac\pi4$. Each of them has calculated correctly.
 
-![Figure 7. Left: snow (blue) below the diagonal, the pit (orange) above it. Each ring between two dashed arcs holds 0.35 of snow and 0.35 of pit. Right: the areas of Alice's cuts and of Oliver's.](figs/07-en.svg)
+![Figure 7. Left: snow (blue) below the diagonal, the pit (orange) above it. Each ring between two dashed arcs holds 0.35 of snow and 0.35 of pit. Right: the areas of Alice's cuts, above the place x, and of Oliver's, below the place y.](figs/07-en.svg)
 
-What went wrong is hidden in the corner. Take the ring of places whose distance from the corner is between $\frac12$ and $1$. It holds about $0.35$ cubic metres of snow and a pit of the same size. The next ring, from $\frac14$ to $\frac12$, is smaller, but the heap in it is higher, and it holds just as much. So does the next one, and the next. (These volumes were calculated elsewhere.) There are rings without end, so there is endless snow and an endless pit, and "endless minus endless" can be anything. It depends on the order in which one meets the pieces. The height has no bound near the corner, so $f$ is not integrable, and Fubini's theorem has promised nothing.
+What went wrong is hidden in the corner. Take the ring of places whose distance from the corner is between $\frac12$ and $1$. It holds about $0.35$ cubic metres of snow, as a machine found with small boxes, and a pit of the same size. Now go halfway from each place to the corner, and you are in the next ring, from $\frac14$ to $\frac12$. There $x^2-y^2$ is a quarter of what it was and $(x^2+y^2)^2$ is a sixteenth, so the snow is four times as high. For example, from $(0.2,\ 0)$ to $(0.1,\ 0)$ the height goes from $25$ to $100$. But all lengths on the floor are halved, so the ring has a quarter of the area. Four times as high on a quarter of the floor is the same volume. So each ring holds as much as the one before.
+
+There are rings without end, so there is endless snow and an endless pit, and "endless minus endless" can be anything. It depends on the order in which one meets the pieces. The height has no bound near the corner, so $f$ is not integrable, and Fubini's theorem has promised nothing.
 
 ## The road so far
 

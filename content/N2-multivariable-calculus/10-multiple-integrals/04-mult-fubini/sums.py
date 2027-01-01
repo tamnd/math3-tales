@@ -62,7 +62,7 @@ if __name__ == '__main__':
     assert round((e - 1)**2, 3) == 2.952 and round(e - 1, 3) == 1.718
     assert isclose(middle(lambda x: middle(lambda y: exp(x + y), 0, 1, 200), 0, 1, 200), (e - 1)**2, rel_tol=1e-4)
     # the heap and the pit
-    assert [round(pit(*p), 6) for p in ((.5, 0), (.1, 0), (.2, .1), (.1, .2), (0, .1))] == [4, 100, 12, -12, -100]
+    assert [round(pit(*p), 6) for p in ((.5, 0), (.2, 0), (.1, 0), (.2, .1), (.1, .2), (0, .1))] == [4, 25, 100, 12, -12, -100]
     for x in (1, .5, .2):
         assert isclose(middle(lambda y, x=x: pit(x, y), 0, 1, 20000), 1 / (1 + x * x), rel_tol=1e-5)
         assert isclose(middle(lambda t, x=x: pit(t, x), 0, 1, 20000), -1 / (1 + x * x), rel_tol=1e-5)
