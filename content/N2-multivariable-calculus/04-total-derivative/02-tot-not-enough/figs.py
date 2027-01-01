@@ -22,7 +22,7 @@ TEXT = {
                 'On the left three straight lines from O cross the crest at 1, 0.3 and 0.1. On the right the heights on the lines, each with its highest point there',
                 'Five steps: two cuts, a diagonal, all straight lines, the ant, what is missing']),
     'vi': dict(
-        N='B', E='Đ', map='bản đồ', model='mô hình, 20 cm × 20 cm', ways=['về đông', 'về bắc', 'về đông bắc', 'về đông nam'], cm='cm',
+        N='bắc', E='đông', map='bản đồ', model='mô hình, 20 cm × 20 cm', ways=['về đông', 'về bắc', 'về đông bắc', 'về đông nam'], cm='cm',
         rise='5 cm', lines=['m = 1', 'm = 0,3', 'm = 0,1'], crest='sống núi y = x²', side='sang đông, mỗi đơn vị 10 cm', high='độ cao, cm', slope='độ dốc',
         road=[('Hai nhát cắt', 'độ dốc 0 và 0'), ('Đường chéo', '5 cm, đến sát O'), ('Mọi đường thẳng', 'đường nào cũng hạ về 0'), ('Con kiến', 'trên y = x²: 5 cm'), ('Còn thiếu gì?', 'một phép thử cho mọi lối')],
         titles=['Một mô hình vuông có hai sống núi và hai rãnh gặp nhau ở điểm giữa O. Bên cạnh là bản đồ có các đường mức là những tia từ O',
@@ -84,7 +84,7 @@ def title(s, t, x, y, key):
 def one(s, t, num):
     q = body(s, 188, 180, rays(), first)
     q.dot(0, 0, 0, '#b3261e', 5)
-    q.text((0, 0, 0), 'O', -13, 5, bold=True)
+    q.text((0, 0, 0), 'O', -13, 5, colour='#b3261e', bold=True)
     title(s, t, 188, 378, 'model')
     m = Map(s, 530, 184, 130, (-1, 1), (-1, 1))
     for i in range(24):
@@ -101,7 +101,7 @@ def one(s, t, num):
     m.dot(0, 0, '#b3261e', 6)
     a, b = m.at(0, 0)
     s.rect(a + 12, b - 42, 20, 20, SNOW, r=3, opacity=.9)
-    s.text(a + 22, b - 26, 'O', bold=True)
+    s.text(a + 22, b - 26, 'O', '#b3261e', bold=True)
     title(s, t, 530, 340, 'map')
     compass(s, 640, 358, t, 14)
 
@@ -153,7 +153,7 @@ def four(s, t, num):
     q.curve([(i / 20, (i / 20) ** 2, .5) for i in range(1, 21)], ORANGE, 2.5)
     q.curve([(-i / 20, (i / 20) ** 2, .5) for i in range(1, 21)], ORANGE, 2.5)
     q.dot(0, 0, 0, '#b3261e', 5)
-    q.text((0, 0, 0), 'O', -2, 20, bold=True)
+    q.text((0, 0, 0), 'O', -2, 20, colour='#b3261e', bold=True)
     title(s, t, 188, 378, 'model')
     m = Map(s, 530, 184, 130, (-1, 1), (-1, 1))
     for a in (15, 30, 60, 75):
@@ -168,7 +168,7 @@ def four(s, t, num):
         s.rect(a - 15, b - 11, 30, 22, SNOW, r=3)
         s.text(a, b + 5, num(z), bold=True)
     m.dot(0, 0, '#b3261e', 6)
-    m.text(0, 0, 'O', 15, 24, bold=True)
+    m.text(0, 0, 'O', 15, 24, colour='#b3261e', bold=True)
     title(s, t, 530, 340, 'map')
     compass(s, 640, 358, t, 14)
 

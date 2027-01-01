@@ -48,6 +48,9 @@ if __name__ == '__main__':
     for m in (F(1), F(3, 10), F(1, 10)):
         assert second(m, m * m) == F(1, 2) and all(second(x, m * x) == m * x / (x * x + m * m) for x in STEPS)
         assert max(second(m * i / 20, m * m * i / 20) for i in range(1, 200)) == F(1, 2)
-    # the mountain keeps the law for the step (1, 1): 600, and with the length of the step about 424
+    # a line that is flat enough stands at 5 cm within each distance
+    assert second(F(1, 100), F(1, 10000)) == F(1, 2)
+    for u, v, t in ((1, 2, F(1, 10)), (3, -2, F(1, 7)), (2, 1, F(1, 100))):
+        assert second(t * u, t * v) / t == F(u * u * v) / (t * t * u ** 4 + v * v)
     # question 3: the root of |xy|
     assert all(abs((float(t) * float(t)) ** .5 / float(t) - 1) < 1e-12 for t in STEPS)

@@ -27,19 +27,19 @@ $$z=\frac{xy}{x^2+y^2}\ \text{ for }(x,y)\ne(0,0),\qquad z=0\ \text{ at the midd
 
 Oliver walked over it with a ruler. To the east $y$ is $0$, so the numerator is $0$, and the height is $0$ all the way. To the north $x$ is $0$, and the same happens. On the way to the northeast $x$ and $y$ are the same number $t$. Then the height is $\dfrac{t^2}{2t^2}=\dfrac12$, whatever $t$ is, and half a unit is five centimetres. To the southeast one of the two numbers has the other sign, and the height is $-\frac12$.
 
-| Way from the middle, in both letters | To the east | To the north | To the northeast | To the southeast |
+| Change of each letter that moves | To the east | To the north | To the northeast | To the southeast |
 |---|---:|---:|---:|---:|
 | 10 cm | 0 | 0 | 5 cm | −5 cm |
 | 1 cm | 0 | 0 | 5 cm | −5 cm |
 | 1 mm | 0 | 0 | 5 cm | −5 cm |
 
-The first column says by how much the letters change, so "1 cm" to the northeast means one to the east and one to the north. The rows are all the same. The ridge does not come down when it comes near the middle. It stays at five centimetres up to the last grain of plaster, and then there is nothing under it.
+To the east only $x$ moves, and to the north only $y$. To the northeast both move, so "1 cm" means one centimetre to the east and one to the north. The rows are all the same. The ridge does not come down when it comes near the middle. It stays at five centimetres up to the last grain of plaster, and then there is nothing under it.
 
 ![Figure 2. Four cuts through the middle of the first model. The cuts to the east and to the north are level. On the two diagonals the height jumps at O, where a single point lies at 0.](figs/02-en.svg)
 
 ## The certificate was true
 
-The head office had made no mistake, and this was the alarming part. On the cut to the east the plaster is level, so the partial derivative with respect to $x$ is $0$ at the middle. On the cut to the north it is the same. Both numbers on the certificate were right. They had been found on two thin lines, and about the rest of the plaster they said nothing.
+The head office had made no mistake. On the cut to the east the plaster is level, so the partial derivative with respect to $x$ is $0$ at the middle. On the cut to the north it is the same. Both numbers on the certificate were right. They had been found on two thin lines, and about the rest of the plaster they said nothing.
 
 What is the slope to the northeast, then? One divides the rise by the way, as in 4.1, and lets the way get short. Let us count the way in the length of the cut itself. However short it is, the rise from O is five centimetres.
 
@@ -65,15 +65,22 @@ $$z=\frac{x^2y}{x^4+y^2}\ \text{ for }(x,y)\ne(0,0),\qquad z=0\ \text{ at the mi
 
 To the east and to the north the numerator is $0$ again, so these two slopes are $0$. On the diagonal one puts $t$ for both letters. Then the height is $\dfrac{t^3}{t^4+t^2}$, and after one divides above and below by $t^2$ it is $\dfrac{t}{t^2+1}$. For $t=0.1$ this is about $0.099$, and for $t=0.01$ about $0.01$. So the height goes down to $0$, and there is no jump on this line. Divided by $t$, it is $\dfrac1{t^2+1}$, and this goes to $1$. For each step $(1,1)$ the ground rises by $1$.
 
-The same works for a step $(u_1,u_2)$ in any direction with $u_2$ not $0$: the rise for each step is $\dfrac{u_1^2}{u_2}$. So the second certificate was true as well, and for all lines at once.
+The same works for a step $(u_1,u_2)$ in any direction with $u_2$ not $0$. After $t$ such steps $x$ is $tu_1$ and $y$ is $tu_2$. One puts this into the rule and divides above and below by $t^2$. Then one divides the height by $t$:
 
-Then the ant came. The sweet tea had called her. She walked up from the edge of the model, and since she carried no ruler, she did not walk straight. She kept to a crest that bent like a bow, on the line $y=x^2$. On it the height is
+$$\begin{gathered}
+\text{height}=\frac{t^3u_1^2u_2}{t^4u_1^4+t^2u_2^2}=\frac{t\,u_1^2u_2}{t^2u_1^4+u_2^2}\\
+\frac{\text{height}}t=\frac{u_1^2u_2}{t^2u_1^4+u_2^2}\ \longrightarrow\ \frac{u_1^2u_2}{u_2^2}=\frac{u_1^2}{u_2}
+\end{gathered}$$
+
+So the second certificate was true as well, and for all lines at once.
+
+Then an ant came for the sweet tea. She walked up from the edge of the model, and since she carried no ruler, she did not walk straight. She kept to a crest that bent like a bow, on the line $y=x^2$. On it the height is
 
 $$\frac{x^2\cdot x^2}{x^4+(x^2)^2}=\frac{x^4}{2x^4}=\frac12$$
 
-All along her way she was five centimetres up. She was still five centimetres up when one grain lay between her and the middle. She took the last step, fell down the five centimetres, and was not hurt, because an ant is too light for that. But she had found what the head office had missed on all its lines.
+All along her way she was five centimetres up. She was still five centimetres up when one grain lay between her and the middle. She took the last step and fell down the five centimetres. So she found what the head office had missed on all its lines.
 
-![Figure 4. The second model and its map. On the map the orange line is the crest with y = x². The lines of equal height are all parabolas, and all of them run into O.](figs/04-en.svg)
+![Figure 4. The second model and its map. On the map the orange line is the crest y = x², and the blue line is the trench y = −x². The lines of height 0 are the two axes. All other contour lines are parabolas, and all of them run into O.](figs/04-en.svg)
 
 ::: {.verse}
 **The Ant and the Experts**
@@ -91,15 +98,15 @@ All along her way she was five centimetres up. She was still five centimetres up
 
 ## Why no line had noticed
 
-Could one of the infinitely many lines not have warned them? Take the line $y=mx$, which climbs by $m$ for each step to the east. It meets the crest where $mx=x^2$, so at O and at $x=m$, and at no other place. It crosses the crest once, at the full height of $\frac12$. Nearer to O than that, it runs below the crest and goes down quietly to $0$.
+Could one of the infinitely many lines not have warned them? Take the line $y=mx$, which climbs by $m$ for each step to the east. It meets the crest where $mx=x^2$, so at O and at $x=m$, and at no other place. It crosses the crest once, at the full height of $\frac12$. From there to O the ground under the line gets lower and lower, down to $0$.
 
-The line with $m=1$ crosses at $x=1$, the line with $m=0.3$ at $x=0.3$, and the line with $m=0.1$ at $x=0.1$. Each line has a quiet piece near O. But the flatter the line, the shorter its quiet piece, and no piece is short enough for all lines together.
+The line with $m=1$ crosses at $x=1$, the line with $m=0.3$ at $x=0.3$, and the line with $m=0.1$ at $x=0.1$. So each line has a quiet piece near O, which ends before the crest. But the quiet piece of a flatter line is shorter. Let somebody say: "Within $0.05$ of O all lines are low." The line with $m=0.01$ proves him wrong, for it stands at 5 cm at $x=0.01$. The same happens with every other distance, however small.
 
-![Figure 5. Left: three lines and the crest. Each line meets the crest once beside O. Right: the heights on these lines. Each comes down to 0, but each stands at 5 cm a little earlier, the flatter line nearer to O.](figs/05-en.svg)
+![Figure 5. Left: three lines and the crest. Each line meets the crest once beside O. Right: the heights on these lines. Each comes down to 0. The dots show where it is 5 cm high, and for a flatter line this place is nearer to O.](figs/05-en.svg)
 
-This is the whole secret of the model. Each line gives its own promise, "near O I am low", and each line keeps it. But each one has its own idea of what "near" means.
+Each line promises, "Near O I am low", and keeps its promise. But each one has its own idea of what "near" means.
 
-There was one more thing. Oliver had found a law with the third cut in 4.1: one takes the slope to the east as often as one goes east, the slope to the north as often as one goes north, and adds. He tried it on the improved model.
+There was one more thing. Oliver had found a law with the third cut in 4.1: after a step of $u_1$ to the east and $u_2$ to the north, the rise is $u_1$ times the slope to the east plus $u_2$ times the slope to the north. He tried it on the improved model.
 
 | Step | The law expects | The cut shows |
 |---|---:|---:|
@@ -108,22 +115,22 @@ There was one more thing. Oliver had found a law with the third cut in 4.1: one 
 | (1, 1) | 0 + 0 = 0 | 1 |
 | (1, 2) | 0 + 2 · 0 = 0 | 1/2 |
 
-On the mountain the law was right, and here it is wrong. So it was not a law for everything that has slopes. Something holds the slopes of the mountain together, and the slopes of this model are only a heap of numbers, one for each line.
+For the third cut through the mountain the law was right, and here it is wrong. So it is not a law for everything that has slopes. Something holds the slopes of the mountain together, and it is missing here.
 
 | At the middle | First model | Second model |
 |---|---|---|
 | Slope to the east and to the north | yes, 0 and 0 | yes, 0 and 0 |
 | Slope along every straight line | no | yes |
-| Slopes add up by the law | there is nothing to add to | no |
+| Slopes add up by the law | no slope to compare with | no |
 | Continuous | no | no |
 
 ## The road so far
 
-![Figure 6. Each test asked along more ways than the one before. The ant came along a way that nobody had asked about.](figs/06-en.svg)
+![Figure 6. Each test uses more ways than the one before. The ant came along a way that no test had used.](figs/06-en.svg)
 
 Edmund wrote to the head office. He enclosed the thimble as evidence. The answer came on a postcard: *Kindly keep your ants off the model.*
 
-He sighed, took the rubber stamp *Two slopes know everything*, and cut a line through it with his plaster wire. One cannot ask the ground line by line, for each line answers for itself alone. One would have to lay something on it that asks all ways at once, the straight ones and the bent ones, and with the same "near" for all of them.
+He sighed, took the rubber stamp *Two slopes know everything*, and cut a line through it with his plaster wire. One cannot ask the ground line by line, for each line answers for itself alone. One would have to lay something on it that tests all ways at once, the straight ones and the bent ones, with the same "near" for all of them.
 
 He looked round his shop. Behind the door leaned a stack of boards. What happens if one lays a board on a slope?
 
