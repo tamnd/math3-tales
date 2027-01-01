@@ -6,7 +6,7 @@ import runpy
 from pathlib import Path
 
 import kit
-from landing import CREAM, guest, harbour, rope, waves
+from landing import CREAM, guest, harbour, waves
 from sheet import Sheet, both
 
 A = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'adding.py'))

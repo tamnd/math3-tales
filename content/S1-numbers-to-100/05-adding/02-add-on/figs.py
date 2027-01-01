@@ -3,14 +3,16 @@
 The lanterns are data. The asserts hold the count of the tale and show that the usual mistake gives another number.
 """
 import runpy
+from functools import partial
 from pathlib import Path
 
 import kit
-from landing import DARK, INK, WOOD, guest, harbour, jump
+from landing import DARK, INK, WOOD, guest, jump
 from sheet import Sheet, both
 
 A = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'adding.py'))
 lantern, label, word, finger = (A[n] for n in 'lantern label word finger'.split())
+box = partial(A['box'], n=6)
 
 INSIDE, OUTSIDE = 6, 2
 GOOD = [INSIDE + 1 + i for i in range(OUTSIDE)]                         # the words that the lanterns outside get
@@ -18,18 +20,6 @@ WRONG = [INSIDE + i for i in range(OUTSIDE)]                            # Oliver
 assert GOOD == [7, 8] and WRONG == [6, 7] and GOOD[-1] != WRONG[-1]
 
 GROUND = 268
-
-
-def box(s, x, y, k=1.0, lid=True, n=INSIDE):
-    """The lantern box, 210 wide and 130 high with its lid; its lower left corner is at (x, y)."""
-    s.rect(x, y - 112 * k, 210 * k, 112 * k, '#d6b384', DARK, 2.6, r=4)
-    for i in (1, 2):
-        s.line(x, y - 112 * k + 37 * k * i, x + 210 * k, y - 112 * k + 37 * k * i, DARK, 1.3)
-    for a in (0, 194):
-        s.rect(x + a * k, y - 112 * k, 16 * k, 112 * k, WOOD, DARK, 1.8)
-    if lid:
-        s.rect(x - 8 * k, y - 130 * k, 226 * k, 20 * k, WOOD, DARK, 2.6, r=4)
-    label(s, x + 105 * k, y - 55 * k, str(n), round(46 * k))
 
 
 def place(s, night=False):
@@ -114,7 +104,7 @@ def draw(lang, t, num):
     for x in xs:
         s.add(lantern(x, 320, 1.35))
     stops = [226, *xs]
-    for a, b in zip(stops, stops[1:]):
+    for a, b in zip(stops, stops[1:], strict=False):
         jump(s, a + 26, b - 24, 112, 34)
     for x, n in zip(stops, [INSIDE, *GOOD], strict=True):
         word(s, x, 112, str(n), 32)

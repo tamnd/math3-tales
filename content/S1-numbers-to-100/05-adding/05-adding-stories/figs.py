@@ -28,7 +28,7 @@ assert len(CREW) == 3 + 1 == 4
 
 def beach(s, water=70):
     s.rect(0, 0, s.w, s.h, '#f0dcae')
-    s.path(f'M-8 -8 H{s.w + 8} V{water} q-44 18 -88 0 t-88 0 t-88 0 t-88 0 t-88 0 t-88 0 t-88 0 t-88 0 Z', fill='#9dcbd8', stroke='#ffffff', width=4)
+    s.path(f'M-8 -8 H{s.w + 8} V{water} q-44 18 -88 0 t-88 0 t-88 0 t-88 0 t-88 0 t-88 0 t-88 0 t-88 0 t-88 0 Z', fill='#9dcbd8', stroke='#ffffff', width=4)
     for x, y in ((40, 250), (300, 120), (390, 110), (560, 130), (250, 300), (90, 300), (540, 320), (680, 200)):
         s.dot(x, y, '#d6bd86', 2.6)
 

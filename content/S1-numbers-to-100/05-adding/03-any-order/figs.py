@@ -6,11 +6,11 @@ import runpy
 from pathlib import Path
 
 import kit
-from landing import DARK, INK, RUST, WOOD, guest, jump, rope_ring
+from landing import DARK, INK, RUST, guest, jump, rope_ring
 from sheet import Sheet, both
 
 A = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'adding.py'))
-lemon, plum, slate, word, oar = (A[n] for n in 'lemon plum slate word oar'.split())
+lemon, plum, slate, word, oar, tray = (A[n] for n in 'lemon plum slate word oar tray'.split())
 DRAW = dict(lemon=lemon, plum=plum)
 
 TRAY = [('lemon', -190, -42), ('lemon', -120, 2), ('lemon', -192, 44)] + [('plum', x, y) for y in (-32, 34) for x in (40, 110, 180)]
@@ -34,16 +34,6 @@ assert len(LONG) == 6 and len(SHORT) == 3 and LONG[-1] == SHORT[-1] == 9
 
 def plus(pair):
     return f'{pair[0]} + {pair[1]}'
-
-
-def tray(s, things, x, y, k=1.0, squash=1.0):
-    """The tray with its middle at (x, y). squash below 1 shows it from the side."""
-    w, h = 500 * k, 180 * k * squash
-    s.rect(x - w / 2, y - h / 2 + 7, w, h, DARK, r=22)
-    s.rect(x - w / 2, y - h / 2, w, h, '#d99a5b', DARK, 2.4, r=22)
-    s.rect(x - w / 2 + 12 * k, y - h / 2 + 10 * k, w - 24 * k, h - 20 * k, '#f0cf9f', DARK, 1.4, r=14)
-    for kind, a, b in sorted(things, key=lambda thing: thing[2]):
-        s.add(DRAW[kind](x + a * k, y + b * k * squash + 3 * k, k * (.9 if kind == 'lemon' else .92) * (1 if squash == 1 else .9)))
 
 
 def oliver_back(x, y, k=1.0):

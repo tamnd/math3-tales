@@ -10,45 +10,13 @@ from landing import DARK, INK, WOOD, guest
 from sheet import Sheet, both
 
 A = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'adding.py'))
-lantern, slate = A['lantern'], A['slate']
+slate, evening, hang, BOARDS, WATER = (A[n] for n in 'slate evening hang BOARDS WATER'.split())
 
 FOUR = [130, 270, 430, 570]
 FIVE = [110, 230, 350, 470, 590]
 for row, lights in ((FOUR, 8), (FIVE, 10)):
     assert len(row) + len(row) == lights                                # one above, one below
 assert len(FOUR) + 0 == 4 and len(FIVE) + 0 == 5                        # none below
-
-BOARDS, FOOT, WATER, K = 150, 236, 270, .8                              # the jetty, the lower end of a lantern, the surface of the water, the size
-
-
-def evening(s, calm=True, boards=True):
-    s.rect(0, 0, s.w, s.h, '#3b4a6b')
-    s.rect(0, 150, s.w, 120, '#56608a')
-    for x, y in ((60, 34), (190, 62), (390, 30), (520, 70), (650, 40)):
-        s.dot(x, y, '#fff3c4', 2.6)
-    s.path(f'M0 {WATER} V226 Q140 196 300 232 T560 226 T700 236 V{WATER} Z', fill='#34465a')
-    s.rect(0, WATER, s.w, s.h - WATER, '#2b4a63')
-    if calm:
-        for x, y, w in ((40, 300, 50), (330, 292, 70), (620, 316, 54), (180, 412, 80), (480, 420, 70)):
-            s.line(x, y, x + w, y, '#6f93a8', 1.6)
-    else:
-        for i, y in enumerate(range(286, s.h - 6, 17)):
-            x0 = -30 + 23 * (i % 3)
-            s.path(f'M{x0} {y} ' + 'q12 -11 24 0 t24 0 ' * 16, stroke='#86abbd', width=3, opacity=0, extra='stroke-linecap="round" stroke-opacity=".8"')
-    if boards:
-        s.rect(0, BOARDS, s.w, 13, WOOD, DARK, 1.8)
-        for x in (24, 676):
-            s.rect(x - 7, BOARDS - 12, 14, 190, DARK, r=2)
-
-
-def hang(s, row, below=True, above=True):
-    """The lanterns of one row, and their mirror pictures in calm water."""
-    for x in row:
-        if above:
-            s.line(x, BOARDS + 12, x, FOOT - 80 * K + 2, INK, 2.2)
-            s.add(lantern(x, FOOT, K, lit=True))
-        if below:
-            s.add(lantern(x, 2 * WATER - FOOT, K, lit=True, upside=True, opacity=.72))
 
 
 def hand(x, y, k, up, sleeve, length=0):

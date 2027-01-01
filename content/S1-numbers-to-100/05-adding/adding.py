@@ -3,6 +3,7 @@
 Each figs.py of the chapter loads it with runpy, because the program figs looks for modules only in the folder figs/ of the repository.
 A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet.
 """
+# ruff: noqa: E501  (the lines are long for the same reason as in figs.py: they hold SVG)
 import kit
 from landing import CREAM, DARK, INK, RUST, WOOD, foam, rope
 
@@ -163,3 +164,59 @@ def letter(s, x, y, w, h, words='', size=60):
         s.line(round(x + w * part, 1), y + 3, round(x + w * part, 1), y + h - 3, '#e2d3b2', 2)
     if words:
         s.text(x + w / 2, y + h / 2 + size * .35, words, size=size, bold=True)
+
+
+# ---- a tray, a box of lanterns, and the jetty in the evening
+def tray(s, things, x, y, k=1.0, squash=1.0):
+    """The tray from above, with its middle at (x, y). things: ('lemon' or 'plum', x, y) from the middle of the tray. squash below 1 shows it from the side."""
+    w, h = 500 * k, 180 * k * squash
+    s.rect(x - w / 2, y - h / 2 + 7, w, h, DARK, r=22)
+    s.rect(x - w / 2, y - h / 2, w, h, '#d99a5b', DARK, 2.4, r=22)
+    s.rect(x - w / 2 + 12 * k, y - h / 2 + 10 * k, w - 24 * k, h - 20 * k, '#f0cf9f', DARK, 1.4, r=14)
+    for kind, a, b in sorted(things, key=lambda thing: thing[2]):
+        s.add((lemon if kind == 'lemon' else plum)(x + a * k, y + b * k * squash + 3 * k, k * (.9 if kind == 'lemon' else .92) * (1 if squash == 1 else .9)))
+
+
+def box(s, x, y, k=1.0, lid=True, n=6):
+    """The lantern box, 210 wide and 130 high with its lid; its lower left corner is at (x, y)."""
+    s.rect(x, y - 112 * k, 210 * k, 112 * k, '#d6b384', DARK, 2.6, r=4)
+    for i in (1, 2):
+        s.line(x, y - 112 * k + 37 * k * i, x + 210 * k, y - 112 * k + 37 * k * i, DARK, 1.3)
+    for a in (0, 194):
+        s.rect(x + a * k, y - 112 * k, 16 * k, 112 * k, WOOD, DARK, 1.8)
+    if lid:
+        s.rect(x - 8 * k, y - 130 * k, 226 * k, 20 * k, WOOD, DARK, 2.6, r=4)
+    label(s, x + 105 * k, y - 55 * k, str(n), round(46 * k))
+
+
+BOARDS, FOOT, WATER, K = 150, 236, 270, .8                              # the jetty, the lower end of a lantern, the surface of the water, the size
+
+
+def evening(s, calm=True, boards=True):
+    s.rect(0, 0, s.w, s.h, '#3b4a6b')
+    s.rect(0, 150, s.w, 120, '#56608a')
+    for x, y in ((60, 34), (190, 62), (390, 30), (520, 70), (650, 40)):
+        s.dot(x, y, '#fff3c4', 2.6)
+    s.path(f'M0 {WATER} V226 Q140 196 300 232 T560 226 T700 236 V{WATER} Z', fill='#34465a')
+    s.rect(0, WATER, s.w, s.h - WATER, '#2b4a63')
+    if calm:
+        for x, y, w in ((40, 300, 50), (330, 292, 70), (620, 316, 54), (180, 412, 80), (480, 420, 70)):
+            s.line(x, y, x + w, y, '#6f93a8', 1.6)
+    else:
+        for i, y in enumerate(range(286, s.h - 6, 17)):
+            x0 = -30 + 23 * (i % 3)
+            s.path(f'M{x0} {y} ' + 'q12 -11 24 0 t24 0 ' * 16, stroke='#86abbd', width=3, opacity=0, extra='stroke-linecap="round" stroke-opacity=".8"')
+    if boards:
+        s.rect(0, BOARDS, s.w, 13, WOOD, DARK, 1.8)
+        for x in (24, 676):
+            s.rect(x - 7, BOARDS - 12, 14, 190, DARK, r=2)
+
+
+def hang(s, row, below=True, above=True):
+    """The lanterns of one row, and their mirror pictures in calm water."""
+    for x in row:
+        if above:
+            s.line(x, BOARDS + 12, x, FOOT - 80 * K + 2, INK, 2.2)
+            s.add(lantern(x, FOOT, K, lit=True))
+        if below:
+            s.add(lantern(x, 2 * WATER - FOOT, K, lit=True, upside=True, opacity=.72))
