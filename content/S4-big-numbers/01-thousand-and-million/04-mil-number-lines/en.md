@@ -62,10 +62,10 @@ In the morning the man with the hat comes by with his cushion. He looks at the p
 ::: {.verse}
 **The Peg's Song**
 
-| The card says ten, and I say three.
-| The card says more, and so do we,
-| the knots, the spaces and the peg.
-| And I have never moved a leg!
+| A bigger card, and I show more,
+| but I still sit where I sat before.
+| You ask what number I may be?
+| Look up at the card, and then at me!
 :::
 
 ## Now you

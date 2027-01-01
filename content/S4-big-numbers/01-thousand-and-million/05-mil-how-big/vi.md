@@ -112,7 +112,7 @@ Cứ xuống một dòng thì phải đếm lâu gấp mười lần.
 
 **Ý chính.** Trên giấy, một nghìn và một triệu trông như hàng xóm, chỉ hơn kém nhau ba số 0. Câu chuyện này đổi con số ra thời gian, vì thời gian thì bé cảm thấy được: hơn một khắc đồng hồ so với mười một ngày đêm. Cứ thêm một số 0 là phải đếm lâu gấp mười lần.
 
-**Khi bé nhầm.** Nhiều bé nghĩ như Oliver, rằng hết nghìn là sắp đến triệu. Đừng tranh luận với bé. Hãy cùng bé đếm đến năm mươi, rồi hỏi đếm đến một nghìn thì mất bao lâu. Sau đó hỏi: phải đếm đến một nghìn mấy lượt? Bé thường trả lời "mười lượt". Hãy viết số 10 000 bên cạnh và hỏi: "Đã là một triệu chưa?"
+**Khi bé nhầm.** Bé có thể nghĩ như Oliver, rằng hết nghìn là sắp đến triệu. Đừng tranh luận với bé. Hãy cùng bé đếm đến năm mươi, rồi hỏi đếm đến một nghìn thì mất bao lâu. Sau đó hỏi: phải đếm đến một nghìn mấy lượt? Nếu bé trả lời "mười lượt", hãy viết số 10 000 bên cạnh và hỏi: "Đã là một triệu chưa?"
 
 **Ngày mai.** Chơi trò "Cái nào lâu hơn?" với bé. Đoán trước rồi mới tính: ngủ 100 000 giây hay cả hai ngày cuối tuần? Một triệu giây hay kỳ nghỉ hè?
 

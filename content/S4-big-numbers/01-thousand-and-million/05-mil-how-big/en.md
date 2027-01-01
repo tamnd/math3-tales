@@ -110,9 +110,9 @@ From one line to the next it takes ten times as long.
 
 ## For the grown-up
 
-**The idea.** On paper a thousand and a million look like neighbours, for there are only three more zeros. This tale turns the numbers into time, and time can be felt: a quarter of an hour against eleven days and nights. Each step to the next zero takes ten times as long as everything before.
+**The idea.** On paper a thousand and a million look like neighbours, for there are only three more zeros. This tale turns the numbers into time, and time can be felt: a quarter of an hour against eleven days and nights. With each new zero the counting takes ten times as long.
 
-**If it goes wrong.** Many children think as Oliver does, that after the thousand the million comes soon. Do not argue. Count to fifty together, and ask how long a thousand would take. Then ask how often you would have to do this thousand. The answer "ten times" comes often. Write 10 000 beside it and ask: "Is that a million already?"
+**If it goes wrong.** Your child may think as Oliver does, that after the thousand the million comes soon. Do not argue. Count to fifty together, and ask how long a thousand would take. Then ask how often you would have to do this thousand. If the answer is "ten times", write 10 000 beside it and ask: "Is that a million already?"
 
 **Tomorrow.** Play "Which takes longer?" with your child. Guess first and then calculate: sleeping for 100 000 seconds or a whole weekend? A million seconds or the summer holidays?
 
