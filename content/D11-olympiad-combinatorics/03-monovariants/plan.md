@@ -1,100 +1,48 @@
-# Plan: Always Downhill
+# Knowledge list: The Marble Run
 
-D11, Chapter 3, sections 3.1 to 3.6. This page is for writers. It tells the end.
+This page is for writers. It has one line for each idea that a reader can explain after a tale. The place is the hall of the marble run in the arcade on the pier: wooden gutters along the walls, and on the tables the things that Corbren keeps. The people are Alice, Oliver, Professor Abel and Corbren. There is no plot that goes through the chapter.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | A bag. Take a ball out, and you may put in as many smaller ones as you like. It must get empty all the same. Oliver has bet that he can keep it going until the hall closes |
-| Clock | The third evening of the arcade, from six to midnight. One tale is one hour, and the clock on the pier strikes at the end of each tale |
-| Mystery | Two taps of the stick for three questions. On the slate the middle line stays empty: "How long, at most?" |
-| Low point | The end of 3.4. Oliver has worked out that his bag will run until twenty past midnight, and he has lost all the same. The sweeper hears that nobody can answer her question |
-| Rescue | The sweeper has asked "how long?" each evening for thirty years. In 3.5 she gets a number for the first time |
-| Tool | A new page in Alice's notebook with the heading "What goes one way". Each tale adds one line to it |
-| Door riddle | It is printed over 3.1. The answer is the thing that goes one way only, by whole steps, to a floor |
-| Way out | At midnight the children fill in all three lines. "There is no most" is an answer, and an empty line is none. Six points to five. They pull lever ten, and it is darker than before |
+Each tale has a run of moves in a table with the one-way number in the last column, and a reason why this number cannot go on for ever. A tale that shows only that a number falls has not done its work.
 
-## The rules of the hall
-
-- The marble run goes from the roof to the floor. It has wooden gutters, loops, buckets and stairs, and marbles from the size of an apple down to the size of a pea. Between the gutters stand machines that run by themselves once somebody has pushed them.
-- Talbrisk says each rule three times, and the third time has a little more. This is planted in 3.1: "We close at midnight! We close at midnight! We close at midnight, if by then the last thing has stopped." Nobody listens to the third time. It costs Oliver his bet in 3.4.
-- On a slate beside the entrance stands the question for midnight. It is about the bag, and it has three lines. *Does it stop, and why?* has three points. *How long, at most?* has two. *What does it look like at the end?* has two. A line that is left empty gives nothing.
-- The champion looks into the bag at five past six. The stick taps twice. "It stops. It ends empty." That is five points. The middle line stays empty, and nobody but Alice notices it.
-- No money is won. The bets of this hall are for sweeping up.
-
-## The one small thing
-
-In each tale somebody asks "And when is it over?", and nobody takes any notice until 3.5. The sweeper has put her outdoor shoes beside the door at six, in case. In 3.6 she puts them on.
-
-## The chain
-
-| Hour | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Six | 3.1 One Way Only | The hall, the slate, two taps. The Grumbler is a frame of twelve discs, and it grumbles as long as a row or a column is below nought. One may turn a whole row or column. Oliver mends one, and another breaks. He chalks the sum of all on the wall, and it only goes up. The fat man says that one goes round in circles here, but one cannot come back to a lower mark | so it must get quiet, for the sum can never pass 42. Oliver makes a rule of it: what always goes one way and has a wall in front of it must stop |
-| Seven | 3.2 It Goes Down for Ever and Stops? | The old lady may have only one piece of cake, and so she always eats half of what is left. It goes down, and it has a floor, and it never stops. So the rule is wrong. At a round table five players pay the debts of their neighbours. Oliver stretches strings across the table to a star and finds a number that falls by whole steps | so a slide need not end, and a stair must. But what if one does not want to know if a thing stops, but how far it can come? |
-| Eight | 3.3 Soldiers in the Sand | The general is seven years old and will not leave the sand before one of her soldiers has reached the flag in the fifth row. Alice gives each place a weight, so that no jump makes the army heavier. All soldiers as far as the horizon weigh exactly one, and one soldier at the flag weighs one too | so it can never be done, not with all the soldiers of the world. The general moves the flag. Then the bag is free |
-| Nine | 3.4 A Bag That Must Get Empty | Oliver bets with the sweeper. One ball falls out in each second, and he puts in thousands. No single number goes one way here. Alice writes three numbers side by side, as on a clock, and there the first one that changes goes down. Oliver works out 9,000 peas, until twenty past midnight, and he thinks that he has won. Then Alice reads him the third sentence of Talbrisk | so the bag must get empty, and nobody can say how long it takes at most. That is the middle line of the slate |
-| Ten | 3.5 How Long, at Most? | The sweeper must put ten large marbles in order, and in the gutter only neighbours can change places. Alice and Oliver do it in two different ways, and both need 27 changes. Each change mends one wrong pair. Then the night lock with its three bolts: Oliver draws a map, and it is six turns at most | so for these one can say it beforehand. The sweeper tells the general when they will be at home |
-| Eleven | 3.6 The Place Where It Rests | The bank of Edmund has a row of coppers and tin coins and a pointer. A rule moves them until nothing moves, and it always ends with all of one kind in front. Oliver shifts the pointer, and now one row goes round for ever. At midnight they fill in all three lines of the slate. One question costs a point, because Oliver has forgotten the first ball. All wait for the last pea | but Alice pulls lever ten, and only two lamps are lit. In the next hall somebody puts up something tall |
+| 3.1 | A monovariant is one number for the whole that moves in one direction only | To see that it gets better one must look at the lines, one after the other | Nine flaps, six bells, six levers: who repairs a row spoils a column |
+| 3.1 | A change is checked on the move itself: a line with the sum −s becomes a line with the sum s, and the total grows by 2s | The total grows in the examples, so it always grows | The table of the five pulls |
+| 3.1 | It must stop because there is a ceiling and the steps are at least 2, or because there are only 512 boards and none comes back | A number that grows must stop | The stair below the ceiling 32 |
+| 3.1 | The process proves that a good board exists. It does not find the largest total | The end is the best place | Two silent boards with the totals 30 and 10 |
+| 3.1 | If each lever may be pulled at any time, the total goes up and down and says nothing | The total is a property of the board and not of the rules | One lever pulled twice |
+| 3.2 | A whole number that falls at each move and never goes below 0 gives an end, and its first value is a bound for the number of moves | Few restless marbles means near the end | Seven marbles in two bowls, with eight pushing pairs at the start |
+| 3.2 | The fall is the number of pairs in the old bowl minus the number in the new bowl | A move that makes others restless makes the whole worse | The marble that goes over and comes back |
+| 3.2 | The rules decide: if two marbles move at the same moment, the number need not fall | The falling number belongs to the marbles | Two marbles that change their bowl together for ever |
+| 3.2 | At the end at least half of all pairs lie across | The end says only that there is rest | The counted pairs of the last picture |
+| 3.2 | 1, 1/2, 1/4, 1/8 falls for ever above 0. Whole numbers, or steps of a fixed least size, are needed | What falls and has a floor must stop | Half of a biscuit, and half of the rest |
+| 3.3 | A weight for each place turns a whole position into one number that no move makes larger | More pegs get one farther | The endless board, and the rows 1 to 4 with 2, 4, 8 and 20 pegs |
+| 3.3 | The weight is chosen to fit the best move: x + x² = 1 | The weights fall from the sky | The trials 1/2, 0.6, 0.62 |
+| 3.3 | There are three kinds of jumps, and each is checked: nearer, farther, across | To check the useful jump is enough | The table of the jumps |
+| 3.3 | Endlessly many weights can have a finite sum: 1 is cut into x², x³, x⁴ and so on | Endlessly many pegs weigh endlessly much | A wooden lath that is cut again and again |
+| 3.3 | The whole army weighs exactly 1, so each finite part weighs less, and the goal weighs 1 | If the whole weighs 1, it can just be done | One empty hole is missing in the sum |
+| 3.3 | For row 4 the weight forbids nothing, and then one must show the moves | If nothing forbids it, it can be done | The twenty pegs and their nineteen jumps |
+| 3.4 | Order as in a dictionary: the first place decides, and a later place counts only if all before it are equal | One must add up all places | The bag with the counts of 3, 2 and 1 |
+| 3.4 | No fixed weights for the balls work, because the number of new balls has no bound | One can make the 3 heavy enough | Oliver gives the 3 the weight 100 |
+| 3.4 | A list of fixed length cannot fall for ever: the first place falls finitely often, then the second, then the third | What grows cannot come to an end | The bag that is larger than its table |
+| 3.4 | There is an end and no bound for it | An end that is certain comes at a time that one can name | One ball with a 2 |
+| 3.4 | Words of any length can fall for ever in a dictionary | The order of a dictionary always has an end | b, ab, aab, aaab |
+| 3.5 | A number that falls by exactly one at each move is a clock: it says when | To know that it stops is to know when | An egg and three coins |
+| 3.5 | One finds the number from small cases, and then one proves it on each kind of move | A formula that fits eight rows is proved | The table of the eight rows, and the squares |
+| 3.5 | The number of heads, and the sum of their places, both go up and down | The first number that one sees is the right one | The run of THH |
+| 3.5 | Mean and largest value come from the formula: n(n+1)/4 and n(n+1)/2 | One must play all rows | The pairs of opposite rows |
+| 3.5 | Not each process has such a number: the bag of 3.4 has none at the start | Each process that stops has a clock | The ball with the 2 |
+| 3.6 | A number can fall and rest. Then one asks where it can rest, and for how long | A number that does not rise brings us to the end | The number of blocks with the pointer at the fourth, fifth and sixth coin |
+| 3.6 | The three places of the moved block: first, in the middle, last | One case is enough | The table of the kinds of moves |
+| 3.6 | With the fifth coin the number rests at most three times, because four blocks of two coins need eight coins | It rested once, so it will rest for ever | The row GSGGSS |
+| 3.6 | With the sixth coin it can rest for ever | The same rule with another number behaves alike | The ring of four rows |
+| 3.7 | The workshop: three experiments, puzzles, one table and one poem for the chapter | A falling number alone is enough | Coins, cups and paper |
 
-## Who finds what
+## Names and facts of the chapter
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 3.1 | Oliver has the marks on the wall, Alice has the 42 | The fat man, who thinks that he goes round in circles |
-| 3.2 | Alice breaks the rule with a piece of cake, and Oliver finds the star | Oliver, with the rule of 3.1 |
-| 3.3 | Alice has the weights, Oliver has the row up to the horizon. The general draws the conclusion | The general, and both of them for an hour |
-| 3.4 | Alice | Oliver, and he loses the bet |
-| 3.5 | Oliver finds why the two ways are equally long | Both. Each of them is sure that his or her own way is shorter |
-| 3.6 | Alice has the blocks. Oliver has the answer "there is no most", because he has lost with it | Oliver, by one ball |
-
-## Alice's list
-
-It has the heading "What goes one way". 3.1: *the sum of all, up*. 3.2: *the star, down, in whole steps*. 3.3: *the weight, never up*. 3.4: *three numbers, and the first one that changes goes down*. 3.5: *wrong pairs, one at each change*. 3.6: *blocks, never up, but they may stand still*.
-
-## Things that must agree
-
-- Before this evening the lamps 4, 6, 10, 11 and 12 are lit. The children pull lever 10. After it only 4 and 6 are lit. The score of the evening is 6 to 5 for the children, and after three evenings it is 14 to 19. The letter on the ticket is S, in Vietnamese Ặ.
-- The reason for lever ten: the levers that make it lighter lead back to the first evening, and from there each lever makes it darker. This is one short remark. No tale of this chapter makes a problem of the lamps, and nobody says what can never be done.
-- The Grumbler: the rows are -5, -5, 4, 6, then 3, 1, 1, -6, then 2, 4, -4, 1. The sum is 2. Without the signs it is 42. Oliver turns row 2, column 1, column 2, column 3, row 3 and column 3, and the sum is 4, 16, 20, 22, 24 and 38. The shortest way has three moves and the longest has six.
-- The round table: -3, 1, 1, 2, 1. The sum is 2. The squares over the star are 42, 30, 22, 14, 10, 6, 2.
-- The sand: rows 1, 2, 3 and 4 need 2, 4, 8 and 20 soldiers.
-- The bag: it begins at nine with one ball of label 3, as large as an apple. Label 2 is as large as a walnut, label 1 is a pea. One ball falls in each second. At ten minutes to ten the last walnut comes, and Oliver says 9,000. The last pea falls at twenty past midnight.
-- With at most ten balls at a time the bag runs for at most 111 seconds. Oliver says 110.
-- The ten marbles: 27 wrong pairs. The most is 45.
-- The night lock with three bolts: 0, 1, 2, 3, 3, 4, 5 and 6 turns.
-- The bank: four coppers and four tin coins, and the pointer stands at the fourth place. No row needs more than five moves.
-
-## New people
-
-They have trades and no names. Talbrisk, the champion and Edmund of the arcade belong to the volume.
-
-| Person | Who |
-| --- | --- |
-| The sweeper | A broad woman in felt slippers, with a broom taller than she is. She must sweep up all the marbles when everything has stopped. In thirty years nobody could tell her when that would be |
-| The general | Her granddaughter, seven years old, with a paper hat. She waits in the sand each evening until the hall closes, and she does not like to lose soldiers |
-
-## The verse for the long song
-
-> What only goes downstairs, downstairs, / by whole steps, one by one, / may take a thousand more along, / and still it will be done.
-
-In Vietnamese:
-
-> Đã đi chỉ xuống không lên, / bước nào cũng trọn, dưới nền là thôi. / Nghìn viên bi nhỏ thêm rồi, / túi kia cũng rỗng, hết chơi, đi về.
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 3.1 | A clock in which a ball rolls downhill; an office that wants to see the machine |
-| 3.2 | The five numbers of Warsaw; a rule with two lines, of which nobody knows if it stops |
-| 3.3 | Who invented the soldiers; how one gets to the fifth row after all |
-| 3.4 | Turing asks when a program stops; a snake that grows new heads |
-| 3.5 | The sorting method with the bubbles; the coins of Bath |
-| 3.6 | Ten cards that always end as a stair; the coins of Oslo |
-
-## For the next chapter
-
-- Only the lamps 4 and 6 are lit.
-- Oliver has peas in all his pockets, beside the box with eight tiles.
-- Edmund has counted the peas twice, and one is missing. The champion has it. Only Alice has seen it, and she says nothing. A later chapter may use this or leave it.
-- In the next hall somebody puts up something tall, and ropes are lying in the doorway.
+- Corbren is "bác Corbren" in Vietnamese. He speaks little. In each tale the reader meets him in other words, at the work that he is doing just then.
+- The board with the flaps starts with 2, 3, −1 / −1, 6, −6 / 5, 2, −6. Five pulls give the totals 4, 6, 8, 12, 18, 30. The ceiling is 32.
+- The seven marbles are A to G, with the pairs AB, AC, AE, BC, BE, CD, CE, CG, DF, EF, FG. They start with A, B, C, E in the left bowl. The pushing pairs inside the bowls are 8, 7, 6, 4, 3, 2.
+- The twenty pegs for row 4 stand in `sums.py` of 3.3, with their nineteen jumps. That fewer do not suffice is taken on trust from Bell, Hirschberg and Guerrero-García.
+- The egg of 3.5 takes one turn of the small marble for each coin.
+- 3.6 has three gold and three silver coins. The pointer stands at the fourth coin, then at the fifth, then at the sixth.
