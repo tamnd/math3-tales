@@ -19,10 +19,10 @@ assert DOTS < WHITE < BLUE < ALL < 1000
 TEXT = {
     'en': dict(jars='Nell stands beside a jar of white buttons and a fuller jar of blue buttons, and Oliver and Alice look at them', dots='A sheet of paper with many dots of ink and a few paw prints, and Oliver beside it with ink on his ears',
                torn='Two strips of paper without numbers lie below each other, a short white one and a longer blue one', whole='The white strip with 236 and the blue strip with 358 lie end to end, and the bracket over both has a question mark',
-               sizes='A large white strip and a large blue strip lie end to end below the number 594, and under them are two tiny strips of the same two papers', home='Two strips of paper with the numbers 20 and 60 and a spoon lie on a table'),
+               sizes='A large white strip and a large blue strip lie end to end below the number 594, and under them are two tiny strips of the same two papers', home='A short strip of paper with the number 20 lies on a table above a long yellow paper without a number that runs over the edge of the picture, with a spoon and a pencil'),
     'vi': dict(jars='Nell đứng bên một lọ cúc trắng và một lọ cúc xanh đầy hơn, Oliver và Alice đang nhìn', dots='Tờ giấy có rất nhiều chấm mực và mấy vết chân mèo, bên cạnh là Oliver tai dính mực',
                torn='Hai băng giấy chưa ghi số nằm trên dưới, băng trắng ngắn, băng xanh dài hơn', whole='Băng trắng ghi 236 và băng xanh ghi 358 nằm nối đầu nhau, dấu ngoặc phía trên có dấu hỏi',
-               sizes='Một băng trắng và một băng xanh lớn nằm nối đầu nhau dưới số 594, phía dưới nữa là hai băng tí hon cùng hai màu ấy', home='Hai băng giấy ghi số 20 và 60 cùng một chiếc thìa nằm trên bàn'),
+               sizes='Một băng trắng và một băng xanh lớn nằm nối đầu nhau dưới số 594, phía dưới nữa là hai băng tí hon cùng hai màu ấy', home='Băng giấy ngắn ghi số 20 nằm trên bàn, phía dưới là một dải giấy vàng dài chưa ghi số, chạy ra ngoài mép tranh, cạnh đó có thìa và bút chì'),
 }
 
 
@@ -70,11 +70,11 @@ def draw(lang, t, num):
     hand(s, 349, 248, 'oliver', 4, 1.6)
     s.save('05', lang, t['sizes'])
 
-    # 6: at home
+    # 6: at home, the strip for 60 is still to be torn
     s = table_top(250)
     strips(s, 60, 40, [20], 7, h=54, size=28)
-    strips(s, 60, 124, [60], 7, h=54, size=28, colours=(2,))
-    s.add(spoon(520, 60, 1.25, 20), pencil(520, 205, .9, -12))
+    strips(s, 60, 124, [100], 7, labels=[''], h=54, colours=(2,))              # not torn yet: it runs out of the picture
+    s.add(spoon(300, 60, 1.25, 8), pencil(520, 222, .9, -12))
     s.save('06', lang, t['home'])
 
 
