@@ -69,7 +69,7 @@ Thế là Oliver viết: một, không, không. Ba ô, ba chữ số. Số 1010 
 
 *Mười chục là một trăm.*
 
-![Hai ô ghi số không. Ở đó không có gì nhỉ?](figs/07-vi.svg)
+![Hai ô ghi số 0. Ở đó không có gì nhỉ?](figs/07-vi.svg)
 
 ::: {.verse}
 **Chiếc cuối cùng**
