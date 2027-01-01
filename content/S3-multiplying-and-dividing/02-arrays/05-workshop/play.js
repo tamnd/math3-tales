@@ -52,8 +52,8 @@ Tales.start('row-finder', (box, lang) => {
       }
     }
     const all = found.length === lengths().length, names = [...found].sort((a, b) => a - b).join(', ');
-    list.textContent = !found.length ? (vi ? `${eggs} quả trứng, chưa tìm được cách xếp nào không hở.` : `${eggs} eggs. No row without a gap is found yet.`)
-      : (vi ? `${eggs} quả trứng, không hở khi mỗi hàng có: ${names}.${all ? ' Thế là đủ hết rồi!' : ''}` : `${eggs} eggs. No gap with so many in each row: ${names}.${all ? ' These are all of them!' : ''}`);
+    list.textContent = !found.length ? (vi ? `${eggs} quả trứng, chưa tìm được cách xếp kín nào.` : `${eggs} eggs. No row without a gap is found yet.`)
+      : (vi ? `${eggs} quả trứng, xếp kín khi mỗi hàng có: ${names}.${all ? ' Thế là đủ hết rồi!' : ''}` : `${eggs} eggs. No gap with so many in each row: ${names}.${all ? ' These are all of them!' : ''}`);
   }
   function button(text, name, f) {
     return el('button', { type: 'button', 'aria-label': name, onclick: f }, text);

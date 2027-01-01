@@ -49,7 +49,7 @@ TEXT = {
     'en': dict(door='Two empty trays, a long one and a shorter one', play='Ten eggs lie in a tray with rows of four', game='A drawn tray at the left, and beans in rows at the right', card='A tray of card with a red dot, and round stickers in some of its squares',
                cat='A black cat sits on a full market tray and hides some of the eggs', which='Three empty trays with the letters A, B and C', biscuits='A baking tray with biscuits in rows, and some places are empty', wet='A drawn tray whose lines inside are washed away',
                dark='A long shelf with racks of eggs at night, and a lamp that is out'),
-    'vi': dict(door='Hai chiếc khay trống, một khay dài và một khay ngắn hơn', play='Mười quả trứng nằm trong khay mỗi hàng bốn ổ', game='Bên trái là khay vẽ trên giấy, bên phải là đậu xếp thành hàng', card='Khay bìa có chấm đỏ, một số ô đã dán nhãn tròn',
+    'vi': dict(door='Hai chiếc khay trống, một khay dài và một khay ngắn hơn', play='Mười quả trứng nằm trong khay mỗi hàng bốn ổ', game='Bên trái là khay vẽ trên giấy, bên phải là đậu xếp thành hàng', card='Khay bìa có chấm đỏ, một số ô đã dán hình tròn',
                cat='Mèo đen ngồi trên khay chợ đầy trứng, che mất mấy quả', which='Ba chiếc khay trống mang chữ A, B và C', biscuits='Khay nướng có bánh quy xếp thành hàng, vài chỗ trống', wet='Khay vẽ trên giấy, các vạch bên trong bị nước mưa xoá mất',
                dark='Kệ dài để các giá trứng trong đêm, ngọn đèn đã tắt'),
 }

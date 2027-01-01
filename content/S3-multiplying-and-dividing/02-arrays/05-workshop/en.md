@@ -27,27 +27,9 @@ How long must a row be, so that the last row is full? Choose a number of eggs, a
 On the table: take some dry beans, not more than 24. Choose how many go into a row. Say first if the last row will be full. Then lay the beans, row by row, and look. If there is no gap, write down the number of beans in a row.
 :::
 
-Begin with 12 eggs, and find all the rows that leave no gap. Then try 13. What is different? And which number of eggs has the most rows with no gap?
+Begin with 12 eggs, and find all the rows that leave no gap. Then try 13. What is different?
 
-This table is for the grown-up. It shows all the rows with no gap.
-
-| Eggs | So many in each row, and no gap |
-| --- | --- |
-| 2, 3, 5, 7, 11, 13, 17, 19, 23 | only 1, or all the eggs in one row |
-| 4 | 1, 2, 4 |
-| 6 | 1, 2, 3, 6 |
-| 8 | 1, 2, 4, 8 |
-| 9 | 1, 3, 9 |
-| 10 | 1, 2, 5, 10 |
-| 12 | 1, 2, 3, 4, 6, 12 |
-| 14 | 1, 2, 7, 14 |
-| 15 | 1, 3, 5, 15 |
-| 16 | 1, 2, 4, 8, 16 |
-| 18 | 1, 2, 3, 6, 9, 18 |
-| 20 | 1, 2, 4, 5, 10, 20 |
-| 21 | 1, 3, 7, 21 |
-| 22 | 1, 2, 11, 22 |
-| 24 | 1, 2, 3, 4, 6, 8, 12, 24 |
+On another day you can look for the champion. Of all the numbers up to 24, which one has the most rows with no gap? You need not try them all. The answers at the end have a table.
 
 ### The tray behind the book, a game for two
 
@@ -59,7 +41,7 @@ You need a book that can stand up, a sheet of paper, a pencil and 25 dry beans. 
 4. Take the book away. Does each square have its bean? If not, look for the place where it went wrong, and repair it together.
 5. Change places.
 
-The game is over when each of you has drawn two trays. Nobody wins alone, and nobody loses alone.
+The game is over when each of you has drawn two trays. If each square has its bean, you have both won.
 
 ![The book is gone. What is wrong with the beans?](figs/03-en.svg)
 
@@ -67,11 +49,13 @@ When this is too easy, leave the beans in their bag. The one who builds says how
 
 ### A tray of card
 
+Nora paints a red dot on each of her trays. It shows the corner where the first row begins.
+
 You need a piece of card, a ruler, a pencil, ten round stickers and a red pen. A grown-up cuts the card, 30 centimetres long and 12 centimetres wide.
 
 1. Lay the card on the table, with a long side near you. Draw one line across the middle and four lines down. All lines are 6 centimetres apart. Now there are two rows with five squares in each.
-2. Put one sticker into each square. Fill the first row, and then the second one. These are the nests. If you have no stickers, draw round a coin.
-3. Draw a red dot at the corner where you began.
+2. Draw a small red dot in the corner at the top left. There the first row begins.
+3. Put one sticker into each square. Fill the first row, and then the second one. These are the nests. If you have no stickers, draw round a bottle cap.
 
 ![How many stickers are still missing?](figs/04-en.svg)
 
@@ -93,7 +77,7 @@ The answers are at the end of the page. Take your time.
 
 ![How many eggs are on the whole tray? You do not have to lift the cat.](figs/07-en.svg)
 
-**4. Rain.** Alice has drawn a tray on paper, with all its lines. Then it rained on the paper. Only the ends of the lines are left at the edge.
+**4. Rain.** Alice has drawn a tray on paper, with all its lines. Then it rained on the paper. The frame is still there. Of the lines inside, only the ends at the edge are left.
 
 ![How many squares did Alice draw?](figs/08-en.svg)
 
@@ -105,9 +89,9 @@ The answers are at the end of the page. Take your time.
 
 **One sitting.** One thing is enough for one day: one game, or two puzzles. The play and the tray of card are for one child, and the book needs two people. You cut the card. The ruler is work for two: you hold it, and your child draws. Dry beans are not for children under three, so count them back into the bag.
 
-**If it goes wrong.** Your child may say one number when two are needed, as the first note did. Then build a wrong tray on purpose, with the right number of beans, and ask: "Is this the one?" In puzzles 3 and 4 your child may count only what can be seen. Ask: "How many are in this row? And is the next row just as long?" In puzzle 6 it is easy to forget the egg that speaks. Lay a button for it.
+**If it goes wrong.** Your child may say one number when two are needed, as the first note did. Then build a wrong tray on purpose, with the right number of beans, and ask: "Is this the one?" In puzzles 3 and 4 your child may count only what can be seen. Ask: "How many are in this row? And is the next row just as long?" In puzzle 4 it is easy to count the short marks. Five marks at the top make six squares, and two marks at the side make three rows. Your child can put a finger between the marks. In puzzle 6 it is easy to forget the egg that speaks. Lay a button for it.
 
-**Row or column?** In this chapter three rows of four and four rows of three are two different trays, and nobody turns one into the other. That comes in Chapter 4. If your child finds it now, enjoy it together.
+**Row or column?** In tale 2 one tray stayed on the table, and only the way of counting changed. But if Nora is to build a tray, three rows of four and four rows of three are two different orders. In this chapter nobody turns a tray. That comes in Chapter 4. If your child finds it now, enjoy it together.
 
 ## The notebook of the chapter
 
@@ -115,7 +99,7 @@ The answers are at the end of the page. Take your time.
 | --- | --- | --- |
 | Nora's Two Pencils | one pencil lies, one pencil stands | Across is a row, down is a column. |
 | Long Threads, Short Threads | the egg in the corner, under two threads | By rows or by columns, each egg counts once. |
-| Three Holes in the Last Row | the two pegs that change their places | The last row tells you if the tray fits. |
+| Three Holes in the Last Row | the two pegs that hop into the last row | The last row tells you if the tray fits. |
 | The Tray Came Out Small | a dot in each square | Count the squares, not the lines. |
 
 ::: {.verse}
@@ -133,12 +117,32 @@ The answers are at the end of the page. Take your time.
 
 Behind the market stands the long shelf with the eggs. Tonight the lamp there has gone out.
 
-![Can one count here?](figs/09-en.svg)
+![Can you count here?](figs/09-en.svg)
 
 Somebody is standing in the dark and counting. "Two," says a voice. "Four. Six."
 
 ::: {.answers}
-**Answers.** *The note.* It did not say how many rows there are, and how many nests are in each row. Three rows, with four nests in each: that tray goes into the basket. The long tray has two rows of six. *No empty nest.* In the picture the last row has two eggs and two empty nests. For 12 eggs the rows with no gap have 1, 2, 3, 4, 6 or 12 eggs. For 13 there are only rows of 1, or one long row of 13. The most rows with no gap has 24: there are eight ways. *The book.* Two rows are right, but each row has one bean too few. Five squares are in a row, and only four beans. *The tray of card.* Three stickers are missing. On the note stands: 2 rows, 5 in each row.
+**Answers.** *The note.* It did not say how many rows there are, and how many nests are in each row. Three rows, with four nests in each: that tray goes into the basket. The long tray has two rows of six. *No empty nest.* In the picture the last row has two eggs and two empty nests. For 12 eggs the rows with no gap have 1, 2, 3, 4, 6 or 12 eggs. For 13 there are only rows of 1, or one long row of 13. The champion is 24: there are eight ways. The table shows all the rows with no gap.
 
-**Puzzles.** 1. Tray C, for 3 rows of 4 are 12. Tray A has only 8 nests, and tray B has 15, so three would stay empty. 2. Three are gone and 17 are left. There were 4 rows of 5, and that is 20. 3. 24 eggs: the top row has 6, and the first column shows 4 rows. 4. 18 squares: 3 rows, with 6 squares in each. 5. One peg stands in the last row, and three places are empty. Three in each row is better: 3 rows of 3. One long row of nine is full, too, and so are nine rows with one peg in each. 6. 16 eggs. In the row are one egg, the egg that speaks and two more, so 4. There are two rows, its own row and one more, so 4 rows.
+| How many eggs | How many in each row |
+| --- | --- |
+| 2, 3, 5, 7, 11, 13, 17, 19, 23 | only 1, or all the eggs in one row |
+| 4 | 1, 2, 4 |
+| 6 | 1, 2, 3, 6 |
+| 8 | 1, 2, 4, 8 |
+| 9 | 1, 3, 9 |
+| 10 | 1, 2, 5, 10 |
+| 12 | 1, 2, 3, 4, 6, 12 |
+| 14 | 1, 2, 7, 14 |
+| 15 | 1, 3, 5, 15 |
+| 16 | 1, 2, 4, 8, 16 |
+| 18 | 1, 2, 3, 6, 9, 18 |
+| 20 | 1, 2, 4, 5, 10, 20 |
+| 21 | 1, 3, 7, 21 |
+| 22 | 1, 2, 11, 22 |
+| 24 | 1, 2, 3, 4, 6, 8, 12, 24 |
+
+*The book.* Two rows are right, but each row has one bean too few. Five squares are in a row, and only four beans. *The tray of card.* Three stickers are missing. On the note stands: 2 rows, 5 in each row.
+
+**Puzzles.** 1. Tray C, for 3 rows of 4 are 12. Tray A has only 8 nests, and tray B has 15, so three would stay empty. 2. Three are gone and 17 are left. There were 4 rows of 5, and that is 20. 3. 24 eggs: the top row has 6, and the first column shows 4 rows. 4. 18 squares. At the top are 5 marks, and they make 6 squares. At the side are 2 marks, and they make 3 rows. So there are 3 rows of 6. 5. One peg stands in the last row, and three places are empty. Three in each row is better: 3 rows of 3. One long row of nine is full, too, and so are nine rows with one peg in each. 6. 16 eggs. In the row are one egg, the egg that speaks and two more, so 4. There are two rows above, its own row and one below, so 2 + 1 + 1 = 4 rows.
 :::

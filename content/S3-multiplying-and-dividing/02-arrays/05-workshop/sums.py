@@ -31,7 +31,7 @@ if __name__ == '__main__':
     assert trays == {'A': 8, 'B': 15, 'C': 12}
     assert 4 * 5 - 3 == 17
     assert 4 * 6 == 24
-    assert 3 * 6 == 18
+    assert (2 + 1) * (5 + 1) == 18                                       # two marks at the side, five marks at the top
     assert lay(9, 4) == (3, 3) and no_gap(9) == (1, 3, 9)
     assert (1 + 1 + 2) * (2 + 1 + 1) == 16
     assert 3 * 4 == 12                                                   # the poem
