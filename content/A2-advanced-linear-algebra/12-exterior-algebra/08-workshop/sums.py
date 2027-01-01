@@ -98,6 +98,9 @@ if __name__ == '__main__':
     assert label((1, 1, 1), (1, 2, 3)) == (1, 2, 1) and 3 * 14 - 6 ** 2 == 6 == 1 + 4 + 1
     a, b, c = 3, 6, 6
     assert 3 * (a * a + b * b + c * c) - (a + b + c) ** 2 == (a - b) ** 2 + (b - c) ** 2 + (a - c) ** 2
+    # three equal shadows: a square card that is upright to (1, 1, 1), its sides along (1, -1, 0) and (1, 1, -2)
+    equal = label((1, -1, 0), (1, 1, -2))
+    assert dot((1, -1, 0), (1, 1, -2)) == 0 and {abs(x) for x in equal} == {2}
     assert a + b + c == 15 and 15 < 9 * sqrt(3) and isclose(9 * sqrt(3), 15.588, abs_tol=.001)
     w = {(1, 2): 1, (3, 4): 1, (5, 6): 1}
     assert wedge(wedge(w, w), w) == {(1, 2, 3, 4, 5, 6): 6} and wedge(wedge({(1, 2): 1, (3, 4): 1}, {(1, 2): 1, (3, 4): 1}), {(1, 2): 1, (3, 4): 1}) == {}

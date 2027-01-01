@@ -10,19 +10,19 @@ THREADS = (ORANGE, BLUE, GREEN, RED, '#7a5ba6', '#8a6d3b', '#4f7f8f')
 THROW = (1, 1, 0, 0, 1, 1)
 PLACES = ('12', '13', '14', '23', '24', '34')
 TEXT = {
-    'en': dict(edges='edges', cross='crossings', cm='cm', floor='floor', wall='wall', tile='tile', area='area', length='length',
+    'en': dict(edges='edges', cross='crossings', cm='cm', floor='floor', wall='wall', walls=['right wall', 'left wall', 'floor'], tile='tile', area='area', length='length',
                titles=['Five pins above and five pins below in the other order, and a card with a question mark over the threads between them',
                        'Rows of three, four and five edges turned round, with 3, 6 and 10 crossings',
                        'Six coins in a row with the numbers 1, 1, 0, 0, 1, 1 and three arcs that join the outer, the second and the inner pair',
                        'A card 10 wide leans against a wall. Its foot is 6 from the wall and its top is at the height 8. The strips on floor and wall are coloured',
-                       'A square card in the corner of a carton, with its three shadows on the floor and the two walls',
+                       'A square card in the corner of a carton, with its three shadows on the floor and the two walls, the three directions, and the corners (0, 0, 2), (2, 1, 0) and (1, 2, 4)',
                        'One tile, and the leaning sheet with the edges (3, 4) and (0, 5) that the plate makes of it']),
-    'vi': dict(edges='cạnh', cross='chỗ cắt', cm='cm', floor='sàn', wall='tường', tile='viên gạch', area='diện tích', length='dài',
+    'vi': dict(edges='cạnh', cross='chỗ cắt', cm='cm', floor='sàn', wall='tường', walls=['vách phải', 'vách trái', 'đáy thùng'], tile='viên gạch', area='diện tích', length='dài',
                titles=['Năm đinh ghim ở trên và năm đinh ghim ở dưới theo thứ tự ngược lại, giữa là tấm bìa có dấu hỏi che các sợi chỉ',
                        'Những hàng ba, bốn và năm cạnh quay ngược, có 3, 6 và 10 chỗ cắt',
                        'Sáu đồng xu xếp hàng với các số 1, 1, 0, 0, 1, 1 và ba vòng cung nối cặp ngoài cùng, cặp thứ hai và cặp ở giữa',
                        'Tấm bìa rộng 10 dựa vào tường. Chân cách tường 6, mép trên ở độ cao 8. Hai dải trên sàn và trên tường được tô màu',
-                       'Tấm bìa vuông trong góc thùng, với ba cái bóng trên đáy và trên hai vách',
+                       'Tấm bìa vuông trong góc thùng, với ba cái bóng trên đáy và trên hai vách, ba hướng, và các góc (0, 0, 2), (2, 1, 0), (1, 2, 4)',
                        'Một viên gạch, và tấm xiên có hai cạnh (3, 4) và (0, 5) mà tấm biển biến nó thành']),
 }
 
@@ -92,8 +92,8 @@ def postcard(t, num):
     s.poly([p(0, 0, 0), p(length + 4, 0, 0), p(length + 4, 0, 10.5), p(0, 0, 10.5)], '#f6f0e1', GREY, 1.2)
     s.poly([p(0, 0, 0), p(length + 4, 0, 0), p(length + 4, 8.5, 0), p(0, 8.5, 0)], '#efe7d3', GREY, 1.2)
     a, b = 2, 2 + length
-    s.poly([p(a, 0, 0), p(b, 0, 0), p(b, 0, high), p(a, 0, high)], BLUE, 'none', 0, .45)
-    s.poly([p(a, 0, 0), p(b, 0, 0), p(b, foot, 0), p(a, foot, 0)], ORANGE, 'none', 0, .5)
+    s.poly([p(a, 0, 0), p(b, 0, 0), p(b, 0, high), p(a, 0, high)], GREEN, 'none', 0, .45)
+    s.poly([p(a, 0, 0), p(b, 0, 0), p(b, foot, 0), p(a, foot, 0)], BLUE, 'none', 0, .5)
     s.poly([p(a, foot, 0), p(b, foot, 0), p(b, 0, high), p(a, 0, high)], '#ffffff', INK, 2.5, .3)
     q, r, c = p(b, foot, 0), p(b, 0, high), p(b, 0, 0)
     s.line(*c, *q, INK, 1.5, '5 5')
@@ -104,32 +104,45 @@ def postcard(t, num):
     s.text(m[0], m[1] + 22, str(length), size=17, bold=True)
     m = p(a, foot / 2, high / 2)
     s.text(m[0] - 20, m[1] + 4, str(width), size=17, bold=True)
-    for j, (w, n, col) in enumerate(((t['wall'], length * high, BLUE), (t['floor'], length * foot, ORANGE))):
+    for j, (w, n, col) in enumerate(((t['wall'], length * high, GREEN), (t['floor'], length * foot, BLUE))):
         s.rect(556, 60 + 32 * j, 18, 18, col, INK, 1.2, 0, .55)
         s.text(584, 75 + 32 * j, f'{w}: {n}', size=17, at='start')
     return s
 
 
 def corner(t, num):
-    s = Sheet(700, 400)
-    k, ox, oy, a, e = 62, 270, 272, radians(24), radians(24)
+    s = Sheet(700, 452)
+    k, ox, oy, a, e = 68, 270, 318, radians(16), radians(24)
 
     def p(v):
         x, y, z = v
         return ox + k * (y * cos(a) - x * sin(a)), oy + k * (sin(e) * (x * cos(a) + y * sin(a)) - z * cos(e))
-    m, top = 3.35, 4.2
+    m, top = 3.35, 4.35
     for frame in (((0, 0, 0), (m, 0, 0), (m, m, 0), (0, m, 0)), ((0, 0, 0), (m, 0, 0), (m, 0, top), (0, 0, top)), ((0, 0, 0), (0, m, 0), (0, m, top), (0, 0, top))):
         s.poly([p(v) for v in frame], '#f3ead6', GREY, 1.5)
     card = [A, tuple(a + b for a, b in zip(A, U, strict=True)), tuple(a + b + c for a, b, c in zip(A, U, V, strict=True)), tuple(a + b for a, b in zip(A, V, strict=True))]
     areas = [abs(x) for x in label(U, V)]
-    for gone, c, n in ((2, ORANGE, areas[0]), (1, BLUE, areas[1]), (0, GREEN, areas[2])):
+    for gone, c, n in ((2, BLUE, areas[0]), (1, GREEN, areas[1]), (0, ORANGE, areas[2])):
         flat = [p(tuple(0 if i == gone else x for i, x in enumerate(v))) for v in card]
-        s.poly(flat, c, INK, 1.2, .5)
+        s.poly(flat, c, INK, 1.2, .55)
         x, y = min(flat) if gone == 1 else max(flat)
-        end = 130 if gone == 1 else 560
+        end = 136 if gone == 1 else 570
         s.line(x, y, end, y, c, 1.5)
-        s.text(end + (-16 if gone == 1 else 16), y + 7, str(n), size=22, bold=True, colour=c)
-    s.poly([p(v) for v in card], COPPER, INK, 2.5, .72)
+        s.text(end + (-10 if gone == 1 else 10), y + 6, f"{t['walls'][gone]}: {n}", size=17, bold=True, colour=c, at='end' if gone == 1 else 'start')
+    # the three directions, with the units on them
+    for i, (dx, dy) in enumerate(((-8, 20), (14, 16), (0, -10))):
+        axis = tuple(m + .25 if j == i else 0 for j in range(3)) if i < 2 else (0, 0, top + .25)
+        s.arrow(*p((0, 0, 0)), *p(axis), INK, 2.2, head=10)
+        q = p(axis)
+        s.text(q[0] + dx, q[1] + dy, str(i + 1), size=18, bold=True)
+    for z in (1, 2, 3, 4):
+        x, y = p((0, 0, z))
+        s.line(x - 5, y, x + 5, y, INK, 2)
+    s.poly([p(v) for v in card], '#ffffff', INK, 3, .45)
+    for v, dx, dy, at in ((card[0], -38, 0, 'end'), (card[1], -36, -13, 'middle'), (card[3], -12, 20, 'end')):
+        x, y = p(v)
+        s.dot(x, y, INK, 5)
+        s.text(x + dx, y + dy, f"({', '.join(map(str, v))})", size=15, bold=True, at=at)
     return s
 
 
