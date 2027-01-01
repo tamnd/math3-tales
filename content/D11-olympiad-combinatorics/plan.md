@@ -1,333 +1,294 @@
 # Plan: The Contest Arcade
 
-D11, 12 chapters, 67 tales. This page is for writers. It tells the end. Several writers can work at the same time, because this page fixes the joints between the chapters.
+D11 has 12 chapters and 67 sections. This page is for writers. It says what each chapter is about, so that several writers can work at the same time. The chapters share the world, the people and the voice of the author's drafts. They share no plot. How to write a chapter is in [chapter.md](../../docs/chapter.md).
 
-## The wish
+The two questions of the volume: how does one find a way into a problem that nobody can do at first sight? And how does one know that the answer is complete, that there is no better one and no case left over? Each chapter answers them with one method, and each tale says how one recognises that the method fits.
 
-They want to light all twelve lamps. Over the door of the arcade hang twelve lamps in a row, and eleven of them are lit. Only the fifth one is dark. Below the lamps are ten levers. On the board beside them stands in large letters: "LIGHT ALL TWELVE", and behind that is a stripe of fresh paint. Whoever does what the board says wins the arcade.
+The place is an arcade on a wooden pier at the outermost island of the Archipelago of Bridges. It is one long wooden street with a glass roof and twelve halls, six on each side. The door is at the land end, with twelve lamps over it, and a round room with one table is at the sea end. One hears music and smells frying oil, the coloured light lies on wet planks, and the sea moves under the floor. Anybody may try any problem in any hall, and it costs nothing. People stand around each table and shout advice, and most of the advice is wrong. Nobody is laughed at for a wrong try: in the arcade a wrong try is pinned to the wall, with a note that says where it broke.
 
-It looks like the work of a minute. Nobody has done it in fifty years. And one may not try it out. Each evening one hall is open, and only the winner of the hall may pull one lever, once.
+## The chapters
 
-There is a rival. The champion of the arcade has never lost, is quick, and writes nothing down. After eleven evenings the children and the champion have the same number of points, and the last evening decides.
-
-In Chapter 8 Alice sees that it cannot be done. No row of pulls lights all twelve. So the wish has to change: is there another way to do what the board says? What is under the paint?
-
-## The mood
-
-This volume is loud, quick and bright. There is music, frying oil, coloured light on wet planks, and a crowd that shouts wrong advice. It is a story of a contest. Its tales are short in time and full of moves, and the reader plays each game before the children do.
-
-The engine is the evening. A hall opens at six and closes at eleven or at midnight. **One tale is one hour.** The first tale of a chapter begins at six, the next one at seven, and so on. The clock on the pier strikes at the end of each tale. A chapter has no other clock, and no day comes between its tales.
-
-A tale of this volume begins with a problem that a child can understand and nobody can do at first sight. It ends with one thought that makes the problem small. There is always a wrong attempt that nearly works.
-
-## The place
-
-The arcade stands on a pier at the outermost island of the Archipelago of Bridges. A long wooden street with a glass roof has twelve halls, six on each side. At its land end is the door with the lamps, and at its sea end is a round room with one table. At high water one hears the sea below the planks. It is open on the first twelve evenings of October, and then a storm shutter comes down for a year.
-
-In the hall one gets up to seven points. A right answer with a reason has seven. A part that is left empty costs points. For an answer without a reason, the public may ask questions, and each question that the player cannot answer costs a point too. On the first evenings nobody asks, because the champion is always right. Then people see Alice ask, and they begin to like it.
-
-By day the pier is grey and empty. The company lives in the inn at the harbour and sleeps until noon. A writer needs the day only for a first or a last scene.
-
-## The twelve evenings
-
-| Evening | Chapter | Name of the adventure | Where |
-| --- | --- | --- | --- |
-| 1 | 1 How to attack a problem | The Wall of Problems | The ticket hall |
-| 2 | 2 Invariants | What the Cups Keep | The hall of cups |
-| 3 | 3 Monovariants | Always Downhill | The marble run |
-| 4 | 4 The extremal principle | Take the Longest | The mast |
-| 5 | 5 Pigeonhole arguments | One Hook Too Few | The cloakroom |
-| 6 | 6 Counting twice | The Two Cashiers | The cash office |
-| 7 | 7 Bijections | The Hall of Mirrors | The mirrors |
-| 8 | 8 Colouring and tiling | A Floor in Three Colours | The dance floor |
-| 9 | 9 Graphs in olympiad problems | Who Beat Whom? | The ring |
-| 10 | 10 Combinatorial geometry | Nails and String | The shooting gallery |
-| 11 | 11 Construction proofs | Build It, Then Prove It | The workshop |
-| 12 | 12 Games | The Last Table | The round room over the sea |
-
-## The secret of the volume
-
-**The lamps.** Lever 1 changes the lamps 1, 2 and 3, lever 2 changes 2, 3 and 4, and so on until lever 10, which changes 10, 11 and 12. A lamp that is lit goes out, and a dark one lights up. No writer may change a line of this table.
-
-| Evening | The winner pulls lever | Lamps that are lit after it |
-| --- | --- | --- |
-| Before 1 | none | All but 5 |
-| 1 | 1, the champion | 4, 6, 7, 8, 9, 10, 11, 12 |
-| 2 | 7, the champion | 4, 6, 10, 11, 12 |
-| 3 | 10, the children | 4, 6 |
-| 4 | 4, the champion | 5 |
-| 5 | 5, the children | 6, 7 |
-| 6 | 6, the champion | 8 |
-| 7 | 8, the children | 9, 10 |
-| 8 | 9, the children | 11 |
-| 9 | 9, the champion | 9, 10 |
-| 10 | 8, the children | 8 |
-| 11 | 7, the children | 7, 9 |
-
-Give the lamps three colours in turn: red, yellow, blue, red, yellow, blue. Each lever changes one lamp of each colour. So the three counts of lit lamps change together from even to odd or back. At the start four red ones, three yellow ones and four blue ones are lit: even, odd, even. For all twelve one needs four, four, four: even, even, even. This never happens. Eleven is the best that anybody can have, and the arcade had it before the first pull. From the start one can reach 1,024 of the 4,096 pictures.
-
-A reader can know this from 2.3 on. Alice sees it in 8.2 and says it aloud in 8.6. Nobody gives her the arcade for it, because nobody but Talbrisk remembers that a reason counts too. That is why the contest goes on.
-
-**The paint.** Under the stripe of paint are four more words. The whole board says: "LIGHT ALL TWELVE, OR SHOW WHY NOT." In Vietnamese: "THẮP SÁNG CẢ MƯỜI HAI, HOẶC NÓI VÌ SAO." On the back of each ticket is one letter. The twelve letters are the painted words, in order. The old printer of the tickets did not like the paint.
-
-| Evening | Letter, English | Letter, Vietnamese | Evening | Letter, English | Letter, Vietnamese |
+| Chapter | Title | Vietnamese title | Place and main objects | Guest | What the reader can explain afterwards |
 | --- | --- | --- | --- | --- | --- |
-| 1 | O | H | 7 | W | I |
-| 2 | R | O | 8 | H | V |
-| 3 | S | Ặ | 9 | Y | Ì |
-| 4 | H | C | 10 | N | S |
-| 5 | O | N | 11 | O | A |
-| 6 | W | Ó | 12 | T | O |
+| 1 | A Wall Full of Puzzles | Bức tường đầy câu đố | the ticket hall: a wall with puzzle cards, a ring of stools, a hoop with pegs, a balance | Talbrisk the host | how one starts: what is given and what is asked, small cases, a guess and its proof, a changed problem, a larger claim, and an answer that another person can check |
+| 2 | Under the Cups | Dưới những chiếc cốc úp | the hall of cups: seven cups, a blackboard, a glass box with lizards, a box with fifteen tiles, the lamps over the door | the man with the cups | how one thing that no move changes proves that a place cannot be reached, and when it also proves that a place can be reached |
+| 3 | The Marble Run | Máng lăn bi | the marble run: wooden gutters, magnets, a board with pegs, a bag of balls, rows of coins | Corbren the keeper of the marble run | why something has to stop, how long it takes and where it ends |
+| 4 | The Top of the Mast | Trên đỉnh cột buồm | the hall of the mast: ropes, a round table with sweets, wet sponges, hooks | the sailor at the mast | why one looks at the largest, the longest or the nearest thing, and why there must be one |
+| 5 | The Crowded Cloakroom | Phòng gửi áo chật cứng | the cloakroom: tickets, a tiled floor, a stain of paint, crates, a board with nails | Jorlisk the cloakroom woman | how one finds the right boxes if they are not in sight, and what "at least two of them" gives and does not give |
+| 6 | One Bill, Two Sums | Một hóa đơn, hai cách cộng | the cash office: bills, seating plans, mark sheets, a queue | the cashier | how one counts the same strokes in two ways, and how this shows that a plan cannot exist |
+| 7 | The Hall of Mirrors | Phòng gương | the hall of mirrors: a saw and a plank, a wheel with arrows, pairs of dancers, marbles | the mirror cleaner | how one counts a hard thing by pairing it with an easy one, and what a pairing still says if it is not perfect |
+| 8 | The Dance Floor | Sàn khiêu vũ | the dance floor: squares of two colours, loose boards, a carpet, a wooden knight | the dance teacher | how colours show that a floor cannot be covered, and why a correct count of colours is not yet a covering |
+| 9 | Ropes round the Ring | Dây chăng quanh võ đài | the ring: posts and ropes, a result board, a pack of cards | Magnus | how a problem without lines becomes a drawing of dots and lines, and what the drawing makes short |
+| 10 | Nails and String | Đinh và dây | the old shooting gallery, where nobody shoots any more: a wall with nails, string, a plan of a crooked room | Hadrisk the keeper of the wall | what one can say about points and lines without a ruler: edges, cuts, turning lines, triangles and points of a grid |
+| 11 | The Workshop under the Stairs | Xưởng mộc dưới gầm cầu thang | the workshop: a board with kings, switches, a loaf and a knife, boxes with coins | Nolbren the carpenter | how one proves that something can be done by building it, and how a bound and an example meet |
+| 12 | The Round Room | Căn phòng tròn trên biển | the round room over the sea: one table, heaps of pebbles, coins, chocolate, skittles | the champion | who wins a game without luck, how the winner has to play, and how many games become one |
 
-**The painter.** Talbrisk, the host, has painted over the words. Twenty years ago people read the end of the board and went home. They had come to play and not to give reasons. The stripe gets a new coat each September. Since then each hall is full, and Talbrisk does not sleep well in October.
+The people with a name are described in [the world](../../docs/world.md), and four of them are new. **Corbren** is the keeper of the marble run, a slow man who lets go of a marble and then takes off his cap until it has come to rest. **Jorlisk** is the cloakroom woman, who knows that two coats hang on one hook before she has looked. **Hadrisk** is the keeper of the wall with the nails, who measures nothing and points at everything with a piece of string. **Nolbren** is the carpenter under the stairs, who does not say "it can be done" but puts the thing on the table. The four names are the same in both languages.
 
-**The score.** No writer may change a number in it.
+Talbrisk announces everything three times, and a tale prints this once and not in each speech. The champion wears a white suit, has no name and is called "the champion" or "they", in Vietnamese "nhà vô địch". The champion is polite, plays well, is not a villain and is not laughed at. Magnus has come from the village for the season and wrestles in the ring, and Boris is not with him. A reader may begin with any tale, so a tale says again in a few words who its guest is, each time in another way. Alice, Oliver and Professor Abel are always there. A chapter has only one guest, also when the world has more people nearby. The guests without a name stay without one: "the cashier", "the dance teacher".
 
-| Evening | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | Sum |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| The children | 3 | 5 | 6 | 4 | 7 | 5 | 6 | 7 | 4 | 7 | 5 | 59 |
-| The champion | 7 | 7 | 5 | 7 | 6 | 6 | 4 | 5 | 6 | 3 | 3 | 59 |
+There is no draft of the author for D11. The handbook decides what is true. The reader is a student of year one and knows F1 (proof, induction, contradiction) and D1 (counting, pigeonhole, graphs, the first Ramsey number). Theorems of D1 and F1 may be used, with one sentence that says what they state. Calculus, groups and polynomials are not needed.
 
-## The joints
+## The doors between the chapters
 
-A writer may invent everything between the two ends of a chapter. The ends are fixed. The last scene of a chapter happens as this table says, and the next chapter starts from there. The lever, the letter and the score of the tables above belong to each last scene.
+The workshop of a chapter opens the next chapter with this question.
 
-| Chapter | It begins with | The trouble | It ends with |
-| --- | --- | --- | --- |
-| 1 | The token from D1 fits a slot in the door of the pier. Eleven lamps are lit. Oliver says: "One lamp. We will be home for supper." A person in a white suit at the lever does not even turn around | A wall with forty problems on slips of paper. Each team takes three, and whoever starts to compute at once runs out of paper by nine | Three points. The champion has seven and pulls the first lever. Now four lamps are dark and not one. Alice writes the ten levers into her notebook |
-| 2 | The hall of cups. A man turns two cups at a time and asks for money | All cups must stand upright at midnight. The champion says "impossible" and is right. Nobody asks why, but Alice does | The champion gets seven and leaves without an answer. In the hall next door marbles roll, and one hears them all night |
-| 3 | The marble run. Everything rolls down here, but nobody can say when it is over | A game in which one may put in as many new balls as one likes, and which must stop all the same. Oliver has bet that he can keep it going until the hall closes | He cannot. The champion has left one part empty, the one that asks how long. So it is the first evening that the children win, by one point. They pull lever ten, and it is darker than before. Talbrisk wants to say something and rings the bell instead |
-| 4 | A mast stands in the hall, and people tie the longest rope that they can find | A row of players must sit so that no two enemies are neighbours. The hall closes at eleven, and each change makes a new quarrel | Everybody sits. The champion had it in a minute and wins. Only one lamp is lit now, the fifth one. That is the one that was dark at the start, and Oliver laughs until he must sit down |
-| 5 | The cloakroom has one hook less than there are guests | The cloakroom woman says that she knows something about each evening before anybody has come in. The teams must find how much of it is true | Seven points for the children, the first full number. The champion loses a point because Alice has asked "how do you know?", and the whole hall has heard it |
-| 6 | Two cashiers count the same evening, one by guests and one by games. They do not agree | The cash box closes at eleven, and the sum must be right. Who has made the mistake, and must it be a person? | The sums agree. The champion wins by one point. On the way out Alice puts six tickets side by side and turns them over, and Euclid sits down on them |
-| 7 | The hall of mirrors. Each visitor sees a double | In front of a mirror one must say how many there are without counting. The champion sees at once how many there are and cannot say how | The children win. The champion stands before a mirror, looks at it for a long time, and asks nobody in particular: "How *does* one know?" |
-| 8 | The dance floor. A corner tile is broken, and Edmund & Sons sell tiles in the form of two and of three | The floor must be covered before the band plays at midnight, without a gap and without a cut | The floor is done, or it is proved that it cannot be. Alice lies on the floor under the lamps with three crayons and is silent. Then she says: "It never works." The children pull lever nine only to see if it is true |
-| 9 | Everybody has heard it. Half of the pier does not believe Alice, and the other half is angry. Boris and Magnus have come from Red Roof Village to box | A tournament of all against all. At midnight one king must be named, and there are too many | The champion wins, pulls the same lever as the children the evening before, and takes back what they did. Alice understands this as an answer. She has nine letters and reads "OR SHOW WHY", in Vietnamese "HOẶC NÓI VÌ" |
-| 10 | The shooting gallery. Nobody shoots any more. Nails are in the wall, and string goes around them | String and nails for the emblem of the last evening. It must not cross itself, and the hall closes at eleven | Seven to three. The champion has given an answer that was wrong, for the first time. There is silence on the whole pier. Then the champion says "thank you" to Alice, and that is the first word between them |
-| 11 | The workshop. Here one must build what one claims, and prove that nobody can do better | The board over the door gets a second line: "The best is eleven." One must show both halves of it before the storm warning, at eleven | The children have shown both halves. 59 to 59. On the ticket for tomorrow a corner is torn. Talbrisk stands on a ladder with a rag and cannot do it |
-| 12 | The round room over the sea. The last evening is only for games of two. The crowd sits on the stairs | The one who wins the last table has the last pull. High water is at midnight, and the wind is rising | The children win the last table, and Alice does not pull a lever. She shows with three crayons why it cannot be done. Talbrisk wipes the paint away, and the board is whole. They have won an arcade, and they are children. So they give it a caretaker who will ask everybody "how do you know?" from now on: the champion. The shutter comes down. On the night train to Red Roof Village the first year is over, and in the bag are the souvenirs of nine lands |
-
-## The silver key
-
-It opens the box under the last table in 12.5. In the box is the first drawing of the board, with all its words. The lid shows a tangle of small games side by side: a row of pins, a track with coins and a heap. Beside it is a slot for one heap of stones. The lock asks: how large must this one heap be, so that nobody notices the exchange, whatever game lies beside it? They compute one number for each game and join the numbers. The key turns. In the arcade two games are the same if one can take the place of the other in each company.
-
-It does not turn for Oliver's idea. He says that two games are the same if the same player wins them. A heap of one stone and a heap of two are both won by the player who begins. But put a heap of one beside each. Now one and one is lost for the player who begins, and two and one is won.
-
-In D1 9.6 the key looked at a drawing. Here it looks at what happens to a thing in the company of others.
-
-## People
-
-Only the people of [the world](../../docs/world.md) go from chapter to chapter, and with them two persons of this volume. A chapter may have at most three new people of its own, and its plan names them. The name of a new person begins with a letter of this table and is made from the roots of the land, or the person has only a trade. Search for each name before you use it.
-
-| Chapter | Letters | Chapter | Letters |
-| --- | --- | --- | --- |
-| 1 | C | 7 | K |
-| 2 | D | 8 | L |
-| 3 | F | 9 | Boris and Magnus |
-| 4 | G | 10 | N, P |
-| 5 | H | 11 | R |
-| 6 | I, J | 12 | none |
-
-**Talbrisk** is the host of the arcade. He is long and thin, wears a red coat with brass buttons and a hat that is too large, and announces everything three times. His wish: that the pier is full, and that somebody reads the whole board. The two do not go together, he thinks. A search of the web on 2026-12-29 found no person or figure with this name.
-
-**The champion** has no name and says so: "The champion is enough." Slim, in a white suit that never has a spot, with a walking stick and gloves. The champion sees answers as other people see colours. Nobody has ever asked where they come from, and the champion is afraid of the evening on which they do not come. This evening is the tenth. A tale uses "the champion" or "they" and never says "he" or "she". In Vietnamese the text uses "nhà vô địch". The champion is not evil and never cheats.
-
-**Boris and Magnus**, the giants of the village, are the visitors. They come in Chapter 9 and nowhere else. Each of them has beaten somebody who has beaten the other one.
-
-The Edmund of this land has a stand with prizes, Edmund & Sons, Branch for Winners. Each prize is a lamp. He weighs them twice, and nobody has yet taken one that was worth a hall.
-
-## Objects
-
-| Object | It appears in | What the later chapters must know |
+| From | To | The question |
 | --- | --- | --- |
-| The twelve lamps and ten levers | 1.1 | The state after each evening is in the table |
-| The board with the paint | 1.1 | "LIGHT ALL TWELVE" and a stripe |
-| The tickets | 1.6 | One letter on the back of each. In 6.5 Alice lays six of them side by side |
-| Alice's notebook with the levers | 1.6 | She writes each pull down. She finds in 2.6 that the order of the pulls does not matter, and that a lever pulled twice does nothing |
-| The box with eight tiles | 2.6 | The small sister of the box in 2.5. Oliver keeps it in his pocket and plays with it until the end |
-| The clock on the pier | 1.1 | It strikes at the end of each tale |
-| The three crayons | 8.2 | Red, yellow and blue. She uses them in 12.6 |
-| The walking stick of the champion | 2.1 | It taps when an answer comes. In 10.4 it does not tap |
-| The board with "The best is eleven" | 11.1 | It hangs under the lamps until the end |
+| 1 | 2 | We tried for an hour and it did not work. Were we clumsy, or can nobody do it? |
+| 2 | 3 | Now we know things that never change. What does a thing tell us that changes at each move, but only downwards? |
+| 3 | 4 | We waited until nothing could get smaller. Could one have taken the smallest at once? |
+| 4 | 5 | The largest one helped, because we could point at it. What if one only knows that two of them share a hook, and not which two? |
+| 5 | 6 | We put things into boxes and counted once. What does one learn who counts the same things again from the other side? |
+| 6 | 7 | Two sums were equal because they counted the same thing. Can two different things be equally many, and can one see it without a sum? |
+| 7 | 8 | In the mirror each one had a partner. What if a tile forces a black square to have a white one as its partner? |
+| 8 | 9 | The knight does not care about the squares, only about where he can go next. What is left of the board if we draw only that? |
+| 9 | 10 | The posts could stand anywhere, and only the ropes counted. What changes when the place of each nail counts too? |
+| 10 | 11 | Four lamps are always enough, and one room needs four. How does one find such a room, and who builds it? |
+| 11 | 12 | So far nobody was against us. What is a plan worth if somebody answers each of our moves? |
+| 12 | | The last page looks back at all the chapters |
 
-## The ladder of the volume
+## What the chapters share
 
-The question is always the same: how can I know it without trying everything?
-
-| Station | What the reader sees | What it is |
-| --- | --- | --- |
-| S1 | Even and odd, and tiles on a floor | Parity |
-| D1 1 and 4 | A dictionary, and one hook too few | Bijection and pigeonhole |
-| D11 2 | A thing that no move can change | An invariant |
-| D11 8 | Three crayons and a row of lamps | A colouring |
-| A3 | All moves of a puzzle, and what they keep | A group and its orbits |
-| D2 and D3 | How many edges force a triangle | Extremal graph theory |
-| G1 9 | Knots that cannot be told apart by looking | Invariants of shapes |
-
-A second ladder is the honest "no". It goes from the walk over the bridges in D1 and the fifteen puzzle here to the numbers that no compass makes in A7, and to the problems that no program solves in C7.
-
-## The links to other volumes
-
-- D1 is behind us: counting, induction, pigeonhole, graphs, matchings, Ramsey. A tale may use each of them. It does not tell how the round over the bridges ended.
-- F1 is behind D1: remainders, induction, the least element.
-- P1 lies before this volume in the year, but no track goes from it to here. Oliver may say "how sure are you?" in the manner of the kingdom.
-- The page of the handbook has no track that leaves this volume. So postcards come here as from friends: D2, D3, A3, C7 and G1. This is also the last volume of the first year, and in 12.6 one line looks back to each of the nine volumes.
-
-## The song of the volume
-
-The long song on the last page has one verse for each chapter, and the writer of a chapter gives one verse to it. The refrain is fixed. The barrel organ of the arcade plays it.
-
-> Twelve lamps, ten levers, pull and pull, / and count the lamps again. / The thing that never changes here / will tell you if and when.
-
-In Vietnamese:
-
-> Mười hai ngọn, kéo rồi trông, / đèn này vừa sáng, đèn trong lại mờ. / Điều gì chẳng đổi bao giờ / sẽ cho ta biết nên chờ hay thôi.
-
-This is the rhyme to keep, for 12.4.
-
-> Cut every heap in ones, twos, fours, / and strike the pairs you see. / If none is left and you must move, / the last stone comes to me.
+- **The problem comes first.** A tale begins with a problem that a child understands. The rules are complete before the first move, the reader gets a picture and time to try, and nobody in the story says "that is easy".
+- **A wrong try that nearly works.** Each tale shows one honest attempt, lets it go as far as it can, and names the place at which it breaks. The right thought starts from that place.
+- **One thought makes the problem small.** A tale has one main thought and not five tricks. What the section has besides goes into a second short example, a table or the workshop.
+- **The sign and the limit.** Each tale says by which sign a reader recognises that the method fits, and shows one small case in which it gives nothing. The last column of the tables below names both. They belong into the story and not only into the box at the end.
+- **"Cannot" needs a reason for all ways.** A hundred failed tries prove nothing. A tale says this aloud at least once in each chapter that has an impossible task (2, 6, 8, 9).
+- **Two halves of "the largest number".** One half shows that nobody can have more, the other half shows an example that has as many. The same holds for "the smallest number" and for "always enough". A tale that gives only one half says so.
+- **Each kind of move is checked.** Whoever says that something never changes, or only falls, goes through all kinds of moves one after the other.
+- **Existence is not a recipe.** Chapters 4, 5 and 12 show that something exists and often cannot name it. Chapter 11 builds it. The tales say which of the two they do.
+- **The lamps over the door.** The row of twelve lamps with ten levers is a shared puzzle with fixed facts (see the end of this page). The board beside it says: "LIGHT ALL TWELVE, OR SHOW WHY NOT." / "THẮP SÁNG CẢ MƯỜI HAI, HOẶC CHỈ RA VÌ SAO KHÔNG." It belongs to 2.6. It may come back in 8.2 (three colours in turn) and in 11.1 (at most eleven lamps, and a way to eleven), each time told again from the beginning. It is no secret and no prize hangs on it.
+- **Winning.** Nobody collects points, no evening follows another, and no money is at stake. The coins are brass coins of the arcade that buy nothing outside.
+- **Edmund & Sons** have a stand with prizes beside the door, and each prize is a lamp.
+- **What D1 has told already.** The pigeons and their holes, points on a stamp, ten people in a queue (D1 4.5), the friends of friends with six guests (14.1), two colours for the sum of two plates (14.5), the mean of lost hats (15.4 and P1 4.4), brackets and Catalan paths (7.3, 7.4), odd coins against different coins (7.5), paving with 1 and 2 (6.1), bridges walked once (10.5) and matchings (chapter 12). D11 may recall them in one sentence. It tells none of these scenes again, and the lines below are chosen so that the idea comes in another dress.
+- **Notation.** The signs of the handbook: $\binom nk$, $\lfloor x\rfloor$, $a\equiv b\pmod m$, $K_n$, $\deg v$, $\oplus$ for the sum without carrying. A sign that the tale does not need twice is not brought in.
+- **What is not proved here.** Each claim below has a proof that fits into its tale or into its workshop, with these exceptions, which a tale states openly as known from a source or from a computer: that twenty pegs are the fewest for the fourth row (3.3), the exact numbers 4 in 5.2 and 14 in 5.5, that nine nails are needed for a frame with five corners (5.6), the numbers for the chessboard of 64 squares in 8.6, and the repetition of the skittle numbers from 71 on (12.6).
+- **No code in the story.** Computers are not known in this world. People try, draw and make tables. A tale says "somebody has gone through all cases" only if `sums.py` has done so. Programs stand in "By computer".
+- **Real people, real contests.** They stand only in the history notes, each with a source that the writer has opened. Many problems here come from the International Mathematical Olympiad. The story never says "this was a problem of 1986", and the history note says it with the link.
 
 ## The tales
 
-The English and the Vietnamese titles are a proposal. The writer of a chapter may change them. The scene is one line, and the plan of the chapter says the rest.
+The titles and the scenes are proposals. A writer may change them, as long as the idea stays and no title is used twice in the series. A tale stands alone: it does not say what happened in the tale before it. Each claim with a number in these tables was recomputed with a small program, as far as its cases can be tried. The last section of this page lists the numbers.
 
-### Chapter 1: The Wall of Problems | Bức tường bài toán
+### Chapter 1: A Wall Full of Puzzles | Bức tường đầy câu đố
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 1.1 | Read It Again | Đọc lại lần nữa | Six o'clock. Five couples and many handshakes. Oliver has an answer in two minutes, but not to this question. They read each word again and make a list of what is given |
-| 1.2 | First with Three | Thử với ba trước đã | A hundred people stand in a circle, and every second one must leave. Who stays? They do it with one, two, three and ten, and write a table |
-| 1.3 | The Guess Has to Pay | Phỏng đoán phải trả tiền | The table has a pattern, but another table on the wall had one too, and it broke late. They find the small circle inside the large one, and the guess becomes a proof |
-| 1.4 | Turn It Around | Lật ngược lại xem | They begin at the end, add a line, and ask for the opposite. The third one turns the problem into an old one |
-| 1.5 | More Is Sometimes Easier | Nhiều hơn mà dễ hơn | For one number the step does not go through. They claim more, and then it does |
-| 1.6 | So That a Stranger Believes It | Để người lạ cũng tin | Eleven o'clock. The solution is in Alice's head, and that is worth three points. She writes it down for next time |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 1.1 | How Often Did You Clink? | Cụng ly mấy lần? | A ticket seller and his wife have four couples as guests. Nobody clinks glasses with the own partner. He asks the nine others how often they clinked and hears nine different numbers. How often did his wife clink? It looks as if everything is missing. Alice writes three lines: given, asked, possible answers. The answers are 0 to 8, and 8 and 0 must be a couple. They go home, each other number falls by one, and the same problem stands there with one couple less. In the end his wife has 4 | Sign: the question seems to have too little in it. Write down what is given before you calculate. Nothing: with two guest couples and the answers 1, 2, 2, 3, 4 the wife is not fixed |
+| 1.2 | Pegs on a Hoop | Cọc trên vòng tròn | Pegs on a hoop, a string from each peg to each other one, and never three strings through one point inside. Into how many parts do the strings cut the hoop? 1, 2, 4, 8, 16. Oliver shouts 32 for six pegs and counts 31. They make the table again with two more columns, strings and crossings, and the parts are 1 + strings + crossings | Sign: the problem has a number in it that one can make small. Nothing: a table is only a guess, and this one is right five times and then wrong |
+| 1.3 | The Last One on a Stool | Ai ngồi đến cuối cùng? | Ten children on a ring of stools, and each second one has to leave, 2, 4, 6 and so on round and round. Who stays? They play it for 1 to 8 children: 1, 1, 3, 1, 3, 5, 7, 1. A pattern is there, but why? One round throws out half of the children, and what is left is the same game with new numbers. So ten children give number 5 | Sign: the table starts again and again at 1. Ask what one round makes of the problem. Nothing: if each third child leaves, a round does not halve the ring, and the rule is lost (ten children give number 4) |
+| 1.4 | Count to Fifty | Đếm tới năm mươi | Two people count up together, each adds 1 to 6 to the last number, Alice begins, and who says 50 wins. From the front there are too many ways. Oliver starts at the end: who says 43 wins, then 36, 29, 22, 15, 8 and 1. So Alice says 1. Second scene: how many rows of five lamps have two lit ones side by side? It is shorter to count the rows without, 13 of 32 | Sign: the end is simpler than the beginning, or the opposite is shorter to count. Nothing: in a game without a fixed last number there is no end to begin with |
+| 1.5 | Will the Shelf Be Long Enough? | Cái kệ có đủ dài không? | Books that are 1, 1/4, 1/9, 1/16 metres wide and so on go on a shelf of two metres. Do they always fit? "So far they fit" does not help with the next book. Alice claims more: after book number $n$ at least $1/n$ metre is free. Now each step has something to hold on to, because $1/(n+1)^2$ is smaller than $1/n-1/(n+1)$ | Sign: a step fails because the claim knows too little. Claim more. Nothing: books of 1, 1/2, 1/3, 1/4 metres are already wider than two metres |
+| 1.6 | The Answer without a Tick | Bài đúng mà không được điểm | Weights 1, 2, 3 up to $n$ are to lie on two pans so that both pans are equally heavy. Two answer cards hang on the wall. Both say "for 3, 4, 7, 8, 11, 12". One of them has no tick. The reader looks for what is missing: the answer, the way to do it in blocks of four from $a+(a+3)=(a+1)+(a+2)$, and the reason why all other numbers fail | Sign: the word "all" in the problem. Then an answer has three parts. Nothing: a clean form does not save a wrong reason. The weights 1, 1, 4 have an even sum and still cannot be split |
 
-### Chapter 2: What the Cups Keep | Điều những chiếc cốc giữ lại
+### Chapter 2: Under the Cups | Dưới những chiếc cốc úp
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 2.1 | Can Eight Be Left? | Còn lại số tám được không? | Ten numbers on a board, two are wiped away and their difference is written. The sum stays odd, whatever one does |
-| 2.2 | Two Cups at a Time | Mỗi lần lật hai cốc | An odd number of cups upside down and two turned at each move. The man has earned his living with this for years |
-| 2.3 | Three Colours of Lizard | Tắc kè ba màu | When two of different colours meet, both take the third one. Will all be alike at midnight? They look at the remainders by three |
-| 2.4 | The Hidden Sum | Tổng số giấu kín | Two numbers are replaced by two others, and everything seems to change. The sum of the squares does not |
-| 2.5 | Fourteen and Fifteen | Mười bốn và mười lăm | In the box with fifteen tiles, only two have changed places. A prize has hung over it for years, and it can hang there for ever |
-| 2.6 | If It Tells All | Khi nó nói hết mọi điều | A thing that never changes says "no". When does it also say "yes"? With eight tiles they reach each place that is not forbidden |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 2.1 | Wipe Two, Write One | Xóa hai số, viết một số | The numbers 1 to 10 stand on a board. Wipe out two and write their difference, until one number is left. Can it be 0? Oliver gets 1, then 3, then 1 again. They watch the sum: 55, and each move takes an even number away. What stays odd cannot end at 0 | Sign: one may repeat a move as often as one likes and asks "can it ever". Nothing: the odd sum does not say which odd numbers come. That 9 comes needs a way to 9 |
+| 2.2 | Seven Cups, Two Hands | Bảy chiếc cốc, hai bàn tay | Seven cups stand upside down. With each move one turns exactly two. Can all seven stand upright? They go through the three kinds of moves: the number of upright cups goes up by 2, stays, or goes down by 2. It is even for ever, and 7 is odd | Sign: each move changes a count by an even number. Nothing: if one turns three at a time, both kinds of numbers come, and seven cups are done in three moves. Eight cups need four |
+| 2.3 | When Two Lizards Meet | Khi hai con thằn lằn gặp nhau | In a glass box live 13 red, 15 yellow and 17 blue lizards. When two of different colours meet, both take the third colour. Can all become alike? Counting even and odd does not help. They divide by three: the remainders 1, 0, 2 move on together and stay three different ones, and for a box of one colour they would have to be equal | Sign: the counts change by minus 1, minus 1 and plus 2. Look for a divisor that makes these steps the same. Nothing: with 4, 5 and 7 lizards the remainders forbid nothing, and seven meetings do it |
+| 2.4 | The Sum with a Product in It | Phép cộng có kèm phép nhân | On the board stand 1, 1/2, 1/3, 1/4. Wipe out $a$ and $b$ and write $a+b+ab$. Each child takes another order, and each child ends with 4. Why? $a+b+ab$ looks unfinished. With one more it is $(a+1)(b+1)$. So they add 1 to each number, and the product of the new numbers never changes | Sign: each order gives the same end. Look for a form in which the rule is a plain sum or product. Nothing: with the mean of $a$ and $b$ the numbers 1, 2, 3 end at 2.25, 2 or 1.75, so there is nothing to find |
+| 2.5 | A Prize for 14 and 15 | Giải thưởng cho viên 14 và 15 | A box with fifteen tiles and one gap. Only 14 and 15 stand in the wrong order, and a lamp is the prize for whoever puts them right. They count the pairs that stand in the wrong order, and follow the gap: when it is home again, it has made an even number of steps, and each step is one swap. One wrong pair is odd | Sign: each move swaps two things, and an order is asked for. Nothing: if 1 and 2 are swapped as well, the count is even and forbids nothing |
+| 2.6 | The Lamps over the Door | Dãy đèn trên cửa | Twelve lamps, all lit but number 5, and ten levers that each change three neighbours. Everybody tries to light all twelve. Painted red, yellow and blue in turn, each lever changes one lamp of each colour, so the three counts change their kind together: even, odd, even at the start, never all even. Then the other half: the ten levers give 1,024 pictures, and the rule of the colours allows exactly 1,024 of the 4,096 | Sign: after a "cannot" ask whether everything else can be reached, and count both. Nothing: the number of lit lamps alone, even or odd, tells nothing here, because each lever changes it |
 
-### Chapter 3: Always Downhill | Lúc nào cũng xuống dốc
+### Chapter 3: The Marble Run | Máng lăn bi
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 3.1 | One Way Only | Chỉ một chiều | A table of numbers, and whoever finds a row with a negative sum changes all its signs. The sum of all goes up each time |
-| 3.2 | It Goes Down for Ever and Stops? | Xuống mãi mà có dừng không? | A half, a third, a quarter: something can fall without end. With whole numbers above nought it cannot |
-| 3.3 | Soldiers in the Sand | Những người lính trên cát | They jump over each other and want to get five rows out. Each place has a weight, and the whole army does not weigh enough |
-| 3.4 | A Bag That Must Get Empty | Chiếc túi rồi sẽ rỗng | Take out one ball and put in a thousand smaller ones. Oliver bets that this can last until midnight |
-| 3.5 | How Long, at Most? | Lâu nhất là bao lâu? | They know that it stops, but the hall closes. Each exchange of neighbours repairs just one wrong pair |
-| 3.6 | The Place Where It Rests | Nơi nó dừng lại | Coins in a bank move by a rule until nothing moves. Where it rests, it has a form that one can say before |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 3.1 | Minus Signs Everywhere | Đâu cũng thấy dấu trừ | A table of three rows and three columns with whole numbers, some negative. If a row or a column has a negative sum, one may change all its signs. Is there an end at which no sum is negative? Whoever repairs a row spoils a column. They stop looking at the lines and write down one number, the sum of the whole table. It grows at each move, and it cannot grow for ever | Sign: each repair in one place makes damage in another. Look for one number for the whole. Nothing: if one may also change lines with a positive sum, the total goes up and down |
+| 3.2 | Marbles That Push | Những viên bi đẩy nhau | Marbles with magnets lie in two bowls, and some pairs push each other. A marble that is pushed by more marbles in its own bowl than in the other one is moved over. One move makes others restless, and Corbren fears for his evening. They count the pushing pairs inside the bowls: at each move this whole number falls by at least one, and it cannot fall below 0 | Sign: a rule that is repeated "as long as". Look for a natural number that falls. Nothing: 1, 1/2, 1/4, 1/8 falls for ever, because it is no whole number |
+| 3.3 | Pegs Want to Go Up | Những chiếc chốt đòi leo cao | On an endless board all holes below a line are filled with pegs. One peg jumps over a neighbour into an empty hole, and the neighbour is taken away. Row 1 needs 2 pegs, row 2 needs 4, row 3 needs 8, row 4 needs 20. And row 5? They give each hole a weight, $x$ to the power of its distance from the goal, with $x+x^2=1$, so that no jump makes the sum larger. The goal weighs 1, and the whole endless army weighs exactly 1, so each finite part weighs less | Sign: something is used up on the way to a goal. Give each place a weight. Nothing: for row 4 the army weighs about 1.618, so the weight forbids nothing, and one has to show the twenty pegs |
+| 3.4 | The Bag That Gets Fuller | Chiếc túi càng lấy càng đầy | In a bag are balls with the numbers 1, 2 and 3. Take one out and put in as many balls with smaller numbers as you like, a hundred or a million. Does the bag ever get empty? The number of balls does not help, for it grows. They write the counts of 3, 2 and 1 in a row and compare as in a dictionary, the first place first | Sign: one thing falls, and other things that count less may grow. Nothing: words of any length can fall for ever in the dictionary: b, ab, aab, aaab. And the bag has no bound for its number of steps |
+| 3.5 | Until Every Coin Is Tails | Lật đến khi toàn mặt sấp | A row of three coins. If it has $k$ heads, turn the coin at place $k$. Stop when there is no head. They play all eight rows: 0 to 6 steps, 24 together, 3 on average. That it stops is not enough, they want to know when. They find the number that falls by exactly one: twice the sum of the places with heads, minus the square of the number of heads | Sign: the question "how long". Look for a number that falls by exactly one. Nothing: for the bag of 3.4 no such number can be given at the start |
+| 3.6 | Gold, Silver, Gold, Silver | Vàng, bạc, vàng, bạc | Three gold and three silver coins lie in a row. At each move the whole block of equal coins that holds the fourth coin goes to the front. After a while all gold coins lie together, whatever the start was. The number of blocks never rises. But it can also stand still, so they make a list of the rows at which it stands still for ever | Sign: a number falls and then rests. Ask at which places it can rest. Nothing: with the sixth coin in place of the fourth the row GGSGSS comes back after four moves, and the number of blocks is the same all the time |
 
-### Chapter 4: Take the Longest | Hãy lấy cái dài nhất
+### Chapter 4: The Top of the Mast | Trên đỉnh cột buồm
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 4.1 | Somebody Is the Tallest | Phải có người cao nhất | They look at the largest one and ask it for a contradiction. It has no larger one beside it |
-| 4.2 | The Longest Rope Has an End | Sợi dây dài nhất cũng có đầu | At the end of a longest path all neighbours are already on it. So there is a circle |
-| 4.3 | The Closest Two | Hai điểm gần nhau nhất | Each guest throws a pie at the nearest one, and with an odd number somebody stays clean. Then nails on a wall: they take the smallest distance from a nail to a line |
-| 4.4 | Smaller, and Smaller Again | Nhỏ hơn rồi lại nhỏ hơn | If one solution exists, they make a smaller one from it, and from this a smaller one. On a stair of whole numbers this has to end |
-| 4.5 | The Seating with the Fewest Quarrels | Xếp chỗ ít cãi nhau nhất | They take the best order and find that it has no quarrel at all. Otherwise they could turn a part of it around. Eleven o'clock |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 4.1 | Sweets round the Table | Kẹo chia quanh bàn | Eight children sit round a table, and each has exactly the mean of the two neighbours. Who has how many? Oliver tries 1, 2, 3 and so on, and it breaks where the ring closes. Alice asks the child with the most sweets. Its neighbours cannot have more, so they have the same, and so it goes round | Sign: a rule about neighbours and only finitely many numbers. Nothing: on an endless bench each child can have one more than the child on its left, and there is no largest |
+| 4.2 | A Way through the Rigging | Lối đi giữa những dây chằng | Between the masts hang ropes, at least three at each mast. Is there always a ring of at least four masts? Walking about only makes knots. They take a longest way that uses no mast twice and look at its last mast: all its ropes go back to the way, and the farthest of them closes a ring of at least four | Sign: a net about which one knows only how many ropes each place has. Take a longest way. Nothing: an endless net with three ropes at each place can have no ring at all, because there is no longest way |
+| 4.3 | Throw at the Nearest | Ném người gần nhất | Five people stand on the floor, all distances are different, and each throws a wet sponge at the nearest person. Does somebody stay dry? Following one person leads nowhere. They look at the two who stand nearest to each other of all: these two hit each other. If a third one throws at them, a hit is lost for somebody else. If not, they go away and three are left | Sign: finitely many points and distances. Take the shortest distance. Nothing: with six people all can be wet, in three pairs |
+| 4.4 | Thirty and Eight | Ba mươi và tám | $30^2+8^2=964$ and $30\cdot8+1=241$, and 964 : 241 is 4, a square number. They find more such pairs, and each time the result is a square. Why? Keep the 4 and the 8, and look for the partner of 30: it is $4\cdot8-30=2$. So (30, 8) goes down to (8, 2) and then to (2, 0), and there one reads $2^2=4$ | Sign: from one solution in whole numbers one gets a smaller one of the same kind. Nothing: with fractions the stair has no last step, and the argument stops |
+| 4.5 | Red Hooks, Blue Hooks | Móc đỏ, móc xanh | Three red and three blue hooks on a wall, no three in one line. Each red one gets a string to a blue one, and no two strings may cross. Oliver takes the crossings apart one by one and makes new ones. Alice takes, of the six ways, the one with the least string: if two strings crossed in it, one could swap the ends and save string | Sign: "show that a good arrangement exists". Take the best one in some measure, and show that a fault could be used to improve it. Nothing: with endlessly many hooks there is no total length that one can compare |
 
-### Chapter 5: One Hook Too Few | Thiếu một cái móc
+### Chapter 5: The Crowded Cloakroom | Phòng gửi áo chật cứng
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 5.1 | What Are the Hooks? | Cái gì là cái móc? | Coats and hooks are easy. The art is to say what a hook is when no coat is there |
-| 5.2 | Not All Below the Mean | Không thể tất cả dưới trung bình | Somebody gets at least the mean. They turn a round table until enough plates stand before the right guests |
-| 5.3 | Too Many Darts for the Board | Tấm bia nhỏ, phi tiêu nhiều | They cut the board into pieces, and two darts are in one. Then they lay down areas that must overlap |
-| 5.4 | Three out of Five Tickets | Ba trong năm tấm vé | Among five tickets there are always three whose sum can be divided by three. Then ten tickets in a row, and some that hang together end in nought |
-| 5.5 | Red Plus Red Is Red | Đỏ cộng đỏ thành đỏ | They paint the numbers in two colours and want no sum in one colour. With four it works, and with five it does not |
-| 5.6 | Up or Down | Tăng hoặc giảm | Ten guests of different height in a row. Four of them go up or four of them go down, even if others stand between |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 5.1 | What Is on Your Ticket? | Phiếu của bạn số mấy? | Jorlisk takes any seven tickets and says: two of these numbers have a sum or a difference that ends in 0. There are ten last digits for seven tickets, and that seems too many. They hang 1 with 9, 2 with 8, 3 with 7 and 4 with 6, and 0 and 5 alone. Now there are six hooks | Sign: "two of them must". Look for boxes, one fewer than there are things. Nothing: with six tickets 0, 1, 2, 3, 4, 5 it fails, and the boxes never say which two |
+| 5.2 | Neighbours on the Floor | Hàng xóm trên sàn gạch | Sixteen floor tiles in a square, and the numbers 1 to 16 lie on them in any order. Somewhere two neighbours differ by at least 3. They walk from the 1 to the 16: at most six steps, and 15 have to be climbed. Steps of at most 2 would give only 12 | Sign: a fixed total is shared among few steps. Nothing: the mean gives 3. Somebody has gone through all cases and found that it is always at least 4, and the mean cannot see that |
+| 5.3 | A Stain of Paint | Một vết sơn loang | Somebody has spilt paint on the tiled floor, and the stain is larger than one tile. Then two of its points lie exactly a whole number of tiles apart, to the side and up. Nobody sees them. They saw the floor into tiles, lay the tiles on one another and hold them to the light: somewhere there is paint above paint | Sign: endlessly many points, and an area in place of a count. Nothing: if the stain is smaller than a tile, or the tile itself without two of its sides, there need not be such points |
+| 5.4 | Take Three of Them | Nhặt lấy ba tấm | From any five tickets one can take three with a sum that divides by three. Ten triples are too many for all cases. They keep only the remainders 0, 1 and 2: three equal ones are good, and one of each is good. With five tickets one of the two must come | Sign: a sum and a divisor. Only the remainders count. Nothing: four tickets with the remainders 0, 0, 1, 1 have no such three |
+| 5.5 | Tags for Three Crates | Thẻ cho ba cái thùng | Tags with the numbers 1 to 17 lie in three crates. In one crate there are two numbers together with their sum, where a number may be taken twice. They look at the fullest crate, it has at least six tags. They subtract the smallest from the others and get five numbers that should be in the other two crates. So the problem comes back with one crate less, twice | Sign: the boxes leave a smaller problem of the same kind. Use them again. Nothing: this way proves it for 17 tags. All cases show that 14 are enough and 13 are not, and the boxes do not see it |
+| 5.6 | Five Nails in a Board | Năm cái đinh trên tấm gỗ | Somebody hammers five nails into a board, no three in one line. Four of them always make a frame without a dent. They lay a string round all nails. It touches five, four or three. If it touches three, two nails lie inside, and the line through them has two of the three corners on one side | Sign: many points and the wish for a shape. Something must appear when there are enough of them. Nothing: four nails can have one inside the triangle of the others. For a frame with five corners one needs nine nails, and these three cases do not help any more |
 
-### Chapter 6: The Two Cashiers | Hai người thu ngân
+### Chapter 6: One Bill, Two Sums | Một hóa đơn, hai cách cộng
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 6.1 | By Guests and by Games | Đếm theo khách, đếm theo trò | The same strokes on one sheet, once by rows and once by columns. If the sums differ, one of the claims was wrong |
-| 6.2 | Which Two Were Together? | Hai người nào từng đi chung? | Each pair may meet at one table only. They count pairs, and so they know how many tables are possible |
-| 6.3 | Each Win Has a Weight | Mỗi trận thắng một trọng lượng | The numbers in the cells are no longer nought and one. The mean by rows is the mean by columns, and one row is at least as good |
-| 6.4 | Cherries on a Stalk | Những chùm anh đào | They count the pairs that hang on one person. Too many handshakes, and there is a square |
-| 6.5 | No Set inside Another | Không nhóm nào nằm trong nhóm nào | How many teams can one form if none contains another one? They count by ways from nothing to all. Eleven o'clock, six tickets, and Euclid |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 6.1 | Never Twice at One Table | Không ngồi chung bàn lần thứ hai | Ten guests come on many evenings and sit at tables of four. Each two are to sit together exactly once. The cashier tries plans for hours. Then she counts pairs: 45 of them, and each table uses six. 45 : 6 is not whole, so no plan exists. Seven guests at tables of three work, with seven tables, and they draw the plan | Sign: two sorts of things, guests and tables, and the relation "sits at". Nothing: for 16 guests at tables of six all numbers come out whole, 8 tables and 3 for each guest, and still no plan exists |
+| 6.2 | When Judges Agree | Khi giám khảo đồng ý với nhau | Five judges say yes or no to eight acts. Show that two judges gave the same word at least four times. Comparing the ten pairs of judges needs all sheets. They go through the acts: with five judges at least four pairs agree at each act, so 32 agreements lie on ten pairs | Sign: the question is about "two of them". Count pairs, once from each side. Nothing: it does not say which two, and five agreements cannot be promised |
+| 6.3 | Heads in a Queue | Thấy mấy cái đầu? | Four people of different height stand in a queue, and from the front one sees only those who are taller than all before them. How many heads does one see on average, over all 24 queues? The list is long. They ask each place how often its person can be seen: always, in one half, in one third, in one quarter of the queues. Together 25/12, a little more than 2 | Sign: a mean or a total over all cases. Add by places and not by cases. Nothing: how often one sees exactly two heads (11 of 24) needs another idea |
+| 6.4 | Seven Ropes, Five Posts | Bảy sợi dây, năm cây cọc | Five posts and seven ropes, each rope between two posts, no two ropes between the same posts. Is there always a ring of four? They count elbows, two ropes that meet at a post: at least 13. An elbow joins two outer posts, and there are only ten pairs of posts. So two elbows have the same ends, and that is a ring of four | Sign: a forbidden shape that is made of "two with two common friends". Count the elbows. Nothing: six ropes can have ten elbows for ten pairs, two triangles with one common post, and then there is no ring of four |
+| 6.5 | How Many Teams? | Lập được mấy đội? | Four people make teams, and no team may lie inside another one. How many teams are possible? All six pairs are fine. Can one have seven with mixed sizes? They let the four people stand in all 24 queues. A team takes the queues in which its members stand in front: a pair takes 4, a single one or a team of three takes 6, and no queue belongs to two teams | Sign: "none contains another". Let each thing take its part of one common store. Nothing: for teams that must share a member each two, the same queues prove nothing, and there the answer is 8 |
 
 ### Chapter 7: The Hall of Mirrors | Phòng gương
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 7.1 | There and Back Again Is Home | Đi rồi về đúng chỗ cũ | They say which image belongs to which guest, and also the way back. Only with both ways are there equally many |
-| 7.2 | One Number, Five Disguises | Một con số, năm lớp hóa trang | Mountain paths, brackets, handshakes at a round table without crossing. Behind each mask is the same number |
-| 7.3 | The Dancers Who Have No Partner | Những người nhảy không có đôi | Each plus dances with a minus. What is left on the floor is the answer |
-| 7.4 | Tip the Stack | Nghiêng chồng gạch | They write a number as a stack of rows and tip it over. Rows become columns, and two different questions are one |
-| 7.5 | Mirrors That Double | Tấm gương nhân đôi | A map that hits something twice, or misses something, still says a lot: at most, less than, or exactly a third. The champion asks a question |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 7.1 | Saw or Do Not Saw | Cưa hay không cưa | A plank of six metres is cut into pieces of whole metres, and the order of the pieces counts. In how many ways? Listing breaks off at some twenty. The mirror cleaner draws five marks on the plank and asks at each mark only: saw or not? Each way to cut is one row of five answers, and each row of answers is one way, so there are 32 | Sign: a list of 1, 2, 4, 8 suggests yes-or-no questions. Say the way there and the way back. Nothing: if the pieces lie mixed in a box and the order is lost, there are only 11, and the marks no longer fit |
+| 7.2 | Arrows on a Wheel | Mũi tên trên bánh xe | Three arrows up and two down, and the climber must always be above the ground, after each arrow. Of ten rows two are good. Why two? They bend a row to a wheel with five places. Of its five starts exactly one is good. So 10 : 5 = 2, and for four up and three down 35 : 7 = 5 | Sign: a condition that depends on where one begins. Close the row to a ring. Nothing: with two up and two down the climber always ends on the ground, no start is good, and the wheel up, down, up, down looks the same after two places |
+| 7.3 | Who Dances Alone? | Ai nhảy một mình? | From four people one makes teams of at most two, also the empty team. Teams of even size pay one coin, teams of odd size get one: 1 - 4 + 6 = 3. They let the teams dance in pairs: a team with Alice dances with the same team without Alice. One pays and one gets. Only three teams of two without Alice have no partner | Sign: plus and minus in turn. Let things with different signs cancel and look at the ones left over. Nothing: the same pairs say nothing about the sum without signs, 11 |
+| 7.4 | Marbles in Heaps | Bi chia thành đống | Six marbles are put into heaps. Oliver allows no heap that divides by three. Alice allows no size that comes three times. Both lists have seven lines. They build a machine: three equal heaps are pushed together, as long as there are three equal ones. Backwards, a heap that divides by three is cut into three | Sign: two lists with other rules are equally long again and again. Look for a machine with a way back. Nothing: two lists that are equally long for six marbles prove nothing for seven. And a machine without a way back shows only "at most" |
+| 7.5 | Side by Side | Đứng sát bên nhau | Two couples stand in a row. Are there more rows in which some couple stands side by side, or more rows without? Nobody needs the exact numbers. If no couple stands together, the first person walks back to the own partner. Different rows stay different, and not every row with a couple is made in this way. So "with" has more: 16 against 8 | Sign: the question is "more" or "at least as many". A one-way map is enough. Nothing: it does not give the 16 |
 
-### Chapter 8: A Floor in Three Colours | Sàn nhảy ba màu
+### Chapter 8: The Dance Floor | Sàn khiêu vũ
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 8.1 | Two Corners Are Missing | Thiếu hai góc | Each tile covers one black and one white. The two missing corners had the same colour |
-| 8.2 | Three Crayons | Ba cây bút sáp | For tiles of three they need three colours. Alice looks up to the lamps and goes on painting |
-| 8.3 | L, T and Z | L, T và Z | Edmund has tiles in all forms. For some of them two colours are enough, for some one needs stripes, and some cover every floor with one hole |
-| 8.4 | A Number on Each Square | Mỗi ô một con số | Instead of colours they write numbers, also turning ones. Each tile weighs nought, and the floor does not |
-| 8.5 | The Knight Changes Colour | Quân mã đổi màu | A piece that moves has a colour at each step. They know where it can never be after an even number of jumps |
-| 8.6 | In How Many Ways? | Có bao nhiêu cách? | The floor can be done. For two rows the number of ways is a sequence that they know. At midnight Alice says what she has seen |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 8.1 | Two Corners Are Missing | Sàn nhảy khuyết hai góc | A floor of six by six squares has lost two opposite corners. Can 17 boards of two squares cover it? It nearly works, and two squares stay open each time. They look at which squares stay open: always two of the same colour. A board covers one black and one white square, and the lost corners were both black | Sign: each piece covers the same mixture. Nothing: the floor of six squares in "Facts" has three black and three white ones and still cannot be covered |
+| 8.2 | Where Does the Small Tile Go? | Viên gạch nhỏ nằm đâu? | Eight by eight squares are covered with 21 boards of three and one small tile. Where can the small tile lie? They find one covering and think that the small tile can be anywhere. Painted in three colours in turn, along one diagonal and then along the other, the floor allows only four places | Sign: long boards. Take as many colours as the board is long. Nothing: two colours do not help for a floor of six by six and boards of four, 18 and 18. Four colours do: 9, 10, 9, 8 |
+| 8.3 | Wood in the Shape of a T | Miếng gỗ hình chữ T | Nine pieces in the shape of a T, each with four squares, for a floor of six by six. The area is right, black and white are 18 and 18, and still it does not work. Each T covers 3 black and 1 white or the other way round. Nine odd numbers never give 18. Four pieces cover a floor of four by four | Sign: pieces with a corner or a nose. Ask how much black each one can cover. Nothing: for eight by eight the count forbids nothing, and one has to show a covering |
+| 8.4 | A Carpet Cut in Five | Tấm thảm cắt làm năm | A carpet of 3 by 2½ metres was cut into five rectangles. Each of them has at least one side of whole metres. Is this an accident of the large one? They lay a chessboard with squares of half a metre under it. A piece with one whole side covers as much black as white, so the whole carpet does too, and then one of its sides must be whole | Sign: the sizes are no whole numbers, so one cannot count squares. Give the floor a weight that is 0 on each piece. Nothing: it does not say which side is whole |
+| 8.5 | The Knight Wants to Go Home | Con mã muốn về chuồng | On a board with four rows a wooden knight wants to visit each square once and come home with the last jump. It nearly works. From the outer rows he can only jump into the inner rows. There are as many outer squares as inner ones, so he would have to change between them at each jump. But he also changes between black and white at each jump, and the two colourings are not the same | Sign: a move always leads from one kind to another. Nothing: for five by six no colouring forbids the tour, and there is one |
+| 8.6 | The Long Corridor | Hành lang dài | A corridor is three squares wide, and boards of two cover it. For a length of 2 there are 3 ways. For a length of 4 Oliver says 3 times 3, and two are missing, because boards can lie across the middle. They look at the ragged edge, name its two forms, and get from each length to the next: 3, 11, 41, 153 | Sign: a long floor with a small width. Cut at the edge and name the forms of the edge. Nothing: on a wide floor the edge has too many forms for a person |
 
-### Chapter 9: Who Beat Whom? | Ai thắng ai?
+### Chapter 9: Ropes round the Ring | Dây chăng quanh võ đài
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 9.1 | Draw It with Dots | Vẽ nó bằng những chấm | Who is a dot, and what is a line? With a second choice the problem is half as long |
-| 9.2 | Many Kings | Quá nhiều vua | All have played against all. Somebody has beaten each other one, or has beaten one who did. Boris is a king, and so is Magnus |
-| 9.3 | Enough Friends Make a Triangle | Đủ bạn thì có tam giác | They put two halves side by side with all lines between them and no triangle. One line more, and there is one |
-| 9.4 | The Odd Ones Come in Pairs | Kẻ lẻ luôn có đôi | A walk over all planks of the ring. They count the dots with an odd number of lines, and there is never just one |
-| 9.5 | The Fifth Card | Lá bài thứ năm | Four cards lie open, and the partner names the fifth one. It is no trick but a pairing, and there is one for the whole pack |
-| 9.6 | One Colour Wins | Một màu phải thắng | Two teams paint lines and want no triangle of their own colour. With enough dots one of them loses. Midnight, and the ninth letter |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 9.1 | Four Knights in a Small Box | Bốn con mã trong chiếc hộp nhỏ | On three by three squares two white knights stand in the upper corners and two black ones in the lower corners. They are to change places. It is a crowd. They tie a string between two squares if a knight can jump from one to the other, lift the strings and pull them open: a ring of eight squares, and the middle stays alone. Now the knights walk round the ring, 16 jumps | Sign: "from here one can go there". Draw only that. Nothing: on a large board the strings are as tangled as the board |
+| 9.2 | Who Beat Whom? | Ai thắng ai? | Five wrestlers, each pair fights once, no draw. Who is the best? Perhaps everybody has lost once, and the results run in a circle. But somebody always beat each other one, directly or through somebody whom he beat. Take one with the most wins and see why | Sign: each two are compared once. Take the one with the most. Nothing: this "king" need not be the only one. If all five have two wins, all five are kings |
+| 9.3 | The Tenth Rope | Sợi dây thứ mười | Six posts are joined by ropes, and no three posts may make a triangle. Nine ropes work, three posts against three. The tenth rope makes at once at least three triangles. They look at the two ends of one rope: their other friends have no room to be different | Sign: many lines and no triangle. Add up the friends at both ends of a line. Nothing: with nine ropes or fewer the count is silent, and a triangle can be there or not |
+| 9.4 | Numbers on a Walk | Vừa đi vừa đánh số | The seven ropes of a small net get the numbers 1 to 7. At no post with two or more ropes may all numbers divide by the same number. Oliver writes as they come and gets 2, 4, 6 at one post. Magnus walks along the ropes and numbers them as he goes, so that neighbours follow each other, and two such numbers have no common divisor but 1 | Sign: each place needs two things that follow each other. Walk. Nothing: a post with only one rope gets one number, for example 6, and the promise does not hold for it |
+| 9.5 | A Card Nobody Showed | Lá bài không ai lật | From eight cards somebody draws three. Magnus sees them, shows two in an order that he chooses, and Alice names the third. She knows only the order. There are 56 hands and 56 ordered pairs, and each hand fits six pairs, each pair fits six hands. So each hand can have its own pair, and then they find a rule for it with remainders by three | Sign: each thing needs its own partner. Draw both sides and compare the numbers of lines. Nothing: with nine cards there are 84 hands and 72 pairs, so no trick exists. And the theorem does not give the rule |
+| 9.6 | String in Two Colours | Dây hai màu | Six nails, and between each two of them a red or a blue string. D1 showed one triangle of one colour. How many are there at least? Looking for a second one in each picture never ends. They count the corners at which red meets blue: at most six at each nail, 36 together, two in each mixed triangle. So at most 18 of the 20 triangles are mixed | Sign: "how many at least". Count the bad corners. Nothing: with five nails the same count allows 0, and the ring and the star reach it |
 
 ### Chapter 10: Nails and String | Đinh và dây
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 10.1 | A String around All Nails | Sợi dây ôm mọi chiếc đinh | They pull a string around the nails and see which ones are corners. Each nail inside lies in a triangle of three corners |
-| 10.2 | How Many Pieces? | Bao nhiêu mảnh? | Strings across the wall cut it into pieces. Each crossing gives one piece more. Then red and blue nails must lie in different pieces, with as few strings as possible |
-| 10.3 | The Windmill | Cối xay gió | A line turns about a nail until it meets another one, and then it turns about that. If one begins in the middle, it meets all of them again and again |
-| 10.4 | Cut into Triangles | Cắt thành tam giác | Each frame, however crooked, falls into triangles. How many guards see all of a room with twelve corners? The champion says "three" without a tap of the stick, and a room like a comb needs four |
-| 10.5 | Count the Nails, Know the Area | Đếm đinh ra diện tích | On a wall with nails in rows, the nails inside and the nails on the string are enough. Eleven o'clock, and somebody says thank you |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 10.1 | A Rope round the Posts | Vòng dây quanh những cây cọc | Seven nails stick out of a wall. Hadrisk pulls a string tight round all of them. Which nails does it touch? "The ones on the outside" is no answer, for what is outside? They find two tests that agree: a nail is touched if a straight line can pass with all others on one side, and a nail is not touched if it lies in a triangle of three others | Sign: points without an order. Begin with the outermost ones. Nothing: the string says nothing about the nails inside, and one has to lay a second string |
+| 10.2 | Two Straight Cuts | Hai nhát cắt thẳng | Two red and three blue nails, no three in one line. With straight cuts through the wall no piece is to hold both colours. Oliver cuts round each red nail and needs four cuts. Two are always enough, and for red and blue in turn on a ring of five one is not enough, because the colour changes four times and a cut meets the ring twice | Sign: "how many lines are always enough". Count the changes of colour along the edge. Nothing: this count gives only "at least". That two are enough needs its own construction |
+| 10.3 | The String That Turns | Sợi dây xoay mãi | Five nails, no three in one line. A long straight string turns round one nail until it touches another one, and then it turns round that one. Can one start so that each nail has its turn again and again? They start outside and the string walks only round the edge. Then they start with two nails on each side, and this "two and two" never changes | Sign: a line that turns passes one point at a time. Watch what is left and right of it. Nothing: a start with all nails on one side visits only the nails of 10.1 |
+| 10.4 | Lamps for a Crooked Room | Đèn cho căn phòng nhiều góc | A room with twelve corners, and lamps in corners that should light each spot. In the comb room with four teeth each tooth needs its own lamp, so four. Are four enough for each room with twelve corners? They cut the floor into triangles along straight lines between corners, paint the corners with three colours, and take the rarest colour | Sign: a room with many corners. Cut it into triangles. Nothing: for a round room with twelve corners one lamp is enough, and the rule says only that four always are |
+| 10.5 | Measure without a Ruler | Đo mà không cần thước | The corners of a figure are nails of a square grid. Hadrisk knows the area without a ruler: the nails inside, plus half of the nails on the edge, minus one. They test it on a slanted square: 4 inside, 4 on the edge, area 5. Then they join two figures along an edge and see why the rule stays right | Sign: all corners are points of a grid. Count. Nothing: in space it fails. There are pyramids with four grid points, the corners and no other, and their volumes are 1/6, 1/3, 5/6 and as large as one likes |
 
-### Chapter 11: Build It, Then Prove It | Làm ra rồi chứng minh
+### Chapter 11: The Workshop under the Stairs | Xưởng mộc dưới gầm cầu thang
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 11.1 | Eleven | Mười một | Two halves of one sentence: nobody can have more, and here is one that has as many. They do it for kings on a board and then for the lamps |
-| 11.2 | One More from the One Before | Từ cái trước làm cái sau | They build a list of all switches in which each step changes only one. The list for four comes from the list for three and its mirror image |
-| 11.3 | Always the Largest Piece | Luôn lấy miếng to nhất | They cut a loaf into parts with one on top, each time the largest that fits. They must show that this ends. For coins the same greed fails |
-| 11.4 | Six Boxes of Coins | Sáu chiếc hộp đựng xu | Two small rules for six boxes. With them one gets more coins than there are grains of sand on the beach |
-| 11.5 | Where Nothing Is Wasted | Nơi không gì thừa ra | They look for the place where their proof loses something, and build the example so that it loses nothing. The storm warning, and 59 to 59 |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 11.1 | Quarrelsome Kings | Những ông vua không ưa nhau | Kings on eight by eight squares, and no king may stand next to another, also not at a corner. Somebody has placed 12 and finds no free square. Is that the largest number? "I find no place" is no proof. They cut the board into 16 blocks of four squares, one king at most in each, and then they show a board with 16 | Sign: "the largest number". Two halves: nobody has more, and here is one. Nothing: the same blocks are no use for knights, since a block may hold four of them, and there the answer is 32 |
+| 11.2 | One Switch at a Time | Mỗi lần một công tắc | Three lamps have eight pictures. Nolbren wants to see all of them, each once, and to touch one switch at each step, and to be back at the start at the end. Counting 0, 1, 2, 3 turns two switches at once. They take the list for two lamps, write it once forwards and once backwards, and put the third lamp dark before the first half and lit before the second | Sign: the task has a size, and the large one contains the small one. Build it from there. Nothing: if exactly two switches must be turned at each step, only four of the eight pictures come |
+| 11.3 | The Largest Piece First | Lấy miếng to nhất trước | 7/15 of a loaf are to be paid in different pieces of the form 1/2, 1/3, 1/4 and so on. They always take the largest that fits: 1/3, 1/8, 1/120. The rest is 2/15, then 1/120, then nothing, and the number on top falls: 7, 2, 1. So it ends for each fraction | Sign: a choice that makes what is left smaller each time. Then greed ends. Nothing: that it ends does not make it best. With coins of 1, 3 and 4 greed pays 6 with three coins, and two are enough |
+| 11.4 | Boxes That Breed Coins | Những chiếc hộp đẻ ra xu | Four boxes in a row with one coin each. Rule one: take a coin out of a box and put two into the next one. Rule two: take a coin out of a box and let the next two boxes change their contents. With rule one alone the last box gets at most 15. With both it gets 28. They build small machines from the two rules, for example (3, 0, 0) to (0, 8, 0), and then use a machine as one move | Sign: small moves that one can join to a larger one. Name it and use it again. Nothing: a machine shows what can be reached and not what is best. For 28 somebody has gone through all 275 positions |
+| 11.5 | A Red Lamp in Each Row | Mỗi hàng một ngọn đèn đỏ | Lamps stand in a triangle of six rows, one in the first and six in the last, and each row has one red lamp. One walks from the top to the bottom, each time to one of the two lamps below. Whatever Nolbren has arranged, one can meet three red lamps. They write beside each lamp the largest number that a walk can have there, and then place the red lamps so that no walk gets a fourth | Sign: the bound and the best example do not meet yet. Look where the bound gives something away. Nothing: a list of examples for small sizes (3 for four to seven rows, 4 for eight) proves no bound |
 
-### Chapter 12: The Last Table | Chiếc bàn cuối cùng
+### Chapter 12: The Round Room | Căn phòng tròn trên biển
 
-| Section | English title | Vietnamese title | The scene |
-| --- | --- | --- | --- |
-| 12.1 | Mark the Places Where One Loses | Đánh dấu những chỗ thua | They begin at the end of the game and mark each position. Without a draw, one of the two can always win |
-| 12.2 | Do What the Other One Does | Người kia làm gì thì làm nấy | Oliver takes the middle and then always answers on the opposite side. He wins against somebody much better |
-| 12.3 | A Win That Nobody Can Show | Ván thắng không ai chỉ ra được | A game with chocolate and one bad piece. They prove that the first player wins, and nobody in the room knows how |
-| 12.4 | Ones, Twos and Fours | Một, hai và bốn | Three heaps. The champion plays them right each time. Alice asks why, and this time the champion writes it down |
-| 12.5 | A Heap in Place of a Game | Một đống sỏi thay cho cả trò chơi | A tangle of games lies on the lid. For each of them there is one heap that can take its place, and the silver key turns |
-| 12.6 | Or Show Why Not | Hoặc nói vì sao | Eleven o'clock. The last game has a long table of numbers, and they fill it in together. Then Alice takes three crayons out of her pocket |
+| Section | English title | Vietnamese title | The scene | The sign, and where it gives nothing |
+| --- | --- | --- | --- | --- |
+| 12.1 | The Pile on the Table | Đống sỏi trên bàn | Twelve pebbles. Alice begins, then the champion, in turn. One takes one, three or four pebbles, and who takes the last one wins. Trying forward leads into a thicket. They mark the piles from 0 upwards: bad for the one who has to move are 0, 2, 7, 9, 14. So Alice takes three and leaves nine | Sign: two players, no luck, no draw, and the game must end. Mark the positions from the end. Nothing: for chess the table would be too large to write down. And it knows nothing of games with dice |
+| 12.2 | No Room for Your Coin | Hết chỗ đặt xu | Two people put equal coins on a round table in turn. Coins lie flat, do not overlap, and do not hang over the edge. Who finds no room has lost. Who begins can always win: the first coin into the middle, and then the coin opposite to each coin of the other one | Sign: a board that looks the same after half a turn, and a first move that takes away the only exception. Nothing: if a candlestick stands in the middle, the second player answers in the same way and wins |
+| 12.3 | The Bitter Corner | Góc sô-cô-la đắng | A bar of chocolate, three by four, and the piece in the lower left corner is bitter. One chooses a piece and eats it with all pieces above it and to the right of it. Who eats the bitter piece has lost. Who begins can win, and nobody in the room says how: if the smallest bite loses, the other one has a winning answer, and this answer was a possible first bite | Sign: a move of the other player could have been your own first move. Nothing: the reason does not name the bite. Going through all cases shows exactly one for three by four |
+| 12.4 | Three, Four, Five | Ba, bốn, năm | Three heaps of 3, 4 and 5 pebbles. One takes as many as one likes from one heap, at least one, and who takes the last pebble wins. Alice begins. Two equal heaps are won by copying. For three they lay each heap in groups of 4, 2 and 1 and make pairs. Only 2 of the heap with 5 stays alone against 3: she takes two from the heap with three and leaves 1, 4, 5 | Sign: several heaps, and a move touches one of them. Nothing: if at most two pebbles may be taken, the same move no longer wins, and one needs the numbers of 12.5 |
+| 12.5 | Two Games at Once | Chơi hai bàn một lúc | Two piles on two tables. From the left one, 5 pebbles, one takes one or two. From the right one, 7 pebbles, one takes one, two or three. At each turn one moves at one of the tables, and who makes the last move of all wins. Both piles are good for the one who moves, and this says nothing about the two together. They give each pile a number, the smallest that is not among the numbers that one can move to: 2 and 3. So the first player makes the 7 into a 6 | Sign: a game that falls into parts without an effect on each other. Nothing: if the last move loses, or if the two players have different moves, these numbers do not decide |
+| 12.6 | Skittles in a Row | Những con ky đứng thành hàng | Skittles in a row, and a ball knocks down one skittle or two that stand side by side. Who knocks down the last one wins. With one row the first player hits the middle and copies. But a row of one and a row of four? They are not alike, and still the second player wins. They fill a table of numbers together: 0, 1, 2, 3, 1, 4 | Sign: a move can cut a game into two games. Then a table does the work. Nothing: the table of the first numbers shows no short rule. It repeats with step twelve, but only from 71 on |
 
-## What a writer must not do
+## Vietnamese words
 
-- No tale before 8.6 says that all twelve lamps cannot be lit. A figure of Chapters 2 to 7 may show the lamps, but no colours on them.
-- The handbook has the row of lamps itself, with ten lamps that are off, in Sections 2.2 and 2.6. These two tales take their other problems, the cups and the box with eight tiles, and say nothing of lamps. The statement of the handbook is told in 8.2, and the proof that nothing else is forbidden is told in 11.1.
-- The letter of a ticket is shown in the last scene of each chapter and not explained. Alice reads the words in 9.6, and she says nothing to Talbrisk.
-- The lamps, the levers and the score are fixed by the tables. A writer draws the state of the evening from the table and not from memory. A program of the figure can compute it.
-- The champion is not a villain and is never laughed at. In 10.4 the hall is silent, and nobody is glad.
-- A tale is one hour. No tale jumps into the next day, and no chapter has a break in it.
-- The public never shouts the right answer. A reader who wants to play finds the problem before the solution, with a line of space between them.
-- Olympiad problems have a source. A card names the contest and the year if the handbook does, and the tale has its own clothes for the problem.
-- No real money is won. The prizes are lamps, and there are enough of them.
-- 12.3 does not say that the winning play is unknown for each size. It says that the proof does not show it.
-- The largest number of pieces, dots or teams comes with both halves. A chapter after 11 is not needed to know this: Chapters 5, 6 and 9 show an example each time.
+One thing has one name in the whole volume. The words for graphs and counting are those of D1, and the words for proofs are those of F1. The handbook has no Vietnamese text, so the words below are the usual ones of Vietnamese school books and olympiad books.
+
+| Idea | Write | Do not write |
+| --- | --- | --- |
+| invariant | bất biến | đại lượng không đổi after the first time |
+| monovariant | nửa bất biến (say once: đại lượng chỉ tăng hoặc chỉ giảm) | đơn biến, which is "of one variable" |
+| parity, even, odd | tính chẵn lẻ, chẵn, lẻ | |
+| remainder, congruent modulo 3 | số dư, đồng dư theo môđun 3 | phần dư |
+| extremal principle | nguyên lý cực hạn | nguyên tắc cực trị |
+| infinite descent | phương pháp lùi vô hạn (say once: also called xuống thang) | |
+| pigeonhole principle | nguyên lý Dirichlet (say once: nguyên lý chuồng bồ câu) | nguyên tắc ngăn kéo |
+| double counting | đếm bằng hai cách | đếm hai lần, which is a mistake in counting |
+| bijection, injection, surjection | song ánh, đơn ánh, toàn ánh | |
+| involution | phép đối hợp | |
+| partition of a number | phân hoạch của số nguyên | |
+| Catalan number | số Catalan | |
+| recurrence | hệ thức truy hồi | |
+| induction, base case, induction step | quy nạp, bước cơ sở, bước quy nạp | qui nạp |
+| generalize, special case | tổng quát hóa, trường hợp riêng | |
+| necessary, sufficient | cần, đủ | |
+| colouring, tiling | tô màu, lát (the picture: lát kín sàn) | |
+| domino, tromino, tetromino | quân domino, hình ba ô, hình bốn ô (say once: tromino, tetromino) | |
+| square of a board, row, column | ô, hàng, cột | hình vuông for a cell |
+| graph, vertex, edge, degree | đồ thị, đỉnh, cạnh, bậc | |
+| tournament | đồ thị thi đấu (in the story: bảng kết quả, mỗi cặp đấu một trận) | giải đấu as the name of the graph |
+| king of a tournament | vua của đồ thị thi đấu | |
+| path, cycle, connected | đường đi đơn, chu trình, liên thông | |
+| matching, perfect matching | ghép cặp, ghép cặp hoàn hảo | |
+| Ramsey number | số Ramsey | |
+| convex, convex hull | lồi, bao lồi (the picture: vòng dây kéo căng) | vỏ lồi |
+| polygon, diagonal, triangulation | đa giác, đường chéo, chia đa giác thành tam giác (say once: tam giác phân) | |
+| lattice point | điểm nguyên | điểm lưới after the first time |
+| general position | không có ba điểm nào thẳng hàng | vị trí tổng quát without an explanation |
+| bound, construction, example | chặn trên, chặn dưới, cách dựng, ví dụ | |
+| greedy algorithm | thuật toán tham lam | |
+| Gray code, unit fraction | mã Gray, phân số đơn vị (say once: phân số Ai Cập for the sum) | |
+| game, position, move | trò chơi, thế, nước đi | vị trí for a position of a game |
+| player who begins, the other player | người đi trước, người đi sau | người chơi thứ nhất again and again |
+| winning strategy | chiến lược thắng | |
+| winning position, losing position | thế thắng, thế thua (say once for whom: cho người sắp đi) | |
+| strategy stealing | mượn chiến lược (say once: strategy stealing) | ăn trộm chiến lược |
+| Nim, nim-sum | trò Nim, tổng Nim | |
+| Grundy value, mex | số Grundy, mex (say once: số tự nhiên nhỏ nhất còn thiếu) | |
+| without loss of generality | nói rõ vì sao các trường hợp giống nhau | không mất tính tổng quát without a reason |
+| pebbles of a heap | viên sỏi, bốc sỏi, đống sỏi | đá, because "đá" is also to kick |
+| head, tail of a coin | mặt ngửa, mặt sấp | |
+| knight on the board | con mã, nước nhảy | hiệp sĩ |
+| skittle | con ky | |
+
+Some words have a second meaning. "Bậc" is the degree of a vertex and also a stair, "cạnh" is an edge and also "beside", "ô" is a cell and also an umbrella, "nước" is a move and also water, "thế" is a position and also "so", "đỉnh" is a vertex and also the top of the mast in chapter 4, "vua" and "mã" are pieces and not people. A tale that uses such a word in both meanings uses another word for one of them. "Không" after a noun may turn a sentence round: write "số 0", "bằng 0". "Cực trị" belongs to N1, and the principle of chapter 4 is "nguyên lý cực hạn".
+
+English has such words too. A "king" in 9.2 is not the king in 11.1, a "ring" is a closed way and also the place of chapter 9, a "position" in chapter 12 is the whole situation of a game, and "to solve" a game does not mean to play it. The first tale of a chapter that uses such a word says this in one sentence, in both languages. Use "closed way" in chapter 9 if "ring" could be read in both ways.
+
+## Facts that a writer must not change
+
+- **The lamps over the door.** Twelve lamps in a row, number 1 to 12 from the left. At the start all are lit but number 5. There are ten levers, and lever $k$ changes the lamps $k$, $k+1$ and $k+2$. The order of the levers does not matter, and a lever that is pulled twice does nothing. Painted red, yellow, blue in turn, the lamps 1, 4, 7, 10 are red, 2, 5, 8, 11 yellow and 3, 6, 9, 12 blue. At the start 4 red, 3 yellow and 4 blue lamps are lit. Each lever changes one lamp of each colour.
+- **What the levers can do.** There are 4,096 pictures of the row, and 1,024 can be reached. All twelve lit cannot be reached, and all twelve dark cannot be reached either. The best is eleven, and the one dark lamp is then a yellow one: 2, 5, 8 or 11.
+- **Chapter 1.** Clinking: with two guest couples the wife has 2, with four guest couples 4. Strings on a hoop: 1, 2, 4, 8, 16, 31, 57 parts for 1 to 7 pegs, if no three strings meet in one point inside. Stools, each second leaves and number 2 is the first to go: 1, 1, 3, 1, 3, 5, 7, 1, 3, 5, 7, 9, 11, 13, 15, 1 for 1 to 16 children. Count to fifty with 1 to 6: 1, 8, 15, 22, 29, 36, 43, 50. Two pans: from 1 to 16 weights it works for 3, 4, 7, 8, 11, 12, 15, 16.
+- **Chapter 2.** The cards 1 to 8 can end with 0, 2, 4, 6 or 8, and the cards 1 to 10 with 1, 3, 5, 7 or 9. Seven cups, three at a time: three moves. Eight cups, three at a time: four moves. Lizards 4, 5, 7: seven meetings to 0, 16, 0. The numbers 1, 1/2, 1/3, 1/4 end with 4. In the box of three by three with eight tiles 181,440 of 362,880 positions can be reached, and no reachable one is farther than 31 moves from the start.
+- **Chapter 3.** Pegs: the smallest armies for rows 1, 2, 3 are 2, 4, 8, checked by a search backwards. The 20 for row 4 is taken from the paper in the list of sources. Three coins: TTT needs 0 steps, THH needs 6 (THH, TTH, HTH, HHH, HHT, HTT, TTT), and the eight rows together need 24. With four coins the mean is 5 and the largest number is 10. Gold and silver: for three and three the coins with the numbers 3, 4 and 5 bring each row to an end, 1, 2 and 6 do not.
+- **Chapter 4.** The pairs with the result 4 go 0, 2, 8, 30, 112, 418, and each number is four times the last one minus the one before it. (27, 3) gives 9 and goes down to (3, 0).
+- **Chapter 5.** On nine tiles with 1 to 9 some neighbours differ by at least 3, on sixteen tiles by at least 4, and the floor that is numbered row by row reaches it. 1 to 4 can lie in two crates without a sum: 1, 4 and 2, 3. 1 to 13 can lie in three: 1, 4, 7, 10, 13 and 2, 3, 11, 12 and 5, 6, 8, 9. For 1 to 14 it cannot be done.
+- **Chapter 6.** Seven guests, tables of three: {0, 1, 3} and each guest one farther round the ring of seven. Thirteen guests at tables of four work too, with thirteen tables: {0, 1, 3, 9} round a ring of thirteen. Sixteen guests at tables of six fail because a guest who does not sit at a table would meet its six people at six different tables and has only three. Heads in a queue of four: 1, 2, 3, 4 heads in 6, 11, 6, 1 queues. Five posts without a ring of four have at most six ropes. Of four people the largest family of teams without one inside another has six teams, and it is only the family of all pairs.
+- **Chapter 7.** The good rows of three up and two down are up, up, up, down, down and up, up, down, up, down. With heaps of six marbles the lists are 5+1, 4+2, 4+1+1, 2+2+2, 2+2+1+1, 2+1+1+1+1, 1+1+1+1+1+1 and 6, 5+1, 4+2, 4+1+1, 3+3, 3+2+1, 2+2+1+1. With three couples 480 of 720 rows have a couple side by side.
+- **Chapter 8.** The floor of six squares that is balanced and cannot be covered: in the middle row four squares, above the second one a square and below the third one a square. The four places of the small tile are the crossings of the third and sixth row with the third and sixth column. The carpet of 3 by 2½: pieces 2 by ½ (lower left), 1 by 1½ (lower right), 2½ by 1 (upper right), ½ by 2 (upper left), 1½ by 1 (middle), width first. No closed tour of the knight exists on 4 by 3, 4 by 4, 4 by 5 and 4 by 6, and one exists on 5 by 6, 6 by 6 and 3 by 10. Boards of two cover 3 by 2, 4, 6, 8 in 3, 11, 41, 153 ways, 4 by 4 in 36, 6 by 6 in 6,728 and 8 by 8 in 12,988,816 ways.
+- **Chapter 9.** The four knights need 16 jumps and not fewer. Of the 1,024 results of five wrestlers 320 have one king, 520 three, 120 four and 64 five, and none has two. 24 results give everybody two wins. Six posts, nine ropes: 0 triangles are possible. Ten ropes: at least 3. Three cards out of eight: number the cards 0 to 7, add the three, divide by three, and hide the smallest, middle or largest card if the remainder is 0, 1 or 2. For each two shown cards exactly two hands are left, and the order of the two cards says which one.
+- **Chapter 10.** The comb room has the corners (0, 0), (1, 5), (2, 1), (4, 1), (5, 5), (6, 1), (8, 1), (9, 5), (10, 1), (12, 1), (13, 5), (14, 0). The places from which the four tips can be seen do not touch each other. A figure with twelve corners is cut into ten triangles by nine lines. The slanted square is (0, 0), (1, 2), (-1, 3), (-2, 1). The pyramids are (0, 0, 0), (1, 0, 0), (0, 1, 0), (1, 1, $r$) with the volume $r/6$.
+- **Chapter 11.** Kings on a square board of side 1 to 8: 1, 1, 4, 4, 9, 9, 16, 16. The list for three lamps: 000, 001, 011, 010, 110, 111, 101, 100. Greedy: 3/4 = 1/2 + 1/4, 4/5 = 1/2 + 1/4 + 1/20, 5/12 = 1/3 + 1/12. Six rows with the red lamps at the places 1, 1, 1, 3, 5, 6, counted from the left, allow no walk with four.
+- **Chapter 12.** Each game: who takes the last thing wins, except the chocolate. One, three or four pebbles: bad piles are those with the remainder 0 or 2 by seven. Chocolate of 3 rows and 4 columns with the bitter piece in row 1 and column 1: the only winning first bite is row 2, column 3. For a square bar it is row 2, column 2. Heaps 3, 4, 5: the only winning move leaves 1, 4, 5. Two tables 5 and 7: the only winning move is from 7 to 6. Skittle numbers for 0 to 12: 0, 1, 2, 3, 1, 4, 3, 2, 1, 4, 2, 6, 4.
+- **Noughts and crosses** ends in a draw if both play well, and 5,478 positions can occur. It may come in 12.2 or 12.3 as a small example.
+- **Words that must stay exact.** "No three in one line" belongs to 1.2 (as "no three through one point"), 4.5, 5.6, 10.2 and 10.3. "All distances are different" belongs to 4.3. The marbles of 3.2 move one at a time.
+- Animals and people are not hurt. Nobody shoots in the gallery. The sponges are wet and soft. The chocolate is bitter and not poisoned.
+- Everything that is said about a real person, a real contest or the age of a puzzle stands in the history notes with its source.
+
+## Sources for the history notes
+
+These pages were opened for this plan, and each of them has the fact that is named here. A writer opens them again before he uses them. MacTutor is the archive of the University of St Andrews, `https://mathshistory.st-andrews.ac.uk/Biographies/<name>/`. The problems of the International Mathematical Olympiad stand at `https://www.imo-official.org/assets/documents/problems/<year>/<year>_eng.pdf`.
+
+| Chapter | Source | What it has |
+| --- | --- | --- |
+| 1 | MacTutor, Polya and Bachet | the book How to solve it, and the problem of Josephus in the book of Bachet. IMO 2011, problem 4, is another puzzle with a balance |
+| 2 | A. F. Archer, [A modern treatment of the 15 puzzle](https://www.cs.cmu.edu/afs/cs/academic/class/15859-f01/www/notes/15-puzzle.pdf) | the two papers of Johnson and Story of 1879. The page of Sam Loyd on MacTutor says that he made the puzzle, so a note must compare the sources |
+| 3 | G. I. Bell and others, [The minimum size required of a solitaire army](https://arxiv.org/abs/math/0612612); IMO 1986, problem 3; IMO 2022, problem 1 | the game of Conway with the pegs, the pentagon with five numbers, and the coins in blocks of 3.6 |
+| 4 | MacTutor, Gallai and Fermat; IMO 1988, problem 6 | the question of Sylvester of 1893, the method of descent, and the pairs of 4.4 |
+| 5 | MacTutor, Szekeres; IMO 1972, problem 1 | the five points of Esther Klein, and the ten numbers of two digits |
+| 6 | MacTutor, Sperner and Kirkman; IMO 1998, problem 2 | the theorem of 6.5, the fifteen schoolgirls, and the judges |
+| 7 | MacTutor, Catalan; IMO 2008, problem 5 | why he met his numbers, and a puzzle with lamps in which many rows go to one |
+| 8 | F. Ardila and R. P. Stanley, [Tilings](https://arxiv.org/abs/math/0501170); IMO 1993, problem 3 | a survey for a general audience, and a game with jumps on an endless board |
+| 9 | M. Kleber, [The best card trick](https://courses.csail.mit.edu/6.042/spring18/Kleber-cardTrick.pdf); IMO 1991, problem 4 (the paper counts it as the first one of the second day); IMO 1964, problem 4 | the trick of Fitch Cheney, the numbers on a walk, and seventeen people with three subjects |
+| 10 | MacTutor, Pick; J. O'Rourke, [Art Gallery Theorems and Algorithms](http://www.science.smith.edu/~jorourke/books/ArtGalleryTheorems/); IMO 2011, problem 2; IMO 2013, problem 2 | the formula of 10.5, the lamps of 10.4, the turning line, and the red and blue points |
+| 11 | MacTutor, De_Bruijn; IMO 2014, problem 2; IMO 2023, problem 5 | the sequences of 1946, peaceful rooks, and the triangle with red circles |
+| 12 | C. L. Bouton, [Nim, a game with a complete mathematical theory](https://archive.org/details/jstor-1967631); MacTutor, Nash; OEIS, [A002186](https://oeis.org/A002186) | the heaps of 12.4, the game of Hex, and the skittle numbers |

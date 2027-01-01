@@ -1,227 +1,174 @@
 ---
 title: Which Circle Fits the Bend?
+form: 2
+quote: "Not sharp at all. I have been round it every day, and I only fell over twice."
+by: "Barsev, asked about the bend below the gate"
 ---
 
-::: sofar
-**The story so far.** The rope hangs over the bowl, and there is a list in metres that is right for everybody. Three years ago B. and D. waited for each other at two different halves of this path. Whoever D. is, D. lives at metre 6,800, and there stands stone three. Only one line of the list is not clear. *Metre 6,600, slowly,* it says there. It does not say how slowly.
+The sign said SHARP BEND, and it was Oliver's work. He had painted it in the morning and nailed it to the gate. By noon three people had complained. The boy of the post had seen it, slowed down, and found the bend quite mild. A man with a long ladder had seen it, kept going, and was still stuck. The mule Perhaps had eaten the letter P.
+
+"Sharp compared with what?" asked Alice.
+
+Oliver said that one saw it. Barsev said that from where he was one did not. So they needed a number for the bend.
+
+## What a circle does
+
+In the last section Alice had walked the path so that her arrow was always $1$ long. Such an arrow can only turn. So she asked how much it turns in one metre, and she began with the simplest bend there is, the one that is the same everywhere.
+
+Whoever walks once round a circle turns once, by the angle $2\pi$, whether the circle is large or small. But on the large one there is more way to do it.
+
+| Radius of the circle, metres | 0.5 | 1 | 2 | 10 |
+|---|---:|---:|---:|---:|
+| Once round, metres | $\pi$ | $2\pi$ | $4\pi$ | $20\pi$ |
+| Turned in all | $2\pi$ | $2\pi$ | $2\pi$ | $2\pi$ |
+| Turned in one metre | 2 | 1 | 0.5 | 0.1 |
+
+![Figure 1. One metre of walking on two circles. On the small one the arrow turns much, on the large one little.](figs/01-en.svg)
+
+The last row is always $1$ divided by the radius. So a circle of radius $r$ gets the **bend number** $\frac1r$. A small circle bends sharply and has a large number. A straight road has the number $0$, and one may think of it as a circle whose radius is larger than every number.
+
+## The bend below the gate
+
+The bend itself was no circle. The road there lies flat on the meadow, and somebody had laid a low wall at its edge exactly along the curve $y=x^2$, with one metre as the unit. All pictures of it are maps, seen from above. "Up" on the map means only a larger $y$. The place $(0,0)$ we call the **tip** of the bend. The arrow has the slope $2x$. So Alice could look up its angle at two places, and the metres between them come from the last section. She divided the angle by the metres.
+
+| Piece of the bend, values of $x$ | Turned | Metres | Turned in one metre |
+|---|---:|---:|---:|
+| −0.1 to 0.1 | 0.3948 | 0.2013 | 1.961 |
+| −0.01 to 0.01 | 0.0400 | 0.0200 | 2.000 |
+| 0.4 to 0.6 | 0.2013 | 0.2833 | 0.711 |
+| 0.49 to 0.51 | 0.0200 | 0.0283 | 0.707 |
+
+(The last column is calculated before the others are rounded.) At the tip the bend has the number $2$, and half a metre to the side only about $0.707$. So each place in the bend has its own number.
+
+"Then a circle must fit there," said Oliver. "With $2$ the radius is a half." He went off and came back with Barsev's salt barrels, or rather with their lids. There were three sizes.
+
+## Lids in the bend
+
+They laid the lids flat on the ground and pushed them into the bend, up to the tip. The radii were $0.3$, $0.5$ and $1$ metre. A lid that touches the tip has its middle at $(0,r)$, and it must not cut through the wall anywhere. Here is a test at $x=0.1$. There the wall has $y=0.1^2=0.0100$, and the edge of the lid has $y=r-\sqrt{r^2-0.1^2}$. The edge needs the larger $y$.
+
+| Lid, radius | $y$ of its edge at $x=0.1$ | $y$ of the wall | What happens |
+|---:|---:|---:|---|
+| 0.3 | 0.0172 | 0.0100 | goes in, and rocks |
+| 0.5 | 0.0101 | 0.0100 | goes in, and lies snug |
+| 1 | 0.0050 | 0.0100 | does not get to the tip |
+
+One test at $x=0.1$ does not speak for the other places. But the place $(x,x^2)$ of the wall is at least as far from $(0,r)$ as the radius says exactly if $x^2\ge2r-1$. This follows from Pythagoras. For $r\le\frac12$ it is true at each $x$. For a larger lid it fails close to the tip.
+
+![Figure 2. Three lids in the bend y = x², seen from above. The small one has room on both sides, the one with radius 1/2 lies close to the wall, the large one does not reach the tip.](figs/02-en.svg)
+
+The large lid sat between the two sides of the wall, with a gap before the tip. Oliver gave it a kick to help. It jumped out, rolled down the meadow on its edge, and came to rest against Perhaps, who licked off the salt.
+
+Then they moved half a metre to the side, to the place $(\frac12,\frac14)$, where the number is smaller and the circle should be larger. None of the three lids would do. So Oliver sawed a round board and planed its edge until it was the largest one that could touch this place from inside. Its radius was $0.707$. Happily he pushed it in, and it did not move at all.
+
+"It fits," he said. Alice looked at the other side. The board touched the wall at $(\frac12,\frac14)$, but also at $(-\frac12,\frac14)$. It was simply jammed. That it had the radius $0.707$, and the bend the number $0.707$, was an accident. The largest lid depends on both sides of the wall. The bend number depends on one place only.
+
+## Three places close together
+
+Through two places there are many circles. Through three that are not in a line there is exactly one. So Alice took the place at $x=\frac12$ and one on each side of it, at the distance $h$ in $x$. She drew the circle through all three, and then she let them come closer.
+
+| Distance $h$ | 0.5 | 0.3 | 0.1 | 0.01 |
+|---|---:|---:|---:|---:|
+| Radius of the circle | 1.4252 | 1.4156 | 1.4142 | 1.4142 |
+
+The radius comes to $\sqrt2\approx1.4142$, and the middle comes to $(-\frac12,\frac54)$. And $\frac1{\sqrt2}\approx0.707$ is just the number from the arrow. Here the arrow and the three places agree. That they agree in every bend, you must take on trust. This circle is called the **osculating circle**, and *osculari* is Latin for "to kiss".
+
+![Figure 3. Three places on the bend, and the circle through them. When the outer two move in, it becomes the circle of radius √2.](figs/03-en.svg)
+
+But no lid of this size goes in here. The circle crosses the wall at the very place where it kisses it. On the one side of $(\frac12,\frac14)$ the bend gets sharper and lies inside the circle, on the other side it gets milder and lies outside. At the tip the bend is milder on both sides, and only therefore the lid of radius $\frac12$ went in so nicely.
+
+![Figure 4. Left, the jammed lid of radius 0.707. In the middle, the kissing circle of radius √2. Right, its small square drawn larger: at the place (1/2, 1/4) the circle goes through the wall.](figs/04-en.svg)
+
+::: {.verse}
+**The Jammed Lid**
+
+| He pushed a lid into the bend,
+|     It touched on either side.
+| "It fits!" he told his thoughtful friend.
+|     "It's stuck," his friend replied.
+|
+| "A lid needs room, and everywhere,
+|     And stops at either wall.
+| How sharp it bends just here, or there,
+|     It cannot tell at all."
 :::
 
-*Edmund & Sons. The Mountain Box. Holds in Every Bend.* That was painted on the lid, in gold. The box stood on the sledge without any strap, and it held because it was heavy. In it were a small stove, a pot of supper for four with the lid tied down, and every dry sock they had.
+## With any clock
 
-"Why is it not tied on?" asked the professor.
+Nobody wants to look for metre marks first each time. Let the path be $(x(t),y(t))$ with any clock. Its arrow is $(x',y')$, and the direction of the arrow is the angle whose tangent is $m=\frac{y'}{x'}$. By N1 the angle changes $\frac1{1+m^2}$ times as fast as $m$, and the quotient rule gives the rate of $m$. So the angle changes at the rate
 
-"On the road you tie it," said Barsev. "Up there you don't. If a tied box goes over the edge, it takes the sledge along, and whoever sits on it."
+$$\frac1{1+(y'/x')^2}\cdot\frac{x'y''-y'x''}{x'^2}=\frac{x'y''-y'x''}{x'^2+y'^2}$$
 
-Oliver, who was going to sit on it, looked at the box with new interest.
+for each unit of time. We want it for each metre. In a unit of time one goes as many metres as the speed says, so we divide by the speed once more:
 
-Alice had wiped the snow from the lid with her sleeve. Under the gold line there was a second one, and it was small and grey. *Of eight metres or more, at a run.*
+$$k=\frac{x'y''-y'x''}{(x'^2+y'^2)^{3/2}}.$$
 
-"What is a bend of eight metres?" asked Oliver. "Eight metres long?"
+The bottom is the speed to the power three. Where the arrow points straight up, $\frac{y'}{x'}$ makes no sense, but there one measures the angle from the other axis and gets the same. For the bend, $x=t$ and $y=t^2$. Then $x'=1$, $x''=0$, $y'=2t$ and $y''=2$, and so $k=\frac2{(1+4t^2)^{3/2}}$. At $t=0$ this is $2$. At $t=\frac12$ it is $\frac2{2^{3/2}}=\frac1{\sqrt2}$. A place that is $2$ metres to the side has only $0.029$ left. There the road is almost straight, although its line on the map is very steep.
 
-"Eight metres round, I think," said Alice. "As in a circle."
+## Left and right
 
-## Eight metres round
+The number $k$ can have a minus. We agree, once for all: if the walker's arrow turns to the left, $k$ is positive, and if it turns to the right, $k$ is negative. Here is a path that does both, $y=x^3-x$, walked from left to right.
 
-They tried it in the meadow behind the stable. Barsev knocked a post into the ground and tied the mule to it with eight metres of rope. She ran around the post, because she had been promised a carrot, and the sledge ran behind her, and on the sledge sat Oliver with the box. The runners drew a circle in the snow. It was a very good circle.
+| At $x$ | −1 | −0.58 | 0 | 0.58 | 1 |
+|---|---:|---:|---:|---:|---:|
+| $k$, about | −0.54 | −3.46 | 0 | 3.46 | 0.54 |
 
-The box held.
+![Figure 5. The path y = x³ − x with its teeth. At (0, 0) the teeth change sides.](figs/05-en.svg)
 
-"Four metres in each second," said the professor, who had a watch in his hand. "That is a run."
+In the picture a tooth stands on the outer side at many places, and it is longer where the bend is sharper. First the path turns to the right, then to the left. In between, at $(0,0)$, the number is $0$ and changes its sign. A place where $k$ changes its sign is called an **inflection point**. The number $0$ alone is not enough: the curve $y=x^4$ has $k=0$ at $x=0$, and it turns to the left on both sides.
 
-"It's boring," called Oliver. He had to lean in, or he would have fallen out. But he had to lean in the same way at the beginning, in the middle and at the end, and in the snow one could not even see where the beginning had been. After the third round he closed his eyes.
+A single place with the number $0$ does not make a road straight. But if the number is $0$ along a whole piece, then the arrow never turns there, and the piece is straight.
 
-Then Barsev made the rope one metre shorter. This time Oliver had to lean a little more. The box did not lean. It went off the sledge, quite calmly, like a guest who does not want to disturb anybody, and stood in the snow.
+For a path in space there is no left and no right, and no plus or minus either. There one uses only the size of the number, how much the arrow of length $1$ turns in each metre. It is written $\kappa$. The usual name of the bend number is **curvature**.
 
-"Eight," said Alice and wrote it down. "Seven is too tight."
+## The road so far
 
-"A box that keeps its word," said the professor. "One doesn't see that often."
+![Figure 6. From the turning arrow to a number for each place, and from the number to a circle.](figs/06-en.svg)
 
-![Figure 1. Around a post with eight metres of rope the box holds. With seven it goes for a walk.](figs/1-meadow.svg)
-
-## The Elbow
-
-With a sledge behind her the mule needed two hours for the zigzag, and then half an hour for the Long Bend, along the new rope. At the last peg she raised her head. It was five o'clock.
-
-She turned around, and what she carried turned around with her. So Alice had to be quick. She got the red bag with the loaf off the saddle before it was gone, for it was somebody's loaf, and it had never been late. The box and the sledge stayed as well. The mule went home. From now on they had to pull.
-
-At a quarter to six they were at metre 6,600. The sky was green and quite clear, and it was getting so cold that the snow squeaked. Before them the path went down. It had thawed at noon and frozen since then, and the whole path was one piece of ice.
-
-"Slowly," said Oliver. "Very well." He sat down behind the box, let the sledge go a little way and stepped on the brake with both feet. The sledge scratched and whined and went on running, four metres in each second, neither more nor less. He let it run into the snow at the side.
-
-"That *is* slowly," he said. "It can't do slower."
-
-And below them lay the bend. The path came down along the mountain, turned around in front of a gully, and went on along the mountain on the other side. It was the last bend before the hut, and on Sevlumma's map it was called the Elbow. The gully was full of snow to the top. Nobody could say how deep it was, but Euclid put a paw in and took it out again at once.
-
-"We could carry the box," said the professor.
-
-They lifted it. They put it down again. It would take an hour, and in half an hour it would be dark.
-
-"It holds, if the bend is eight or more," said Alice. "So we have to know how round it is." She already had the ball of red thread in her hand.
-
-They went down on foot, close to the rock, where the snow was rough. Alice stood on the one arm of the bend and the professor on the other, straight across from her, and between them they pulled the thread tight. It was twenty metres long. Then she went to the middle of the thread and measured from there to the tip of the Elbow, where the path is nearest to the gully. She measured twice.
-
-"Ten," she said. "Ten metres to you, ten metres to where I was standing, and ten metres to the tip. All three the same! It's a circle, and I'm standing in the middle of it."
-
-"I should have said ten too," said the professor. He was blowing on his fingers.
-
-"Ten is more than eight," called Oliver from above. He always heard numbers when they were good.
-
-![Figure 2. The Elbow from above, with the thread. Alice's circle goes through three places of the path.](figs/2-elbow.svg)
-
-Euclid had been sitting on the box since metre 4,400, because it was the best seat. Now he stood up, jumped off, and walked the rest of the way close to the rock.
-
-A circle of ten metres goes through three places of the bend, and the box holds from eight metres on. Would you have stayed on the sledge?
-
-## Three seconds
-
-Oliver came down with a straight back. Where Alice had been standing with the thread he had hardly begun to lean. That was the first thing he noticed, and he liked it.
-
-Then he had to lean a little. Then more. Then he hung out over the inner runner with his whole body and saw the rock from very near. "It's getting tigh..." he called, and there was the tip of the Elbow, and the box went off. It went quite calmly, as in the meadow. But this time there was no meadow. It slid over the edge of the path, the gold letters caught the last light, and the snow of the gully closed over it without a sound.
-
-After that he had to lean less and less. On the far arm the sledge ran almost straight, and there it stopped, because the path stopped going down.
-
-They all stood on the edge and looked. There was only a round hole, quite small, and it was already filling up.
-
-"It will come out again," said the professor after a time. "In July, I think."
-
-It had been stove, supper and socks. Nobody said it.
-
-![Figure 3. In every bend of eight metres or more it holds.](figs/3-box.svg)
-
-## Which circle
-
-"I measured it twice," said Alice. Her voice was quite small. "It *is* ten. To you, to me and to the tip."
-
-"It was a good circle," said Oliver. He was sitting on the empty sledge and rubbing his shoulder. "It just wasn't in the path. I know how a circle goes, I was on one all morning. You lean, and then you lean the same way all the time, and you get bored. This thing here isn't boring. At the beginning it's hardly round at all. Then it gets rounder and rounder. At the tip it's *much* rounder than your circle, and then it lets go again."
-
-"But the circle goes through it. In three places."
-
-"In three places," said Oliver. "But I also had to go through the ones between."
-
-Alice looked at him. Then she went back to where the middle of the thread had been, and this time she measured to a place between the tip and the arm. It was nine metres. She had been one metre from the truth, and she had never asked.
-
-She did not cry. She sat down beside Oliver, put the lamp in the snow and opened her book, which was bad enough.
-
-"Three places are all right," she said after a while. "But mine were too far apart. They say how the bend is all together. I need to know how it is at the tip." She had drawn the Elbow in squares of ten metres, and there it was quite a simple thing, $y=x^2$. "So I take the tip and two places close beside it, one on the left and one on the right. And then closer. There is always one circle through three places."
-
-| The two places, to the side of the tip | The circle through all three |
-| --- | --- |
-| 10 metres | 10 metres |
-| 5 metres | 6 metres 25 |
-| 2 metres 50 | 5 metres 31 |
-| 1 metre | 5 metres 05 |
-
-"It doesn't go to nothing," said Oliver, who was reading over her shoulder. "It stops."
-
-"At five." Alice put down the pencil. "When all three places have run into one, there's still a circle left. It has five metres. That's the one that lies in the bend, there and nowhere else. And up here on the arm there'd be another one, a big one. *Every* place has its own circle."
-
-"Five," said Oliver. "And I sat on it."
-
-"Five is less than eight." She closed the book. "I had the right box and the right bend, and the wrong circle."
-
-![Figure 4. The three places move together. The circles get smaller, but they do not vanish.](figs/4-circles.svg)
-
-It was dark now. They pulled the sledge, which was light, and nobody was glad about it. After the Elbow Oliver ran into a post. He was good at that. It stood with its back to them, so that one could read it only if one came from the other side, and Alice went around it with the lamp.
-
-**THE ELBOW. RADIUS 5. ON FOOT. D.**
-
-"He writes 'slowly' and doesn't say how slowly," said Oliver when he had found his voice again. "And D. says exactly how, and puts it where nobody from our side can see it."
-
-"I believe," said the professor, "that they were very fond of each other."
-
-::: {.play #kiss-circle}
-![](figs/play-still.svg)
-
-**The circle that fits.** For each place on the path, find the circle that lies in the bend there. In one job you look for a place and not for a circle, and in one job something is wrong. On paper, draw a bend and try coins against it from the inside, small ones and large ones. A coin that touches at one place and shows no light close beside it is the right one. Then try the next place.
-:::
+In the evening a new sign hung on the gate. It said 2, and below it, smaller, 1/2 m. The man with the ladder found it very helpful. Oliver had another question. If somebody tells him the bend number at every metre, with plus and minus, he can walk a flat path with his eyes shut, because he always knows how far to turn before the next step. But the stairs round the tower bend by the same amount everywhere, just like a circle, and still do not come back to where they began. What has one forgotten to tell him?
 
 ## The mathematical secret
 
-A path by arc length has at each place an arrow $T(s)$ of length 1 that shows where it is going. On a straight path the arrow does not turn. The **curvature** says how much it turns for each metre:
+> Let $\boldsymbol\gamma$ be a regular curve with a continuous second derivative, and let $\mathbf T(s)$ be its unit tangent at the metre $s$.
+>
+> **Curvature.** $\kappa(s)=\lVert\mathbf T'(s)\rVert$. A circle of radius $r$ has $\kappa=\frac1r$ everywhere. A piece of a curve has $\kappa=0$ everywhere exactly if it is straight.
+>
+> **In the plane, with any clock.** For $\boldsymbol\gamma(t)=(x(t),y(t))$ the curvature with its sign is
+>
+> $$k=\frac{x'y''-y'x''}{(x'^2+y'^2)^{3/2}},\qquad\kappa=|k|,$$
+>
+> positive where the path turns to the left. For a graph $y=f(x)$ it is $\frac{f''}{(1+f'^2)^{3/2}}$.
+>
+> **Osculating circle.** Where $\kappa>0$, the circle with the same tangent, on the side to which the path bends, with the radius $\frac1\kappa$. It is the limit of the circles through three places of the curve that come together there.
 
-$$\kappa(s)=\lVert T'(s)\rVert$$
+How to read the signs: $\kappa$ is the Greek letter kappa, and it is never negative. In $\mathbf T'(s)$ the derivative is taken by metres, and not by hours. In the formula for $k$ the strokes are derivatives by the clock $t$, one stroke for the first and two strokes for the second. The power $3/2$ means: take the square root, and then the third power.
 
-On a circle of radius $r$ the arrow turns all the way around, by $2\pi$, on a path of $2\pi r$ metres. So $\kappa=\tfrac1r$ everywhere, and one leans everywhere the same. On another path $\kappa$ changes. At a place where it is not zero, the circle with the radius $\tfrac1\kappa$ that lies on the inner side and has the same direction there is the **osculating circle**. It is the circle to which Alice's circles go when the three places run together.
+## Alice's notebook
 
-For a bend $y=f(x)$ one does not need the metres. There is a rule for it:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Curvature, the bend number | How far the arrow turns in one metre | Say how sharp, without a ladder |
+| Circle | $1$ divided by the radius | Compare each bend with a lid |
+| Osculating circle | Through three places that come together | See the bend as a circle |
+| The jammed lid | It touches at two places | Do not mix up "largest lid" and "best circle" |
+| Sign | Left is plus, right is minus | Find the place where the bend changes sides |
+| $k=0$ on a whole piece | The arrow sleeps | Know that the piece is straight |
 
-$$\kappa=\frac{|f''(x)|}{\bigl(1+f'(x)^2\bigr)^{3/2}}$$
+## Think about it
 
-For $y=x^2$ this is $2/(1+4x^2)^{3/2}$. At the tip it is $2$, so the radius is one half, and that is five metres, because Alice drew in tens of metres. Where the thread began, at $x=1$, the radius is about 56 metres, and Oliver had hardly begun to lean. Alice's own circles have a rule too. Through the tip and the places at $-h$ and $h$ goes the circle with the radius
+1. Find the bend number of the curve $y=\ln x$ at $x=1$. Does it turn to the left or to the right there, if one walks to the right? How large is the kissing circle?
+2. The oval race track is $(2\cos t,\ \sin t)$. Its bend number is $\frac{2}{(4\sin^2t+\cos^2t)^{3/2}}$. How large is it at $(2,0)$, and how large at $(0,1)$?
+3. Oliver draws the curve $y=x^2$ again, but all lengths doubled. What happens to the bend number at the tip?
 
-$$r=\frac{1+h^2}2$$
-
-With $h=1$ it is ten metres, and with a very small $h$ it is as good as five. The box asks for one more number. At the speed $v$ it is pushed outwards with $v^2\kappa$. At four metres in a second this is 2 on the circle of eight metres, and more it does not bear. At the tip of the Elbow it was 3.2.
-
-## Try it at home: coins and a spoon
-
-Lay a large spoon on paper and draw around it. Now try coins on the inside of the line. Which coin lies in the tip of the spoon and shows no gap? Which one fits at the side, where the spoon is widest? For the side you may need a saucer, or a plate. Then try to find a place where the line is not round at all. On most spoons there is one on each side, near the handle.
-
-## Puzzles
-
-1. The sledge cannot go slower than four metres in a second. A person on foot goes two metres in a second, with the box on a little cart. The box still bears the push 2. Which is the tightest bend that it bears now?
-2. A soup bowl has the form $y=\tfrac18x^2$, in centimetres. Which is the largest ball that touches the deepest point of the bowl? What happens to a larger one?
-3. You drive a car, and you hold the wheel still, turned a little to the left. What does your path look like? Later you come out of a left bend into a right bend. How does the wheel stand at the moment between the two?
-
-::: answers
-**1.** $v^2/r=4/r$ may be 2, so the radius may be 2 metres. On foot the Elbow is wide enough, and "slowly" was good advice. **2.** At the deepest point $f''=\tfrac14$, so the radius of the bend is 4 centimetres, and so is the largest ball. A larger one lies on the walls on both sides and hangs over the last drop of soup. **3.** The path is a circle. Between the two bends the wheel stands straight, and the curvature is zero. There no circle fits, only a line.
+::: {.answers}
+**Answers.** 1. $f'=\frac1x$ is $1$ and $f''=-\frac1{x^2}$ is $-1$. So $k=\frac{-1}{2^{3/2}}\approx-0.354$. The curve turns to the right, and the circle has the radius $2\sqrt2\approx2.83$. 2. At $(2,0)$ we have $t=0$, and the number is $2$. At $(0,1)$ we have $\sin t=1$, and it is $\frac2{4^{3/2}}=\frac14$. At the ends of the long axis the track is eight times as sharp. 3. All radii are doubled too, also that of the kissing circle. It has the radius $1$ now, and the number is $1$ instead of $2$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A sledge on ice does not keep to four metres in a second, and no box slides off at exactly the same push every time. One would take a good deal more than eight metres, to be safe. The Elbow also goes down, so that it is a bend in space and not on paper. In space a path can do more than bend, and tomorrow this will make trouble. And the word "fits" has a surprise in it. At the tip the best circle stays inside the bend. At every other place of the Elbow the best circle goes across the path just where it touches it, from one side to the other. It comes so close that one doesn't see it.
+**A circle that kisses.** The word *osculating* for such a circle was used by Gottfried Wilhelm Leibniz in an article of 1686. An English dictionary of arts and sciences of 1728 explains it to everybody: a circle that touches a curve in this closest way is said to osculate, or kiss, the curve. It adds that Christiaan Huygens called the point of the kiss *osculum*. And an English lexicon of 1710 already knew the number: the curvatures of different circles are to one another inversely as their radii.
 
-## On the landing
+*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", entries "Osculating curve" and "Curvature", MacTutor History of Mathematics Archive.*
 
-There was a light. It was round, because the window was round, and so was the hut, and so was the hill of snow on its roof. Beside it stood a stone with a 3. It smelled of smoked fish.
+**The middles make a curve too.** Huygens wanted a pendulum clock that keeps time however wide the pendulum swings. For this he studied the curve on which the middles of all the kissing circles lie. In his book of 1673 on the pendulum clock he found this second curve for the bend $y=x^2$ and for the arch of the nail from section 3.2. For the arch the result is the same arch again, only moved.
 
-They had no stove, no supper and no socks. They had a red bag with a loaf in it, and all the way from the Elbow Oliver had carried it in front of him with both hands. "We could..." he had said once. "It's for the mule," Alice had said.
-
-She knocked, as it had been written.
-
-The door was opened by a woman with a hammer in her belt. She was small and broad, and her eyebrows met in the middle. They had seen those eyebrows before, on somebody else. She looked at three people and a cat, at the empty sledge, and then at the knees of Oliver.
-
-"You rode the Elbow," she said.
-
-"He wrote 'slowly'," said Alice.
-
-"Yes," said the woman. "So he does." She took the bag, lifted out the loaf and held it to her cheek for a moment. It was cold and hard as a stone. "Late," she said. "It was never late." Then she stood aside, so that the light fell on the snow, and by that light they saw that she was not angry at all.
-
-::: verse
-| My circle went through at three places all right,
-| but in between it let go.
-| The circle that fits holds the bend there as tight
-| as a foot holds its print in the snow.
-:::
-
-She cut the loaf into five pieces. The one for the cat had fish on it.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · A kiss in mathematics**
-
-The circle that fits a bend best is called the osculating circle, and the word comes from the Latin *osculari*, to kiss. Leibniz used it in a paper of 1686. The point of the kiss had a name of its own, *osculum*, and this one is due to Huygens. In English it stands in Chambers' Cyclopaedia of 1728. There a circle of the right radius "is said to osculate, kiss, the Curve". People have been writing the word on blackboards for more than three hundred years, and most of them with a serious face.
-
-*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter O.*
-:::
-
-::: card
-**At work today · The loop that is not a circle**
-
-Look at the loop of a large roller coaster. It is narrow and round at the top and wide at the bottom. In a loop that is a circle, a rider who floats for a moment at the top is pressed into the seat at the bottom with six times the usual weight, and this comes all at once, where the straight track ends and the circle begins. So builders let the curvature grow little by little. The curve for this is called a clothoid. Werner Stengel brought it to the loops, first on a coaster of 1976. Roads and railways use it too. On such a bend a driver turns the wheel evenly.
-
-*Source: Ann-Marie Pendrill, "Roller Coaster Loop Shapes", Physics Education 40, 2005.*
-:::
-
-::: links
-**Next tale:** 3.5, *Three Arrows on a Saddle*. The woman can bend iron as well as anybody. But the last piece of the path does something that is not a bend.
-
-**Look back:** N1 7.2, *Under the Strong Glass*, where the straight line that fits best was found in the same way, by coming closer. And N1 8.7, *The Rope That Sags*, where the second derivative said to which side a thing bends. Here it also says how much.
-
-**A postcard from the station C3** (Numerical Linear Algebra): *"Dear Alice, here we have a hundred points and look for one circle. It goes through none of them, and everybody is content. Please send no more points. Edmund & Sons, Branch for Compromises."*
-
-**In the Math3 Handbook:** N2, section 3.4, definitions `def:curvature` and `def:osculating-circle`, proposition `prop:curvature-plane-formula`, and the example `ex:cur-osculating-parabola`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Christiaan Huygens" and "Cycloid", MacTutor History of Mathematics Archive.*

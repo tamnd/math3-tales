@@ -1,102 +1,237 @@
-"""The pictures of N2 1.2. All places and lengths are the numbers of sums.py."""
-from math import cos, hypot, pi, radians, sin, sqrt
+"""The seven pictures of N2 1.2, drawn from the numbers in sums.py."""
+import math
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SKIN, SOFT, WOOD, arrow, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import CHANGE, CORNER, CUSTOMS, LOADS, MIDDLE, NORTH, ROAD, WELL, legs, norm, part, shadow
 
-FUR, FROST = '#8a7768', '#c3c8cc'
-
-
-def folk(x, y, s, look, h, w, coat, arm, hair, back='', front=''):
-    """A person of this chapter in a winter coat: h is the height, w the half width, arm the place of the hand."""
-    top, (ax, ay) = -h + 17, arm
-    g = back + '<path d="M-7 -20 V-4 H1 M7 -20 V-4 H15" fill="none" stroke="#4b3a2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M{-w*.75:.0f} {top+21} H{w*.75:.0f} L{w} -18 H{-w} Z" fill="{coat}" stroke="{coat}" stroke-width="8" stroke-linejoin="round"/>' + front
-    g += f'<path d="M6 {top+27} L{ax} {ay}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><path d="M6 {top+27} L{ax} {ay}" stroke="{coat}" stroke-width="9" stroke-linecap="round"/><circle cx="{ax}" cy="{ay}" r="5" fill="{SKIN}"/>'
-    g += f'<circle cx="0" cy="{top}" r="15" fill="{SKIN}"/><g transform="translate(0 {top})">{hair}</g><circle cx="5" cy="{top-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{top-1}" r="1.7" fill="{INK}"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def sevlumma(x, y, s=1.0, look=1, arm=(30, -52)):
-    """The mapmaker: small, frost in her hair, and a roll of paper on her back like a quiver."""
-    back = f'<g transform="translate(-13 -48) rotate(-24)"><rect x="-7" y="-52" width="14" height="74" rx="3" fill="#fff" stroke="{INK}" stroke-width="1.3"/><ellipse cx="0" cy="-52" rx="7" ry="3" fill="{SOFT}" stroke="{INK}"/></g>'
-    hair = f'<path d="M-14 7 C-22 -8 -12 -20 0 -18 C10 -20 16 -12 14 -6 C6 -8 -4 -9 -9 -6 C-9 2 -10 6 -14 7 Z" fill="{FROST}"/><circle cx="-13" cy="-12" r="8" fill="{FROST}"/>'
-    hair += ''.join(f'<circle cx="{a}" cy="{b}" r="1.5" fill="#fff"/>' for a, b in ((-15, -15), (-10, -9), (-3, -14), (4, -14), (9, -11), (-12, 1))) + f'<path d="M4 6 q4 3 8 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    front = f'<path d="M-12 -70 H11" stroke="{RED}" stroke-width="7" stroke-linecap="round"/><path d="M-10 -68 L-14 -46" stroke="{RED}" stroke-width="6" stroke-linecap="round"/>'
-    return folk(x, y, s, look, 106, 13, '#2f6b63', arm, hair, back, front)
-
-
-def barsev(x, y, s=1.0, look=1, arm=(32, -70)):
-    """The mule driver: broad, with a felt hat and a short beard."""
-    hair = '<path d="M-14 1 C-14 14 -4 20 5 18 C14 17 16 8 14 3 C8 7 0 7 -6 3 Z" fill="#7b5a3a"/><path d="M-14 -5 C-13 -24 12 -26 14 -6 Z" fill="#4d5a3a"/><path d="M-22 -5 H22" stroke="#4d5a3a" stroke-width="5" stroke-linecap="round"/>'
-    front = f'<path d="M0 -100 V-20" stroke="{INK}" stroke-width="1.3"/><path d="M-17 -56 H17" stroke="#c9a66b" stroke-width="5"/>'
-    return folk(x, y, s, look, 140, 19, '#8a5a3b', arm, hair, '', front)
-
-
-
-
-SNOW, ICE = '#f7fafb', '#b9c6cf'
-def dot(x, y, c, r=6): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" stroke="{PAPER}" stroke-width="1.5"/>'
-def hut(x, y, c=INK, s=1.0): return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M-20 9 L0 -9 L20 9 Z" fill="#fff" stroke="{c}" stroke-width="2.4" stroke-linejoin="round"/><rect x="-5" y="-17" width="10" height="16" fill="#a5533a" stroke="{INK}"/></g>'
+TEXT = {
+    'en': dict(
+        east='east', north='north', two='two numbers', three='three numbers', four='four numbers', flat='on the map', well='well', customs='customs hut',
+        light='low light', shadow='shadow', pole='pole', rest='piece', square='pole² = shadow² + piece²', angle='shadow', total='total', kinds=['one mule', 'from Monday', 'all alike'],
+        length='length 3', bound='at most', mule='mule',
+        road=[('Squares, add, root', 'the norm of a list'), ('A detour', 'two poles on the snow'), ('Light square to it', 'two shadows fill the road'),
+              ('Dot product', 'the shadow by a sum'), ('Cauchy-Schwarz', 'shadow at most pole'), ('n numbers', 'angle, distance, promise')],
+        titles=['A triangle with the sides 3, 4 and 5; a box with the sides 1, 2 and 1 and the diagonals root 5 and root 6; and four squares 1, 4, 0, 4 with the sum 9',
+                'The map with the straight road from the well to the customs hut and the ways through the inn at three places',
+                'The inn at (2, 5) with two poles and their shadows 3 and 2 on the road',
+                'The pole (1, 3) as its shadow (1.8, 2.4) plus the piece (−0.8, 0.6) at a right angle',
+                'A pole of length 1 at 0, 45, 90 and 135 degrees with the shadows 1, 0.71, 0 and −0.71',
+                'Three changes of the four loads, each with the length 3, and the totals 3, 1 and 6',
+                'Six boxes: squares, a detour, light, dot product, Cauchy-Schwarz, any number of directions']),
+    'vi': dict(
+        east='đông', north='bắc', two='hai con số', three='ba con số', four='bốn con số', flat='trên bản đồ', well='giếng', customs='trạm hải quan',
+        light='nắng thấp', shadow='bóng', pole='sào', rest='đoạn nối', square='sào² = bóng² + đoạn nối²', angle='bóng', total='tổng', kinds=['một con', 'từ thứ Hai', 'bốn con như nhau'],
+        length='độ dài 3', bound='nhiều nhất', mule='con la',
+        road=[('Bình phương rồi cộng', 'căn của tổng là chuẩn'), ('Đi đường vòng', 'hai cây sào trên tuyết'), ('Chiếu vuông góc', 'hai bóng phủ kín đường'),
+              ('Tích vô hướng', 'tính bóng bằng phép cộng'), ('Cauchy-Schwarz', 'bóng không dài hơn sào'), ('n con số', 'góc, khoảng cách, lời hứa')],
+        titles=['Tam giác có các cạnh 3, 4 và 5; chiếc hộp có các cạnh 1, 2, 1 với hai đường chéo căn 5 và căn 6; bốn bình phương 1, 4, 0, 4 có tổng 9',
+                'Bản đồ với con đường thẳng từ giếng tới trạm hải quan và lối đi qua quán ở ba chỗ',
+                'Quán ở (2; 5) với hai cây sào và hai cái bóng dài 3 và 2 trên con đường',
+                'Cây sào (1; 3) bằng cái bóng (1,8; 2,4) cộng đoạn nối (−0,8; 0,6) vuông góc với nó',
+                'Cây sào dài 1 ở các góc 0, 45, 90 và 135 độ với các bóng 1; 0,71; 0 và −0,71',
+                'Ba lần thay đổi số bao của bốn con la, lần nào cũng dài 3, với các tổng 3, 1 và 6',
+                'Sáu ô: bình phương, đường vòng, ánh sáng, tích vô hướng, Cauchy-Schwarz, mọi số hướng']),
+}
 
 
-# ---- 1: inside the First Hut
-b = ['<rect width="800" height="430" fill="#e6d3b3"/>']+[line(0, y, 800, y, '#cdb68f', 2) for y in range(40, 340, 40)]
-b += ['<rect y="340" width="800" height="90" fill="#b98f62"/><path d="M0 340 H800" stroke="#8d6a45" stroke-width="3"/>']
-b += [f'<path d="M58 0 H146 V34 H58 Z" fill="#fff" stroke="{WOOD}" stroke-width="5"/>', line(76, 34, 76, 340, WOOD, 7), line(128, 34, 128, 340, WOOD, 7)]+[line(76, y, 128, y, WOOD, 5) for y in range(66, 340, 36)]
-b += [f'<path d="M232 0 V232" stroke="#4b5563" stroke-width="17"/><rect x="186" y="230" width="92" height="110" rx="8" fill="#4b5563" stroke="{INK}" stroke-width="2"/><rect x="206" y="256" width="52" height="36" rx="4" fill="#ffd27a" stroke="{INK}"/><path d="M216 290 Q222 266 232 278 Q242 258 248 290 Z" fill="#ea580c"/>']
-b += [line(296+5*i, 344+(i % 3)*3, 330+3.4*i+(i % 4)*2, 92+(i % 5)*5, '#8d5a2b' if i % 2 else '#a56a35', 4.4) for i in range(16)]
-b += [f'<path d="M310 252 Q350 262 389 252" fill="none" stroke="{PAPER}" stroke-width="6"/>', f'<rect x="446" y="30" width="324" height="142" fill="{PAPER}" stroke="{GOLD}" stroke-width="8"/>', text(608, 60, 'Edmund & Sons'.replace('&', '&amp;'), 17, '#9a6b12', extra='font-weight="bold"')]
-for i, (n, v, c) in enumerate((('First to Second', 7, INK), ('Second to Third', 9, INK), ('First to Third', 17, RED))): b += [text(468, 92+30*i, n, 18, c, 'start'), text(748, 92+30*i, v, 21, c, 'end', 'font-weight="bold"')]
-b += [barsev(424, 392, 1.12, 1, (30, -74)), person('oliver', 508, 392, 1.1, 1, 30), person('alice', 580, 392, 1.1, 1, 60), sevlumma(716, 392, 1.15, -1, (28, -50)), cat(238, 396, .85)]
-save('2-table.svg', 800, 430, b, 'Barsev, Oliver, Alice and Sevlumma under a printed table with the numbers 7, 9 and 17, and a bundle of poles')
+def pair(v, num):
+    return '(' + ('; ' if num(.5) == '0,5' else ', ').join(num(float(x)) for x in v) + ')'
 
-# ---- 2: the string of nine goes round the Second Hut
-u, X, Y = 19, 236, 196
-b = [f'<circle cx="{X}" cy="{Y}" r="{9*u}" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/>']
-F = X-7*u
-for w, c in ((-56, .5), (62, 1), (124, .5)): b += [f'<g opacity="{c}">'+line(X, Y, X+9*u*cos(radians(w)), Y-9*u*sin(radians(w)), GOLD, 5)+dot(X+9*u*cos(radians(w)), Y-9*u*sin(radians(w)), GOLD, 8)+'</g>']
-b += [line(F, Y, X, Y, GREEN, 6), hut(F, Y, GREEN), hut(X, Y, INK), text((F+X)/2, Y-12, '7', 21, GREEN, extra='font-weight="bold"'), text(X+68, Y-60, '9', 21, '#9a6b12', extra='font-weight="bold"')]
-b += [dot(X-9*u, Y, RED, 8), dot(X+9*u, Y, RED, 8), text(F+12, Y+30, 'First', 16), text(X, Y+30, 'Second', 16)]
-b += [text(X+9*u+16, Y+6, 'farthest: 7 + 9 = 16', 18, RED, 'start', 'font-weight="bold"'), text(X-9*u+22, Y+62, 'nearest: 9 − 7 = 2', 18, RED, 'start', 'font-weight="bold"'), line(X-9*u, Y+10, X-9*u+20, Y+50, RED, 1.6)]
-b += [text(X+9*u+16, 70, 'The Third Hut is', 17, INK, 'start'), text(X+9*u+16, 93, 'on this circle.', 17, INK, 'start')]
-save('2-reach.svg', 620, 392, b, 'A circle with radius 9 around the Second Hut. The nearest point is 2 from the First Hut, the farthest one is 16')
 
-# ---- 3: the shadows
-u, X, Y = 44, 62, 300
-s1, s2 = 82/14, 114/14
-h = sqrt(49-s1**2)
-S = (X+s1*u, Y-h*u)
-T = X+14*u
-b = [f'<path d="M{X} {Y} L{S[0]:.1f} {S[1]:.1f} L{T} {Y} Z" fill="#fff6d8"/>']+[arrow(x, 24, x, 58, GOLD, 3, 9) for x in range(X+18, T, 66)]
-b += [line(S[0], S[1], S[0], Y, INK, 1.8, 'stroke-dasharray="5 6"'), line(X, Y, *S, GREEN, 6), line(*S, T, Y, BLUE, 6, 'stroke-dasharray="16 9"')]
-b += [f'<rect x="{X}" y="{Y+5}" width="{s1*u:.1f}" height="17" fill="{GREEN}" opacity=".55"/><rect x="{S[0]:.1f}" y="{Y+5}" width="{s2*u:.1f}" height="17" fill="{BLUE}" opacity=".45"/>', line(S[0], Y+1, S[0], Y+26, INK, 2)]
-b += [hut(X, Y-2, GREEN), hut(*S, INK), hut(T, Y-2, RED), text(X+s1*u/2-18, Y-h*u/2-14, '7', 24, GREEN, 'end', 'font-weight="bold"'), text(S[0]+s2*u/2+14, Y-h*u/2-14, '9', 24, BLUE, 'start', 'font-weight="bold"')]
-b += [text(X+s1*u/2, Y+46, 'shadow 5.9', 19, GREEN, extra='font-weight="bold"'), text(S[0]+s2*u/2, Y+46, 'shadow 8.1', 19, BLUE, extra='font-weight="bold"'), text(X+7*u, Y+76, '5.9 + 8.1 = 14, the straight way', 19, RED, extra='font-weight="bold"')]
-b += [text(X-4, Y-28, 'First', 16), text(S[0], S[1]-26, 'Second', 16), text(T, Y-28, 'Third', 16)]
-save('2-shadows.svg', 740, 392, b, 'The strings 7 and 9 throw the shadows 5.9 and 8.1, and together they cover the straight way of 14')
+def corner(s, p, u, v, size=12):
+    """The sign of a right angle at p between the directions to u and v, all on the sheet."""
+    def unit(q):
+        n = math.dist(p, q)
+        return (q[0] - p[0]) / n * size, (q[1] - p[1]) / n * size
+    a, b = unit(u), unit(v)
+    s.poly([(p[0] + a[0], p[1] + a[1]), (p[0] + a[0] + b[0], p[1] + a[1] + b[1]), (p[0] + b[0], p[1] + b[1])], stroke=INK, width=1.5, closed=False)
 
-# ---- 4: the lake on the map of Edmund
-u = 40
-def M(p): return (40+(p[0]-3)*u, 420-p[1]*u)
-def path(t): return tuple(a+t*(e-a)+4.45*sin(pi*t)*m/sqrt(160) for a, e, m in ((5, 17, -4), (3, 7, 12)))
-b = ['<rect width="680" height="452" fill="#f1ead6"/>']+[line(40+i*u, 0, 40+i*u, 452, SOFT, 1) for i in range(17)]+[line(0, 420-j*u, 680, 420-j*u, SOFT, 1) for j in range(11)]
-b += [f'<path d="M{x} {y} l13 -14 l13 14" fill="none" stroke="#9a8f78" stroke-width="2"/>' for x, y in ((60, 80), (96, 104), (70, 140), (560, 300), (600, 324), (520, 340), (320, 410), (130, 420))]
-x, y = M((11, 5.2))
-b += [f'<path d="M{x-104:.0f} {y+6:.0f} C{x-100:.0f} {y-60:.0f} {x-30:.0f} {y-62:.0f} {x-6:.0f} {y-42:.0f} C{x+20:.0f} {y-76:.0f} {x+104:.0f} {y-52:.0f} {x+98:.0f} {y+4:.0f} C{x+92:.0f} {y+56:.0f} {x-90:.0f} {y+62:.0f} {x-104:.0f} {y+6:.0f} Z" fill="#a9cdf5" stroke="{BLUE}" stroke-width="2.5"/>']
-b += [f'<path d="M{x+a:.0f} {y+c:.0f} q8 -7 16 0 q8 7 16 0" fill="none" stroke="{BLUE}" stroke-width="2"/>' for a, c in ((-66, -14), (30, -20), (-20, -2))]
-A, T = M((5, 3)), M((17, 7))
-pts = [M(path(i/40)) for i in range(41)]
-b += ['<path d="M'+' L'.join(f'{a:.1f} {c:.1f}' for a, c in pts)+f'" fill="none" stroke="{INK}" stroke-width="5" stroke-dasharray="1 11" stroke-linecap="round"/>', line(*A, *T, RED, 4)]
-b += [hut(*A, GREEN), hut(*T, RED), hut(*M((11, 1)), INK), text(A[0], A[1]+32, 'First Hut', 17), text(T[0], T[1]+32, 'Third Hut', 17), text(M((11, 1))[0]+30, M((11, 1))[1]+6, 'Second Hut', 17, INK, 'start')]
-b += [f'<rect x="306" y="72" width="118" height="30" rx="4" fill="{PAPER}"/>', text(365, 93, 'path: 17', 19, extra='font-weight="bold"'), f'<rect x="428" y="250" width="150" height="30" rx="4" fill="{PAPER}"/>', text(503, 271, 'straight: 14', 19, RED, extra='font-weight="bold"')]
-save('2-lake.svg', 680, 452, b, 'A printed map with a blue lake. A dotted path goes around it, and the straight way goes through it')
 
-# ---- the still picture of the play
-u, X, Y = 17, 140, 162
-d = hypot(9*cos(radians(80))-7, 9*sin(radians(80)))
-s1 = (49+d*d-81)/(2*d)
-h = sqrt(49-s1**2)
-S = (X+s1*u, Y-h*u)
-b = [line(X, Y, *S, GREEN, 6), line(*S, X+d*u, Y, BLUE, 6, 'stroke-dasharray="14 8"'), line(X, Y, X+d*u, Y, RED, 4), line(S[0], S[1], S[0], Y, INK, 1.4, 'stroke-dasharray="4 5"'), dot(*S, INK, 7), dot(X, Y, INK, 7), dot(X+d*u, Y, INK, 7)]
-b += [text(X-14, Y+6, 'First', 16, INK, 'end'), text(X+d*u+14, Y+6, 'Third', 16, INK, 'start'), text(S[0], S[1]-14, 'Second', 16), text((X+S[0])/2-12, (Y+S[1])/2, '7', 20, GREEN, 'end', 'font-weight="bold"'), text((X+d*u+S[0])/2+14, (Y+S[1])/2-4, '9', 20, BLUE, 'start', 'font-weight="bold"'), text(X+d*u/2, Y+28, '?', 24, RED, extra='font-weight="bold"')]
-save('play-still.svg', 418, 200, b, 'Two rods with the lengths 7 and 9 and a hinge at the Second Hut. How long is the red line?')
+def inn(s, x, y):
+    s.rect(x - 14, y - 15, 28, 18, SAND, INK, 1.5)
+    s.poly([(x - 19, y - 14), (x, y - 29), (x + 19, y - 14)], ORANGE, INK, 1.5)
+    s.path(f'M{x - 22} {y + 1}q2 7 9 7h34', stroke=INK, width=3)
+
+
+def well(s, x, y):
+    s.ring(x, y, 12, 12, INK, 2.5, dash='')
+    s.dot(x, y, BLUE, 6)
+
+
+def customs(s, x, y):
+    s.rect(x - 13, y - 12, 26, 22, SAND, INK, 1.5)
+    s.rect(x - 17, y - 18, 34, 7, INK)
+    for k in range(3):
+        s.rect(x - 12 + 9 * k, y + 3, 5, 5, ORANGE if k % 2 == 0 else INK)
+
+
+def lengths(t, num):
+    s = Sheet(700, 330)
+    for x, name in ((115, 'two'), (350, 'three'), (590, 'four')):
+        s.text(x, 26, t[name], bold=True)
+    u = 46
+    a, b, c = (45, 270), (45 + 3 * u, 270), (45 + 3 * u, 270 - 4 * u)
+    s.line(*a, *b, GREY, 3), s.line(*b, *c, GREY, 3), s.line(*a, *c, ORANGE, 4)
+    corner(s, b, a, c)
+    s.text((a[0] + b[0]) / 2, 292, '3'), s.text(b[0] + 14, 184, '4'), s.text(100, 170, '5', bold=True, at='end')
+    s.text(115, 318, '9 + 16 = 25', size=15)
+
+    def at(x, y, z):
+        return 276 + 92 * x + 42 * y, 270 - 30 * y - 84 * z
+    o, e, f, g = (0, 0, 0), (1, 0, 0), (1, 2, 0), (1, 2, 1)
+    for p, q in (((0, 0, 0), (0, 2, 0)), ((0, 2, 0), f), (o, (0, 0, 1)), ((0, 2, 0), (0, 2, 1)), (e, (1, 0, 1)), ((0, 0, 1), (1, 0, 1)), ((0, 0, 1), (0, 2, 1)),
+                 ((1, 0, 1), g), ((0, 2, 1), g)):
+        s.line(*at(*p), *at(*q), PALE, 1.5)
+    s.line(*at(*o), *at(*e), GREY, 3), s.line(*at(*e), *at(*f), GREY, 3), s.line(*at(*f), *at(*g), GREY, 3)
+    s.line(*at(*o), *at(*f), BLUE, 3, '8 5'), s.line(*at(*o), *at(*g), ORANGE, 4)
+    s.text(at(.5, 0, 0)[0], 292, '1'), s.text(at(1, 1, 0)[0] + 16, at(1, 1, 0)[1] + 12, '2'), s.text(at(1, 2, .5)[0] + 12, at(1, 2, .5)[1] + 5, '1')
+    s.text(at(.76, 1.52, 0)[0], at(.76, 1.52, 0)[1] - 10, '√5', bold=True)
+    s.text(at(.5, 1, .5)[0] - 12, at(.5, 1, .5)[1] - 8, '√6', bold=True)
+    s.text(365, 318, '(1 + 4) + 1 = 6', size=15)
+    x = 520
+    for k, v in enumerate(CHANGE):
+        side = 22 * abs(v)
+        y = 64 + 52 * k
+        if side:
+            s.rect(x + 50, y - side / 2 + 6, side, side, ORANGE, INK, 1.5, opacity=.7)
+        else:
+            s.dot(x + 53, y + 6, INK, 3)
+        s.text(x + 30, y + 11, num(v, sign=True), at='end')
+        s.text(x + 112, y + 11, num(v * v), bold=True)
+    s.line(x + 96, 256, x + 128, 256, INK, 1.5)
+    s.text(x + 112, 276, '9', bold=True)
+    s.text(590, 318, '√9 = 3', size=15)
+    return s
+
+
+def three(t, num):
+    s = Sheet(700, 470)
+    p = s.plane(170, 430, 62, (0, 6), (0, 6), names=(t['east'], t['north']), num=num)
+    s.line(*p(*WELL), *p(*CUSTOMS), INK, 5)
+    for place, colour, dash in ((CORNER, BLUE, '9 6'), (NORTH, ORANGE, '')):
+        for q in (WELL, CUSTOMS):
+            s.line(*p(*place), *p(*q), colour, 3, dash)
+    for place in (CORNER, NORTH, MIDDLE):
+        inn(s, *p(*map(float, place)))
+    well(s, *p(*WELL)), customs(s, *p(*CUSTOMS))
+    s.text(p(1, 2)[0], p(1, 2)[1] + 32, t['well'])
+    s.text(p(4, 6)[0] + 26, p(4, 6)[1] + 4, t['customs'], at='start')
+    s.text(p(2, 5)[0], p(2, 5)[1] - 58, pair(NORTH, num), size=15)
+    s.text(p(2, 5)[0], p(2, 5)[1] - 38, f'{num(norm(legs(NORTH)[0]), 3)} + {num(norm(legs(NORTH)[1]), 3)}', bold=True)
+    s.text(p(4, 2)[0] + 30, p(4, 2)[1] - 4, pair(CORNER, num), at='start', size=15)
+    s.text(p(4, 2)[0] + 30, p(4, 2)[1] + 16, '3 + 4 = 7', at='start', bold=True)
+    s.text(*p(3.1, 3.62), pair(MIDDLE, num), size=15)
+    s.text(*p(3.1, 3.3), f'{num(2.5)} + {num(2.5)} = 5', bold=True)
+    return s
+
+
+def shadows(t, num):
+    s = Sheet(700, 362)
+    u = 92
+    # the map, turned so that the road is level
+    c, d = ROAD[0] / 5, ROAD[1] / 5
+
+    def at(x, y):
+        x, y = x - WELL[0], y - WELL[1]
+        return 120 + u * (c * x + d * y), 230 - u * (-d * x + c * y)
+    a, b, top = at(*WELL), at(*CUSTOMS), at(*NORTH)
+    foot = (top[0], a[1])
+    for k in range(9):
+        x = a[0] + 20 + 52.5 * k
+        if abs(x - foot[0]) > 16:
+            s.arrow(x, 24, x, 70, '#e0b84c', 2.5, head=9)
+    s.text(40, 52, t['light'], at='start')
+    s.line(*a, *b, GREY, 2)
+    s.rect(a[0], a[1] + 5, foot[0] - a[0], 13, ORANGE, opacity=.55), s.rect(foot[0], a[1] + 5, b[0] - foot[0], 13, BLUE, opacity=.55)
+    s.line(*a, *top, ORANGE, 6), s.line(*top, *b, BLUE, 6)
+    s.line(*top, *foot, INK, 2, '4 6')
+    corner(s, foot, a, top)
+    one, two = legs(NORTH)
+    # the turn of the guest at the inn, 45 degrees, and the corner of the two poles, 135 degrees
+    up, down = (math.degrees(math.atan2(p[1] - top[1], top[0] - p[0])) for p in (a, b))
+    s.line(*top, top[0] + 84 * math.cos(math.radians(up)), top[1] - 84 * math.sin(math.radians(up)), GREY, 2, '5 5')
+    s.arc(*top, 46, down - 180, up), s.text(top[0] + 54, top[1] + 9, '45°', at='start', bold=True)
+    s.arc(*top, 26, up + 180, down + 180), s.text(top[0] - 14, top[1] + 46, '135°', at='end', size=15)
+    inn(s, top[0] - 16, top[1] - 12)
+    well(s, *a), customs(s, *b)
+    s.text((a[0] + top[0]) / 2 - 14, (a[1] + top[1]) / 2 - 14, f'√10 ≈ {num(norm(one), 3)}', bold=True, at='end')
+    s.text((b[0] + top[0]) / 2 + 24, (b[1] + top[1]) / 2 - 6, f'√5 ≈ {num(norm(two), 3)}', bold=True, at='start')
+    s.text(foot[0] + 10, (foot[1] + top[1]) / 2 + 12, '1', at='start')
+    s.text((a[0] + foot[0]) / 2, a[1] + 40, f"{t['shadow']} {num(shadow(one, ROAD))}"), s.text((b[0] + foot[0]) / 2, a[1] + 40, f"{t['shadow']} {num(shadow(two, ROAD))}")
+    s.size(a[0], a[1] + 72, b[0], a[1] + 72)
+    s.text((a[0] + b[0]) / 2, a[1] + 96, '5', bold=True)
+    s.text(a[0] - 20, a[1] + 6, t['well'], at='end'), s.text(b[0] + 30, b[1] - 32, t['customs'])
+    return s
+
+
+def piece(t, num):
+    s = Sheet(700, 420)
+    p = s.plane(130, 380, 82, (0, 3), (0, 4), names=(t['east'], t['north']), num=num)
+    one = legs(NORTH)[0]
+    end = tuple(map(float, part(one, ROAD)))
+    s.line(*p(0, 0), *p(3, 4), INK, 2.5)
+    s.arrow(*p(0, 0), *p(*end), INK, 6, head=16)
+    s.arrow(*p(0, 0), *p(*one), ORANGE, 4.5, head=14)
+    s.arrow(*p(*end), *p(*one), BLUE, 4, head=12)
+    corner(s, p(*end), p(0, 0), p(*one))
+    s.text(p(3, 4)[0] + 12, p(3, 4)[1] + 8, '(3' + ('; ' if num(.5) == '0,5' else ', ') + '4)', at='start', size=15)
+    s.text(*p(1.2, 2.28), t['pole'], bold=True)
+    s.text(*p(1.12, 2.02), pair(one, num), size=15)
+    s.text(*p(.5, 3.35), f"{t['rest']} {pair((-.8, .6), num)}", at='start', bold=True)
+    s.text(p(1.1, 1.3)[0] + 18, p(1.1, 1.3)[1] + 14, f"{t['shadow']} {pair(end, num)}", at='start', bold=True)
+    s.text(555, 170, t['square'], size=17)
+    s.text(555, 198, '10 = 9 + 1', bold=True, size=17)
+    return s
+
+
+def angles(t, num):
+    s = Sheet(700, 250)
+    r = 82
+    for k, deg in enumerate((0, 45, 90, 135)):
+        x, y = (56, 236, 408, 662)[k], 156
+        a = math.radians(deg)
+        s.line(x - (r if deg > 90 else 14), y, x + (r if deg <= 90 else 14), y, GREY, 1.5)
+        tip = (x + r * math.cos(a), y - r * math.sin(a))
+        if deg not in (0, 90):
+            s.rect(min(x, tip[0]), y + 4, abs(tip[0] - x), 12, BLUE, opacity=.55)
+            s.line(*tip, tip[0], y, INK, 1.5, '4 5')
+        elif deg == 0:
+            s.rect(x, y + 4, r, 12, BLUE, opacity=.55)
+        s.arrow(x, y, *tip, ORANGE, 4.5, head=13)
+        if deg:
+            s.arc(x, y, 24, 0, deg)
+        s.dot(x, y, INK, 4)
+        mid = x + r / 2 if deg <= 90 else x - r / 2
+        s.text(mid, 40, f'{deg}°', bold=True)
+        s.text(mid, 208, f"{t['angle']} {num(round(math.cos(a), 2) + 0)}")
+    return s
+
+
+def promise(t, num):
+    s = Sheet(700, 300)
+    for col, v in enumerate(LOADS.values()):
+        x0, base = 40 + 226 * col, 156
+        s.text(x0 + 84, 26, t['kinds'][col], bold=True)
+        s.line(x0 - 4, base, x0 + 172, base, INK, 2)
+        for i, w in enumerate(map(float, v)):
+            x = x0 + 44 * i
+            if w:
+                s.rect(x + 4, min(base, base - 30 * w), 30, abs(30 * w), ORANGE if w > 0 else BLUE, INK, 1.2, opacity=.75)
+            s.text(x + 19, base + 20 if w >= 0 else base - 10, num(w, sign=True), size=15)
+        s.text(x0 + 84, 250, t['length'])
+        s.text(x0 + 84, 278, f"{t['total']} {num(float(sum(v)), sign=True)}", bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((lengths, three, shadows, piece, angles, promise, road)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

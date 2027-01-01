@@ -1,219 +1,174 @@
 ---
-title: Level Both Ways, and Yet a Cliff
+title: The Plaster Model
+form: 2
+quote: "We have tested it twice and found it level. The tea was not consulted."
+by: "Head office of Edmund & Sons, in a letter to the Summit Branch"
 ---
 
-::: sofar
-**The story so far.** At the red stake it goes down to the east and up to the north, and each direction has a number of its own. The children have six of these numbers and would need a great many more, but at nine the sun came and Oliver went into the snow up to the hip. Now he sits by the stove without his trousers, and has just wished that somebody sold the whole mountain. Somebody has knocked.
+The parcel from the head office bore a label: LEVEL. TESTED TWICE. THIS SIDE UP.
+
+Edmund cut the string, put the string aside for later, and lifted out a square piece of plaster, twenty centimetres long and twenty wide. A letter lay with it. The head office had heard of the new rubber stamp, *Two slopes know everything*, and was glad that the Summit Branch had at last found a law. For the shop window it sent a model that obeyed the law, and with the model a certificate. At the middle of the model, said the certificate, the slope to the east was $0$ and the slope to the north was $0$.
+
+Alice and Oliver bent over it. If two slopes knew everything, then the slope at the middle had to be $0$ in every direction. One could not wish for a better place to put down a cup.
+
+So Edmund filled a thimble with sweet tea, as a compliment to the head office, and set it on the middle. The thimble rocked. Then it fell over, and the tea ran away to the southeast. How does tea run off a place that is level in both directions?
+
+## What the thimble stood on
+
+Nobody had looked at the model from the side. Now they did.
+
+![Figure 1. The first model in space and on its map. O is the middle. To the east and to the north the plaster is at the height 0. Between them a ridge stands at 5 cm, and to the southeast and to the northwest there are trenches at −5 cm. On the map the lines of equal height are rays.](figs/01-en.svg)
+
+The middle is at the height $0$. From there a straight ridge ran to the northeast and another to the southwest, each five centimetres high. To the southeast and to the northwest there were trenches, just as deep. The thimble had been standing with its rim on the ends of two ridges, over a hole.
+
+On the back of the certificate was the rule of the model. One unit is ten centimetres, both on the map and in the height:
+
+$$z=\frac{xy}{x^2+y^2}\ \text{ for }(x,y)\ne(0,0),\qquad z=0\ \text{ at the middle}$$
+
+Oliver walked over it with a ruler. To the east $y$ is $0$, so the numerator is $0$, and the height is $0$ all the way. To the north $x$ is $0$, and the same happens. On the way to the northeast $x$ and $y$ are the same number $t$. Then the height is $\dfrac{t^2}{2t^2}=\dfrac12$, whatever $t$ is, and half a unit is five centimetres. To the southeast one of the two numbers has the other sign, and the height is $-\frac12$.
+
+| Change of each variable that moves | To the east | To the north | To the northeast | To the southeast |
+|---|---:|---:|---:|---:|
+| 10 cm | 0 | 0 | 5 cm | −5 cm |
+| 1 cm | 0 | 0 | 5 cm | −5 cm |
+| 1 mm | 0 | 0 | 5 cm | −5 cm |
+
+To the east only $x$ moves, and to the north only $y$. To the northeast both move, so "1 cm" means one centimetre to the east and one to the north. The rows are all the same. The ridge does not come down when it comes near the middle. It stays at five centimetres up to the last grain of plaster, and then there is nothing under it.
+
+![Figure 2. Four cuts through the middle of the first model. The cuts to the east and to the north are level. On the two diagonals the height jumps at O, where a single point lies at 0.](figs/02-en.svg)
+
+## The certificate was true
+
+The head office had made no mistake. On the cut to the east the plaster is level, so the partial derivative with respect to $x$ is $0$ at the middle. On the cut to the north it is the same. Both numbers on the certificate were right. They had been found on two thin lines, and about the rest of the plaster they said nothing.
+
+What is the slope to the northeast, then? One divides the rise by the way, as in 4.1, and lets the way get short. Let us count the way in the length of the cut itself. However short it is, the rise from O is five centimetres.
+
+| Way along the diagonal | Rise | Rise divided by way |
+|---:|---:|---:|
+| 1 cm | 5 cm | 5 |
+| 5 mm | 5 cm | 10 |
+| 1 mm | 5 cm | 50 |
+
+The last column does not settle down. In this direction the model has no slope at O, because there it has a jump. The same happens on every other straight line between the axes, for on each of them the height is a fixed number that is not $0$. In the words of Chapter 2, its height is **not continuous** at the middle: one can come as near to O as one likes and still be five centimetres too high. For a curve in N1 that could not happen. Where a curve has a slope, it has no jump. Here two slopes exist, and the jump is there all the same.
+
+![Figure 3. The ramp from O to the ridge, for three ways. The rise is always 5 cm, which is drawn too low here. So the ramp gets steeper and steeper, and there is no last slope.](figs/03-en.svg)
+
+"The stamp needs more directions," said Edmund.
+
+## The improved model
+
+Under the straw lay a second model, marked IMPROVED. The head office seemed to have thought of the objection by itself. This time the certificate said: *Has a slope at the middle along every straight line.* Edmund wondered how they had tested that. There are infinitely many straight lines through a point, and the head office tests everything twice.
+
+But one can do it on paper, with one calculation for all lines. The rule of the second model is
+
+$$z=\frac{x^2y}{x^4+y^2}\ \text{ for }(x,y)\ne(0,0),\qquad z=0\ \text{ at the middle}$$
+
+To the east and to the north the numerator is $0$ again, so these two slopes are $0$. On the diagonal one puts $t$ for both variables. Then the height is $\dfrac{t^3}{t^4+t^2}$, and after one divides above and below by $t^2$ it is $\dfrac{t}{t^2+1}$. For $t=0.1$ this is about $0.099$, and for $t=0.01$ about $0.01$. So the height goes down to $0$, and there is no jump on this line. Divided by $t$, it is $\dfrac1{t^2+1}$, and this goes to $1$. For each step $(1,1)$ the ground rises by $1$.
+
+The same works for a step $(u_1,u_2)$ in any direction with $u_2$ not $0$. After $t$ such steps $x$ is $tu_1$ and $y$ is $tu_2$. One puts this into the rule and divides above and below by $t^2$. Then one divides the height by $t$:
+
+$$\begin{gathered}
+\text{height}=\frac{t^3u_1^2u_2}{t^4u_1^4+t^2u_2^2}=\frac{t\,u_1^2u_2}{t^2u_1^4+u_2^2}\\
+\frac{\text{height}}t=\frac{u_1^2u_2}{t^2u_1^4+u_2^2}\ \longrightarrow\ \frac{u_1^2u_2}{u_2^2}=\frac{u_1^2}{u_2}
+\end{gathered}$$
+
+So the second certificate was true as well, and for all lines at once.
+
+Then an ant came for the sweet tea. She walked up from the edge of the model, and since she carried no ruler, she did not walk straight. She kept to a crest that bent like a bow, on the line $y=x^2$. On it the height is
+
+$$\frac{x^2\cdot x^2}{x^4+(x^2)^2}=\frac{x^4}{2x^4}=\frac12$$
+
+All along her way she was five centimetres up. She was still five centimetres up when one grain lay between her and the middle. She took the last step and fell down the five centimetres. So she found what the head office had missed on all its lines.
+
+![Figure 4. The second model and its map. On the map the orange line is the crest y = x², and the blue line is the trench y = −x². The lines of height 0 are the two axes. All other contour lines are parabolas, and all of them run into O.](figs/04-en.svg)
+
+::: {.verse}
+**The Ant and the Experts**
+
+| The experts laid their rulers down
+|     On every line they could.
+| On every line the height came down
+|     To nothing, as it should.
+|
+| An ant without a ruler came
+|     Along a crest that bent.
+| One grain before the middle point
+|     It dropped, and down she went.
 :::
 
-It was Edmund, of the Summit Branch, with a sledge. On the sledge stood a crate, and in the crate there was a great deal of wool, and he carried this into the hut and set it down on the floor. Then he put his arms into it up to the shoulders and lifted something out. It was white and round and as wide as a cartwheel, and it went onto the table, because nothing else in the hut was large enough.
+## Why no line had noticed
 
-"The Seat," said Edmund. "In plaster. Eleven kilos, weighed twice."
+Could one of the infinitely many lines not have warned them? Take the line $y=mx$, which climbs by $m$ for each step to the east. It meets the crest where $mx=x^2$, so at O and at $x=m$, and at no other place. It crosses the crest once, at the full height of $\frac12$. From there to O the ground under the line gets lower and lower, down to $0$.
 
-Oliver pulled his blanket tighter. One doesn't like to do business without trousers.
+The line with $m=1$ crosses at $x=1$, the line with $m=0.3$ at $x=0.3$, and the line with $m=0.1$ at $x=0.1$. So each line has a quiet piece near O, which ends before the crest. But the quiet piece of a flatter line is shorter. Let somebody say: "Within $0.05$ of O all lines are low." The line with $m=0.01$ proves him wrong, for it stands at 5 cm at $x=0.01$. The same happens with every other distance, however small.
 
-The Seat, Edmund explained, was a place in the mountains with two humps and two hollows, and in the middle between them there was a view on all four. There the firm was going to build a hotel. It already stood on the model, exactly in the middle. It was as big as a matchbox and had a red roof.
+![Figure 5. Left: three lines and the crest. Each line meets the crest once beside O. Right: the heights on these lines. Each comes down to 0. The dots show where it is 5 cm high, and for a flatter line this place is nearer to O.](figs/05-en.svg)
 
-"And it stands *level*," said Edmund. "A guest puts down his cup, and the cup stays. We've had that measured. We spare no cost."
+Each line promises, "Near O I am low", and keeps its promise. But each one has its own idea of what "near" means.
 
-He pulled two strings out of his apron and stretched them across the model, a red one from west to east and a blue one from south to north. They crossed at the hotel. And it was true: both strings lay on the plaster along their whole length. Sevlumma held the brass tube on the one and then on the other, and the bubble stood in the middle and did not stir.
+There was one more thing. Oliver had found a law with the third cut in 4.1: after a step of $u_1$ to the east and $u_2$ to the north, the rise is $u_1$ times the slope to the east plus $u_2$ times the slope to the north. He tried it on the improved model.
 
-"Nought to the east," she said, "nought to the north."
+| Step | The law expects | The cut shows |
+|---|---:|---:|
+| (1, 0), to the east | 0 | 0 |
+| (0, 1), to the north | 0 | 0 |
+| (1, 1) | 0 + 0 = 0 | 1 |
+| (1, 2) | 0 + 2 · 0 = 0 | 1/2 |
 
-"Level *both* ways," said Edmund. "Anybody can be level one way."
+For the third cut through the mountain the law was right, and here it is wrong. So it is not a law for everything that has slopes. Something holds the slopes of the mountain together, and it is missing here.
 
-## A law for people without trousers
-
-Oliver had the brown book on his knees. He looked at the six numbers from the morning, and one could see that something was coming.
-
-"I don't need a third string," he said. "I don't even need the pegs. Look here. East was minus 0.4. North was plus 0.3. If I add them, I get minus 0.1. And what did I find at the corner peg, one step east and one step north?"
-
-"Ten centimetres lower," said Alice.
-
-"Minus 0.1! It was in the other two all the time. I go east and pay for the east. I go north and pay for the north. That makes the corner. If I know two numbers, I know them *all*."
-
-He said this to the whole room, and he stood up for it, which was a mistake because of the blanket.
-
-Professor Abel had raised one finger and did not know yet what for. "That would be wonderful," he said. "Two numbers for a whole mountain! It did work this morning. It worked at that stake."
-
-"It works everywhere," said Oliver from inside the blanket. "Take the Seat. Nought and nought is nought. So the northeast is level as well, and every other way too. It's as flat as a plate in the middle. He can build his hotel."
-
-"Thank you," said Edmund, and he wrote something on the bill.
-
-Is it as flat as a plate around the hotel? Both strings are level, the tube has said so, and nobody has cheated. What would you still want to know before you put your cup down?
-
-Alice wanted to lay a third string. Edmund said that a third string was not in the price.
-
-But there was somebody in the hut who had been smelling the wool for some time.
-
-## The guest from the northeast
-
-Euclid had been lying on the northeast corner of the table, because the lamp stood there. The wool was in the southeast. A cat does not go around a table when there is a mountain on it. He climbed onto the hump of plaster and went down towards the hotel, and this was a very comfortable way, because it did not go down at all. It ran along as level as a shelf, right up to the red roof.
-
-There he turned left.
-
-He turned like all cats, on the spot, and put one front paw around the corner of the hotel. The paw found nothing. It looked for the ground a little lower, and then a good deal lower. Then the rest of Euclid came after it. He dropped the depth of two hands, landed on all four feet, and landed on a slide. The slide was wet with snow from the strings, and it also ran dead level, only much further down, and it led out between two walls of plaster to the edge of the model.
-
-There was a soft noise. In the crate two ears came out of the wool. In front of the ears sat a small hotel.
-
-![Figure 1. The way of the first guest. He came along the shelf from the northeast, turned left at the hotel, and left the house through the southeast.](figs/1-fall.svg)
-
-Nobody spoke for a while.
-
-"The guest," said Edmund at last, "did not keep to the strings."
-
-## One finger from the middle
-
-Alice pulled the lamp nearer. Where the hotel had stood, there was a pencil hole, and all around it the plaster was peculiar. She stuck a pencil in, and then she held her finger one centimetre away from it and led it around.
-
-"In the east it's at nought," she said. "Now I'm turning towards the north, and it goes up. Five centimetres. Ten, that's the northeast. Now down again, and in the north I'm at nought. And now it goes *below*. Ten centimetres deep. And in the west it's at nought." She went around the other half, and there everything came a second time. "Two humps and two pits, and all this in one turn of my finger. Both your strings go through exactly where it's nought."
-
-"Then go nearer to the middle," said Oliver. "On a mountain everything gets smaller if one takes a shorter step."
-
-He got the ruler, and they went along the shelf of Euclid, from the northeast to the pencil.
-
-| Distance from the middle | Height above the middle | Slope up from the middle |
+| At the middle | First model | Second model |
 |---|---|---|
-| 40 cm | 10 cm | 0.25 |
-| 10 cm | 10 cm | 1 |
-| 1 cm | 10 cm | 10 |
-| 1 mm | 10 cm | 100 |
+| Slope to the east and to the north | yes, 0 and 0 | yes, 0 and 0 |
+| Slope along every straight line | no | yes |
+| Slopes add up by the law | no slope to compare with | no |
+| Continuous | no | no |
 
-"It doesn't get smaller," said Oliver. He said it as one speaks of a friend who has not paid.
+## The road so far
 
-"Each way is level," said Alice slowly. "Every single one. This one here is level at ten, and that one is level at five, and the red string is level at nought. But they all go to the same pencil, and there they arrive on different floors."
+![Figure 6. Each test uses more ways than the one before. The ant came along a way that no test had used.](figs/06-en.svg)
 
-"Like the steps of a winding stair," said the professor, and now he knew what his finger was for. "Each step is level! One can put a cup on each of them. And nobody would say that a stair is flat, because its steps are."
+Edmund wrote to the head office. He enclosed the thimble as evidence. The answer came on a postcard: *Kindly keep your ants off the model.*
 
-![Figure 2. Seen from the side, with a quarter of the ways, from the southeast to the northeast. Each is as level as a step, and each arrives at the pencil on a floor of its own.](figs/2-stair.svg)
+He sighed, took the rubber stamp *Two slopes know everything*, and cut a line through it with his plaster wire. One cannot ask the ground line by line, for each line answers for itself alone. One would have to lay something on it that tests all ways at once, the straight ones and the bent ones, with the same "near" for all of them.
 
-"Who made this?" asked Sevlumma. She asked it very quietly.
-
-"We did," said Edmund. "We walked the two strings, on the spot, with instruments. And we walked once around the outside, because there's a path. The humps, the hollows, it's all correct."
-
-"And the inside?"
-
-"Filled in."
-
-"How?"
-
-"From the edge straight to the middle, and always level. How else?" He looked from one to the other. "One can't leave it empty! An empty place is a fault in printing."
-
-![Figure 3. What was measured is drawn thick: two strings and the edge. All the rest is plaster.](figs/3-measured.svg)
-
-## The second model
-
-One has to say for Edmund that he was not offended for long. He asked for warm water, tied a clean apron over the first one, and mixed new plaster. He wanted to keep the strings, since they had been paid for. But this time each way should end in the middle at nought, without any step. He pressed and smoothed with his wet thumb until it was dark, and then he took a cup, turned it upside down, and pushed it over the middle from all sides. It did not fall over anything.
-
-Euclid was set on the northeast. He walked across with a face like a customs officer, and nothing happened to him.
-
-"No cliff," said Edmund. "Level to the east and level to the north. Satisfied?"
-
-"May I have the third string now?" asked Alice.
-
-She stretched it from the middle to the northeast. It lay on the plaster along its whole length, as straight as the other two. But it was not level. Ten centimetres from the middle it was three and a half centimetres up.
-
-"35 centimetres for each metre," said Oliver. He looked at his law in the brown book. "Nought to the east. Nought to the north. And in between it goes up like a roof."
-
-He held the pen over the page for a while. Then he did not cross the law out. He wrote behind it: *at the stake*.
-
-![Figure 4. The second model. There is no cliff any more. Two strings are level, and the third one climbs 35 centimetres for each metre.](figs/4-second.svg)
-
-::: {.play #plaster-seat}
-![](figs/play-still.svg)
-
-**The plaster Seat.** Choose the direction from which the cat comes, and lead him towards the middle. On the right you see how high he stands above the hole of the pencil. There are three jobs, and in all three the cat has to be one millimetre from the middle.
-
-*On paper: on the first model the height is ten centimetres times the sine of twice the angle, counted from the east. Work it out for 0, 15, 45, 90, 105 and 135 degrees. The distance to the middle does not come into it at all. Where must the cat stand if he wants to be five centimetres below?*
-:::
+He looked round his shop. Behind the door leaned a stack of boards. What happens if one lays a board on a slope?
 
 ## The mathematical secret
 
-Edmund's first model has the height
+> Let $f(x,y)=\dfrac{xy}{x^2+y^2}$ for $(x,y)\ne(0,0)$, and $f(0,0)=0$. At $(0,0)$ both partial derivatives exist and are $0$. But $f(t,t)=\frac12$ for each $t\ne0$, so $f$ is not continuous at $(0,0)$. Its directional derivatives at $(0,0)$ exist only along the axes.
+>
+> Let $g(x,y)=\dfrac{x^2y}{x^4+y^2}$ for $(x,y)\ne(0,0)$, and $g(0,0)=0$. For each step $\mathbf u=(u_1,u_2)$
+>
+> $$\lim_{t\to0}\frac{g(t\mathbf u)}{t}=\frac{u_1^2}{u_2}\ \text{ if }u_2\ne0,\qquad\text{and }0\text{ if }u_2=0$$
+>
+> So $g$ has a slope at $(0,0)$ along each straight line. But $g(x,x^2)=\frac12$ for each $x\ne0$, so $g$ is not continuous at $(0,0)$ either.
+>
+> **Partial derivatives at a point, and also slopes along all lines through it, do not give continuity at the point. And the slopes need not add.**
 
-$$f(x,y)=\frac{20\,xy}{x^2+y^2},\qquad f(0,0)=0.$$
+How to read the signs: $(x,y)\ne(0,0)$ means that at least one of the two numbers is not $0$, so the place is not the middle. $g(t\mathbf u)$ is the height after $t$ steps $\mathbf u$ from the middle. If $\mathbf u$ has the length $1$, the limit is the directional derivative of 4.1. For a longer step it is the rise for each such step.
 
-On the red string $y=0$, so $f=0$ all along, and $\partial f/\partial x(0,0)=0$. On the blue string $x=0$, and $\partial f/\partial y(0,0)=0$. Both partial derivatives exist, and they are as harmless as can be. But on the diagonal
+## Alice's notebook
 
-$$f(t,t)=\frac{20\,t^2}{2t^2}=10$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Two partial derivatives are not enough | A thimble on a level certificate | Do not trust two cuts |
+| All lines are not enough | The ant on the crest | Try a bent way too |
+| The quiet piece | Each line has its own "near" | See why a jump can hide |
+| Slopes that do not add | 0 and 0, and then 1 | See that the slopes do not belong together |
 
-for each $t$ except nought, however small. So $f$ is not even continuous at $(0,0)$. **Partial derivatives look along two lines. What happens between the lines, they don't see.**
+## Think about it
 
-The second model,
+1. Find the height of the first model on the line $y=2x$, for $x\ne0$. Does the height depend on $x$?
+2. What is the slope of the second model at the middle for the step $(1,-1)$, and for the step $(2,1)$?
+3. The head office proposes a third model, $z=\sqrt{|xy|}$. It has no jump, and its slopes to the east and to the north are $0$ at the middle. How does it behave on the diagonal $y=x$ near the middle? Would Oliver's law be right?
 
-$$g(x,y)=\frac{x^2y}{x^2+y^2},\qquad g(0,0)=0,$$
-
-is continuous, and it has a slope in every direction. For a step $(u,v)$ of length 1 the slope is $u^2v$. Oliver's law would give $u\cdot0+v\cdot0=0$. The two agree on the strings and almost nowhere else.
-
-So neither the two numbers for east and north nor the numbers for *all* directions make sure that a function behaves near a place as it does at the red stake. Something is missing. It has no name yet, but on the shoulder it was there.
-
-## Try it at home: the winding threads
-
-Cut a strip of paper that fits once around a cake tin. Cut its upper edge as a wave that goes up twice and down twice, stick it around the tin, and stand a pencil upright in the middle of the tin in a lump of clay. Now tie threads from the edge of the paper to the pencil, each of them level. In four places the thread arrives at the same height. Tie two crossing threads there, in red and blue, and look at them alone. Then look at all of them. Whoever sees only the red one and the blue one would put a cup on it.
-
-## Puzzles
-
-1. Take $\dfrac{xy}{x^2+y^2}$ and walk along the line $y=2x$ to the middle. Which height do you have at $x=1$, and which at $x=0.001$?
-2. A third model has the height $\sqrt{|xy|}$. How high is it on the two strings, and how high is it at $(t,t)$? Has it got a cliff? Has it got a slope to the northeast that also fits when one looks back to the southwest?
-3. The old snow by the salt post in 2.4 had the height $\dfrac{x^2y}{x^4+y^2}$, and nought at the post. Find its slope at the post in the direction $(1,1)$. (Take the step as it is, without making it one long.) Then say what the snow does on the curve $y=x^2$.
-
-::: answers
-**1.** Both times $\tfrac25$. On this line the height does not know how far away you are. **2.** On both strings it is 0, and at $(t,t)$ it is $|t|$. There is no cliff, because near the middle everything is small. But to the northeast it goes up and to the southwest it goes up too, by 0.71 for a step of length 1. The cut is a V, and at its tip there is no one slope. **3.** At $(t,t)$ the height is $t^3/(t^4+t^2)=t/(t^2+1)$, and divided by $t$ this goes to 1. A slope exists in each direction. But on the curve $y=x^2$ the snow is always half a metre high, up to the very post. So all the slopes together do not prevent a cliff.
+::: {.answers}
+**Answers.** 1. It is $\frac{2x^2}{5x^2}=\frac25$, for each $x$. In centimetres it is $4$. 2. The formula $\frac{u_1^2}{u_2}$ gives $-1$ for $(1,-1)$ and $4$ for $(2,1)$. 3. On the diagonal the height is $\sqrt{t^2}=|t|$. To the northeast it rises by $1$ for each step $(1,1)$, and to the southwest it rises too, so there is a sharp bend and no slope. The law expects $0$, so it is wrong here as well, although nothing jumps.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real mountain doesn't do what the first model does. Somewhere in the middle its rock would have to stand upright like a pole, twenty centimetres high in the model and as high as a house outside, and as thin as nothing. The real Seat is surely as harmless as its name. The cliff was never in the mountains. It was made in the shop, out of correct numbers, by filling in.
+**The same model in Poitiers.** In 1912 Maurice Fréchet, then a professor at Poitiers, wrote an article with the title "On the notion of the total differential". He wanted to show that the usual definition of his time asked for too little. It only asked that the partial derivatives exist. His example was the first model of this tale, $\frac{xy}{x^2+y^2}$ with $0$ at the origin, and he pointed out that it has the value $\frac12$ for $x=y$. His second example was $\sqrt{|xy|}$, the model of question 3. It is continuous, and both its partial derivatives are $0$ at the origin, and yet in his sense it has no differential there.
 
-And plaster keeps a corner of a millimetre only until the first cat.
-
-## On the landing
-
-Edmund left the models there, because he didn't want to pull them up the hill again. The hotel he took with him. Euclid had bitten off one chimney.
-
-"What has the shoulder got that this thing hasn't?" asked Alice. They were sitting around the second model as one sits around a patient. "Here the two strings tell me nothing. At the stake they told me the corner to a hair."
-
-Professor Abel took the lid of the soup pot, turned it over, and laid it on the middle of the plaster, to have a think about it. The lid rocked. He turned it a little, and it rocked the other way. However he laid it, there was always one side that stood in the air.
-
-They all looked at the lid.
-
-"On the shoulder it would lie still," said Oliver slowly. "Almost. If it were big, it wouldn't. But a small one..."
-
-"For snow you need something longer than a lid," said Barsev, who understood nothing of slopes but a good deal of carpentry. "There's the door of the woodshed. It sticks anyway."
-
-::: verse
-| Level to north and level to east:
-| two strings were enough, said the man with the plan.
-| He hadn't discussed it at all with the beast
-| that walks in between them because it can.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see · A mountain land with nothing filled in**
-
-In the Glacier Garden in Lucerne you can look down on the heart of Switzerland, in a relief that the museum calls the oldest mountain relief in the world. Franz Ludwig Pfyffer, an officer in the French service and in the end a general, built it from 1762 to 1786. That is twenty-four years. In France he had seen models of fortresses, and he wanted one of mountains. He used his own drawings, and measurements that were rather exact for his time. His maps were the first to show the true outline of the Lake of Lucerne. If you ask yourself why it took so long: he went and looked.
-
-*Source: Markus Lischer, "Pfyffer von Wyher, Franz Ludwig", Historical Dictionary of Switzerland; Glacier Garden Lucerne, "Pfyffer relief".*
-:::
-
-::: card
-**How it happened · The offended cat**
-
-How does a cat that falls on its back come down on its feet? James Clerk Maxwell asked this, and so did George Stokes, and neither of them got far. In 1894 Étienne-Jules Marey photographed a falling cat with twelve pictures in a second. They showed that the cat does not push itself off from the hand. It begins to fall without any turn, and turns in the air. The journal *Nature* printed a summary, and noticed at the end of the first series an "expression of offended dignity", which showed "a want of interest in scientific investigation". Only in 1969 did Kane and Scher publish a full explanation.
-
-*Source: Adam Green, "Photographs of a Falling Cat (1894)", The Public Domain Review.*
-:::
-
-::: links
-**Next tale:** 4.3, *A Board That Fits the Slope*. The woodshed loses its door.
-
-**Look back:** N2 2.4, where the old snow by the salt post was harmless on each straight way and not on a bent one. Edmund's model is worse. It is not harmless on a straight one either, as long as one does not take the two that he has measured.
-
-**A postcard from the station N6** (Measure): *"Dear Oliver, we have worked out how much of the mountain lies under your two strings. It is nought, to as many places as you like. The rest is a hundred percent, and somebody should go and look at it. Edmund & Sons, Branch for Thin Things."*
-
-**In the Math3 Handbook:** N2, section 4.2, examples `ex:tot-bad-function` and `ex:tot-all-directions`, and the pitfall `pit:tot-partials-not-enough`.
-:::
+*Source: Maurice Fréchet, "Sur la notion de différentielle totale", Nouvelles annales de mathématiques, series 4, volume 12 (1912), pages 385 to 403, Numdam.*
