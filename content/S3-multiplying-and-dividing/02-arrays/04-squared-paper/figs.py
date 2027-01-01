@@ -2,15 +2,16 @@
 
 DRAWN is what stands on the paper, and WANTED is what Oliver wanted. A drawing with r rows and c columns has r + 1 lines across and c + 1 lines down.
 """
-import kit
 from market import CREAM, DARK, GOLD, INK, RUST, SMALL, cloth, egg, squares, tray
 from sheet import Sheet, both
 
 WANTED, SIZE = SMALL, 62
 DRAWN = (WANTED[0] - 1, WANTED[1] - 1)                                 # he counted 3 lines and 5 lines
+HOME, LAID = (2, 4), 5                                              # the paper at home, and the beans that somebody laid in a row
+PAINTS = ('#cf4a3c', '#f0a13a', '#f3d13c', '#6aa84f', '#2f8f9d', '#3f78b5', '#7a5aa6', '#3b3a36')
 EGGS = WANTED[0] * WANTED[1]
 NESTS = DRAWN[0] * DRAWN[1]
-assert DRAWN == (2, 4) and EGGS == 15 and NESTS == 8 and EGGS - NESTS == 7
+assert DRAWN == (2, 4) and EGGS == 15 and NESTS == 8 and EGGS - NESTS == 7 and LAID == HOME[1] + 1
 
 
 def paper(s, x, y, rows, columns, size=SIZE, dots=False, around=1):
@@ -42,10 +43,10 @@ def bean(x, y, turn=0, k=1.0):
 TEXT = {
     'en': dict(first='A tray drawn with thick lines on squared paper, and a pencil', small='A tray with two rows of four nests, and eggs in a bowl beside it', left='The small tray is full, and eggs are left in the bowl',
                lines='The same drawing with the numbers 1 to 3 at the lines across and 1 to 5 at the lines down', dots='The same drawing with a dot in each square', new='A new drawing with three rows of five squares and a dot in each square',
-               end='The new tray is full of eggs, and the black cat sits in the small tray', home='A small drawing on squared paper, and beside it beans in two rows of three'),
+               end='The new tray is full of eggs, and eight pots of paint stand in the small tray', home='A drawing on squared paper with two rows of four squares, and beside it beans in two rows of five'),
     'vi': dict(first='Chiếc khay vẽ nét đậm trên giấy kẻ ô vuông, cạnh đó là bút chì', small='Chiếc khay hai hàng, mỗi hàng bốn ổ, bên cạnh là một bát trứng', left='Khay nhỏ đã đầy, trong bát vẫn còn trứng',
                lines='Vẫn hình vẽ ấy, có số 1 đến 3 ghi ở các vạch ngang và số 1 đến 5 ghi ở các vạch dọc', dots='Vẫn hình vẽ ấy, mỗi ô vuông có một chấm', new='Hình vẽ mới có ba hàng, mỗi hàng năm ô vuông, mỗi ô một chấm',
-               end='Khay mới đầy trứng, mèo đen ngồi trong chiếc khay nhỏ', home='Một hình vẽ nhỏ trên giấy kẻ ô, bên cạnh là đậu xếp hai hàng, mỗi hàng ba hạt'),
+               end='Khay mới đầy trứng, trong chiếc khay nhỏ có tám lọ màu', home='Hình vẽ trên giấy kẻ ô có hai hàng, mỗi hàng bốn ô, bên cạnh là đậu xếp hai hàng, mỗi hàng năm hạt'),
 }
 
 
@@ -104,17 +105,20 @@ def draw(lang, t, num):
     s = Sheet(700, 370)
     cloth(s)
     tray(s, 205, 185, *WANTED, k=1.45)
-    tray(s, 545, 250, *DRAWN, k=1.3, eggs=0)
-    s.add(kit.cat(545, 296, 2.9, '#26241f', -1))
+    at = tray(s, 545, 185, *DRAWN, k=1.3, eggs=0)
+    assert len(PAINTS) == NESTS
+    for i, paint in enumerate(PAINTS):
+        x, y = at(i // DRAWN[1] + 1, i % DRAWN[1] + 1)
+        s.add(f'<circle cx="{x}" cy="{y}" r="22" fill="#fffdf6" stroke="{INK}" stroke-width="2.4"/><circle cx="{x}" cy="{y}" r="16" fill="{paint}"/><path d="M{x - 9} {y - 4} Q{x - 6} {y - 10} {x + 1} {y - 10}" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>')
     s.save('07', lang, t['end'])
 
     # 8: now you
     s = Sheet(700, 330)
     cloth(s, '#e9d7e6')
-    paper(s, 205, 165, 2, 3)
-    for r in (1, 2):
-        for c in (1, 2, 3):
-            s.add(bean(480 + 74 * (c - 1), 165 + 74 * (r - 1.5), (r * 37 + c * 53) % 60 - 30, 1.15))
+    paper(s, 190, 165, *HOME, size=52)
+    for r in range(1, HOME[0] + 1):
+        for c in range(1, LAID + 1):                                    # a bean for each line that goes down, and not for each square
+            s.add(bean(412 + 60 * (c - 1), 165 + 70 * (r - 1.5), (r * 37 + c * 53) % 60 - 30))
     s.save('08', lang, t['home'])
 
 

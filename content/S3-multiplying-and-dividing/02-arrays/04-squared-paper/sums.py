@@ -10,7 +10,8 @@ if __name__ == '__main__':
     assert drawing(2, 4) == (8, 3, 5)                                    # what Oliver drew, when he counted 3 lines and 5 lines
     assert 3 * 5 - 2 * 4 == 7                                            # eggs with no nest
     assert drawing(3, 5) == (15, 4, 6)
-    # at home
+    # at home: the picture, where somebody laid a bean for each line down, and the first drawing
+    assert drawing(2, 4)[2] == 5 and 2 * 5 - 2 * 4 == 2
     assert drawing(2, 3) == (6, 3, 4)
     # Think about it
     assert drawing(2, 6) == (12, 3, 7)

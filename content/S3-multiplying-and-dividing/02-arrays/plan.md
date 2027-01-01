@@ -40,7 +40,7 @@ Each tale has one trouble. In 2.1 the two numbers are added. In 2.2 the egg in t
 - Sentence: Count the squares, not the lines. / Đếm ô, đừng đếm vạch.
 - Numbers: 3 lines and 5 lines make 2 rows of 4 squares, 8 nests for 15 eggs, 7 eggs with no nest. Then 3 rows of 5 with 4 lines and 6 lines.
 - Mistake: Oliver counts the lines. Nora builds what she sees.
-- Pictures: 1 the drawing; 2 the small tray and the eggs, do they fit; 3 seven eggs with no nest; 4 what did Oliver count; 5 a dot in each square; 6 the new drawing; 7 the new tray, and a cat in the small one; 8 paper and beans at home.
+- Pictures: 1 the drawing; 2 the small tray and the eggs, do they fit; 3 seven eggs with no nest; 4 what did Oliver count; 5 a dot in each square; 6 the new drawing; 7 the new tray, and eight pots of paint in the small one; 8 paper and beans at home that do not fit together.
 
 ## Workshop
 
