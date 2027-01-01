@@ -5,7 +5,7 @@ The times are data. The asserts say which number the short hand has passed and h
 from math import cos, pi, sin
 
 import kit
-from lane import CREAM, DARK, GOLD, INK, RUST, guest, lane, tower, town_clock
+from lane import DARK, GOLD, INK, RUST, guest, lane, tower, town_clock
 from sheet import Sheet, both
 
 QUARTER = 15

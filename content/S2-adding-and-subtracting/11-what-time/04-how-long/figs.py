@@ -3,8 +3,8 @@
 Every time is counted in minutes since midnight of the clock. The asserts compare the true 35 minutes with the 75 that come out of the columns.
 """
 import kit
-from lane import CREAM, DARK, INK, RUST, TRAY, TRAYS, columns, euclid_asleep, guest, open_line, room, town_clock
 from landing import jump
+from lane import CREAM, DARK, INK, RUST, TRAY, TRAYS, columns, euclid_asleep, guest, open_line, room, town_clock
 from sheet import Sheet, both
 
 ASLEEP, AWAKE = (3, 40), (4, 15)

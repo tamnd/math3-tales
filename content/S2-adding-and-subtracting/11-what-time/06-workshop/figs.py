@@ -4,8 +4,8 @@ The same five things are in play.js and in the table of the text. The asserts ho
 """
 from math import cos, pi, sin
 
-from lane import BLUE, CREAM, DARK, GOLD, INK, RED, RUST, guest, town_clock
 from landing import jump
+from lane import BLUE, CREAM, DARK, GOLD, INK, RED, RUST, guest, town_clock
 from sheet import Sheet, both
 
 minutes = lambda h, m: 60 * h + m                                                 # noqa: E731
