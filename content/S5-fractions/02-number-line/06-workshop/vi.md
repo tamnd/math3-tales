@@ -5,7 +5,7 @@ quote: "Cuộn tôi lại cũng được. Nhưng nhớ để số 0 ở ngoài c
 by: "Chiếc quầy giấy"
 ---
 
-Tiệm bánh đóng cửa rồi. Chiếc quầy gỗ sồi thì chẳng ai vác về nhà được: nó dài ba mét và nặng bằng một con lừa.
+Tiệm bánh đóng cửa rồi. Chiếc quầy gỗ sồi thì chẳng ai vác về nhà được: quầy dài ba mét và nặng bằng một con lừa.
 
 Quầy giấy thì khác. Gầm giường nào cũng để vừa. Bác Anton cho chúng mình mượn bánh xe để lăn trên quầy ấy, còn việc đóng quầy thì bác giao cho em.
 
@@ -19,12 +19,12 @@ Em cần những thứ này:
 
 ### Bánh xe dừng ở đâu?
 
-Bánh xe xuất phát từ đinh 0. Em biết một vòng dài bao nhiêu, và biết bánh xe lăn mấy vòng. Em nói trước xem nó sẽ dừng ở đâu: đúng một chiếc đinh, hay ở giữa hai chiếc đinh nào? Nói xong mới cho lăn.
+Bánh xe xuất phát từ đinh 0. Em biết một vòng dài bao nhiêu, và biết bánh xe lăn mấy vòng. Em nói trước xem bánh xe sẽ dừng ở đâu: đúng một chiếc đinh, hay ở giữa hai chiếc đinh nào? Nói xong mới cho lăn.
 
 ::: {.play #roll-the-wheel}
 ![Một vòng của bánh xe này là một phần ba chiếc bánh. Lăn năm vòng thì bánh xe dừng ở đâu?](figs/01-vi.svg)
 
-**Chơi trên bàn.** Em lấy chiếc quầy giấy, cách làm ở ngay bên dưới. Bánh xe bây giờ là một dải giấy nhỏ. Dải 12 cm là bánh xe mỗi vòng đi được $\frac{1}{2}$ chiếc bánh, dải 8 cm đi được $\frac{1}{3}$, dải 6 cm đi được $\frac{1}{4}$. Đặt một hạt đậu ở đinh 0, rồi đặt dải giấy ngay sau hạt đậu. Lật dải giấy qua đầu trước của nó, thế là xong một vòng, và em đặt thêm một hạt đậu ở cuối dải. Trước khi lăn, một người phải nói xem hạt đậu cuối cùng sẽ nằm ở đâu.
+**Chơi trên bàn.** Em lấy chiếc quầy giấy, cách làm ở ngay bên dưới. Bánh xe bây giờ là một dải giấy nhỏ. Dải 12 cm là bánh xe mỗi vòng đi được $\frac{1}{2}$ chiếc bánh, dải 8 cm đi được $\frac{1}{3}$, dải 6 cm đi được $\frac{1}{4}$. Đặt một hạt đậu ở đinh 0, rồi đặt dải giấy ngay sau hạt đậu. Lật dải giấy qua đầu trước, thế là xong một vòng, và em đặt thêm một hạt đậu ở cuối dải. Trước khi lăn, một người phải nói xem hạt đậu cuối cùng sẽ nằm ở đâu.
 
 | Một vòng là | Số vòng lăn |
 | --- | --- |
@@ -60,11 +60,11 @@ Có những tấm thẻ chẳng khác gì quà tặng, vì khó mà kẹp trư�
 ![Hai dải dán thành một. Làm xong thì cuộn lại.](figs/03-vi.svg)
 
 1. Em nhờ người lớn cắt hai tờ giấy thành năm dải. Mỗi dải rộng 6 cm và dài bằng cả tờ giấy. Trên mỗi dải, đo 24 cm từ đầu bên trái rồi kẻ một vạch. Phần thừa sau vạch là chỗ để dán.
-2. Bôi hồ lên phần thừa của dải thứ nhất. Đặt dải thứ hai lên, sao cho đầu bên trái của nó nằm đúng vào vạch. Cứ thế dán tiếp cho đến khi năm dải thành một.
+2. Bôi hồ lên phần thừa của dải thứ nhất. Đặt dải thứ hai lên, sao cho đầu bên trái nằm đúng vào vạch. Cứ thế dán tiếp cho đến khi năm dải thành một.
 3. Đầu bên trái là đinh 0, mỗi vạch là một chiếc đinh tiếp theo. Vẽ các đinh ở mép trên rồi viết số từ 0 đến 5 ở bên dưới. Đến đinh 5 là hết quầy, nên em cắt bỏ phần thừa ở đó.
 4. Cuộn quầy lại, bắt đầu từ đinh 5. Thế là số 0 ở ngoài cùng, lúc cần thì số 0 ra trước. Lấy dây chun buộc lại rồi cất xuống gầm giường.
 
-Trên quầy của bác Anton, số $\frac{1}{2}$ ở chỗ 30 cm. Trên quầy của em, số ấy ở chỗ bao nhiêu xăng-ti-mét? Thế thì nó có phải là một số khác không?
+Trên quầy của bác Anton, số $\frac{1}{2}$ ở chỗ 30 cm. Trên quầy của em, số ấy ở chỗ bao nhiêu xăng-ti-mét? Thế thì đó có phải là một số khác không?
 
 ## Câu đố
 
@@ -142,9 +142,9 @@ Trên bàn của em:
 
 Em hỏi mấy vòng thì được một chiếc bánh. Nếu chia các vòng thành những nhóm như thế mà không thừa vòng nào thì bánh xe dừng đúng ở một chiếc đinh. Em có đếm hạt đậu không? Số hạt đậu luôn nhiều hơn số vòng một hạt, vì hạt đầu tiên nằm ở đinh 0.
 
-**Trả lời phần "Tấm thẻ và chiếc kẹp".** Chưa, chiếc kẹp trong hình còn ở quá xa. $\frac{7}{3}$ là hai chiếc bánh nguyên và thêm một phần ba chiếc, nên chỗ của nó ở sau đinh 2 là 8 cm. Còn chiếc kẹp đã ở quá điểm chính giữa đinh 2 và đinh 3. Quà tặng là những thẻ ứng với một chiếc đinh, chẳng hạn $\frac{6}{3}$ hay $\frac{8}{2}$.
+**Trả lời phần "Tấm thẻ và chiếc kẹp".** Chưa, chiếc kẹp trong hình còn ở quá xa. $\frac{7}{3}$ là hai chiếc bánh nguyên và thêm một phần ba chiếc, nên chỗ ấy ở sau đinh 2 là 8 cm. Còn chiếc kẹp đã ở quá điểm chính giữa đinh 2 và đinh 3. Quà tặng là những thẻ ứng với một chiếc đinh, chẳng hạn $\frac{6}{3}$ hay $\frac{8}{2}$.
 
-**Trả lời phần "Chiếc quầy bằng giấy".** Ở chỗ 12 cm. Vẫn là số ấy. Trên cả hai chiếc quầy, nó ở chính giữa đinh 0 và đinh 1. Chỉ khác là ở kia một chiếc bánh dài 60 cm, còn ở đây dài 24 cm.
+**Trả lời phần "Chiếc quầy bằng giấy".** Ở chỗ 12 cm. Vẫn là số ấy. Trên cả hai chiếc quầy, số ấy ở chính giữa đinh 0 và đinh 1. Chỉ khác là ở kia một chiếc bánh dài 60 cm, còn ở đây dài 24 cm.
 
 **Trả lời câu đố.**
 

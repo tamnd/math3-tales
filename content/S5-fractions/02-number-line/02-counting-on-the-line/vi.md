@@ -56,7 +56,7 @@ Alice nghĩ một lát. Rồi cô bỏ tay xuống, và vỗ một cái.
 
 ![Bánh xe đã lăn quá đinh 1.](figs/05-vi.svg)
 
-Năm phần tư. Đó là cả một chiếc bánh và một phần tư chiếc tiếp theo, cách đinh 0 75 cm. Cách viết vẫn như trước. Số 4 ở dưới cho biết bốn miếng như thế thì thành một chiếc bánh. Số 5 ở trên cho biết ta đã đi năm miếng. Bốp. Sáu phần tư, 90 cm.
+Năm phần tư. Đó là cả một chiếc bánh và một phần tư chiếc tiếp theo, cách đinh 0 đúng 75 cm. Cách viết vẫn như trước. Số 4 ở dưới cho biết bốn miếng như thế thì thành một chiếc bánh. Số 5 ở trên cho biết ta đã đi năm miếng. Bốp. Sáu phần tư, 90 cm.
 
 "Thế thì chẳng bao giờ hết," Alice nói.
 

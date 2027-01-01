@@ -41,7 +41,7 @@ Chín mươi chín! Một trăm! Chưa tấm nào có số to như thế. Oliver
 
 Cậu đi ngược trở lại. Qua đinh 4, qua đinh 3, qua đuôi mèo, qua bụng mèo.
 
-Cả chiếc bánh là $\frac{100}{100}$. Vậy còn thiếu bao nhiêu? Thiếu một mẩu vụn. Chiếc bánh dài 60 cm, một phần trăm của nó là 6 mm. Em thử lấy ngón trỏ và ngón cái làm một khe 6 mm xem. Tấm biển này ở gần đinh 1 đến mức ấy.
+Cả chiếc bánh là $\frac{100}{100}$. Vậy còn thiếu bao nhiêu? Thiếu một mẩu vụn. Chiếc bánh dài 60 cm, vậy một phần trăm chiếc bánh là 6 mm. Em thử lấy ngón trỏ và ngón cái làm một khe 6 mm xem. Tấm biển này ở gần đinh 1 đến mức ấy.
 
 *Số thì to, đường thì ngắn.*
 
@@ -85,7 +85,7 @@ Em cần một món đồ chơi nằm yên được, giấy, bút chì và tám 
 1. Kẻ một đường thẳng dài trên giấy hoặc trên dải băng dính dán xuống sàn. Gạch một vạch cho số 0. Lấy món đồ chơi mà đo, rồi gạch vạch cho số 1, số 2 và số 3. Đặt món đồ chơi vào giữa 1 và 2.
 2. Viết $\frac{5}{2}$, $\frac{2}{3}$, $\frac{7}{4}$, $\frac{99}{100}$, $\frac{3}{2}$, $\frac{1}{4}$, $\frac{7}{3}$ và $\frac{5}{4}$ lên các thẻ, rồi xáo lên.
 3. Rút một tấm. Nói xem mấy phần như thế thì thành 1, mấy phần thì thành 2. Rồi đặt thẻ ở trước, ở dưới hay ở sau món đồ chơi.
-4. Nhìn những tấm thẻ nằm trước món đồ chơi. Tấm nào gần mũi nó nhất?
+4. Nhìn những tấm thẻ nằm trước món đồ chơi. Tấm nào gần mũi đồ chơi nhất?
 
 ## Bí mật toán học
 

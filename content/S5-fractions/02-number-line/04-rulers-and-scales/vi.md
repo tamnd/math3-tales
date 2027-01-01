@@ -111,6 +111,6 @@ Dãy vạch như thế gọi là thang chia. Trên thang chia, số 1 có thể 
 
 ## Ghi chú lịch sử
 
-**Cây thước không để đo.** Ở thành phố Turin có một cây thước gỗ đã hơn 3300 tuổi. Thước dài khoảng 52 cm, bằng một cubit của vua Ai Cập. Chủ của cây thước là Amenemope, người trông coi kho thóc của nhà vua. Trên thước có những vạch chia thành các phần nhỏ dần. Nhưng có mấy phần không thật bằng nhau! Vì thế bảo tàng cho rằng cây thước không dùng để làm việc thật, mà để cho thấy chủ của nó quan trọng đến mức nào. Muốn đo thì các khoảng phải bằng nhau. Muốn được khen thì không cần.
+**Cây thước không để đo.** Ở thành phố Turin có một cây thước gỗ đã hơn 3300 tuổi. Thước dài khoảng 52 cm, bằng một cubit của vua Ai Cập. Chủ của cây thước là Amenemope, người trông coi kho thóc của nhà vua. Trên thước có những vạch chia thành các phần nhỏ dần. Nhưng có mấy phần không thật bằng nhau! Vì thế bảo tàng cho rằng cây thước không dùng để làm việc thật, mà để cho thấy người chủ quan trọng đến mức nào. Muốn đo thì các khoảng phải bằng nhau. Muốn được khen thì không cần.
 
 *Nguồn: Museo Egizio, Turin, "Royal cubit rod of Amenemope", Cat. 6347, collezioni.museoegizio.it, mở ngày 1 tháng 1 năm 2027.*
