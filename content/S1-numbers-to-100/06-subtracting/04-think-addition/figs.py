@@ -19,11 +19,11 @@ TEXT = {
     'en': dict(wait='Seven dancers stand in a row on the grass, some with yellow hats, and Farlo stands beside them', first='The dancers with hats dance on the left, and the dancers without hats come in on the right',
                second='The dancers without hats dance on the left, and the dancers with hats come in on the right', soup1='The dancers with hats stand at the soup pot, and the dancers without hats dance',
                soup2='The dancers without hats stand at the soup pot, and the dancers with hats dance', rings='Three rings of rope: the number 7 in the upper one, the dancers with hats and the dancers without hats in the two lower ones',
-               cat='Euclid the cat sits in a yellow hat on the grass, and a dancer without a hat looks at him', cups='Cups on a table, some with a spoon in them and some without'),
+               cat='Euclid the cat sits in a yellow hat on the grass, and a dancer without a hat sits beside him with a bowl', cups='Cups on a table, some with a spoon in them and some without'),
     'vi': dict(wait='Bảy bạn nhảy đứng thành hàng trên cỏ, có bạn đội mũ vàng, chú Farlo đứng bên cạnh', first='Các bạn đội mũ nhảy ở bên trái, các bạn đầu trần vào sau ở bên phải',
                second='Các bạn đầu trần nhảy ở bên trái, các bạn đội mũ vào sau ở bên phải', soup1='Các bạn đội mũ đứng bên nồi canh, các bạn đầu trần đang nhảy',
                soup2='Các bạn đầu trần đứng bên nồi canh, các bạn đội mũ đang nhảy', rings='Ba vòng dây thừng: vòng trên có số 7, hai vòng dưới là các bạn đội mũ và các bạn đầu trần',
-               cat='Mèo Euclid ngồi trong chiếc mũ vàng trên cỏ, một bạn đầu trần đứng nhìn', cups='Những chiếc cốc trên bàn, chiếc có thìa, chiếc không'),
+               cat='Mèo Euclid ngồi trong chiếc mũ vàng trên cỏ, một bạn đầu trần ngồi bên cạnh, tay bưng bát canh', cups='Những chiếc cốc trên bàn, chiếc có thìa, chiếc không'),
 }
 
 
@@ -37,6 +37,15 @@ def dancer(name, x, y, k=.86, look=1, arm=None, lean=0, hatted=None):
     coat, hair, has = DANCERS[name]
     body = kit.person(('clara', dict(h=TALL, coat=coat, hair=hair)), 0, 0, 1, 1, arm)
     return f'<g transform="translate({x} {y}) rotate({lean}) scale({k * look} {k})">{body}{hat(0, 17 - TALL) if (has if hatted is None else hatted) else ""}</g>'
+
+
+def seated(name, x, y, k):
+    """A dancer without a hat sits on the grass at (x, y), looks at us and holds a bowl."""
+    coat, hair, _ = DANCERS[name]
+    arms = ''.join(f'<path d="M{side * 13} -50 L{side * 23} -28 L{side * 11} -23" fill="none" stroke="{colour}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>' for side in (-1, 1) for colour, w in (('#fff', 10), (coat, 7.4)))
+    return (f'<g transform="translate({x} {y}) scale({k})"><ellipse cy="3" rx="46" ry="6" fill="#7f9d63"/><path d="M-12 2 h-10 M12 2 h10" stroke="#3b3a36" stroke-width="8" stroke-linecap="round"/><path d="M-12 -24 Q-44 -10 -38 0 Q0 9 38 0 Q44 -10 12 -24 Z" fill="{coat}"/>'
+            f'<path d="M-11 -56 H11 L16 -12 H-16 Z" fill="{coat}" stroke="{coat}" stroke-width="6" stroke-linejoin="round"/>{arms}<path d="M-13 -31 H13 Q11 -17 0 -17 Q-11 -17 -13 -31 Z" fill="#fff" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/><circle cx="-12" cy="-23" r="4.4" fill="{kit.SKIN}"/><circle cx="12" cy="-23" r="4.4" fill="{kit.SKIN}"/>'
+            f'<circle cy="-77" r="17" fill="{hair}"/><path d="M-17 -77 Q-20 -60 -15 -56 M17 -77 Q20 -60 15 -56" stroke="{hair}" stroke-width="6" stroke-linecap="round"/><circle cy="-74" r="14.5" fill="{kit.SKIN}"/><path d="M-14 -78 Q0 -92 14 -78 Q4 -84 0 -84 Q-6 -84 -14 -78 Z" fill="{hair}"/><circle cx="-5" cy="-75" r="1.8" fill="{INK}"/><circle cx="5" cy="-75" r="1.8" fill="{INK}"/><path d="M-4 -68 q4 3.5 8 0" fill="none" stroke="{INK}" stroke-width="1.5" stroke-linecap="round"/></g>')
 
 
 def dance(s, names, x, step, y, k=.86):
@@ -98,25 +107,24 @@ def draw(lang, t, num):
         s.save(name, lang, t[title])
 
     # 6: the whole and its two parts
-    s = Sheet(700, 450)
-    s.rect(0, 0, 700, 450, CREAM)
-    at = whole_and_parts(s, 0, -6)
+    s, k = Sheet(700, 440), 1.15
+    s.rect(0, 0, 700, 440, CREAM)
+    at = whole_and_parts(s, 350 - 350 * k, -12, k)
     x, y = at['whole']
     s.text(x, y + 34, str(len(DANCERS)), size=100, bold=True)
-    for side, names, step in (('left', HATS, 62), ('right', BARE, 50)):
+    for side, names, step in (('left', HATS, 56), ('right', BARE, 48)):                    # the number lies in the ring too, so a hand covers both
         x, y = at[side]
         for i, n in enumerate(names):
-            s.add(dancer(n, x + step * (i - (len(names) - 1) / 2), y + 48, .72 if side == 'left' else .74))
-        s.text(x, y + 132, str(len(names)), size=52, bold=True)
+            s.add(dancer(n, x + step * (i - (len(names) - 1) / 2), y + 62, .62))
+        s.text(x, y - 30, str(len(names)), size=52, bold=True)
     s.save('06', lang, t['rings'])
 
     # 7: a hat for a cat
     s = Sheet(700, 360)
     meadow(s, 120)
-    s.add(dancer('d', 180, 330, 1.7, 1, -20, hatted=False))
-    s.add(f'<path d="M258 214 h40 q-3 26 -20 26 q-17 0 -20 -26 Z" fill="#fff" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"/>')
-    s.add('<ellipse cx="470" cy="322" rx="150" ry="18" fill="#7f9d63"/>', f'<path d="M330 306 Q470 270 610 306 Q470 348 330 306 Z" fill="#edc03e" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/><ellipse cx="470" cy="298" rx="78" ry="18" fill="#a9802a" stroke="{INK}" stroke-width="2.4"/>')
-    s.add(kit.cat(470, 306, 2.3, '#26241f', -1), f'<path d="M392 300 Q396 320 470 321 Q544 320 548 300 L546 312 Q520 330 470 331 Q420 330 394 312 Z" fill="#cf4a3c" stroke="{INK}" stroke-width="2"/>')
+    s.add(seated('d', 220, 318, 2.3))
+    s.add(f'<g transform="translate(466 308) scale(.78)"><ellipse cy="16" rx="150" ry="18" fill="#7f9d63"/><path d="M-140 0 Q0 -36 140 0 Q0 42 -140 0 Z" fill="#edc03e" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/><ellipse cy="-8" rx="78" ry="18" fill="#a9802a" stroke="{INK}" stroke-width="2.4"/>'
+          + kit.cat(0, 0, 2.3, '#26241f', -1) + f'<path d="M-78 -6 Q-74 14 0 15 Q74 14 78 -6 L76 6 Q50 24 0 25 Q-50 24 -76 6 Z" fill="#cf4a3c" stroke="{INK}" stroke-width="2"/></g>')
     s.save('07', lang, t['cat'])
 
     # 8: now you
@@ -124,12 +132,11 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 290, '#fbf3e2')
     s.rect(0, 190, 700, 100, '#dcb98a')
     s.line(0, 190, 700, 190, WOOD, 3)
-    colours = ['#cf4a3c', '#3f78b5', '#5f8f5b', '#8161ab', '#c98f4e', '#3f78b5', '#cf4a3c']
     for i, n in enumerate(DANCERS):
         x = 66 + 92 * i
         if n in HATS:
             s.add(f'<g transform="translate({x} 180) rotate(14)" stroke="{INK}" stroke-width="2"><path d="M-4 0 V-76 H4 V0 Z" fill="#c3d0d6"/><ellipse cy="-94" rx="14" ry="22" fill="#dfe7ea"/></g>')
-        s.add(f'<g transform="translate({x} 200)" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"><path d="M26 -34 C50 -38 48 -4 22 -8" fill="none" stroke-width="6"/><path d="M-28 -50 L-22 20 Q0 28 22 20 L28 -50 Q0 -40 -28 -50 Z" fill="{colours[i]}"/><path d="M-28 -50 Q0 -40 28 -50" fill="none"/></g>')
+        s.add(f'<g transform="translate({x} 200)" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"><path d="M26 -34 C50 -38 48 -4 22 -8" fill="none" stroke-width="6"/><path d="M-28 -50 L-22 20 Q0 28 22 20 L28 -50 Q0 -40 -28 -50 Z" fill="#3f78b5"/><path d="M-28 -50 Q0 -40 28 -50" fill="none"/></g>')
     s.save('08', lang, t['cups'])
 
 

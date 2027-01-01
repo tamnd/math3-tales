@@ -7,23 +7,23 @@ by: "A yellow hat"
 
 Farlo knows two tunes. One is for people with hats, and the other is for people without hats. You can hear the difference. The tune for hats is a little higher.
 
-On the field of the feast the dancers are waiting.
+On the grass the dancers are waiting.
 
 ![Which dancers have a yellow hat?](figs/01-en.svg)
 
-Farlo plays the tune for hats. Three dancers come and turn in a ring. Then he plays the other tune, and four more jump in.
+Farlo plays the tune for hats. Three dancers come and spin round. Then he plays the other tune, and four more jump in.
 
-*Three and four, and seven are all.*
+*Three and four, and that makes seven.*
 
 ![Which dancers came in last?](figs/02-en.svg)
 
-They dance until the grass lies flat. Then they start again. But now Farlo plays the other tune first. So this time the bare heads begin, and the hats come after them.
+They dance until the grass lies flat. Then they start again. But now Farlo plays the other tune first.
 
 ![Who began this time?](figs/03-en.svg)
 
-"How many are dancing now?" asks Alice.
+The hats come in as well. "How many are dancing now?" asks Alice.
 
-Oliver counts again from one. That is hard work, for dancers never stand still. One of them whirls past him on the left. Then she comes round again on the right.
+Oliver counts again from one. That is hard work, for dancers never stand still. One of them whirls past him on the left. A moment later she whirls past him on the right.
 
 "Eight!" says Oliver.
 
@@ -33,15 +33,15 @@ Oliver looks at his finger. It has pointed at somebody twice.
 
 "They are the same people," he says. "I need not count them."
 
-*Three and four, and seven are all.*
+*Four and three, and that makes seven.*
 
 Now there is a smell of soup. Farlo plays the tune for hats, and he plays it very fast. All the hats run to the pot.
 
 How many go on dancing? Say it before you look.
 
-![Count the dancers on the grass. Did you know it?](figs/04-en.svg)
+![Count those who are still dancing. Did you know it?](figs/04-en.svg)
 
-Yes, the four. They have the whole field for themselves.
+Yes, the four. They have the whole field to themselves.
 
 The hats come back and wipe their mouths. Then Farlo plays the other tune very fast. Off go the bare heads, and the soup is still hot.
 
@@ -49,7 +49,9 @@ And how many go on dancing now?
 
 Oliver opens his mouth to count. Then he shuts it again.
 
-"Three," he says. He is not looking at the dancers at all. He is looking at the soup.
+He looks at the soup. Four are at the pot. "Four," he says to himself, "and how many more make seven?"
+
+"Three!" says Oliver. He has not looked at the dancers at all.
 
 ![Who is at the pot now?](figs/05-en.svg)
 
@@ -60,36 +62,36 @@ There have been a lot of comings and goings today. But they were the same seven 
 ::: {.verse}
 **Two Tunes**
 
-| Hats, come and dance, and go round by the hay!
-| Bare heads, come after, and go the same way!
+| Hats, come and dance when the music is high!
+| Bare heads, come after, and don't you be shy!
 | Three and then four, or the four and then three:
 | seven are dancing, as all of us see.
-| Hats to the soup! Then the four are still there.
-| Bare heads to soup, and it's three in the air.
+| Three at the pot, and four on the green,
+| four at the pot, and three to be seen.
 :::
 
 In the end everybody sits on the grass and eats. One dancer puts her hat down beside her. Euclid walks round the hat. He tries it with one paw. Then he turns about in it twice and sits down.
 
 ![Whose hat is it now?](figs/07-en.svg)
 
-It is a very good fit. Farlo looks at the cat, and then he plays the tune for hats. Two dancers get up. Euclid stays where he is and purrs, a little higher than usual.
+It is a very good fit. Farlo looks at the cat, and then he plays the tune for hats. Two dancers get up. Why only two? Euclid stays where he is and purrs, a little higher than usual.
 
 ## Now you
 
-Take seven cups and three spoons. Put a spoon into three of the cups. A cup with a spoon is a dancer with a hat.
+Take seven plastic cups and three spoons. Put a spoon into three of the cups. A cup with a spoon is a dancer with a hat.
 
 ![Which cups go to the soup first?](figs/08-en.svg)
 
 1. How many cups have a spoon? How many have none? And how many are all of them?
 2. Say: "Spoons to the soup!" Push away the cups with a spoon. But first say how many cups will be left.
 3. Bring them back, and send the other cups to the soup. Say the number first again.
-4. Now a grown-up hides one of the two parts behind a big book. You look at the other part. What is behind the book?
+4. Now a grown-up hides one of the two parts behind a big book. You look at the other part and ask, as Oliver did: "And how many more make seven?" What is behind the book?
 
 Look at the cups when you have said your number, and not before. Then play it with other numbers.
 
 ## The mathematical secret
 
-> There is a whole, and it has two parts. If you know the whole and one part, you know the other part too. You need not count it.
+> There is a whole, and it has two parts. One part is hidden? Then ask: this part, and how many more make the whole?
 
 So one picture gives four sentences: $3 + 4 = 7$, $4 + 3 = 7$, $7 - 3 = 4$ and $7 - 4 = 3$. **Adding** and **subtracting** belong together.
 
@@ -105,14 +107,14 @@ So one picture gives four sentences: $3 + 4 = 7$, $4 + 3 = 7$, $7 - 3 = 4$ and $
 
 ## For the grown-up
 
-**The idea.** A whole and its two parts make one picture, and all four sentences are in it. So nobody has to learn $7 - 3$ as something new. Your child can ask: three, and what makes seven? That is the road from adding to subtracting, and it goes on far beyond ten.
+**The idea.** A whole and its two parts make one picture, and all four sentences are in it. So a child who knows $3 + 4 = 7$ can use it for $7 - 3$ as well, and ask: three, and how many more make seven? If your child does not know it yet, let it count on with the fingers: four, five, six, seven. That makes four fingers.
 
-**If it goes wrong.** Some children count everything again each time, as Oliver did. It is not wrong, but it takes long. Let your child count once more, and then ask: "Did anybody come? Did anybody go?" If $7 - 4$ is hard, lay out seven cups, cover four of them, and do not say a word.
+**If it goes wrong.** Your child may count everything again each time, as Oliver did. It is not wrong, but it takes long. Let your child count once more, and then ask: "Did anybody come? Did anybody go?" If $7 - 4$ is hard, lay out seven cups, cover four of them, and do not say a word.
 
-**Tomorrow.** At the front door, count the shoes that belong to your child and the shoes that do not. Say how many shoes there are in all. Then cover one of the two groups with a coat.
+**Tomorrow.** At the front door, put some pairs of shoes in a row, and not more than ten. Count the pairs that belong to your child and the pairs that do not. Say how many pairs there are in all. Then cover one of the two groups with a coat.
 
 ## History notes
 
-**The bee's plus and minus.** In 2019 some scientists told what fourteen honeybees had learned. Each bee flew into a little maze in the shape of the letter Y. At the entrance it saw some shapes, and they were either blue or yellow. Blue meant: one more. Yellow meant: one fewer. Then the way went two ways. At the right number there was sugar water, and at the wrong number there was a bitter drop. After a hundred tries the bees chose the right number more often than the wrong one. Not every time, but often. So plus and minus can live together in one small head, like hats and bare heads in one dance.
+**The bee's plus and minus.** In 2019 some scientists told what fourteen honeybees had learned. Each bee flew into a little maze in the shape of the letter Y. At the entrance it saw some shapes, and they were either blue or yellow. Blue meant: one more. Yellow meant: one fewer. Then the way divided. At the right number there was sugar water, and at the wrong number there was a bitter drop. After a hundred tries the bees chose the right number more often than the wrong one. Not every time, but often. A bee has a small head, and it can learn one more and one fewer.
 
 *Source: S. R. Howard and others, "Numerical cognition in honeybees enables addition and subtraction", Science Advances 5 (2019), ncbi.nlm.nih.gov/pmc/articles/PMC6365119, opened on 1 January 2027.*
