@@ -21,9 +21,9 @@ That is true. The captain in the green coat looks at her crate, and for a moment
 
 Nine of what, though? And one of what? Ulla says nothing. She takes both labels off and lays them on the stones, one under the other. She takes care that the ones lie under the ones.
 
-![Which digit has nothing below it?](figs/03-en.svg)
+![Which digit of the upper strip has nothing below it?](figs/03-en.svg)
 
-The 1 sticks out on the left. Alice counts the places: ones, tens, hundreds, thousands, ten thousands. There the 9 stands. The 1 stands one place further on. It is worth a hundred thousand, and the nine is worth only ninety thousand.
+The 1 does. It sticks out on the left. Alice counts the places: ones, tens, hundreds, thousands, ten thousands. There the 9 stands. The 1 stands one place further to the left. It is worth a hundred thousand, and the nine is worth only ninety thousand.
 
 Could the red beard win with other digits? Alice gives him the best that there is: a nine in each place.
 
@@ -43,34 +43,34 @@ But Oliver begins at the left, where the digits are worth the most. He lays one 
 
 ![Why may Oliver stop here?](figs/06-en.svg)
 
-"He has one thousand more than you," he says to the green captain. "And the 678 behind it is less than a thousand." Even 999 would not be enough to catch up.
+"He has 346 thousands, and you have only 345," he says to the green captain. "You need one more whole thousand, and 678 is less than that." Even 999 would not be enough.
 
 *The first place where they differ decides.*
 
-She goes through it once more with her own finger. Then she waves to the crane, and the red beard's crate goes up.
+She goes through it once more with her own finger. Then she waves to the crane, and the red beard's crate goes up. Hers goes on top of it.
 
 One is still missing on the cart. Somebody has climbed on the scale and fallen asleep there, and Ulla does everything properly. So she has written a label for him too.
 
 ![Who goes up last, and why?](figs/07-en.svg)
 
-The label says 4400. That is the shortest label of the whole day. Ulla sighs a little as she looks at it. Euclid the cat rides on top of the cart and has the best view.
+The label says 4400. Four digits are fewer than six, so this is the lightest, and the lightest goes up last. The label does not even need a fold. Ulla sighs a little as she looks at it. Euclid the cat rides away on top of all the crates, and he sleeps through the best view on the quay.
 
 ::: {.verse}
 **Which Is Greater?**
 
 | Look at the length, and the longer one wins.
 | Equal? Then look where each number begins.
-| Walk to the right while the digits agree.
-| Stop at the first that do not, and see.
+| Walk to the right while the two are the same.
+| The first ones that differ decide the whole game.
 :::
 
 ## Now you
 
 You need paper, scissors and somebody to play with. Cut out six cards and write the digits 7, 0, 4, 9, 1 and 2 on them.
 
-1. Write the two numbers from the picture under each other, ones under ones. Cover both with a sheet of paper. Pull it slowly to the right, one place at a time. Say "Stop!" as soon as you know which number is greater.
+1. The other one finds two numbers in the answers, under "Your turn", and writes them under each other, ones under ones, where you cannot see them. A sheet of paper covers both. Pull it slowly to the right, one place at a time. Say "Stop!" as soon as you know which number is greater.
 
-![Cover both numbers and uncover them from the left. Where do you stop?](figs/08-en.svg)
+![Two places are open. Do you know already which number is greater?](figs/08-en.svg)
 
 2. Each of you makes a number out of the same six cards and writes it down. No number begins with the 0. Play the game with the sheet again.
 3. What is the greatest number that you can make with the six cards? And the smallest?
@@ -79,7 +79,7 @@ You need paper, scissors and somebody to play with. Cut out six cards and write 
 
 > The number with more digits is greater. If both have the same number of digits, go from the left, place by place. The first place where they differ decides.
 
-To find out which of two numbers is greater is to **compare** them. We write 102 345 > 98 765 and 346 012 > 345 678.
+To find out which of two numbers is greater is to **compare** them. The sign between them is open on the side of the greater number. So 102 345 > 98 765 says "is greater than", and 98 765 < 102 345 says "is less than".
 
 ## Think about it
 
@@ -88,7 +88,9 @@ To find out which of two numbers is greater is to **compare** them. We write 102
 3. You and your friend have made two different numbers from the same six cards. Can they differ at only one place?
 
 ::: {.answers}
-**Answers.** 1. 89 999 < 90 000. The first place from the left decides at once: eight ten thousands are less than nine. 2. The one with 62. They differ at the first place, and nothing that the ink covers can change that. 3. No. If one card lies somewhere else, another one must lie there instead. So they differ at two places or more. Now your table: you stop at the third place from the right, at the hundreds, because 9 is more than 2. So 704 912 > 704 291. The greatest number is 974 210, and the smallest is 102 479.
+**Answers.** 1. 89 999 < 90 000. The first place from the left decides at once: eight ten thousands are less than nine. 2. The one with 62. They differ at the first place, and nothing that the ink covers can change that. 3. No. If one card lies somewhere else, another one must lie there instead. So they differ at two places or more.
+
+**Your turn.** The two numbers are 704 912 and 704 291. After two places nobody can know it yet. You stop at the hundreds, because 9 is more than 2. So 704 912 > 704 291. The greatest number is 974 210, and the smallest is 102 479.
 :::
 
 ## For the grown-up
@@ -97,10 +99,10 @@ To find out which of two numbers is greater is to **compare** them. We write 102
 
 **If it goes wrong.** Your child may look at the first digit only, like the red beard, or at the largest digit. Let your child write the numbers under each other on squared paper, ones under ones. Then ask, "What is this nine worth? And this one?" If your child begins at the right, ask what is worth more, the thousands or the ones.
 
-**Tomorrow.** Compare two long numbers that you meet, for example the numbers on two meters, or how many people live in two towns. Your child says only the place that decides.
+**Tomorrow.** Compare two long numbers that you meet, for example how many people live in two towns, or what two cars cost. Your child says only the place that decides.
 
 ## History notes
 
-**Too long to read.** In October 2024 the members of a project called GIMPS found a prime number with 41 024 320 digits. The one that held the record before had 24 862 048 digits. Nobody has to read either of them to know which is greater. It is enough to count the digits, and for that one does not even need the first one. What a prime number is, you learn later. But Ulla would have liked to write the label.
+**Too long to read.** In October 2024 the members of a project called GIMPS found a prime number with 41 024 320 digits. The one that held the record before had 24 862 048 digits. Nobody has to read either of them to know which is greater. It is enough to know how many digits each of them has. What a prime number is, you learn later. But Ulla would have liked to write the label.
 
 *Source: GIMPS, mersenne.org, the pages on the prime numbers of October 2024 and of December 2018, opened on 1 January 2027.*
