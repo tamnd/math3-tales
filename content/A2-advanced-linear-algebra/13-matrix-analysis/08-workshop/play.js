@@ -32,7 +32,7 @@ Tales.start('worst-push', (box, lang) => {
     svg.replaceChildren(...kids);
     let s = vi ? `Đo bằng: ${NAME[ruler].toLowerCase()}. Cú đẩy ${pair(push)} có cỡ 1, câu trả lời ${pair(answer)} có cỡ ${num(size, 2)}. Lớn nhất cho đến giờ: ${num(best[ruler], 2)}. `
       : `Measured by: ${NAME[ruler].toLowerCase()}. The push ${pair(push)} has size 1, the answer ${pair(answer)} has size ${num(size, 2)}. Largest so far: ${num(best[ruler], 2)}. `;
-    if (num(size, 2) === num(TOP[ruler], 2)) s += vi ? 'Đây là một cú đẩy tệ nhất: theo cách đo này không có câu trả lời nào to hơn.' : 'This is a worst push: measured in this way, no answer is louder.';
+    if (num(size, 2) === num(TOP[ruler], 2)) s += vi ? 'Đây là một cú đẩy tệ nhất, tính đến hai chữ số sau dấu phẩy. Theo cách đo này không có câu trả lời nào to hơn.' : 'This is a worst push, as far as two decimal places can tell. Measured in this way, no answer is louder.';
     else if (num(best[ruler], 2) === num(TOP[ruler], 2)) s += vi ? 'Bạn đã tìm ra cú to nhất theo cách đo này.' : 'You have found the loudest answer for this way to measure.';
     else s += vi ? 'Vẫn còn cú to hơn.' : 'There is a louder one.';
     say.textContent = s;
