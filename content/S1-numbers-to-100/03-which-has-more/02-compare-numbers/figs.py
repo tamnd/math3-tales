@@ -24,7 +24,7 @@ THERE = [
     ('oliver', dict(h=70, coat='#3f78b5', hair='#a8492e')),
     ('alice', dict(h=76, coat='#c98f4e', hair='#3b2f28')),
 ]
-STEP, LEFT, BANK, SHORE = 76, 54, 166, 392                                         # STEP is the same on both banks: that makes the pairs
+STEP, LEFT, BANK, SHORE = 71, 46, 166, 392                                         # STEP is the same on both banks: that makes the pairs
 RED, GREEN = '#cf4a3c', '#3f8f5b'
 
 assert (len(HERE), len(THERE)) == (6, 8)
@@ -32,9 +32,9 @@ PAIRS = list(zip(HERE, THERE, strict=False))
 assert len(PAIRS) == 6 and len(THERE) - len(PAIRS) == 2                            # six pairs, and two children have nobody
 
 
-def paddle(x, y, k, colour, length=62):
-    """A paddle that somebody holds up; (x, y) is the place of the hand."""
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{DARK}" stroke-linejoin="round"><path d="M0 26 V{-length}" stroke-width="6" stroke-linecap="round"/><path d="M0 26 V{-length}" stroke="#dcbb8c" stroke-width="3" stroke-linecap="round"/>'
+def paddle(x, y, k, colour, length=62, down=26):
+    """A paddle that somebody holds up; (x, y) is the place of the hand, and the shaft goes on for down below it."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{DARK}" stroke-linejoin="round"><path d="M0 {down} V{-length}" stroke-width="6" stroke-linecap="round"/><path d="M0 {down} V{-length}" stroke="#dcbb8c" stroke-width="3" stroke-linecap="round"/>'
             f'<path d="M-9 {-length} Q-11 {-length - 30} 0 {-length - 34} Q11 {-length - 30} 9 {-length} Q0 {-length + 9} -9 {-length} Z" fill="{colour}" stroke-width="2"/><path d="M-6 {-length - 14} H6" stroke="#fff" stroke-width="3"/></g>')
 
 
@@ -42,7 +42,7 @@ def caller(one, x, y, k, colour, up, length=62, body=True):
     """A person; up: the paddle is in the air. body False draws only the paddle, because the reeds hide the rest."""
     who, other = one
     h = other.get('h', 118)
-    g = paddle(x + 21 * k, y + k * (-h + 3), k, colour, length) if up else ''
+    g = paddle(x + 21 * k, y + k * (-h + 3), k, colour, length, 26 if body else h - 8) if up else ''
     return g + (kit.person(one, x, y, k, 1, 70 if up else None) if body else '')
 
 
@@ -85,8 +85,8 @@ def banks(s, here=(), there=(), hidden=True):
         reeds(s, 8, 636)
         s.add(fifi(664, BANK + 10, .84, -1))
     else:
-        reeds(s, 8, 640, short=True)
-        s.add(fifi(672, BANK + 10, .8, -1))
+        reeds(s, 8, 606, short=True)
+        s.add(fifi(662, BANK + 10, .8, -1))
     for i, one in enumerate(HERE):
         s.add(caller(one, LEFT + STEP * i, SHORE, .94, RED, i < here, 44))
     s.add(cake(560, SHORE - 4, 1.08, 3), cake(652, SHORE - 2, .6, 1))
@@ -115,6 +115,7 @@ def draw(lang, t, num):
     banks(s, 0, 0)
     for i, one in enumerate(HERE):
         shout(s, LEFT + STEP * i + 24, SHORE - .94 * (one[1].get('h', 118) - 20), .72, '#c2410c')
+    shout(s, LEFT + STEP * 4, 34, .5, '#c2410c')                                   # the little peep from the reeds
     s.save('01', lang, t['banks'])
 
     # 2: the first pair

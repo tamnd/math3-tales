@@ -11,9 +11,9 @@ Trên bờ sông có hai chiếc bánh, một to, một nhỏ. Đội nào đôn
 
 ![Theo em, đội nào đông người hơn?](figs/01-vi.svg)
 
-"Đội tớ đông hơn!" Oliver nói. "Cứ nghe là biết!"
+"Đội mình đông hơn!" cả đội cùng hò. "Cứ nghe là biết!"
 
-Đội cậu toàn người cao lớn, hò một tiếng là vịt bay tán loạn. Còn sau đám sậy chỉ nghe chiêm chiếp mấy tiếng.
+Đội này toàn người cao lớn, hò một tiếng là vịt bay tán loạn. Còn sau đám sậy chỉ nghe chiêm chiếp mấy tiếng.
 
 Trong đám sậy còn có một chú dê tên là Fifi. Fifi chẳng ở đội nào cả. Fifi đang ăn trưa.
 
@@ -57,34 +57,34 @@ Rồi một giọng bé xíu cất lên: bảy!
 
 Rồi một giọng bé xíu nữa: tám!
 
-*Ai còn gọi thì nhiều hơn.*
+*Bên nào còn gọi, bên ấy nhiều hơn.*
 
-Oliver im một lúc lâu. Rồi cậu muốn nhìn tận mắt hai người vừa gọi.
+Oliver im một lúc lâu. Rồi cậu muốn nhìn tận mắt xem ai đứng bên ấy.
 
-Nhìn được đấy. Fifi vừa ăn trưa xong.
+Thì nhìn được ngay. Fifi vừa ăn trưa xong, sậy cũng vừa hết.
 
-![Ai không có bạn ở bờ bên này?](figs/05-vi.svg)
+![Ở bờ bên kia, ai không có người ghép đôi?](figs/05-vi.svg)
 
-Cả đội đứng kia, người cao nhất là Alice. Tám người vẫn nhiều hơn sáu người, dù tám người ấy bé tí.
+Cả đội đứng kia, cao nhất là Alice. Tám người vẫn nhiều hơn sáu người, dù tám người ấy bé tí.
 
 "Nhưng đội tớ hò to hơn," Oliver nói.
 
-Đúng thế thật, chẳng ai cãi. Chiếc bánh to sang bờ bên kia.
+Đúng thế thật, chẳng ai cãi. Chiếc bánh to lên thuyền sang bờ bên kia. Bánh cũng phải mặc áo phao.
 
 ::: {.verse}
-**Ai còn gọi**
+**Bên nào còn gọi**
 
 | Hò to chưa chắc đã đông,
 | Mỗi bên một tiếng, qua sông gọi đều.
 | Bên này đã hết người kêu,
-| Bên kia còn gọi, ắt nhiều người hơn.
+| Bên kia còn gọi là nhiều người hơn.
 :::
 
-Chiếc bánh nhỏ thì ở lại. Đội của Oliver ngồi ăn, và chừng nào còn bánh thì khúc sông này chẳng có đội nào im lặng bằng.
+Chiếc bánh nhỏ thì ở lại. Đội của Oliver ngồi ăn. Bánh chưa hết thì cả khúc sông không đội nào im bằng đội ấy.
 
 ## Đến lượt em
 
-Trò này cần hai người, một cái hộp ngũ cốc hay hộp bánh, và một nắm thìa thật to. Để cái hộp ở giữa, sao cho bên này không nhìn thấy bên kia. Mỗi người lấy một ít thìa, đừng cho người kia biết, và đừng lấy quá mười cái.
+Trò này cần hai người, một cái hộp ngũ cốc hay hộp bánh, và thật nhiều thìa. Không đủ thìa thì lấy kẹp phơi quần áo hay khối gỗ cũng được. Để cái hộp ở giữa, sao cho bên này không nhìn thấy bên kia. Mỗi người lấy một ít thìa, đừng cho người kia biết, và đừng lấy quá mười cái.
 
 ![Ai còn thìa để xếp?](figs/06-vi.svg)
 
@@ -92,7 +92,7 @@ Trò này cần hai người, một cái hộp ngũ cốc hay hộp bánh, và m
 2. Cứ thế, cùng một nhịp, đến khi có người hết thìa.
 3. Ai còn thìa? Người ấy xếp tiếp một mình, và đếm to lên.
 
-Bây giờ em cất cái hộp đi. Ghép thìa hai bên thành từng đôi. Những cái thìa nào không có đôi?
+Nếu cả hai cùng hết một lúc thì hai người có số thìa bằng nhau. Bây giờ em cất cái hộp đi. Ghép thìa hai bên thành từng đôi. Những cái thìa nào không có đôi?
 
 ## Bí mật toán học
 
@@ -107,19 +107,19 @@ Bây giờ em cất cái hộp đi. Ghép thìa hai bên thành từng đôi. Nh
 3. Hai cái chuông cùng rung theo một nhịp, rồi cùng dừng một lúc. Em không đếm. Vậy em biết được điều gì?
 
 ::: {.answers}
-**Trả lời.** 1. Alice. Oliver dừng rồi mà Alice vẫn vỗ tiếp được. 2. Bên voi. Gọi ba tiếng là hết voi, mà vẫn còn sáu chú chuột chưa được gọi. To hay bé cũng chẳng giúp được gì. 3. Hai cái chuông rung nhiều bằng nhau. Nhưng em không biết là mấy tiếng.
+**Trả lời.** 1. Alice. Oliver dừng rồi mà Alice vẫn vỗ tiếp được. 2. Bên voi. Gọi ba tiếng là hết voi, mà vẫn còn sáu chú chuột chưa đến lượt gọi. To hay bé cũng chẳng giúp được gì. 3. Hai cái chuông rung nhiều bằng nhau. Nhưng em không biết là mấy tiếng.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Các số đếm đứng theo một thứ tự nhất định, số sau hơn số trước một. Vì vậy khi đếm, số nào đến sau thì số ấy lớn hơn. Bé không phải học thêm quy tắc nào, vì điều này đã có sẵn trong cách đếm.
+**Ý chính.** Các số đếm đứng theo một thứ tự nhất định, số sau hơn số trước một đơn vị. Vì vậy khi đếm, số nào đến sau thì số ấy lớn hơn. Có thể bé thấy điều này còn mới. Những chiếc thìa giúp bé nhìn ra: càng đếm được lâu thì thìa trên bàn càng nhiều.
 
-**Khi bé nhầm.** Có bé nghĩ nhóm nào to xác hơn, ồn ào hơn hay đứng rộng hơn thì nhóm ấy nhiều hơn. Đừng tranh cãi với bé. Hãy cho hai nhóm gọi lần lượt theo cùng một nhịp rồi hỏi: "Bên nào phải dừng trước?" Nếu một bên gọi nhanh quá, hãy vỗ tay giữ nhịp.
+**Khi bé nhầm.** Có thể bé nghĩ nhóm nào to xác hơn, ồn ào hơn hay đứng rộng hơn thì nhóm ấy nhiều hơn. Đừng tranh cãi với bé. Hãy cho hai nhóm gọi, từng người một, hai bên cùng nhịp, rồi hỏi: "Bên nào phải dừng trước?" Nếu một bên gọi nhanh quá, hãy vỗ tay giữ nhịp.
 
 **Ngày mai.** Cùng bé bước lên cầu thang, mỗi bậc đếm một số. Rồi hỏi: "5 bậc với 8 bậc, đằng nào nhiều hơn? Mình đi đến bậc nào trước?"
 
 ## Ghi chú lịch sử
 
-**Chú ếch kêu hơn một tiếng.** Ếch túngara đực kêu để gọi ếch cái. Ếch cái thích tiếng kêu dài, có nhiều tiếng "chắc" ngắn. Vì thế ếch đực lắng nghe những con đực khác, rồi kêu cho đủ từng ấy tiếng "chắc", có khi còn thêm một tiếng nữa, được đến bốn, thậm chí sáu tiếng. Các nhà khoa học bảo đó cũng là một cách đếm. Em rủ một người làm hai chú ếch nhé. Người này kêu: "Chắc, chắc." Người kia nghe, rồi đáp lại nhiều hơn một tiếng. Ai hụt hơi trước nào?
+**Chú ếch kêu thêm một tiếng.** Ếch túngara đực kêu để gọi ếch cái. Ếch cái thích tiếng kêu dài, có nhiều tiếng "chặc" ngắn. Vì thế ếch đực lắng nghe những con đực khác. Chúng kêu mấy tiếng "chặc", chú ếch cũng kêu đủ từng ấy tiếng. Có khi chú còn kêu thêm một tiếng nữa. Các nhà khoa học bảo đó cũng là một cách đếm. Em rủ một người làm hai chú ếch nhé. Người này kêu: "Chặc, chặc." Người kia nghe rồi đáp lại, thêm một tiếng nữa. Ai hụt hơi trước nào?
 
 *Nguồn: B. Butterworth, C. R. Gallistel và G. Vallortigara, "The origins of numerical abilities", Philosophical Transactions of the Royal Society B, 2018, pmc.ncbi.nlm.nih.gov, mở ngày 1 tháng 1 năm 2027.*

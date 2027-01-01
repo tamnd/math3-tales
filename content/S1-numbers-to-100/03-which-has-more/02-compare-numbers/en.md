@@ -11,15 +11,15 @@ Oliver's team is here. Alice's team is on the other bank, behind the reeds. And 
 
 ![Which team has more people? What do you think?](figs/01-en.svg)
 
-"We are more!" says Oliver. "Just hear us!"
+"There are more of us!" shouts the whole team. "Just listen!"
 
-His people are tall, and they can shout so that the ducks fly up. From the reeds comes only a little peep.
+These people are tall, and when they shout, the ducks fly up. From the reeds comes only a little peep.
 
 A goat stands in the reeds too. That is Fifi. She is not in a team. She is at lunch.
 
 Then Alice calls over the water. "One of you and one of us! Both together!"
 
-Each one may call once. Who has called holds up a paddle and keeps it up.
+Each one may call once. Whoever has called holds up a paddle and keeps it up.
 
 One! roars Oliver. One! peeps somebody over there, in the same moment.
 
@@ -57,19 +57,19 @@ Then a small voice says: seven!
 
 And another small voice says: eight!
 
-*Who still calls has more.*
+*The side that still calls has more.*
 
-Oliver does not say anything for a while. Then he wants to see those two.
+Oliver does not say anything for a while. Then he wants to see who is standing there.
 
 He can. Fifi has finished her lunch.
 
-![Who has no partner on this bank?](figs/05-en.svg)
+![Who over there has no partner here?](figs/05-en.svg)
 
-There they stand, and the biggest of them is Alice. Eight is more than six, even if the eight are small.
+There stands the whole team, and the tallest of them is Alice. Eight is more than six, even if the eight are small.
 
 "But we are louder," says Oliver.
 
-That is true, and nobody says a word against it. The big cake goes to the other bank.
+That is true, and nobody says a word against it. The big cake goes over the river in a boat. It has to wear a life jacket.
 
 ::: {.verse}
 **Pair by Pair**
@@ -86,7 +86,7 @@ The small cake stays here. Oliver's team eats it, and as long as that lasts it i
 
 ## Now you
 
-You need two people, a cereal box and a good handful of spoons. Put the box between you, so that nobody sees the other side. Each one secretly takes some spoons, but not more than ten.
+You need two people, a cereal box and a lot of spoons. Clothes pegs or building blocks will do too. Put the box between you, so that nobody sees the other side. Each one secretly takes some spoons, but not more than ten.
 
 ![Who can still lay a spoon?](figs/06-en.svg)
 
@@ -94,7 +94,7 @@ You need two people, a cereal box and a good handful of spoons. Put the box betw
 2. Go on in the same beat, until one of you has no spoon left.
 3. Who can still lay a spoon? That one goes on alone and says the numbers aloud.
 
-Then take the box away. Push the spoons together in pairs. Which spoons have no partner?
+If you both run out at the same moment, you have as many as each other. Then take the box away and push the spoons together in pairs. Which spoons have no partner?
 
 ## The mathematical secret
 
@@ -114,14 +114,14 @@ You count past 6 before you come to 8. So **8 is more than 6**.
 
 ## For the grown-up
 
-**The idea.** The number words stand in a fixed order, and each word is one more than the word before it. So the number that comes later in the count is the larger one. Your child does not have to learn a new rule for this, because the count already has it inside.
+**The idea.** The number words stand in a fixed order, and each word is one more than the word before it. So the number that comes later in the count is the larger one. This step may be new for your child, and the spoons make it visible: the longer one of you goes on counting, the more spoons lie there.
 
-**If it goes wrong.** Some children think that a group is larger if its members are large, loud, or spread out. Do not argue. Let both groups call one after the other in the same beat, and ask: "Who has to stop first?" If one side is faster than the other, clap the beat.
+**If it goes wrong.** Your child may think that a group is larger if its members are large, loud, or spread out. Do not argue. Let both groups call, one person from each side in the same beat, and ask: "Who has to stop first?" If one side is faster than the other, clap the beat.
 
 **Tomorrow.** Walk up some stairs side by side with your child, one step for each word. Then ask: "Which is more, 5 steps or 8 steps? Which do we come to first?"
 
 ## History notes
 
-**The frog that says one more.** The túngara frogs call to the females. A female likes a long call with many short notes, and these notes are named chucks. So a male listens to the other males. Then he gives as many chucks as they do, or even one more, and he can go up to four or even six. Scientists say that this shows a kind of counting. You can play two frogs. One says "chuck, chuck". The other one listens and answers with one chuck more. Who runs out of breath first?
+**The frog that says one more.** The male túngara frogs call to the females. A female likes a long call with many short notes, and these notes are named chucks. So a male listens to the other males. Then he gives as many chucks as they do, or even one more. Scientists say that this shows a kind of counting. You can play two frogs. One says "chuck, chuck". The other one listens and answers with one chuck more. Who runs out of breath first?
 
 *Source: B. Butterworth, C. R. Gallistel and G. Vallortigara, "The origins of numerical abilities", Philosophical Transactions of the Royal Society B, 2018, pmc.ncbi.nlm.nih.gov, opened on 1 January 2027.*
