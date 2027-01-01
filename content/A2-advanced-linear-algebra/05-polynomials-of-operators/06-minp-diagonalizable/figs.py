@@ -1,7 +1,7 @@
 """The six pictures of A2 5.6: two porters, and which lines a machine keeps on which field."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import OTHER, PUSH, SAME, SWAP, go, kept, TURN
+from sums import OTHER, PUSH, SAME, SWAP, TURN, go, kept
 
 TEXT = {
     'en': dict(

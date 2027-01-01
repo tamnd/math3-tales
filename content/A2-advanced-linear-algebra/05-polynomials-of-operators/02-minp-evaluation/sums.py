@@ -2,7 +2,7 @@
 
 
 def mul(a, b):
-    return [[sum(u * v for u, v in zip(row, col)) for col in zip(*b)] for row in a]
+    return [[sum(u * v for u, v in zip(row, col, strict=True)) for col in zip(*b, strict=True)] for row in a]
 
 
 def mix(*parts):
@@ -16,7 +16,7 @@ def one(n):
 
 
 def go(a, v):
-    return [sum(p * q for p, q in zip(row, v)) for row in a]
+    return [sum(p * q for p, q in zip(row, v, strict=True)) for row in a]
 
 
 def recipe(p, a):

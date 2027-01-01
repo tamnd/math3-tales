@@ -1,7 +1,7 @@
 """The six pictures of A2 5.3: two machines, a kettle and the shortest recipe."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import D, E2, J, TRACK
+from sums import E2, TRACK, D, J
 
 TEXT = {
     'en': dict(

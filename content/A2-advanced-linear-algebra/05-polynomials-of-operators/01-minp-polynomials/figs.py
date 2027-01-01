@@ -79,7 +79,7 @@ def two_cards(t, num):
 
 def division(t, num):
     s, u = Sheet(700, 380), 32
-    for i, (at, long) in enumerate(((0, 5), (5, 5), (10, 5), (15, 2))):
+    for at, long in ((0, 5), (5, 5), (10, 5), (15, 2)):
         s.cell(78 + at * u, 40, long * u - 4, 40, long, ORANGE if long == 2 else BLUE, .4 if long == 2 else .18)
     s.text(350, 24, t['q'], size=17, bold=True)
     x0, y0 = 250, 146

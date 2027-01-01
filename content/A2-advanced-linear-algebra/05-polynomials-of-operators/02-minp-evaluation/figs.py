@@ -108,7 +108,7 @@ def swap(t, num):
     s.arrow(*p(0, 0), *p(1, 1), BLUE, 3.5)
     s.text(p(1, 1)[0] + 12, p(1, 1)[1] - 8, t['keep'], BLUE, at='start', size=16, bold=True)
     s.arrow(*p(0, 0), *p(1, -1), GREY, 3)
-    image = [sum(a * b for a, b in zip(row, (1, -1))) for row in SWAP]
+    image = [sum(a * b for a, b in zip(row, (1, -1), strict=True)) for row in SWAP]
     s.arrow(*p(0, 0), *p(*image), ORANGE, 3.5)
     s.text(p(1, -1)[0] + 12, p(1, -1)[1] + 18, '(1, −1)', '#666', at='start', size=16)
     s.text(p(*image)[0] - 12, p(*image)[1] - 8, t['turn'], ORANGE, at='end', size=16, bold=True)

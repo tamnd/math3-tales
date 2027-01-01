@@ -3,11 +3,11 @@ from fractions import Fraction
 
 
 def mul(a, b):
-    return [[sum(u * v for u, v in zip(row, col)) for col in zip(*b)] for row in a]
+    return [[sum(u * v for u, v in zip(row, col, strict=True)) for col in zip(*b, strict=True)] for row in a]
 
 
 def go(a, v):
-    return [sum(p * q for p, q in zip(row, v)) for row in a]
+    return [sum(p * q for p, q in zip(row, v, strict=True)) for row in a]
 
 
 def one(n):
@@ -30,7 +30,7 @@ def relation(rows):
         row, how = [Fraction(v) for v in row], [Fraction(int(i == k)) for i in range(len(rows))]
         for lead, r, h in kept:
             f = row[lead]
-            row, how = [u - f * v for u, v in zip(row, r)], [u - f * v for u, v in zip(how, h)]
+            row, how = [u - f * v for u, v in zip(row, r, strict=True)], [u - f * v for u, v in zip(how, h, strict=True)]
         lead = next((i for i, v in enumerate(row) if v), None)
         if lead is None:
             return how[:k + 1]

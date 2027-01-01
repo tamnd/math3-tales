@@ -90,7 +90,7 @@ def readings(t, num):
     s = Sheet(700, 370)
     s.text(192, 24, t['dial'], '#666', at='end', size=14)
     numbers(s, 200, 24)
-    for k, (word, row) in enumerate(list(zip(t['rows'], (ONES, SIX, TWELVE))) + list(zip(t['parts'], shares(ONES)))):
+    for k, (word, row) in enumerate(list(zip(t['rows'], (ONES, SIX, TWELVE), strict=True)) + list(zip(t['parts'], shares(ONES), strict=True))):
         y = 36 + 52 * k + (18 if k > 2 else 0)
         s.text(188, y + 26, word, at='end', size=15, bold=k > 2)
         strip(s, 200, y, row, num)

@@ -25,22 +25,22 @@ The second beat changes nothing any more, and it is so with each start. So two b
 
 ![Figure 1. One beat of the first machine. Pour together, then share equally.](figs/01-en.svg)
 
-Now a gentler machine. Put 16 beans on the left and none on the right. One beat: take a quarter of the beans out of each bowl, both at the same time, and put each quarter into the other bowl. Before you begin, guess. After how many beats are the bowls equal?
+Now a gentler machine. Put 32 beans on the left and none on the right. One beat: take a quarter of the beans out of each bowl, both at the same time, and put each quarter into the other bowl. Before you begin, guess. After how many beats are the bowls equal? Then do three beats, and compare with the table.
 
 | Beats | Left | Right | Difference |
 | --- | --- | --- | --- |
-| 0 | 16 | 0 | 16 |
-| 1 | 12 | 4 | 8 |
-| 2 | 10 | 6 | 4 |
-| 3 | 9 | 7 | 2 |
+| 0 | 32 | 0 | 32 |
+| 1 | 24 | 8 | 16 |
+| 2 | 20 | 12 | 8 |
+| 3 | 18 | 14 | 4 |
 
-For the next beat you need a knife. It is better to look for the recipe now, and to do it as if you did not know what goes on in the bowls. Two dials mean degree 2 at most, so look for $x^2+bx+c$. The readings after two beats, one beat and no beat must cancel:
+For the next beat you need a knife, because 18 has no whole quarter. It is better to look for the recipe now, and to do it as if you did not know what goes on in the bowls. Two dials mean degree 2 at most, so look for $x^2+bx+c$. The readings after two beats, one beat and no beat must cancel, in the left bowl and in the right one:
 
-$$10+12\,b+16\,c=0\qquad 6+4\,b+0\cdot c=0$$
+$$20+24\,b+32\,c=0\qquad 12+8\,b+0\cdot c=0$$
 
-The second line gives $b$, and then the first gives $c$. Test your recipe with the beats 1, 2 and 3. Then cut it into two factors. They tell you if the bowls will ever be equal.
+The second equation gives $b$, and then the first gives $c$. Test your recipe with the beats 1, 2 and 3. Then cut it into two factors. They tell you if the bowls will ever be equal.
 
-![Figure 2. The beans in the two bowls of the second machine. The dashed line is at 8.](figs/02-en.svg)
+![Figure 2. The beans in the two bowls of the second machine. The dashed line is at 16.](figs/02-en.svg)
 
 ### Second experiment: as few factors as possible
 
@@ -93,13 +93,13 @@ On paper: write the eight numbers in a row, and the next row below it by the tab
 7. Oliver says three things. (a) Two machines with three dials and the same shortest recipe have rooms of the same sizes. (b) If a machine is silenced by a recipe whose constant term is not 0, it has an inverse. (c) The sum of two diagonalizable plates is diagonalizable. Which of them are true?
 
 ::: {.answers}
-**Answers.** 1. $x^2+x+1$. The first is $(x+1)(x^3-1)+2\,(x^2+x+1)$, and $x^3-1=(x-1)(x^2+x+1)$. 2. The first yes: it gives 1 at 0 and at 1, so it has no root, and its degree is 3. The second no, although it has no root either: it is $(x^2+x+1)^2$, because $2x^3$ and $2x$ are 0 there. 3. Divide $x^{10}$ by the recipe. The remainder is $ax+b$. At $x=1$ it must be 1, at $x=2$ it must be 1024. So $a=1023$, $b=-1022$ and $A^{10}=1023A-1022I$. 4. Two beats are three times one beat, so the recipe is $x^2-3x=x\,(x-3)$. Two different factors, so it is diagonalizable. 5. The least common multiple of $(x-1)(x+1)$ and $(x-1)(x-2)$, which is $(x-1)(x+1)(x-2)$. 6. Its characteristic polynomial is $x^2-6x+9=(x-3)^2$. So $S=3I$ and $N=\begin{pmatrix}2&4\\-1&-2\end{pmatrix}$ with $N^2=0$. The third power is $27I+27N=\begin{pmatrix}81&108\\-27&-27\end{pmatrix}$. 7. (a) is false: the plates with 2, 2, 3 and with 2, 3, 3 on the diagonal both have $(x-2)(x-3)$. (b) is true: bring the constant term to the other side and divide, as in 5.4. (c) is false: $\begin{pmatrix}1&1\\0&2\end{pmatrix}+\begin{pmatrix}1&0\\0&0\end{pmatrix}=\begin{pmatrix}2&1\\0&2\end{pmatrix}$.
+**Answers.** 1. $x^2+x+1$. The first is $(x+1)(x^3-1)+2\,(x^2+x+1)$, and $x^3-1=(x-1)(x^2+x+1)$. 2. The first yes: it gives 1 at 0 and at 1, so it has no root, and its degree is 3. The second no, although it has no root either: it is $(x^2+x+1)^2$, because 2 is 0 there, and 3 is 1. 3. Divide $x^{10}$ by the recipe. The remainder is $ax+b$. At $x=1$ it must be 1, at $x=2$ it must be 1024. So $a=1023$, $b=-1022$ and $A^{10}=1023A-1022I$. 4. Two beats are three times one beat, so the recipe is $x^2-3x=x\,(x-3)$. Two different factors, so it is diagonalizable. 5. The least common multiple of $(x-1)(x+1)$ and $(x-1)(x-2)$, which is $(x-1)(x+1)(x-2)$. 6. Its characteristic polynomial is $x^2-6x+9=(x-3)^2$. So $S=3I$ and $N=\begin{pmatrix}2&4\\-1&-2\end{pmatrix}$ with $N^2=0$. The third power is $27I+27N=\begin{pmatrix}81&108\\-27&-27\end{pmatrix}$. 7. (a) is false: the plates with 2, 2, 3 and with 2, 3, 3 on the diagonal both have $(x-2)(x-3)$. (b) is true: bring the constant term to the other side and divide, as in 5.4. (c) is false: $\begin{pmatrix}1&1\\0&2\end{pmatrix}+\begin{pmatrix}1&0\\0&0\end{pmatrix}=\begin{pmatrix}2&1\\0&2\end{pmatrix}$.
 
-**The two bowls.** $b=-\tfrac32$ and $c=\tfrac12$, so the recipe is $x^2-\tfrac32x+\tfrac12=(x-1)(x-\tfrac12)$. The start is $(8,8)+(8,-8)$. The first share stays, the second becomes half as large in each beat and never 0. So the bowls are never quite equal.
+*The two bowls.* $b=-\tfrac32$ and $c=\tfrac12$, so the recipe is $x^2-\tfrac32x+\tfrac12=(x-1)(x-\tfrac12)$. The start is $(16,16)+(16,-16)$. The first share stays, the second becomes half as large in each beat and never 0. So the bowls are never quite equal.
 
-**The five machines.** Machine 1: $x-1$, $x-2$. Machine 2: $x-1$ twice, $x-2$. Machine 3: $x-1$ twice. Machine 4: all three. Machine 5: $x-1$, $x-3$. The machines 1, 4 and 5 are diagonalizable.
+*The five machines.* Machine 1: $x-1$, $x-2$. Machine 2: $x-1$ twice, $x-2$. Machine 3: $x-1$ twice. Machine 4: all three. Machine 5: $x-1$, $x-3$. The machines 1, 4 and 5 are diagonalizable.
 
-**Number Eight.** For 3 beats a push on dials 7 and 8 only, for 4 beats one on dials 5 and 6 only, for 12 beats one on both pairs. For 6 beats there is none. After six beats dials 5 and 6 show the other sign, so they must be 0. But then the push is back after 3 beats already. And a push with a number on dials 1 to 4 never comes back.
+*Number Eight.* For 3 beats a push on dials 7 and 8 only, for 4 beats one on dials 5 and 6 only, for 12 beats one on both pairs. For 6 beats there is none. After six beats dials 5 and 6 show the other sign, so they must be 0. But then the push is back after 3 beats already. And a push with a number on dials 1 to 4 never comes back.
 :::
 
 ## The notebook of the chapter
@@ -109,7 +109,7 @@ The stoker got his beans back, all but one, and Euclid looked out of the window.
 | Tale | The question | What one does | Take care |
 | --- | --- | --- | --- |
 | 5.1 | How does one cut a recipe? | Divide, take the greatest common divisor | Coefficients count, not values |
-| 5.2 | How does a machine go into a recipe? | $x^k$ is $k$ beats, $c$ is $cI$ | Two working factors can give 0 |
+| 5.2 | How does a machine go into a recipe? | $x^k$ is $k$ beats, $c$ is $cI$ | Two factors that are not 0 can give 0 |
 | 5.3 | What is the shortest way to silence? | Find the first reading that depends on the earlier ones | The diagonal does not decide |
 | 5.4 | How long can it be? | $\det(xI-A)$, degree $n$ at most | First the determinant, then the plate |
 | 5.5 | Where are the rooms? | One for each power of an irreducible factor | The power is not the width |

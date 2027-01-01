@@ -4,7 +4,7 @@ from itertools import product
 
 
 def mul(a, b):
-    return [[sum(u * v for u, v in zip(row, col)) for col in zip(*b)] for row in a]
+    return [[sum(u * v for u, v in zip(row, col, strict=True)) for col in zip(*b, strict=True)] for row in a]
 
 
 def one(n):

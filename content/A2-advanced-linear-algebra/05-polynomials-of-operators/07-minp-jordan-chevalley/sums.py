@@ -11,15 +11,15 @@ BEATS = (1, 2, 3, 10)
 
 
 def go(a, v):
-    return tuple(sum(p * q for p, q in zip(row, v)) for row in a)
+    return tuple(sum(p * q for p, q in zip(row, v, strict=True)) for row in a)
 
 
 def mul(a, b):
-    return [list(r) for r in zip(*(go(a, c) for c in zip(*b)))]
+    return [list(r) for r in zip(*(go(a, c) for c in zip(*b, strict=True)), strict=True)]
 
 
 def add(a, b, k=1):
-    return [[p + k * q for p, q in zip(u, v)] for u, v in zip(a, b)]
+    return [[p + k * q for p, q in zip(u, v, strict=True)] for u, v in zip(a, b, strict=True)]
 
 
 def one(n, k=1):

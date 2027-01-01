@@ -33,7 +33,7 @@ The question of the chapter comes from Chapter 4: we have no plan of a machine, 
 | 5.5 Primary decomposition | Factors with no common part give rooms: V is the direct sum of the kernels | One needs the plan | Two lines, then Number Eight |
 | 5.5 | The shares of a push are recipes in the machine, because 1 is a mixture of the factors | One must know the rooms to split a push | (x - 2) - (x - 3) = 1, and twelve beats of Number Eight |
 | 5.5 | A power of one factor stays together | Each factor gives a room | 2 1 over 0 2 |
-| 5.5 | The power of a factor is not the size of its room | The room of t³ has three dials | Dials 1 to 4 |
+| 5.5 | The power of a factor is not the size of its room | The room of x³ has three dials | Dials 1 to 4 |
 | 5.6 Diagonalizable | T is diagonalizable over F if and only if its minimal polynomial is a product of different factors x - c over F | The characteristic polynomial decides | Two hats on two clocks |
 | 5.6 | The field matters | "Diagonalizable" belongs to the plate | The swap over the fractions and on two hours, the quarter turn over three fields |
 | 5.6 | A repeated factor shows as a common factor of m and its derivative | One must find the roots | x² - 1 and 2x |

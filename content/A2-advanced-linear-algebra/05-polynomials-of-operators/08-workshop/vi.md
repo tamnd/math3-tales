@@ -25,22 +25,22 @@ Từ nhịp thứ hai chẳng còn gì thay đổi, và bắt đầu với số 
 
 ![Hình 1. Một nhịp của cỗ máy thứ nhất: đổ chung lại, rồi chia đều.](figs/01-vi.svg)
 
-Cỗ máy tiếp theo nhẹ tay hơn. Bỏ 16 hạt vào bát trái, để bát phải trống. Một nhịp là lấy ở mỗi bát ra một phần tư số đậu, lấy cả hai bên cùng lúc, rồi đổ phần vừa lấy sang bát kia. Trước khi làm, bạn đoán thử xem: sau mấy nhịp thì hai bát bằng nhau?
+Cỗ máy tiếp theo nhẹ tay hơn. Bỏ 32 hạt vào bát trái, để bát phải trống. Một nhịp là lấy ở mỗi bát ra một phần tư số đậu, lấy cả hai bên cùng lúc, rồi đổ phần vừa lấy sang bát kia. Trước khi làm, bạn đoán thử xem: sau mấy nhịp thì hai bát bằng nhau? Đoán xong, bạn làm ba nhịp rồi so với bảng dưới đây.
 
 | Số nhịp | Bát trái | Bát phải | Hơn kém |
 | --- | --- | --- | --- |
-| 0 | 16 | 0 | 16 |
-| 1 | 12 | 4 | 8 |
-| 2 | 10 | 6 | 4 |
-| 3 | 9 | 7 | 2 |
+| 0 | 32 | 0 | 32 |
+| 1 | 24 | 8 | 16 |
+| 2 | 20 | 12 | 8 |
+| 3 | 18 | 14 | 4 |
 
-Nhịp sau thì phải dùng đến dao. Thôi, ta đi tìm công thức, và cứ làm như chưa hề biết trong bát có chuyện gì. Máy có hai mặt số nên bậc nhiều nhất là 2, vậy hãy tìm $x^2+bx+c$. Số đọc sau hai nhịp, sau một nhịp và lúc chưa bấm phải triệt tiêu nhau:
+Nhịp sau thì phải dùng đến dao, vì 18 hạt không chia được làm bốn phần nguyên vẹn. Thôi, ta đi tìm công thức, và cứ làm như chưa hề biết trong bát có chuyện gì. Máy có hai mặt số nên bậc nhiều nhất là 2, vậy hãy tìm $x^2+bx+c$. Số đọc sau hai nhịp, sau một nhịp và lúc chưa bấm phải triệt tiêu nhau, ở bát trái cũng như ở bát phải:
 
-$$10+12\,b+16\,c=0\qquad 6+4\,b+0\cdot c=0$$
+$$20+24\,b+32\,c=0\qquad 12+8\,b+0\cdot c=0$$
 
 Phương trình thứ hai cho $b$, rồi phương trình thứ nhất cho $c$. Hãy thử lại công thức với các nhịp 1, 2, 3, rồi tách thành hai nhân tử. Nhìn hai nhân tử ấy là biết hai bát có khi nào bằng nhau không.
 
-![Hình 2. Số đậu trong hai bát của cỗ máy thứ hai. Đường đứt nét nằm ở số 8.](figs/02-vi.svg)
+![Hình 2. Số đậu trong hai bát của cỗ máy thứ hai. Đường đứt nét nằm ở số 16.](figs/02-vi.svg)
 
 ### Thí nghiệm thứ hai: càng ít nhân tử càng tốt
 
@@ -93,9 +93,9 @@ Trên giấy: viết tám con số thành một hàng, rồi theo bảng mà vi�
 7. Oliver nói ba câu. (a) Hai máy cùng có ba mặt số và cùng công thức ngắn nhất thì các phòng của chúng rộng như nhau. (b) Một công thức làm máy im mà có số hạng tự do khác 0 thì máy có nghịch đảo. (c) Tổng của hai ma trận chéo hóa được thì chéo hóa được. Câu nào đúng?
 
 ::: {.answers}
-**Lời giải.** 1. $x^2+x+1$. Đa thức thứ nhất là $(x+1)(x^3-1)+2\,(x^2+x+1)$, còn $x^3-1=(x-1)(x^2+x+1)$. 2. Đa thức đầu thì có: thay 0 hay 1 vào đều được 1, tức là không có nghiệm, mà bậc là 3. Đa thức sau thì không, tuy cũng không có nghiệm: nó bằng $(x^2+x+1)^2$, vì $2x^3$ và $2x$ ở đó bằng 0. 3. Chia $x^{10}$ cho công thức, số dư là $ax+b$. Thay $x=1$ thì số dư phải bằng 1, thay $x=2$ thì phải bằng 1024. Vậy $a=1023$, $b=-1022$ và $A^{10}=1023A-1022I$. 4. Hai nhịp bằng ba lần một nhịp, nên công thức là $x^2-3x=x\,(x-3)$. Hai nhân tử khác nhau, vậy chéo hóa được. 5. Là bội chung nhỏ nhất của $(x-1)(x+1)$ và $(x-1)(x-2)$, tức là $(x-1)(x+1)(x-2)$. 6. Đa thức đặc trưng là $x^2-6x+9=(x-3)^2$. Vậy $S=3I$ và $N=\begin{pmatrix}2&4\\-1&-2\end{pmatrix}$, với $N^2=0$. Lũy thừa bậc ba là $27I+27N=\begin{pmatrix}81&108\\-27&-27\end{pmatrix}$. 7. (a) sai: hai ma trận có đường chéo chính 2, 2, 3 và 2, 3, 3 đều có công thức $(x-2)(x-3)$. (b) đúng: chuyển số hạng tự do sang vế kia rồi chia, như ở mục 5.4. (c) sai: $\begin{pmatrix}1&1\\0&2\end{pmatrix}+\begin{pmatrix}1&0\\0&0\end{pmatrix}=\begin{pmatrix}2&1\\0&2\end{pmatrix}$.
+**Lời giải.** 1. $x^2+x+1$. Đa thức thứ nhất là $(x+1)(x^3-1)+2\,(x^2+x+1)$, còn $x^3-1=(x-1)(x^2+x+1)$. 2. Đa thức đầu thì có: thay 0 hay 1 vào đều được 1, tức là không có nghiệm, mà bậc là 3. Đa thức sau thì không, tuy cũng không có nghiệm: nó bằng $(x^2+x+1)^2$, vì ở đó 2 bằng 0, còn 3 bằng 1. 3. Chia $x^{10}$ cho công thức, số dư là $ax+b$. Thay $x=1$ thì số dư phải bằng 1, thay $x=2$ thì phải bằng 1024. Vậy $a=1023$, $b=-1022$ và $A^{10}=1023A-1022I$. 4. Hai nhịp bằng ba lần một nhịp, nên công thức là $x^2-3x=x\,(x-3)$. Hai nhân tử khác nhau, vậy chéo hóa được. 5. Là bội chung nhỏ nhất của $(x-1)(x+1)$ và $(x-1)(x-2)$, tức là $(x-1)(x+1)(x-2)$. 6. Đa thức đặc trưng là $x^2-6x+9=(x-3)^2$. Vậy $S=3I$ và $N=\begin{pmatrix}2&4\\-1&-2\end{pmatrix}$, với $N^2=0$. Lũy thừa bậc ba là $27I+27N=\begin{pmatrix}81&108\\-27&-27\end{pmatrix}$. 7. (a) sai: hai ma trận có đường chéo chính 2, 2, 3 và 2, 3, 3 đều có công thức $(x-2)(x-3)$. (b) đúng: chuyển số hạng tự do sang vế kia rồi chia, như ở mục 5.4. (c) sai: $\begin{pmatrix}1&1\\0&2\end{pmatrix}+\begin{pmatrix}1&0\\0&0\end{pmatrix}=\begin{pmatrix}2&1\\0&2\end{pmatrix}$.
 
-*Hai cái bát.* $b=-\tfrac32$ và $c=\tfrac12$, nên công thức là $x^2-\tfrac32x+\tfrac12=(x-1)(x-\tfrac12)$. Lúc đầu ta có $(8,8)+(8,-8)$. Phần thứ nhất giữ nguyên. Phần thứ hai cứ mỗi nhịp lại còn một nửa, không bao giờ bằng 0. Vậy hai bát không khi nào bằng hẳn nhau.
+*Hai cái bát.* $b=-\tfrac32$ và $c=\tfrac12$, nên công thức là $x^2-\tfrac32x+\tfrac12=(x-1)(x-\tfrac12)$. Lúc đầu ta có $(16,16)+(16,-16)$. Phần thứ nhất giữ nguyên. Phần thứ hai cứ mỗi nhịp lại còn một nửa, không bao giờ bằng 0. Vậy hai bát không khi nào bằng hẳn nhau.
 
 *Năm cỗ máy.* Máy 1: $x-1$, $x-2$. Máy 2: $x-1$ hai lần, $x-2$. Máy 3: $x-1$ hai lần. Máy 4: cả ba nhân tử. Máy 5: $x-1$, $x-3$. Các máy 1, 4 và 5 chéo hóa được.
 
@@ -119,15 +119,15 @@ Bác thợ lò lấy lại được nắm đậu, thiếu đúng một hạt. Eu
 ::: {.verse}
 **Ngồi ngoài cửa**
 
-| Cửa phòng đóng kín, đừng trông,
-| Bấm rồi chép số, thành không là rồi.
+| Cửa phòng đóng kín, khỏi trông,
+| Bấm, ghi, cộng lại ra không thì ngồi.
 | Cắt công thức ấy làm đôi,
-| Phần ai phòng nấy mà ngồi, khỏi chen.
+| Phần ai phòng nấy, chẳng đòi chen vai.
 |
-| Đẩy vào một cái làm quen,
-| Đếm xem mấy nhịp tắt đèn nghỉ ngơi.
-| Chẳng cần vào đến tận nơi,
-| Ngồi ngoài cửa đóng nghe chơi cũng tường.
+| Đẩy vào mặt số thứ hai,
+| Đếm xem mấy nhịp, ngân dài hay im.
+| Cần chi mở cửa đi tìm,
+| Mèo nằm ngoài cửa lim dim cũng tường.
 :::
 
 ![Hình 5. Cả chương trên một trang giấy. Bước nào cũng chỉ cần đọc mặt số.](figs/05-vi.svg)

@@ -3,12 +3,12 @@ from fractions import Fraction
 
 
 def mul(a, b):
-    return [[sum(u * v for u, v in zip(row, col)) for col in zip(*b)] for row in a]
+    return [[sum(u * v for u, v in zip(row, col, strict=True)) for col in zip(*b, strict=True)] for row in a]
 
 
 def go(a, v, beats=1):
     for _ in range(beats):
-        v = [sum(p * q for p, q in zip(row, v)) for row in a]
+        v = [sum(p * q for p, q in zip(row, v, strict=True)) for row in a]
     return v
 
 
@@ -29,7 +29,7 @@ def feed(c, a, v):
     """The recipe c in the machine a for the push v."""
     out = [0] * len(v)
     for k in c:
-        out, v = [o + k * u for o, u in zip(out, v)], go(a, v)
+        out, v = [o + k * u for o, u in zip(out, v, strict=True)], go(a, v)
     return out
 
 
@@ -42,7 +42,7 @@ def rank(rows):
         rows[r], rows[p] = rows[p], rows[r]
         for i in range(r + 1, len(rows)):
             f = rows[i][c] / rows[r][c]
-            rows[i] = [u - f * v for u, v in zip(rows[i], rows[r])]
+            rows[i] = [u - f * v for u, v in zip(rows[i], rows[r], strict=True)]
         r += 1
     return r
 
@@ -64,8 +64,8 @@ SIX, TWELVE = go(EIGHT, ONES, 6), go(EIGHT, ONES, 12)
 
 
 def shares(v):
-    six, twelve = go(EIGHT, v, 6), go(EIGHT, v, 12)
-    return [[a - b for a, b in zip(v, twelve)], [Fraction(b - a, 2) for a, b in zip(six, twelve)], [Fraction(a + b, 2) for a, b in zip(six, twelve)]]
+    rows = list(zip(v, go(EIGHT, v, 6), go(EIGHT, v, 12), strict=True))
+    return [[a - c for a, _, c in rows], [Fraction(c - b, 2) for _, b, c in rows], [Fraction(b + c, 2) for _, b, c in rows]]
 
 
 if __name__ == '__main__':
@@ -74,7 +74,8 @@ if __name__ == '__main__':
     assert go(A, [4, 2]) == [12, 6] and go(A, [1, 1]) == [2, 2]
     for v in ([1, 0], [0, 1], [5, 3]):
         a, b = feed([-2, 1], A, v), feed([3, -1], A, v)
-        assert [p + q for p, q in zip(a, b)] == v and not any(feed([-3, 1], A, a)) and not any(feed([-2, 1], A, b)) and not any(feed([6, -5, 1], A, v))
+        assert [p + q for p, q in zip(a, b, strict=True)] == v
+        assert not any(feed([-3, 1], A, a)) and not any(feed([-2, 1], A, b)) and not any(feed([6, -5, 1], A, v))
     assert feed([-2, 1], A, [1, 0]) == [2, 1] and feed([3, -1], A, [1, 0]) == [-1, -1]
     assert feed([-2, 1], A, [0, 1]) == [-2, -1] and feed([3, -1], A, [0, 1]) == [2, 2]
     # one factor twice: the plate minus 2I makes (b, 0) of (a, b), and its square is 0

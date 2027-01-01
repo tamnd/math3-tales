@@ -1,7 +1,7 @@
 """The six pictures of A2 5.4: a framed line, a number that is no plate, and a table that cancels."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import A, PLATES, RECIPE, SQUARE, TRACE_LINE
+from sums import PLATES, RECIPE, SQUARE, TRACE_LINE, A
 
 TEXT = {
     'en': dict(
@@ -74,7 +74,7 @@ def number_or_plate(t, num):
 
 def cancel(t, num):
     s = Sheet(700, 290)
-    for i, (word, left, right) in enumerate(zip(t['lines'], (('+ A²', None), ('− A²', '+ AB₀'), (None, '− AB₀')), ('A²', '− 5A', '− 2I'))):
+    for i, (word, left, right) in enumerate(zip(t['lines'], (('+ A²', None), ('− A²', '+ AB₀'), (None, '− AB₀')), ('A²', '− 5A', '− 2I'), strict=True)):
         y = 24 + 62 * i
         s.text(36, y + 28, word, at='start', size=16)
         if left[0]:

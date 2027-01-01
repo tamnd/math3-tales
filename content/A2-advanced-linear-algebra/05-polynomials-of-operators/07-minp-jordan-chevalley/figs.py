@@ -2,8 +2,8 @@
 from math import cos, radians, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import A, C, N, N3, S3, go
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import N3, S3, A, C, N, go
 
 TEXT = {
     'en': dict(

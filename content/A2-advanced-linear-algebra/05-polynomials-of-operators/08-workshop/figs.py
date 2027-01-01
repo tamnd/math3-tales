@@ -10,22 +10,22 @@ TEXT = {
     'en': dict(
         pour='pour together', share='share', beat='beat', left='left', right='right', machine='machine 2', after='still hums', dial='dial', rooms=['dials 1 to 4', 'dials 5, 6', 'dials 7, 8'],
         rows=['push on dial 3', 'push on dial 4'], silence='silence', start='push', beats=['after 1', 'after 2', 'after 3'],
-        road=[('Press and write', 'the readings'), ('The first sum 0', 'shortest recipe'), ('Cut it in factors', 'by division'), ('Rooms', 'one for each part'), ('All factors different?', 'then it multiplies'), ('If not', 'S and N')],
+        road=[('Press and write', 'the readings'), ('The first sum 0', 'shortest recipe'), ('Cut it in factors', 'by division'), ('Rooms', 'one for each part'), ('x − c, all different?', 'then it multiplies'), ('If not', 'S and N')],
         titles=['Two bowls with 10 and 4 beans, one heap of 14 beans, two bowls with 7 beans each.',
-                'Bars for the beans in two bowls: 16 and 0, 12 and 4, 10 and 6, 9 and 7. A dashed line at 8',
+                'Bars for the beans in two bowls: 32 and 0, 24 and 8, 20 and 12, 18 and 14. A dashed line at 16',
                 'The plate of machine 2, and the product of the plates of x − 1 and x − 2 with a single −1',
                 'Eight dials in a row show 0 0 1 0 1 0 1 0. The pairs 5, 6 and 7, 8 have their own colours',
-                'Six boxes: press and write, the first sum 0, cut it in factors, rooms, all factors different, if not',
+                'Six boxes: press and write, the first sum 0, cut it in factors, rooms, all factors x − c and different, if not',
                 'The draughtswoman before a curtain. A push on dial 3 is heard for three beats, one on dial 4 for one']),
     'vi': dict(
         pour='đổ chung', share='chia đều', beat='nhịp', left='trái', right='phải', machine='máy 2', after='vẫn kêu ù ù', dial='mặt số', rooms=['mặt số 1 đến 4', 'mặt số 5, 6', 'mặt số 7, 8'],
         rows=['đẩy vào mặt 3', 'đẩy vào mặt 4'], silence='im', start='cú đẩy', beats=['sau 1', 'sau 2', 'sau 3'],
-        road=[('Bấm và chép', 'các số đọc'), ('Tổng đầu tiên bằng 0', 'công thức ngắn nhất'), ('Tách thành nhân tử', 'bằng phép chia'), ('Các phòng', 'mỗi phần một phòng'), ('Nhân tử khác nhau?', 'máy chỉ biết nhân'), ('Nếu không', 'S và N')],
+        road=[('Bấm và chép', 'các số đọc'), ('Tổng đầu tiên bằng 0', 'công thức ngắn nhất'), ('Tách thành nhân tử', 'bằng phép chia'), ('Các phòng', 'mỗi phần một phòng'), ('x − c, khác nhau cả?', 'máy chỉ biết nhân'), ('Nếu không', 'S và N')],
         titles=['Hai bát có 10 và 4 hạt đậu, một đống 14 hạt, rồi hai bát mỗi bát 7 hạt.',
-                'Các cột là số đậu trong hai bát: 16 và 0, 12 và 4, 10 và 6, 9 và 7. Đường đứt nét ở số 8',
+                'Các cột là số đậu trong hai bát: 32 và 0, 24 và 8, 20 và 12, 18 và 14. Đường đứt nét ở số 16',
                 'Ma trận của máy 2, và tích của hai ma trận x − 1 và x − 2 chỉ còn một số −1',
                 'Tám mặt số xếp hàng hiện 0 0 1 0 1 0 1 0. Cặp 5, 6 và cặp 7, 8 có màu riêng',
-                'Sáu ô: bấm và chép, tổng đầu tiên bằng 0, tách thành nhân tử, các phòng, nhân tử khác nhau, nếu không',
+                'Sáu ô: bấm và chép, tổng đầu tiên bằng 0, tách thành nhân tử, các phòng, các nhân tử x − c khác nhau cả, nếu không',
                 'Bà họa viên đứng trước tấm rèm. Đẩy vào mặt số 3 thì nghe được ba nhịp, vào mặt số 4 thì một nhịp']),
 }
 
@@ -62,9 +62,9 @@ def bowls(t, num):
 
 def bars(t, num):
     s = Sheet(700, 320)
-    base, unit = 262, 13.5
+    base, unit = 262, 6.75
     for n in range(4):
-        for k, v in enumerate(go(QUARTER, (16, 0), n)):
+        for k, v in enumerate(go(QUARTER, (32, 0), n)):
             x, h = 90 + 155 * n + 62 * k, float(v) * unit
             if h:
                 s.rect(x, base - h, 54, h, (BLUE, ORANGE)[k], None, 1, 2, .55)
@@ -73,8 +73,8 @@ def bars(t, num):
         s.text(117 + 155 * n, 282, t['left'], BLUE, size=14)
         s.text(179 + 155 * n, 282, t['right'], ORANGE, size=14)
     s.line(60, base, 680, base, INK, 2)
-    s.line(60, base - 8 * unit, 680, base - 8 * unit, GREY, 2, '7 6')
-    s.text(46, base - 8 * unit + 6, '8', '#666', size=16)
+    s.line(60, base - 16 * unit, 680, base - 16 * unit, GREY, 2, '7 6')
+    s.text(42, base - 16 * unit + 6, '16', '#666', size=16)
     return s
 
 
