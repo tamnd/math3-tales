@@ -13,12 +13,14 @@ You need some sheets of paper, a pencil, two crayons and somebody to play with. 
 
 ### The hidden number
 
-Each story has lost a number. Listen first, then look at the strip: is the whole hidden, or a part of it? Do not trust the words too much. Somebody can give something away in a story, and still you have to add.
+Each story has lost a number. The first four stories need one strip. Ask there: is the whole hidden, or a part of it?
+
+The last two stories compare two animals or two people. They need two strips, and both are pushed to the wall. Ask there: which strip is longer, and what sticks out?
 
 ::: {.play #hidden-number}
-![34 gulls are here, and 25 more come. Which number is hidden?](figs/01-en.svg)
+![An example: 40 boats lie in the harbour, and 15 more come. Which number is hidden?](figs/01-en.svg)
 
-**On the table.** One player reads a story from the table. The other draws a strip for it, writes the two numbers on it and a question mark where a number is missing. Then say "add" or "take away". Only after that, work it out together.
+**On the table.** One player reads a story from the table. The other draws one strip for it, or two strips if the story compares. Write the two numbers on them, and a question mark where a number is missing. Then say "add" or "take away". Only after that, work it out together.
 
 | The story | The question |
 | --- | --- |
@@ -37,11 +39,11 @@ This is a game for two. One makes the strip, and the other finds its story.
 ![One number is under the hand. What could the story be about?](figs/02-en.svg)
 
 - Write the numbers from 1 to 20 on small slips, and turn the slips over. The younger one begins as the strip maker.
-- The strip maker draws two slips. These are the two parts. Draw a strip with these parts, write both numbers on it, and the whole above it.
-- Now the strip maker lays a hand on one of the three numbers.
+- The strip maker draws two slips. These are the two parts. The other one now looks away.
+- The strip maker draws a strip with these parts, writes both numbers on it, and the whole above it. Then a hand goes on one of the three numbers, and the other one may look.
 - The other one tells a story for the strip. It must end with a question about the hidden number.
 - Ask each other: "Does it fit the strip?" If it does not fit, change the story until it does.
-- The story teller says the hidden number, and the hand goes away. Then you swap.
+- The story teller says the hidden number, and the hand goes away. Put the two slips back, face down, and mix them all. Then you swap.
 
 No animal and no thing may come twice. The game is over when six strips have their stories. Then choose together the one that you want to tell at supper.
 
@@ -57,14 +59,6 @@ If you like large numbers, write 10, 20, 30 and so on up to 100 on the slips.
 
 On another day somebody takes a strip out of the box without looking. They tell a story for the front, and then they turn it over. Is it the same story? It hardly ever is, and both can be right.
 
-### For the grown-up
-
-**One sitting.** One thing is enough for an evening: two stories from the play, the game, the box or two puzzles. Puzzles 1 and 2 need only the pictures and some counting. Puzzles 6, 7 and 8 have two steps, and they can wait.
-
-**The usual mistake.** Your child may listen for one word: "more" is add, "away" is take away. In the third, the fourth and the sixth story of the play this goes wrong. Do not explain it before. Let the strip show it, and ask: "Is the whole hidden, or a part?"
-
-**How exact?** A strip that one draws by hand is never exactly right, and it does not have to be. It is enough that the longer part has the larger number.
-
 ## Puzzles
 
 **1. The cat on the strip.** This strip has 12 squares. How many squares lie under Euclid and his cushion?
@@ -75,7 +69,7 @@ On another day somebody takes a strip out of the box without looking. They tell 
 
 ![Two strips of squares that are all of one size.](figs/05-en.svg)
 
-**3. Three stories, three strips.** Which strip belongs to which story? And what is the number for each question mark?
+**3. Three stories, three pictures.** Which picture belongs to which story? And what is the number for each question mark?
 
 - Oliver has 50 shells. He gives 18 of them to Alice. How many does he keep?
 - Oliver has 50 shells, and Alice has 18. How many do they have together?
@@ -83,32 +77,44 @@ On another day somebody takes a strip out of the box without looking. They tell 
 
 ![The same two numbers lie here three times.](figs/06-en.svg)
 
-**4. A strange report.** "There were 30 biscuits in the tin, and I ate 45 of them," writes the ship's boy. Can you draw a strip for this story?
+**4. A strange report.** "There were 30 biscuits in the tin, and I ate 45 of them," writes the ship's boy. Two strips show what he says. What is wrong?
 
 ![The upper strip is the tin. The lower strip is what he ate.](figs/07-en.svg)
 
-**5. William's nails.** William has 75 nails. That is 28 more than Nell has. How many nails does Nell have? Show first which strip is William's.
+**5. William's nails.** William has 75 nails. That is 28 more than Nell has. How many nails does Nell have? Show first which strip is William's, and where the 75 belongs.
 
 ![A hammer lies here, but it lies beside both strips.](figs/08-en.svg)
 
 **6. Backwards in the boat.** Some people sit in Abel's boat. At the first landing 12 get off. At the second landing 9 get on. Now there are 30 people in the boat. How many were there at the start?
 
+![Begin with the 30, and go back.](figs/09-en.svg)
+
 **7. Three in one strip.** Nell, William and Alice have 90 buttons together. Nell has 40. William has 12 fewer than Nell. Alice has the rest. How many does she have?
 
-![Which question mark can you find first?](figs/09-en.svg)
+![Which question mark can you find first?](figs/10-en.svg)
 
-**8. Two strips, one riddle.** Two strips are 50 together, and one of them is 10 longer than the other. How long is each?
+**8. Two strips, one riddle.** End to end, two strips are 50 squares long. One of them is 10 squares longer than the other. How long is each?
 
-![What happens if you fold the 10 away?](figs/10-en.svg)
+![What happens if you fold the 10 away?](figs/11-en.svg)
+
+## For the grown-up
+
+**One sitting.** One thing is enough for an evening: two stories from the play, the game, the box or two puzzles. Puzzles 1 and 2 need only the pictures and some counting. Puzzles 6, 7 and 8 have two steps, and they can wait.
+
+**Who tears the strips?** Your child can do it, and no scissors are needed. Fold the sheet where you want to tear it, and press the fold hard. It is good to have ten strips ready before the game begins.
+
+**The usual mistake.** Your child may listen for one word: "more" is add, "away" is take away. In the last four stories of the play this goes wrong. Do not explain it before. Let the strip show it. In the third and the fourth story ask: "Is the whole hidden, or a part?" In the fifth and the sixth story nobody puts anything together, so ask: "Which strip is longer?" The longer strip is as long as the shorter one and the piece that sticks out.
+
+**How exact?** A strip that one draws by hand is never exactly right, and it does not have to be. It is enough that the longer part has the larger number.
 
 ## The notebook of the chapter
 
 | The picture | What it says |
 | --- | --- |
-| The pot of ink that is half empty | A strip stands for a number: long for more, short for less. |
+| The two strips end to end | A strip stands for a number: long for more, short for less. |
 | The button under the cupboard | Look for the whole first. If a part is hidden, take away. |
 | The cat between the strip and the wall | Let both strips start at the same place. The piece that sticks out is the difference. |
-| The kite at the chimney | After the first step, ask if the story is over. |
+| The kite among the gulls | After the first step, ask if the story is over. |
 | The king and his pies | Hide one of the three numbers, and you have a question. |
 
 ::: {.verse}
@@ -131,5 +137,5 @@ Somebody knocks. It is William, and he needs a strip too. But his strip must be 
 
 **Answer to "Story maker".** In the picture the whole is 20 and one part is 12, so 8 is under the hand. One story is: 20 frogs sit at the pond, and 12 of them jump in. How many are still sitting there?
 
-**Answers to the puzzles.** 1. Five. You see 4 and 3, that is 7, and 12 take away 7 is 5. 2. No. A has 11 squares and B has 9. B only starts further to the right. 3. The first story belongs to C, and 32 is missing. The second belongs to A, and 68 is missing. The third belongs to B, and 32 is missing. 4. No. What he ate is a part of the tin, and a part cannot be longer than the whole. Perhaps he ate 15, and perhaps he was hungry when he wrote it. 5. William has more, so the longer strip is his. Nell has 75 − 28 = 47 nails. 6. Go backwards. Before the second landing there were 30 − 9 = 21 people, and before the first landing 21 + 12 = 33. 7. First William: 40 − 12 = 28. Nell and William have 40 + 28 = 68 together, so Alice has 90 − 68 = 22 buttons. 8. Fold the 10 away. Then 40 is left for two strips of one length, and each is 20. So one is 20 long and the other is 30.
+**Answers to the puzzles.** 1. Five. You see 4 and 3, that is 7, and 12 take away 7 is 5. 2. No. A has 11 squares and B has 9. B only starts further to the right. 3. The first story belongs to picture C, and 32 is missing. The second belongs to A, and 68 is missing. The third belongs to B, and 32 is missing. 4. What he ate is a part of the tin, and a part cannot be longer than the whole. Perhaps he ate 15, and perhaps he was hungry when he wrote it. 5. William has more, so the longer strip is his, and the 75 belongs to the whole of it. Nell has 75 − 28 = 47 nails. 6. Go backwards. Before the second landing there were 30 − 9 = 21 people, and before the first landing 21 + 12 = 33. 7. First William: 40 − 12 = 28. Nell and William have 40 + 28 = 68 together, so Alice has 90 − 68 = 22 buttons. 8. Fold the 10 away. Then 40 squares are left for two strips of one length, and each has 20. So one strip is 20 squares long, and the other is 30 squares long.
 :::

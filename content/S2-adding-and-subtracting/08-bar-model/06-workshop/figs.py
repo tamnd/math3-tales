@@ -1,4 +1,4 @@
-"""The pictures of the workshop of S2 chapter 8: the play with the hidden number, the game, the box, and seven puzzles.
+"""The pictures of the workshop of S2 chapter 8: the play with the hidden number, the game, the box, and eight puzzles.
 
 The asserts hold the answers that the text gives.
 """
@@ -7,12 +7,15 @@ from pathlib import Path
 
 sys.path.append(str(Path(__file__).parents[1]))
 from floor import hammer, hand, paper_sheet, pencil, studio, table_top
+from landing import ferry_side
 from lane import CREAM, INK, RED, WOOD, euclid_asleep, strips
-from sheet import both
+from sheet import Sheet, both
 
 ADD = [(34, 25, 59), (32, 16, 48), (30, 17, 47)]             # the play: part, part, whole
 TAKE = [(80, 35, 45), (63, 27, 36), (64, 41, 23)]
 assert all(a + b == c for a, b, c in ADD) and all(a - b == c for a, b, c in TAKE)
+EXAMPLE = (40, 15)                                           # the picture over the play is no story of the play
+assert EXAMPLE not in [pair[:2] for pair in ADD]
 GAME = (12, 8)
 assert sum(GAME) == 20
 LONG, LEFT, RIGHT = 12, 4, 3                                 # puzzle 1
@@ -32,14 +35,16 @@ SHORT = (PAIR - MORE) // 2
 assert (WILL, ALICE) == (28, 22) and SHORT == 20 and 2 * SHORT + MORE == PAIR
 
 TEXT = {
-    'en': dict(play='A strip of two parts. 34 is white, the blue part has 25, and the whole has a question mark', game='A strip lies on a table. One hand covers the number on its blue part, and the white part says 12. The bracket over both says 20',
+    'en': dict(play='A strip of two parts. 40 is white, the blue part has 15, and the whole has a question mark', game='A strip lies on a table. One hand covers the number on its blue part, and the white part says 12. The bracket over both says 20',
                make='A strip with a question mark, the same strip from behind with lines of writing, and a box full of strips', cat='A strip of squares. Euclid the cat sleeps on it and hides some squares in the middle', start='Two strips of squares, A and B. The strip B starts further to the right',
-               three='Three pictures of strips. In A 50 and 18 lie end to end. In B the strips 50 and 18 lie below each other. In C the strip is 50 long, and 18 of it is folded under', eats='A strip for 30 biscuits, and below it a longer strip for 45 biscuits', nails='Two strips start at one wall. The upper one is longer, and the piece that sticks out says 28. A hammer lies beside them',
-               parts='A strip of three parts, with the whole 90. The first part is 40, and the other two have question marks', pair='Two strips start at one wall. The lower one is longer by a piece that says 10'),
-    'vi': dict(play='Một băng giấy gồm hai phần. Phần trắng 34, phần xanh 25, chỗ tất cả có dấu hỏi', game='Băng giấy nằm trên bàn. Một bàn tay che số ở phần xanh, phần trắng ghi 12. Dấu ngoặc phía trên ghi 20',
-               make='Một băng giấy có dấu hỏi, mặt sau băng giấy có mấy dòng chữ, và một chiếc hộp đầy băng giấy', cat='Một băng giấy gồm các ô vuông. Mèo Euclid nằm ngủ ở trên, che mất mấy ô ở giữa', start='Hai băng giấy A và B gồm các ô vuông. Băng B bắt đầu lùi sang bên phải',
-               three='Ba hình vẽ băng giấy. Ở A, 50 và 18 nối đầu nhau. Ở B, băng 50 và băng 18 nằm trên dưới. Ở C, băng dài 50, một phần 18 đã gập đi', eats='Một băng cho 30 chiếc bánh, bên dưới là một băng dài hơn cho 45 chiếc bánh', nails='Hai băng giấy cùng bắt đầu sát tường. Băng trên dài hơn, khúc thừa ra ghi 28. Bên cạnh có cái búa',
-               parts='Một băng giấy ba phần, tất cả là 90. Phần đầu là 40, hai phần kia có dấu hỏi', pair='Hai băng giấy cùng bắt đầu sát tường. Băng dưới dài hơn, khúc thừa ra ghi 10'),
+               three='Three pictures of strips. In A 50 and 18 lie end to end. In B the strips 50 and 18 start at one wall, and the piece of the 50 that sticks out has a question mark. In C the strip is 50 long, and 18 of it is folded under', eats='A strip for 30 biscuits, and below it a longer strip for 45 biscuits', nails='Two strips start at one wall. The upper one is longer, and the piece that sticks out says 28. A hammer lies beside them',
+               parts='A strip of three parts, with the whole 90. The first part is 40 for Nell, and the parts of William and Alice have question marks', pair='Two strips start at one wall. The lower one is longer by a piece that says 10',
+               trip='A boat, drawn three times, sails past two landings. At the first landing 12 get off, at the second 9 get on. At the end the boat says 30, and before that it has question marks'),
+    'vi': dict(play='Một băng giấy gồm hai phần. Phần trắng 40, phần xanh 15, chỗ số tất cả có dấu hỏi', game='Băng giấy nằm trên bàn. Một bàn tay che số ở phần xanh, phần trắng ghi 12. Dấu ngoặc phía trên ghi 20',
+               make='Một băng giấy có dấu hỏi, mặt sau băng giấy có mấy dòng chữ, và một chiếc hộp đầy băng giấy', cat='Một băng giấy gồm các ô vuông. Mèo Euclid nằm ngủ ở trên, che mất mấy ô ở giữa', start='Hai băng giấy A và B gồm các ô vuông. Băng B nằm lệch sang bên phải',
+               three='Ba hình vẽ băng giấy. Ở A, 50 và 18 nối đầu nhau. Ở B, băng 50 và băng 18 cùng bắt đầu sát tường, khúc thừa ra của băng 50 có dấu hỏi. Ở C, băng dài 50, một phần 18 đã gập đi', eats='Một băng cho 30 chiếc bánh, bên dưới là một băng dài hơn cho 45 chiếc bánh', nails='Hai băng giấy cùng bắt đầu sát tường. Băng trên dài hơn, khúc thừa ra ghi 28. Bên cạnh có cái búa',
+               parts='Một băng giấy ba phần, tất cả là 90. Phần đầu là 40, của Nell. Phần của William và phần của Alice có dấu hỏi', pair='Hai băng giấy cùng bắt đầu sát tường. Băng dưới dài hơn, khúc thừa ra ghi 10',
+               trip='Một chiếc đò được vẽ ba lần, đi qua hai bến. Ở bến thứ nhất 12 người lên bờ, ở bến thứ hai 9 người lên đò. Cuối cùng trên đò ghi 30, trước đó là các dấu hỏi'),
 }
 
 
@@ -55,7 +60,7 @@ def wall(s, x, y, h):
 def draw(lang, t, num):
     # 1: the play
     s = paper_sheet(210)
-    strips(s, 55, 96, ADD[0][:2], 10, h=70, whole='?', size=32)
+    strips(s, 75, 96, EXAMPLE, 10, h=70, whole='?', size=32)
     s.save('01', lang, t['play'])
 
     # 2: the game
@@ -101,10 +106,11 @@ def draw(lang, t, num):
         s.text(34, y, name, size=28, bold=True)
     strips(s, 84, 84, SHELLS, u, h=54, whole='?', size=28)
     wall(s, 84, 190, 148)
-    strips(s, 84, 200, [SHELLS[0]], u, h=54, size=28)
+    strips(s, 84, 200, [SHELLS[0]], u, labels=[''], h=54, size=28)
+    s.line(84 + SHELLS[1] * u, 202, 84 + SHELLS[1] * u, 252, INK, 2, dash='5 6')          # as far as the other strip goes
+    s.text(84 + sum(SHELLS) * u / 2, 237, '?', size=30, bold=True)
+    s.text(84 + SHELLS[0] * u + 14, 237, str(SHELLS[0]), size=28, bold=True, at='start')
     strips(s, 84, 272, [SHELLS[1]], u, h=54, size=28, colours=(1,))
-    s.path(f'M{84 + SHELLS[1] * u} 274 H{84 + SHELLS[0] * u} V324 H{84 + SHELLS[1] * u}', stroke=INK, width=2.4, opacity=0, extra='stroke-dasharray="8 6"')
-    s.text(84 + sum(SHELLS) * u / 2, 309, '?', size=30, bold=True)
     strips(s, 84, 416, [SHELLS[0] - SHELLS[1], SHELLS[1]], u, labels=['?', str(SHELLS[1])], h=54, folded=(1,), whole=SHELLS[0], size=28)
     s.save('06', lang, t['three'])
 
@@ -117,22 +123,40 @@ def draw(lang, t, num):
     # 8: nails
     s = paper_sheet(230)
     wall(s, 90, 20, 190)
-    strips(s, 90, 40, [NAILS - EXTRA, EXTRA], 7, labels=['', str(EXTRA)], h=62, size=30, colours=(2, 2))
+    strips(s, 90, 40, [NAILS - EXTRA, EXTRA], 7, labels=['', str(EXTRA)], h=62, size=30, colours=(0, 0))
     strips(s, 90, 132, [NAILS - EXTRA], 7, labels=[''], h=62)
     s.add(hammer(570, 166, 1.9))
     s.save('08', lang, t['nails'])
 
-    # 9: three parts
-    s = paper_sheet(200)
-    strips(s, 35, 90, [NELL, WILL, ALICE], 7, labels=[str(NELL), '?', '?'], h=66, whole=ALL, size=32, colours=(0, 2, 1))
-    s.save('09', lang, t['parts'])
+    # 9: the boat at two landings
+    s = Sheet(700, 250)
+    s.rect(0, 0, 700, 250, '#bfe0ec')
+    s.path('M0 0 H700 V58 Q560 70 420 60 T140 62 T0 56 Z', fill='#a9c58f')
+    for x, n, up in ((222, OFF, True), (478, ON, False)):
+        s.rect(x - 34, 46, 68, 74, WOOD, INK, 2, r=3)
+        s.arrow(x - 14, 112 if up else 56, x - 14, 56 if up else 112, INK, 4, head=14)
+        s.text(x + 13, 94, str(n), size=28, bold=True)
+    for x in (222, 478):
+        s.arrow(x - 24, 196, x + 24, 196, '#fff', 4, head=14)
+    for x, n in ((95, '?'), (350, '?'), (605, str(BOAT))):
+        s.add(ferry_side(x, 200, .62))
+        s.rect(x - 30, 148, 60, 42, CREAM, INK, 2, r=5)
+        s.text(x, 180, n, size=30, bold=True)
+    s.save('09', lang, t['trip'])
 
-    # 10: a pair
+    # 10: three parts
+    s = paper_sheet(210)
+    _, *ends = strips(s, 35, 76, [NELL, WILL, ALICE], 7, labels=[str(NELL), '?', '?'], h=66, whole=ALL, size=32, colours=(0, 2, 1))
+    for who, x0, x1 in zip(('Nell', 'William', 'Alice'), (35, *ends), ends):
+        s.text((x0 + x1) / 2, 176, who, size=24)
+    s.save('10', lang, t['parts'])
+
+    # 11: a pair
     s = paper_sheet(230)
     wall(s, 110, 20, 190)
     strips(s, 110, 40, [SHORT], 16, labels=['?'], h=62, size=32)
     strips(s, 110, 132, [SHORT, MORE], 16, labels=['', str(MORE)], h=62, size=32, colours=(1, 1))
-    s.save('10', lang, t['pair'])
+    s.save('11', lang, t['pair'])
 
 
 both(draw, TEXT)
