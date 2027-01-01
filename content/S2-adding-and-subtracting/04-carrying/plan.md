@@ -27,7 +27,7 @@ The mistakes go round: Alice in 4.1, Magnus in 4.2, Oliver in 4.3, Alice in 4.4.
 
 ## 4.4 Nowhere to Put It Down / Bê mà không biết đặt đâu
 
-- First sight: only two trays are on the table, and Magnus walks round it with a hundred. Numbers: 85 + 47 = 132, then 365 + 35 = 400. The mistakes give 32, 122 and 390.
+- First sight: only two trays are on the table, and Magnus walks round it with a hundred. Numbers: 85 + 47 = 132, then 365 + 35 = 400. The mistakes give 32 and 122.
 - Question: where is the place of the big bundle? The hand finds the bundle on the edge, ties two times, and brings a new tray.
 - Sentence: Look on the edge before you count. / Ngó mép khay rồi hãy đếm.
 - Pictures: 1 will two trays do; 2 how many bundles, with the one on the edge; 3 where can he put it; 4 the third tray is there; 5 has everything a place; 6 which trays are empty; 7 three plates at home.

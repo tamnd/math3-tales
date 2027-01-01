@@ -23,7 +23,7 @@ Chín bó đã nằm, còn thừa ba bó. Chuyện này Oliver biết rồi. Đ�
 
 *Vẫn trò ấy, dịch sang trái một khay.*
 
-Cậu lấy một sợi dây đỏ. Dây đỏ chỉ vừa một bó. Muốn buộc mười bó phải có sợi dây thật dài, sợi dây xanh. Alice mở hộp dây xanh, ngó vào. Rồi cô bé dốc ngược cái hộp.
+Cậu lấy một sợi dây đỏ. Dây đỏ chỉ vừa một bó. Muốn buộc mười bó phải có sợi dây thật dài, sợi dây xanh. Alice mở hộp dây xanh, ngó vào. Rồi cô bé ngó cả xuống gầm hộp.
 
 ![Hộp trống rỗng. Em có thấy thứ gì khác vừa dài vừa xanh không?](figs/03-vi.svg)
 

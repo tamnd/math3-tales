@@ -23,7 +23,7 @@ Nine lie and three are left over. Oliver knows that. When ten rods lie together,
 
 *The same game, one tray to the left.*
 
-He takes a red band. It is just long enough for one bundle. For ten bundles one needs a long band, a blue one. Alice opens the box of blue bands and looks in. Then she turns it upside down.
+He takes a red band. It is just long enough for one bundle. For ten bundles one needs a long band, a blue one. Alice opens the box of blue bands and looks in. Then she looks under the box too.
 
 ![The box is empty. Do you see something else that is long and blue?](figs/03-en.svg)
 
