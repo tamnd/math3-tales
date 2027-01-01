@@ -53,7 +53,7 @@ Trên xe còn thiếu một người khách. Có ai đó đã trèo lên bàn c�
 
 ![Ai được cẩu lên sau cùng? Vì sao?](figs/07-vi.svg)
 
-4400. Cả ngày hôm nay chưa có chiếc nhãn nào ngắn đến thế. Cô Ulla nhìn nhãn, khẽ thở dài. Còn mèo Euclid thì ngồi trên nóc xe, chỗ ngắm cảnh đẹp nhất.
+Trên nhãn ghi 4400. Cả ngày hôm nay chưa có chiếc nhãn nào ngắn đến thế. Cô Ulla nhìn nhãn, khẽ thở dài. Còn mèo Euclid thì ngồi trên nóc xe, chỗ ngắm cảnh đẹp nhất.
 
 ::: {.verse}
 **Số nào lớn hơn?**

@@ -53,7 +53,7 @@ One is still missing on the cart. Somebody has climbed on the scale and fallen a
 
 ![Who goes up last, and why?](figs/07-en.svg)
 
-4400. That is the shortest label of the whole day. Ulla sighs a little as she looks at it. Euclid the cat rides on top of the cart and has the best view.
+The label says 4400. That is the shortest label of the whole day. Ulla sighs a little as she looks at it. Euclid the cat rides on top of the cart and has the best view.
 
 ::: {.verse}
 **Which Is Greater?**

@@ -29,7 +29,7 @@ Alice looks. She knows that from short numbers. In 52 the ones stand at the righ
 
 ![Count three digits from the ones to the left. Where does the first fold go?](figs/03-en.svg)
 
-*Begin where the ones live.* Alice counts from there: ones, tens, hundreds. Fold. Now it starts again with the thousands: one thousand, ten thousands, a hundred thousands. Fold. What is left is the 3.
+*Begin where the ones live.* Alice counts from there: ones, tens, hundreds. Fold. Now it starts again with the thousands: thousands, ten thousands, hundred thousands. Fold. What is left is the 3.
 
 ![Each piece is a small number. Which three numbers do you see?](figs/04-en.svg)
 
