@@ -1,13 +1,13 @@
 ---
 title: Minus Signs Everywhere
 form: 2
-quote: "I ring because I am offended. The other five ring because they have heard me."
+quote: "I add up to minus thirteen, and then they ask me why I am so loud."
 by: "The bell of column 3, when somebody asked"
 ---
 
-Most bells ring to say that somebody has come. The six bells on the wall of the marble hall rang to complain. They had begun at noon, they did not agree about the time, and there was no door to open that would have made them stop.
+Most bells ring to say that somebody has come. The bells on the wall of the marble hall rang to complain. Two of the six had begun at noon, they did not keep time with each other, and there was no door to open that would have made them stop.
 
-They suited nobody less than Corbren, who keeps the marble run. When he lets a marble go, he takes off his cap and listens until it has come to rest at the bottom, and only then does he put the cap on again. Since noon he had not heard one marble arrive. So he had stood there since noon with his cap in his hand, and his ears were getting cold.
+This suited nobody less than Corbren, who keeps the marble run. When he lets a marble go, he takes off his cap and listens until it has come to rest at the bottom, and only then does he put the cap on again. Since noon he had not heard one marble arrive. So he had stood there since noon with his cap in his hand, and his ears were getting cold.
 
 Under the bells hung a board with nine flaps in three rows and three columns. Each flap has a number on the front, and the same number with the other sign on the back: behind $3$ there is $-3$, and behind $-6$ there is $6$. Each row and each column has a bell and a lever of its own. The bell adds up the three numbers of its line. If the sum is negative, it rings. The lever turns over all three flaps of its line at once, but it is locked while its bell is silent. Only a bell that rings sets its lever free.
 
@@ -25,9 +25,9 @@ Oliver took the nearest lever that was free, the one of row 2. The flaps clatter
 
 The bell of row 2 was silent at once, and for as long as it takes to be pleased with oneself Oliver was pleased. Then column 2 began. It had been as quiet as a column can be, with the sum $11$. But it had a flap in row 2, its $6$ was now a $-6$, and $3-6+2$ is $-1$.
 
-So he pulled column 2. Now row 1 and row 3 rang. He pulled row 1, he pulled row 3, and there was column 1, which had not said a word all day. Whoever repairs a row spoils a column, because each flap belongs to two lines and cannot please one without asking the other.
+So he pulled column 2. Now row 1 and row 3 rang. He pulled row 1, he pulled row 3, and there was column 1, which had not said a word all day. Whoever repairs a row may well spoil a column, because each flap belongs to two lines and cannot turn for one of them alone.
 
-![Figure 3. Oliver's five pulls. The blue line is pulled next, and the orange marks are the bells that ring. After the fifth pull there is none.](figs/03-en.svg)
+![Figure 3. The board at the start and after each of Oliver's five pulls. The blue frame shows the line that he pulls next, and the orange marks are the bells that ring. After the fifth pull there is none.](figs/03-en.svg)
 
 After the fifth pull it was quiet. Corbren lifted one finger, far away a marble clicked, and he put on his cap.
 
@@ -60,13 +60,13 @@ The second pull spoils both. It made more bells ring and it made more minus sign
 
 ## One number for the whole board
 
-Alice had stopped looking at the lines. Each of them cared only for itself, and it was no use asking six offended bells how the board was getting on. She wanted one number that belonged to all nine flaps, so she did the plainest thing one can do with nine numbers. She added them up. At noon the **total of the board** was $T=4$.
+Alice had stopped looking at the lines. Each of them cared only for itself, and it was no use asking an offended bell how the board was getting on. She wanted one number that belonged to all nine flaps, so she did the plainest thing one can do with nine numbers. She added them up. At noon the **total of the board** was $T=4$.
 
 What does a pull do to $T$? It changes three flaps. The other six do not notice. So $T$ changes just as much as the sum of the pulled line, and about this sum we know two things. It was negative, or the lever would have been locked. And it changes its sign, because each of its three numbers does. A line with the sum $-3$ becomes a line with the sum $3$, and then $T$ has grown by $6$. In general:
 
 $$-s\ \longrightarrow\ s,\qquad T\ \longrightarrow\ T+2s\qquad(s>0)$$
 
-![Figure 4. The fourth pull, row 3. The six flaps that are not touched keep their sum, 15. The line goes from −3 to 3, so the total goes from 12 to 18.](figs/04-en.svg)
+![Figure 4. The fourth pull, row 3. The six flaps that are not touched keep their sum, 15. Before the pull, row 3 takes 3 away from it. After the pull, row 3 adds 3. So the total goes from 12 to 18.](figs/04-en.svg)
 
 It does not matter whether the line is a row or a column, or how many bells wake up somewhere else. Here is the same run again, with the total in the last column.
 
@@ -79,13 +79,13 @@ It does not matter whether the line is a row or a column, or how many bells wake
 | 4 | row 3 | −3 | 3 | 18 |
 | 5 | column 1 | −6 | 6 | 30 |
 
-The bells say "better" and "worse" in turn. The total says only "better". A number like this, which belongs to the whole position and changes in one direction only, whatever move the rules allow, is called a **monovariant**. In Chapter 2 we looked for numbers that stay the same at each move. A monovariant is their restless cousin: it may change, but it may never go back.
+The bells say "better" and "worse" in turn. The total says only "better". A number like this, which belongs to the whole position and never goes back, whatever move the rules allow, is called a **monovariant**. In Chapter 2 we looked for numbers that stay the same at each move. A monovariant may change, but only in one direction. It may also stand still at some moves, and we shall meet two in this chapter that do. The total of the board does more than it must: it grows at every pull, and we need this now.
 
 ## Why it cannot go on for ever
 
 "It always grows, so it must stop," said Oliver.
 
-That was half of a reason. The number of days since the pier was built grows too, one each morning, and it has no plans to stop. Something must stand in the way, and here it is a ceiling. Whatever one turns, a flap with a $6$ can give the total at most $6$. If all nine flaps showed their positive side, the total would be
+That was half of a reason. The number of seconds since noon grows too, and it has no plans to stop. Something must stand in the way, and here it is a ceiling. Whatever one turns, a flap with a $6$ can give the total at most $6$. If all nine flaps showed their positive side, the total would be
 
 $$2+3+1+1+6+6+5+2+6=32$$
 
@@ -95,7 +95,7 @@ and more than $32$ it can never be. Nor can it creep towards this ceiling in sma
 
 There is a second reason, and it needs no whole numbers. Each flap shows one of two sides, so there are $2^9=512$ ways in which the board can look. If $T$ grows at each pull, no way of looking can come back, because it would bring its old, smaller total with it. So after at most $511$ pulls nothing is left that one has not seen. That is a much worse bound than $14$, but it also holds for a board full of fractions.
 
-And when it stops, what do we know? It stops only if no lever is free. This means that no bell rings, and so no line has a negative sum. We have found out something about tables of numbers that had nothing to do with bells. **In every table of numbers one can choose whole rows and columns and change their signs so that in the end no row and no column has a negative sum.** Nobody has to guess which lines. One pulls until it is quiet, and the rising number promises that it will be quiet.
+And when it stops, what do we know? It stops only if no lever is free. This means that no bell rings, and so no line has a negative sum. We have found out something about tables of numbers that had nothing to do with bells. **In every table of numbers one can choose whole rows and columns and change their signs so that in the end no row and no column has a negative sum.** This holds for any number $m$ of rows and any number $n$ of columns. The pulled line still turns from $-s$ to $s$, and there are still only finitely many ways for the board to look, $2^{mn}$ of them. Nobody has to guess which lines. One pulls until it is quiet, and the rising number promises that it will be quiet.
 
 ## What the total does not say
 
@@ -111,7 +111,7 @@ And it lives on the rules. Corbren had heard the word "locked" and did not like 
 
 ## The road so far
 
-So this is the sign by which one knows such a problem: each repair in one place does damage in another. Then it is no use to follow the damage round the board. Look for one number for the whole, check what every allowed move does to it, and then look for the ceiling or the floor.
+So this is the sign by which one knows such a problem: a repair in one place can do damage in another. Then it is no use to follow the damage round the board. Look for one number for the whole, check what every allowed move does to it, and then look for the ceiling or the floor.
 
 ![Figure 7. What one has to do, and what each step gives.](figs/07-en.svg)
 
@@ -120,19 +120,21 @@ So this is the sign by which one knows such a problem: each repair in one place 
 
 | Climb any crooked way you please,
 | By twos and fours, or more than these,
-| With bells to the left and bells to the right.
-| I shall not move. I am here all night.
-| You never come down, and I never go,
-| So somewhere you stop. I thought you should know.
+| While bells complain to left and right.
+| I shall not move by day or night.
+| You never fall. I never rise.
+| So you must stop. That's no surprise.
 :::
 
 Corbren screwed the locks on again. In the quiet one could hear a marble in the longest gutter, then two marbles, and then a click, as if one had pushed the other. Can a thing that gets pushed about ever come to rest, if each one that gives way disturbs the next?
 
 ## The mathematical secret
 
-> A **monovariant** of a process is a number that belongs to each position and changes in one direction only, at every move that the rules allow.
+> A **monovariant** of a process is a number that belongs to each position and never goes back. At every move that the rules allow, it changes in one fixed direction or stands still.
 >
-> **Table of numbers.** A move changes all signs in a row or a column with a negative sum $-s$. The total $T$ of the table then grows by $2s$.
+> **To prove that a process stops**, this is not enough. The number must change at every move, or at least it must not be able to stand still for ever. And there must be a reason why it cannot change without end.
+>
+> **Table of numbers.** A move changes all signs in a row or a column with a negative sum $-s$. The total $T$ of the table then grows by $2s$, so it never stands still.
 >
 > **Why it ends.** $T$ is never larger than $A$, the sum of the numbers without their minus signs. If all numbers are whole, each move adds at least $2$, so there are at most $\dfrac{A-T}2$ moves from a table with the total $T$.
 >
@@ -146,10 +148,10 @@ The arrow in the story says "becomes". The sum of a number without its minus sig
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Monovariant | The total under six quarrelling bells | See progress that no single line shows |
+| Monovariant | The total of the board under the six bells | See progress that no single line shows |
 | Check the move | Six flaps do not notice | Know that it grows each time, and not only in the examples |
 | Ceiling and least step | A stair under a ceiling | Promise the end, and a bound for the number of moves |
-| No position comes back | 512 faces of one board | Promise the end also for fractions |
+| No position comes back | One board, 512 ways to look | Promise the end also for fractions |
 | What it does not say | Two silent boards, 30 and 10 | Not to take the end for the best place |
 
 ## Think about it

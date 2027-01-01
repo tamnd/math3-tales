@@ -73,6 +73,16 @@ if __name__ == '__main__':
     all_pairs = [a + b for a, b in combinations('ABCD', 2)]
     for choice in product((0, 1), repeat=6):
         check('ABCD', [p for p, c in zip(all_pairs, choice, strict=True) if c])
+    # another order from the same start ends with three pairs inside, and among all 128 ways the rest has 2, 3 or 4
+    b = LEFT
+    for m in 'ABF':
+        assert m in restless(b)
+        b = hop(b, m)
+    assert not restless(b) and len(inside(b)) == 3
+    every = [''.join(m for m, c in zip(NAMES, choice, strict=True) if c) for choice in product((0, 1), repeat=7)]
+    assert {len(inside(w)) for w in every if not restless(w)} == {2, 3, 4} and min(len(inside(w)) for w in every) == 2
+    # the fourth hop: C leaves D, E, G and comes to A, B
+    assert set(inside(RUN[3])) - set(inside(RUN[4])) == {'CD', 'CE', 'CG'} and set(inside(RUN[4])) - set(inside(RUN[3])) == {'AC', 'BC'}
     # a wide gate: two marbles that push each other move together, and the number never falls
     left = 'AB'
     for _ in range(10):

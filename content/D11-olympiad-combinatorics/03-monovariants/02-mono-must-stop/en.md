@@ -15,7 +15,7 @@ They lay in two bowls that stood rim to rim, four in the left bowl and three in 
 
 It was late. Corbren is the last one in the hall each evening, and he puts out the lamp only when nothing moves any more, for a marble that rolls in the dark is not found again until spring. Now he sat on his stool beside the two bowls with his coat on. Would he get home today? Would he ever get home?
 
-You can play this with seven slips of paper and two plates. Write a letter on each slip, and copy the list of the lines from Figure 1. Look for a marble that wants to hop, move it over, and begin again.
+You can play this with seven slips of paper and two plates. Write a letter on each slip. The eleven pairs that push each other are AB, AC, AE, BC, BE, CD, CE, CG, DF, EF and FG. Look for a marble that wants to hop, move it over, and begin again.
 
 ## The marble that came back
 
@@ -25,7 +25,7 @@ Alice and Oliver took the marbles one by one. F lay in the right bowl, where D a
 
 Let us call a marble **restless** if the rule sends it over. Oliver thought that rest must come when the restless marbles run out, and so he counted them before each hop. At the start there were five. After F had hopped there were four, and after C there were three. Then E went over, and only one was left. He had already taken Corbren's cap from its hook for him when he saw which one it was. It was C. It had hopped to the right a moment ago, E had come after it, and now it wanted to go back.
 
-![Figure 3. The five hops: F, C, E, C, B. The marble with the dark ring hops next. After the last hop no marble is restless.](figs/03-en.svg)
+![Figure 3. The bowls at the start and after each of the five hops F, C, E, C, B. The marble with the dark ring hops next. After the last hop no marble is restless.](figs/03-en.svg)
 
 C hopped back to the left. There it pushed A and B, who had been lying peacefully, and now two marbles were restless instead of one. Oliver hung the cap on its hook again.
 
@@ -55,13 +55,15 @@ She meant this. A marble alone is not restless. It is restless because of others
 
 What does one hop do to $f$? Only the lines of the marble that hops can change. Say that it is pushed by $a$ marbles in its old bowl and by $b$ marbles in the other one.
 
-![Figure 4. The third hop, seen from marble E. Its three orange lines stretch across and turn grey. Its one grey line comes inside and turns orange.](figs/04-en.svg)
+![Figure 4. The third hop, seen from marble E. Its three orange lines stretch across and turn grey. Its one grey line comes inside and turns orange. D and G are pale, because they have no line to E.](figs/04-en.svg)
 
 The $a$ lines that lay inside now go across. The $b$ lines that went across now lie inside. All other lines stay what they were. So
 
 $$f\ \longrightarrow\ f-a+b,$$
 
-and the rule lets a marble hop only if $a$ is more than $b$. Both are whole numbers, so $f$ falls by at least $1$. A and B may well complain when C comes back. But they are restless because of lines that were counted when C came in.
+and the rule lets a marble hop only if $a$ is more than $b$. Both are whole numbers, so $f$ falls by at least $1$.
+
+And what about the trouble that a marble makes in its new bowl? It is counted already. When C comes back in the fourth hop, its lines to A and B come inside. These are the $b=2$ new quarrels. But for them $a=3$ old ones are over, with D, E and G.
 
 | Hop | Marble | Pushed in its old bowl | Pushed in the other bowl | Pairs inside, $f$ |
 |---|---|---:|---:|---:|
@@ -72,13 +74,13 @@ and the rule lets a marble hop only if $a$ is more than $b$. Both are whole numb
 | 4 | C | 3 | 2 | 3 |
 | 5 | B | 2 | 1 | 2 |
 
-Look at the fourth line. C is back in the bowl where it began, and yet nothing has been undone, because $f$ was $7$ when it left and is $3$ now that it has returned. The marble has come back. The position has not, and it never will.
+Look at the fourth hop in the table. C is back in the bowl where it began, and yet nothing has been undone, because $f$ was $7$ when it left and is $3$ now that it has returned. The marble has come back. The position has not, and it never will.
 
 ![Figure 5. The two counts after each hop. The number of restless marbles goes up once. The number of pairs inside only falls.](figs/05-en.svg)
 
 ## Why Corbren gets home
 
-The number $f$ is a **monovariant**, a number for the whole position that only falls here, whatever hop the rule allows. But does a thing that only falls have to stop?
+The number $f$ is a **monovariant**, and like the total of the board with the bells it never stands still: it falls at every hop. But does a thing that always falls have to stop?
 
 Here it does, for two reasons together. It is a whole number, and it cannot fall below $0$, since nobody can have fewer than no quarrels. From $8$ a whole number can step down at most eight times. So, from this start, Corbren will see at most eight hops, no matter who goes first. Today there were five.
 
@@ -86,7 +88,7 @@ The same reason works far away from marbles:
 
 **If each move makes a whole number smaller, and this number is never negative, then there are at most as many moves as the number says at the start.**
 
-Both halves are needed. Corbren, who was feeling better, had opened a tin and given Oliver a biscuit. There was only this one, so Oliver wanted it to last. He resolved never to eat more than half of what was there. He ate half, and then half of the rest, and then half of that. What was left was
+Take away one of the two conditions, and the promise is gone. Corbren, who was feeling better, had opened a tin and given Oliver a biscuit. There was only this one, so Oliver wanted it to last. He resolved never to eat more than half of what was there. He ate half, and then half of the rest, and then half of that. What was left was
 
 $$1,\quad \frac12,\quad \frac14,\quad \frac18,\quad \frac1{16},\ \ldots$$
 
@@ -106,20 +108,22 @@ This number falls too, and it is never negative. But it is no whole number, and 
 
 | He ate one half, he kept one half,
 |     And halved the half once more.
-| The biscuit never came to naught.
-|     It only came to bore.
+| Each time the piece upon his plate
+|     Was smaller than before.
 |
-| "It's getting less!" "It always does,"
-|     Said Alice, "but how much?
-| A thing can shrink for evermore
-|     And never end as such."
+| "It's getting less!" "It always is,"
+|     Said Alice, "that is clear.
+| But if the bites grow smaller too,
+|     You'll still be here next year."
 :::
 
 ## What lies in the bowls at the end
 
 At the end C, A and F lay in the left bowl, and B, D, E and G in the right one. No marble was restless, so each had at least as many pushers in the other bowl as in its own. Add this up over all seven marbles. Each pair is then counted twice, once from each of its two marbles, both for the pairs inside and for the pairs across. So at least as many pairs go across as lie inside, and this means that **at least half of all pairs are kept apart**. In our bowls it is nine of eleven, and only AC and BE still lie together.
 
-This is more than a game with glass. Put in place of the marbles people who cannot stand each other, and in place of the bowls two tables. Or take plants that steal each other's light, and two flower beds. One can begin with any seating plan, however foolish, and move one unhappy guest at a time. It must come to an end, and then nobody has more enemies at his own table than at the other one.
+The last $f$ need not be the smallest one that the bowls allow. If A hops first, then B and then F, all marbles are at rest after three hops, and $f$ is $3$. The falling number promises rest, and not the best way to divide the marbles.
+
+This is more than a game with glass. Put in place of the marbles people who cannot stand each other, and in place of the bowls two tables. Or take plants that steal each other's light, and two flower beds. If there are chairs enough at both, one can begin with any seating plan, however foolish, and move one unhappy guest at a time. It must come to an end, and then nobody has more enemies at his own table than at the other one.
 
 But "one at a time" is a part of the promise. Alice took two marbles that push each other, laid both into the left bowl, and opened the gate as wide as it would go. Both were restless, so both hopped at the same moment. Now they lay together in the right bowl, were as angry as before, and hopped back.
 
@@ -166,7 +170,7 @@ The sign $\delta$ is the Greek letter delta, and it stands here for the least st
 3. Oliver walks to the door, which is ten metres away. Each step is at least $20$ centimetres long and brings him nearer by its full length. How many steps are there at most, and why does the biscuit not disturb this answer?
 
 ::: {.answers}
-**Answers.** 1. Yes. The number $f$ falls at every hop that the rule allows, and nobody asked who begins. Only the last picture may be another one. 2. No. There are three marbles and two bowls, so two of them lie in the same bowl, and these two push each other. One pair always lies inside. 3. At most $50$, because $1000:20=50$. His distance need not be a whole number, but it falls by at least a fixed amount each time. The bites of the biscuit had no such least size.
+**Answers.** 1. Yes. The number $f$ falls at every hop that the rule allows, and nobody asked who begins. Only the last picture may be another one, and the last $f$ too. 2. No. There are three marbles and two bowls, so two of them lie in the same bowl, and these two push each other. One pair always lies inside. 3. At most $50$, because $1000:20=50$. His distance need not be a whole number, but it falls by at least a fixed amount each time. The bites of the biscuit had no such least size.
 :::
 
 ## History notes

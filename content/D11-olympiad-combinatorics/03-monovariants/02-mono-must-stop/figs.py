@@ -4,7 +4,7 @@ from sums import INSIDE, LEFT, MOVES, PAIRS, RESTLESS, RUN, hop, inside, restles
 
 TEXT = {
     'en': dict(
-        lb='left bowl', rb='right bowl', inside='both in one bowl', across='from bowl to bowl', start='start', hop='hop', own='pushed here by 2', other='pushed here by 1',
+        lb='left bowl', rb='right bowl', inside='both in one bowl', across='from bowl to bowl', start='start', hop='hop', gone='after hop', own='pushed here by 2', other='pushed here by 1',
         before='before', after='after', rest='at rest', f='pairs inside one bowl', r='restless marbles', x='hops', bite='bites', left='what is left',
         e1='3 inside, 1 across', e2='1 inside, 3 across', pair='1 pair inside',
         road=[('Something repeats', 'while it is not in order'), ('One number f', 'the pairs inside'), ('Each move', 'f falls by 1 or more'),
@@ -15,11 +15,11 @@ TEXT = {
                 'Bars for 1, 1/2, 1/4, 1/8, 1/16, 1/32, 1/64', 'Two marbles hop together from the left bowl to the right one and back again',
                 'Five steps: something repeats, one number, each move, a floor, so it stops']),
     'vi': dict(
-        lb='bát trái', rb='bát phải', inside='cùng một bát', across='khác bát', start='lúc đầu', hop='cú nhảy', own='ở đây 2 viên đẩy F', other='ở đây 1 viên đẩy F',
+        lb='bát trái', rb='bát phải', inside='cùng một bát', across='khác bát', start='lúc đầu', hop='cú nhảy', gone='sau cú nhảy', own='ở đây 2 viên đẩy F', other='ở đây 1 viên đẩy F',
         before='trước', after='sau', rest='đã yên', f='số cặp cùng bát', r='số viên bồn chồn', x='số cú nhảy', bite='số lần ăn', left='phần còn lại',
         e1='3 cùng bát, 1 khác bát', e2='1 cùng bát, 3 khác bát', pair='1 cặp cùng bát',
         road=[('Luật lặp lại', 'chừng nào còn chưa ổn'), ('Một con số f', 'số cặp cùng bát'), ('Mỗi nước đi', 'f giảm ít nhất 1'),
-              ('Cái sàn', 'f không dưới số 0'), ('Vậy phải dừng', 'sau nhiều nhất 8 nước')],
+              ('Cái sàn', 'f không xuống dưới 0'), ('Vậy phải dừng', 'sau nhiều nhất 8 nước')],
         titles=['Hai bát với các viên bi A, B, C, E và D, F, G; các đoạn nối là mười một cặp đẩy nhau',
                 'Viên F bị D và G đẩy trong bát mình, bị E đẩy từ bát kia', 'Sáu hình nhỏ của hai bát, từ lúc đầu đến cú nhảy cuối cùng',
                 'Các đoạn nối của viên E trước và sau cú nhảy', 'Hai đường theo số cú nhảy: số viên bồn chồn 5, 4, 3, 1, 2, 0 và số cặp cùng bát 8, 7, 6, 4, 3, 2',
@@ -89,7 +89,7 @@ def film(t, num):
     s = Sheet(700, 690)
     for n, left in enumerate(RUN):
         cx, cy = 176 + n % 2 * 348, 128 + n // 2 * 230
-        s.text(cx, cy - 98, t['start'] if n == 0 else f"{t['hop']} {n}: {MOVES[n-1]}", size=15, bold=n > 0)
+        s.text(cx, cy - 98, t['start'] if n == 0 else f"{t['gone']} {n} ({MOVES[n-1]})", size=15, bold=n > 0)
         bowls(s, cx, cy, 76, 84, 79, left, 12, nxt=MOVES[n] if n < 5 else None)
     return s
 

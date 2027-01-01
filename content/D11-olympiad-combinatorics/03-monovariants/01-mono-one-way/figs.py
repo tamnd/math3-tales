@@ -4,24 +4,24 @@ from sums import CEILING, LINES, OTHER, PULLS, RUN, START, TOTALS, line_sum, rin
 
 TEXT = {
     'en': dict(
-        row='row', col='column', sum='sum', before='before', after='after', start='start', pull='pull', end='silence',
+        row='row', col='column', sum='sum', before='before', after='after', start='start', pull='after pull', end='silence',
         rest='the other six flaps', line='row 3', total='total', ceiling='ceiling 32', x='pulls', least='+2', left='after 5 pulls', right='after 3 pulls',
         road=[('Repair, damage', 'bells come and go'), ('One number', 'the whole board'), ('Check the move', 'total up by 2s'),
               ('Find a ceiling', 'here it is 32'), ('So it stops', 'maybe not at the best')],
         titles=['A board with nine flaps, a bell and a lever at each row and column; the bells of row 2 and column 3 ring',
                 'Row 2 before and after the pull: -1, 6, -6 becomes 1, -6, 6',
                 'Six small boards, one after each pull, with the ringing bells and the line that is pulled next',
-                'Two bars: six flaps with the sum 15 and a line that goes from -3 to 3', 'A stair with the totals 4, 6, 8, 12, 18, 30 under a ceiling at 32',
+                'Two bars of length 15 for six flaps; before the pull row 3 leads 3 back to the total 12, after the pull 3 on to 18', 'A stair with the totals 4, 6, 8, 12, 18, 30 under a ceiling at 32',
                 'Two silent boards with the totals 30 and 10', 'Five steps: repair and damage, one number, check the move, find a ceiling, it stops']),
     'vi': dict(
-        row='hàng', col='cột', sum='tổng', before='trước', after='sau', start='lúc đầu', pull='lần gạt', end='im lặng',
+        row='hàng', col='cột', sum='tổng', before='trước', after='sau', start='lúc đầu', pull='sau lần gạt', end='im lặng',
         rest='sáu ô còn lại', line='hàng 3', total='tổng', ceiling='trần 32', x='số lần gạt', least='+2', left='sau 5 lần gạt', right='sau 3 lần gạt',
         road=[('Sửa đây, hỏng đó', 'chuông im lại kêu'), ('Một con số', 'cho cả tấm bảng'), ('Kiểm tra nước đi', 'tổng tăng 2s'),
               ('Tìm cái trần', 'ở đây là 32'), ('Vậy phải dừng', 'chưa chắc tốt nhất')],
         titles=['Tấm bảng chín ô, mỗi hàng mỗi cột có chuông và cần gạt; chuông hàng 2 và cột 3 đang kêu',
                 'Hàng 2 trước và sau khi gạt: -1, 6, -6 thành 1, -6, 6',
                 'Sáu tấm bảng nhỏ, mỗi tấm sau một lần gạt, có dấu chuông đang kêu và hàng hay cột sắp gạt',
-                'Hai thanh: sáu ô có tổng 15 và một hàng đi từ -3 lên 3', 'Cầu thang các tổng 4, 6, 8, 12, 18, 30 dưới trần 32',
+                'Hai thanh dài 15 cho sáu ô; trước khi gạt, hàng 3 lùi lại 3 đến tổng 12, sau khi gạt thì tiến thêm 3 đến 18', 'Cầu thang các tổng 4, 6, 8, 12, 18, 30 dưới trần 32',
                 'Hai tấm bảng yên lặng có tổng 30 và 10', 'Năm bước: sửa và hỏng, một con số, kiểm tra nước đi, tìm cái trần, phải dừng']),
 }
 
@@ -84,11 +84,11 @@ def one_pull(t, num):
 
 
 def small(s, x, y, board, nxt, t, num, w=42, h=34):
+    grid(s, x, y, w, h, board, num, 15)
     if nxt is not None:
         cells = LINES[nxt]
         a, b = cells[0], cells[-1]
-        s.rect(x + a % 3 * w - 3, y + a // 3 * h - 3, (b % 3 - a % 3 + 1) * w + 6, (b // 3 - a // 3 + 1) * h + 6, BLUE, BLUE, 2.5, 5, .18)
-    grid(s, x, y, w, h, board, num, 15)
+        s.rect(x + a % 3 * w - 2, y + a // 3 * h - 2, (b % 3 - a % 3 + 1) * w + 4, (b // 3 - a // 3 + 1) * h + 4, 'none', BLUE, 4, 6)
     for i in ringing(board):
         if i < 3:
             bell(s, x + 3 * w + 24, y + i * h + h / 2 - 1, True, .8)
@@ -108,19 +108,21 @@ def film(t, num):
 
 
 def two_bars(t, num):
-    s, x0, u = Sheet(700, 210), 190, 22
+    """The line stands under the bar of the six other flaps: before the pull it leads back, after the pull it leads on."""
+    s, x0, u = Sheet(700, 292), 150, 26
     rest = TOTALS[3] - line_sum(RUN[3], 2)
-    for y, b, word in ((40, RUN[3], t['before']), (120, RUN[4], t['after'])):
+    for y, b, word in ((20, RUN[3], t['before']), (162, RUN[4], t['after'])):
         v = line_sum(b, 2)
-        s.text(x0 - 14, y + 23, word, at='end', bold=True)
-        s.bar(x0, y, rest * u, 34, BLUE, .35)
-        s.text(x0 + rest * u / 2 - 20, y + 23, f"{t['rest']}: {num(rest)}")
+        s.text(x0 - 16, y + 23, word, at='end', bold=True)
+        s.rect(x0, y, rest * u, 34, BLUE, BLUE, 1.5, 0, .3)
+        s.text(x0 + rest * u / 2, y + 23, f"{t['rest']}: {num(rest)}")
         a, e = x0 + rest * u, x0 + (rest + v) * u
-        s.rect(min(a, e), y, abs(v) * u, 34, ORANGE, ORANGE, 1.5, 0, .35)
-        s.text((a + e) / 2, y + 23, num(v, sign=True), bold=True)
-        s.line(e, y - 8, e, y + 42, INK, 2.5)
-        s.text(e, y + 60, f"{t['total']} {num(rest + v)}", bold=True)
-        s.text((a + e) / 2 if v > 0 else a + 12, y - 8 if v > 0 else y + 23, t['line'], size=15, at='middle' if v > 0 else 'start')
+        s.line(a, y + 34, a, y + 74, GREY, 1.5, '4 4')
+        s.arrow(a, y + 58, e, y + 58, ORANGE, 5, head=16)
+        s.text((a + e) / 2, y + 49, num(v, sign=True), bold=True)
+        s.text(a + 12 if v < 0 else a - 12, y + 64, t['line'], at='start' if v < 0 else 'end')
+        s.line(e, y - 8, e, y + 80, INK, 2.5)
+        s.text(e, y + 100, f"{t['total']} {num(rest + v)}", bold=True)
     return s
 
 
