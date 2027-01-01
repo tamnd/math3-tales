@@ -46,14 +46,16 @@ assert LEFT | moved(RIGHT, 2, -3) == block(range(1, 7), range(1, 7)) and len(LEF
 
 TEXT = {
     'en': dict(a='A wooden box, and above it four crooked pieces of felt with the letters A, B, C and D', b='Three rows of five squares. Each row lies one square further to the right than the row below it',
-               c='A sheet of 10 rows of 10 squares with three rectangles in it, and two dice that show three and six', d='A square metre of newspaper from above, with pairs of shoes on it',
+               c='A sheet of 10 rows of 10 squares with three rectangles in it, and two dice that show three and six', d='A square metre of newspaper from above, taped to the floor, with pairs of feet in socks on it',
                e='Three rectangles of felt squares, A, B and C', f='Squares of felt, and a toolbox lies on the middle of them', g='A stamp, a door and a plate, and three labels: 300 square centimetres, 2 square metres, 6 square centimetres',
-               h='A cross of green squares', i='A rectangle of green squares with a hole in the middle', j='Two rows of three squares, and one square beside them', k='Four rows of nine squares with a thick line like a stair across them'),
+               h='A cross of green squares', i='A rectangle of green squares with a hole in the middle', j='Loose squares of felt, all over the table', k='Four rows of nine squares with a thick line like a stair across them'),
     'vi': dict(a='Một cái hộp gỗ, phía trên có bốn miếng nỉ méo mó ghi chữ A, B, C và D', b='Ba hàng, mỗi hàng năm ô. Hàng trên lệch sang phải một ô so với hàng dưới',
-               c='Một tờ giấy có 10 hàng, mỗi hàng 10 ô, trên đó có ba hình chữ nhật, và hai con xúc xắc ra ba và sáu', d='Một mét vuông giấy báo nhìn từ trên xuống, trên đó có những đôi giày',
+               c='Một tờ giấy có 10 hàng, mỗi hàng 10 ô, trên đó có ba hình chữ nhật, và hai con xúc xắc ra ba và sáu', d='Một mét vuông giấy báo dán xuống sàn, nhìn từ trên xuống, trên đó có những đôi chân đi tất',
                e='Ba hình chữ nhật ghép bằng ô nỉ, A, B và C', f='Những ô nỉ, chính giữa có một hộp đồ nghề đè lên', g='Con tem, cánh cửa, cái đĩa và ba tấm nhãn: 300 xăng-ti-mét vuông, 2 mét vuông, 6 xăng-ti-mét vuông',
-               h='Một hình chữ thập ghép bằng ô xanh lá', i='Một hình chữ nhật ghép bằng ô xanh lá, ở giữa có lỗ', j='Hai hàng, mỗi hàng ba ô, và một ô đứng riêng', k='Bốn hàng, mỗi hàng chín ô, có một đường đậm hình bậc thang cắt qua'),
+               h='Một hình chữ thập ghép bằng ô xanh lá', i='Một hình chữ nhật ghép bằng ô xanh lá, ở giữa có lỗ', j='Những ô nỉ rời nằm rải rác trên bàn', k='Bốn hàng, mỗi hàng chín ô, có một đường đậm gấp khúc cắt qua'),
 }
+SOCKS = [('#2f6f8f', '#dbe8f3'), ('#b8483a', '#f6d9a8'), ('#5b7b3d', '#dbe8b0'), ('#3b3a36', '#c9c5bc'),
+         ('#e0a92e', '#fff3cf'), ('#7b4f96', '#e5d3ef'), ('#e58fa6', '#fff'), ('#f4f2ec', '#8fb6d6')]
 PIPS = {1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)], 4: [(-1, -1), (1, 1), (-1, 1), (1, -1)],
         5: [(-1, -1), (1, 1), (-1, 1), (1, -1), (0, 0)], 6: [(-1, -1), (-1, 0), (-1, 1), (1, -1), (1, 0), (1, 1)]}
 
@@ -103,7 +105,7 @@ def draw(lang, t, num):
     die(s, 595, 190, 6)
     s.save('03', lang, t['c'])
 
-    # 1 m is 360 wide, so a shoe of 24 cm is 86 long
+    # 1 m is 360 wide, so a foot of 24 cm is 86 long
     s = Sheet(700, 420)
     s.rect(0, 0, 700, 420, '#d9c7a8')
     s.rect(170, 30, 360, 360, '#f4f2ec', INK, 3)
@@ -114,11 +116,13 @@ def draw(lang, t, num):
             s.rect(a + 12, b + 12, 96, 12, '#cfccc3')
             for i in range(11):
                 s.line(a + 12, b + 38 + i * 12, a + (108 if i % 4 else 84), b + 38 + i * 12, '#d5d2ca', 3)
+    for a, b, w, h in ((162, 30, 18, 360), (520, 30, 18, 360), (170, 22, 360, 18), (170, 380, 360, 18)):      # the sticky tape
+        s.rect(a, b, w, h, '#e9cf7a', '#b99b45', 1.4)
     for i, (x, y) in enumerate((x, y) for y in (125, 300) for x in (222, 306, 392, 478)):
-        colour = ('#2f6f8f', '#b85c4a', '#5b6b3d', '#3b3a36')[i % 4]
+        colour, toe = SOCKS[i]
         for d in (-17, 17):
             s.path(f'M{x + d - 11} {y + 24} C{x + d - 17} {y - 20} {x + d - 15} {y - 44} {x + d} {y - 44} C{x + d + 15} {y - 44} {x + d + 17} {y - 20} {x + d + 11} {y + 24} C{x + d + 10} {y + 46} {x + d - 10} {y + 46} {x + d - 11} {y + 24} Z', fill=colour, stroke=INK, width=2.4)
-            s.path(f'M{x + d - 8} {y - 14} H{x + d + 8} M{x + d - 8} {y - 4} H{x + d + 8}', stroke='#fff', width=3)
+            s.add(f'<ellipse cx="{x + d}" cy="{y - 31}" rx="10" ry="9.5" fill="{toe}"/><ellipse cx="{x + d}" cy="{y + 30}" rx="7.5" ry="7" fill="{toe}"/>')
     s.save('04', lang, t['d'])
 
     s = Sheet(700, 250)
@@ -164,8 +168,8 @@ def draw(lang, t, num):
 
     s = Sheet(700, 180)
     cloth(s, '#ead9bd')
-    shape(s, 230, 40, block((1, 2), (1, 2, 3)), 50)
-    s.rect(420, 90, 50, 50, FELT, EDGE, 2)
+    for x, y, turn in ((90, 60, 12), (188, 118, -18), (272, 48, 31), (358, 126, 8), (440, 56, -9), (528, 122, 24), (612, 64, -14)):
+        s.add(f'<rect x="{x - 25}" y="{y - 25}" width="50" height="50" fill="{FELT}" stroke="{EDGE}" stroke-width="2" transform="rotate({turn} {x} {y})"/>')
     s.save('10', lang, t['j'])
 
     s = Sheet(700, 250)
