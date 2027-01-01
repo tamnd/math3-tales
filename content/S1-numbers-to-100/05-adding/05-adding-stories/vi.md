@@ -7,7 +7,7 @@ by: "Chiếc chai"
 
 Trong lưới của bác Ebba có cái gì cưng cứng. Màu xanh. Hóa ra là một cái chai, mà trong chai lại có giấy.
 
-Bác Ebba rút nút chai. Euclid xán lại gần. Theo ý chú, cái gì từ biển lên cũng là phần của chú.
+Bác Ebba rút nút chai. Chú mèo Euclid xán lại gần. Theo ý chú, cái gì từ biển lên cũng là phần của chú. Chú mong có cá.
 
 ![Em đọc lá thư xem. Thư nói chuyện gì nhỉ?](figs/01-vi.svg)
 
@@ -21,7 +21,7 @@ Oliver nhìn quanh bãi cát. Trên hòn đá có hai con cua đang ngồi. Trô
 
 ![Em chỉ xem hai là ai, năm là ai.](figs/02-vi.svg)
 
-Khách tới kia rồi. Lúc đầu có hai con, rồi năm con nữa bò tới. Thế là có bảy con cua. Vậy thư kể chuyện cua.
+Khách tới kia rồi. Lúc đầu có hai con, rồi năm con nữa kéo đến. Thế là có bảy con cua. Vậy thư kể chuyện cua.
 
 "Không, chuyện vịt chứ," Alice nói. "Ra đây tớ chỉ cho."
 
@@ -31,23 +31,23 @@ Hai con vịt đang bơi, năm con ngồi trên cỏ. Lần này chẳng có ai 
 
 "Chuyện nấu canh," bác Ebba nói. "Hai củ hành, năm củ khoai tây."
 
-Oliver hết nhìn người này lại nhìn người kia. Phải có một chuyện đúng thôi chứ! Cậu nhìn vào lá thư. Thư chẳng chê cua, chẳng chê vịt, cũng chẳng chê canh.
+Oliver hết nhìn người này lại nhìn người kia. Chỉ một chuyện đúng thôi chứ! Cậu nhìn vào lá thư. Thư chẳng chê cua, chẳng chê vịt, cũng chẳng chê canh.
 
 Thế thì chuyện nào cũng được à?
 
-"Hai con cua ngồi trên đá," Oliver kể thật nhanh, "rồi sáu con bò tới!"
+"Hai con cua ngồi trên đá," Alice kể thật nhanh, "rồi sáu con nữa kéo đến!"
 
 ![Chuyện này có khớp với lá thư không?](figs/04-vi.svg)
 
-*Hai là ai? Năm là ai?* Hai con thì có rồi. Nhưng sáu con bò tới, mà thư lại viết năm. Một con cua phải đi về. Cua chẳng hiểu vì sao.
+*Hai là ai? Năm là ai?* Hai con thì có rồi. Nhưng những sáu con kéo đến. Oliver chỉ vào lá thư: thư viết năm cơ mà. Một con cua phải đi về. Cua chẳng hiểu vì sao.
 
-Euclid vẫn đang tìm cá. Chú lấy chân gẩy tờ giấy, tờ giấy lật sang mặt sau. Mặt sau cũng có chữ.
+Euclid vẫn mong có cá. Chú lấy chân khều tờ giấy, tờ giấy lật sang mặt sau. Mặt sau cũng có chữ.
 
 ![Bây giờ số nào đứng đầu? Em đếm cua ở bên trái. Rồi đếm cua ở bên phải.](figs/05-vi.svg)
 
-Có người viết số bảy trước. Viết thế cũng được chứ sao. Bên này là tất cả đàn cua. Bên kia là hai con với năm con. Hai bên nhiều bằng nhau.
+Có người viết số bảy trước. Viết thế cũng được chứ sao. Bên trái là cả đàn cua. Bên phải vẫn là đàn cua ấy, vẽ lại lần nữa: hai con với năm con. Hai bên nhiều bằng nhau.
 
-Nhận thư thì phải trả lời. Alice viết, bác Ebba đóng nút chai. Rồi Oliver ném cái chai đi, xa hết sức cậu.
+Nhận thư thì phải trả lời. Alice viết 3 + 1 = 4. Cô bé không nói đó là những ai. Bác Ebba đóng nút chai. Rồi Oliver ném cái chai đi, xa hết sức cậu.
 
 ::: {.verse}
 **Thư từ biển**
@@ -57,16 +57,16 @@ Nhận thư thì phải trả lời. Alice viết, bác Ebba đóng nút chai. R
 | Năm là năm quả dừa khô,
 | Hay năm chiếc tất nhấp nhô dây phơi?
 | Thư im chẳng nói một lời,
-| Hai, năm là những ai, mời kể nghe.
+| Hai, năm, ai đó? Em ơi, kể nào!
 :::
 
-Mà sức Oliver thì ném chẳng được xa. Chiều tối, giáo sư Abel ngồi câu ở cuối cầu tàu, bỗng thấy cần câu nằng nặng.
+Mà sức Oliver thì ném chẳng được xa. Chiều tối, giáo sư Abel đứng câu ở cuối cầu tàu, bỗng thấy cần câu nằng nặng.
 
-![Giáo sư Abel câu được gì? Ba là ai nhỉ, còn một là ai?](figs/06-vi.svg)
+![Giáo sư Abel câu được gì? Còn ai đã ăn cá của giáo sư?](figs/06-vi.svg)
 
-Thư chỉ ghi số. Chuyện là của mình.
+"Chắc là ba người với một con mèo?" giáo sư nói. Thư chỉ ghi số. Chuyện thì giáo sư tự kể.
 
-Cạnh cái xô, có ai đó đang nhìn đi chỗ khác.
+Lúc nãy trong xô có một con cá. Bây giờ cạnh xô chỉ còn bộ xương, mà Euclid thì nhìn đi chỗ khác.
 
 ## Đến lượt em
 
@@ -83,9 +83,9 @@ Em để ý nhé: chuyện của em có đủ các số trong thư không?
 
 ## Bí mật toán học
 
-> Một phép cộng kể được nhiều chuyện. Là ai thì em tự chọn, còn bao nhiêu thì phải theo thư.
+> Một lá thư kể được nhiều chuyện. Hai là ai, năm là ai thì em tự chọn. Còn bao nhiêu thì phải theo thư.
 
-2 + 5 = 7 và 7 = 2 + 5 nói cùng một điều. **Tổng** đứng bên nào của dấu = cũng được, vì dấu ấy chỉ nói: bên này bao nhiêu, bên kia bấy nhiêu.
+Có chuyện thì có ai đó đến thêm. Có chuyện thì ai cũng ở đó sẵn rồi. Cả hai đều là cộng. Còn 2 + 5 = 7 và 7 = 2 + 5 nói cùng một điều. **Tổng** là 7, đứng bên nào của dấu = cũng được. Dấu ấy chỉ nói: bên này bao nhiêu, bên kia bấy nhiêu.
 
 ## Thử nghĩ xem
 
@@ -99,9 +99,9 @@ Em để ý nhé: chuyện của em có đủ các số trong thư không?
 
 ## Dành cho người lớn
 
-**Ý chính.** Một phép cộng là cách ghi ngắn gọn cho rất nhiều chuyện. Có chuyện thì có ai đó đến thêm. Có chuyện thì chẳng ai đi đâu, chỉ có hai loại khác nhau. Cả hai đều là cộng. Bé kể được chuyện cho một phép cộng thì sau này sẽ tìm được phép cộng trong một bài toán có lời, mà việc ấy khó hơn.
+**Ý chính.** Một phép cộng là cách ghi ngắn gọn cho rất nhiều chuyện. Có chuyện thì có ai đó đến thêm. Có chuyện thì chẳng ai đi đâu, chỉ có hai loại khác nhau. Cả hai đều là cộng. Bé đã quen kể chuyện cho 2 + 5 = 7 thì sau này dễ nhận ra phép cộng trong một bài toán có lời.
 
-**Khi bé nhầm.** Có bé kể chuyện rất hay nhưng bỏ quên các số. Đừng ngắt lời bé. Kể xong hãy hỏi: "Hai là ai? Năm là ai?" Nếu chưa có ai là năm thì bé tự sửa lại chuyện. Có bé bảo 7 = 2 + 5 là viết ngược. Hãy đặt bảy cái thìa ở một bên, hai cái và năm cái ở bên kia, rồi hỏi bé hai bên có nhiều bằng nhau không.
+**Khi bé nhầm.** Bé có thể kể chuyện rất hay nhưng bỏ quên các số. Đừng ngắt lời bé. Kể xong hãy hỏi: "Hai là ai? Năm là ai?" Nếu chưa có ai là năm thì bé tự sửa lại chuyện. Bé cũng có thể bảo 7 = 2 + 5 là viết ngược. Hãy đặt bảy cái thìa ở một bên, hai cái và năm cái ở bên kia, rồi hỏi bé hai bên có nhiều bằng nhau không.
 
 **Ngày mai.** Để một mẩu giấy cạnh bát ăn sáng của bé: 2 + 1 = 3. Đừng nói gì cả. Cứ đợi bé kể chuyện.
 

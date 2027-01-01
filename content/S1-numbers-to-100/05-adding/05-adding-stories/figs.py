@@ -10,7 +10,7 @@ from landing import DARK, INK, WOOD, bucket, duck, guest, harbour, waves
 from sheet import Sheet, both
 
 A = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'adding.py'))
-crab, bottle, letter, oar, spoon = (A[n] for n in 'crab bottle letter oar spoon'.split())
+crab, bottle, letter, spoon = (A[n] for n in 'crab bottle letter spoon'.split())
 
 TWO, FIVE, SEVEN = 2, 5, 7
 assert TWO + FIVE == SEVEN
@@ -18,12 +18,15 @@ FRONT, BACK, REPLY = f'{TWO} + {FIVE} = {SEVEN}', f'{SEVEN} = {TWO} + {FIVE}', '
 STONE = [(118, 176), (206, 170)]                                        # the crabs on the stone
 SAND = [(352, 214), (452, 166), (470, 268), (566, 218), (640, 284)]      # the crabs in the sand
 SWIM = [(450, 124), (566, 148)]
-GRASS = [(210, 268), (316, 232), (400, 300), (508, 252), (616, 288)]
+GRASS = [(210, 268), (316, 248), (400, 300), (508, 270), (616, 288)]
 assert len(STONE) == len(SWIM) == TWO and len(SAND) == len(GRASS) == FIVE
 MANY = [(330, 210), (424, 164), (432, 262), (526, 212), (622, 168), (624, 268)]
 assert len(MANY) == 6 and len(STONE) + len(MANY) != SEVEN               # the story that does not fit
 CREW = ['ebba', 'alice', 'oliver'] + ['euclid']
 assert len(CREW) == 3 + 1 == 4
+
+
+BONES = '<path d="M-26 0 H14 M-16 -8 V8 M-6 -10 V10 M4 -11 V11 M-26 0 L-38 -10 M-26 0 L-38 9"/>'                # the fish that was in the bucket
 
 
 def beach(s, water=70):
@@ -44,14 +47,14 @@ def tracks(s, x, y):
 
 
 TEXT = {
-    'en': dict(net='Ebba stands on the landing with a net and a green bottle in it, and below lies the letter: 2 + 5 = 7', crabs='Two crabs sit on a stone, and five crabs walk over the sand towards them',
+    'en': dict(net='Ebba stands on the landing with a net and a green bottle in it, and below lies the letter: 2 + 5 = 7', crabs='Two crabs sit on a stone, and five more crabs walk over the sand towards them',
                ducks='Two ducks swim on the water, and five ducks sit in the grass', many='Two crabs sit on the stone and six walk over the sand, and the letter 2 + 5 = 7 lies beside them',
-               back='The back of the letter says 7 = 2 + 5. Over the 7 are seven crabs, over the 2 two crabs on a stone, and over the 5 five crabs in the sand',
-               catch='Professor Abel has a bottle on his line, and the letter in it says 3 + 1 = 4', bed='Three spoons lie in a row under a small blanket, two more come from the right, and beside them lies a paper with 3 + 2 = 5'),
-    'vi': dict(net='Bác Ebba đứng trên cầu tàu, trong lưới có một cái chai xanh, phía dưới là lá thư: 2 + 5 = 7', crabs='Hai con cua ngồi trên hòn đá, năm con cua bò trên cát đi tới',
-               ducks='Hai con vịt bơi dưới nước, năm con vịt ngồi trên cỏ', many='Hai con cua ngồi trên hòn đá, sáu con bò trên cát, bên cạnh là lá thư 2 + 5 = 7',
-               back='Mặt sau lá thư ghi 7 = 2 + 5. Phía trên số 7 có bảy con cua, trên số 2 có hai con cua ngồi trên đá, trên số 5 có năm con cua trên cát',
-               catch='Giáo sư Abel câu được một cái chai, lá thư trong chai ghi 3 + 1 = 4', bed='Ba cái thìa nằm thành hàng dưới tấm chăn nhỏ, hai cái nữa đi từ bên phải tới, bên cạnh là tờ giấy ghi 3 + 2 = 5'),
+               back='The back of the letter says 7 = 2 + 5. Over the 7 are seven crabs. Over the 2 and the 5 the same crabs are drawn again: two on a stone and five in the sand',
+               catch='Professor Abel has a bottle on his line, and the letter in it says 3 + 1 = 4. Beside his bucket lie the bones of a fish, and the cat looks away', bed='Three spoons lie in a row under a small blanket, two more come from the right, and beside them lies a paper with 3 + 2 = 5'),
+    'vi': dict(net='Bác Ebba đứng trên cầu tàu, trong lưới có một cái chai xanh, phía dưới là lá thư: 2 + 5 = 7', crabs='Hai con cua ngồi trên hòn đá, năm con cua nữa đang đi trên cát tới',
+               ducks='Hai con vịt bơi dưới nước, năm con vịt ngồi trên cỏ', many='Hai con cua ngồi trên hòn đá, sáu con cua nữa ở trên cát, bên cạnh là lá thư 2 + 5 = 7',
+               back='Mặt sau lá thư ghi 7 = 2 + 5. Phía trên số 7 có bảy con cua. Phía trên số 2 và số 5 vẽ lại đàn cua ấy: hai con ngồi trên đá, năm con trên cát',
+               catch='Giáo sư Abel câu được một cái chai, lá thư trong chai ghi 3 + 1 = 4. Cạnh xô có một bộ xương cá, chú mèo nhìn đi chỗ khác', bed='Ba cái thìa nằm thành hàng dưới tấm chăn nhỏ, hai cái nữa đi từ bên phải tới, bên cạnh là tờ giấy ghi 3 + 2 = 5'),
 }
 
 
@@ -107,19 +110,17 @@ def draw(lang, t, num):
     # 5: the back
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#f0dcae')
-    heap = [(60, 84), (122, 84), (184, 84), (246, 84), (91, 142), (153, 142), (215, 142)]
-    five = [(520, 84), (582, 84), (644, 84), (551, 142), (613, 142)]
+    heap = [(44 + 56 * i, 84) for i in range(4)] + [(72 + 56 * i, 142) for i in range(3)]
+    five = [(536 + 56 * i, 84) for i in range(3)] + [(564 + 56 * i, 142) for i in range(2)]
     assert len(heap) == TWO + len(five) == SEVEN
     for x, y in heap + five:
         s.add(crab(x, y, .66))
-    stone(s, 400, 142, .72)
-    for x in (368, 432):
+    stone(s, 415, 142, .72)
+    for x in (383, 447):
         s.add(crab(x, 112, .66))
     letter(s, 20, 182, 660, 122)
-    for x, sign in ((153, SEVEN), (400, TWO), (490, '+'), (582, FIVE)):
+    for x, sign in ((128, SEVEN), (284, '='), (415, TWO), (504, '+'), (592, FIVE)):
         s.text(x, 269, str(sign), size=76, bold=True)
-    for y in (231, 255):
-        s.add(oar(236, y, 92, .8))
     s.save('05', lang, t['back'])
 
     # 6: the professor's catch
@@ -135,7 +136,9 @@ def draw(lang, t, num):
     s.add(kit.person('abel', 330, 272, 1.35, 1, 12))
     s.line(394, 128, 520, 50, DARK, 5)
     s.line(520, 50, 520, 92, INK, 1.4)
-    s.add(bottle(520, 182, .7), bucket(232, 272), kit.cat(120, 272, 1.35, '#26241f', -1))
+    s.add(bottle(520, 182, .7), bucket(232, 272), kit.cat(70, 272, 1.35, '#26241f', -1))
+    s.add(f'<g transform="translate(160 260)" stroke="{INK}" stroke-width="7" stroke-linecap="round" fill="none">{BONES}</g><g transform="translate(160 260)" stroke="#fffdf7" stroke-width="3.6" stroke-linecap="round" fill="none">{BONES}</g>',
+          f'<g transform="translate(160 260)" stroke="{INK}" stroke-width="2" stroke-linejoin="round"><path d="M14 -11 Q34 -10 38 2 Q30 11 14 10 Z" fill="#fffdf7"/><circle cx="25" cy="-2" r="2" fill="{INK}"/></g>')
     for x, y in ((508, 196), (524, 208), (534, 194)):
         s.add(f'<ellipse cx="{x}" cy="{y}" rx="2.6" ry="4.4" fill="#e9f6fa"/>')
     letter(s, 428, 256, 250, 80, REPLY, 50)

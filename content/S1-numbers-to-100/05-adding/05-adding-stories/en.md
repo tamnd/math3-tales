@@ -7,11 +7,11 @@ by: "The bottle"
 
 There is something hard in Ebba's net. It is green, it is a bottle, and there is paper in it.
 
-Ebba pulls out the cork. Euclid comes closer. In his opinion, things from the sea are for him.
+Ebba pulls out the cork. Euclid the cat comes closer. Things from the sea are for him, he thinks. He is hoping for a fish.
 
 ![Read the letter. What could it be about?](figs/01-en.svg)
 
-No name stands on it, and no "Dear Ebba". Only numbers.
+There is no name on it, and no "Dear Ebba". Only numbers.
 
 "That is not a letter," says Oliver. "That is homework. Somebody threw it into the sea."
 
@@ -35,19 +35,19 @@ Oliver looks from one to the other. Only one story can be right! He asks the let
 
 So any story will do?
 
-"Two crabs sit on the stone," says Oliver quickly, "and now six come!"
+"Two crabs sit on the stone," says Alice quickly, "and now six come!"
 
 ![Does this story fit the letter?](figs/04-en.svg)
 
-*Who are the two? Who are the five?* The two are there. But six came, and the letter says five. One crab has to go home again. It does not see why.
+*Who are the two? Who are the five?* The two are there. But six came, and Oliver puts his finger on the letter. It says five. One crab has to go home again. It does not see why.
 
-Euclid is still looking for the fish. He pushes the paper with his paw, and it turns over. There is something on the back.
+Euclid is still hoping for a fish. He pushes the paper with his paw, and it turns over. There is something on the back.
 
 ![What comes first now? Count over the left side. Then count over the right side.](figs/05-en.svg)
 
-Somebody has begun with the seven. That is allowed. Here are all the crabs, and there are the two and the five. There are as many on this side as on that side.
+Somebody has begun with the seven. That is allowed. On the left are all the crabs. On the right are the same crabs once more, the two and the five. There are as many on this side as on that side.
 
-A letter needs an answer. Alice writes, and Ebba puts in the cork. Then Oliver throws the bottle as far as he can.
+A letter needs an answer. Alice writes 3 + 1 = 4. She does not say who they are. Ebba puts in the cork. Then Oliver throws the bottle as far as he can.
 
 ::: {.verse}
 **Post from the Sea**
@@ -60,13 +60,13 @@ A letter needs an answer. Alice writes, and Ebba puts in the cork. Then Oliver t
 | or else your story won't arrive.
 :::
 
-Oliver cannot throw very far. In the evening Professor Abel sits at the end of the jetty, and something pulls at his line.
+Oliver cannot throw very far. In the evening Professor Abel stands at the end of the jetty with his rod, and something pulls at the line.
 
-![What has Professor Abel caught? Who could the three be, and who is the one?](figs/06-en.svg)
+![What has Professor Abel caught? And who has eaten his fish?](figs/06-en.svg)
 
-The letter keeps the numbers. The story is yours.
+"Three people and one cat, perhaps?" says the professor. The letter only tells him how many. The rest he may tell himself.
 
-Next to the bucket, somebody is looking the other way.
+There was a fish in his bucket. Now there are only bones beside it, and Euclid is looking the other way.
 
 ## Now you
 
@@ -83,9 +83,9 @@ Look for this: does your story have all the numbers of the letter?
 
 ## The mathematical secret
 
-> One sum fits many stories. You may choose who they are, but not how many they are.
+> One letter fits many stories. You may choose who the two and the five are, but not how many.
 
-2 + 5 = 7 and 7 = 2 + 5 say the same thing. The **sum** may stand on either side of the =, for the sign only says: as many here as there.
+In some stories somebody comes along. In others all are there from the start. Both are adding. And 2 + 5 = 7 and 7 = 2 + 5 say the same thing. The **sum** is 7, and it may stand on either side of the =. The sign only says: as many here as there.
 
 ## Think about it
 
@@ -99,9 +99,9 @@ Look for this: does your story have all the numbers of the letter?
 
 ## For the grown-up
 
-**The idea.** A sum is a short way to write down very many stories. In some of them somebody comes along. In others nobody moves, and there are only two kinds. Both are adding. If your child can tell a story for a sum, it will later find the sum in a story, and that is the harder way.
+**The idea.** A line such as 2 + 5 = 7 is a short way to write down very many stories. In some of them somebody comes along. In others nobody moves, and there are only two kinds. Both are adding. A child who has told stories for 2 + 5 = 7 is well prepared to find 2 + 5 in a story later.
 
-**If it goes wrong.** Some children tell a lovely story and lose the numbers. Do not stop the story. Ask at the end: "Who were the two? Who were the five?" If nobody is the five, your child can mend the story. Other children say that 7 = 2 + 5 is written the wrong way round. Lay seven spoons on one side and two and five on the other, and ask whether both sides have the same number.
+**If it goes wrong.** Your child may tell a lovely story and lose the numbers. Do not stop the story. Ask at the end: "Who were the two? Who were the five?" If nobody is the five, your child can mend the story. Or your child may say that 7 = 2 + 5 is written the wrong way round. Lay seven spoons on one side and two and five on the other, and ask whether both sides have the same number.
 
 **Tomorrow.** Put a slip of paper next to the breakfast plate: 2 + 1 = 3. Say nothing. Wait for the story.
 
