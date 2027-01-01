@@ -116,7 +116,7 @@ All but the middle one occur twice, so the sum is $123.7$ cubic centimetres. The
 | 10.3 | What does a round edge cost? | Boards with a total below $\varepsilon$ | Content zero changes nothing | Dust in each field |
 | 10.4 | May one cut? | $\int\left(\int f\,dy\right)dx$ | Two ordinary integrals, in either order | The height needs a bound |
 | 10.5 | And a floor without four corners? | Inner limits with the outer letter | One order is often easier | Outer limits are numbers |
-| 10.6 | How heavy, and where does it balance? | $M=\iint\rho\,dA$, $\bar x=\frac1M\iint x\rho\,dA$ | Mass, centre of mass, moment of inertia | Half the mass is not the balance point |
+| 10.6 | How heavy, and where does it balance? | $m=\iint\rho\,dA$, $\bar x=\frac1m\iint x\rho\,dA$ | Mass, centre of mass, moment of inertia | Half the mass is not the balance point |
 | 10.7 | And without a formula? | $v(Q)\cdot$ mean height | A net, or a throw with the mistake $v(Q)\frac\sigma{\sqrt N}$ | An uneven hand |
 | 10.8 | And without an end? | Fences that grow | The round heap holds $\pi$, the bell $\sqrt\pi$ | With plus and minus first look at $\lvert f\rvert$ |
 

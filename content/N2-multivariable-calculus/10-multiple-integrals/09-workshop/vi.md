@@ -116,7 +116,7 @@ Trừ nhát chính giữa, nhát nào cũng có hai lần, nên tổng là $123{
 | 10.3 | Mép tròn giá bao nhiêu? | Những tấm ván có tổng nhỏ hơn $\varepsilon$ | Tập có thể tích bằng $0$ không làm thay đổi gì | Đám bụi có trong mọi ô |
 | 10.4 | Cắt ra được không? | $\int\left(\int f\,dy\right)dx$ | Hai tích phân thường, theo thứ tự nào cũng được | Chiều cao phải bị chặn |
 | 10.5 | Sàn không có bốn góc thì sao? | Cận trong chứa chữ của biến ngoài | Thường có một thứ tự dễ hơn | Cận ngoài là số |
-| 10.6 | Nặng bao nhiêu, thăng bằng ở đâu? | $M=\iint\rho\,dA$, $\bar x=\frac1M\iint x\rho\,dA$ | Khối lượng, khối tâm, mômen quán tính | Chia đôi khối lượng không cho điểm thăng bằng |
+| 10.6 | Nặng bao nhiêu, thăng bằng ở đâu? | $m=\iint\rho\,dA$, $\bar x=\frac1m\iint x\rho\,dA$ | Khối lượng, khối tâm, mômen quán tính | Chia đôi khối lượng không cho điểm thăng bằng |
 | 10.7 | Không có công thức thì sao? | $v(Q)\cdot$ chiều cao trung bình | Lưới, hoặc ném với sai số $v(Q)\frac\sigma{\sqrt N}$ | Bàn tay ném không đều |
 | 10.8 | Không có chỗ kết thúc thì sao? | Những hàng rào lớn dần | Đống tuyết tròn chứa $\pi$, cái chuông chứa $\sqrt\pi$ | Có cộng có trừ thì xem $\lvert f\rvert$ trước |
 

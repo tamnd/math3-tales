@@ -101,7 +101,7 @@ $$\frac14\,(1.65+2.72+2.72+4.48)\approx2.89$$
 
 ![Figure 6. Four fields, and a rod in the middle of each one. The heights are in decimetres.](figs/06-en.svg)
 
-With more digits it is $2.892$, or $289$ litres. The true volume is $(e-1)^2\approx2.952$, or $295$ litres. We take this number on trust here, and tale 10.4 finds it with one cut of a knife. Four rods had missed it by about six litres.
+With more digits it is $2.892$, or $289$ litres. The true volume is $(e-1)^2\approx2.952$, or $295$ litres. We take this number on trust here, and Tale 10.4 finds it with one cut of a knife. Four rods had missed it by about six litres.
 
 Was it luck that he had chosen the middles? A sum with one rod in each field, a Riemann sum, always lies between the lower and the upper sum, and so does the true volume. Therefore the two differ by no more than the gap. When the fields shrink, the gap shrinks, and it does not matter where the rods stand:
 

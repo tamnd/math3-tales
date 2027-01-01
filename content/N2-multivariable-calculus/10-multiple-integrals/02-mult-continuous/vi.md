@@ -101,7 +101,7 @@ $$\frac14\,(1{,}65+2{,}72+2{,}72+4{,}48)\approx2{,}89$$
 
 ![Hình 6. Bốn ô, giữa mỗi ô một que đo. Chiều cao tính bằng đêximét.](figs/06-vi.svg)
 
-Tính với nhiều chữ số hơn, ta được $2{,}892$, tức là $289$ lít. Thể tích thật là $(e-1)^2\approx2{,}952$, tức là $295$ lít. Ở đây ta tạm tin con số này, và truyện 10.4 sẽ tìm ra chỉ bằng một nhát dao. Bốn que đo chỉ sai chừng sáu lít.
+Tính với nhiều chữ số hơn, ta được $2{,}892$, tức là $289$ lít. Thể tích thật là $(e-1)^2\approx2{,}952$, tức là $295$ lít. Ở đây ta tạm tin con số này, và Truyện 10.4 sẽ tìm ra chỉ bằng một nhát dao. Bốn que đo chỉ sai chừng sáu lít.
 
 Có phải nhờ may mắn mà cậu cắm đúng vào giữa ô? Tổng dùng mỗi ô một que đo, gọi là tổng Riemann, luôn nằm giữa tổng dưới và tổng trên, và thể tích thật cũng vậy. Do đó hai số ấy chênh nhau không quá khe hở. Khi các ô nhỏ lại, khe hở cũng nhỏ lại, dù que đo cắm ở đâu:
 

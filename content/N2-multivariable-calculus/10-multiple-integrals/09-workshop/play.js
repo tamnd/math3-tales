@@ -1,7 +1,7 @@
 // Four bills: a net slider, the boxes below and above the snow x^2 + y^2, and the bills that no longer lie between the two sums.
 Tales.start('four-bills', (box, lang) => {
   const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', BLUE = '#2b6cb0', ORANGE = '#c2570c', GREY = '#8a877e';
-  const BILLS = [0.5, 0.6, 0.67, 0.72], fell = {};
+  const BILLS = [0.5, 0.6, 0.67, 0.72];
   const names = vi ? ['cô đầu bếp', 'Oliver', 'Alice', 'ông thợ nề'] : ['the cook', 'Oliver', 'Alice', 'the mason'];
   let n = 1, mine = -1;
   const svg = el('svg', { viewBox: '0 0 640 440', role: 'img', 'aria-label': vi ? 'Những cái hộp trong tuyết và trên tuyết, và bốn tờ hóa đơn trên một trục số.' : 'Boxes in the snow and lids over it, and four bills on a line of numbers.' });
@@ -13,7 +13,7 @@ Tales.start('four-bills', (box, lang) => {
   const slider = el('input', { type: 'range', min: 1, max: 24, step: 1, value: 1, 'aria-label': vi ? 'Số dải theo mỗi hướng' : 'Strips in each direction', oninput: e => { n = +e.target.value; show(); } });
   const picks = BILLS.map((b, i) => el('button', { type: 'button', onclick: () => { mine = i; show(); } }, `${names[i]}: ${num(b, 2)}`));
   function show() {
-    const [lo, hi] = sums(), kids = [], lids = [], X = v => 50 + 540 * v, Y = 378;
+    const [lo, hi] = sums(), kids = [], lids = [], X = v => 50 + 540 * v, Y = 392;
     for (let i = 0; i < n; i++) for (let j = n - 1; j >= 0; j--) {
       const a = i / n, b = j / n, c = (i + 1) / n, d = (j + 1) / n, z = a * a + b * b, h = c * c + d * d;
       kids.push(poly([at(a, b, 0), at(c, b, 0), at(c, b, z), at(a, b, z)], '#9cc0e4', INK), poly([at(c, b, 0), at(c, d, 0), at(c, d, z), at(c, b, z)], '#7fa9d3', INK), poly([at(a, b, z), at(c, b, z), at(c, d, z), at(a, d, z)], '#cfe2f4', INK));
@@ -23,8 +23,7 @@ Tales.start('four-bills', (box, lang) => {
     kids.push(el('line', { x1: X(0), y1: Y, x2: X(1.09), y2: Y, stroke: INK, 'stroke-width': 2 }), text(X(0), Y + 32, '0', GREY), text(X(1), Y + 32, '1', GREY));
     BILLS.forEach((b, i) => {
       const gone = b < lo || b > hi;
-      if (gone && !fell[i]) fell[i] = n;
-      kids.push(el('line', { x1: X(b), y1: Y - 20, x2: X(b), y2: Y + 16, stroke: gone ? GREY : ORANGE, 'stroke-width': 4, 'stroke-dasharray': gone ? '4 4' : '' }), text(X(b) + [0, 0, -9, 9][i], Y - 28, num(b, 2), gone ? GREY : ORANGE, 17));
+      kids.push(el('line', { x1: X(b), y1: Y - 20, x2: X(b), y2: Y + 16, stroke: gone ? GREY : ORANGE, 'stroke-width': 4, 'stroke-dasharray': gone ? '4 4' : '' }), text(X(b) + [-7, -9, 0, 12][i], Y - 26, num(b, 2), gone ? GREY : ORANGE, 15));
       if (gone) kids.push(text(X(b), Y + 34, '×', GREY, 22));
       picks[i].setAttribute('aria-pressed', String(i === mine));
     });

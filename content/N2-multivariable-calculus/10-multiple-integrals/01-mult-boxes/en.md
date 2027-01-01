@@ -102,7 +102,7 @@ The $dA$ recalls the small areas that the heights were multiplied with. In N1 a 
 
 To see whether an integral exists, nobody has to know it first. It is enough that the cat can be driven out: for each small amount, however small, there is a net whose upper sum and lower sum differ by less. This is **Riemann's test**. It works in the other direction as well. If one number is the only one between, the lower sums come as near to it as you like, and so do the upper sums, and a common net brings both near at once.
 
-One condition was hidden in all this. The snow had a highest and a lowest depth on each field, or at least a bound that it did not pass. A heap that rises without end over some field has no upper box there, and Oliver could not even begin to count. So these sums are only for heights with a bound. What one can do with the others is told in tale 10.8.
+One condition was hidden in all this. The snow had a highest and a lowest depth on each field, or at least a bound that it did not pass. A heap that rises without end over some field has no upper box there, and Oliver could not even begin to count. So these sums are only for heights with a bound. What one can do with the others is told in Tale 10.8.
 
 ## One rod for each field
 

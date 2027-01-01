@@ -102,7 +102,7 @@ Ký hiệu $dA$ nhắc tới những diện tích nhỏ đã nhân với chiều
 
 Muốn biết tích phân có tồn tại hay không, chẳng cần biết trước giá trị. Chỉ cần đuổi được con mèo đi: với mỗi lượng nhỏ, nhỏ đến đâu cũng được, có một tấm lưới mà tổng trên và tổng dưới chênh nhau ít hơn lượng ấy. Đó là **tiêu chuẩn Riemann**. Chiều ngược lại cũng đúng. Nếu chỉ có một số nằm giữa, thì có những tổng dưới gần số ấy bao nhiêu tùy ý, có những tổng trên cũng vậy, và lưới chung làm cho cả hai cùng gần một lúc.
 
-Trong những điều vừa nói có giấu một điều kiện. Ở mỗi ô, tuyết phải có chỗ cao nhất và chỗ thấp nhất, hay ít ra cũng có một mức không chỗ nào vượt qua. Nếu trong một ô tuyết cứ cao mãi không có giới hạn, thì không có hộp trên nào trùm nổi ô ấy, và Oliver không biết bắt đầu đếm từ đâu. Vậy các tổng này chỉ dành cho chiều cao **bị chặn**. Những chiều cao không bị chặn sẽ được nói tới ở truyện 10.8.
+Trong những điều vừa nói có giấu một điều kiện. Ở mỗi ô, tuyết phải có chỗ cao nhất và chỗ thấp nhất, hay ít ra cũng có một mức không chỗ nào vượt qua. Nếu trong một ô tuyết cứ cao mãi không có giới hạn, thì không có hộp trên nào trùm nổi ô ấy, và Oliver không biết bắt đầu đếm từ đâu. Vậy các tổng này chỉ dành cho chiều cao **bị chặn**. Những chiều cao không bị chặn sẽ được nói tới ở Truyện 10.8.
 
 ## Mỗi ô một que đo
 
