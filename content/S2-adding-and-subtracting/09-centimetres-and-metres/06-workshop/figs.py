@@ -5,6 +5,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
 from building import BOARD_EDGE, CREAM, INK, RED, SPAN, STRING, board, finger, long_cat, pencil, ruler, site, span, spoon, string, trestle
+from lane import RED as ROOF
 from lane import cottage, guest, lane, money
 from sheet import Sheet, both
 
@@ -12,19 +13,21 @@ RIBBONS = (('#c8321e', 0, 7), ('#3f78b5', 5, 11), ('#5f8f3e', 3, 12))
 LENGTHS = [b - a for _, a, b in RIBBONS]
 assert LENGTHS == [7, 6, 9]
 THINGS = ((17, 'spoon'), (2, 'door'), (11, 'bus'), (1, 'finger'))
-SHELF_GAP, PLANK = 100, 85
-assert SHELF_GAP - PLANK == SPAN['oliver'] < SPAN['william']
+SHELF_GAP, PLANK = 100, 76
+assert SHELF_GAP - PLANK == SPAN['william'] > SPAN['oliver']
 POLE, MUD, WATER = 150, 30, 45
 assert POLE - MUD - WATER == 75 and 131 - 118 == 13 and 136 - 118 == 18 and 320 > 230
 KNOTS = 100 // 10 + 1
+assert KNOTS == 11
+PEN = '#5f8f3e'                                              # not blue and not orange: those pencils have other lengths in the tales
 
 TEXT = {
-    'en': dict(metres='2 m', box='William stands beside a box full of broken rulers, and the cat sleeps at the foot of the stairs', play='A pencil lies above a ruler whose beginning is broken off. The pencil begins at 4', game='Five things from the kitchen: a spoon, a cup, a box, a wooden spoon and a pot. Beside them lie a few noodles', knots='A red string with a knot after each ten centimetres lies beside a ruler',
+    'en': dict(metres='2 m', box='William stands beside a box full of broken rulers, and the cat sleeps at the foot of the stairs', play='A pencil lies above a ruler whose beginning is broken off. The pencil begins at 4', game='Five things from the kitchen: a spoon, a cup, a box, a wooden spoon and a pot', knots='A red string with a knot after each ten centimetres lies beside a ruler',
                ribbons='Three ribbons lie above a ruler: a red one, a blue one and a green one', units='A spoon with the number 17, a door with the number 2, a bus with the number 11 and a finger with the number 1', shelf='A plank in a shelf does not reach the other side. Below are a small hand and a big hand', pole='A pole stands in the pond, and its lowest part is in the mud',
-               notes='Five small pictures: two hands of different sizes, a broken ruler, a hole in a wall, a finger with a hand and a foot, and a plank', next='Edmund stands at the back door of a shop. Coins lie on a crate before him'),
-    'vi': dict(metres='2 m', box='Bác William đứng cạnh cái hộp đầy thước gãy, con mèo ngủ dưới chân cầu thang', play='Cây bút chì nằm phía trên cây thước gãy mất khúc đầu. Đuôi bút ở số 4', game='Năm thứ trong bếp: cái thìa, cái cốc, cái hộp, cái thìa gỗ và cái nồi. Bên cạnh có mấy sợi nui', knots='Sợi dây đỏ nằm cạnh cây thước, cứ mười xăng-ti-mét có một nút',
+               notes='Five small pictures: two hands of different sizes, a broken ruler, a hole in a wall, a finger with a hand and a foot, and a plank', next='Edmund stands at the back door of his shop, under a sign with a key. Coins lie on a crate before him'),
+    'vi': dict(metres='2 m', box='Bác William đứng cạnh cái hộp đầy thước gãy, con mèo ngủ dưới chân cầu thang', play='Cây bút chì nằm phía trên cây thước gãy mất khúc đầu. Đuôi bút ở số 4', game='Năm thứ trong bếp: cái thìa, cái cốc, cái hộp, cái thìa gỗ và cái nồi', knots='Sợi dây đỏ nằm cạnh cây thước, cứ mười xăng-ti-mét có một nút',
                ribbons='Ba dải ruy băng nằm phía trên cây thước: dải đỏ, dải xanh dương và dải xanh lá', units='Cái thìa ghi số 17, cánh cửa ghi số 2, xe buýt ghi số 11, ngón tay ghi số 1', shelf='Tấm ván trên kệ chưa tới vách bên kia. Bên dưới có một bàn tay nhỏ và một bàn tay to', pole='Cây cọc cắm trong ao, khúc dưới cùng nằm trong bùn',
-               notes='Năm hình nhỏ: hai bàn tay to nhỏ khác nhau, cây thước gãy, cái lỗ trên tường, ngón tay cùng gang tay và bàn chân, tấm ván', next='Edmund đứng ở cửa sau của tiệm. Trước mặt ông là mấy đồng xu trên thùng gỗ'),
+               notes='Năm hình nhỏ: hai bàn tay to nhỏ khác nhau, cây thước gãy, cái lỗ trên tường, ngón tay cùng gang tay và bàn chân, tấm ván', next='Ông Edmund đứng ở cửa sau của tiệm, trên cửa có biển vẽ chìa khóa. Trước mặt ông là mấy đồng xu trên thùng gỗ'),
 }
 
 
@@ -58,9 +61,9 @@ def draw(lang, t, num):
     for i in range(6):
         s.rect(430 + 48 * i, 250 - 36 * (i + 1) + 36, 300, 36, '#d9b47c', BOARD_EDGE, 2.4)
     s.add(guest('william', 120, 344, 1.6, 1, -10))
-    for x, y, a, b, turn in ((262, 176, 4, 9, 64), (300, 160, 0, 5, 98), (356, 168, 7, 13, 112), (378, 186, 2, 6, 88)):
+    for x, y, a, b, turn in ((262, 176, 4, 9, 64), (300, 160, 1, 5, 98), (356, 168, 7, 13, 112), (378, 186, 2, 6, 88)):
         r = Sheet(700, 400)
-        ruler(r, 0, -24, 22, a, b, h=48, left=a > 0, right=True, size=17, start=a, numbers=False)
+        ruler(r, 0, -24, 22, a, b, h=48, left=True, right=True, size=17, start=a, numbers=False)
         s.add(f'<g transform="translate({x} {y}) rotate({turn})">{"".join(r.body)}</g>')
     board(s, 224, 240, 200, 104, grain=False)
     s.rect(224, 272, 200, 4, BOARD_EDGE)
@@ -70,22 +73,20 @@ def draw(lang, t, num):
     s = Sheet(700, 240)                                                          # 2: the play, as it begins
     s.rect(0, 0, 700, 240, '#e9d2a4')
     at = ruler(s, 110, 128, 53, 3, 12, h=72, left=True, size=26, start=3, zero=24)
-    pencil(s, at(4), at(11), 88, 32)
+    pencil(s, at(4), at(11), 88, 32, PEN)
     s.save('02', lang, t['play'])
 
-    s = Sheet(700, 290)                                                          # 3: five things and noodles
+    s = Sheet(700, 290)                                                          # 3: five things from the kitchen
     s.rect(0, 0, 700, 290, '#f3e4c8')
     s.rect(0, 190, 700, 100, '#cfa673')
-    s.add(spoon(40, 180, 232, 1.1))
+    s.add(spoon(40, 180, 246, 1.1))
     s.add(f'<path d="M214 122 H282 L275 206 H221 Z M279 136 q32 2 24 26 q-6 18 -28 16" fill="#8fb0c9" stroke="{INK}" stroke-width="2.8"/>')
     s.rect(330, 66, 76, 140, '#d9a41c', INK, 2.8, r=3)
     s.rect(342, 92, 52, 46, CREAM, INK, 2.2)
-    s.add(spoon(430, 650, 248, 1.25, '#d9a860').replace('#eef3f5', '#c08f4c'))
+    s.add(spoon(264, 660, 250, 1.35, '#d9a860').replace('#eef3f5', '#c08f4c'))
     s.path('M470 120 H620 V196 Q620 208 608 208 H482 Q470 208 470 196 Z', '#a9b4b8', INK, 2.8)
     s.path('M470 138 H446 V150 H470 M620 138 H644 V150 H620', stroke=INK, width=5, opacity=0)
     s.rect(462, 108, 166, 14, '#8d999e', INK, 2.6, r=4)
-    for x, y, turn in ((232, 262, 10), (300, 250, -24), (362, 266, 14)):
-        s.add(f'<g transform="translate({x} {y}) rotate({turn})"><path d="M-24 6 Q0 -16 24 6" fill="none" stroke="{INK}" stroke-width="16" stroke-linecap="round"/><path d="M-24 6 Q0 -16 24 6" fill="none" stroke="#f2cf72" stroke-width="11" stroke-linecap="round"/></g>')
     s.save('03', lang, t['game'])
 
     s = Sheet(700, 250)                                                          # 4: the string with knots
@@ -163,8 +164,8 @@ def draw(lang, t, num):
         s.text(x + 22, y + 36, str(i + 1), size=26, bold=True)
     s.add(span(38, 110, 60, 'oliver'), span(116, 110, 96, 'william'))
     r = Sheet(700, 400)
-    at = ruler(r, 262, 142, 26, 3, 9, h=50, left=True, right=True, size=18, start=3)
-    pencil(r, at(4), at(8), 112, 20)
+    at = ruler(r, 262, 142, 26, 3, 9, h=50, left=True, size=18, start=3)
+    pencil(r, at(4), at(8), 112, 20, PEN)
     s.add(*r.body)
     s.rect(474, 62, 188, 150, '#e6cf9f', BOARD_EDGE, 2)
     for x in (521, 568, 615):
@@ -181,7 +182,11 @@ def draw(lang, t, num):
 
     s = Sheet(700, 380)                                                          # 10: the next door
     lane(s, 150, houses=False)
-    s.add(cottage(560, 320, 2.1))
+    s.add(cottage(560, 320, 2.1, wall='#dce6df').replace(ROOF, '#56788a'))
+    s.rect(452, 152, 92, 46, CREAM, BOARD_EDGE, 3, r=5)
+    s.add(f'<g fill="none" stroke="{INK}" stroke-width="5" stroke-linejoin="round"><circle cx="476" cy="175" r="9"/><path d="M485 175 H526 M524 175 V186 M513 175 V184"/></g>')
+    for i in range(6):
+        s.path(f'M{570 + 15 * i} 180 H{585 + 15 * i} V206 Q{577.5 + 15 * i} 216 {570 + 15 * i} 206 Z', CREAM if i % 2 else '#d9a41c', INK, 2)
     s.rect(150, 270, 190, 76, '#d9a860', BOARD_EDGE, 3)
     s.line(150, 308, 340, 308, BOARD_EDGE, 2.4)
     for v, x in ((1, 184), (2, 234), (5, 280), (10, 318)):

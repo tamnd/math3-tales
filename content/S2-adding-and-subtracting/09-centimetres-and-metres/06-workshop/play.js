@@ -2,7 +2,7 @@
 Tales.start('broken-ruler', (box, lang) => {
   const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', RUST = '#c2410c', STEP = 37, LEFT = 133, LAST = 12, TOP = 190;
   const THINGS = [
-    { long: 7, colour: '#3f78b5', en: 'pencil', vi: 'bút chì', name: 'Bút chì' },
+    { long: 7, colour: '#5f8f3e', en: 'pencil', vi: 'bút chì', name: 'Bút chì' },
     { long: 5, colour: '#d9a41c', en: 'key', vi: 'chìa khóa', name: 'Chìa khóa' },
     { long: 9, colour: '#c8321e', en: 'string', vi: 'sợi dây', name: 'Sợi dây' },
     { long: 8, colour: '#cfd8dc', en: 'spoon', vi: 'cái thìa', name: 'Cái thìa' },
