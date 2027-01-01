@@ -116,7 +116,7 @@ Now for the hall that was waiting. A plate with five lines has ten numbers below
 
 What is left is a **Hessenberg matrix**: below the diagonal only the first slanting line may have numbers. Why not clean this line too? A mirror that did it would have to work on line 1 as well. Then, from the right, it would mix column 1 with the others, and fill it again.
 
-Nobody has a better trick of this kind. A list of mirrors that always ended at a triangle would show the eigenvalues after finitely many roots, sums and products. And each equation is the characteristic equation of some plate. So such a list would be a formula for all equations of degree five, and Niels Abel proved in 1824 that there is none. We take his proof on trust; it is in volume A10.
+Nobody has a better trick of this kind. A list of mirrors that always ended at a triangle would show the eigenvalues after finitely many roots, sums and products. And each equation is the characteristic equation of some plate. So such a list would be a formula for all equations of degree five, and Niels Abel proved in 1824 that there is none. We take his proof on trust; it is in volume A5.
 
 That was the answer for Gilmirk. If no rule solves the equation, one does not solve it. One goes round and round, and each round comes nearer. The rounds keep the form of Hessenberg, so they are cheap. When the last rattle is so small that the engine can no longer tell it from $0$ beside its neighbours, one writes $0$. The last corner is then an eigenvalue of a plate that is nearly ours. One notes it, crosses out the last line and the last column, and goes on with a smaller plate. This is **deflation**. With good shifts two or three rounds for each eigenvalue are usual.
 
