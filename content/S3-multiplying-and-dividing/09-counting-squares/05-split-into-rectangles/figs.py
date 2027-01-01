@@ -1,6 +1,5 @@
 """The pictures of S3 9.5: a shelf in the form of an L with 35 squares, two felts that both cover its corner, and the two ways to cut them."""
-import kit
-from market import CREAM, DARK, FELT, GOLD, cloth, egg_box, squares
+from market import DARK, FELT, cloth, egg_box
 from sheet import Sheet, both
 
 EDGE, WALL, BOARD = '#3f6b43', '#a9a39a', '#dcb47c'
@@ -58,7 +57,7 @@ def draw(lang, t, num):
     cloth(s, '#ead9bd')
     cells(s, 50, 110, TOP, OLIVER)
     cells(s, 530, 54, SIDE, ALICE)
-    for name, x, y in zip(t['names'], (230, 570), (270, 50 - 12)):
+    for name, x, y in zip(t['names'], (230, 570), (270, 50 - 12), strict=True):
         s.text(x, y, name, size=22, bold=True)
     s.save('02', lang, t['b'])
 

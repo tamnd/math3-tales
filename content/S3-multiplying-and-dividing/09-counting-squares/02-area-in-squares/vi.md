@@ -1,7 +1,7 @@
 ---
 title: Cô gà ghép bằng ô vuông
 form: 2
-quote: "Chúng tôi làm gà trước, làm thuyền sau. Đến giờ gặp nước vẫn còn sợ."
+quote: "Chẳng ai hỏi trước xem chúng tôi có biết bơi không."
 by: "Mười bốn ô nỉ"
 ---
 

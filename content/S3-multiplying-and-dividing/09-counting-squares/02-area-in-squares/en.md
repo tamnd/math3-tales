@@ -1,7 +1,7 @@
 ---
 title: The Hen Made of Squares
 form: 2
-quote: "I was a hen before I was a boat. Water still makes me nervous."
+quote: "Nobody asked us first whether we could swim."
 by: "Fourteen squares of felt"
 ---
 

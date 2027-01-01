@@ -87,7 +87,7 @@ def draw(lang, t, num):
         for j in range(5):
             s.rect(270 + j * 29, 50 + i * 38 + 4 * (j % 2), 44, 40, '#fffaf0' if j % 2 else '#f1dfc0', '#5d7f99', 2.4, r=4)
     cards(s, 490, 50, 3, 4, 40, 40)                   # C: edge to edge
-    for letter, x0 in zip('ABC', (130, 350, 570)):
+    for letter, x0 in zip('ABC', (130, 350, 570), strict=True):
         s.text(x0, 214, letter, size=26, bold=True)
     s.save('05', lang, t['f'])
 
@@ -102,7 +102,7 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 300, '#f6efe2')
     s.rect(0, 246, 700, 54, '#b9bcbb')                                    # the cold stones
     s.path('M0 274 H700 M90 246 V274 M230 246 V274 M380 246 V274 M520 246 V274 M640 246 V274 M30 274 V300 M160 274 V300 M310 274 V300 M450 274 V300 M590 274 V300', stroke='#8d9291', width=2)
-    for k, (dx, turn) in enumerate(((196, -12), (226, 9), (494, 16))):   # the last cards
+    for dx, turn in ((196, -12), (226, 9), (494, 16)):   # the last cards
         s.add(f'<rect x="{dx}" y="262" width="26" height="9" fill="{CREAM}" stroke="#5d7f99" stroke-width="1.6" transform="rotate({turn} {dx + 13} 266)"/>')
     s.rect(276, 250, 190, 12, FELT, EDGE, 2.4, r=5)
     s.add(kit.cat(370, 251, 1.5, look=-1), kit.person('oliver', 560, 272, 1.5, -1, -40))

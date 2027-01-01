@@ -1,5 +1,5 @@
 """The pictures of S3 9.3: a felt with 5 rows of 8 squares, and the cat lies on the middle of it."""
-from market import CREAM, DARK, FELT, GOLD, INK, RUST, cloth, frame, squares
+from market import CREAM, DARK, INK, RUST, cloth, frame, squares
 from sheet import Sheet, both
 
 ROWS, COLUMNS = 5, 8

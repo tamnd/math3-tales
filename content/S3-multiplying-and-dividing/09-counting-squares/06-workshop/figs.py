@@ -1,6 +1,6 @@
 """The pictures of the workshop of S3 chapter 9. Each shape is a set of squares (row, column); asserts count it and push it together."""
 import kit
-from market import CREAM, DARK, FELT, GOLD, INK, WOOD, cloth, label, squares
+from market import DARK, FELT, GOLD, INK, cloth, label
 from sheet import Sheet, both
 
 EDGE, LIGHT_FELT = '#3f6b43', '#cfdf9a'
@@ -92,7 +92,7 @@ def draw(lang, t, num):
     for k in range(1, 10):
         s.line(x0 + k * c, y0, x0 + k * c, y0 + 10 * c, '#b9cfdc', 1.6)
         s.line(x0, y0 + k * c, x0 + 10 * c, y0 + k * c, '#b9cfdc', 1.6)
-    for (cells, n), colour in zip(LAID, ('#a9cfa4', '#f6d9a8', '#dbe8f3')):
+    for (cells, n), colour in zip(LAID, ('#a9cfa4', '#f6d9a8', '#dbe8f3'), strict=True):
         rows, columns = [r for r, _ in cells], [k for _, k in cells]
         a, b, w, h = x0 + (min(columns) - 1) * c, y0 + (min(rows) - 1) * c, (max(columns) - min(columns) + 1) * c, (max(rows) - min(rows) + 1) * c
         shape(s, x0, y0, cells, c, colour, '#8aa2ae')

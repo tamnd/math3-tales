@@ -1,6 +1,6 @@
 """The pictures of S3 9.4: a felt of 12 square centimetres, and a floor of 20 square metres at the scale of 1 pixel to 1 centimetre."""
 import kit
-from market import CREAM, DARK, FELT, GOLD, INK, RUST, cloth, squares
+from market import CREAM, DARK, FELT, GOLD, cloth, squares
 from sheet import Sheet, both
 
 EDGE, BOARD, STONE, JOINT = '#3f6b43', '#cda678', '#b3b7b6', '#6f7574'
@@ -110,7 +110,7 @@ def draw(lang, t, num):
     s.rect(500, 70, 160, 120, '#b85c4a', '#5b2a20', 3)
     s.rect(514, 84, 132, 92, 'none', '#f3cf73', 4)
     s.poly([(580, 96), (622, 130), (580, 164), (538, 130)], '#f3cf73', '#5b2a20', 2)
-    for letter, x in zip('ABCD', (88, 248, 396, 580)):
+    for letter, x in zip('ABCD', (88, 248, 396, 580), strict=True):
         s.text(x, 248, letter, size=24, bold=True)
     s.save('07', lang, t['g'])
 
