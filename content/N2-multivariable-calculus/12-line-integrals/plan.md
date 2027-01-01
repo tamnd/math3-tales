@@ -32,7 +32,7 @@ The question of the chapter: what does one add along a path, when the wind now h
 | 12.3 | Twice round is another walk than once round. For a closed path the start does not matter | The line on the map is enough | The square with the sides 0, 1, 1, 0 |
 | 12.3 | The clock counts if the wind itself changes with time | The theorem holds for each wind | The evening wind |
 | 12.4 Gradient theorem | In the wind of a hill a step adds the difference of height | More bends, more metres | The bill for the way from the hollow to the summit of the hut map |
-| 12.4 | $\int\nabla f\cdot d\mathbf r=f(B)-f(A)$, by the chain rule and the theorem of N1. Round trips give 0 | One must calculate the integral | Seven legs, each from the table of heights |
+| 12.4 | $\int\nabla f\cdot d\mathbf r=f(B)-f(A)$, by the chain rule and the theorem of N1. Round trips give 0 | One must calculate the integral | Six legs, each from the table of heights |
 | 12.4 | One can find the hill from the wind, up to a constant: $(2xy,x^2+3y^2)$ and $x^2y+y^3$ | The hill is hidden | Alice builds it from two slopes |
 | 12.4 | The hill must be there along the whole way. Friction is not such a wind | Each force has a potential | The sledge |
 | 12.5 Conservative fields | A hill exists exactly when each round gives 0, and exactly when only the ends count | Each wind has a hill | Two people with spades build two heights at one place |
