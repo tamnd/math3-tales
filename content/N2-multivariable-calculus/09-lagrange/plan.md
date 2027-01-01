@@ -15,31 +15,32 @@ N2, Chapter 9, sections 9.1 to 9.5 and the workshop. This page is for writers. T
 | 9.1 | Touching is needed, not enough, and only at places where the path goes on to both sides | Where it touches, there is the best place | $y=x^3$ goes through, and a gate ends a path |
 | 9.2 | $\nabla f=\lambda\nabla g$ with exactly one number, if $\nabla g\ne0$ | The number is only a help | A price for the highest point |
 | 9.2 | $M'(c)=\lambda$: the multiplier is the rate of the best value | One kilometre costs 225 metres, so the whole kilometre gains 225 | Oliver sells a whole kilometre and gets 125 |
-| 9.2 | The method: does a best place exist, where is $\nabla g=0$, solve, compare | The equations give only the highest place | A yard with the edge $x^4+y^4=1$ |
+| 9.2 | The method: does a best place exist, where is $\nabla g=0$, solve, compare | The equations give only the highest place | A market square with the edge $x^4+y^4=1$ |
 | 9.2 | The Lagrange function: its level places are the solutions | One looks for its highest place | One more unknown |
 | 9.2 | At a tip with $\nabla g=0$ the rule can miss the best place | The equations find all of them | $y^2=x^3$ and the westernmost place |
-| 9.3 | Two conditions cut a curve out of space. The direction along it is the cross product of the two arrows | Each condition gives its own answer | A tower with a slanted roof |
+| 9.3 | Two conditions cut a curve out of space. The direction along it is the cross product of the two arrows | Each condition gives its own answer | A tower sawed off along a slanted board |
 | 9.3 | The height arrow is a mixture of the arrows of the conditions, with one price for each | The arrow lies on one of the two | The ring and its highest place |
 | 9.3 | The arrows must be independent | Two conditions always leave a curve that the equations see | A board that only leans on the tower |
 | 9.3 | Solve one condition and put it in, if that can be done | The long way is always needed | The map of the tower from above |
 | 9.4 | Largest box: three equal shares | The long egg wants a longer box | A tool box in a stone egg |
 | 9.4 | Equal shares prove that the geometric mean is at most the arithmetic mean | This is another subject | A table of shares |
 | 9.4 | The shortest way meets the curve at a right angle, and the equations also give a false candidate | Straight down is the shortest way | A well and a bent stream |
-| 9.4 | On the unit circle the extremes of $\mathbf x\cdot A\mathbf x$ are eigenvalues, and the multiplier is the eigenvalue | Eigenvectors have nothing to do with highest points | A stretched circle |
+| 9.4 | On the unit circle the extremes of $\mathbf x\cdot A\mathbf x$ are eigenvalues, and the multiplier is the eigenvalue | Eigenvectors have nothing to do with highest points | A ring in a hollow |
 | 9.5 | On a region look inside with $\nabla f=0$ and on the edge with a multiplier | The fence always counts | A goat in a field |
 | 9.5 | At a maximum on the edge of $g\le c$ the multiplier is not below 0 | The sign is a habit | The goat leans on the fence |
 | 9.5 | A fence that is not touched has the price 0: $\lambda(g-c)=0$ | Each fence has a price | The fence beyond the summit |
-| 9.5 | The conditions of Karush, Kuhn and Tucker. They are needed, not enough, and the arrows of the touched fences must be independent | A price above 0 proves the best place | The round plate of the stove |
+| 9.5 | The conditions of Karush, Kuhn and Tucker. They are needed, not enough, and the arrows of the touched fences must be independent | A price above 0 proves the best place | A round field and a pointed field |
 
 ## The way in and the end of each tale
 
 | Tale | Way in | Comic event | The question at the end |
 | --- | --- | --- | --- |
 | 9.1 | The mender carries a bench | A plate without a place | What does the number 225 mean? |
-| 9.2 | A price list on a door | One whole kilometre for sale | What if there are two conditions at the same time? |
-| 9.3 | A tower that was sawed off by a careless builder | A level on a roof | What else can be found with this rule? |
-| 9.4 | Three orders on one page | A box for a fishing rod | What if a place may also lie inside the fence? |
-| 9.5 | A goat with a wish | A fence that nobody leans on | The workshop, and then: how much is there altogether? |
+| 9.2 | A letter of the Society for Higher Benches | Oliver sends a bill for 225 metres, and the kilometre gains 125 | To which of two rules does the number belong, at a tower that was sawed off? |
+| 9.3 | The cat Euclid walks on the edge of the tower, where a lightning rod must stand | Oliver asks each fence alone and ends over the plum tree of the neighbour | How large can a box in an egg be? |
+| 9.4 | Three orders on one page | A box for a fishing rod | Does a fence still have a price, if one may also stand beside it? |
+| 9.5 | A goat that wants to stand higher | Oliver walks along seven kilometres of fence and finds wool and a hat | Where does the last bench belong on the round path? |
+| Workshop | The last bench, on the round path | The postman climbs all day and is as high as in the morning | Snow on the whole mountain: how much is there altogether? |
 
 ## What is taken on trust
 

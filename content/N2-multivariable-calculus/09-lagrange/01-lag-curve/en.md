@@ -151,7 +151,7 @@ How to read the signs: $\mathbf a$ and $\mathbf x$ are places, $f$ is the height
 ## Think about it
 
 1. A path runs along $x-y=0$ over the map of the hut. Which places on it can be the highest or the lowest, if we leave out its ends? Use the arrows.
-2. On the round path, what does a small step along the path bring at $(\sqrt2,0)$, if one walks against the clock? Use the arrow $(0,\sqrt2)$.
+2. On the round path, what does a small step along the path bring at $(\sqrt2,0)$, if one walks counterclockwise? Use the arrow $(0,\sqrt2)$.
 3. On a hiking map a trail crosses the line of $900$ metres, and later it crosses the same line again. In between it meets no sharp corner and no end, it goes over no summit, no hollow and no pass, and it does not stay on the line. What must there be between the two crossings?
 
 ::: {.answers}
