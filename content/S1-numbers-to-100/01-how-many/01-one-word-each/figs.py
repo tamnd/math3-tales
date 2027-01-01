@@ -1,6 +1,6 @@
 """Pictures of tale S1 1.1. Five frogs jump from a beam, and eight words are too many."""
 import kit
-from landing import DARK, INK, WOOD, crate, foam, harbour
+from landing import DARK, INK, WOOD, cloud, crate, foam, harbour
 from sheet import Sheet, both
 
 FROGS = ['hat', 'stripe', 'spots', 'scarf', 'small']            # from left to right on the beam, and in this order they jump
@@ -45,6 +45,29 @@ def frog(name, x, y, k=1.0, water=False):
     return g + '</g>'
 
 
+def limb(d, c, toes, width=8):
+    """A leg along the path d with a webbed foot; toes are the three tips and the heel of the foot."""
+    (a, b), *tips = toes
+    foot = f'M{a} {b} ' + ' '.join(f'L{u} {v}' for u, v in tips) + ' Z'
+    round_ = 'stroke-linecap="round" stroke-linejoin="round"'
+    return (f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="{width + 4}" {round_}/><path d="{foot}" fill="{INK}" stroke="{INK}" stroke-width="{width - 1}" {round_}/>'
+            f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{width}" {round_}/><path d="{foot}" fill="{c}" stroke="{c}" stroke-width="{width - 5}" {round_}/>')
+
+
+def flying(name, x, y, k=1.0, turn=0):
+    """A frog in the air, with its arms up and its legs out."""
+    c = GREEN[name]
+    g = ''
+    for d in (-1, 1):
+        g += f'<g transform="scale({d} 1)">' + limb('M14 -14 Q40 -16 36 4 Q33 14 44 24', c, ((43, 22), (41, 36), (51, 37), (58, 29)), 9)
+        g += limb('M18 -32 Q34 -36 40 -50', c, ((40, -49), (33, -59), (42, -62), (50, -57)), 7) + '</g>'
+    whole = frog(name, 0, 0)
+    body = whole[whole.index('<path d="M-24 -6'):]                 # the sitting frog without its haunches and feet
+    feet = body.index('<path d="M-16 -1')
+    body = body[:feet] + body[body.index('/>', feet) + 2:-len('</g>')]
+    return f'<g transform="translate({x} {y}) scale({k}) rotate({turn})">{g}{body}</g>'
+
+
 def rings(s, x, y, k=1.0):
     """The rings that a splash leaves on the water."""
     for rx in (26, 40):
@@ -56,7 +79,7 @@ def swimmer(s, name, x, y, k=1.0):
     s.add(frog(name, x, y, k, water=True), foam(x, y, 24 * k * (.68 if name == 'small' else 1)))
 
 
-def beam(s, y=318):
+def beam(s, y=300):
     for x in (60, 640):
         s.rect(x - 8, y - 4, 16, s.h - y + 4, DARK)
     s.rect(40, y, 620, 15, WOOD, DARK, 2, r=5)
@@ -76,10 +99,10 @@ def open_mouth(x, y, s=1.0):
 
 TEXT = {
     'en': dict(beam='Frogs on a beam over the water. Oliver and Alice stand on the landing and look', fast='Rings on the water and above them the words that Oliver said',
-               look='Oliver looks behind a crate, and the frogs in the water watch him', turn='Some frogs are in the water, and the others still sit on the beam',
+               look='Oliver looks behind a crate, and the frogs in the water watch him', air='The frog with the hat is in the air, over the water. Two frogs on the beam watch', turn='Some frogs are in the water, and the others still sit on the beam',
                wait='The small frog sits at the end of the beam, and Oliver stands beside it with round cheeks', match='Frogs in the water, and over each one a word', pot='A pot and potatoes on a table, and one potato falls into the pot'),
     'vi': dict(beam='Mấy con ếch ngồi trên thanh gỗ giữa mặt nước. Oliver và Alice đứng trên bến nhìn', fast='Những vòng sóng trên mặt nước, phía trên là các số Oliver đã đếm',
-               look='Oliver ngó ra sau thùng gỗ, mấy con ếch dưới nước nhìn theo', turn='Mấy con ếch đã ở dưới nước, mấy con còn ngồi trên thanh gỗ',
+               look='Oliver ngó ra sau thùng gỗ, mấy con ếch dưới nước nhìn theo', air='Ếch đội mũ đang ở trên không, phía trên mặt nước. Hai con ếch trên thanh gỗ nhìn theo', turn='Mấy con ếch đã ở dưới nước, mấy con còn ngồi trên thanh gỗ',
                wait='Con ếch nhỏ ngồi ở đầu thanh gỗ, Oliver đứng bên cạnh, má phồng lên', match='Mấy con ếch dưới nước, trên đầu mỗi con có một số', pot='Chiếc nồi và khoai tây trên bàn, một củ đang rơi vào nồi'),
 }
 
@@ -90,39 +113,54 @@ def draw(lang, t, num):
     s = Sheet(700, 400)
     harbour(s)
     s.add(kit.person('oliver', 150, 172, arm=-20), kit.person('alice', 205, 172, arm=-30), kit.cat(470, 172, .8, '#26241f', -1))
-    beam(s)
+    beam(s, 318)
     for x, name in zip(SEAT, FROGS, strict=True):
         s.add(frog(name, x, 318))
     s.save('01', lang, t['beam'])
 
-    s = Sheet(700, 400)
+    s = Sheet(700, 430)
     harbour(s)
-    s.add(kit.person('oliver', 104, 172, arm=-70), open_mouth(104, 172), kit.person('alice', 560, 172, look=-1))
+    s.add(kit.person('oliver', 104, 172, arm=-70), open_mouth(104, 172), kit.person('alice', 560, 172, look=-1), kit.cat(470, 172, .8, '#26241f', -1))
+    beam(s)
     for a, b, r in ((130, 88, 4), (150, 108, 5), (160, 134, 6), (146, 160, 6.5), (114, 198, 7)):
         s.add(f'<circle cx="{a}" cy="{b}" r="{r}" fill="#fff" stroke="{INK}" stroke-width="1.6"/>')
     for x, word in zip(PLACE, words, strict=True):
         bubble(s, x, 232, word)
     for x in PLACE[:len(FROGS)]:
-        rings(s, x, 332, .88)
+        rings(s, x, 380, .88)
     s.save('02', lang, t['fast'])
-
-    s = Sheet(700, 400)
-    harbour(s)
-    s.add(crate(300, 172), crate(346, 172), crate(322, 126), kit.person('oliver', 262, 172, arm=12), kit.cat(640, 172, .8, '#26241f', -1), kit.person('alice', 130, 172))
-    for (x, y), name in zip(((90, 300), (210, 348), (335, 292), (455, 352), (590, 306)), FROGS, strict=True):
-        swimmer(s, name, x, y, 1.1)
-    s.save('03', lang, t['look'])
 
     s = Sheet(700, 430)
     harbour(s)
-    s.add(kit.person('oliver', 110, 172, arm=-50), open_mouth(110, 172), kit.person('alice', 580, 172, look=-1, arm=70))
-    beam(s, 300)
+    beam(s, 250)
+    s.add(crate(300, 172), crate(346, 172), crate(322, 126), kit.person('oliver', 262, 172, arm=12), kit.cat(470, 172, .8, '#26241f', -1), kit.person('alice', 130, 172))
+    for (x, y), name in zip(((112, 340), (220, 394), (345, 336), (465, 398), (575, 344)), FROGS, strict=True):
+        swimmer(s, name, x, y, 1.1)
+    s.save('03', lang, t['look'])
+
+    s = Sheet(700, 400)
+    s.rect(0, 0, 700, 400, '#dff0f4')
+    s.add(cloud(560, 70, 1.3))
+    s.rect(0, 210, 700, 190, '#9dcbd8')
+    s.rect(0, 300, 700, 100, '#8cc0d0')
+    s.rect(-10, 236, 300, 20, WOOD, DARK, 2, r=6)
+    s.rect(40, 256, 18, 144, DARK)
+    s.add(frog('spots', 62, 236, 1.5), frog('stripe', 170, 236, 1.5))
+    s.path('M262 222 Q320 70 420 92', stroke='#fff', width=6, opacity=0, extra='stroke-linecap="round" stroke-dasharray="1 14"')
+    s.add('<ellipse cx="490" cy="366" rx="62" ry="12" fill="#5f9fb3" opacity=".6"/>', flying('hat', 490, 226, 1.75, 8))
+    s.add(foam(330, 372, 40), foam(630, 330, 40), foam(200, 330, 40))
+    s.save('04', lang, t['air'])
+
+    s = Sheet(700, 430)
+    harbour(s)
+    s.add(kit.person('oliver', 110, 172, arm=-50), open_mouth(110, 172), kit.person('alice', 580, 172, look=-1, arm=70), kit.cat(470, 172, .8, '#26241f', -1))
+    beam(s)
     for x, name in list(zip(SEAT, FROGS, strict=True))[3:]:
         s.add(frog(name, x, 300))
     for i in range(3):
         swimmer(s, FROGS[i], SEAT[i], 392)
         bubble(s, SEAT[i], 226, words[i])
-    s.save('04', lang, t['turn'])
+    s.save('05', lang, t['turn'])
 
     s = Sheet(700, 400)
     s.rect(0, 0, 700, 400, '#dff0f4')
@@ -131,29 +169,28 @@ def draw(lang, t, num):
     s.rect(0, 318, 250, 20, WOOD, DARK, 2)
     s.rect(60, 338, 16, 62, DARK)
     k = 2.2
-    s.add(kit.person('oliver', 130, 318, k, arm=-80))
-    x, y = 130 + 9 * k, 318 - 93 * k
-    s.add(f'<ellipse cx="{x}" cy="{y}" rx="{10.5 * k}" ry="{9 * k}" fill="{kit.SKIN}"/><ellipse cx="{x - 3}" cy="{y + 2}" rx="13" ry="10" fill="#e9967f" opacity=".7"/>'
-          f'<path d="M{x + 10} {y - 1} q6 -4 11 0" fill="none" stroke="{INK}" stroke-width="3.4" stroke-linecap="round"/>')
-    for a, b in ((4, -102), (11, -102)):
-        s.add(f'<circle cx="{130 + a * k}" cy="{318 + b * k}" r="{1.9 * k}" fill="{INK}"/>')
+    s.add(kit.cat(44, 318, 1.6, '#26241f'), kit.person('oliver', 150, 318, k, arm=-80))
+    x, y = 150 + 7 * k, 318 - 93 * k                            # the middle of a mouth with round cheeks on both sides
+    s.add(f'<ellipse cx="{x}" cy="{y + 2}" rx="{16 * k}" ry="{10.5 * k}" fill="{kit.SKIN}"/>')
+    for d in (-1, 1):
+        s.add(f'<circle cx="{x + d * 10.2 * k}" cy="{y + 1}" r="{6.6 * k}" fill="#f2b196"/><circle cx="{x + d * 10.2 * k}" cy="{y + 1}" r="{4 * k}" fill="#ea9680"/>')
+    s.add(f'<path d="M{x - 6} {y + 2} q6 5 12 0" fill="none" stroke="{INK}" stroke-width="3.4" stroke-linecap="round"/>')
+    for a in (3, 11):
+        s.add(f'<circle cx="{150 + a * k}" cy="{318 - 104 * k}" r="{2 * k}" fill="{INK}"/>')
     s.rect(420, 262, 280, 20, WOOD, DARK, 2, r=6)
     s.rect(630, 282, 18, 118, DARK)
-    s.add(frog('small', 462, 262, 2.3))
-    c = GREEN['small']
-    s.path('M438 256 Q408 262 410 292 Q411 308 404 318', stroke=INK, width=14, opacity=0, extra='stroke-linecap="round"')
-    s.path('M438 256 Q408 262 410 292 Q411 308 404 318', stroke=c, width=10, opacity=0, extra='stroke-linecap="round"')
-    s.path('M404 318 l-12 5 M404 318 l-3 11 M404 318 l9 8', stroke=c, width=6, opacity=0, extra='stroke-linecap="round"')
+    s.add(frog('small', 470, 262, 2.3), limb('M446 246 Q414 244 412 274 Q411 288 402 298', GREEN['small'], ((402, 297), (380, 306), (388, 318), (404, 318)), 11))
     s.add(foam(402, 350, 26), foam(560, 372, 40), foam(300, 380, 40))
-    s.save('05', lang, t['wait'])
+    s.save('06', lang, t['wait'])
 
-    s = Sheet(700, 400)
+    s = Sheet(700, 430)
     harbour(s)
+    beam(s)
     s.add(kit.person('oliver', 320, 172, arm=60), kit.person('alice', 380, 172, look=-1, arm=60))
-    for x, name, word, down in zip(SEAT, FROGS, words, (16, 42, 42, 42, 56), strict=False):
-        swimmer(s, name, x, 350, 1.15)
-        bubble(s, x, 244, word, down=down)
-    s.save('06', lang, t['match'])
+    for x, name, word, down in zip(SEAT, FROGS, words, (60, 86, 86, 86, 100), strict=False):
+        swimmer(s, name, x, 392, 1.15)
+        bubble(s, x, 242, word, down=down)
+    s.save('07', lang, t['match'])
 
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#faf3e3')
@@ -164,7 +201,7 @@ def draw(lang, t, num):
     s.path('M150 36 V62 M185 22 V48 M220 36 V62', stroke='#a88b5c', width=4, opacity=0, extra='stroke-linecap="round"')
     for x, y, turn in POTATOES:
         s.add(potato(x, y, turn))
-    s.save('07', lang, t['pot'])
+    s.save('08', lang, t['pot'])
 
 
 def potato(x, y, turn=0):

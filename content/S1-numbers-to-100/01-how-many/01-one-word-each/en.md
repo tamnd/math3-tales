@@ -17,9 +17,9 @@ Oliver counts. He counts fast, and the frogs take their time.
 
 "One, two, three, four, five, six, seven, eight!"
 
-Plop. That was the last frog, just as Oliver said eight.
+Plop, goes the last frog at last. Oliver has been at eight for quite a while.
 
-"Eight frogs!" says Oliver.
+"Eight frogs!" he says.
 
 Each frog has left a ring on the water.
 
@@ -31,29 +31,35 @@ So he looks for frog six. Frog six is not under the landing. He looks for frog s
 
 ![The frogs are looking too. Can you see frog eight?](figs/03-en.svg)
 
-"Did you hear frog eight go plop?" asks Alice.
+"How many plops did you hear?" asks Alice.
 
-Oliver thinks about it. He heard himself say eight. He did not hear a plop.
+Oliver shuts his eyes. He hears them all once more in his head. Plop, plop, plop, plop, plop.
 
-So three of his words had gone out all alone, with no frog.
+"Five," he says slowly.
+
+Eight words for five plops! So three of his words went out all alone, with no frog.
 
 The frogs climb back onto the beam. They do this all day.
 
 Now Oliver's mouth must wait for the frogs. And you can help. Clap once for each plop.
 
+![The frog with the hat is off the beam. Do you clap now?](figs/04-en.svg)
+
+Not yet. She is still in the air.
+
 Plop! One.
 
-*One splash, one word.*
+*One plop, one word.*
 
 Plop! Two.
 
-*One splash, one word.*
+*One plop, one word.*
 
 Plop! Three.
 
-*One splash, one word.*
+*One plop, one word.*
 
-![Clap once for each ring. Which frog comes next?](figs/04-en.svg)
+![Clap once for each ring. Which frog comes next?](figs/05-en.svg)
 
 Plop! That was the scarf. Four.
 
@@ -63,7 +69,7 @@ The smallest frog is still on the beam. She looks at the water. She holds out on
 
 Oliver has the next word ready. It is in his mouth already, and it makes his cheeks quite round.
 
-![What is Oliver waiting for?](figs/05-en.svg)
+![What is Oliver waiting for?](figs/06-en.svg)
 
 A cloud goes by. Euclid the cat goes home to see about his dinner.
 
@@ -71,7 +77,7 @@ Plop!
 
 "FIVE!" says Oliver. It was a long time in there, and it comes out very loud.
 
-![Has each frog got a word? Has each word got a frog?](figs/06-en.svg)
+![Has each frog got a word? Has each word got a frog?](figs/07-en.svg)
 
 *No frog without a word. No word without a frog.*
 
@@ -85,20 +91,20 @@ There are five frogs. Nobody is behind the crates.
 | My word must wait. It may not hop
 | until I hear the frog go plop.
 | One frog goes in, one word comes out,
-| and that is what a count's about.
+| and sometimes it comes out a shout.
 :::
 
 The frogs are back on the beam. This time the smallest one wants to go first. So it may take until supper.
 
 ## Now you
 
-Take a big pot and some potatoes. Put the pot on the floor and sit down beside it.
+Take a big pot and some potatoes, but not more than ten. Put the pot on the floor and sit down beside it.
 
-![One thud, one word.](figs/07-en.svg)
+![One thud, one word.](figs/08-en.svg)
 
 1. Let a potato drop into the pot. Thud! Say one word.
 2. Take the next potato. Keep the word in your mouth until you hear the thud.
-3. When the last potato is in, say how many there are.
+3. Go on until no potato is left. Which word was the last one?
 4. Now somebody else drops the potatoes, and you shut your eyes. They may wait as long as they like between two potatoes.
 
 Look for this: did a word slip out before its thud? Then take all the potatoes out and begin again.
@@ -121,14 +127,14 @@ Saying the words and touching the things together is called **counting**. There 
 
 ## For the grown-up
 
-**The idea.** Your child can perhaps say the words up to ten or twenty like a song. Counting is more than the song: the word and the finger must arrive at the same thing at the same time. All later arithmetic stands on counts that fit, so it is worth going slowly here.
+**The idea.** Your child can perhaps say the words up to ten or twenty like a song. Counting is more than the song: the word and the finger must arrive at the same thing at the same time. Adding and taking away will use this again and again, so it is worth going slowly here.
 
-**If it goes wrong.** Many children speak faster than they point, or point faster than they speak. Then the last word is too big or too small. Do not say "wrong", and do not hold the finger. Ask: "Which one did this word belong to?" It also helps to move each thing with a noise.
+**If it goes wrong.** Your child may speak faster than the finger points, or point faster than the words come. Then the last word is too big or too small. Do not say "wrong", and do not hold the finger. Ask: "Which one did this word belong to?" It also helps to move each thing with a noise.
 
-**Tomorrow.** Climb some stairs together and say one word on each step. Stop once in the middle with one foot in the air, and wait. The next word has to wait too.
+**Tomorrow.** Climb some stairs together, hand in hand, and say one word on each step. Stop once in the middle, and wait before the next step. The next word has to wait too.
 
 ## History notes
 
-**A cart that counts.** About two thousand years ago a Roman builder named Vitruvius wrote down how to make a cart that counts miles. In a box on the cart lie small balls. The wheels turn some other wheels, and these push the balls along. After each mile one ball falls into a metal bowl. Clang! One mile, one ball. In the evening the traveller counts the balls in the bowl. Then he knows how many miles he has come that day, even if he slept on the way.
+**A cart that counts.** About two thousand years ago a Roman builder named Vitruvius wrote down how to make a cart that counts miles. (A Roman mile is about a kilometre and a half.) In a box on the cart lie small balls. The wheels turn some other wheels, and these push the balls along. After each mile one ball falls into a metal bowl. Clang! One mile, one ball. In the evening the traveller counts the balls in the bowl. Then he knows how many miles he has come that day, even if he slept on the way.
 
 *Source: Vitruvius, On Architecture, book 10, chapter 9, in the English text of Joseph Gwilt on the site LacusCurtius, University of Chicago, opened on 1 January 2027.*
