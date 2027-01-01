@@ -25,7 +25,7 @@ Cánh cửa đỏ bật mở. "Bốn mươi bảy à?" bác Vesta hỏi.
 
 Oliver chỉ tay lên bảng. Đây là số 4, kia là số 7. Còn hai cái móc kia thì trống trơn.
 
-Bác Vesta nhìn hai tấm gỗ nằm dưới đất. Trên mỗi tấm là một số 0 tròn như cái vòng. Bác không mắng. Bác đi lấy bốn chiếc cốc và một nắm cúc đồng, rồi xếp cốc thành một hàng.
+Bác Vesta nhìn hai tấm gỗ nằm dưới đất. Trên mỗi tấm là một số 0 tròn như cái vòng. Bác không mắng. Bác đi lấy bốn chiếc cốc và một nắm cúc đồng, rồi xếp cốc thành một hàng trên chiếc ghế băng dưới tấm bảng.
 
 Ở chiếc cốc cuối cùng bên phải, mỗi cái cúc là một bậc. Ở cốc bên cạnh, mỗi cái cúc là 10 bậc, từ cửa sổ này đến cửa sổ kia. Ở cốc tiếp theo, mỗi cái cúc là 100 bậc, từ tầng này lên tầng trên.
 
@@ -49,7 +49,7 @@ Oliver ngó vào cốc. Lúc nãy bỏ vào bốn cái cúc, bây giờ vẫn đ
 
 ![Bên trái là những bậc bác Vesta đã quét. Bên phải thì còn lại bao nhiêu?](figs/05-vi.svg)
 
-"Ba nghìn chín trăm sáu mươi bậc," bác Vesta nói. "Cháu vừa gạt ngần ấy khỏi bàn đấy, cháu ạ. Bao nhiêu là bụi!"
+"Ba nghìn chín trăm sáu mươi bậc," bác Vesta nói. "Cháu vừa gạt đi ngần ấy bậc đấy, cháu ạ. Bao nhiêu là bụi!"
 
 Oliver đỏ mặt. Cậu bê hai chiếc cốc rỗng về chỗ cũ ở giữa, nhẹ nhàng như bê cốc đầy. Thế là mỗi chiếc cốc đứng đúng dưới một cái móc.
 

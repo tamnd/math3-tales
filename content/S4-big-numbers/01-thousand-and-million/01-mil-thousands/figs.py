@@ -5,7 +5,7 @@ from pathlib import Path
 
 import kit
 from landing import CREAM, DARK, INK, WOOD
-from lighthouse import board, guest, plate, quay, stairs, tag, tower, wall
+from lighthouse import board, guest, plate, quay, stairs, tag, tower
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
@@ -85,11 +85,11 @@ def draw(lang, t, num):
 
     # 4: two glasses side by side
     s = Sheet(700, 420)
-    wall(s, bottom=300)
-    s.rect(0, 300, 700, 120, '#cba06b')
-    s.line(0, 300, 700, 300, DARK, 2.4)
-    s.add(glass(304, 386, DIGITS[0], 1.5), glass(454, 386, DIGITS[3], 1.5), glass(590, 330, 0, .85), glass(648, 392, 0, .85))
-    s.add(kit.person('oliver', 110, 404, 2.1, 1, -14))
+    quay(s, 250, door_at=None)
+    s.add(kit.person('oliver', 110, 420, 2.1, 1, -6))
+    s.rect(0, 318, 700, 102, '#cba06b')
+    s.line(0, 318, 700, 318, DARK, 2.4)
+    s.add(glass(304, 398, DIGITS[0], 1.5), glass(454, 398, DIGITS[3], 1.5), glass(590, 346, 0, .85), glass(648, 402, 0, .85))
     s.save('04', lang, t['pushed'])
 
     # 5: the two numbers on the stairs
@@ -108,7 +108,9 @@ def draw(lang, t, num):
 
     # 6: each glass under its hook
     s = Sheet(700, 440)
-    wall(s, bottom=330)
+    quay(s, 290, door_at=None)
+    for x in (70, 606):
+        s.rect(x, 20, 18, 320, WOOD, DARK, 2)
     s.rect(0, 330, 700, 110, '#cba06b')
     s.line(0, 330, 700, 330, DARK, 2.4)
     k = 1.6

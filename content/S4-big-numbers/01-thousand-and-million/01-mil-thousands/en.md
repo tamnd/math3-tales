@@ -25,7 +25,7 @@ The red door flies open. "Forty-seven?" says Vesta.
 
 Oliver points. There is a 4, and there is a 7. On the other two hooks there is nothing.
 
-Vesta looks at the two plates on the ground. Each has a round 0 on it, like a ring. She does not scold. She fetches four glasses and a handful of brass buttons, and she puts the glasses in a row.
+Vesta looks at the two plates on the ground. Each has a round 0 on it, like a ring. She does not scold. She fetches four glasses and a handful of brass buttons, and she puts the glasses in a row on the bench under the board.
 
 A button in the last glass, at the right, is one step. In the glass beside it, a button is worth 10 steps, from one window to the next. In the glass after that it is worth 100 steps, from one door to the next door.
 
@@ -49,7 +49,7 @@ Oliver looks into the glass. Four buttons went in, and there are still four. And
 
 ![At the left is the work that Vesta did. What is left of it at the right?](figs/05-en.svg)
 
-"Three thousand nine hundred and sixty steps," says Vesta. "You pushed them off the table, young man. That is a lot of dust."
+"Three thousand nine hundred and sixty steps," says Vesta. "You pushed them away with two glasses, young man. That is a lot of dust."
 
 Oliver goes red. He fetches the empty glasses and puts them back in the middle, very carefully, as if they were full. Then each glass stands under its own hook.
 
