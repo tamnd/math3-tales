@@ -80,6 +80,42 @@ def spool(x, y, k=1.0, colour=BLUE):
             f'<rect x="-30" y="-12" width="60" height="12" rx="4" fill="{WOOD}"/><rect x="-30" y="-74" width="60" height="12" rx="4" fill="{WOOD}"/></g>')
 
 
+def kite(x, y, k=1.0, turn=0):
+    """A red and yellow kite, 64 wide and 84 high times k, with its middle at (x, y) and a tail with three bows."""
+    bows = ''.join(f'<path d="M{a} {b} l-9 -6 v12 Z M{a} {b} l9 -6 v12 Z" fill="{c}"/>' for a, b, c in ((-9, 66, BLUE), (7, 88, GOLD), (-7, 110, BLUE)))
+    return (f'<g transform="translate({x} {y}) rotate({turn}) scale({k})" stroke="{INK}" stroke-width="2" stroke-linejoin="round"><path d="M0 46 Q-16 62 -4 74 T-2 104 T-6 124" fill="none"/>{bows}'
+            f'<path d="M0 -38 L32 -6 L0 46 L-32 -6 Z" fill="#cf4a3c"/><path d="M0 -38 L32 -6 H0 Z M0 46 L-32 -6 H0 Z" fill="{GOLD}"/><path d="M0 -38 V46 M-32 -6 H32" fill="none"/></g>')
+
+
+def biscuit(x, y, r=13):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#d9a35c" stroke="{DARK}" stroke-width="2"/>' + ''.join(f'<circle cx="{x + a * r / 13:.1f}" cy="{y + b * r / 13:.1f}" r="1.8" fill="{DARK}"/>' for a, b in ((-5, -3), (4, -5), (0, 3), (6, 4), (-5, 6)))
+
+
+def pie(x, y, k=1.0):
+    """A small round pie seen from above, 24 wide times k, with a cross cut into its lid."""
+    return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{DARK}" stroke-linecap="round"><circle r="12" fill="#c98b45" stroke-width="2"/><circle r="8.5" fill="#ecc27c" stroke-width="1"/><path d="M-4 0 H4 M0 -4 V4" stroke-width="1.8"/></g>'
+
+
+def swallow(x, y, k=1.0, turn=0, fly=True):
+    """A swallow with a forked tail. It flies to the right, or it sits and looks to the right; (x, y) is its middle, or its feet."""
+    if fly:
+        return (f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})"><path d="M18 0 Q12 -6 5 -4 Q-2 -22 -18 -26 Q-10 -14 -8 -3 L-26 -8 L-16 0 L-26 8 L-8 3 Q-10 14 -18 26 Q-2 22 5 4 Q12 6 18 0 Z" fill="#2b3a55"/><circle cx="10" cy="0" r="2.6" fill="#c65a3a"/></g>')
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})"><path d="M-3 0 V-6 M2 0 V-6" stroke="{INK}" stroke-width="1.6"/><path d="M15 -23 L9 -26 Q2 -28 0 -20 L-22 2 L-14 -2 L-16 5 Q2 -2 7 -10 Q10 -16 9 -21 Z" fill="#2b3a55"/><path d="M9 -20 Q10 -12 4 -6 Q-1 -3 -5 -3 Q4 -10 4 -19 Z" fill="#fffdf7"/><circle cx="6" cy="-22" r="1.3" fill="#fff"/></g>')
+
+
+def sheep(x, y, k=1.0):
+    """A sheep that stands on (x, y) and looks to the right, 50 wide times k."""
+    wool = ''.join(f'<circle cx="{a}" cy="{b}" r="{r}"/>' for a, b, r in ((-14, -20, 9), (-5, -27, 9), (6, -26, 9), (13, -18, 8), (-10, -13, 8), (4, -12, 9)))
+    return (f'<g transform="translate({x} {y}) scale({k})"><path d="M-11 0 V-10 M-5 0 V-10 M6 0 V-10 M12 0 V-10" stroke="{INK}" stroke-width="3"/><g fill="{INK}" stroke="{INK}" stroke-width="3">{wool}</g><g fill="#fffdf7">{wool}</g>'
+            f'<path d="M14 -30 Q26 -34 27 -22 Q26 -15 20 -16 Q13 -19 14 -30 Z" fill="#4a4239"/><circle cx="21" cy="-25" r="1.6" fill="#fff"/></g>')
+
+
+def goat(x, y, k=1.0):
+    """A goat with horns and a beard that stands on (x, y) and looks to the right, 50 wide times k."""
+    return (f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M-14 0 V-12 M-8 0 V-12 M6 0 V-12 M12 0 V-12" stroke-width="3.2"/><path d="M-19 -26 L-24 -32" stroke-width="3.2"/>'
+            f'<path d="M14 -37 Q8 -48 0 -46 M18 -38 Q14 -50 5 -51" fill="none" stroke-width="2.6"/><path d="M-18 -26 Q-6 -29 6 -26 L12 -37 L20 -38 L29 -29 L26 -24 L19 -25 L14 -10 Q-4 -7 -17 -11 Z" fill="#a9937a"/><path d="M21 -24 L22 -16 L25 -24 Z" fill="#fffdf7" stroke-width="1.4"/><circle cx="20" cy="-32" r="1.2" fill="{INK}"/></g>')
+
+
 def spoon(x, y, k=1.0, turn=0, colour='#cfd8dc'):
     """A spoon that lies along the row, 100 long times k; (x, y) is the end of its handle."""
     return f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" fill="{colour}" stroke="{INK}" stroke-width="2"><path d="M4 -4 L64 -3 V3 L4 4 Q0 0 4 -4 Z"/><ellipse cx="81" cy="0" rx="19" ry="11.500"/><ellipse cx="82" cy="1" rx="12" ry="6.500" fill="#e6ecee" stroke="none"/></g>'
