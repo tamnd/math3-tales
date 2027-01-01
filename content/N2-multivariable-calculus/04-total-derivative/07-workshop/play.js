@@ -11,7 +11,7 @@ Tales.start('foggy-arrow', (box, lang) => {
   function draw() {
     const kids = [el('circle', { cx: X, cy: Y, r: R + 20, fill: '#e6ebef' })];
     for (let v = 0; v < 360; v += 15) kids.push(el('circle', { cx: at(v, R)[0], cy: at(v, R)[1], r: 2.5, fill: GREY }));
-    [[0, vi ? 'Đ' : 'E'], [90, vi ? 'B' : 'N'], [180, vi ? 'T' : 'W'], [270, vi ? 'N' : 'S']].forEach(([v, s]) => kids.push(text(at(v, R + 32)[0], at(v, R + 32)[1] + 6, s, GREY)));
+    [[0, vi ? 'đông' : 'E'], [90, vi ? 'bắc' : 'N'], [180, vi ? 'tây' : 'W'], [270, vi ? 'nam' : 'S']].forEach(([v, s]) => kids.push(text(at(v, R + (v % 180 || !vi ? 32 : 44))[0], at(v, R + 32)[1] + 6, s, GREY)));
     kids.push(Tales.arrow(X, Y, ...at(w, R - 12), BLUE, 4));
     seen.forEach(v => {
       const [x, y] = at(v, R * .62);
@@ -30,7 +30,7 @@ Tales.start('foggy-arrow', (box, lang) => {
   function fog() {
     const k = [15, 30, 45, 60, 75][Math.floor(Math.random() * 5)];
     up = k + 90 * Math.floor(Math.random() * 4); steep = [120, 200, 260, 340][Math.floor(Math.random() * 4)];
-    seen = []; found = false; word = vi ? 'Lối nào là lối lên dốc nhất?' : 'Which way is the steepest way up?'; show();
+    seen = []; found = false; word = vi ? 'Lối nào lên dốc nhất?' : 'Which way is the steepest way up?'; show();
   }
   function measure() {
     if (found) return;
@@ -73,7 +73,7 @@ Tales.start('fitting-board', (box, lang) => {
     kids.push(text(X, 20, vi ? 'khe hở chia cho khoảng cách' : 'gap divided by distance', 'start', INK), el('polyline', { points: way.join(' '), fill: 'none', stroke: most < .1 ? BLUE : ORANGE, 'stroke-width': 4, 'stroke-linejoin': 'round' }));
     svg.replaceChildren(...kids);
     const fits = a === 2 && b === -1, digits = d === 1 ? 2 : 3;
-    let s = vi ? `Ván nghiêng ${num(a, 1)} về đông và ${num(b, 1)} về bắc. Đi vòng quanh cọc, cách cọc ${num(d, 2)}: số lớn nhất là ${num(most, digits)}. ` : `The board has the tilts ${num(a, 1)} to the east and ${num(b, 1)} to the north. All around the stake, at the distance ${num(d, 2)}, the largest number is ${num(most, digits)}. `;
+    let s = vi ? `Ván có độ dốc ${num(a, 1)} về đông và ${num(b, 1)} về bắc. Đi vòng quanh cọc, cách cọc ${num(d, 2)}: số lớn nhất là ${num(most, digits)}. ` : `The board has the tilts ${num(a, 1)} to the east and ${num(b, 1)} to the north. All around the stake, at the distance ${num(d, 2)}, the largest number is ${num(most, digits)}. `;
     if (d === 1) s += vi ? 'Giờ hãy đổi khoảng cách nhỏ đi.' : 'Now make the distance smaller.';
     else if (fits) s += vi ? 'Khoảng cách nhỏ đi mười lần thì số này cũng nhỏ đi mười lần. Tấm ván vừa khít.' : 'With a distance ten times smaller the number is ten times smaller too. The board fits.';
     else s += vi ? 'Lại gần mà con số không về 0. Tấm ván này chưa vừa.' : 'The number does not go to 0 when one comes near. This board does not fit.';
@@ -84,7 +84,7 @@ Tales.start('fitting-board', (box, lang) => {
     return el('label', {}, label + ' ', el('input', { type: 'range', name: key, min: -3, max: 3, step: .5, value, 'aria-label': label, oninput: e => { set(+e.target.value); out.textContent = num(+e.target.value, 1); show(); } }), ' ', out);
   };
   const near = v => el('button', { type: 'button', 'aria-label': (vi ? 'Khoảng cách ' : 'Distance ') + num(v, 2), onclick: () => { d = v; show(); } }, num(v, v === 1 ? 0 : v === .1 ? 1 : 2));
-  box.append(svg, say, el('div', { class: 'row' }, slider(vi ? 'Nghiêng về đông' : 'Tilt to the east', 'east', a, v => { a = v; }), slider(vi ? 'Nghiêng về bắc' : 'Tilt to the north', 'north', b, v => { b = v; })),
+  box.append(svg, say, el('div', { class: 'row' }, slider(vi ? 'Độ dốc về đông' : 'Tilt to the east', 'east', a, v => { a = v; }), slider(vi ? 'Độ dốc về bắc' : 'Tilt to the north', 'north', b, v => { b = v; })),
     el('div', { class: 'row' }, el('span', {}, vi ? 'Khoảng cách đến cọc:' : 'Distance from the stake:'), near(1), near(.1), near(.01)));
   show();
 });

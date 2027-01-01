@@ -13,15 +13,15 @@ There were potatoes, a pencil, a stack of coins and a balloon that somebody had 
 
 ### First experiment: the board on the coins
 
-You need a stiff square board, for example a piece of thick card, $20$ centimetres long and $20$ wide, and some coins. Call its sides east and north, as on a map. The corner in the southwest lies on the table. Push a stack $2$ centimetres high under the corner in the southeast, and a stack $4$ centimetres high under the corner in the northwest. The board now stands on these three points, and its fourth corner hangs in the air.
+You need a stiff square board, for example a piece of thick card, $20$ centimetres long and $20$ wide, and some coins. Call its sides east and north, as on a map. The corner in the southwest lies on the table, and a strip of tape holds it there. Push a stack $2$ centimetres high under the corner in the southeast, and a stack $4$ centimetres high under the corner in the northwest. The board now stands on these three points, and its fourth corner hangs in the air. The tape is needed: the middle of the board lies just above the line from stack to stack, so without the tape the board could tip over to the fourth corner.
 
-![Figure 1. The board on the table. Three corners have a height already. Which height has the fourth?](figs/01-en.svg)
+![Figure 1. The board on the table. Three corners have a height already. Which height has the fourth? The pencil lies from west to east, and it rolls down to the south.](figs/01-en.svg)
 
 1. How high is the fourth corner? Write down a number, and then measure.
 2. Lay a round pencil on the board. In most directions it rolls away. In which direction does it stay? Calculate the arrow of the board first, and draw it.
 3. Exchange the two stacks. What becomes of the arrow?
 
-The pencil is the one from the end of 4.6. It rolls square to itself. So it stays only if there is no slope square to it.
+The pencil is the one from the end of 4.6. In Figure 1 it lies from west to east, so it can roll only to the north or to the south. It rolls, because the board has a slope in this direction. Turn the pencil, and the direction in which it can roll turns too. Look for the place at which the slope in the rolling direction is $0$.
 
 ### Second experiment: the arrow in the fog
 
@@ -44,9 +44,9 @@ Cut a round potato into two halves, and lay one half on its flat side in a deep 
 1. Pour in water until it stands $1$ centimetre high, and scratch the shore into the potato with the toothpick. Pour in the next centimetre, scratch again, and go on until only an island is left. Each scratch is a contour line.
 2. Pour the water away and look straight down from above. Where do the lines lie close together, and how does the potato feel there under your finger?
 3. Hold the postcard so that it touches the potato at one place only and does not rock. That is the tangent plane. Now push the toothpick through the card into the potato, square to the card.
-4. Look straight down again. In which direction does the toothpick lean, if you compare it with the scratch next to it? Is there a place at which it stands upright?
+4. Look straight down again. The toothpick leans to one side. Which angle does it make with the scratch next to it, and does it lean uphill or downhill? Is there a place at which it stands upright?
 
-![Figure 3. Left: the potato from the side, with the heights of the water and the card at one place. Right: the same potato from above. The point is the place of the card.](figs/03-en.svg)
+![Figure 3. Left: the potato from the side, with the heights of the water and the card at one place. Right: the same potato from above. The point is the place of the card, and the toothpick stands square to the card.](figs/03-en.svg)
 
 Then roll a piece of paper to a pointed hat, and try to lay the card on its tip. It rocks, however you hold it. Here Edmund did not get his stamp out.
 
@@ -68,7 +68,7 @@ Draw two squares on the balloon before you blow it up: one with sides of $3$ cen
 
 ![Figure 5. A large and a small square, before and after. What the rubber does to the small one is almost a matrix.](figs/05-en.svg)
 
-That is the matrix of 4.4. It belongs to one place on the rubber, and it is right for small squares there. Suppose that a small square with sides of $5$ millimetres has become a rectangle with sides of $15$ and $10$ millimetres. What are the numbers of the matrix if you lay east along the longer side, and what is its determinant?
+That is the matrix of 4.4. It belongs to one place on the rubber, and it is right for small squares there. In Figure 5 the small square also leans. Take an easier balloon, on which nothing leans: there a small square with sides of $5$ millimetres has become a rectangle with sides of $15$ and $10$ millimetres. What are the numbers of the matrix if you lay east along the longer side, and what is its determinant?
 
 ## Puzzles
 
@@ -79,7 +79,7 @@ That is the matrix of 4.4. It belongs to one place on the rubber, and it is righ
 5. Another machine turns $(x,y)$ into $(x^2-y^2,\ 2xy)$. What does it do to a small square near $(1,1)$? How many times as large does it get?
 6. The height $\lvert xy\rvert$ has a board at $(0,0)$. Which? Can Edmund also sign his form of 4.5 there?
 7. Near a post the contour line runs exactly to the northeast. To the east the slope is $200$. What is the arrow?
-8. In the kitchen the temperature is $90-x^2-y^2-z^2$ degrees. The numbers $x,y,z$ say, in metres, how far one is from the soup to the east, to the north and upwards. A fly sits at $(1,2,2)$. Which way must it fly to get warm as fast as possible?
+8. Around a pot of soup the temperature is $50-3\,(x^2+y^2+z^2)$ degrees. The numbers $x,y,z$ say how far one is from the soup to the east, to the north and upwards. The unit is $10$ centimetres. A fly hovers at $(1,2,2)$, where it has $23$ degrees. Which way must it fly to get warm as fast as possible?
 
 ::: {.answers}
 **Answers.**
@@ -91,13 +91,13 @@ That is the matrix of 4.4. It belongs to one place on the rubber, and it is righ
 5. At $(1,1)$ the matrix is $\begin{pmatrix}2&-2\\2&2\end{pmatrix}$. Its columns are square to each other and equally long, so a small square becomes almost a square, turned by $45$ degrees. The determinant is $8$, so its area gets about eight times as large.
 6. The level board. The gap is $\lvert hk\rvert$, at most $\frac12(h^2+k^2)$, and divided by the distance $d$ it is at most $\frac d2$. But the form cannot be signed. At the place $(0,y)$ with $y\ne0$ the cut to the east has a sharp bend, so there is no slope to the east at all.
 7. The arrow is square to $(1,1)$ and begins with $200$. So it is $(200,-200)$, and it points to the southeast, with the length of about $283$.
-8. The arrow is $(-2x,-2y,-2z)$, and that is $(-2,-4,-4)$ at the fly. It points straight to the soup, and its length is $6$. At first it gets warmer by $6$ degrees for each metre.
+8. The arrow is $(-6x,-6y,-6z)$, and that is $(-6,-12,-12)$ at the fly. It points straight to the soup, and its length is $18$. At first it gets warmer by $18$ degrees for one unit, and that is $1.8$ degrees for a centimetre.
 
-*The board on the coins.* On a flat board the rises add, so the fourth corner is $2+4=6$ centimetres high. The tilts are $\frac2{20}$ and $\frac4{20}$, so the arrow is $(0.1,\ 0.2)$, and the pencil stays if it lies in this direction: two parts to the north for one part to the east. After the exchange it is two parts to the east for one to the north.
+*The board on the coins.* On a flat board the rises add, so the fourth corner is $2+4=6$ centimetres high. The tilts are $\frac2{20}$ and $\frac4{20}$, so the arrow is $(0.1,\ 0.2)$. The pencil stays if it lies along the arrow: two parts to the north for one part to the east. Then it can roll only square to the arrow, and there the slope is $0$. After the exchange it is two parts to the east for one to the north.
 
 *The arrow in the fog.* A: $(120,160)$, with the length $200$. B: the arrow is square to the northwest and begins with $50$, so it is $(50,50)$. C: it is $(0,-100)$, because $\frac45\cdot(-100)=-80$, so up is straight to the south. Two measurements are enough, unless the two directions lie in one line. Then the second one only tells what the first one has told already.
 
-*The mountain in the plate.* Where the lines are close, the potato is steep. Seen from above, the toothpick leans square to the scratch, to the side on which one goes down. It stands upright where the card lies level, for example on the top.
+*The mountain in the plate.* Where the lines are close, the potato is steep. Seen from above, the toothpick makes a right angle with the scratch, and it leans downhill. It stands upright where the card lies level, for example on the top.
 
 *The stamp.* The true heights are $-1.89$ and $-1.9899$. For $(2,1)$ the quotients are about $1.34$ and $1.41$, for $(1,-1)$ about $0.78$ and $0.71$, and for $(2,-1)$ about $0.071$ and $0.0071$. The board with the tilts $2$ and $-1$ gets the stamp. Its gap is $hk$ for each step, and $\lvert hk\rvert$ divided by the distance $d$ is at most $\frac d2$.
 
@@ -110,18 +110,18 @@ That is the matrix of 4.4. It belongs to one place on the rubber, and it is righ
 |---|---|---|---|---|
 | 4.1 | How steep is it to the east? | $\frac{\partial f}{\partial x}$ and $\frac{\partial f}{\partial y}$ | The edge of a cut | Say the place and the direction |
 | 4.2 | Are two slopes enough? | The two plaster models | The thimble that tips over | Not even all straight lines are enough |
-| 4.3 | What is the derivative? | $\mathbf h\mapsto L\mathbf h$, and gap divided by distance goes to $0$ | The flat board | On all ways at once |
-| 4.4 | And if several numbers come out? | The Jacobian matrix $J$ | The small square of cloth | A column for each letter, a row for each result |
+| 4.3 | What is the derivative? | $Df(\mathbf a)$, and the gap divided by the distance goes to $0$ | The flat board | On all ways at once |
+| 4.4 | And if several numbers come out? | The Jacobian matrix $J$ | The small square of cloth | A column for each variable, a row for each result |
 | 4.5 | When may one leave out the test? | $f\in C^1$ | The walk around the corner | It is enough, and it is not needed |
-| 4.6 | Which way is up? | $D_{\mathbf u}f=\nabla f\cdot\mathbf u$ | The arrow and the bench | It needs the board, and it holds here |
+| 4.6 | Which way is up? | $D_{\mathbf u}f=\nabla f\cdot\mathbf u$ | The arrow and the bench | Only where a board fits, and only for this place |
 
 ::: {.verse}
 **Ask Again**
 
-| The land is steep, but not the same
-|     At every step you take,
+| An arrow shows the way from here.
+|     It may be wrong next door.
 | So ask again at every post,
-|     For every post's own sake.
+|     As you have asked before.
 |
 | Lay down a board and watch the gap,
 |     Then make the distance small.
@@ -133,12 +133,12 @@ Edmund read the table twice, and found it in order. He stamped it in the lower r
 
 ## The next door
 
-Before sunrise a bell rang below the hut. It was the cable. Two cabins hang on it, and when one goes up, the other comes down. The keeper of the cable had screwed a clock and a thermometer to the window of one of them.
+Before sunrise a bell rang beside the hut. It was the cable. Two cabins hang on it, and when one goes up, the other comes down. The keeper of the cable had screwed a clock and a thermometer to the window of one of them.
 
-Oliver put his nose to the glass. At the hut the thermometer had shown one thing, and a few minutes later it showed less. He knew by now how the cold depends on the place: higher up it is colder, and an arrow says how much. But he was not standing at a place. He was sitting in a cabin, and the cabin was moving.
+Oliver got in and put his nose to the glass. At the hut the thermometer had shown one thing, and a few minutes later it showed less. He knew by now how the cold depends on the place: higher up it is colder, and an arrow says how much. But he was not standing at a place. He was sitting in a cabin, and the cabin was moving.
 
-![Figure 6. The cable from the hut to the summit, with its two cabins. The clock says when, the thermometer says how cold.](figs/06-en.svg)
+![Figure 6. The cable from the hut to the summit, with its two cabins. Oliver sits in the lower one. The clock says when, the thermometer says how cold.](figs/06-en.svg)
 
-"The thermometer only knows where it is," said Alice. "And the clock only knows what time it is."
+"How cold it is depends on the place," said Alice. "And the place depends on the time."
 
 We know the slope at each place. But we move, and the cold depends on the height. How fast does it change for us?

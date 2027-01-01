@@ -13,7 +13,7 @@ from sums import quotient
 RED = '#b3261e'
 TEXT = {
     'en': dict(
-        N='N', E='E', corners=['0 cm', '2 cm', '4 cm', '?'], ask='Where is up?', water='water', card='card', side='from the side', above='from above', ratio='gap divided by distance',
+        N='N', E='E', corners=['0 cm', '2 cm', '4 cm', '?'], ask='Where is up?', water='water', card='card', pick='toothpick', side='from the side', above='from above', ratio='gap divided by distance',
         ways=['east', 'north', 'west', 'south', 'east'], before='before', after='after', hut='hut', top='summit',
         titles=['A leaning square board. One corner lies on the table, two stand on stacks of coins with 2 and 4 centimetres, and the fourth is in the air',
                 'Three posts A, B and C in the fog, each with two measured directions and their slopes',
@@ -22,7 +22,7 @@ TEXT = {
                 'A large and a small square on rubber before and after. The large one gets bent sides, the small one is almost a parallelogram',
                 'A cable with two cabins between the hut and the summit, a clock and a thermometer']),
     'vi': dict(
-        N='B', E='Đ', corners=['0 cm', '2 cm', '4 cm', '?'], ask='Lên lối nào?', water='nước', card='bưu thiếp', side='nhìn từ bên hông', above='nhìn từ trên xuống', ratio='khe hở chia cho khoảng cách',
+        N='bắc', E='đông', corners=['0 cm', '2 cm', '4 cm', '?'], ask='Lối nào lên dốc?', water='nước', card='bưu thiếp', pick='cây tăm', side='nhìn từ bên hông', above='nhìn từ trên xuống', ratio='khe hở chia cho khoảng cách',
         ways=['đông', 'bắc', 'tây', 'nam', 'đông'], before='trước', after='sau', hut='nhà gỗ', top='đỉnh',
         titles=['Tấm ván vuông kê nghiêng. Một góc nằm trên bàn, hai góc kê trên chồng đồng xu cao 2 và 4 xentimét, góc thứ tư lơ lửng',
                 'Ba cây cọc A, B và C trong sương mù, mỗi cọc có hai hướng đã đo cùng độ dốc',
@@ -43,13 +43,22 @@ def one(s, t, num):
             s.add(f'<ellipse cx="{a:.1f}" cy="{b - 3:.1f}" rx="15" ry="6.5" fill="#d8b25a" stroke="{INK}" stroke-width=".8"/>')
     s.line(*q.at(20, 20, 0), *q.at(20, 20, 6), GREY, 1.5, '5 4')
     s.poly([q.at(0, 0, 0), q.at(20, 0, 2.4), q.at(20, 20, 6.4), q.at(0, 20, 4.4)], WOOD, '#6b4a2b', 2, .9)
+    # the tape on the southwest corner
+    s.poly([q.at(x, y, .1) for x, y in ((-2.6, .6), (.6, -2.6), (2.6, -.6), (-.6, 2.6))], '#f7f3da', GREY, 1, .9)
+    # a pencil that lies from west to east, and the way in which it rolls
+
+    def up(x, y):
+        return q.at(x, y, .1 * x + .2 * y + .5)
+    s.line(*up(7, 12), *up(14.6, 12), '#2a6fbb', 7)
+    s.line(*up(14.6, 12), *up(16, 12), INK, 3)
+    s.arrow(*up(11, 10.8), *up(11, 6), INK, 2, head=9)
     for (x, y, z), words, dx, dy, at in zip(((0, 0, 0), (20, 0, 2.4), (0, 20, 4.4), (20, 20, 6.4)), t['corners'], (-52, 24, -12, 16), (14, 14, -10, 2), ('end', 'start', 'end', 'start'), strict=True):
         a, b = q.at(x, y, z)
         s.text(a + dx, b + dy, words, at=at, bold=True, size=18 if words != '?' else 26)
-    for end, words, dx, dy in (((3, -11), t['E'], 14, 10), ((-11, 3), t['N'], -4, -10)):
+    for end, words, dx, dy in (((3, -11), t['E'], 8, 8), ((-11, 3), t['N'], -4, -10)):
         a, b = q.at(*end)
         s.arrow(*q.at(-11, -11), a, b, GREY, 2)
-        s.text(a + dx, b + dy, words, bold=True)
+        s.text(a + dx, b + dy, words, at='start' if dx > 0 else 'middle', bold=True)
 
 
 def two(s, t, num):
@@ -86,7 +95,10 @@ def three(s, t, num):
     n = hypot(tx, ty)
     s.line(px + 64 * tx / n, py + 64 * ty / n, px - 64 * tx / n, py - 64 * ty / n, INK, 5)
     s.dot(px, py, RED, 6)
-    s.text(px + 20, py - 24, t['card'], at='start')
+    s.text(px - 66, py - 42, t['card'], at='end')
+    # the toothpick is square to the card
+    s.line(px, py, px - 62 * ty / n, py + 62 * tx / n, INK, 3)
+    s.text(px + 42, py - 50, t['pick'], at='start')
     s.text(x0, 268, t['side'], bold=True)
     x1, y1 = 530, 130
     s.ring(x1, y1, 118, 104, '#7a5a2b', 2, '')
@@ -94,6 +106,7 @@ def three(s, t, num):
     for j in (1, 2, 3):
         r = sqrt(1 - (33 * j / b) ** 2)
         s.ring(x1, y1, 118 * r, 104 * r, '#7a5a2b', 1.5, '')
+    s.line(x1 + 118 * cos(v), y1, x1 + 118 * (cos(v) - 62 * ty / n / a), y1, INK, 3)
     s.dot(x1 + 118 * cos(v), y1, RED, 6)
     s.text(x1, 268, t['above'], bold=True)
 
@@ -135,7 +148,7 @@ def five(s, t, num):
 
 
 def six(s, t, num):
-    s.poly([(0, 290), (0, 262), (110, 250), (190, 236), (300, 196), (400, 140), (480, 86), (540, 58), (600, 84), (650, 140), (700, 180), (700, 290)], SNOW, '#9aa4ac', 1.5)
+    s.poly([(0, 290), (0, 262), (110, 250), (190, 236), (300, 214), (400, 168), (480, 108), (540, 58), (600, 84), (650, 140), (700, 180), (700, 290)], SNOW, '#9aa4ac', 1.5)
     hut(s, 110, 250, 1.6)
     s.text(110, 278, t['hut'], size=15)
     a, b = (110, 196), (540, 38)
@@ -143,26 +156,29 @@ def six(s, t, num):
     s.line(110, 216, *a, INK, 4)
     s.line(*a, *b, INK, 2)
     s.text(566, 46, t['top'], at='start', size=15)
-    for f, colour in ((.28, '#9c4a32'), (.68, '#9c4a32')):
+    for f in (.28, .68):
         x, y = a[0] + f * (b[0] - a[0]), a[1] + f * (b[1] - a[1])
-        s.line(x, y, x, y + 16, INK, 2)
-        s.rect(x - 20, y + 16, 40, 30, colour, INK, 1.5, r=5)
-        s.rect(x - 14, y + 21, 28, 12, SNOW, INK, 1, r=2)
+        s.line(x, y, x, y + 14, INK, 2)
+        s.rect(x - 26, y + 14, 52, 42, '#9c4a32', INK, 1.5, r=5)
+        s.rect(x - 21, y + 18, 42, 25, '#fff', INK, 1, r=2)
+        if f < .5:
+            # Oliver, as much of him as the window shows
+            s.add(f'<clipPath id="window"><rect x="{x - 20:.1f}" y="{y + 18.5:.1f}" width="40" height="24"/></clipPath><g clip-path="url(#window)">{kit.person("oliver", round(x, 1), round(y + 64, 1), .36)}</g>')
     # the clock and the thermometer
     s.dot(150, 62, INK, 37)
     s.dot(150, 62, '#fff', 33)
     for i in range(12):
         c, d = cos(pi * i / 6), sin(pi * i / 6)
         s.line(150 + 27 * c, 62 + 27 * d, 150 + 31 * c, 62 + 31 * d, INK, 2)
-    s.line(150, 62, 150, 38, INK, 3)
-    s.line(150, 62, 136, 72, INK, 4)
+    # half past five, before sunrise
+    s.line(150, 62, 150, 87, INK, 3)
+    s.line(150, 62, 150 + 17 * sin(pi * 11 / 12), 62 - 17 * cos(pi * 11 / 12), INK, 4)
     s.rect(236, 22, 16, 66, '#fff', INK, 2, r=8)
     s.rect(241, 56, 6, 34, RED)
     s.dot(244, 94, INK, 13)
     s.dot(244, 94, RED, 11)
     for i in range(4):
         s.line(256, 34 + 14 * i, 264, 34 + 14 * i, INK, 1.5)
-    s.add(kit.person('oliver', 30, 262, .5))
 
 
 def draw(lang, t, num):

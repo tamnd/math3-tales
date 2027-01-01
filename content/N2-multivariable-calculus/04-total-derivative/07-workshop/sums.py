@@ -38,6 +38,8 @@ def jacobi(f, place):
 if __name__ == '__main__':
     # the board on coins: 20 cm long and wide, 2 cm higher in the east and 4 cm higher in the north
     assert F(2, 20) * 20 + F(4, 20) * 20 == 6 and F(4, 20) / F(2, 20) == 2
+    # the middle of the board is on the line between the stacks, and the pencil of Figure 1 can roll to the south
+    assert (10, 10) == ((20 + 0) / 2, (0 + 20) / 2) and F(1, 10) * 2 + F(2, 10) * -1 == 0
     for (one, two), (p, q) in zip(FOGS, FOUND, strict=True):
         for (u, v), number in (one, two):
             assert p * u + q * v == number
@@ -58,5 +60,5 @@ if __name__ == '__main__':
     assert m == [[2, -2], [2, 2]] and m[0][0] * m[1][1] - m[0][1] * m[1][0] == 8 and round(hypot(2, 2), 2) == 2.83
     assert all(abs(h * k) <= (h * h + k * k) / 2 for h in (-.3, .1, .2) for k in (-.1, .3))
     assert 200 - 200 == 0 and round(hypot(200, 200)) == 283
-    assert jacobi(lambda x, y, z: [90 - x * x - y * y - z * z], (1, 2, 2)) == [[-2, -4, -4]] and sqrt(4 + 16 + 16) == 6
+    assert jacobi(lambda x, y, z: [50 - 3 * (x * x + y * y + z * z)], (1, 2, 2)) == [[-6, -12, -12]] and sqrt(36 + 144 + 144) == 18 and 50 - 3 * 9 == 23
     print('sums 4.7: all right')
