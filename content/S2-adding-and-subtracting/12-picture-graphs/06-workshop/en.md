@@ -7,7 +7,7 @@ by: "Hanno, the donkey"
 
 On the last day of school the blackboard lies flat in the lane, so that everyone can reach it. Ida, the teacher, has one more question for everyone: Which fruit shall we take to the picnic?
 
-Each child draws one line. Jonas may draw one too, and so may Nell. Then Hanno walks across the blackboard, and for the banana there are now four prints of hooves.
+Each child may draw one line beside one fruit. That line is its vote. Jonas may vote too, and so may Nell. Only seven have had the chalk when Hanno walks across the blackboard. Now four prints of hooves are beside the banana, and all the others are still waiting.
 
 "Does a hoof count?" asks Oliver.
 
@@ -17,12 +17,12 @@ Nobody knows that. The answer comes after the puzzles.
 
 ### One picture for one, or for two?
 
-You are collecting the votes for the picnic. The paper has seven squares in each row. Nine children want the apple, four the pear and two the banana.
+You ask 15 children: Which fruit do you like best? Nine say the apple, four the pear and two the banana. Your paper has seven squares in each row.
 
-Tap them all in. What happens with the apples? And what can you do about it?
+Give each child a picture. What happens with the apples? And what can you do about it?
 
 ::: {.play #tap-votes}
-![How many children chose the apple if one picture is one child? And if one picture is two children?](figs/01-en.svg)
+![One picture for each child: which row will be too short?](figs/01-en.svg)
 
 On the table: draw a sheet with three rows of seven squares. Lay a button for each child. When a row is full, take all the buttons off and begin again: now one button is for two children, and half a button is a small piece of paper.
 :::
@@ -35,12 +35,12 @@ You need a die, paper and a pencil. Draw the six sides of the die below each oth
 
 ![Has somebody thrown twenty times here already?](figs/02-en.svg)
 
-1. Each of you bets on one number, and you choose different ones. Say it aloud.
+1. Each of you chooses a number, and not the same one. Say it aloud.
 2. Throw in turn. After each throw you make a mark beside the number that is on top, whoever threw it. Each fifth mark lies across the other four.
 3. After every five throws count all the marks together. Five, ten, fifteen: do they agree?
 4. Stop when there are twenty marks. Whose number has more marks? That one has won. If both have the same, both have won.
 
-Each number has the same chance with each throw. So nobody can choose a better number, and the die does not remember what came before.
+The six sides of the die are all of one size. So each number has the same chance with each throw. Nobody can choose a better number, and the die does not remember what came before.
 
 ### To make: a graph for the kitchen door
 
@@ -54,11 +54,11 @@ What is the sky like when you have breakfast? Ask that for one week.
 4. Do you see something that has no row, fog perhaps? Then it gets a row of its own.
 5. After seven days count all the squares. Are there seven? Then write at the bottom: One picture is one day.
 
-Now the door can answer. Which row is the longest? How many more days had sun than rain? You could go on for another week. And if the paper gets full, then you know what Oliver did with the donkeys: one picture, two days.
+Now the door can answer. Which row is the longest? How many more days were there with sun than with rain? You could go on for another week. And if the paper gets full, then you know what Oliver did with the donkeys: one picture, two days.
 
 ## Puzzles
 
-1. Each one may choose only once. How many votes are there for each fruit? Think of Hanno, who stood on the blackboard with all his feet.
+1. This is the blackboard in the lane, after seven votes and Hanno. Each one may choose only once. How many votes has each fruit so far? Think of Hanno, who stood there with all his feet.
 
    ![Four prints of hooves are beside the banana.](figs/04-en.svg)
 
@@ -70,7 +70,7 @@ Now the door can answer. Which row is the longest? How many more days had sun th
 
    ![Large pears and small apples begin at one line.](figs/06-en.svg)
 
-4. What is missing on this paper? Why can nobody say how many children want apples?
+4. What is missing on this paper? Why can nobody say how many children want to play ball?
 
    ![The title is there, and so are the names.](figs/07-en.svg)
 
@@ -80,9 +80,9 @@ Now the door can answer. Which row is the longest? How many more days had sun th
 8. A graph has the title "Pets in our street". It has three rows: dogs, cats and rabbits. Which of these questions can it answer? How many cats are there? What is the oldest dog called? Are there more dogs or more rabbits?
 
 ::: {.answers}
-**Answers.** 1. Four for the apple, three for the pear, one for the banana. A hoof does count, but Hanno is one donkey and has one vote, not four. 2. A has twelve, B has nine and C has ten. 3. No. There are three pears and five apples. The pictures do not have the same size, and so the longer row does not have more. 4. There is no line that says what one picture stands for. If one apple is one child, there are four children. If it is two, there are eight. 5. Five pictures and a half. Ten children make five pairs, and one child is left. 6. One child more. Eight and seven children, and only half a picture sticks out. 7. Five children. Eight and seven are fifteen, and five are missing up to twenty. They get two pictures and a half. 8. The first and the last. Nobody put the names of the dogs into it.
+**Answers.** 1. Four for the apple, three for the pear, one for the banana. A hoof does count, but Hanno is one donkey and has one vote, not four. 2. A has twelve, B has nine and C has ten. 3. No. There are three pears and five apples. The pictures do not have the same size, and so the longer row does not have more. 4. There is no sentence that says what one picture stands for. If one ball is one child, there are five children. If it is two, there are ten. 5. Five pictures and a half. Ten children make five pairs, and one child is left. 6. One child more. Eight and seven children, and only half a picture sticks out. 7. Five children. Eight and seven are fifteen, and five are missing up to twenty. They get two pictures and a half. 8. The first and the last. Nobody put the names of the dogs into it.
 
-*One picture for one, or for two?* In the picture five children chose the apple if one picture is one child, and ten if it is two. In your own graph the nine apples do not fit, because only seven squares are in a row. With one picture for two children you need four and a half.
+*One picture for one, or for two?* The nine apples do not fit, because only seven squares are in a row. With one picture for two children you need four and a half.
 
 | Children | One picture is one child | One picture is two children |
 |---|---|---|
@@ -90,17 +90,17 @@ Now the door can answer. Which row is the longest? How many more days had sun th
 | 2 | 2 pictures | 1 picture |
 | 4 | 4 pictures | 2 pictures |
 | 7 | 7 pictures, the row is full | 3 pictures and a half |
-| 9 | no room for 2 pictures | 4 pictures and a half |
-| 14 | no room for 7 pictures | 7 pictures, the row is full |
+| 9 | 2 pictures do not fit | 4 pictures and a half |
+| 14 | 7 pictures do not fit | 7 pictures, the row is full |
 
 *Twenty throws.* In the picture there are nineteen marks: three, four, two, five, three and two. One throw is still missing.
 
-*The kitchen door.* In the picture there are seven days: three with sun, two with cloud and two with rain. One day more had sun than rain.
+*The kitchen door.* In the picture there are seven days: three with sun, two with cloud and two with rain. There was one more day with sun than with rain.
 :::
 
 ## For the grown-up
 
-**For one sitting.** One part is enough: the votes, the twenty throws, or three puzzles. Puzzles 1 to 4 have pictures and are the easier ones. The graph for the kitchen door takes ten minutes on the first day, and then one minute each morning.
+**For one sitting.** One part is enough: the votes, the twenty throws, or three puzzles. Puzzles 1 to 4 have pictures and are the easier ones. For puzzles 5 to 8 your child may lay buttons or draw. The graph for the kitchen door takes ten minutes on the first day, and then one minute each morning.
 
 **What you prepare.** Cut the squares for the kitchen door, all of one size. Write the title and the names if your child does not write yet, or let the child draw them. A die and buttons are small. Keep them away from children under three.
 
@@ -123,12 +123,10 @@ Look only at the five small pictures, and say the sentence that belongs to each 
 ::: {.verse}
 **The Lane Says Goodbye**
 
-| Bye, red tray and wide blue band!
-| Bye, white line where the numbers stand!
-| Bye, two baskets, apples and all!
-| Bye, tall clock above us all!
-| Kip calls out: "About a year!"
-| Hanno moves one long grey ear.
+| Bye, red tray where the black cat slept!
+| Bye, old paper, with secrets kept!
+| Bye, grey donkey, who meant no harm!
+| Bye, two baskets, one on each arm!
 | One wave from me and one from you:
 | Ida makes marks, and there are two.
 :::

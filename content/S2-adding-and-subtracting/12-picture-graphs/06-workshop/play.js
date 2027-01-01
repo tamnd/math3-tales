@@ -2,7 +2,7 @@
 Tales.start('tap-votes', (box, lang) => {
   const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', BARK = '#8a6238', RED = '#c2410c', ROOM = 7, MOST = 14, CELL = 72, X = 112, Y = 16;
   const NAMES = vi ? ['táo', 'lê', 'chuối'] : ['apple', 'pear', 'banana'];
-  const votes = [3, 2, 1];
+  const votes = [0, 0, 0];
   let per = 1, told = false;
   const svg = el('svg', { viewBox: '0 0 640 300', role: 'img' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });

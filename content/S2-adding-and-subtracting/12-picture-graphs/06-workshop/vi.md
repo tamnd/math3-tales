@@ -7,7 +7,7 @@ by: "Chú lừa Hanno"
 
 Ngày cuối năm học, tấm bảng được khiêng ra, đặt nằm giữa ngõ cho ai cũng với tới. Cô giáo Ida còn một câu muốn hỏi mọi người: Đi dã ngoại thì mang quả gì?
 
-Mỗi bạn vạch một vạch. Bác Jonas cũng được vạch, cô Nell cũng thế. Rồi Hanno giẫm qua tấm bảng mà đi. Thế là cạnh quả chuối có bốn dấu móng.
+Mỗi bạn được vạch một vạch cạnh một loại quả. Vạch ấy là phiếu của bạn. Bác Jonas cũng được bỏ một phiếu, cô Nell cũng thế. Mới có bảy người cầm phấn thì Hanno giẫm qua tấm bảng mà đi. Thế là cạnh quả chuối có bốn dấu móng, còn bao nhiêu người vẫn đang chờ.
 
 "Dấu móng có tính không nhỉ?" Oliver hỏi.
 
@@ -17,12 +17,12 @@ Chưa ai biết cả. Câu trả lời nằm sau phần câu đố.
 
 ### Một hình cho một bạn, hay cho hai bạn?
 
-Em đang ghi xem ai chọn quả gì cho buổi dã ngoại. Tờ giấy có bảy ô trong mỗi dãy. Chín bạn muốn táo, bốn bạn muốn lê, hai bạn muốn chuối.
+Em hỏi 15 bạn: Bạn thích quả gì nhất? Chín bạn nói táo, bốn bạn nói lê, hai bạn nói chuối. Tờ giấy của em có bảy ô trong mỗi dãy.
 
-Em ghi cho đủ hết nhé. Dãy táo sẽ thế nào? Em làm gì được đây?
+Em cho mỗi bạn một hình nhé. Dãy táo sẽ thế nào? Em làm gì được đây?
 
 ::: {.play #tap-votes}
-![Nếu một hình là một bạn thì có mấy bạn chọn táo? Còn nếu một hình là hai bạn?](figs/01-vi.svg)
+![Mỗi bạn một hình: dãy nào sẽ không đủ ô?](figs/01-vi.svg)
 
 Chơi trên bàn: em kẻ một tờ giấy có ba dãy, mỗi dãy bảy ô. Cứ mỗi bạn, em đặt một chiếc cúc áo. Khi một dãy đã đầy, em nhấc hết cúc ra rồi làm lại: bây giờ một chiếc cúc là hai bạn, còn nửa chiếc thì em thay bằng một mẩu giấy nhỏ.
 :::
@@ -40,11 +40,11 @@ Cần có một con xúc xắc, giấy và bút chì. Em vẽ sáu mặt của x
 3. Cứ sau năm lần gieo, cả hai đếm lại tất cả các vạch. Năm, mười, mười lăm: có khớp không?
 4. Đủ hai mươi vạch thì dừng. Số của ai nhiều vạch hơn? Người ấy thắng. Nếu bằng nhau thì cả hai cùng thắng.
 
-Lần gieo nào các số cũng có cơ hội như nhau. Vì thế không ai chọn được số tốt hơn, và con xúc xắc cũng không nhớ những lần trước.
+Sáu mặt của xúc xắc to bằng nhau, nên lần gieo nào các số cũng có cơ hội như nhau. Không ai chọn được số tốt hơn, và con xúc xắc cũng không nhớ những lần trước.
 
 ### Cùng làm: biểu đồ cho cửa bếp
 
-Lúc em ăn sáng, bầu trời thế nào? Em hỏi như vậy trong một tuần.
+Lúc em ăn sáng, bầu trời thế nào? Suốt một tuần, sáng nào em cũng hỏi như vậy.
 
 ![Trên biểu đồ này đã có mấy ngày?](figs/03-vi.svg)
 
@@ -58,7 +58,7 @@ Bây giờ cánh cửa trả lời được rồi. Dãy nào dài nhất? Số n
 
 ## Câu đố
 
-1. Mỗi người chỉ được chọn một lần. Mỗi loại quả được mấy người chọn? Em nhớ nhé, Hanno đã giẫm cả bốn chân lên bảng.
+1. Đây là tấm bảng ngoài ngõ, sau bảy phiếu và sau khi Hanno đi qua. Mỗi người chỉ được chọn một lần. Tới lúc này mỗi loại quả được mấy phiếu? Em nhớ nhé, Hanno đã giẫm cả bốn chân lên bảng.
 
    ![Cạnh quả chuối có bốn dấu móng.](figs/04-vi.svg)
 
@@ -70,19 +70,19 @@ Bây giờ cánh cửa trả lời được rồi. Dãy nào dài nhất? Số n
 
    ![Lê to và táo nhỏ cùng bắt đầu từ một vạch.](figs/06-vi.svg)
 
-4. Trên tờ giấy này còn thiếu gì? Vì sao không ai nói được có mấy bạn muốn táo?
+4. Trên tờ giấy này còn thiếu gì? Vì sao không ai nói được có mấy bạn muốn chơi bóng?
 
    ![Có tên biểu đồ, có cả tên các dãy.](figs/07-vi.svg)
 
 5. Một hình là hai bạn. Mười một bạn chọn chiếc thuyền. Dãy thuyền có mấy hình?
-6. Một hình là hai bạn. Dãy xích đu có bốn hình, dãy cầu trượt có ba hình rưỡi. Số bạn chọn xích đu nhiều hơn mấy bạn?
-7. Hai mươi bạn cùng chọn món. Tám bạn muốn canh, bảy bạn muốn cơm, các bạn còn lại muốn mì. Có mấy bạn muốn mì? Nếu một hình là hai bạn thì dãy mì có mấy hình?
+6. Một hình là hai bạn. Dãy xích đu có bốn hình, dãy cầu trượt có ba hình rưỡi. Số bạn chọn xích đu nhiều hơn số bạn chọn cầu trượt mấy bạn?
+7. Hai mươi bạn cùng chọn món. Tám bạn muốn cháo, bảy bạn muốn cơm, các bạn còn lại muốn mì. Có mấy bạn muốn mì? Nếu một hình là hai bạn thì dãy mì có mấy hình?
 8. Một biểu đồ có tên là "Thú nuôi ở phố em". Biểu đồ có ba dãy: chó, mèo và thỏ. Biểu đồ trả lời được những câu nào? Có bao nhiêu con mèo? Con chó già nhất tên là gì? Chó nhiều hơn hay thỏ nhiều hơn?
 
 ::: {.answers}
-**Trả lời.** 1. Táo có bốn, lê có ba, chuối có một. Dấu móng cũng được tính, nhưng Hanno là một chú lừa nên được tính một lần, không phải bốn lần. 2. Dãy A có mười hai vạch, dãy B có chín, dãy C có mười. 3. Không đúng. Có ba quả lê và năm quả táo. Các hình không bằng nhau, nên dãy dài hơn chưa chắc đã nhiều hơn. 4. Thiếu dòng ghi một hình là mấy bạn. Nếu một quả táo là một bạn thì có bốn bạn. Nếu là hai bạn thì có tám bạn. 5. Năm hình rưỡi. Mười bạn thành năm đôi, còn lẻ một bạn. 6. Nhiều hơn một bạn. Một bên tám bạn, một bên bảy bạn, và dãy này chỉ dài hơn dãy kia nửa hình. 7. Năm bạn. Tám cộng bảy bằng mười lăm, còn thiếu năm nữa mới đủ hai mươi. Dãy mì có hai hình rưỡi. 8. Câu đầu và câu cuối. Không ai ghi tên các con chó vào đó.
+**Trả lời.** 1. Táo được bốn phiếu, lê được ba, chuối được một. Dấu móng cũng được tính, nhưng Hanno là một chú lừa nên chỉ có một phiếu, không phải bốn phiếu. 2. Dãy A có mười hai vạch, dãy B có chín, dãy C có mười. 3. Không đúng. Có ba quả lê và năm quả táo. Các hình không bằng nhau, nên dãy dài hơn chưa chắc đã nhiều hơn. 4. Thiếu câu ghi một hình là mấy bạn. Nếu một quả bóng là một bạn thì có năm bạn. Nếu là hai bạn thì có mười bạn. 5. Năm hình rưỡi. Mười bạn thành năm đôi, còn lẻ một bạn. 6. Nhiều hơn một bạn. Một bên tám bạn, một bên bảy bạn, và dãy này chỉ dài hơn dãy kia nửa hình. 7. Năm bạn. Tám cộng bảy bằng mười lăm, còn thiếu năm nữa mới đủ hai mươi. Dãy mì có hai hình rưỡi. 8. Câu đầu và câu cuối. Không ai ghi tên các con chó vào đó.
 
-*Một hình cho một bạn, hay cho hai bạn?* Trong hình, nếu một hình là một bạn thì có năm bạn chọn táo, nếu một hình là hai bạn thì có mười bạn. Ở biểu đồ của em, chín quả táo không vừa, vì mỗi dãy chỉ có bảy ô. Nếu một hình là hai bạn thì em cần bốn hình rưỡi.
+*Một hình cho một bạn, hay cho hai bạn?* Chín quả táo không vừa, vì mỗi dãy chỉ có bảy ô. Nếu một hình là hai bạn thì em cần bốn hình rưỡi.
 
 | Số bạn | Một hình là một bạn | Một hình là hai bạn |
 |---|---|---|
@@ -90,8 +90,8 @@ Bây giờ cánh cửa trả lời được rồi. Dãy nào dài nhất? Số n
 | 2 | 2 hình | 1 hình |
 | 4 | 4 hình | 2 hình |
 | 7 | 7 hình, vừa đầy dãy | 3 hình rưỡi |
-| 9 | thiếu chỗ cho 2 hình | 4 hình rưỡi |
-| 14 | thiếu chỗ cho 7 hình | 7 hình, vừa đầy dãy |
+| 9 | 2 hình không vừa | 4 hình rưỡi |
+| 14 | 7 hình không vừa | 7 hình, vừa đầy dãy |
 
 *Hai mươi lần gieo.* Trong hình có mười chín vạch: ba, bốn, hai, năm, ba và hai. Còn thiếu một lần gieo nữa.
 
@@ -100,7 +100,7 @@ Bây giờ cánh cửa trả lời được rồi. Dãy nào dài nhất? Số n
 
 ## Dành cho người lớn
 
-**Mỗi lần ngồi chơi.** Làm một phần là đủ: ghi xem ai chọn quả gì, hoặc hai mươi lần gieo, hoặc ba câu đố. Câu 1 đến câu 4 có hình nên dễ hơn. Biểu đồ cho cửa bếp cần mười phút ở ngày đầu, sau đó mỗi sáng một phút.
+**Mỗi lần ngồi chơi.** Làm một phần là đủ: ghi xem ai chọn quả gì, hoặc hai mươi lần gieo, hoặc ba câu đố. Câu 1 đến câu 4 có hình nên dễ hơn. Câu 5 đến câu 8, bé có thể xếp cúc áo hoặc vẽ ra giấy. Biểu đồ cho cửa bếp cần mười phút ở ngày đầu, sau đó mỗi sáng một phút.
 
 **Cần chuẩn bị.** Anh chị cắt sẵn các tờ giấy vuông bằng nhau. Nếu bé chưa biết viết, anh chị viết giúp tên biểu đồ và tên các dãy, hoặc để bé vẽ thay chữ. Xúc xắc và cúc áo là vật nhỏ, cần để xa tầm tay trẻ dưới ba tuổi.
 
@@ -112,25 +112,23 @@ Bây giờ cánh cửa trả lời được rồi. Dãy nào dài nhất? Số n
 
 | Hình | Điều cần nhớ |
 |---|---|
-| 1. Bạn gái đội mũ đỏ | Mỗi bạn một vạch. |
+| 1. Bạn đội mũ đỏ | Mỗi bạn một vạch. |
 | 2. Lừa và vẹt | Cùng cỡ, cùng vạch xuất phát. |
 | 3. Hai bạn và con mèo | Một hình, hai bạn. |
 | 4. Oliver và con ốc sên | Hỏi tờ giấy xem. |
-| 5. Tờ giấy có tên | Ghi rõ là gì. |
+| 5. Tờ giấy có tên | Phải ghi rõ là cái gì. |
 
 Em chỉ nhìn năm hình nhỏ rồi nói câu của từng hình. Người khác nhìn bảng xem em nói có đúng không.
 
 ::: {.verse}
 **Cả xóm vẫy tay**
 
-| Tạm chào khay đỏ, dây xanh,
-| chào tường vạch trắng chạy quanh lối về.
-| Chào hai giỏ táo thơm ghê,
-| Kip hô "khoảng chục", lừa kề bên xe.
-| Tháp cao chuông điểm, lắng nghe,
-| mai qua chợ trứng, nhớ khe khẽ cười.
-| Mỗi người vẫy một cái thôi,
-| cô ghi từng vạch, đủ rồi, mình đi.
+| Chào khay đỏ của mèo ta,
+| chào tờ giấy chẳng nói ra điều gì,
+| chào lừa, dấu móng còn ghi,
+| chào xe lọc cọc vẫn đi mỗi ngày.
+| Tớ giơ tay, cậu giơ tay:
+| cô ghi hai vạch, đủ ngay hai người.
 :::
 
 ## Cánh cửa tiếp theo
@@ -139,7 +137,7 @@ Em chỉ nhìn năm hình nhỏ rồi nói câu của từng hình. Người kh�
 
 Cả xóm ra vẫy tay chào em. Bà Greta ôm chiếc giỏ trên đùi, chú Luka vẫn đủ hai cây bút chì. Khi em quay lại, mọi người vẫn ở đây.
 
-Sau trường có một dãy nhà dài không có tường, mái đỏ nằm trên những cột gỗ. Thứ Sáu nào người ta cũng tới đó mà nói thì thầm, vì gà mái đang ngủ.
+Sau trường có một dãy nhà dài không có tường, mái đỏ nằm trên những cột gỗ. Thứ Sáu, ai tới đó cũng phải nói thì thầm, vì gà mái đang ngủ.
 
 ![Trên bảng của ông cụ có gì thế nhỉ?](figs/10-vi.svg)
 
