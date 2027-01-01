@@ -146,13 +146,16 @@
 \newcommand\talekey{\tikz[baseline=-.6ex,line width=1.1pt,line cap=round]{\draw(0,0)circle(2.6pt);\draw(2.6pt,0)--(12pt,0)(8.6pt,0)--(8.6pt,-3pt)(11.6pt,0)--(11.6pt,-3.6pt);}}
 \newcommand\taleglass{\tikz[baseline=-.6ex,line width=.9pt,line cap=round,line join=round]{\draw(-3.4pt,5.2pt)--(3.4pt,5.2pt)(-3.4pt,-5.2pt)--(3.4pt,-5.2pt);\draw(-2.5pt,5.2pt)..controls(-2.5pt,1.6pt)..(0,0)..controls(2.5pt,1.6pt)..(2.5pt,5.2pt)(-2.5pt,-5.2pt)..controls(-2.5pt,-1.6pt)..(0,0)..controls(2.5pt,-1.6pt)..(2.5pt,-5.2pt);\fill(-1.9pt,-4.8pt)--(0,-2.4pt)--(1.9pt,-4.8pt)--cycle;}}
 % A verse is a small card: a frame with corners cut out like the label of an old bottle, and the title in the upper line of the frame.
-\newtcolorbox{taleversecard}{enhanced,width=0.86\linewidth,center,frame hidden,boxrule=0pt,colback=paper,coltext=ink,sharp corners,left=16pt,right=16pt,top=17pt,bottom=15pt,before skip=22pt,after skip=20pt,parbox=false,
+% In the large print of the books for young children the card is as wide as the text.
+\newcommand\taleverseshare{0.86}
+\newtcolorbox{taleversecard}{enhanced,width=\taleverseshare\linewidth,center,frame hidden,boxrule=0pt,colback=paper,coltext=ink,sharp corners,left=16pt,right=16pt,top=17pt,bottom=15pt,before skip=22pt,after skip=20pt,parbox=false,
   interior code={},
   underlay={\begin{scope}[line width=.6pt]
     \path[fill=paper,draw=accent!45!white]([xshift=9pt]interior.north west)--([xshift=-9pt]interior.north east)arc[start angle=180,end angle=270,radius=9pt]--([yshift=9pt]interior.south east)arc[start angle=90,end angle=180,radius=9pt]--([xshift=9pt]interior.south west)arc[start angle=0,end angle=90,radius=9pt]--([yshift=-9pt]interior.north west)arc[start angle=270,end angle=360,radius=9pt]--cycle;
     \path[draw=accent!25!white]([shift={(12.5pt,-3.5pt)}]interior.north west)--([shift={(-12.5pt,-3.5pt)}]interior.north east)arc[start angle=180,end angle=270,radius=9pt]--([shift={(-3.5pt,12.5pt)}]interior.south east)arc[start angle=90,end angle=180,radius=9pt]--([shift={(12.5pt,3.5pt)}]interior.south west)arc[start angle=0,end angle=90,radius=9pt]--([shift={(3.5pt,-12.5pt)}]interior.north west)arc[start angle=270,end angle=360,radius=9pt]--cycle;
   \end{scope}}}
-\newenvironment{taleverse}[1]{\begin{taleversecard}\setlength{\parindent}{0pt}\centering\ifblank{#1}{}{{\bfseries\color{accent}#1\par}\vspace{3pt}\talesign{accent!55!white}{1.8em}\par\vspace{7pt}}\begin{varwidth}{\linewidth}\itshape\raggedright}{\end{varwidth}\par\end{taleversecard}}
+% Each line of a verse is a paragraph of its own, so the rest of a line that is too long stands a little to the right.
+\newenvironment{taleverse}[1]{\begin{taleversecard}\setlength{\parindent}{0pt}\centering\ifblank{#1}{}{{\bfseries\color{accent}#1\par}\vspace{3pt}\talesign{accent!55!white}{1.8em}\par\vspace{7pt}}\begin{varwidth}{\linewidth}\itshape\raggedright\def\\{\par}\leftskip=1.4em\parindent=-1.4em\relax}{\end{varwidth}\par\end{taleversecard}}
 % the quotation under the title of a tale: a line of somebody in the story, with the name under it
 \newenvironment{talemotto}{\par\begingroup\leftskip=0.22\linewidth\rightskip=0pt plus 2em\relax\setlength{\parindent}{0pt}\itshape\color{soft}\noindent\llap{\normalfont\fontsize{30}{30}\selectfont\color{accent!45!white}\raisebox{-19pt}[0pt][0pt]{``}\hspace{5pt}}}{\par\endgroup\addvspace{20pt}}
 \newcommand\talemottoby[1]{\par\nopagebreak\vspace{3pt}{\normalfont\footnotesize\sffamily\color{accent}#1\par}}

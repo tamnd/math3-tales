@@ -19,7 +19,7 @@ The tales of S1 to S8 are for a child of 5 to 11 and an adult who sits beside. I
 | S3, S4 | 7 to 9, listens or reads | 350 to 600 | One calculation on a line, and a small table if the idea needs it |
 | S5 to S8 | 9 to 11, reads | 500 to 800 | Fractions, decimals, a letter for a number in S8. One or two small tables |
 
-The program takes 900 words as the upper limit for all of them. The sentences are short: one sentence has one thing in it. For S1 and S2 most sentences have less than twelve words.
+The program takes 900 words as the upper limit for all of them. The words of the poem and of the captions do not count as story. The sentences are short: one sentence has one thing in it. For S1 and S2 most sentences have less than twelve words.
 
 ## The order of a tale
 
@@ -27,7 +27,7 @@ The program takes 900 words as the upper limit for all of them. The sentences ar
 | --- | --- |
 | The story | Starts at once with a thing that one can see and a small trouble. There are no headings in the story of S1 and S2. Later there can be one or two |
 | The stop | One or two times the story stops and asks the child: "How many boats do you see?" The answer is in the picture and not in the next line |
-| The poem | One short poem, four to eight lines, that a child can learn by heart. It carries the idea. Its title is bold, as in each other tale |
+| The poem | One short poem, four to eight lines, that a child can learn by heart. No line has more than 44 characters, so that it fits on one line in the large print. It carries the idea. Its title is bold, as in each other tale |
 | Now you | The child does the thing, with objects from the kitchen: beans, buttons, spoons, a strip of paper. The part says what to take, what to do and what to look for |
 | The mathematical secret | One or two sentences in a quotation block that a child can understand, and under it one sentence with the school word or the sign |
 | Think about it | Three questions to ask aloud. One is easy, one asks "how do you know?", and one is strange. The answers stand in the block `answers` |
@@ -43,7 +43,7 @@ The quotation under the title is the same as in all tales. An animal or a thing 
 - Four to nine pictures, large and calm. A child reads the picture first.
 - A count in a picture is exact. The program `figs.py` draws the things from a number, and it stops with `assert` if the number is not the number of the text.
 - Things that the child counts do not touch each other, unless the tale is about things that hide.
-- One picture has one question. The caption asks it or says where to look.
+- One picture has one question. The caption asks it or says where to look. The book prints it as large as the story, so that the child sees that it belongs to it.
 - No letters smaller than 18 in the drawing. Few words in the picture, and none in most pictures of S1.
 
 ## The voice
