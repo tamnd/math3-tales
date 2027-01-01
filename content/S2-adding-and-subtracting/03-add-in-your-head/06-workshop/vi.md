@@ -24,7 +24,7 @@ Có hai cái giỏ, và em là người dọn táo. Em đoán trước xem tổn
 ::: {.play #two-baskets}
 ![Mấy quả phải dọn sang thì khỏi cần đếm?](figs/02-vi.svg)
 
-Chơi trên bàn: vẽ hai vòng tròn to lên giấy. Đặt 27 cái kẹp quần áo vào vòng này, 8 cái vào vòng kia, mỗi vòng viết một mẩu giấy ghi số. Em nói điều mình đoán. Rồi chuyển từng cái kẹp sang, mỗi lần viết lại hai mẩu giấy. Có một vòng tròn chục thì dừng. Tất cả có bao nhiêu cái? Số trên giấy đổi rồi, còn câu trả lời có đổi không?
+Chơi trên bàn: vẽ hai vòng tròn to lên giấy. Đặt 27 cái kẹp quần áo vào vòng này, 8 cái vào vòng kia, mỗi vòng viết một mẩu giấy ghi số. Em nói điều mình đoán. Rồi chuyển từng cái kẹp sang, mỗi lần viết lại hai mẩu giấy. Khi một trong hai vòng đã đủ chẵn chục thì dừng. Tất cả có bao nhiêu cái? Số trên giấy đổi rồi, còn câu trả lời có đổi không?
 :::
 
 Đây là những giỏ táo trong trò chơi. Bảng này dành cho người lớn, và vẫn còn những cách hay khác.

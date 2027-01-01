@@ -35,7 +35,9 @@ Tales.start('two-baskets', (box, lang) => {
       : `There are ${a} apples in the round basket and ${b} in the tall one. If one apple moves over, are there more, fewer, or just as many in both together? Press your guess.`;
     else if (shown) say.textContent = vi ? `${a} với ${b} là ${a + b}. Em đã đoán: ${GUESS[guess]}. Em nhìn các cặp số ở dưới xem. Số nào đổi, số nào không đổi?`
       : `${a} and ${b} is ${a + b}. Your guess was: ${GUESS[guess]}. Look at the pairs below. Which numbers change, and which one does not?`;
-    else if (full) say.textContent = vi ? `Bây giờ là ${a} với ${b}. Có một giỏ tròn chục rồi. Em nói to xem cả hai giỏ có bao nhiêu quả, rồi bấm “Xem”.`
+    else if (a === 0 || b === 0) say.textContent = vi ? 'Bây giờ tất cả táo nằm trong một giỏ. Em đọc số trên giỏ ấy, rồi bấm “Xem”.'
+      : 'Now all the apples are in one basket. Read the number on it, and then press “Look”.';
+    else if (full) say.textContent = vi ? `Bây giờ là ${a} với ${b}. Một trong hai giỏ đã đủ chẵn chục. Em nói to xem cả hai giỏ có bao nhiêu quả, rồi bấm “Xem”.`
       : `Now it is ${a} and ${b}. One basket has only full tens. Say aloud how many there are together. Then press “Look”.`;
     else say.textContent = vi ? `Bây giờ là ${a} với ${b}. Em chuyển táo đến khi đọc ra được ngay cả hai giỏ có bao nhiêu quả.`
       : `Now it is ${a} and ${b}. Move apples until you can say at once how many there are together.`;

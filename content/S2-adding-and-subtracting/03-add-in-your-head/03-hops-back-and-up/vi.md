@@ -9,7 +9,7 @@ by: "Kết quả của một phép trừ"
 
 "Sáu mươi ba!" Alice hô từ đầu kia.
 
-Hai bạn vừa nhảy trên cùng một đường kẻ dưới đất, để tính cùng một chuyện. Sáng nay bác Jonas bán táo có 63 quả. Bác đã bán 28 quả. Hỏi còn lại bao nhiêu?
+Hai bạn vừa nhảy trên cùng một đường kẻ dưới đất, để tính cùng một chuyện. Bác Jonas là người bán táo. Sáng nay bác có 63 quả, và bác đã bán 28 quả. Hỏi còn lại bao nhiêu?
 
 ![Hai bạn có cùng đúng được không?](figs/01-vi.svg)
 
