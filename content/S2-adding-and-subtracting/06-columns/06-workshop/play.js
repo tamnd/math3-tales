@@ -7,24 +7,24 @@ Tales.start('squared-page', (box, lang) => {
     plus: ['Buộc dây đỏ', 'Buộc dây xanh', 'Viết chữ số'], minus: ['Tháo dây đỏ', 'Tháo dây xanh', 'Bớt đi rồi viết'],
     askPlus: (a, b) => `${a} + ${b}. Que của cả hai số đã nằm trong khay. Em đoán xem: phải buộc mấy sợi dây?`, askMinus: (a, b) => `${a} − ${b}. Trong khay có ${a} que. Em đoán xem: phải tháo mấy sợi dây?`,
     go: 'Để rồi xem. Bắt đầu từ cột que lẻ nhé.',
-    tieRed: n => `Mười que lẻ buộc thành một bó, bó sang khay đỏ. Còn ${n} que lẻ. Trang giấy ghi nhớ 1.`, tieBlue: n => `Mười bó buộc thành một bó to, sang khay xanh. Còn ${n} bó. Trang giấy ghi nhớ 1.`,
+    tieRed: n => `Mười que lẻ buộc thành một bó, bó sang khay đỏ. Còn ${n} que lẻ. Trang giấy ghi nhớ 1 ở cột đỏ.`, tieBlue: n => `Mười bó buộc thành một bó to, sang khay xanh. Còn ${n} bó. Trang giấy ghi nhớ 1 ở cột xanh.`,
     fewRods: n => `Có ${n} que lẻ thôi. Phải đủ mười que mới buộc được dây đỏ.`, fewBundles: n => `Có ${n} bó thôi. Phải đủ mười bó mới buộc được dây xanh.`, later: 'Khoan đã. Làm xong cột que lẻ trước nhé.',
     one: n => `Mỗi ô chỉ viết một chữ số, mà ở đây có tới ${n}. Phải buộc dây trước đã.`,
-    openRed: (r, l) => `Tách! Bớt một bó, còn ${r} bó. Thêm mười que, thành ${l} que lẻ. Trang giấy ghi nhớ 1.`, openBlue: (b, r) => `Tách! Bớt một bó to, còn ${b}. Thêm mười bó, thành ${r} bó. Trang giấy ghi nhớ 1.`,
+    openRed: (r, l) => `Tách! Bớt một bó, còn ${r} bó. Thêm mười que, thành ${l} que lẻ. Trang giấy ghi nhớ 1 ở cột đỏ.`, openBlue: (b, r) => `Tách! Bớt một bó to, còn ${b}. Thêm mười bó, thành ${r} bó. Trang giấy ghi nhớ 1 ở cột xanh.`,
     nobody: 'Khay đỏ trống. Nhà này đi vắng, gõ cửa nhà bên.', stay: 'Không cần tháo dây này. Cột đang làm có đủ rồi.', other: 'Không phải dây này. Em nhìn khay ngay bên cạnh cột đang làm nhé.', few: (have, want) => `Ở đây có ${have}, mà phải bớt ${want}. Chưa đủ.`,
-    wrote: d => `Viết ${d}.`, took: (a, b, d) => `${a} bớt ${b} còn ${d}. Viết ${d}.`,
+    column: ['Giờ đến cột đỏ.', 'Giờ đến cột xanh.'], wrote: d => `Viết ${d}.`, took: (a, b, d) => `${a} bớt ${b} còn ${d}. Viết ${d}.`,
     end: (sum, n, guess) => `${sum}. ${n} ${guess}`, yes: 'Đúng như em đoán.', no: g => `Lúc đầu em đoán ${g}.`,
   } : {
     picture: 'Three trays and the squared page', bands: ['No band', 'One band', 'Two bands'], count: ['no band', 'one band', 'two bands'], used: ['It took no band.', 'It took one band.', 'It took two bands.'], back: 'One step back', next: 'Another page',
     plus: ['Tie a red band', 'Tie a blue band', 'Write the digit'], minus: ['Open a red band', 'Open a blue band', 'Take away and write'],
     askPlus: (a, b) => `${a} + ${b}. The rods of both numbers lie in the trays. Guess first: how many bands must be tied?`, askMinus: (a, b) => `${a} − ${b}. In the trays lie ${a} rods. Guess first: how many bands must be opened?`,
     go: 'We shall see. Begin with the column of the loose rods.',
-    tieRed: n => `Ten loose rods are a bundle now, and it goes to the red tray. Loose rods left: ${n}. A small 1 stands on the page.`, tieBlue: n => `Ten bundles are a big bundle now, and it goes to the blue tray. Bundles left: ${n}. A small 1 stands on the page.`,
+    tieRed: n => `Ten loose rods are a bundle now, and it goes to the red tray. Loose rods left: ${n}. A small 1 stands over the red column.`, tieBlue: n => `Ten bundles are a big bundle now, and it goes to the blue tray. Bundles left: ${n}. A small 1 stands over the blue column.`,
     fewRods: n => `Loose rods here: ${n}. A red band needs ten.`, fewBundles: n => `Bundles here: ${n}. A blue band needs ten.`, later: 'Not yet. Finish the column of the loose rods first.',
     one: n => `A square has room for one digit, and here are ${n}. Tie a band first.`,
     openRed: (r, l) => `Pling! One bundle less: ${r}. Ten rods more: ${l}. Look at the small digits on the page.`, openBlue: (b, r) => `Pling! One big bundle less: ${b}. Ten bundles more: ${r}. Look at the small digits on the page.`,
     nobody: 'The red tray is empty. Nobody home? Go one door on.', stay: 'This band can stay as it is. There is enough in the column where you work.', other: 'Not this band. Look at the tray next to the column where you work.', few: (have, want) => `Here are ${have}, and ${want} must go. That is not enough.`,
-    wrote: d => `Write ${d}.`, took: (a, b, d) => `${a} take away ${b} is ${d}. Write ${d}.`,
+    column: ['Now the red column.', 'Now the blue column.'], wrote: d => `Write ${d}.`, took: (a, b, d) => `${a} take away ${b} is ${d}. Write ${d}.`,
     end: (sum, n, guess) => `${sum}. ${n} ${guess}`, yes: 'That was your guess.', no: g => `Your guess was ${g}.`,
   };
   const RED = '#cf4a3c', BLUE = '#2f66ad', INK = '#262a33', RUST = '#bf3f0c', WILLOW = '#a9b862', EDGE = '#6b7a2c';
@@ -36,7 +36,7 @@ Tales.start('squared-page', (box, lang) => {
     return { guess: null, trays: sign === '+' ? A.map((d, i) => d + B[i]) : A, red: false, blue: false, column: 0, answer: [], words: (sign === '+' ? W.askPlus : W.askMinus)(a, b) };
   };
   const svg = el('svg', { viewBox: '0 0 420 424', role: 'img' }), say = el('p', { class: 'say', 'aria-live': 'polite' });
-  const text = (x, y, words, size, fill = INK) => el('text', { x, y, 'font-family': 'Helvetica, Arial, sans-serif', 'font-size': size, 'font-weight': 700, 'text-anchor': 'middle', fill }, String(words));
+  const text = (x, y, words, size, fill = INK) => el('text', { x, y, 'font-family': 'Helvetica, Arial, sans-serif', 'font-size': size, 'font-weight': 700, 'text-anchor': 'middle', fill, ...(size < 20 ? { stroke: '#fffdf7', 'stroke-width': 3, 'paint-order': 'stroke' } : {}) }, String(words));
 
   const rod = (x, y) => el('rect', { x: x - 3.6, y, width: 7.2, height: 62, rx: 3, fill: WILLOW, stroke: EDGE, 'stroke-width': 1.3 });
   const bundle = (x, y) => el('g', {}, el('path', { d: `M${x - 8} ${y + 34} V${y + 9} L${x} ${y} L${x + 8} ${y + 9} V${y + 34} Z`, fill: WILLOW, stroke: EDGE, 'stroke-width': 1.3 }), el('rect', { x: x - 9.5, y: y + 17, width: 19, height: 7, rx: 2, fill: RED, stroke: '#8f2d22' }));
@@ -89,7 +89,8 @@ Tales.start('squared-page', (box, lang) => {
       if (!plus && now.trays[c] < want) return tell(c === 0 && !r ? `${W.few(now.trays[c], want)} ${W.nobody}` : W.few(now.trays[c], want));
       const d = plus ? now.trays[c] : now.trays[c] - want, trays = now.trays.map((n, p) => p === c ? d : n), answer = [...now.answer, d];
       let words = plus ? W.wrote(d) : W.took(now.trays[c], want, d);
-      if (c === 2) { const n = now.red + now.blue; words += ' ' + W.end(`${a} ${sign} ${b} = ${100 * answer[2] + 10 * answer[1] + answer[0]}`, W.used[n], n === now.guess ? W.yes : W.no(W.count[now.guess])); }
+      if (c < 2) words += ' ' + W.column[c];
+      else { const n = now.red + now.blue; words += ' ' + W.end(`${a} ${sign} ${b} = ${100 * answer[2] + 10 * answer[1] + answer[0]}`, W.used[n], n === now.guess ? W.yes : W.no(W.count[now.guess])); }
       return step({ trays, answer, column: c + 1, words });
     }
     if (plus) {

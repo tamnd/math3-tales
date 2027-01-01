@@ -31,7 +31,7 @@ There is no 2. There is a hole in the page. And through the hole looks somebody 
 
 ![Who is behind the page?](figs/03-en.svg)
 
-"The last column always sends something back to you," says Alice. "Ask it first!"
+"The last column keeps sending something back to you," says Alice. "Ask it first!"
 
 They go to the counting table. All the rods from both carts lie there.
 

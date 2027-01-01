@@ -112,7 +112,7 @@ This is **regrouping across a zero**: 403 − 168 = 235. The 403 has become 3 hu
 
 **If it goes wrong.** With 245 the hundred was opened, but the second band was forgotten. Ask: "Where did the thirteen rods come from?" With 365 your child has taken the small digit from the large one. Ask: "How many lie here, and how many must go?"
 
-**Tomorrow.** Try 605 − 248 together, which is 357. Then show a trick for 200 − 37. Take one rod from both numbers, and it becomes 199 − 36. No band has to fly, and 163 is left again. Let your child find out why the answer stays the same.
+**Tomorrow.** Try 605 − 268 together, which is 337. Then show a trick for 200 − 37. Take one rod from both numbers, and it becomes 199 − 36. No band has to fly, and 163 is left again. Let your child find out why the answer stays the same.
 
 ## History notes
 

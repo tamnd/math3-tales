@@ -119,7 +119,7 @@ Người lớn làm cánh cửa. Em gõ vào khay trống thì người lớn đ
 
 **Khi bé nhầm.** Nếu ra 245 là bé đã quên số nhớ ở hàng chục. Hãy hỏi: "Mười ba que lẻ này ở đâu ra?" Nếu ra 365 là bé lấy chữ số lớn trừ chữ số bé. Hãy hỏi: "Ở đây có mấy que? Phải đưa đi mấy que?"
 
-**Ngày mai.** Cùng bé làm 605 − 248, kết quả là 357. Rồi chỉ cho bé một mẹo với 200 − 37. Bớt ở mỗi số một que thì thành 199 − 36. Chẳng phải tháo sợi dây nào mà vẫn ra 163. Hãy để bé tự tìm xem vì sao kết quả không đổi.
+**Ngày mai.** Cùng bé làm 605 − 268, kết quả là 337. Rồi chỉ cho bé một mẹo với 200 − 37. Bớt ở mỗi số một que thì thành 199 − 36. Chẳng phải tháo sợi dây nào mà vẫn ra 163. Hãy để bé tự tìm xem vì sao kết quả không đổi.
 
 ## Ghi chú lịch sử
 
