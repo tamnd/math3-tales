@@ -30,16 +30,16 @@ TEXT = {
         slant='một bước dọc theo suối', e='dx sang đông', n='dy lên bắc', P='P, gió về phía đông', Q='Q, gió về phía bắc',
         gran='bà ngoại: các dải lên bắc', aunt='dì: các dải sang đông', up=['đầu trên:', 'đi về phía tây', 'gió 1/4'], low=['đầu dưới:', 'đi về phía đông', 'gió 1/8'],
         left=['đầu bên trái:', 'đi về phía nam', 'gió 1/16'], right=['đầu bên phải:', 'đi về phía bắc', 'gió 1/4'],
-        shapes=['hình tròn', 'tam giác', 'cánh đồng bên suối', 'móng ngựa'], rows=['bắc', 'đông'], yes='một mảnh', no='hai mảnh',
+        shapes=['hình tròn', 'tam giác', 'ruộng bên suối', 'móng ngựa'], rows=['lên bắc', 'sang đông'], yes='một mảnh', no='hai mảnh',
         road=[('Những ô vuông', 'mẩu vụn dọc bờ suối'), ('Một bước xiên', 'một sang đông, một lên bắc'), ('Các dải lên bắc', 'nửa của P'),
-              ('Các dải sang đông', 'nửa của Q'), ('Cả hai nửa', 'định lý cho bờ cong'), ('Miền cơ bản', 'không phải nhấc lưỡi hái')],
-        titles=['Cánh đồng hẹp giữa con suối cong ở dưới và hàng giậu thẳng ở trên, có các mũi tên nhỏ của gió và đường đi vòng quanh',
-                'Cánh đồng có 38 ô vuông bên trong. Giữa các ô và mép còn những mẩu nhỏ chưa phủ',
+              ('Các dải sang đông', 'nửa của Q'), ('Cả hai nửa', 'định lý cho bờ cong'), ('Miền đơn giản', 'không phải nhấc lưỡi hái')],
+        titles=['Thửa ruộng hẹp giữa con suối cong ở dưới và hàng giậu thẳng ở trên, có các mũi tên nhỏ của gió và đường đi vòng quanh',
+                'Thửa ruộng có 38 ô vuông bên trong. Giữa các ô và mép còn những mẩu nhỏ chưa phủ',
                 'Một đoạn suối với một bước xiên, bên dưới là một bước sang đông và một bước lên bắc',
-                'Cánh đồng chia thành các dải lên bắc. Dải ở x = 1/2 tô đậm, đầu dưới có mũi tên sang đông, đầu trên có mũi tên sang tây',
-                'Cánh đồng chia thành các dải sang đông. Dải ở y = 1/4 tô đậm, đầu trái có mũi tên xuống nam, đầu phải có mũi tên lên bắc',
-                'Hình tròn, tam giác, cánh đồng bên suối và hình móng ngựa, mỗi hình có một dải lên bắc và một dải sang đông',
-                'Sáu bước: ô vuông, bước xiên, dải lên bắc, dải sang đông, cả hai nửa, miền cơ bản']),
+                'Thửa ruộng chia thành các dải lên bắc. Dải ở x = 1/2 tô đậm, đầu dưới có mũi tên sang đông, đầu trên có mũi tên sang tây',
+                'Thửa ruộng chia thành các dải sang đông. Dải ở y = 1/4 tô đậm, đầu trái có mũi tên xuống nam, đầu phải có mũi tên lên bắc',
+                'Hình tròn, tam giác, ruộng bên suối và hình móng ngựa, mỗi hình có một dải lên bắc và một dải sang đông',
+                'Sáu bước: ô vuông, bước xiên, dải lên bắc, dải sang đông, cả hai nửa, miền đơn giản']),
 }
 
 
@@ -70,7 +70,7 @@ def first(t, num):
     p = s.plane(130, 390, 300, (0, 1), (0, 1), grid=False, num=num, names=('x', 'y'))
     field(s, p)
     outline(s, p)
-    for x, y in ((.25, .15), (.5, .36), (.7, .58), (.85, .78), (.5, .25), (.75, .5625), (1, 1)):
+    for x, y in ((.25, .15), (.5, .36), (.7, .58), (.85, .78), (1, 1)):
         vane(s, p, wind, x, y, .15, width=2.4)
     s.text(268, 220, t['hedge'], at='end')
     s.text(395, 348, t['stream'], at='start')
@@ -156,6 +156,7 @@ def strips(t, num, north):
         s.arrow(x0 - 9, y0 - 30, x0 - 9, y0 + 34, BLUE, 4, head=14)
         s.arrow(x1 + 9, y1 + 30, x1 + 9, y1 - 34, BLUE, 4, head=14)
         words(s, 24, y0 - 78, t['left'])
+        s.line(104, y0 - 43, x0 - 20, y0 - 12, GREY, 1.5)
         words(s, x1 + 34, y1 + 6, t['right'])
         s.text(180, y0 + 5, '1/4', GREY, at='end', size=14)
     s.text(690, 30, t['gran'] if north else t['aunt'], at='end', bold=True, size=17)
@@ -200,8 +201,8 @@ def sixth(t, num):
             s.line(*p(c, y), *p(d, y), ORANGE, 6)
         s.text(94 + 172 * k, 42, t['shapes'][k], bold=True)
         for j, (row, colour) in enumerate(zip(t['rows'], (BLUE, ORANGE), strict=True)):
-            s.line(26 + 172 * k, 203 + 24 * j, 40 + 172 * k, 203 + 24 * j, colour, 6)
-            s.text(50 + 172 * k, 208 + 24 * j, f"{row}: {t['no'] if k == 3 and j else t['yes']}", size=14, at='start')
+            s.line(16 + 172 * k, 203 + 24 * j, 30 + 172 * k, 203 + 24 * j, colour, 6)
+            s.text(38 + 172 * k, 208 + 24 * j, f"{row}: {t['no'] if k == 3 and j else t['yes']}", size=14, at='start')
     return s
 
 
