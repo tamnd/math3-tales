@@ -76,7 +76,9 @@ def draw(lang, t, num):
         s.rect(X + i * 100 * A, 148, 100 * A, 24, STRIP, DARK, 2.4)
         s.text(X + (i + .5) * 100 * A, 167, 100, size=22, bold=True)
     s.add(above('william', 560, 222, .9, 170), above('oliver', 150, 220, .9, 190))
-    s.add(f'<circle cx="620" cy="70" r="62" fill="{CREAM}" stroke="{DARK}" stroke-width="6"/><path d="M640 140 L648 158" stroke="{DARK}" stroke-width="5"/>')
+    s.add(f'<circle cx="620" cy="70" r="62" fill="{CREAM}" stroke="{DARK}" stroke-width="6"/><path d="M559 52 L492 32" stroke="{DARK}" stroke-width="15" stroke-linecap="round"/><path d="M552 50 L492 32" stroke="#a87b4a" stroke-width="9" stroke-linecap="round"/>')
+    s.rect(X + 300 * A, 148, 5 * A, 24, SAND, DARK, 2)
+    s.path(f'M594 127 L{X + 300 * A} 148 M665 113 L{X + LONG * A} 148', stroke=DARK, width=2, opacity=0)
     for i in range(5):
         s.add(square('tile', 565 + i * 22, 59, 22))
     s.save('01', lang, t['quay'])
@@ -93,7 +95,7 @@ def draw(lang, t, num):
     # 3: a quay that ends at the first boat
     s = Sheet(700, 330)
     quay(s, 106, TIDY)
-    s.add(above('william', FIRST + 46, 148, .9, 90), above('alice', 300, 146, .9, 90))
+    s.add(above('william', FIRST + 46, 148, .9, 90))
     u, v = X + LONG * A - 26, 106 + WIDE * A
     s.line(u + 18, v + 10, u + 18, v + 70, '#a87b4a', 4)
     s.line(u + 18, v + 70, u + 18, v + 96, CREAM, 1.6)

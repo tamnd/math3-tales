@@ -9,7 +9,7 @@ The new quay is forty-two tiles wide, but how long is it? William lays strips of
 
 ![How long is the quay? Look also through the round glass at the end.](figs/01-en.svg)
 
-Three hundreds, not one ten, and five single tiles. Oliver writes two cards: on one a 3, on the other a 5. Between them he leaves a gap, because there are no tens. Then he runs off to look for chalk.
+Three hundreds, no tens, and five single tiles. Oliver writes two cards: on one a 3, on the other a 5. Between them he leaves a gap, because there are no tens. Then he runs off to look for chalk.
 
 ![What can the gap tell William?](figs/02-en.svg)
 
@@ -17,7 +17,7 @@ Now William is a tidy man. He has closed gaps all his life, because gaps let the
 
 Thirty-five, he reads. And 35 × 42 is 1470. He fetches one thousand four hundred and seventy tiles and lays them, and it goes suspiciously fast.
 
-![How far does the floor go? And how far should it go? Only each tenth joint is drawn.](figs/03-en.svg)
+![How far does the floor go? And how far should it go? One square of this picture is ten tiles long and ten tiles wide.](figs/03-en.svg)
 
 "A very tidy quay," calls Professor Abel, who sits at the far end and fishes. "Is it coming to me as well?"
 
@@ -44,25 +44,25 @@ With the 0 behind it, the 3 has two places after it, and it means three hundreds
 
 | Three long ones, no stick, and five tiles to lay.
 | The place in the middle is not in the way.
-| Whoever takes nothing and throws it aside
-| Has only the start of a quay by the tide.
+| Push them together, and what do you see?
+| The first of the boats, and the end of the quay.
 :::
 
 Now William wants to see it on the floor. He draws the quay on a board and cuts it into parts, the length into 300 and 0 and 5, and the width into 40 and 2. That ought to make six parts.
 
-![Count the parts. Where are the two others? This drawing has no scale.](figs/05-en.svg)
+![Count the parts. Where are the two others? The 5 is drawn much too long here, so that you can see it.](figs/05-en.svg)
 
 There are only four to be seen. The two others lie in the red line. Forty rows of nothing are nothing, and two rows of nothing are nothing as well.
 
 Then he writes the sum, with the 2 first. Two times five is ten, so he writes 0, and one stick goes under his cap. Two times no sticks is no stick, but then he looks under the cap, and there is one. So he writes 1. Two times three is six. That makes six hundred and ten.
 
-The 4 comes next. It means four tens, so this line begins with a 0.
+The 4 comes next. It means four tens, so he puts a 0 at the right end of this line. Four times five is twenty: he writes 0, and the 2 goes under his cap. Four times nothing is nothing, and with the 2 from the cap it is two. Four times three is twelve. He reads the line from the left: twelve thousand two hundred.
 
-![Where does the 0 of 305 have its place? What stands under it?](figs/06-en.svg)
+![Find the 0 of 305. Which digit stands below it in the yellow line?](figs/06-en.svg)
 
 *No tens, but the tens have their place.*
 
-Twelve thousand eight hundred and ten tiles. This time the floor goes past the red boat, and past the blue one, the yellow one and the purple one. At the far end the professor lifts both his feet, and William lays the last tiles under them.
+Both lines together are twelve thousand eight hundred and ten tiles. This time the floor goes past the red boat, and past the blue one, the yellow one and the purple one. At the far end the professor lifts both his feet, and William lays the last tiles under them.
 
 Then William puts the card with the 0 into his breast pocket. He does up the button, so that it does not get lost.
 
@@ -79,28 +79,30 @@ How much is 3 × 204? Take three cups, some buttons, and a few strips of paper w
 
 Then empty the cups, and set them up once more for 204. Let somebody take the middle cup away and push the others together. What number is it now? And how much is three times that?
 
-After that, do 3 × 240 with the cups.
+After that, do 3 × 240 with the cups, and put 4 buttons into the middle one. This time the middle cup gets too full. Ten of its buttons are worth one button in the left cup.
+
+Put the buttons away at the end, because they are not for small mouths.
 
 ## The mathematical secret
 
-> An empty place is still a place. If you leave it out, the digits before it slide down, and each of them is worth less.
+> An empty place is still a place. If you leave it out, the digits before it slide one place to the right, and three hundreds are only three tens.
 
 That is why the 0 stays in the sum: 305 × 42 = 610 + 12 200 = 12 810.
 
 ## Think about it
 
-1. How many tiles longer is the whole quay than the tidy one?
+1. Somebody loses the 0 of 350. Which number is left? Is more lost than with 305, or less?
 2. The 305 has no tens. Why does 610 have a 1 in the place of the tens?
 3. Somebody writes 0305 instead of 305 and then loses the 0 at the front. Is that bad too?
 
 ::: {.answers}
-**Answers.** In the sum the 1 of 610 stands under the 0 of 305. At home: 6 buttons, no button and 12 buttons. Ten of the twelve turn into a strip, and this strip goes into the middle cup. You read 6, 1, 2, and that is 612. Without the middle cup it is 24, and three times 24 is only 72. And 3 × 240 is 720.
+**Answers.** In the yellow line the 1 of 610 stands below the 0 of 305. At home: 6 buttons, no button and 12 buttons. Ten of the twelve turn into a strip, and this strip goes into the middle cup. You read 6, 1, 2, and that is 612. Without the middle cup it is 24, and three times 24 is only 72. With 3 × 240 the left cup gets 6 buttons and the middle one gets 12. Ten of the twelve turn into one button on the left. You read 7, 2, 0, and that is 720.
 
-1. 305 − 35 = 270 tiles. The five single ones have stayed, but three hundreds have become three tens.
+1. 35 is left again, but more is lost: 350 − 35 = 315, and with 305 it was only 270. In 350 the 5 stands before the 0, so it slides as well. Fifty becomes five.
 
 2. It comes from the cap. Two times five is ten, and that is one stick. No stick came from the tens, so this one is alone.
 
-3. No. Nothing stands before this 0 that could slide down. The 3 keeps its two places after it, and 305 stays 305.
+3. No. Nothing stands before this 0 that could slide. The 3 keeps its two places after it, and 305 stays 305.
 :::
 
 ## For the grown-up
