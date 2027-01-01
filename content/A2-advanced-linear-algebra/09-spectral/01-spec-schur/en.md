@@ -5,7 +5,7 @@ quote: "I can draw a circle too, but people do not hang you on a nail for that."
 by: "The square, to the compasses"
 ---
 
-Above the lathe there hung a lamp, a square and a sentence. The lamp lit up three steps of the floor and then gave up. The square was a tool with two steel arms that meet at a right angle, and it had a nail to itself, as a grandfather has in other people's houses. The sentence was written on the wall in chalk: *Square corners first.* It had been wiped off by sleeves and written again so many times that the wall was hollow there.
+Above the lathe there hung a lamp, a square and a sentence. The square was a tool with two steel arms that meet at a right angle, and it had a nail to itself, as a grandfather has in other people's houses. The sentence was written on the wall in chalk: *Square corners first.* It had been wiped off by sleeves and written again so many times that the wall was hollow there.
 
 Under the lamp the turner was eating his bread. This was the turning shop of the Dark Works, and on the shelves lay castings, which had come from the foundry as rough and grey as potatoes. Each casting was a small machine. Before one can turn a thing on a lathe one must clamp it, and the turner had a casting on his bench that he could clamp in only one place. He had looked at it for an hour, and now he had begun to look at Oliver.
 
@@ -15,11 +15,11 @@ The machine had two dials and a brass plate:
 
 $$A=\begin{pmatrix}1&1\\-1&3\end{pmatrix}$$
 
-Whoever knocks on such a machine gives it a push, which is a list of two numbers, and the dials show the answer. The first column of the plate is the answer to the push $(1,0)$ and the second is the answer to $(0,1)$. Each other push is made of these two, so its answer is too.
+Whoever knocks on such a machine gives it a push, which is a list of two numbers, and the dials show the answer. The first column of the plate is the answer to the push $(1,0)$ and the second is the answer to $(0,1)$. Each other push is made of these two, so its answer is too. The push $(2,1)$, for instance, is twice the first and once the second, and its answer is $2\cdot(1,-1)+(1,3)=(3,1)$.
 
 The turner clamps a casting between rods. A **rod** is a push that somebody has chosen to measure with. With two dials one needs two rods in different directions, and then each push is so much of the first and so much of the second. Two such rods are a basis, and in the turning shop a basis is called a **set-up**. Somebody chooses it, and this somebody is then to blame.
 
-The best rod lies on a line that the machine keeps. There a push only becomes longer or shorter, or is turned right round, and the whole machine is one number along this line. The push is an eigenvector and the number is its eigenvalue. If there are two such lines, one puts a rod on each and the work is done.
+The best rod lies on a line that the machine keeps. For a push on this line the answer lies on the same line. The push only becomes longer or shorter, or is turned right round, and the whole machine is one number along this line. Such a push is an eigenvector and the number is its eigenvalue. If there are two such lines, one puts a rod on each and the work is done.
 
 Oliver was sure that every machine with two dials has two such lines, and that one only has to look long enough. He took off his jacket and began to knock.
 
@@ -32,13 +32,13 @@ Oliver was sure that every machine with two dials has two such lines, and that o
 | (1, −1) | (0, −4) | turned to the right |
 | (1, 1) | (2, 2) | kept, two times as long |
 
-![Figure 1. Eight pushes (blue) and the directions of their answers (orange), all drawn with the same length. Each arrow is turned to the right. Only on the dashed line do the two lie on each other.](figs/01-en.svg)
+![Figure 1. Eight pushes (blue) and the directions of their answers (orange). The arrows show directions, not lengths. Six answers are turned to the right. On the dashed line push and answer lie on each other.](figs/01-en.svg)
 
 By noon he had one line, that of $(1,1)$, and a blister. Alice asked the plate instead. A push $(x,y)$ has the answer $(x+y,\,-x+3y)$. If the line is kept, the answer has the same proportions as the push, so $(x+y)\,y=(-x+3y)\,x$. Put all of it on one side, and it becomes
 
 $$x^2-2xy+y^2=(x-y)^2=0.$$
 
-A square is $0$ only if $x=y$. So there is one kept line and no second one, and Oliver could have knocked until his beard was grey, which would have taken some time, since he had not begun with the beard.
+A square is $0$ only if $x=y$. So there is one kept line and no second one, however long one knocks.
 
 ## Two rods that stand too close
 
@@ -72,11 +72,15 @@ $$T=\begin{pmatrix}2&2\\0&2\end{pmatrix}$$
 
 ![Figure 3. The answer (0, 4) to the push (−1, 1) is made of two steps along the first rod and two steps along the second.](figs/03-en.svg)
 
-The first column says: the first rod comes back doubled. The second says: the second rod comes back doubled and drags two of the first along. The $0$ in the lower corner is what the kept line has given us. A plate with nothing but $0$ below its main diagonal is called **upper triangular**, and with such a plate one can calculate from the bottom to the top. The last line has only one unknown.
+The first column says: the first rod comes back doubled. The second says: the second rod comes back doubled and drags two of the first along. The $0$ in the lower corner is what the kept line has given us. A plate with nothing but $0$ below its main diagonal is called **upper triangular**, and with such a plate one can calculate from the bottom to the top. Suppose that the readings $(4,2)$ have come out, and somebody asks what went in. The last line says that twice the second number is $2$, so it is $1$. Then the first line says that twice the first number and $2$ make $4$, so the first number is $1$ too.
 
-Alice tested this on the push $(0,1)$. With the pair $(1,1)$ and $(-1,1)$ this push is $\frac12$ and $\frac12$. The new plate makes $(2,1)$ of it, which is $2\cdot(1,1)+1\cdot(-1,1)=(1,3)$, and that is what the dials had shown in the morning.
+Alice tested the new plate on the push $(0,1)$. It is $\frac12(1,1)+\frac12(-1,1)$. A rod of length $1$ is only $\frac1{\sqrt2}$ of $(1,1)$, so one needs more of it, and the readings along $\mathbf q_1$ and $\mathbf q_2$ are both $\frac{\sqrt2}2$, about $0.71$. The plate $T$ makes $2\sqrt2$ and $\sqrt2$ of them, about $2.83$ and $1.41$. On the old dials this is
 
-![Figure 4. Two ways to the same answer. The upper way uses the old plate, the lower way goes through the new rods.](figs/04-en.svg)
+$$2\sqrt2\,\mathbf q_1+\sqrt2\,\mathbf q_2=2\cdot(1,1)+1\cdot(-1,1)=(1,3),$$
+
+and that is what they had shown in the morning.
+
+![Figure 4. Two ways to the same answer. The upper way uses the old plate, the lower way goes through the readings along the new rods, rounded to two places.](figs/04-en.svg)
 
 The lower way in Figure 4 can be written in one line. Put the rods as columns into a matrix $Q$. Then $Q$ leads from the readings along the rods to the old dials. The way back is $Q^{*}$, the adjoint of $Q$, because each entry of $Q^{*}\mathbf v$ is the inner product of one rod with $\mathbf v$, and with rods of length $1$ at right angles that is the reading. (For real numbers $Q^{*}$ is $Q$ with its rows and columns exchanged.) So
 
@@ -88,19 +92,21 @@ and one reads it from the right: measure with the rods, use the simple plate, go
 
 "With two dials that is a trick," said Oliver. "The next one will have three."
 
-The turner went to the shelf and got one with three. He looked for one kept line and put the first rod on it. Everything at a right angle to this rod is a room with only two dimensions. The machine need not keep this room, for its answers can lean over towards the first rod. He wrote down in the top row how far they lean, and did not look at that part any more. What was left was a machine on a room with two dimensions, and with that he began again.
+The turner went to the shelf and got one with three. He looked for one kept line and put the first rod on it. Everything at a right angle to this rod is a room with only two dimensions. The machine need not keep this room, for its answers can lean over towards the first rod. He wrote down in the top row how far they lean, as with the $2$ in the upper corner of $T$, and did not look at that part any more. What was left was a smaller machine on a room with two dimensions, and with that he began again. So the second rod lies on a line that the smaller machine keeps. The whole machine need not keep it, for there the second rod may lean on the first.
 
 ![Figure 5. Three dials. After each rod the rest is a smaller machine. A star is a number that can be anything.](figs/05-en.svg)
 
-So it goes on with any finite number of dials. Each rod costs one dimension, and after the last rod nothing is left. In the finished plate all the corners below the diagonal are $0$. The diagonal has the eigenvalues, each one as often as it is a root of the characteristic polynomial (A1, Chapter 8). For the turner's machine this polynomial is $\lambda^2-4\lambda+4=(\lambda-2)^2$, so the number $2$ stands there twice, although there was only one line for it.
+So it goes on with any finite number of dials. Each rod costs one dimension, and after the last rod nothing is left. In the finished plate all the places below the diagonal are $0$.
+
+The diagonal has the eigenvalues, each one as often as it is a root of the characteristic polynomial. This polynomial is the determinant of $\lambda I-T$, and it is the same for every set-up. For a triangular plate the determinant is the product of the numbers on the diagonal, here $(\lambda-2)(\lambda-2)$. So the number $2$ stands there twice, although there was only one line for it.
 
 ::: {.verse}
 **The Turner's Rule**
 
-| Find me a line that the engine will keep,
-|     And lay down a rod on that line.
-| The next at the square, let it wobble or leap:
-|     As long as it's square, it is fine.
+| Find me one line that the engine will keep,
+|     And that is the place for rod one.
+| The next must be square to it, slanting or steep,
+|     And then all the clamping is done.
 |
 | It need not be kept, and it need not be neat,
 |     It may lean on the first, if it must.
@@ -117,11 +123,13 @@ Are these two at a right angle? For complex lists the ruler of Chapter 8 takes t
 | with real numbers | none | it stays $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ |
 | with complex numbers | those of $(1,-i)$ and $(1,i)$ | $\begin{pmatrix}i&0\\0&-i\end{pmatrix}$ |
 
-Over the complex numbers each polynomial has a root, so the characteristic polynomial has one, and this gives the first line, whatever the machine is. (That each polynomial has a root is the fundamental theorem of algebra. We take it on trust here, and A3 will prove it.) If all the eigenvalues of a real plate are real, as with our $2$ and $2$, the real numbers are enough.
+Over the complex numbers each polynomial has a root, so the characteristic polynomial has one, and this gives the first line, whatever the machine is. (That each polynomial has a root is the fundamental theorem of algebra. We take it on trust here, and the later volume A3 will prove it.)
+
+If all the eigenvalues of a real plate are real, as with our $2$ and $2$, the real numbers are enough. The polynomial of the whole machine is $\lambda-\lambda_1$ times the polynomial of the smaller one. So the smaller machine has only real eigenvalues too, and there is a real line for each rod.
 
 ## The 2 that would not leave
 
-Oliver was still not content with the $2$ in the upper corner. If the turner could make the lower corner $0$ with his rods, then somebody with more feeling could turn the rods a little further and get rid of the other corner as well. He turned them by some degrees and read the plate again. The $2$ had become smaller. But now there was something in the lower corner.
+Oliver was still not content with the $2$ in the upper corner. If the lower corner could be made $0$, he thought, one only had to turn the rods a little further to get rid of the other corner as well. He turned them by some degrees and read the plate again. The $2$ had become smaller. But now there was something in the lower corner.
 
 | First rod along | Plate | Sum of the squares of its four numbers |
 |---|---|---:|
@@ -135,13 +143,11 @@ The sum in the last column stays the same. Here is the reason. The sum of the sq
 
 If the lower corner is $0$, the diagonal has the eigenvalues, and their squares use up $4+4=8$ of the $12$. The other $4$ must go somewhere, and there is only the upper corner. So the size of the $2$ was decided before anybody touched a rod. If nothing is left for the corner, the machine comes apart completely along right angles.
 
-The programs that look for the eigenvalues of large plates work with such set-ups, because rods of length $1$ at right angles do not make a small mistake larger, as Oliver's two rods did. How such a program finds its rods is told in the handbook volume C1.
-
 ## The road so far
 
 ![Figure 7. From one kept line to the finished plate.](figs/07-en.svg)
 
-The turner clamped his casting, put on his cap, and wiped the bread from the square. Then he nodded towards the shelf. Some of the castings there, he said, stand without a number in the upper corner either. They let you take them apart completely, and with right angles only. He had never marked them, because a mark would have been sensible.
+The turner clamped his casting, put on his cap, and wiped the bread from the square. Then he nodded towards the shelf. Some of the castings there, he said, stand without a number in the upper corner either. They can be taken apart completely, and with right angles only. He had never marked them.
 
 Must one clamp each casting on the shelf to find out which ones these are? Or can one hear it from outside, with a knock?
 
@@ -181,6 +187,6 @@ How to read the signs: the columns of $Q$ are the rods, and $Q^{*}$ is $Q$ with 
 
 ## History notes
 
-**The man at the far end of the hall.** The theorem has its name from Issai Schur, who taught in Berlin for many years. His lectures were prepared with great care, and they were popular. Walter Ledermann remembered an algebra course with about $400$ students in the hall. If he could only get a seat at the back, he used a pair of opera glasses to see something of the speaker. In 1935 the National Socialists took Schur's chair from him because he was a Jew, and in 1939 he left Germany for Palestine. The theorem that has his name still puts zeros below the diagonal of every complex square matrix.
+**The man at the far end of the hall.** The theorem has its name from Issai Schur, who taught in Berlin for many years. His lectures were prepared with great care, and they were popular. Walter Ledermann remembered an algebra course with about $400$ students in the hall. If he could only get a seat at the back, he used a pair of opera glasses to see something of the speaker. In 1935 the National Socialists took Schur's chair from him because he was a Jew, and in 1939 he left Germany for Palestine. The theorem that has his name finds, for every complex square matrix, a set-up in which all numbers below the diagonal are zero.
 
 *Source: MacTutor History of Mathematics Archive, University of St Andrews, "Issai Schur".*

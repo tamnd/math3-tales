@@ -6,7 +6,7 @@ from sums import NEAR, PLATE, SCHUR, STEEP, run, squares
 
 TEXT = {
     'en': dict(
-        kept='kept', push='push', answer='answer', first='first rod', second='second rod', oliver='The rods of Oliver', square='With the square',
+        kept='kept line', sep=', ', push='push', answer='answer', first='first rod', second='second rod', oliver='The rods of Oliver', square='With the square',
         dials='the old dials', rods='along the rods', old='plate A', new='plate T', measure='measure: Q*', back='go back: Q',
         three='three dials', two='two are left', one='one is left', done='finished', sum='sum 12', along='first rod along', corner='lower corner',
         entries=['upper left', 'upper right', 'lower left', 'lower right'],
@@ -14,23 +14,23 @@ TEXT = {
         titles=['Eight blue arrows in eight directions, and beside each one an orange arrow that is turned to the right. On one dashed line the two arrows lie on each other',
                 'Left two rods that nearly lie on each other, right two rods at a right angle',
                 'A plane with the push (−1, 1) and the answer (0, 4), which is the long diagonal of a square with sides along the two rods',
-                'The push (0, 1) goes to (1, 3) in two ways: with the old plate, or with the readings 1/2, 1/2 and 2, 1 along the rods',
+                'The push (0, 1) goes to (1, 3) in two ways: with the old plate, or with the readings 0.71, 0.71 and then 2.83, 1.41 along the rods',
                 'Three plates with three rows. In the first one the lower part is unknown, in the last one all numbers below the diagonal are 0',
                 'Three bars of equal length. Each one is divided into the squares of the four numbers of a plate',
                 'Five steps: kept line, square, new plate, one dial fewer, Schur form']),
     'vi': dict(
-        kept='giữ lại', push='cú đẩy', answer='câu trả lời', first='thanh thứ nhất', second='thanh thứ hai', oliver='Hai thanh của Oliver', square='Đặt theo ê ke',
+        kept='đường máy giữ nguyên', sep='; ', push='cú đẩy', answer='câu trả lời', first='thanh thứ nhất', second='thanh thứ hai', oliver='Hai thanh của Oliver', square='Đặt theo ê ke',
         dials='theo mặt số cũ', rods='theo hai thanh', old='tấm biển A', new='tấm biển T', measure='đo: Q*', back='trở về: Q',
-        three='ba mặt số', two='còn lại hai', one='còn lại một', done='xong', sum='tổng 12', along='thanh thứ nhất dọc theo', corner='góc dưới',
-        entries=['góc trên bên trái', 'góc trên bên phải', 'góc dưới bên trái', 'góc dưới bên phải'],
-        road=[('Đường được giữ', 'chỉ cần một'), ('Ê ke', 'thanh sau vuông góc'), ('Tấm biển mới', 'dưới đường chéo là 0'), ('Bớt một mặt số', 'làm lại từ đầu'), ('Dạng Schur', 'A = QTQ*')],
+        three='ba mặt số', two='còn lại hai', one='còn lại một', done='xong', sum='tổng 12', along='thanh thứ nhất dọc theo', corner='ô góc dưới',
+        entries=['ô trên bên trái', 'ô góc trên', 'ô góc dưới', 'ô dưới bên phải'],
+        road=[('Đường giữ nguyên', 'chỉ cần một'), ('Ê ke', 'thanh sau vuông góc'), ('Tấm biển mới', 'dưới đường chéo là 0'), ('Bớt một mặt số', 'làm lại từ đầu'), ('Dạng Schur', 'A = QTQ*')],
         titles=['Tám mũi tên xanh theo tám hướng, cạnh mỗi mũi tên là một mũi tên cam lệch sang phải. Trên một đường nét đứt, hai mũi tên trùng nhau',
                 'Bên trái là hai thanh gần như trùng nhau, bên phải là hai thanh vuông góc',
                 'Mặt phẳng có cú đẩy (−1, 1) và câu trả lời (0, 4). Câu trả lời là đường chéo của hình vuông có các cạnh dọc theo hai thanh',
-                'Cú đẩy (0, 1) đến (1, 3) theo hai lối: dùng tấm biển cũ, hoặc dùng số đo 1/2, 1/2 rồi 2, 1 theo hai thanh',
+                'Cú đẩy (0, 1) đến (1, 3) theo hai lối: dùng tấm biển cũ, hoặc dùng số đo 0,71 và 0,71 rồi 2,83 và 1,41 theo hai thanh',
                 'Ba tấm biển ba hàng. Ở tấm đầu, phần dưới chưa biết; ở tấm cuối, mọi số dưới đường chéo đều bằng 0',
                 'Ba thanh dài bằng nhau, mỗi thanh chia thành bình phương của bốn số trên một tấm biển',
-                'Năm bước: đường được giữ, ê ke, tấm biển mới, bớt một mặt số, dạng Schur']),
+                'Năm bước: đường máy giữ nguyên, ê ke, tấm biển mới, bớt một mặt số, dạng Schur']),
 }
 
 
@@ -56,10 +56,10 @@ def fan(t, num):
         s.arrow(x, y, *tip(x, y, a, r * (.6 if turn < 1 else 1)), BLUE, 2.5)
         s.dot(x, y, INK, 4)
     for k, (colour, word) in enumerate(((BLUE, t['push']), (ORANGE, t['answer']))):
-        s.arrow(170 + 200 * k, 335, 225 + 200 * k, 335, colour)
-        s.text(236 + 200 * k, 340, word, at='start', size=15)
-    s.line(*(580, 335), *(620, 335), GREY, 1.5, '6 5')
-    s.text(630, 340, t['kept'], at='start', size=14)
+        s.arrow(60 + 180 * k, 335, 115 + 180 * k, 335, colour)
+        s.text(126 + 180 * k, 340, word, at='start', size=15)
+    s.line(450, 335, 500, 335, GREY, 1.5, '6 5')
+    s.text(511, 340, t['kept'], at='start', size=15)
     return s
 
 
@@ -92,7 +92,7 @@ def drag(t, num):
         s.arrow(*p(*v), *p(*w), colour, 3)
     s.arrow(*p(0, 0), *p(-1, 1), INK, 3)
     s.arrow(*p(0, 0), *p(0, 4), INK, 3)
-    s.text(p(-1, 1)[0] - 10, p(-1, 1)[1] - 8, f"{t['push']} (−1, 1)", at='end', size=15)
+    s.text(p(-1, 1)[0] - 12, p(-1, 1)[1] + 20, f"{t['push']} (−1, 1)", at='end', size=15)
     s.text(p(0, 4)[0] - 34, p(0, 4)[1] - 10, f"{t['answer']} (0, 4)", at='end', size=15)
     s.text(p(1.6, 1)[0] + 22, p(1, 1)[1] + 4, '2 · (1, 1)', at='start', size=15)
     s.text(p(1.1, 3.1)[0] + 16, p(1.1, 3.1)[1], '2 · (−1, 1)', at='start', size=15)
@@ -102,13 +102,17 @@ def drag(t, num):
 def two_ways(t, num):
     s = Sheet(700, 290)
     up, down, left, right = 72, 232, 215, 565
+
+    def pair(a, b):
+        """The readings of (a, b) along the two rods of length 1."""
+        return f"({num(round((a + b) / 2 ** .5, 2))}{t['sep']}{num(round((b - a) / 2 ** .5, 2))})"
     s.text(12, up + 6, t['dials'], at='start', size=15)
     s.text(12, down + 6, t['rods'], at='start', size=15)
-    for x, y, words in ((left, up, '(0, 1)'), (right, up, '(1, 3)'), (left, down, '(½, ½)'), (right, down, '(2, 1)')):
-        s.rect(x - 52, y - 25, 104, 50, SAND, INK, r=8)
+    for x, y, words in ((left, up, '(0, 1)'), (right, up, '(1, 3)'), (left, down, pair(0, 1)), (right, down, pair(1, 3))):
+        s.rect(x - 62, y - 25, 124, 50, SAND, INK, r=8)
         s.text(x, y + 6, words, size=18, bold=True)
-    s.arrow(left + 58, up, right - 58, up, BLUE, 3)
-    s.arrow(left + 58, down, right - 58, down, ORANGE, 3)
+    s.arrow(left + 68, up, right - 68, up, BLUE, 3)
+    s.arrow(left + 68, down, right - 68, down, ORANGE, 3)
     s.arrow(left, up + 31, left, down - 31, INK, 2)
     s.arrow(right, down - 31, right, up + 31, INK, 2)
     s.text((left + right) / 2, up - 14, t['old'], size=15)
