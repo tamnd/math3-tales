@@ -49,7 +49,7 @@ The place is the pattern store of the Dark Works, a long vault with shelves up t
 | 7.4 | Up to 3 dimensions $m$ and $\chi$ are enough, and from 4 on they are not | The two plates are a rare accident | A table of the cases |
 | 7.5 | Each machine has a plate from companion blocks, one block for each invariant factor | Only machines with roots have a tidy plate | One drawer for each machine |
 | 7.5 | It exists because the tidy table is again a list of knocks with one order each | | The tidy table is read aloud |
-| 7.5 | It is unique, so two plates are similar exactly when their lists are equal | | Two boys bring two plates |
+| 7.5 | It is unique, so two plates are similar exactly when their lists are equal | | A plate comes back from a wedding as a cake tray, and its label finds the drawer |
 | 7.5 | One knock reaches at most as many dimensions as $m$ has degree | A knock on all dials reaches all | Number Eight: 7 of 8 |
 | 7.5 | The second knock must be chosen so that the rooms share only 0 | Each second knock will do | A second knock that repeats a line |
 | 7.5 | One knock is enough exactly when $m=\chi$, exactly when there is one invariant factor | | The question of 7.2 is closed |
@@ -64,7 +64,7 @@ The place is the pattern store of the Dark Works, a long vault with shelves up t
 | 7.7 | Direct reason: real part and imaginary part of a key both satisfy $SA=BS$, and some mixture $S_1+tS_2$ is invertible | The real part alone is a key | Two half keys, both broken |
 | 7.7 | General reason: the tidying uses only numbers of the small field, so the invariant factors stay | One must repeat the work in the large field | The table is tidied at home |
 | 7.7 | What does change: the factorization, the eigenvectors, the diagonal plate | Nothing changes abroad | $x^2+1$ is cut in two |
-| 7.7 | The theorem is about fields. For whole numbers alone it can fail | The key can always be of whole numbers | A key with determinant 2 |
+| 7.7 | The theorem is about fields. For whole numbers alone it can fail | The key can always be of whole numbers | $1,-1$ on the diagonal, and the exchange of two dials: each key has an even determinant |
 
 ## Facts of the story
 

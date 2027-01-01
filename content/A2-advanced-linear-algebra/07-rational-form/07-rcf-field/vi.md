@@ -121,7 +121,7 @@ Oliver chỉnh bốn cái răng thành $1,1,0,1$. Chìa xoay, và cánh cửa s�
 
 Trước mặt họ là kho khuôn. Vẫn cái kho ấy, nhìn từ đầu bên kia. Cỗ máy nhỏ đứng trên bàn thợ, cây kéo treo trên tường. Tít phía trong có một cánh cửa sắt đang mở, và trên tấm thảm trước cửa là một con mèo đen ngồi quay lưng lại. Chú chưa hề nhúc nhích. Oliver ngồi xuống va li và ăn cái bánh mì.
 
-Trên bàn, ai đó đã bày mấy tấm biển nhỏ cho khách, còn tờ thông báo về chuyện mỗi người một cú gõ thì biến mất. Bạn đoán xem, tấm nào chỉ một cú gõ là tỉnh?
+Trên bàn, ai đó đã bày mấy tấm biển nhỏ cho khách, còn tờ thông báo về chuyện mỗi người một cú gõ thì vẫn chưa thấy treo lại. Bạn đoán xem, tấm nào chỉ một cú gõ là tỉnh?
 
 ## Bí mật toán học
 

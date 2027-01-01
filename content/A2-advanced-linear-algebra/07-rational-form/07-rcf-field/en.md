@@ -123,7 +123,7 @@ Oliver set the four bits to $1,1,0,1$. The key turned, and the iron door swung o
 
 They were standing in the pattern store. It was the same one, seen from the other end. There was the bench machine, and on the wall hung the shears. Far at the back stood an open iron door, and on the mat in front of it sat a black cat with his back to them. He had not moved. Oliver sat down on his suitcase and ate the sandwich.
 
-On the bench somebody had laid out a few small plates for visitors, and the notice about the one knock was gone. Which of them will you wake with a single knock?
+On the bench somebody had laid out a few small plates for visitors, and the notice about the one knock had not come back. Which of them will you wake with a single knock?
 
 ## The mathematical secret
 
