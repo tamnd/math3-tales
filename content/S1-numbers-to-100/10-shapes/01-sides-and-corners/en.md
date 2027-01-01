@@ -19,57 +19,57 @@ But it was a triangle on the table! Oliver bends down and looks at it through hi
 
 ![Turn your head as Oliver does, or turn the picture. What do you see now?](figs/02-en.svg)
 
-There it is again. He stands up, and it is gone. He bends down, and it is back. He does this until his cap falls off.
+There is the triangle again! He stands up, and it is gone. He bends down, and it is back. He does this until his cap falls off into the sand, for the floor of the loft is made of sand.
 
-Alma has found her thread.
+Alma has found her thread. She takes the sail down and lays it on the floor.
 
-"Each corner gets a ring," she says. "Where are the corners?"
+"Each corner gets a ring for the rope," she says. "Where are the corners?"
 
-Oliver lays one finger on the sail and goes for a walk along the edge.
-
-*Go along the side, turn at the corner.*
-
-![Walk round the sail with your finger too. How often must you turn?](figs/03-en.svg)
-
-At the first turn Alma sews on a brass ring. Then the finger goes on.
+Oliver puts one finger on a corner and goes for a walk along the edge.
 
 *Go along the side, turn at the corner.*
 
-After each side there is a corner, and each corner gets a ring. Then the finger is back where it started, and nothing is left to walk on.
+![Begin where the hand points and walk round the sail. How many sides? How many corners?](figs/03-en.svg)
 
-Three sides. Three corners. Three rings.
+Each side is straight, and at its end there is a corner. Alma sews on a brass ring, and the finger goes on.
 
-On the floor lies a round cloth. Alma holds up one more ring.
+*Go along the side, turn at the corner.*
+
+At the last corner the finger is back where it started.
+
+Three straight sides. Three corners. Three rings.
+
+Beside the sail lies a round cloth. Alma holds up one more ring.
 
 ![Where does this ring go? Walk round the cloth and look for the place.](figs/04-en.svg)
 
-Oliver's finger walks along the edge. It walks and walks. It passes the cat's tail, and after a while it passes the cat's tail again. It never has to turn a corner.
+Oliver's finger walks along the edge. It walks and walks. It passes the cat's tail, and after a while it passes the cat's tail again. It never goes straight on, and it never comes to a corner.
 
 Alma puts the ring back into the box.
 
-Then Alice unties the sail. She hangs it up again by one ring only.
+Now Alice comes in. She hangs the sail up again, but by one ring only.
 
 ![How many sides can you find now? How many corners?](figs/05-en.svg)
 
-The sail hangs quite askew. Oliver's finger must climb up and slide down.
+The sail hangs all to one side. Oliver's finger must climb up and slide down.
 
 *Go along the side, turn at the corner.*
 
-Three sides. Three corners. Alice ties it up in another way, and then in another.
+Three straight sides. Three corners. Alice ties the sail up in another way, and then in another.
 
-![Has the sail lost a corner anywhere?](figs/06-en.svg)
+![This is the same sail, hung in four more ways. Has it lost a corner anywhere?](figs/06-en.svg)
 
 No ring has fallen off. Alma has not cut anything away.
 
 "Then it was a triangle all the time," says Oliver, "also when it hung on its head."
 
-*Three sides, three corners. It may hang as it likes.*
+*Three straight sides, three corners. It may hang as it likes.*
 
 ::: {.verse}
 **Round the Sail**
 
-| Along the side my finger goes.
-| It finds a corner, turns its nose.
+| Along one side, and straight ahead.
+| "A corner! Turn!" my finger said.
 | Another side, another bend,
 | One more of each, and that's the end.
 | Now point it up, or at the ground:
@@ -78,27 +78,27 @@ No ring has fallen off. Alma has not cut anything away.
 
 Oliver's cap is still lying in the sand. It is lying on its head.
 
-Nobody says that it is not a cap any more.
+It is still a cap.
 
 ## Now you
 
-Take a square napkin and some spoons. Fold the napkin from corner to corner. Now you have a small sail.
+Take a square napkin and four spoons. Fold the napkin from corner to corner. Now you have a small sail.
 
-![At each corner your finger must turn. There it lays down a spoon.](figs/07-en.svg)
+![The first spoon lies at its corner. Where do the next ones go?](figs/07-en.svg)
 
 1. Walk along the edge with your finger. At each corner lay down a spoon.
 2. Put the spoons away. Turn the napkin, so that another corner points at you.
 3. Walk round it again and lay down the spoons.
 
-Did you need more spoons the second time, or fewer?
+Did you need more spoons the second time, or fewer, or the same number?
 
 Then open the napkin and walk round it once more. How many spoons do you need now?
 
 ## The mathematical secret
 
-> Three straight sides and three corners make a triangle. You may turn it, and it is still a triangle.
+> Three straight sides and three corners, and no gap anywhere: that is a triangle. You may turn it, and it is still a triangle.
 
-A shape with three straight sides is a **triangle**. The round cloth is a **circle**. It has no straight side and no corner.
+The sail is a **triangle**. The round cloth is a **circle**. It has no straight side and no corner.
 
 ## Think about it
 
@@ -111,16 +111,16 @@ Here are the scraps from Alma's floor.
 3. Can you draw a triangle that is so thin that it is not a triangle any more?
 
 ::: {.answers}
-**Answers.** 1. A, C, E, F and H. Scrap B has a round side, D has four corners, G has a gap, and I has no corner at all. 2. Five. After each side comes one corner, and after the last one your finger is back at the start. 3. As long as you can find three sides and three corners, it is a triangle, however thin it is. But if the three corners lie on one line, there is only a line.
+**Answers.** The napkin needs three spoons each time you walk round it, and four when it is open. 1. A, C, E, F and H. Scrap B has three corners, but one of its sides is round, D has four corners, G has a gap, and I has no corner at all. 2. Five. After each side comes one corner, and after the last one your finger is back at the start. 3. As long as you can find three sides and three corners, it is a triangle, however thin it is. But if the three corners lie on one line, there is only a line.
 :::
 
 ## For the grown-up
 
-**The idea.** A shape gets its name from its sides and corners, and not from the way it stands. Young children often learn "triangle" as one picture: a roof with the point up. Later they look for triangles in bridges, in maps and in large drawings, and there the triangles lie in every direction.
+**The idea.** A shape gets its name from its sides and corners, and not from the way it stands. Your child may know "triangle" as one picture: a roof with the point up. Later they look for triangles in bridges, in maps and in large drawings, and there the triangles lie in every direction.
 
 **If it goes wrong.** Your child may say that a thin triangle is a stick, or that one with its point down is "the wrong way round". Do not say no. Say: "Walk round it with your finger and tell me when you turn." If the finger runs over a corner without a stop, let it stand still for a moment at each one.
 
-**Tomorrow.** On the way, look for a triangle that does not stand like a roof. A road sign, a hanger, a slice of pizza or the frame of a bicycle will do. Ask: "How do you know that it is one?"
+**Tomorrow.** On the way, look for a triangle that does not stand like a roof. A road sign, a hanger or the support under a shelf will do. Ask: "How do you know that it is one?" On real things the corners are often a little round. Look at where the sides would meet. And a slice of pizza? Its crust is round, like scrap B.
 
 ## History notes
 

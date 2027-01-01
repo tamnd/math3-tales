@@ -21,7 +21,11 @@ def window(x, y, w=190, h=130, boats=True):
     g = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#dff0f4"/><rect x="{x}" y="{sea:.0f}" width="{w}" height="{y + h - sea:.0f}" fill="#8fc3d6"/>'
     g += lighthouse(x + 24, sea + 2, .42)
     if boats:
-        g += boat('red', x + w * .42, y + h * .86, 0, .62) + boat('blue', x + w * .76, y + h * .82, 0, .54)
+        both_boats = boat('red', x + w * .42, y + h * .86, 0, .62) + boat('blue', x + w * .76, y + h * .82, 0, .54)
+        for bent, straight in (('M4 -76 Q46 -46 36 -12 H4 Z', 'M4 -76 L46 -12 H4 Z'), ('M-4 -66 Q-24 -36 -26 -12 H-4 Z', 'M-4 -66 L-28 -12 H-4 Z')):
+            assert both_boats.count(bent) == 2                                     # in this chapter the sails of the boats are triangles, so their sides are straight
+            both_boats = both_boats.replace(bent, straight)
+        g += both_boats
     return g + f'<path d="M{x + w / 2} {y} V{y + h}" stroke="#a97f50" stroke-width="5"/><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="none" stroke="#a97f50" stroke-width="8"/>'
 
 
@@ -105,53 +109,52 @@ def cloth(s, points, colour, seam=True):
             s.line(a, b, c, d, '#ffffff' if colour != WHITE else '#9aa3a8', 2, '6 5')
 
 
-def steps(s, x, y, m, n, unit, colour):
-    """A cloth of m steps by n steps with its squares, so that one can count the steps along each side."""
-    s.rect(x, y, m * unit, n * unit, colour, INK, 2.5)
+def checks(s, points, m, n, colour):
+    """A square-cornered cloth of m squares by n squares, so that one can count them along each side. The first side of the list has m of them."""
+    a, b, c, d = points
+    s.poly(points, colour, INK, 2.5)
+    thread = '#fff' if colour != WHITE else '#9aa3a8'
+
+    def part(p, q, t):
+        return p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t
     for i in range(1, m):
-        s.line(x + i * unit, y, x + i * unit, y + n * unit, '#fff', 1.6, '5 5')
+        s.line(*part(a, b, i / m), *part(d, c, i / m), thread, 1.8)
     for j in range(1, n):
-        s.line(x, y + j * unit, x + m * unit, y + j * unit, '#fff', 1.6, '5 5')
+        s.line(*part(a, d, j / n), *part(b, c, j / n), thread, 1.8)
+    s.poly(points, 'none', INK, 2.5)
 
 
 def page(s, x, y, turn=0, k=1.0):
-    """A page of a book, torn off: its one whole corner is at (x, y), and its edges run to the right and down when turn is 0."""
+    """The torn corner of a page: its one whole corner is at (x, y), and its edges run to the right and down when turn is 0."""
     pts = [(0, 0), (74, 0), (66, 14), (71, 28), (58, 36), (60, 50), (44, 52), (38, 66), (24, 62), (14, 74), (0, 70)]
     s.poly(turned(pts, turn, x, y, k), '#fffdf6', INK, 2)
     for d in (16, 28, 40):
         a, b = turned([(14, d), (52 - d * .5, d)], turn, x, y, k)
         s.line(*a, *b, '#b6b0a2', 2)
-    a, b, c = turned([(13, 0), (13, 13), (0, 13)], turn, x, y, k)
-    s.poly([a, b, c], stroke=SHOW, width=2.6, closed=False)
 
 
-def walk(s, points, gap=17, start=.5, colour=SHOW, hand=True):
-    """The way of a finger round a shape: a dotted line outside its sides, round each corner, from the middle of the last side back to it."""
+def walk(s, points, gap=15, colour=SHOW):
+    """The way of a finger round a shape: a dotted line outside its sides with a sharp turn at each corner. It begins and ends at the first corner, where the finger points."""
     n = len(points)
     mx, my = sum(p[0] for p in points) / n, sum(p[1] for p in points) / n
-    sides = []
-    for (a, b), (c, d) in zip(points, points[1:] + points[:1], strict=True):
-        L = hypot(c - a, d - b)
-        nx, ny = (d - b) / L, -(c - a) / L
-        if (a - mx) * nx + (b - my) * ny < 0:
-            nx, ny = -nx, -ny
-        sides.append(((a + gap * nx, b + gap * ny), (c + gap * nx, d + gap * ny)))
-    (a, b), (c, d) = sides[-1]
-    sx, sy = a + (c - a) * start, b + (d - b) * start
-    path = f'M{sx:.1f} {sy:.1f} L{c:.1f} {d:.1f}'
-    for i, (p, q) in enumerate(sides):
-        path += f' A{gap} {gap} 0 0 1 {p[0]:.1f} {p[1]:.1f}'
-        if i < n - 1:
-            path += f' L{q[0]:.1f} {q[1]:.1f}'
-    L = hypot(c - a, d - b)
-    u, v = (c - a) / L, (d - b) / L
-    ex, ey = sx - 26 * u, sy - 26 * v
-    path += f' L{ex - 12 * u:.1f} {ey - 12 * v:.1f}'
+    out = []
+    for i, (x, y) in enumerate(points):                                            # move each corner away from the two sides that meet there
+        (a, b), (c, d) = points[i - 1], points[(i + 1) % n]
+        u, v = hypot(a - x, b - y), hypot(c - x, d - y)
+        bx, by = (a - x) / u + (c - x) / v, (b - y) / u + (d - y) / v
+        half = radians(corner_angles(points)[i] / 2)
+        k = -gap / sin(half) / hypot(bx, by)
+        assert bx * (mx - x) + by * (my - y) > 0
+        out.append((x + k * bx, y + k * by))
+    (sx, sy), (px, py) = out[0], out[-1]
+    L = hypot(px - sx, py - sy)
+    u, v = (px - sx) / L, (py - sy) / L                                            # from the first corner back along the last side
+    ex, ey = sx + 20 * u, sy + 20 * v
+    path = f'M{sx:.1f} {sy:.1f} ' + ' '.join(f'L{x:.1f} {y:.1f}' for x, y in out[1:]) + f' L{ex + 16 * u:.1f} {ey + 16 * v:.1f}'
     s.path(path, stroke=colour, width=4.5, opacity=0, extra='stroke-linecap="round" stroke-dasharray="1 9"')
-    s.poly([(ex, ey), (ex - 18 * u - 9 * v, ey - 18 * v + 9 * u), (ex - 18 * u + 9 * v, ey - 18 * v - 9 * u)], colour)
-    if hand:
-        s.add(finger(sx - 6, sy, 78))
-    return sx, sy
+    s.poly([(ex, ey), (ex + 18 * u - 9 * v, ey + 18 * v + 9 * u), (ex + 18 * u + 9 * v, ey + 18 * v - 9 * u)], colour)
+    s.add(finger(sx - 8, sy - 2, 78))
+    return out
 
 
 def finger(x, y, turn=0, k=1.0):
@@ -165,6 +168,22 @@ def cap(x, y, k=1.0, turn=0):
     """A white sailor's cap with a blue band. (x, y) is the middle of its band."""
     return (f'<g transform="translate({x} {y}) rotate({turn}) scale({k})" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"><path d="M-17 -5 Q-25 -18 -12 -20 Q2 -25 14 -20 Q25 -17 17 -5 Z" fill="#fff"/>'
             '<path d="M-17 -6 H17 V2 H-17 Z" fill="#3f78b5"/></g>')
+
+
+def hang(points, pins, x, y, k=1.0):
+    """The points as the sail hangs still. One pin: that corner is at (x, y), and the middle of the sail is straight below it.
+    Two pins: the side between these two corners is level, its middle is at (x, y), and the rest of the sail is below it."""
+    n = len(points)
+    mx, my = sum(p[0] for p in points) / n, sum(p[1] for p in points) / n
+    px, py = sum(points[i][0] for i in pins) / len(pins), sum(points[i][1] for i in pins) / len(pins)
+    if len(pins) == 1:
+        turn = 90 - degrees(atan2(my - py, mx - px))
+    else:
+        (a, b), (c, d) = (points[i] for i in pins)
+        turn = -degrees(atan2(d - b, c - a))
+        if turned([(mx - px, my - py)], turn)[0][1] < 0:
+            turn += 180
+    return turned([(a - px, b - py) for a, b in points], turn, x, y, k)
 
 
 def oliver(x, y, k=1.0, look=1, arm=None):
@@ -190,9 +209,9 @@ def shadow(x, y, rx, ry):
 
 
 def cube(x, y, k=1.0, lid='top'):
-    """A wooden crate of 70 k in each direction, seen from above and from the right. lid: the side that is painted red (top, front or side)."""
+    """A wooden crate of 70 k in each direction, seen from above and from the right. lid: the face that is painted red (top, front or side), or None if it is turned away."""
     a, p, q = 70, 30, 24
-    face = dict(front='#cfa26b', top='#e8c795', side='#9c7143') | {lid: {'top': '#e58a76', 'front': '#d9614c', 'side': '#a94636'}[lid]}
+    face = dict(front='#cfa26b', top='#e8c795', side='#9c7143') | ({lid: {'top': '#e58a76', 'front': '#d9614c', 'side': '#a94636'}[lid]} if lid else {})
     g = shadow(x + 20 * k, y - 4 * k, 66 * k, 13 * k) + f'<g transform="translate({x - 15 * k:.1f} {y}) scale({k})" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round">'
     g += f'<path d="M{-a / 2} 0 V{-a} H{a / 2} V0 Z" fill="{face["front"]}"/><path d="M{-a / 2} {-a} l{p} {-q} h{a} l{-p} {q} Z" fill="{face["top"]}"/><path d="M{a / 2} 0 V{-a} l{p} {-q} V{-q} Z" fill="{face["side"]}"/>'
     g += f'<g fill="none" stroke-width="1.3" stroke-opacity=".6"><path d="M{-a / 2} {-a / 3:.1f} h{a} M{-a / 2} {-2 * a / 3:.1f} h{a}"/><path d="M{a / 2} {-a / 3:.1f} l{p} {-q} M{a / 2} {-2 * a / 3:.1f} l{p} {-q}"/>'

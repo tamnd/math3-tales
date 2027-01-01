@@ -20,6 +20,7 @@ from loft import (
     cloth,
     corner_angles,
     finger,
+    hang,
     oliver,
     oliver_bent,
     ring,
@@ -32,10 +33,10 @@ from loft import (
 )
 from sheet import Sheet, both
 
-HANGS = [37, 96, 158, 214]                                                          # the four other ways to hang the sail, in degrees
+HANGS = [(0,), (1, 2), (2,), (2, 0)]                                                # four other ways to hang the sail: the corners that are at the rope
 assert len(SAIL) == 3
-for turn in [0, *HANGS]:
-    assert corner_angles(turned(SAIL, turn)) == corner_angles(SAIL)                # turning changes no corner
+for pins in [(1,), *HANGS]:
+    assert corner_angles(hang(SAIL, pins, 0, 0)) == corner_angles(SAIL)            # turning changes no corner
 
 # nine scraps on the floor: a name, the shape and its place. Five of them are triangles.
 TRIANGLES = {
@@ -50,15 +51,15 @@ assert len(TRIANGLES) == 5 and len(OTHERS) == 4 and all(len(p) == 3 for p, *_ in
 
 TEXT = {
     'en': dict(hang='A striped sail hangs on a rope in a light room, two corners at the rope and one point down. Alma sits at the table, and behind the window two boats have sails with the point up',
-               bent='Oliver bends down and looks through his own legs at the sail, and his cap lies on the sand upside down', walk='A dotted line with an arrow goes round the sail beside its sides, with a hand at its start',
-               round='A black cat sits on a round red cloth, a dotted line goes round its edge, and Alma holds up a brass ring', one='Alice has hung the sail on the rope by one ring only, and it hangs askew',
-               four='The same striped sail hangs on the rope in four other positions, with a ring in each corner', home='A square napkin with a line from corner to corner, and the folded napkin with a spoon at each corner',
+               bent='Oliver bends down and looks through his own legs at the sail, and his cap lies on the sand upside down', walk='The sail lies on the sand. A dotted line with an arrow goes round it beside its sides, and a hand points at the corner where it begins',
+               round='A black cat sits on a round red cloth, a dotted line goes round its edge, and Alma holds up a brass ring', one='Alice has hung the sail on the rope by one ring only, and it hangs askew. Oliver has no cap on, his cap lies in the sand upside down',
+               four='The same striped sail four times on the rope, by one ring or by two, and each time another way round', home='A square napkin with a line from corner to corner, and the folded napkin with a finger and a spoon at one corner. Three more spoons lie beside it',
                scraps='Nine scraps with the letters A to I lie on the sand, some thin, small or askew, one with a round side, one with a gap'),
     'vi': dict(hang='Trong căn phòng sáng, cánh buồm kẻ sọc treo trên dây, hai góc ở phía trên, một góc chúc xuống. Cô Alma ngồi bên bàn, ngoài cửa sổ hai chiếc thuyền có buồm chĩa góc nhọn lên trời',
-               bent='Oliver cúi xuống nhìn cánh buồm qua hai chân mình, chiếc mũ nằm ngửa trên cát', walk='Một đường chấm có mũi tên đi vòng quanh cánh buồm, sát các cạnh, bàn tay ở chỗ bắt đầu',
-               round='Chú mèo đen ngồi trên tấm vải tròn màu đỏ, một đường chấm chạy quanh mép vải, cô Alma giơ một chiếc khuyên đồng', one='Alice treo cánh buồm lên dây bằng một chiếc khuyên, cánh buồm nghiêng hẳn sang một bên',
-               four='Vẫn cánh buồm kẻ sọc ấy treo trên dây theo bốn kiểu khác, góc nào cũng có khuyên', home='Chiếc khăn ăn vuông có một đường nối hai góc, và chiếc khăn đã gấp, mỗi góc đặt một cái thìa',
-               scraps='Chín mảnh vải mang chữ A đến I nằm trên cát, có mảnh mỏng, mảnh bé, mảnh xiêu, một mảnh có cạnh cong, một mảnh bị hở'),
+               bent='Oliver cúi xuống nhìn cánh buồm qua hai chân mình, chiếc mũ nằm ngửa trên cát', walk='Cánh buồm nằm trên cát. Một đường chấm có mũi tên đi vòng quanh, sát các cạnh, ngón tay chỉ vào góc bắt đầu',
+               round='Chú mèo đen ngồi trên tấm vải tròn màu đỏ, một đường chấm chạy quanh mép vải, cô Alma giơ một chiếc khuyên đồng', one='Alice treo cánh buồm lên dây bằng một chiếc khuyên, cánh buồm nghiêng hẳn sang một bên. Oliver để đầu trần, chiếc mũ nằm ngửa trên cát',
+               four='Vẫn cánh buồm kẻ sọc ấy treo bốn lần trên dây, khi móc một khuyên, khi móc hai khuyên, mỗi lần một kiểu', home='Chiếc khăn ăn vuông có một đường nối hai góc, và chiếc khăn đã gấp, một góc có ngón tay chỉ vào và một cái thìa. Ba cái thìa nữa nằm bên cạnh',
+               scraps='Chín mảnh vải mang chữ A đến I nằm trên cát, có mảnh gầy, mảnh bé, mảnh xiêu, một mảnh có cạnh cong, một mảnh bị hở'),
 }
 
 
@@ -99,7 +100,7 @@ def draw(lang, t, num):
     points = turned(SAIL, 0, 350, 184, 1.35)
     s.poly([(x + 6, y + 7) for x, y in points], '#cdb37a')
     sail(s, points, rings=False)
-    walk(s, points, gap=22, start=.42)
+    walk(s, points)
     s.save('03', lang, t['walk'])
 
     # 4: the round cloth
@@ -118,27 +119,28 @@ def draw(lang, t, num):
     s = Sheet(700, 420)
     room(s, 300, (486, 84))
     rope(s, 'M0 40 Q350 54 700 38', .8)
-    left = turned(SAIL, -49, 0, 0, 1.05)
-    dx, dy = 300 - left[1][0], 58 - left[1][1]
-    points = [(x + dx, y + dy) for x, y in left]
+    points = hang(SAIL, (1,), 320, 62, 1.05)
     sail(s, points)
-    s.line(300, 46, 300, 52, '#8a6238', 4)
-    s.add(kit.person('alice', 452, 396, 1.0, -1, 46), oliver(118, 396, .96, 1, 8))
+    s.line(320, 46, 320, 56, '#8a6238', 4)
+    s.add(kit.person('alice', 470, 396, 1.0, -1, 46), kit.person('oliver', 128, 396, .96, 1, 8), cap(222, 388, 1.0, 172))
     s.save('05', lang, t['one'])
 
     # 6: four more ways
-    s = Sheet(700, 250)
-    s.rect(0, 0, 700, 250, '#fbf1dc')
+    s = Sheet(700, 270)
+    s.rect(0, 0, 700, 270, '#fbf1dc')
     rope(s, 'M0 30 Q350 42 700 28', .8)
-    for i, turn in enumerate(HANGS):
-        points = turned(SAIL, turn, 0, 0, .74)
-        high = min(points, key=lambda p: p[1])
-        mid = (min(p[0] for p in points) + max(p[0] for p in points)) / 2
-        points = [(x + 96 + 169 * i - mid, y - high[1] + 54) for x, y in points]
-        top = min(points, key=lambda p: p[1])
-        s.line(top[0], 38, top[0], top[1] - 4, '#8a6238', 4)
+    sails = [hang(SAIL, pins, 0, 62, .75) for pins in HANGS]
+    wide = [max(x for x, _ in p) - min(x for x, _ in p) for p in sails]
+    gap = (700 - sum(wide)) / 5
+    x = gap
+    for pins, points, w in zip(HANGS, sails, wide, strict=True):
+        move = x - min(a for a, _ in points)
+        points = [(a + move, b) for a, b in points]
+        for i in pins:
+            s.line(points[i][0], 36, points[i][0], points[i][1] - 4, '#8a6238', 4)
         sail(s, points, k=.85)
-        assert len(points) == 3 and all(6 < x < 694 and y < 244 for x, y in points)
+        assert len(points) == 3 and gap > 14 and all(6 < a < 694 and b < 262 for a, b in points)
+        x += w + gap
     s.save('06', lang, t['four'])
 
     # 7: a napkin at home
@@ -149,9 +151,11 @@ def draw(lang, t, num):
     s.line(84, 84, 244, 244, INK, 2.5, '9 7')
     s.path('M232 74 Q282 130 210 178', stroke=SHOW, width=3.5)
     s.poly([(198, 186), (204, 166), (219, 179)], SHOW)
-    fold = [(406, 218), (606, 218), (506, 118)]
+    fold = [(300, 228), (480, 228), (390, 138)]
     cloth(s, fold, BLUE)
-    s.add(spoon(384, 232, 52), spoon(628, 232, -52), spoon(506, 94, 180))
+    s.add(spoon(390, 112, 180), finger(422, 122, -62, .8))
+    for i in range(3):                                                             # three spoons wait beside the napkin, so there are four
+        s.add(spoon(540 + 46 * i, 136, 0))
     assert len(fold) == 3
     s.save('07', lang, t['home'])
 
