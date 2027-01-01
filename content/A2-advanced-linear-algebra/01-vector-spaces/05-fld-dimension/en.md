@@ -1,242 +1,157 @@
 ---
-title: Seven Lines through Nought
+title: Seven Lines through Zero
+form: 2
+quote: "The number has been hanging there for years, and in all that time nobody has asked me what it is a number of."
+by: "Forsolk, about his door"
 ---
 
-::: sofar
-**The story so far.** Tomorrow at noon the oil carrier comes, and behind each shelf he wants to see four answers. The fourth question is the shortest one: how many jars stand in front? For the recipes and for the rods the answer is "endless". Now come the panels with three switches. That sounds small. But two storekeepers have already counted them, and one of them wrote a three and the other one a four.
+Three lamps hung in the passage behind the store, and none of them had a switch of its own. The man who had put them up had only left three empty hooks. On each hook one could hang a cord, and each cord could be tied to as many lamps as one liked. Whoever pulled a cord changed all lamps on it: what was dark lit up, and what was lit went dark.
+
+On the door to the passage stood a large 3. "For the lamps," said Oliver. Forsolk shook his head. If one wired a fourth lamp so that it always did the same as lamp 1, he said, there would be four lamps, and the number on the door would still be 3. On the other doors stood an 8 and the word "endless", and until today nobody had asked what was being counted.
+
+Oliver took over the cords. He tied the first one to lamps 1 and 2, the second one to lamps 2 and 3, and the third one to lamps 1 and 3. In this way each lamp hung on two cords, he explained, which made it twice as safe. Then he wanted to light lamp 1 alone, to read his newspaper under it.
+
+![Figure 1. Three lamps, three cords, and each cord changes two lamps. The cat has pulled the one on the left.](figs/01-en.svg)
+
+He pulled for a quarter of an hour. Often two lamps were lit, sometimes none, and never lamp 1 alone. Was he pulling in the wrong sequence, or can it not be done with these cords?
+
+## Two pulls are none
+
+Alice wrote a lit lamp as 1 and a dark one as 0. So "only lamp 1" is $(1,0,0)$, and with three lamps there are $2\cdot2\cdot2=8$ settings. A cord is such a list too: Oliver's first one is $(1,1,0)$. To pull it means to add its list, place by place, on the clock with two hours. There $1+1=0$: a lit lamp that is changed goes dark.
+
+So the settings are the vectors of $\mathbb F_2^3$, the lists of three numbers from the clock with two hours, and Oliver's question is one from tale 1.3. Which vectors can be mixed from the three cords? The amounts may only be 0 or 1, for two pulls at the same cord cancel each other. The sequence does not matter either, since sums do not depend on it. Therefore there are only 8 ways to pull, and one can try them all.
+
+| Pull | Lamps that are lit |
+|---|---|
+| none, or all three | $(0,0,0)$ |
+| first, or second and third | $(1,1,0)$ |
+| second, or first and third | $(0,1,1)$ |
+| third, or first and second | $(1,0,1)$ |
+
+Four settings of eight, and each of them in two ways. The third cord is no help at all, because $(1,1,0)+(0,1,1)=(1,0,1)$: it only does what the two others do together. One could have known it without trying. Each cord changes two lamps, so the number of lit lamps is even before the pull and even after it. And 1 is odd.
+
+![Figure 2. Oliver's cords reach four of the eight settings, those with an even number of lit lamps. The cat may pull as long as she likes.](figs/02-en.svg)
+
+With usual numbers the same three lists would be a basis. There one gets $(1,0,0)$ as half of $(1,1,0)-(0,1,1)+(1,0,1)$, and the two other lamps in the same way, with the minus at another list. But on the clock with two hours there is no half, because $2=0$. The field decides again.
+
+::: {.verse}
+**Three Cords**
+
+| He pulled the first: two lamps came on.
+|     He pulled the next one too.
+| One lamp came on, and one was gone,
+|     And what was left was two.
+|
+| He pulled from left, he pulled from right,
+|     By ones and twos and threes.
+| A single lamp he could not light
+|     With any cords like these.
 :::
 
-The two forms hung side by side on one nail. The first storekeeper had written small and straight, and each letter knew its place. The second one had pressed hard, and at the end he had made a blot and drawn a frame round it, so that nobody should think that it belonged to the answer.
+## Three, and why not two or four
 
-*In front: 100, 010, 001. That makes three.*
+Alice tied new cords: the first to lamp 1, the second to lamps 1 and 2, and the third to all of them. Now lamp 2 alone comes from the first and second cord, and lamp 3 alone from the second and third. So each lamp can be lit alone, and then everything else can be done too.
 
-*In front: 110, 101, 011, 111. That makes four.*
+![Figure 3. Alice's cords (1, 0, 0), (1, 1, 0) and (1, 1, 1) reach all eight settings, each in one way only.](figs/03-en.svg)
 
-"Which of them got oil?" asked Alice.
+She wondered whether two cords would have been enough, if one was clever about it. No: with two cords there are $2\cdot2=4$ ways to pull, and so at most 4 settings. And four cords? There are 16 ways to pull and only 8 settings, so some setting comes out in two ways, and the cords are not independent. The reason is a count of free choices. A setting is three of them, lit or dark for each of three lamps. If $k$ cords are a basis, each setting comes from exactly one way to pull, and a way to pull is $k$ free choices, pulled or not for each cord. So there are as many ways to pull as settings:
 
-"Both," said Forsolk. "In different years. The oil carrier reads it, and he doesn't say a word. He only looks at you a little longer."
+$$2^k=8,\qquad k=3.$$
 
-There were eight panels on the shelf, and each had three switches in a row. A switch can be on or off, so there were just as many panels as there are settings. One reads them from left to right, with a one for on and a nought for off. On the back of each panel there were pins. If one pressed a panel on another one, then it turned over each switch that was on in its own row. So on and on made off. The panel 000 had no pins at all. One could press it on whatever one liked, and it was the only thing in the store that never did any harm.
+Whoever ties cords in this passage may tie them as he pleases. If they are a basis, there are three of them. *This* is the number on the door: the number of members of a basis, the same for every basis. The fourth lamp that copies lamp 1 brings no free choice, so the number stays 3. It is called the **dimension** of the space, written $\dim V$.
 
-"The first one is easy," said Oliver. "He's got a panel for each switch. If I want 101, I start with nothing and press on the first one and the last one."
+Over the fractions one cannot count like this, because each shelf except $\{\mathbf 0\}$ has endlessly many things on it. There one swaps jars. Let a family of $n$ old jars reach everything, and let somebody have new jars that are independent. Mix the first new jar from the old ones. Some old jar occurs in it with an amount that is not 0. Divide by this amount, and this old jar can be mixed from the new one and the remaining old ones. So it may go, and the new one takes its place, and still everything can be reached.
 
-"And the second one?"
+![Figure 4. Each new jar sends away one old jar, and after each swap the row still reaches everything.](figs/04-en.svg)
 
-It took a little longer. He pressed 011 and then 111 on the empty panel, and there it was: 100. He found 010 and 001 in the same way. "He can do everything too," he said. "He just doesn't do it the short way. Then it's a matter of taste. Some people like to have more in front."
+Go on in this way. Mix the next new jar from the row as it stands now. At least one old jar must occur in it, because it cannot be mixed from the other new jars alone. So this old jar may go. For each new jar one old jar goes, and there are at most as many new jars as old ones. If both families are bases, the same holds the other way round, and the numbers are equal. The only tool was the division by a number that is not 0, and so this works over each field.
 
-"He was a careful man," said Forsolk. "He always took one along in case."
+And behind the door with "endless"? There too, any two bases of a space have the same number of members, in the sense of Volume F1: one can pair their members off. We take it on trust here. But there are different sizes of "endless". The jars for the recipes can be numbered 1, 2, 3 and so on. The jars for the endless lists cannot, as tale 1.3 has shown for fractions as amounts. Forsolk sighed, and under the word on the door he wrote: *one shelf even more so*.
 
-![Figure 1. The eight panels. Yellow is on. If one presses 110 on 101, the first switch goes on and off again, and 011 is left.](figs/5-panels.svg)
+| Shelf | One basis | Dimension |
+|---|---|---|
+| Settings of the three lamps | $(1,0,0),(1,1,0),(1,1,1)$ | 3 |
+| Settings of Number Eight | one dial on 1, the others on 0 | 8 |
+| Recipes with powers up to $x^3$ | $1,x,x^2,x^3$ | 4 |
+| All recipes | $1,x,x^2,\dots$ | endless, the jars can be numbered |
+| All endless lists over the fractions | exists, not written down | endless, the jars cannot be numbered |
 
-## Sixteen orders
+## A space that fits on a card
 
-Alice still had the third question in her head. *Which jars stand in front, so that each order can be filled in one way only?*
+A space with 8 points is so small that one can draw all of it. What does a line through $\mathbf 0$ look like in it? The multiples of $v$ are $0v$ and $1v$, and that is all. So a line consists of $\mathbf 0$ and one other point, and there are 7 lines. A plane is made from two different points $u$ and $v$ besides $\mathbf 0$. It has the four points $\mathbf 0$, $u$, $v$ and $u+v$.
 
-"One can get 101 from him by taking 101," she said slowly. "But one can also take 110 and 011. That's two ways."
+How many planes? For $u$ there are 7 choices and for $v$ then 6. But each plane has been counted several times, for among its three points there are $3\cdot2=6$ such choices. So there are $42:6=7$ planes. Seven lines and seven planes! For the picture leave out $\mathbf 0$, make a dot for each of the seven lines and a stroke for each of the seven planes.
 
-"Then he chose badly," said Oliver. "I'll choose him some better ones."
+![Figure 5. The seven settings other than 000. Three dots lie on one stroke if their sum is 000. The seventh stroke is the circle. Oliver's cords 110, 011 and 101 lie on the circle.](figs/05-en.svg)
 
-For a quarter of an hour one heard only the pins. He tried it with 100, 010, 001 and 111. He tried it with four panels that he liked, and with four that he did not like. And each time he found for each setting exactly two ways, never one and never three. He looked under the shelf, but there was nobody there.
+Now one sees at once which three cords are a basis: three dots that do **not** lie on one stroke. For on this clock a cord is pulled or not. One cord alone does not give $\mathbf 0$, and two different cords do not cancel. So three different cords can only give $\mathbf 0$ if all three are pulled and their sum is 000, and then they lie on one stroke. There are 35 ways to choose three dots of seven, and 7 of them are strokes, so 28 choices of cords are good. Oliver had met one of the seven bad ones.
 
-"It's bewitched," he said.
+The picture is also a card game. Choose a sign for each dot, make a card from each stroke, and draw on it the signs of its three dots. Any two cards then have exactly one sign in common.
 
-"Perhaps it's just full," said Alice. She had taken a sheet of paper. "Forget what's on them. You've got four panels in front of you, and for each one you say yes or no. That's an order. How many orders are there?"
+![Figure 6. The signs of the seven dots, and the seven strokes as cards. Take any two cards: one sign is on both, and only one.](figs/06-en.svg)
 
-"Two times two times two times two. Sixteen."
+The reason is a matter of dimension. Two different planes in a space of dimension 3 meet in a space of dimension $2+2-3=1$, that is, in one line, and a line is one dot here. (The rule about the 2, the 2 and the 3 is from A1, and its proof there holds over each field.)
 
-"And how many settings are there?"
+## The road so far
 
-Oliver looked at the shelf. "Eight."
+![Figure 7. The road of this tale. The number on the door does not depend on who has tied the cords.](figs/07-en.svg)
 
-"Sixteen orders, and only eight things that can come of them. They have to share. It doesn't matter which four you take! With two panels there are four orders, and that's too few for eight settings. With three there are eight orders. Eight for eight. It's the only number that comes out." She put down the pencil. "It isn't up to the storekeeper. He may put *what* he likes in front. But *how many* there are, nobody asks him."
+::: {.verse}
+**The Number on the Door**
 
-![Figure 2. Each front panel doubles the number of orders. Two are too few, four are too many, and only with three does each setting get one order.](figs/5-orders.svg)
+| Your jars are not the jars I chose,
+|     They share no single name.
+| But count them up in both the rows:
+|     The number is the same.
+|
+| It is not written on a jar,
+|     But on the door outside.
+| It tells how many jars there are,
+|     Whoever may decide.
+:::
 
-It was quiet for a moment, and then Alice did a strange thing. She turned the form over. On the back there was a verse. She had seen it on Monday already and had taken it for an advertisement.
-
-"*You may change every jar, and I shall remain,*" she read. "*Take one away, and some order must fail.* That's it! That's what he's asking about. It's the number!"
-
-"And how does it go on?" asked Oliver.
-
-"*The clerk upstairs, who is honest and vain, counts only half of me.*" She frowned. "That can't be right. We've just seen that one can't count it differently."
-
-"He's coming down tomorrow," said Forsolk, in the voice of a person who speaks of the dentist.
-
-## The handsome three
-
-"Three, then," said Oliver. "But *which* three, that's up to me. You said so." He took 110, 101 and 011 off the shelf. "These. Each has two on. They look good together."
-
-Before you read on: what do you think? The number is right. Can one put any three of the seven panels in front?
-
-He pressed. He got 110, 101 and 011, which he had already. He got 000. He pressed them on each other in each order that there is, and he got 110 again.
-
-"Where's 100?" he asked. "Yesterday I had a list and couldn't write it down. Today I've got it written down and it doesn't work."
-
-"Press the first two together," said Alice.
-
-He did so, and out came the third one. He turned it round in his hand as if it had cheated him. "It's a double," he said. "It's been in there all the time. I haven't got three, I've got two and a guest." Then he became curious, which with Oliver takes about as long as it takes others to sneeze. "How many of these bad threes are there?"
-
-They went to work, and each did it in their own way. Oliver looked for them, one after another, and wrote them down. Alice did not want to look for them. She wanted to know how many he would find.
-
-"For the first one you've got seven to choose from," she said. "For the second one you've got six. And then you've no choice any more, because the third one is what the two make. Seven times six is forty-two. But each bad three comes up several times, because you can take it in a different order. Three for the first and two for the second, that's six times. Forty-two through six."
-
-"Seven," said Oliver at the same moment, and he put his pencil down. "I've got seven. I'm not going to look any further."
-
-The professor had listened with shut eyes, which was not like him. Now he asked for the chalk. He drew a triangle on the floor, and three lines through the middle, and a circle, and at each place where lines met he put one of the panels. Seven places. "There are your bad threes," he said. "Each of them lies on one line. One of the lines is round, but it is not ashamed of it."
-
-Alice went round the drawing. Whichever two panels she put a finger on, there was always one line through both, and there was always a third one on it. "Any two of them have a line," she said. "And any two lines have a panel."
-
-"In a proper plane there are parallels," said Oliver.
-
-"Not in this one," said Professor Abel cheerfully. "There is no room for them."
-
-![Figure 3. The professor's drawing. Seven panels and seven lines, and the circle is one of them. Three panels on one line are a bad three. Any other three may stand in front.](figs/5-plane.svg)
-
-"And where's 000?" asked Alice.
-
-"In all of them," said the professor. "That is why I cannot draw it. Take one of the bad threes and add the quiet panel. Then you have four panels, and whatever you press together, you stay among the four. It is a small world in the world, with two in front. If one had more room, one would call it a plane through nought."
-
-"And one single panel with the quiet one?" asked Oliver. "If I press it on itself, there's nothing. That's a small world too, with one in front."
-
-"A line through nought."
-
-"With *two* points."
-
-"It is a short line," the professor admitted. "One must be economical down here."
-
-So there were seven lines through nought and seven planes. In the thirty-five ways to take three panels there were seven bad ones and twenty-eight good ones. Forsolk wrote in the third column *100, 010, 001, or whatever you like, but not on one line*. In the fourth one he wrote a three. He took the second form from the nail, folded it once and put it in his hat. "He was a careful man," he said again. "But one can't take along one of *that*."
-
-## Why nobody has found Number Seven
-
-There was one more line on the form. At the front of it Forsolk's uncle had written *Number Eight*, and after that he had not written anything.
-
-They went over after supper. Dunmirra was with the machine already, with the lamp. The eight hands stood as they always stood.
-
-"What would one have to write down," asked Alice, "if one wanted to say how it's standing? So that somebody could set it again, exactly like that?"
-
-"The dials," said Dunmirra. "To the hundredth."
-
-"So eight numbers. And in front there'd be eight settings. One where the first dial stands at one and all the others at nought. Then one for the second. From these one can make each setting there is." Alice bit her pencil. "But perhaps I'm the second storekeeper. Perhaps there's somebody cleverer who does it with seven."
-
-"Then count the orders," said Oliver.
-
-"I can't. The hands can stand anywhere. There are endlessly many settings, and with seven in front there are endlessly many orders. Endless and endless. That says nothing at all."
-
-It dripped into the jug. Euclid lay under the fourth dial, as he did every evening, and nobody had asked him why.
-
-"The keys," said Alice then. "In the summer! *Each newcomer needs an old key to push out.* All right, let the clever person come, with seven settings from which everything can be made. Now I bring mine. Only the first dial. It can be made from the seven, so one of the seven had a part in it. That one goes out, and mine comes in, and everything can still be made. Then the second. Again an old one goes out. It can't be mine that goes, because with only the first dial one never makes the second."
-
-"And after seven of them all the old ones are gone," said Oliver. "Then there are seven of yours. The first dial to the seventh."
-
-"And these should be able to make *everything*. Then let them move the eighth dial."
-
-They all looked to the right, where the eighth dial was, in the dark. It did not move.
-
-"So seven aren't enough," said Alice. "Not for anybody."
-
-"Eight," said Oliver. "Eight are needed." Then he said it once more, and quite differently. "*Eight!* Dunmirra, where did you look for Number Seven?"
-
-"Everywhere," said Dunmirra. "And I had the north tunnel opened for Number Three. That took two winters."
-
-"There isn't a Number Three. There never was. It's not called Eight because it comes after seven. It's called Eight because it *is* eight! It's what stands at the end of the shelf!"
-
-Dunmirra opened her eyes. She looked at the machine for a long time, as one looks at somebody with whom one has worked for years, and only now one hears what the name means. Then she sat down on the step, and that was something that nobody had seen her do before.
-
-"Two winters," she said.
-
-![Figure 4. Friday evening at Number Eight. It is standing exactly as it did yesterday. But now one knows a word of its name.](figs/5-name.svg)
-
-Alice asked Forsolk for an empty card. She wrote *Number Eight* at the top. Under it she wrote, in her best writing, *Eight numbers are needed, and seven are not enough.*
-
-There was a lot of room left on the card.
+Oliver read his newspaper under lamp 1 after all, with Alice's cords. The cat pulled the third one, and he read on under lamps 2 and 3. One door further on, something was humming. Behind it stood machines on a shelf, but the plate on the door was empty. Forsolk did not know which number belonged there. He was not even sure that machines may be added at all.
 
 ## The mathematical secret
 
-If a space has a basis with $n$ vectors, then each of its bases has $n$ vectors. This number is called its **dimension**, and one writes $\dim V = n$. It belongs to the space and not to the person who chooses the basis.
+> Let $V$ be a vector space over a field $F$.
+>
+> **Exchange:** if the span of $v_1,\dots,v_n$ is $V$ and $w_1,\dots,w_m$ are linearly independent, then $m\le n$.
+>
+> **Theorem.** Any two bases of $V$ have the same number of members. For infinite bases this means that there is a one-to-one correspondence between them.
+>
+> **Dimension:** the number of members of a basis, written $\dim V$, or $\dim_F V$ if the field is to be named. If there is no finite basis, $V$ is called infinite-dimensional.
+>
+> **Finite fields:** if $F$ has $q$ members and $\dim V=n$, then $V$ has $q^n$ members. It has $\dfrac{q^n-1}{q-1}$ subspaces of dimension 1.
+>
+> **Example:** $\mathbb F_2^3$ has 8 members, 7 lines through $\mathbf 0$ and 7 planes through $\mathbf 0$.
 
-If one counts with $\mathbb{F}_2$, one can see it by counting. From $k$ front vectors one can make $2^k$ sums. If each of the 8 vectors of $\mathbb{F}_2^3$ is to appear exactly once, then $2^k = 8$ and $k = 3$. Over the clock with $q$ hours, $q$ a prime number, it is the same with $q^k$.
+How to read the signs: the small $F$ in $\dim_F V$ names the numbers that may be used as amounts, and it matters. $\mathbb F_2^3$ means lists of three numbers from the clock with two hours. The space $\{\mathbf 0\}$ has the empty family as its basis, and its dimension is 0.
 
-If there are endlessly many numbers, this does not help. Then one uses the exchange that Alice remembered. Each independent vector that comes in pushes an old one out, so there are never more independent vectors than there are vectors that make everything. If one compares two bases like this, first in the one direction and then in the other, they have the same number.
+## Alice's notebook
 
-Three vectors of $\mathbb{F}_2^3$ are a basis if they are not nought and different, and if they do not lie in one plane through nought. There are
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Lamps and cords | Two pulls are none | To calculate in $\mathbb F_2^3$ with one's hands |
+| Exchange | One jar in, one jar out | To compare two families over any field |
+| Dimension | The number on the door | How many amounts describe a vector, whichever basis one takes |
+| $q^n$ | 8 settings of three lamps | To count the points of a space over a finite field |
+| Seven dots, seven strokes | Cards with one common sign | All of $\mathbb F_2^3$ at one glance |
 
-$$\frac{7 \cdot 6}{3 \cdot 2} = 7$$
+## Think about it
 
-such planes, and there are just as many lines. For the good threes one counts $\frac{7 \cdot 6 \cdot 4}{3 \cdot 2 \cdot 1} = 28$, because after two vectors 4 of the 8 are gone.
+1. Four lamps hang in a row, and each of four cords changes two lamps: 1 and 2, 2 and 3, 3 and 4, 4 and 1. How many settings can be reached?
+2. How many lines and how many planes through $\mathbf 0$ are there in $\mathbb F_2^4$?
+3. How many points has a plane in $\mathbb F_5^3$, and how many lines through $\mathbf 0$ lie in it?
 
-::: verse
-| Put this one in front, or put that one instead,
-| and swap them on Sunday, whichever you please.
-| But how many stand there has long since been said
-| by something that never hung up any keys.
-
-*On the back of the second form, in very small writing. Forsolk says that it was there before.*
+::: {.answers}
+**Answers.** 1. The sum of all four cords is $(0,0,0,0)$, so the fourth can be left out. The first three are independent, because the first is the only one with lamp 1, and after it the second is the only one with lamp 2. So there are $2^3=8$ settings, those with an even number of lit lamps. 2. There are $2^4-1=15$ lines. For the planes, count pairs again: $15\cdot14$ choices of $u$ and $v$, and 6 for each plane, so $210:6=35$. 3. A plane has $5^2=25$ points. Of the 24 besides $\mathbf 0$ each line contains 4, so there are 6 lines.
 :::
 
-## Try it at home: seven cards for a quick eye
+## History notes
 
-Cut out seven cards. Choose seven small pictures, for example 1 sun, 2 fish, 3 key, 4 shoe, 5 pear, 6 bell, 7 cat. Draw three on each card, in this way: 123, 145, 167, 246, 257, 347, 356. Turn over two cards. Whoever first calls out the picture that is on both gets them. There is always one, and never two. Look for the reason in the drawing with the seven lines: the cards are the lines, and the pictures are the panels.
+**Points of any nature.** The picture with the seven dots is called the Fano plane. Gino Fano worked in 1892 on geometries with only finitely many points. He began his paper with the words that he assumed "an arbitrary collection of entities of an arbitrary nature", which he would call points for brevity, although this had nothing to do with their nature. In such a geometry a point may be a dot, a cord or a sign on a card. Later Felix Klein offered him a position in Göttingen, and Fano declined it.
 
-Now try to make an eighth card with three of the seven pictures, so that the game still works. How far do you get?
+**Fifteen young ladies.** In 1850 the clergyman Thomas Kirkman set a problem in the "Lady's and Gentleman's Diary". Fifteen young ladies walk out three abreast on seven days, and no two are to walk side by side more than once. The space $\mathbb F_2^4$ of the second question helps: it has 15 points besides $\mathbf 0$, and each of its 35 planes is a row of three. One only has to divide the 35 rows among 7 days, five for each day, and this can be done.
 
-::: {.play #three-stamps}
-![](figs/play-still.svg)
-
-**What stands in front?** Touch the panels that you want to put in front, and see which of the eight settings you can make with them. There are five jobs, and two of them cannot be done. If you think that you have found one of these, say so. *On paper: draw the figure with the seven lines, and put coins on it.*
-:::
-
-## Puzzles
-
-1. A panel has four switches. How many settings are there, how many panels stand in front, and how many lines through nought are there?
-2. Somebody has counted a shelf that counts with the clock with two hours, and there were twelve different things on it. What do you say to this person?
-3. On another panel each switch has three positions, nought, one and two, and it counts with the clock with three hours. There are three switches. How many settings are there? How many lines through nought? Be careful, a line has more points here.
-
-::: answers
-**1.** There are 16 settings and 4 panels in front. Each of the 15 panels that are not nought makes its own line with the quiet one, so there are 15 lines. **2.** "Please count again." With *k* in front there are 2, 4, 8, 16 and so on things, and never twelve. Perhaps some are missing, or some do not belong there. **3.** There are 27 settings. A line has nought and two more points. 26 divided by 2 is 13 lines.
-:::
-
-## Where the story is not quite true
-
-On two shelves the form now says "endless", and it sounds like the same answer twice. It is not. The jars in front of the recipes can be numbered, first, second, third. With the front rods one cannot do this, whatever one tries, as we saw yesterday. The theorem holds here too: two bases of the same space are always equally large, even if they are endless. But then "equally large" means that one can pair them off, and one needs a longer proof. The form has only one word for both, and it is too small for that.
-
-## On the landing
-
-"That's all the shelves," said Oliver, and he stretched out on the bench. "Gears one, panels three, and two endless ones. And an eight without a shelf. Tomorrow at noon we'll have oil."
-
-"And the plates," said Forsolk.
-
-"Which plates?"
-
-"The brass ones. Behind the last shelf there are some more. Two rows and three columns." He thought. "That makes five in front, I'd say. Two and three."
-
-Alice had taken off one shoe already. She looked at it for a moment. Then she put it on again.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · The game that lacks two cards**
-
-The game Dobble has 55 cards with 8 pictures on each, and any two cards have exactly one picture in common. Its history begins in 1976. Jacques Cottereau was thinking about an old puzzle in which fifteen schoolgirls go for a walk in rows of three. He made a game with 31 cards out of it, with 6 insects on each. In 2008 Denis Blanchot found some of these cards and made a game for everybody out of them. The plan with 8 pictures has room for 57 cards. In the box there are 55. The seven cards that you cut out are a small sister of it.
-
-*Source: Asmodee, rules of the game Dobble, "A small bit of history of the creation of Dobble".*
-:::
-
-::: card
-**In their own words · What is a point?**
-
-The drawing with seven points is called the Fano plane, after Gino Fano from Mantua, who lived from 1871 to 1952. At twelve he was sent to a military college, but he wanted to study. In 1892, when he was only 21, he wrote about geometry in spaces with any number of dimensions. There he said: "As a basis for our study we assume an arbitrary collection of entities of an arbitrary nature, entities which, for brevity, we shall call points, but this is quite independent of their nature." So a point may also be a panel with three switches.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Gino Fano", MacTutor, University of St Andrews.*
-:::
-
-::: links
-**Next tale:** 1.6, *A Shelf Full of Machines*, in which Forsolk adds and Oliver counts.
-
-**Look back:** A1 5.2, *Everybody's Favourite Key*, where each newcomer pushed out an old key, and A1 5.4, *How Many Keys Does a World Need?*
-
-**A postcard from the station D2** (Combinatorics): *"Dear Oliver, seven guests, seven tables, three chairs at each table. Every two guests meet exactly once. It took us all night. The round table was the last one free. Edmund & Sons, Guild Branch."*
-
-**In the Math3 Handbook:** A2, section 1.5, the theorem `thm:fld-dimension-invariant`, and the propositions `prop:fld-r-over-q` and `prop:fld-count-subspaces`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Gino Fano" and "Thomas Penyngton Kirkman", MacTutor, University of St Andrews.*

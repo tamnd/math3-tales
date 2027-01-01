@@ -1,47 +1,74 @@
-"""Check the numbers of tale 3.4: five gauges that always show nought, and the room that they describe."""
-from fractions import Fraction as F
-from itertools import combinations, product
+"""The numbers of A2 3.4: the shaft along (1, 1, 1), the gauges that show 0 on it, and the same on the clock with two hours."""
+from itertools import product
 
-N = [(1, -1, 0), (0, 1, -1), (1, 0, -1), (2, -1, -1), (1, -2, 1)]
-say = lambda g, p: sum(a*b for a, b in zip(g, p, strict=True))
+SHAFT = (1, 1, 1)
+LIST = [(1, -1, 0), (0, 1, -1), (3, -1, -2)]     # x - y, y - z, 3x - y - 2z
+OTHER = (1, 1, 0)                                # x + y
+RODS = [(1, 1, 1), (0, 1, 1), (0, 0, 1)]
+DUAL = [(1, 0, 0), (-1, 1, 0), (0, -1, 1)]       # x, y - x, z - y
+OUTSIDE = (1, 1, 2)
+SAME = [(1, 0, 0), (3, 2, 2)]                    # two places with one shadow along the shaft
+ROOMS = [(0, 3), (1, 2), (2, 1), (3, 0)]         # sizes of the room and of its list
 
 
-def rank(rows):
-    m, r = [[F(x) for x in q] for q in rows], 0
-    for c in range(3):
-        p = next((i for i in range(r, len(m)) if m[i][c]), None)
-        if p is not None:
-            m[r], m[p] = m[p], m[r]
-            m = m[:r+1]+[[x-y*q[c]/m[r][c] for x, y in zip(q, m[r], strict=True)] for q in m[r+1:]]
-            r += 1
+def read(gauge, push):
+    return sum(a * x for a, x in zip(gauge, push, strict=True))
+
+
+def times(c, v):
+    return tuple(c * a for a in v)
+
+
+def rank(rows, p=10007):
+    """The rank over the clock with p hours; p is large enough for these small numbers."""
+    rows, r = [[a % p for a in row] for row in rows], 0
+    for c in range(len(rows[0])):
+        k = next((i for i in range(r, len(rows)) if rows[i][c]), None)
+        if k is None:
+            continue
+        rows[r], rows[k] = rows[k], rows[r]
+        inv = pow(rows[r][c], -1, p)
+        for i in range(r + 1, len(rows)):
+            q = rows[i][c] * inv
+            rows[i] = [(a - q * b) % p for a, b in zip(rows[i], rows[r], strict=True)]
+        r += 1
     return r
 
 
-C = list(product(range(-2, 3), repeat=3))
-left = lambda s: [p for p in C if all(say(g, p) == 0 for g in s)]
-
-# the room is the line of 1, 1, 1; the five are nought there, and two of them say everything, whichever two
-assert all(sum(g) == 0 and all(say(g, (t, t, t)) == 0 for t in range(-9, 10)) for g in N)
-assert rank(N) == 2 and all(rank(p) == 2 for p in combinations(N, 2)) and left(N) == [(t, t, t) for t in range(-2, 3)]
-assert [a+b for a, b in zip(N[0], N[1], strict=True)] == list(N[2])
-assert [a+b for a, b in zip(N[0], N[2], strict=True)] == list(N[3]) and [a-b for a, b in zip(N[0], N[1], strict=True)] == list(N[4])
-assert len(C) == 125 and len(left(N[:1])) == 25 and len(left(N[:2])) == len(left(N)) == 5
-# the others: with the shaft on 4 and on 5
-O = [(1, 1, 1), (2, 1, 0), (1, 0, 0), (0, 3, -1)]
-assert [say(g, (4, 4, 4)) for g in O] == [12, 12, 4, 8] and [say(g, (5, 5, 5)) for g in O] == [15, 15, 5, 10]
-assert all(say(g, (5, 5, 5))-say(g, (4, 4, 4)) == sum(g) for g in O) and 5+11 == 16
-# room and list together are three
-for s in ([], N[:1], N[:2], [*N[:2], (1, 1, 1)]):
-    assert 3-rank(s) + rank(s) == 3 and len(left(s)) == 5**(3-rank(s))
-# the second and the third room of the play
-B = [(1, -1, 0), (-2, 2, 0), (0, 0, 1), (1, -1, 1)]
-assert rank(B) == 2 and [rank(p) for p in combinations(B, 2)].count(1) == 1 and rank([B[0], B[1]]) == 1 and left(B) == [(t, t, 0) for t in range(-2, 3)]
-D = [(1, 1, 0), (0, 1, 1), (1, 0, -1), (1, 0, 1), (1, 1, 1)]
-assert rank(D) == 3 and rank(D[:3]) == 2 and [q for q in combinations(range(5), 3) if rank([D[i] for i in q]) == 2] == [(0, 1, 2)]
-assert all(rank(p) == 2 for p in combinations(D, 2))
-# puzzles
-assert sum((3, -1, -2)) == 0 and say((2, 2, -3), (5, 5, 5)) == 5
-assert say((1, 1, -1), (1, 2, 3)) == 0 and left([(1, 1, -1), (1, -1, 0)]) == [(t, t, 2*t) for t in (-1, 0, 1)] and 8-3 == 5
-# the pitfall: with only nought and one, the line of (1, 1) is at a right angle to itself
-assert (1*1+1*1) % 2 == 0
-print('sums of 3.4: ok')
+if __name__ == '__main__':
+    small = range(-3, 4)
+    for v in (SHAFT, times(2, SHAFT), times(-3, SHAFT)):
+        assert [read(g, v) for g in LIST] == [0, 0, 0]
+    assert read(OTHER, SHAFT) == 2 and read(OTHER, times(2, SHAFT)) == 4
+    for a, b, c in product(small, repeat=3):
+        assert (read((a, b, c), SHAFT) == 0) == (a + b + c == 0)
+        if a + b + c == 0:                       # a times x - y and a + b times y - z
+            assert tuple(a * p + (a + b) * q for p, q in zip(LIST[0], LIST[1], strict=True)) == (a, b, c)
+    assert tuple(3 * p + 2 * q for p, q in zip(LIST[0], LIST[1], strict=True)) == LIST[2]
+    # the rooms: nothing, the shaft, the plane x = y, everything; the list has the size 3 - size of the room
+    rooms = [[(0, 0, 0)], [SHAFT], [SHAFT, (0, 0, 1)], RODS]
+    for room, (size, long) in zip(rooms, ROOMS, strict=True):
+        gauges = [g for g in product(small, repeat=3) if all(read(g, v) == 0 for v in room)]
+        assert (rank(room), rank(gauges)) == (size, long) and size + long == 3
+    assert [[read(g, r) for r in RODS] for g in DUAL] == [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+    # the common zeros of x - y and y - z are the shaft; a place outside is caught
+    assert all((read(LIST[0], v) == read(LIST[1], v) == 0) == (v == times(v[0], SHAFT)) for v in product(small, repeat=3))
+    assert (read(LIST[0], OUTSIDE), read(LIST[1], OUTSIDE)) == (0, -1)
+    # one shadow: x - y does not depend on the place, x + y does
+    assert tuple(b - a for a, b in zip(*SAME, strict=True)) == times(2, SHAFT)
+    assert [read(LIST[0], v) for v in SAME] == [1, 1] and [read(OTHER, v) for v in SAME] == [1, 5]
+    # the clock with two hours: the line of (1, 1) is perpendicular to itself; its list is nothing and x + y
+    two = list(product((0, 1), repeat=2))
+    assert [v for v in two if read(v, (1, 1)) % 2 == 0] == [(0, 0), (1, 1)]
+    # three digits with x + y + z = 0: each single wrong digit is caught, two wrong digits are not
+    room = [v for v in product((0, 1), repeat=3) if sum(v) % 2 == 0]
+    assert room == [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)]
+    for v in room:
+        for i in range(3):
+            assert sum(v[:i] + (1 - v[i],) + v[i + 1:]) % 2 == 1
+    assert sum((1, 1, 1)) % 2 == 1 and sum((0, 1, 1)) % 2 == 0
+    # the questions: the plane x - 2y + z = 0, and the span of (1, 0, 1, 0) and (0, 1, 0, 1)
+    assert read((1, -2, 1), (2, 1, 0)) == 0 == read((1, -2, 1), (-1, 0, 1)) and rank([(2, 1, 0), (-1, 0, 1)]) == 2
+    four = [g for g in product((-1, 0, 1), repeat=4) if read(g, (1, 0, 1, 0)) == 0 == read(g, (0, 1, 0, 1))]
+    assert rank(four) == 2 and (1, 0, -1, 0) in four and (0, 1, 0, -1) in four
+    print('ok')
