@@ -7,7 +7,7 @@ by: "The dance teacher, about a wooden horse"
 
 In the evening a wet mop went through the hall, and in the morning only four rows of the chalk chessboard were left, with six squares in each.
 
-The little wooden horse stood in the upper left corner. Oliver had made a stable for it out of a matchbox and put it there, because every horse needs a place to which it comes back. In a game of chess such a horse is called a knight, and it has a step of its own. The dance teacher knew it at once. Two squares straight on, one square to the side, and everything that stands between is jumped over. He had once seen a whole hotel dance like this, on a ship in a storm.
+The little wooden horse stood in the upper left corner. Oliver had made a stable for it out of a matchbox and put it there, because every horse needs a place to which it comes back. In a game of chess such a horse is called a knight, and it has a step of its own. The dance teacher knew it at once. Two squares straight on, one square to the side, and everything that stands between is jumped over. He had once seen forty guests dance like this, on a ship in a storm.
 
 ## Twenty-four squares and one stable
 
@@ -31,7 +31,7 @@ Each square has its number, and each jump is right. But the horse stands in row 
 | Two squares ahead and one aside,
 |     Or one ahead and two:
 | The horse has never learned to glide,
-|     It hops, as horses do.
+|     It hopped the evening through.
 |
 | It hopped from black and stood on white,
 |     From white it came to black.
@@ -47,17 +47,21 @@ Look at the colours. Two squares straight on lead to a square of the same colour
 
 This already decides some boards. Take five rows of five squares. They have $13$ black and $12$ white squares. If the colours alternate all the way round a ring, there are as many black squares as white ones. So on this board there is no closed tour, and nobody needs to search.
 
-But our board has $12$ and $12$. The stable is black, the 24th square is white, and then one more jump leads to black. The colours have nothing to say against it.
+But our board has $12$ and $12$. The stable is black, the 24th square is white, and then one more jump leads to black. So far nothing forbids a closed tour.
 
 ## Outside and inside
 
-The dance teacher had been watching the horse's feet. He had seen that it never stays at the edge. Whenever it comes to the upper row or the lower one, it is back in the middle with the next jump.
+The dance teacher had been watching the horse's feet. He had seen that it never stays at the upper or the lower edge. Whenever it comes to one of these two rows, the next jump takes it back to the middle.
 
 Is this always so? Call the squares of row $1$ and row $4$ *outer* and mark them with a cross. Call the squares of row $2$ and row $3$ *inner* and mark them with a ring. A jump goes one or two rows up or down. From row $1$ it can only lead to row $2$ or $3$, and from row $4$ only to row $3$ or $2$. So it is true: **after a cross there always comes a ring.**
 
 ![Figure 3. The board with crosses and rings. From an outer square all jumps lead to inner squares.](figs/03-en.svg)
 
-After a ring either may come. From row $2$ one can jump to row $4$, but also to row $3$. So this rule looks weaker than the one with the colours. But now count. There are $12$ crosses and $12$ rings. On a closed tour each of the $12$ crosses is followed by a ring, and two different crosses are followed by two different rings. That makes $12$ rings which stand behind a cross. There are no more than $12$. So *each* ring stands behind a cross, and never behind another ring. On a closed tour the signs must alternate as strictly as the colours: cross, ring, cross, ring.
+After a ring either may come. From row $2$ one can jump to row $4$, but also to row $3$. So this rule looks weaker than the one with the colours. But now count. There are $12$ crosses and $12$ rings.
+
+On a closed tour each of the $12$ crosses is followed by a ring. Two different crosses are followed by two different rings, because the horse comes to each ring only once. So $12$ different rings come right after a cross. But there are only $12$ rings on the whole board, and none is left over that could come after another ring.
+
+So before *each* ring there is a cross. On a closed tour the signs must alternate as strictly as the colours: cross, ring, cross, ring.
 
 Here the trouble of the first tour can be seen. Oliver wrote down the colour and the sign of each of his squares, in the order of the tour.
 
@@ -85,7 +89,7 @@ Now look at the board. The second square of row $2$ is black, and it has a ring.
 | black | 6 | 6 |
 | white | 6 | 6 |
 
-Neither list is enough alone. The colours had no objection, and neither had the crosses and rings, for there are $12$ of each. Each list for itself describes a walk that one can well imagine. Only when one lays one beside the other does one see that they speak of two different walks.
+Neither list is enough alone. The first one asks for $12$ black and $12$ white squares, and the board has them. The second one asks for $12$ crosses and $12$ rings, and the board has them too. Both together ask for $12$ black squares with a cross, and the board has only $6$.
 
 And the number of columns? We have not used it. With four rows of $n$ squares there are $2n$ crosses and $2n$ rings, and the whole argument stays as it is. Row $2$ has a black square as soon as there are two columns, and with only one column the horse cannot jump at all. So no board of four rows has a closed tour, be it as long as the pier.
 
@@ -93,7 +97,7 @@ And the number of columns? We have not used it. With four rows of $n$ squares th
 
 The horse looked at its matchbox. Then Alice took the chalk and drew a fifth row.
 
-With five rows the outer ones are row $1$ and row $5$, and they have $12$ crosses together. The three rows between them have $18$ rings. After a cross there still comes a ring. But now there are more rings than crosses, and nothing forbids the horse to jump from ring to ring now and then. The colours are content too, with $15$ and $15$. So both lists are silent, and silence is no promise, as we know. But this time there is a tour.
+With five rows the outer ones are row $1$ and row $5$, and they have $12$ crosses together. The three rows between them have $18$ rings. After a cross there still comes a ring. But now there are more rings than crosses, and nothing forbids the horse to jump from ring to ring now and then. There are $15$ black and $15$ white squares. So neither list forbids a closed tour. That does not yet give us one, and so Alice and Oliver had to search. This time they found a tour.
 
 ![Figure 6. A closed tour on five rows of six squares. From 30 the horse jumps to 1.](figs/06-en.svg)
 
@@ -143,7 +147,7 @@ The argument has one step that is used often and seldom noticed: if $12$ crosses
 |---|---|---|
 | Ask the move, not the square | The jump from black to white | Colours for things that walk |
 | A ring has no first and no last | The matchbox as number $1$ and as the end | Counting pairs of neighbours on a tour |
-| Equal numbers leave no choice | $12$ crosses, $12$ rings | Turning "after a cross" into "before every ring" |
+| Equal numbers leave no choice | $12$ crosses, $12$ rings | From "after each cross comes a ring" to "before each ring stands a cross" |
 | Two lists of one walk | Black and white, cross and ring | Finding a contradiction that neither list shows |
 | One more row | $12$ crosses, $18$ rings | Seeing what the proof needs |
 
