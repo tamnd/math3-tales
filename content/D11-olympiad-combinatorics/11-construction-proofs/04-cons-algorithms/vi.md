@@ -32,9 +32,9 @@ Muốn thử ở nhà, bạn chỉ cần bốn cái cốc và ít hạt đậu k
 | Nút tròn nuốt một xu thôi,
 | Hộp bên đã thấy hai người khách sang.
 | Nút vuông cũng nuốt đàng hoàng,
-| Mà không trả lại nửa hàng xu con.
-| Ruột này ruột nọ đổi tròn,
-| Đếm đi thiếu một, ai còn bấm chi?
+| Rồi xu hai hộp dọn hàng sang nhau.
+| Dọn qua dọn lại hồi lâu,
+| Đếm ra thiếu một, ai đâu muốn làm?
 :::
 
 Vì thế Oliver chỉ dùng nút tròn. Cậu bấm $A$ một lần, được $0,3,1,1$. Bấm $B$ ba lần, được $0,0,7,1$. Bấm $C$ bảy lần, và trong $D$ có $15$ đồng, ba hộp kia rỗng không.
@@ -51,7 +51,7 @@ Lý do ấy đúng cho mọi thứ tự bấm, còn ví dụ có $15$ đồng th
 
 Nút vuông nuốt một đồng mà không đẻ ra đồng nào. Ai lại đi bấm nó?
 
-Alice đem nút ấy soi vào bảng giá. Bấm nút vuông của $B$ thì mất một đồng trong $B$, tức là mất $4$. Nhưng sau đó xu của $D$ nằm trong $C$, và ở đó mỗi đồng có giá trị $2$ chứ không còn là $1$. Xu của $C$ thì sang $D$ và mất một nửa giá trị. Vậy tất cả tùy vào việc hộp nào trong hai hộp ấy đầy hơn.
+Alice đem nút ấy soi vào bảng giá. Bấm nút vuông của $B$ thì mất một đồng trong $B$, tức là mất $4$. Nhưng sau đó xu của $D$ nằm trong $C$, và ở đó mỗi đồng có giá trị $2$ chứ không còn là $1$. Xu của $C$ thì sang $D$ và mất một nửa giá trị. Vậy chỉ nên đổi ruột khi có nhiều xu được lên giá và ít xu bị xuống giá: $D$ phải hơn $C$ nhiều hơn bốn đồng thì mới có lời.
 
 | Nút | Giá phải trả | Giá trị thay đổi ra sao |
 |---|---:|---|
@@ -59,15 +59,15 @@ Alice đem nút ấy soi vào bảng giá. Bấm nút vuông của $B$ thì mấ
 | vuông, của $B$ | $4$ | mỗi đồng từ $D$ tăng $1$, mỗi đồng từ $C$ giảm $1$ |
 | vuông, của $A$ | $8$ | mỗi đồng từ $C$ tăng $2$, mỗi đồng từ $B$ giảm $2$ |
 
-Hãy thử nhỏ thôi, với ba hộp có $1,3,0$ đồng. Các đồng xu ở đó có giá trị $4$, $2$ và $1$, nên tổng là $4+6=10$. Chỉ dùng nút tròn thì hộp cuối được $10$ đồng. Bây giờ hãy bấm cho hộp giữa rỗng trước đã. Ta có $1,0,6$. Rồi bấm nút vuông của hộp đầu. Mất $4$, nhưng sáu đồng xu dọn lên một hộp và mỗi đồng tăng $1$. Bây giờ là $0,6,0$, và cuối cùng được $12$ đồng.
+Hãy thử nhỏ thôi, với ba hộp có $1,3,0$ đồng. Các đồng xu ở đó có giá trị $4$, $2$ và $1$, nên tổng là $4+6=10$. Chỉ dùng nút tròn thì hộp cuối được $10$ đồng. Bây giờ hãy bấm cho hộp giữa rỗng trước đã. Ta có $1,0,6$. Rồi bấm nút vuông của hộp đầu. Mất $4$, nhưng sáu đồng xu dời sang trái một hộp và mỗi đồng tăng $1$. Bây giờ là $0,6,0$, và cuối cùng được $12$ đồng.
 
 ![Hình 3. Ba hộp có 1, 3, 0 đồng. Chỉ dùng nút tròn thì được 10 đồng. Đổi ruột một lần đúng lúc thì được 12.](figs/03-vi.svg)
 
-Vậy đổi ruột là chịu mất để được lời, nếu ở tít bên phải có nhiều xu mà ngay cạnh thì có ít. Trước hết cứ để xu đẻ, rồi nhấc cả đống lùi lại một hộp, và để chúng đẻ tiếp.
+Vậy đổi ruột là chịu mất để được lời, nếu ở tít bên phải có nhiều xu mà ngay cạnh thì có ít. Trước hết cứ để xu đẻ, rồi dời cả đống sang trái một hộp, và để chúng đẻ tiếp.
 
 ## Hai mươi tám
 
-Giờ họ bắt tay vào bốn chiếc hộp, lần này có chủ ý. Sau lưng $A$ toàn hộp nghèo, nên đồng xu của $A$ sang $B$, và $B$ có ba đồng. Ba đồng này là ba người thợ. Một người lo làm ra xu, hai người lo nhấc.
+Giờ họ bắt tay vào bốn chiếc hộp, lần này có chủ ý. Các hộp bên phải $A$ chỉ có mỗi hộp một đồng, bấm nút vuông của $A$ thì chẳng được gì. Vậy họ bấm nút tròn của $A$, và $B$ có ba đồng. Ba đồng này là ba người thợ. Một người lo làm ra xu, hai người lo dời xu sang trái.
 
 | Bấm nút nào | $A$ | $B$ | $C$ | $D$ | Giá trị |
 |---|---:|---:|---:|---:|---:|
@@ -84,13 +84,13 @@ Giờ họ bắt tay vào bốn chiếc hộp, lần này có chủ ý. Sau lưn
 
 Hai mươi tám. Đó đã là số lớn nhất chưa? Họ thử đến hết buổi tối mà không tìm được cách nào hơn, và đến lúc này thì ai trong xưởng cũng biết một câu như thế đáng giá bao nhiêu.
 
-Ở đây có một cách khác để biết chắc. Một chương trình đã đi qua mọi thế có thể sinh ra từ $1,1,1,1$, bấm nút nào cũng được, thứ tự nào cũng được. Có tất cả $275$ thế, và không thế nào có quá $28$ đồng trong $D$. Với bốn chiếc hộp này và bốn đồng xu này, câu trả lời như vậy là trọn vẹn, miễn là chương trình không sai. Nhưng đó là một danh sách chứ không phải một lý do. Danh sách ấy không cho biết vì sao đến $28$ thì hết, và cũng không nói gì về năm chiếc hộp, hay về trường hợp hộp đầu có hai đồng. Giáo sư Abel viết số $28$ lên tường xưởng, và bên dưới, chữ nhỏ hơn: biết nhờ danh sách.
+Ở đây có một cách khác để biết chắc. Một chương trình đã đi qua mọi thế có thể sinh ra từ $1,1,1,1$, bấm nút nào cũng được, thứ tự nào cũng được. Có tất cả $275$ thế, và không thế nào có quá $28$ đồng trong $D$. Với bốn chiếc hộp này và bốn đồng xu này, câu trả lời như vậy là trọn vẹn, miễn là chương trình không sai. Nhưng danh sách ấy không cho biết vì sao đến $28$ thì hết, và cũng không nói gì về năm chiếc hộp, hay về trường hợp hộp đầu có hai đồng. Giáo sư Abel viết số $28$ lên tường xưởng, và bên dưới, chữ nhỏ hơn: biết nhờ danh sách.
 
 ## Chiếc tay quay bên hông
 
 Bác Nolbren thôi đếm đã lâu. Bác để ý một chuyện khác. "Các cháu cứ làm đi làm lại một việc," bác nói. "Bấm cho hộp giữa rỗng, đổi ruột, lại bấm cho hộp giữa rỗng, lại đổi ruột. Việc ấy phải lắp cho nó cái tay quay."
 
-Đây là riêng việc ấy. Ta lấy ba hộp liền nhau, hộp đầu có $3$ đồng, hai hộp kia rỗng.
+Ta tách riêng việc ấy ra xem. Lấy ba hộp liền nhau, hộp đầu có $3$ đồng, hai hộp kia rỗng.
 
 | Việc làm | Đầu | Giữa | Cuối |
 |---|---:|---:|---:|
@@ -101,7 +101,7 @@ Bác Nolbren thôi đếm đã lâu. Bác để ý một chuyện khác. "Các c
 | hộp giữa, nút tròn cho đến khi rỗng | 1 | 0 | 8 |
 | hộp đầu, nút vuông | 0 | 8 | 0 |
 
-Trừ đồng mở đầu, mỗi đồng xu của hộp đầu trả tiền cho một vòng: số ở hộp giữa tăng gấp đôi rồi quay về hộp giữa. Từ $3$ đồng ta được $2\cdot2\cdot2=2^3=8$. Trong việc này số ba không có vai trò gì riêng. Nếu hộp đầu có $a$ đồng thì hộp giữa lần lượt có $2$, rồi $4$, rồi $8$, và dùng hết $a$ đồng thì có $2^a$.
+Đồng đầu tiên dùng để mở máy: nó đẻ ra $2$ đồng trong hộp giữa. Từ đó, cứ mất thêm một đồng ở hộp đầu là quay được một vòng, và mỗi vòng làm số xu ở hộp giữa tăng gấp đôi. Vậy dùng một đồng thì có $2$, hai đồng thì có $4$, ba đồng thì có $2\cdot2\cdot2=2^3=8$. Có thêm xu thì cứ thế mà làm tiếp, và dùng hết $a$ đồng thì hộp giữa có $2^a$.
 
 Bác Nolbren bèn vẽ một cái vỏ bọc quanh các nước đi ấy, bên hông có tay quay. Bác đặt tên là **tay quay nhỏ**. Nó biến $a,0,0$ thành $0,2^a,0$. Ta đã nhìn vào bên trong một lần và biết nó chạy đúng. Từ giờ nó là một nước đi, không ai phải nghĩ xem bên trong có gì.
 
@@ -122,7 +122,7 @@ Ai bấm được nút thì cũng dùng được tay quay như một cái nút. 
 | tay quay nhỏ ở $B,C,D$ | 1 | 0 | $65\,536$ | 0 |
 | $A$ vuông | 0 | $65\,536$ | 0 | 0 |
 
-Các vòng trông vẫn như trước, chỉ khác là ở giữa mỗi vòng không còn là một lần gấp đôi mà là cả một tay quay nhỏ. Nó biến $2$ thành $2^2=4$, rồi $4$ thành $2^4=16$, rồi $16$ thành $2^{16}=65\,536$. Bọc thêm một cái vỏ quanh tất cả, ta có **tay quay lớn**. Cả cỗ máy chỉ là một bảng có vài hàng, và bảng ngắn được như thế vì một hàng thay cho cả một cỗ máy.
+Các vòng trông vẫn như trước, chỉ khác là ở giữa mỗi vòng không còn là một lần gấp đôi mà là cả một tay quay nhỏ. Nó biến $2$ thành $2^2=4$, rồi $4$ thành $2^4=16$, rồi $16$ thành $2^{16}=65\,536$. Bọc thêm một cái vỏ quanh tất cả, ta có **tay quay lớn**. Bảng của nó chỉ có vài hàng, vì mỗi hàng "tay quay nhỏ" đã thay cho rất nhiều lần bấm.
 
 ![Hình 6. Tay quay lớn. Trong mỗi vòng, nó để tay quay nhỏ làm trọn một việc.](figs/06-vi.svg)
 
@@ -133,9 +133,9 @@ Các vòng trông vẫn như trước, chỉ khác là ở giữa mỗi vòng kh
 
 Nếu muốn tự tay làm ra con số cuối, mỗi giây bấm một lần, bạn phải bấm $65\,576$ lần, tức là bận hơn $18$ tiếng một chút. Với năm đồng, tay quay lớn cho $2^{65\,536}$ đồng. Số ấy có $19\,729$ chữ số, và trên đời không có đủ từng ấy hạt đậu.
 
-Vậy có thể bấm mãi không? Không. Mỗi nút lấy một đồng từ chính hộp của nó, và các hộp bên trái hộp ấy giữ nguyên. Nếu đọc bốn số từ trái sang phải thì số đầu tiên thay đổi luôn nhỏ đi. Truyện 3.4 đã chứng minh rằng những hàng số so với nhau như trong từ điển mà cứ giảm như vậy thì phải đến lúc dừng. Những chiếc hộp bao giờ cũng dừng. Chỉ có điều chúng không vội.
+Vậy có thể bấm mãi không? Không. Chẳng nút nào bỏ thêm xu vào $A$, mà mỗi lần bấm nút của $A$ thì $A$ mất một đồng. Vậy $A$ có bao nhiêu đồng thì chỉ bấm được bấy nhiêu lần. Giữa hai lần bấm nút của $A$, không nút nào khác bỏ thêm xu vào $B$, nên nút của $B$ cũng chỉ bấm được một số lần nhất định. Giữa hai lần bấm nút của $A$ hay $B$, với $C$ cũng thế. Vậy bấm kiểu gì thì cũng đến lúc hết bấm được.
 
-![Hình 7. Vài dòng trên giấy, một cái vỏ bọc quanh, rồi cái vỏ ấy nằm trong cái vỏ kế tiếp. Điều đã chứng minh một lần thì dùng như một nước đi.](figs/07-vi.svg)
+![Hình 7. Mấy dòng đầu của bảng, một cái vỏ bọc quanh cả bảng, rồi cái vỏ ấy nằm trong cái vỏ kế tiếp. Điều đã chứng minh một lần thì dùng như một nước đi.](figs/07-vi.svg)
 
 Bác Nolbren đậy nắp hộp. Bác có $28$ đồng xu chẳng mua được gì và hai bản vẽ tay quay, và bác treo hai bản vẽ lên phía trên bàn thợ.
 
@@ -154,7 +154,7 @@ Bác Nolbren đậy nắp hộp. Bác có $28$ đồng xu chẳng mua được g
 | Trong lòng máy nhỏ chạy đi, chạy về.
 :::
 
-Tối nay còn một chuyện nằm lại trên bàn thợ. Ta biết $28$ là số lớn nhất chỉ vì một chương trình đã xem hết mọi thế. Có thể biết cái gì là tốt nhất mà không cần danh sách mọi trường hợp, ngay cả khi khó thấy giới hạn từ đâu mà ra không?
+Tối nay còn một chuyện nằm lại trên bàn thợ. Ta biết $28$ là số lớn nhất chỉ vì một chương trình đã xem hết mọi thế. Nếu không xem hết thì làm sao biết cái gì là tốt nhất, nhất là khi giới hạn nằm ở chỗ khó thấy?
 
 ## Bí mật toán học
 
@@ -173,7 +173,7 @@ Cách đọc các ký hiệu: $(1,1,1,1)$ là danh sách số đồng xu trong c
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Giá trị của đồng xu | Bảng giá $8,4,2,1$ | Chứng minh nút tròn chỉ đưa tới $15$ |
-| Chịu mất để được lời | Mất một đồng, nhấc cả đống | Xem một nước đi dở cùng với những gì theo sau |
+| Chịu mất để được lời | Mất một đồng, dời cả đống | Xem một nước đi dở cùng với những gì theo sau |
 | Cỗ máy có tên | Chiếc vỏ có tay quay | Dùng nhiều nước đi như một |
 | Máy trong máy | Tay quay lớn chứa tay quay nhỏ | Dựng những thứ quá dài để viết ra |
 | Danh sách mọi thế | Chương trình với $275$ thế | Biết cái gì tốt nhất, nhưng chưa có lý do |
@@ -190,7 +190,7 @@ Cách đọc các ký hiệu: $(1,1,1,1)$ là danh sách số đồng xu trong c
 
 ## Ghi chú lịch sử
 
-**Sáu chiếc hộp và một con số khổng lồ.** Ở kỳ thi Olympic Toán quốc tế năm 2010 có sáu chiếc hộp xếp thành hàng, mỗi hộp một đồng xu, và đúng hai loại nước đi như trong truyện. Đề bài hỏi có thể làm rỗng năm hộp đầu và để hộp cuối có đúng $2010^{2010^{2010}}$ đồng hay không. Câu trả lời là có. Bấm năm lần, từ $(1,1,1,1,1,1)$ ta tới $(0,3,0,0,0,0)$. Sau đó dùng tay quay lớn hai lần thì được nhiều xu hơn hẳn số cần có, và những đồng thừa được bỏ bớt bằng cách đổi ruột hai hộp rỗng.
+**Sáu chiếc hộp và một con số khổng lồ.** Ở kỳ thi Olympic Toán học Quốc tế năm 2010 có sáu chiếc hộp xếp thành hàng, mỗi hộp một đồng xu, và đúng hai loại nước đi như trong truyện. Đề bài hỏi có thể làm rỗng năm hộp đầu và để hộp cuối có đúng $2010^{2010^{2010}}$ đồng hay không. Câu trả lời là có. Bấm năm lần, từ $(1,1,1,1,1,1)$ ta tới $(0,3,0,0,0,0)$. Sau đó dùng tay quay lớn hai lần thì được nhiều xu hơn hẳn số cần có, còn những đồng thừa thì bỏ bớt bằng nút vuông: nếu hai hộp kế tiếp đều rỗng, đổi ruột chẳng làm gì chúng, và ta mất đúng một đồng.
 
 *Nguồn: International Mathematical Olympiad 2010, [Problem 5](https://www.imo-official.org/assets/documents/problems/2010/2010_eng.pdf).*
 

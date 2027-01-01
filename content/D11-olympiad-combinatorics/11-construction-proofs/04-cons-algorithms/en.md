@@ -54,7 +54,7 @@ The reason holds for all orders, and the example with $15$ is on the table. Both
 
 The square button takes a coin and makes none. Who would press it?
 
-Alice looked at its line in the price list. The swap by $B$ costs one coin in $B$, so $4$. But then the coins of $D$ lie in $C$, and there each is worth $2$ and not $1$. The coins of $C$ lie in $D$ and have lost half their worth. So it all depends on which of the two boxes is the fuller one.
+Alice looked at its line in the price list. The swap by $B$ costs one coin in $B$, so $4$. But then the coins of $D$ lie in $C$, and there each is worth $2$ and not $1$. The coins of $C$ lie in $D$ and have lost half their worth. So the swap pays only if it lifts many coins and lowers few: $D$ must hold more than four coins more than $C$.
 
 | Button | The price | What changes in worth |
 |---|---:|---|
@@ -70,7 +70,7 @@ So the swap is a loss that pays, if many coins lie far to the right and few besi
 
 ## Twenty-eight
 
-With four boxes they now went to work on purpose. The coin in $A$ has only empty or poor boxes behind it, so it goes to $B$ and makes three coins there. These three are the workers. One makes coins, and the other two lift.
+With four boxes they now went to work on purpose. The boxes to the right of $A$ hold only one coin each, so a swap by $A$ would bring nothing. Its coin goes to $B$ with the round button, and $B$ has three coins. These three are the workers. One makes coins, and the other two lift.
 
 | What they pressed | $A$ | $B$ | $C$ | $D$ | Worth |
 |---|---:|---:|---:|---:|---:|
@@ -87,7 +87,7 @@ With four boxes they now went to work on purpose. The coin in $A$ has only empty
 
 Twenty-eight. Is that the largest number? They tried for the rest of the evening and found nothing better, and by now everybody in the workshop knew how much that is worth.
 
-It can be settled here in another way. A program has gone through every position that can come out of $1,1,1,1$ with any buttons in any order. There are $275$ of them, and in none of them does $D$ hold more than $28$ coins. This is a complete answer for these four boxes with these four coins, as long as the program has no mistake. But it is a list and not a reason. It does not tell us why $28$ is the end, and it says nothing about five boxes, or about two coins in the first. Professor Abel wrote the $28$ on the wall of the workshop, and under it, smaller: known from a list.
+It can be settled here in another way. A program has gone through every position that can come out of $1,1,1,1$ with any buttons in any order. There are $275$ of them, and in none of them does $D$ hold more than $28$ coins. This is a complete answer for these four boxes with these four coins, as long as the program has no mistake. But the list does not tell us why $28$ is the end, and it says nothing about five boxes, or about two coins in the first. Professor Abel wrote the $28$ on the wall of the workshop, and under it, smaller: known from a list.
 
 ## A crank on the side
 
@@ -104,7 +104,7 @@ Here is the piece of work alone. Take three boxes in a row, with $3$ coins in th
 | middle box round until it is empty | 1 | 0 | 8 |
 | first box square | 0 | 8 | 0 |
 
-Each coin of the first box, except for the one that starts it, pays for one round: the middle number is doubled and comes back to the middle. From $3$ coins we get $2\cdot2\cdot2=2^3=8$. And nothing in this hangs on the number three. With $a$ coins in the first box, the middle one gets $2$, then $4$, then $8$, and after $a$ coins $2^a$.
+The first coin starts the work and puts $2$ coins into the middle box. Each further coin pays for one round, and a round doubles the middle number. So after one coin we have $2$, after two coins $4$, and after three coins $2\cdot2\cdot2=2^3=8$. With more coins it goes on in the same way, and after $a$ coins the middle box holds $2^a$.
 
 So Nolbren drew a case around these moves and a crank at its side. He called it the **Small Crank**. It turns $a,0,0$ into $0,2^a,0$. We have looked inside once and know that it works. From now on it is one move, and nobody has to think of what is in it.
 
@@ -136,9 +136,9 @@ The rounds look the same as before, only that in the middle of each there is no 
 
 If you want to do the last entry by hand, one press each second, it takes $65{,}576$ presses, and you are busy for a little more than $18$ hours. With five coins the Large Crank gives $2^{65{,}536}$ coins. That is a number with $19{,}729$ digits, and there are not so many beans in the world.
 
-Can it go on for ever, then? No. Each button takes a coin from its own box, and all boxes to the left of it stay as they were. So if we read the four numbers from left to right, the first one that changes gets smaller. Tale 3.4 showed for such a row, read as in a dictionary, that it must come to an end. The boxes always stop. They only take their time.
+Can it go on for ever, then? No. Nothing ever puts a coin into $A$, and each press on $A$ takes one away. So $A$ is pressed only as often as it has coins. Between two presses on $A$, no other button puts a coin into $B$, so $B$ too is pressed only a limited number of times. And between two presses on $A$ or $B$, the same is true for $C$. So there is an end to all pressing, whatever one does.
 
-![Figure 7. Four lines on paper, a case around them, and the case inside the next one. What was proved once is used as one move.](figs/07-en.svg)
+![Figure 7. The first lines of the table, a case around the whole table, and the case inside the next one. What was proved once is used as one move.](figs/07-en.svg)
 
 Nolbren closed the lids. He had $28$ coins that buy nothing and two drawings of cranks, and he hung the drawings above the bench.
 
@@ -196,7 +196,7 @@ How to read the signs: $(1,1,1,1)$ is a list of the numbers of coins in the boxe
 
 ## History notes
 
-**Six boxes and a giant.** At the International Mathematical Olympiad 2010 there were six boxes in a row with one coin each, and the same two moves. The question was whether one can empty the first five boxes and have exactly $2010^{2010^{2010}}$ coins in the last. The answer is yes. In five presses one comes from $(1,1,1,1,1,1)$ to $(0,3,0,0,0,0)$. The Large Crank, used twice, then gives far more coins than are needed, and swaps of empty boxes throw away the ones that are too many.
+**Six boxes and a giant.** At the International Mathematical Olympiad 2010 there were six boxes in a row with one coin each, and the same two moves. The question was whether one can empty the first five boxes and have exactly $2010^{2010^{2010}}$ coins in the last. The answer is yes. In five presses one comes from $(1,1,1,1,1,1)$ to $(0,3,0,0,0,0)$. The Large Crank, used twice, then gives far more coins than are needed, and the square button throws away the ones that are too many: if the next two boxes are empty, the swap changes nothing there, and exactly one coin is gone.
 
 *Source: International Mathematical Olympiad 2010, [Problem 5](https://www.imo-official.org/assets/documents/problems/2010/2010_eng.pdf).*
 

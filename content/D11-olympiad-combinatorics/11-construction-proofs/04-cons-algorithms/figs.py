@@ -9,11 +9,11 @@ TEXT = {
     'en': dict(
         titles=['Four boxes and what two buttons do', 'Fifteen coins with round buttons only', 'Three boxes with and without a swap', 'The way to 28 coins', 'The Small Crank for 3 coins', 'The Large Crank for 4 coins', 'From moves to a machine in a machine', 'The road of this tale'],
         name='Nolbren', round='round', square='square', worth='worth', total='worth in all: {}', rounds='round buttons only', swap='with one swap', lift='swap', small='Small Crank', large='Large Crank', inside='inside', outside='from outside', turn='crank', moves='single moves',
-        road=[('Round buttons', 'the worth stays: 15'), ('Square button', 'a loss that can pay'), ('First breed, then lift', '28 coins'), ('Small Crank', 'a coins give 2ᵃ'), ('Large Crank', 'the small one inside'), ('Is 28 the best?', 'yes, by a list of 275')]),
+        road=[('Round buttons', 'the worth stays: 15'), ('Square button', 'a loss that can pay'), ('First breed, then lift', '28 coins'), ('Is 28 the best?', 'yes, by a list of 275'), ('Small Crank', 'a coins give 2ᵃ'), ('Large Crank', 'the small one inside')]),
     'vi': dict(
         titles=['Bốn chiếc hộp và tác dụng của hai loại nút', 'Mười lăm đồng khi chỉ dùng nút tròn', 'Ba hộp, có và không có đổi ruột', 'Đường tới 28 đồng', 'Tay quay nhỏ với 3 đồng', 'Tay quay lớn với 4 đồng', 'Từ các nước đi đến máy trong máy', 'Con đường của truyện này'],
         name='bác Nolbren', round='tròn', square='vuông', worth='giá trị', total='tổng giá trị: {}', rounds='chỉ dùng nút tròn', swap='đổi ruột một lần', lift='đổi ruột', small='tay quay nhỏ', large='tay quay lớn', inside='bên trong', outside='nhìn từ ngoài', turn='quay', moves='từng nước đi',
-        road=[('Nút tròn', 'giá trị giữ nguyên: 15'), ('Nút vuông', 'mất mà có khi được lời'), ('Cho đẻ rồi nhấc', '28 đồng'), ('Tay quay nhỏ', 'a đồng cho 2ᵃ đồng'), ('Tay quay lớn', 'máy nhỏ nằm trong'), ('28 là nhất?', 'phải, nhờ 275 thế')]),
+        road=[('Nút tròn', 'giá trị giữ nguyên: 15'), ('Nút vuông', 'mất mà có khi được lời'), ('Cho đẻ rồi dời', '28 đồng'), ('28 là nhiều nhất?', 'phải, nhờ 275 thế'), ('Tay quay nhỏ', 'a đồng cho 2ᵃ đồng'), ('Tay quay lớn', 'máy nhỏ nằm trong')]),
 }
 
 
@@ -149,6 +149,7 @@ def draw(lang, t, num):
     s.text(90, 34, t['moves'], bold=True)
     for i in range(4):
         boxes(s, 40, 52 + i * 40, [(3, 0, 0), (2, 2, 0), (2, 0, 4), (1, 4, 0)][i], num, 30, 30, gap=4)
+    s.text(89, 220, '...', bold=True)
     s.arrow(152, 126, 186, 126, INK, 2.5)
     s.rect(196, 56, 168, 140, PALE, INK, 3, 10)
     s.text(280, 84, t['small'], bold=True, size=15)
