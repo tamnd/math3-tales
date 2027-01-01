@@ -4,7 +4,7 @@ As in market.py, a function whose first parameter is s draws on that Sheet, and 
 """
 # ruff: noqa: E501
 import kit
-from market import CREAM, DARK, GOLD, INK, STRAW
+from market import CREAM, DARK, GOLD, INK, STRAW, hen
 
 CHALK, SLATE, BOARDS = '#fffdf7', '#3d4b52', '#e2bd8a'
 
@@ -111,3 +111,15 @@ def straw(s, x, y, w):
     """Some loose straw on the floor, w wide."""
     for i in range(w // 11):
         s.path(f'M{x - w / 2 + 11 * i} {y + (i * 5) % 9} l{14 if i % 2 else -12} {-7 if i % 3 else 4}', stroke=STRAW if i % 2 else '#8d6f26', width=3, opacity=0, extra='stroke-linecap="round"')
+
+
+def button(x, y, r, colour='#c2410c'):
+    """A button with four holes; r is its radius."""
+    a = r * .26
+    return (f'<g transform="translate({x:.1f} {y:.1f})" stroke="{INK}"><circle r="{r}" fill="{colour}" stroke-width="2.2"/><circle r="{r * .72:.1f}" fill="none" stroke-width="1.3" opacity=".55"/>'
+            + ''.join(f'<circle cx="{u:.1f}" cy="{v:.1f}" r="{max(r * .12, 1.5):.1f}" fill="{INK}" stroke="none"/>' for u in (-a, a) for v in (-a, a)) + '</g>')
+
+
+def family(x, y, chicks, k=1.0, colour='brown', look=1, step=34):
+    """A hen at (x, y) with so many chicks in a line behind her."""
+    return ''.join(chick(x - look * k * (62 + step * i), y + (4 if i % 2 else 0), k, look) for i in range(chicks)) + hen(x, y, k, look, colour)
