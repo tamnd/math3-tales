@@ -1,7 +1,7 @@
 ---
 title: Two Nights Ahead
 form: 2
-quote: "I am not late. I am early for a train whose number of delays is still being computed."
+quote: "I am not late. I am early for a train, and they are still working out how late it will be."
 by: "The carter, on the platform"
 ---
 
@@ -41,9 +41,9 @@ Oliver had found the first row and had lost the other four. In the same way they
 
 ## One row, one column
 
-Then Alice noticed what her pencil had been doing. For the garden it had walked along the first row of the table, which says where tonight can lead. At the same time it had walked down the first column, which says from where one gets to the garden. It had multiplied the numbers that belonged together, and added up. For the orchard it was the same row, with the column of the orchard.
+Then Alice noticed what her pencil had been doing. For the garden it had walked along the first row of the table, which says where tonight can lead. At the same time it had walked down the first column. There stand the chances to reach the garden from each place in between. It had multiplied the numbers that belonged together, and added up. For the orchard it was the same row, with the column of the orchard.
 
-You know this movement from the book on linear algebra. It is the product of two tables, and here the table is multiplied by itself. The table for one night is $P$, so the table for two nights is $P\cdot P$, or $P^2$.
+Readers of the book on linear algebra have seen this movement. It is called the product of two tables, and here the table is multiplied by itself. The table for one night is $P$, so the table for two nights is $P\cdot P$, or $P^2$.
 
 ![Figure 3. A row of the first table and a column of the second one make one cell of the product.](figs/03-en.svg)
 
@@ -59,20 +59,20 @@ Murloda wanted to have the whole table for the wall. To keep it tidy they wrote 
 
 Oliver had offered to do this alone, and quickly. "Squared," he had said, "is squared." He had taken the old table and squared each number in it. Then Murloda, who trusts no row before she has added it, put her pen under the first one. One quarter and four times $\frac1{64}$ make $\frac5{16}$. She looked at him over her glasses and asked where the tiger was with the other eleven sixteenths. Oliver went to the window. In the whole town he could see no place for it.
 
-A cell of $P^2$ is a sum over all places in between, and the square of one cell knows only the way through one of them. So the check that costs least is always the sum of the row.
+What had he done wrong? For the garden his square, $\frac14$, is the first of the five ways, and the other four are missing. For the orchard his square, $\frac1{64}$, is no way at all, because it takes the step from the garden to the orchard twice. A mistake like this shows at once if one adds up the row.
 
 ::: {.verse}
 **Eleven Sixteenths**
 
 | He squared each number, cell by cell,
 |     And pinned them in a row.
-| Five parts were there, and, truth to tell,
+| Five parts hung there. As she could tell,
 |     Eleven did not show.
 |
 | They searched the gong, they searched the stair,
 |     They searched the coffee pot.
 | The tiger had gone here and there
-|     By roads that he forgot.
+|     By roads the boy forgot.
 |
 | So take each road, the straight, the bent,
 |     And add them as you go.
@@ -84,7 +84,7 @@ A cell of $P^2$ is a sum over all places in between, and the square of one cell 
 
 Now the headmaster's wish came up the stairs. If Wednesday went well, the other classes would like to come as well, on Friday. That is four nights after this Monday.
 
-Must one draw all paths with three places in between? There are $5\cdot5\cdot5=125$ of them for each goal. But four nights are two nights and then two nights more. In the middle, on Wednesday, the tiger is in one of the five places. The table for the first half is on the wall, and the table for the second half is the same one, because the rule does not ask what day it is or what came before. So one row and one column are enough again:
+Must one draw all paths with three places in between? There are $5\cdot5\cdot5=125$ of them for each goal. But four nights are two nights and then two nights more. In the middle, on Wednesday, the tiger is in one of the five places. The table for the first half is on the wall, and the table for the second half is the same one, because the rule does not ask what day it is or what came before. So one row and one column are enough again. The row of the garden has $60$ and four times $21$. The first column has $60$ and four times $56$. And $\frac{56}{144}$ is $\frac7{18}$:
 
 $$\tfrac5{12}\cdot\tfrac5{12}+4\cdot\tfrac7{48}\cdot\tfrac7{18}=\tfrac{173}{432}\approx0.400$$
 
@@ -99,17 +99,17 @@ Alice was curious and made a list. This is the chance to find the tiger in the g
 
 ![Figure 4. The chance of the garden after one to four nights, for two starts. The scale begins at 0.30.](figs/04-en.svg)
 
-The two rows run towards each other. For Friday it hardly matters any more what the word was on Monday. We leave this where it is for now, but keep it in mind until tale 12.7.
+The two rows run towards each other. For Friday it hardly matters any more what the word was on Monday. We shall come back to this in tale 12.7.
 
 ## If one does not know where it starts
 
 "And what if you have not seen the print yourself?" asked Murloda. She turned back to a day in March. That morning the telescope had been wet, and all she could write was "kite loft or orchard, one as likely as the other".
 
-Then the start is itself a row of five chances, $(0,\ 0,\ \frac12,\ \frac12,\ 0)$. The chance of each place on the next morning is again a sum over all places from which one can come. So the row stands to the left of the table and is multiplied by it:
+Then the start is itself a row of five chances, $(0,\ 0,\ \frac12,\ \frac12,\ 0)$. The chance of each place on the next morning is again a sum over all places from which one can come. The garden gets $\frac12\cdot\frac13$ from the kite loft and $\frac12\cdot\frac13$ from the orchard, together $\frac13$. The tea house is a neighbour of the kite loft only, so it gets $\frac12\cdot\frac13=\frac16$. This is the product of the row with the table, and the row stands on the left:
 
 $$\bigl(0,\ 0,\ \tfrac12,\ \tfrac12,\ 0\bigr)\cdot P=\bigl(\tfrac13,\ \tfrac16,\ \tfrac16,\ \tfrac16,\ \tfrac16\bigr)$$
 
-For $n$ nights it is multiplied $n$ times. In this chapter a row of chances always stands on the left of the table.
+For $n$ nights one multiplies by the table $n$ times.
 
 ## Not for the ferry
 
@@ -117,7 +117,7 @@ Oliver still had his book of the ferry from the morning, and he wanted to give t
 
 The ferryman read this and asked what he was doing wrong, since he had been at the far bank every single time.
 
-He was doing nothing wrong. In the second step Oliver had used the row "middle", as if it did not matter how the boat had come there. For the tiger this is allowed, because it has the Markov property. The boat in the middle remembers its direction. The tables can always be multiplied, but only for a Markov chain does the product tell the truth.
+He was doing nothing wrong. In the second step Oliver had used the row "middle", as if it did not matter how the boat had come there. For the tiger this is allowed, because it has the Markov property. The boat in the middle remembers its direction. Two tables can always be multiplied, but only for a Markov chain can you rely on the product.
 
 ![Figure 5. Half an hour after the town bank. The product says one half and one half. The boat is always at the far bank.](figs/05-en.svg)
 
@@ -137,7 +137,7 @@ Nobody had made a mistake. If you have to choose one place two nights ahead, the
 | The straight one, and the four that bend,
 | And found the garden in the end.
 | The best of five was what we chose.
-| The tiger slept where no one goes.
+| The tiger slept in apple rows.
 | But jam is jam, and grass is wet,
 | And we have not been eaten yet.
 :::

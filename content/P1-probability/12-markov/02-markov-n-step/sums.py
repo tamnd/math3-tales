@@ -41,6 +41,7 @@ if __name__ == '__main__':
     assert [sum(row) for row in SQUARED] == [F(5, 16)] + [F(1, 3)] * 4
     assert P4[0][0] == F(5, 12) ** 2 + 4 * F(7, 48) * F(7, 18) == F(25, 144) + F(49, 216) == F(173, 432)
     assert [tuple(round(float(x), 3) for x in r) for r in garden_after(4)] == [(.5, .333), (.417, .389), (.403, .398), (.4, .4)]
+    assert F(56, 144) == F(7, 18) and [(F(x) ** 2) for x in (H, E)] == [F(1, 4), F(1, 64)]
     assert times(START, P) == [[T, F(1, 6), F(1, 6), F(1, 6), F(1, 6)]]
     assert times(BOAT, BOAT)[0] == [H, 0, H]      # and the real boat is at the far bank for sure
     assert F(1, 8) * T + F(1, 8) * T == F(1, 12) and 1 - F(5, 12) == F(7, 12)

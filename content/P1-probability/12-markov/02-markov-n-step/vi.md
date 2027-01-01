@@ -1,13 +1,13 @@
 ---
 title: Trước hai đêm
 form: 2
-quote: "Tôi có trễ đâu. Tôi đến sớm cho một chuyến tàu mà người ta còn đang tính xem nó trễ mấy lần."
+quote: "Tôi có trễ đâu. Tôi đến sớm đấy chứ: tàu thì người ta còn đang tính xem nó trễ bao lâu."
 by: "Bác đánh xe, trên sân ga"
 ---
 
 Mười chín đứa trẻ cần bốn chiếc ghế băng, và bốn chiếc ghế băng cần một cỗ xe. Bác đánh xe mang theo một tờ giấy. Trên giấy ghi: ghế băng bốn, bánh mì mứt năm mươi bảy, địa điểm, và sau hai chữ "địa điểm" chẳng có gì cả.
 
-Hôm ấy vẫn là thứ Hai. Sáng thứ Tư, lớp nhỏ nhất của trường muốn ăn sáng cạnh một dấu chân cọp còn mới. Ghế băng phải lên đường từ tờ mờ sáng mai, trước khi có ai nhìn được qua ống nhòm. Vậy bác đánh xe cần một cái tên ngay bây giờ, mà từ bây giờ đến dấu chân sáng thứ Tư còn những hai đêm.
+Hôm ấy vẫn là thứ Hai. Sáng thứ Tư, lớp nhỏ nhất của trường muốn ăn sáng cạnh một dấu chân cọp còn mới. Ghế băng phải lên đường từ tờ mờ sáng mai, trước khi có ai nhìn được qua kính viễn vọng. Bác đánh xe cần một cái tên ngay bây giờ, mà từ bây giờ đến dấu chân sáng thứ Tư còn những hai đêm.
 
 Một đêm thì xảy ra được những gì, bác đã biết, vì cái bảng mới đang treo trên tường tháp. Sau một đêm ở khu vườn, con cọp ở lại đó với xác suất $\frac12$, và sang mỗi nơi trong bốn nơi kia với xác suất $\frac18$. Từ quán trà, gác diều, vườn quả hay bến phà, nó về khu vườn với xác suất $\frac13$, và sang mỗi nơi trong hai nơi kề bên trên vòng cũng với xác suất $\frac13$. Sáng nay dấu chân ở khu vườn.
 
@@ -41,15 +41,15 @@ Oliver đã tìm ra hàng đầu và bỏ rơi bốn hàng kia. Hai bạn tính 
 
 ## Một hàng, một cột
 
-Rồi Alice để ý xem cây bút chì của mình vừa làm gì. Để tính cho khu vườn, nó đi dọc hàng đầu của bảng, tức là những nơi mà đêm nay có thể dẫn tới. Cùng lúc đó nó đi xuống theo cột đầu, tức là những nơi từ đó có thể về khu vườn. Nó nhân từng đôi số tương ứng rồi cộng lại. Với vườn quả thì vẫn hàng ấy, nhưng đi với cột của vườn quả.
+Rồi Alice để ý xem cây bút chì của mình vừa làm gì. Để tính cho khu vườn, ngòi bút lần dọc hàng đầu của bảng, nơi ghi đêm nay con cọp có thể sang những đâu. Cùng lúc đó ngòi bút lần xuống theo cột đầu, nơi ghi xác suất từ mỗi chỗ ghé ở giữa về khu vườn. Cô nhân từng đôi số tương ứng rồi cộng lại. Với vườn quả thì vẫn hàng ấy, nhưng đi với cột của vườn quả.
 
-Bạn đã gặp cách đi này trong cuốn sách về đại số tuyến tính. Đó là tích của hai ma trận, và ở đây ma trận nhân với chính nó. Bảng cho một đêm là $P$, vậy bảng cho hai đêm là $P\cdot P$, viết là $P^2$.
+Ai đã đọc cuốn sách về đại số tuyến tính thì từng thấy cách tính này. Nó gọi là tích của hai bảng (hai ma trận), và ở đây bảng được nhân với chính nó. Bảng cho một đêm là $P$, vậy bảng cho hai đêm là $P\cdot P$, viết là $P^2$.
 
 ![Hình 3. Một hàng của bảng thứ nhất và một cột của bảng thứ hai làm thành một ô của tích.](figs/03-vi.svg)
 
-Bà Murloda muốn có cả bảng để treo tường. Cho gọn, hai bạn viết mọi số theo phần 144:
+Bà Murloda muốn có cả bảng để treo tường. Cho gọn, hai bạn quy đồng mọi số về mẫu 144:
 
-| Hai đêm, tính theo phần 144 | khu vườn | quán trà | gác diều | vườn quả | bến phà |
+| Hai đêm, tử số khi mẫu là 144 | khu vườn | quán trà | gác diều | vườn quả | bến phà |
 |---|---:|---:|---:|---:|---:|
 | **từ khu vườn** | 60 | 21 | 21 | 21 | 21 |
 | **từ quán trà** | 56 | 38 | 6 | 38 | 6 |
@@ -59,27 +59,27 @@ Bà Murloda muốn có cả bảng để treo tường. Cho gọn, hai bạn vi�
 
 Oliver từng xung phong làm một mình cho nhanh. "Bình phương thì là bình phương," cậu nói. Cậu lấy cái bảng cũ và bình phương từng số trong đó. Bà Murloda vốn không tin hàng nào mà bà chưa cộng thử. Bà đặt ngòi bút dưới hàng đầu. Một phần tư với bốn lần $\frac1{64}$ là $\frac5{16}$. Bà nhìn cậu qua vành kính và hỏi: thế mười một phần mười sáu còn lại thì con cọp ở đâu? Oliver ra đứng bên cửa sổ. Cậu nhìn khắp thành phố mà không thấy chỗ nào cho nó.
 
-Mỗi ô của $P^2$ là một tổng qua mọi nơi ghé ở giữa. Bình phương của một ô thì chẳng biết gì về những nơi ấy. Vậy phép thử ít tốn công nhất vẫn là cộng từng hàng.
+Cậu sai ở đâu? Với khu vườn, bình phương của cậu là $\frac14$, tức là đường đầu tiên trong năm đường, còn thiếu bốn đường kia. Với vườn quả, bình phương của cậu là $\frac1{64}$ và chẳng ứng với đường nào, vì nó đi bước từ khu vườn sang vườn quả hai lần liền. Cứ cộng thử cả hàng là lộ ngay những chỗ sai như thế.
 
 ::: {.verse}
 **Mười một phần mười sáu**
 
-| Ô nào cũng đem bình phương,
-| treo lên thấy thiếu, bà thương, bà cười:
-| "Năm phần có mặt đây rồi,
-| mười một phần nữa cọp ngồi chỗ nao?"
+| Ô nào cũng lấy bình phương,
+| treo lên, bà cộng, bà thương, bà cười:
+| "Năm phần có mặt, cháu ơi,
+| thế mười một nữa cọp ngồi ở đâu?"
 |
-| Tìm trong cồng, ngó gầm cao,
-| nhấc bình cà phê: chẳng vào bình đây.
-| Cọp đi vòng cả đêm ngày,
-| bốn đường quanh ấy, cháu này bỏ quên.
+| Tìm trong cồng, ngó gầm sâu,
+| mở nồi, nhấc ấm, dưới cầu thang cao.
+| Nó đi bốn ngả vòng vào,
+| cháu đem bỏ sót, lẽ nào cọp bay!
 :::
 
 ## Bốn đêm là hai lần hai đêm
 
 Giờ thì nguyện vọng của thầy hiệu trưởng cũng leo lên tới nơi. Nếu thứ Tư suôn sẻ, các lớp khác cũng muốn đến, vào thứ Sáu. Tức là bốn đêm kể từ thứ Hai này.
 
-Có phải vẽ hết mọi đường đi với ba nơi ghé ở giữa không? Với mỗi đích có tới $5\cdot5\cdot5=125$ đường. Nhưng bốn đêm là hai đêm rồi thêm hai đêm nữa. Ở giữa, sáng thứ Tư, con cọp ở một trong năm nơi. Bảng cho nửa đầu đã treo trên tường, và bảng cho nửa sau cũng chính là bảng ấy, vì quy tắc không hỏi hôm nay thứ mấy, cũng không hỏi trước đó có gì. Vậy lại chỉ cần một hàng và một cột:
+Có phải vẽ hết mọi đường đi với ba nơi ghé ở giữa không? Với mỗi đích có tới $5\cdot5\cdot5=125$ đường. Nhưng bốn đêm là hai đêm rồi thêm hai đêm nữa. Ở giữa, sáng thứ Tư, con cọp ở một trong năm nơi. Bảng cho nửa đầu đã treo trên tường, và bảng cho nửa sau cũng chính là bảng ấy, vì quy tắc không hỏi hôm nay thứ mấy, cũng không hỏi trước đó có gì. Thế là lại chỉ cần một hàng và một cột. Hàng của khu vườn có $60$ và bốn lần $21$. Cột đầu có $60$ và bốn lần $56$. Mà $\frac{56}{144}$ chính là $\frac7{18}$:
 
 $$\tfrac5{12}\cdot\tfrac5{12}+4\cdot\tfrac7{48}\cdot\tfrac7{18}=\tfrac{173}{432}\approx0{,}400$$
 
@@ -94,17 +94,17 @@ Alice tò mò lập một danh sách. Đây là xác suất gặp con cọp ở 
 
 ![Hình 4. Xác suất của khu vườn sau một đến bốn đêm, với hai nơi xuất phát. Thang đo bắt đầu từ 0,30.](figs/04-vi.svg)
 
-Hai hàng chạy lại gần nhau. Đến thứ Sáu thì cái tên của ngày thứ Hai gần như chẳng còn quan trọng nữa. Tạm để chuyện này ở đây, nhưng bạn nhớ giữ nó trong đầu cho đến truyện 12.7.
+Hai hàng chạy lại gần nhau. Đến thứ Sáu thì cái tên của ngày thứ Hai gần như chẳng còn quan trọng nữa. Ta sẽ trở lại chuyện này ở truyện 12.7.
 
 ## Khi không biết nó xuất phát từ đâu
 
-"Thế nếu bà không nhìn thấy dấu chân thì sao?" bà Murloda hỏi. Bà giở lại một ngày tháng Ba. Sáng hôm ấy ống nhòm bị ướt, và bà chỉ ghi được: "gác diều hoặc vườn quả, bên nào cũng như bên nào".
+"Thế nếu bà không nhìn thấy dấu chân thì sao?" bà Murloda hỏi. Bà giở lại một ngày tháng Ba. Sáng hôm ấy kính viễn vọng bị ướt, và bà chỉ ghi được: "gác diều hoặc vườn quả, bên nào cũng như bên nào".
 
-Khi ấy chính nơi xuất phát cũng là một hàng gồm năm xác suất, $(0;\ 0;\ \frac12;\ \frac12;\ 0)$. Xác suất của mỗi nơi vào sáng hôm sau lại là một tổng qua mọi nơi mà từ đó con cọp có thể tới. Vậy hàng này đứng bên trái bảng và được nhân với bảng:
+Khi ấy nơi xuất phát cũng được ghi bằng một hàng gồm năm xác suất, $(0;\ 0;\ \frac12;\ \frac12;\ 0)$. Xác suất của mỗi nơi vào sáng hôm sau lại là một tổng qua mọi nơi mà từ đó con cọp có thể tới. Khu vườn nhận $\frac12\cdot\frac13$ từ gác diều và $\frac12\cdot\frac13$ từ vườn quả, cộng lại là $\frac13$. Quán trà chỉ kề gác diều, nên nó nhận $\frac12\cdot\frac13=\frac16$. Đó là tích của hàng này với bảng, và hàng đứng bên trái:
 
 $$\bigl(0;\ 0;\ \tfrac12;\ \tfrac12;\ 0\bigr)\cdot P=\bigl(\tfrac13;\ \tfrac16;\ \tfrac16;\ \tfrac16;\ \tfrac16\bigr)$$
 
-Với $n$ đêm thì nhân $n$ lần. Trong chương này, hàng xác suất luôn đứng bên trái bảng.
+Với $n$ đêm thì nhân với bảng $n$ lần.
 
 ## Với con phà thì không được
 
@@ -112,9 +112,9 @@ Oliver vẫn còn cuốn sổ con phà từ buổi sáng, và cậu muốn tặn
 
 Người lái phà đọc xong thì hỏi mình làm sai chỗ nào, vì lần nào ông cũng ở bờ kia cả.
 
-Ông chẳng làm gì sai. Ở bước thứ hai, Oliver đã dùng hàng "giữa sông" như thể phà từ đâu tới cũng vậy. Với con cọp thì được phép, vì nó có tính chất Markov. Còn con phà ở giữa sông thì nhớ mình đang đi chiều nào. Bảng thì lúc nào cũng nhân được, nhưng chỉ với xích Markov thì cái tích mới nói đúng sự thật.
+Ông chẳng làm gì sai. Ở bước thứ hai, Oliver đã dùng hàng "giữa sông" như thể phà từ đâu tới cũng vậy. Với con cọp thì được phép, vì nó có tính chất Markov. Còn con phà ở giữa sông thì nhớ mình đang đi chiều nào. Bảng thì lúc nào cũng nhân được, nhưng chỉ với xích Markov ta mới tin được kết quả.
 
-![Hình 5. Nửa tiếng sau khi rời bờ phố. Cái tích nói một nửa và một nửa. Còn phà thì lần nào cũng ở bờ kia.](figs/05-vi.svg)
+![Hình 5. Nửa tiếng sau khi rời bờ phố. Tích hai bảng nói một nửa và một nửa. Còn phà thì lần nào cũng ở bờ kia.](figs/05-vi.svg)
 
 ## Con đường đã đi
 
@@ -128,18 +128,18 @@ Chẳng ai tính sai. Nếu phải chọn một nơi trước hai đêm thì khu
 **Bữa sáng trong vườn**
 
 | Hai đêm nữa cọp về đâu?
-| Đường quanh, đường thẳng, cộng vào với nhau.
-| Vườn hơn mấy chỗ trước sau,
-| ghế băng, mứt đỏ, cùng nhau ra vườn.
-| Sáng ra cỏ ướt đẫm sương,
-| cọp nằm vườn quả, tìm đường nào ra?
-| Tính không sai, cọp vẫn xa,
-| bánh ngon thì cứ thật thà mà ăn.
+| Quanh hay thẳng, tính từ đầu, cộng vào.
+| Khu vườn xác suất đứng cao,
+| ghế băng, mứt đỏ, ồn ào kéo ra.
+| Cỏ còn ướt đẫm sương sa,
+| cọp nằm vườn quả, cách ta bờ rào.
+| Bảng không sai. Có làm sao:
+| bánh mì còn đó, ngồi vào mà ăn!
 :::
 
-Cô bé vẫn nhìn tấm biển. Cô bé kể anh trai mình biết hết về con cọp. Anh ấy biết chắc là nó chỉ ra vườn quả vào thứ Tư, và thứ Năm thì không thể nào có nó ở đó.
+Cô bé vẫn nhìn tấm biển, rồi kể rằng anh trai mình biết hết về con cọp. Anh ấy biết chắc là nó chỉ ra vườn quả vào thứ Tư, và thứ Năm thì không thể nào có nó ở đó.
 
-Alice định nói rằng chuyện ấy vô lý. Rồi cô nghĩ đến một chiếc đồng hồ, và không còn chắc lắm. Có cuộc đi nào chỉ đến được một số nơi vào những ngày nhất định, hay không bao giờ đến được không?
+Alice định nói rằng chuyện ấy vô lý. Rồi cô nghĩ đến một chiếc đồng hồ, và không còn chắc lắm. Có khi nào một cuộc đi chỉ tới được vài nơi vào những ngày nhất định, thậm chí chẳng bao giờ tới?
 
 ## Bí mật toán học
 
@@ -164,7 +164,7 @@ Lý do của công thức thứ hai là công thức xác suất toàn phần �
 | Cộng qua nơi ghé ở giữa | Năm đường về khu vườn | Nhìn trước hai đêm |
 | Tích của hai bảng | Một hàng, một cột | Tính cho mọi nơi cùng một lúc |
 | Tổng của một hàng | Mười một phần mười sáu con cọp | Phát hiện ngay chỗ sai |
-| Chapman-Kolmogorov | Bốn đêm là hai lần hai đêm | Bước những bước dài |
+| Chapman-Kolmogorov | Bốn đêm là hai lần hai đêm | Đi một bước nhiều đêm |
 | Hàng xuất phát | "Gác diều hoặc vườn quả" | Tính tiếp dù chưa biết nơi xuất phát |
 
 ## Thử nghĩ xem

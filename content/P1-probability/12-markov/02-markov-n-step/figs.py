@@ -15,12 +15,12 @@ TEXT = {
                 'Bars for the ferry after half an hour: the product has one half at each bank, the boat is at the far bank', 'Six steps from two nights to many']),
     'vi': dict(
         places=['khu vườn', 'quán trà', 'gác diều', 'vườn quả', 'bến phà'], days=['thứ Hai', 'thứ Ba', 'thứ Tư'], total='tất cả', first='bảng thứ nhất', second='bảng thứ hai', cell='ô của tích',
-        start=['xuất phát từ khu vườn', 'xuất phát từ quán trà'], nights=['1 đêm', '2 đêm', '3 đêm', '4 đêm'], town='bờ phố', middle='giữa sông', far='bờ kia', product='cái tích', boat='con phà',
+        start=['xuất phát từ khu vườn', 'xuất phát từ quán trà'], nights=['1 đêm', '2 đêm', '3 đêm', '4 đêm'], town='bờ phố', middle='giữa sông', far='bờ kia', product='tích hai bảng', boat='con phà',
         road=[('Hai đêm', 'có một nơi ghé ở giữa'), ('Cộng các đường', '1/4 + 4 · 1/24 = 5/12'), ('Một hàng, một cột', 'P · P cho mọi nơi'), ('Tổng của một hàng', 'chỉ ra chỗ sai'), ('Bốn đêm', 'hai đêm, hai lần'),
               ('Con phà thì không', 'nó còn nhớ chiều đi')],
         titles=['Ba cột ghi các nơi của thứ Hai, thứ Ba, thứ Tư, có đường nối các bước có thể xảy ra và một dấu hỏi ở cuối', 'Năm đường từ khu vườn về khu vườn và ba đường từ khu vườn đến vườn quả, mỗi đường kèm xác suất',
                 'Hàng của khu vườn nhân với cột của khu vườn được năm phần mười hai', 'Hai đường gấp khúc cho xác suất của khu vườn sau một đến bốn đêm. Chúng lại gần nhau ở quanh 0,4',
-                'Các thanh cho con phà sau nửa tiếng: cái tích chia đều cho hai bờ, còn con phà thì ở bờ kia', 'Sáu bước từ hai đêm đến nhiều đêm']),
+                'Các thanh cho con phà sau nửa tiếng: tích hai bảng chia đều cho hai bờ, còn con phà thì ở bờ kia', 'Sáu bước từ hai đêm đến nhiều đêm']),
 }
 
 
