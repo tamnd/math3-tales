@@ -1,5 +1,5 @@
 """Pictures of tale 12.1: the arrows of the vanes and the ways of the feathers."""
-from math import cos, exp, pi, sin
+from math import cos, pi, sin
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
@@ -23,7 +23,7 @@ TEXT = {
         oliver="Oliver", feather="chiếc lông", pole="cột", start="chỗ thả", after="sau 1 phút", square="góc vuông",
         steady="gió (1; ½)", out="gió (x; y)", low="gió (x; −y)", area="diện tích 1", long_low=("hình chữ nhật", "dài ra", "và thấp xuống"),
         bowl="½(x² + y²)", saddle="½(x² − y²)", up="lên", down="xuống",
-        road=[("Một chong chóng", "một chỗ, một mũi tên"), ("Cả sườn núi", "quy tắc cho mọi mũi tên"), ("Một chiếc lông", "đến đâu hỏi gió ở đó"),
+        road=[("Một chiếc chong chóng", "một chỗ, một mũi tên"), ("Cả sườn núi", "quy tắc cho mọi mũi tên"), ("Một chiếc lông", "đến đâu hỏi gió ở đó"),
               ("Đường bay", "vận tốc = mũi tên tại chỗ"), ("Tìm thứ không đổi", "khoảng cách, hoặc x nhân y"), ("Một ngọn núi", "độ dốc cũng là trường")],
         t1="Sáu chỗ và ngọn gió ở mỗi chỗ", t2="Bốn mươi chín chong chóng và các mũi tên xoay quanh cột",
         t3="Oliver chạy thẳng về bắc, chiếc lông bay vòng quanh cột", t4="Đường dòng của ba ngọn gió", t5="Đường mức và gradient của một cái bát và một mặt yên ngựa",
@@ -46,6 +46,13 @@ def feather(s, x, y, turn=0, size=1.0):
           f'<path d="M-28 1L16 0M-8 0L-2 -6M-8 0L-2 5M2 0L8 -6M2 0L8 5" fill="none" stroke="{INK}" stroke-width="1.3"/></g>')
 
 
+def edge_numbers(s, p, num, a, b, below, left):
+    """The numbers of both axes at the edge of the map, where no arrow covers them."""
+    for i in range(a, b + 1):
+        s.text(p(i, 0)[0], p(0, a)[1] + below, num(i), GREY, size=14)
+        s.text(p(a, 0)[0] - left, p(0, i)[1] + 5, num(i), GREY, at='end', size=14)
+
+
 def head_on(s, points, k, colour):
     """An arrow head on a curve at point number k."""
     (x1, y1), (x2, y2) = points[k - 1], points[k]
@@ -56,9 +63,10 @@ def head_on(s, points, k, colour):
 def draw(lang, t, num):
     # 1. the places of the table
     s = Sheet(700, 476)
-    p = s.plane(250, 236, 62, (-3, 3), (-3, 3), names=(t["east"], t["north"]), num=num)
+    p = s.plane(250, 236, 62, (-3, 3), (-3, 3), names=(t["east"], t["north"]), numbers=False)
+    edge_numbers(s, p, num, -3, 3, 22, 10)
     for x, y in LEDGER:
-        wind_arrow(s, p, round_wind, x, y, 1, ORANGE if (x, y) == (2, 1) else BLUE, 3)
+        wind_arrow(s, p, round_wind, x, y, 1, BLUE, 3)
     for x, y in LEDGER:
         s.dot(*p(x, y), INK, 5)
     for (x, y), (dx, dy, at) in {(1, 0): (-8, -10, 'end'), (2, 0): (12, -10, 'start'), (2, 1): (12, 5, 'start'), (0, 2): (8, -12, 'start'), (-2, 0): (-10, -10, 'end')}.items():
@@ -74,7 +82,9 @@ def draw(lang, t, num):
 
     # 2. the whole map
     s = Sheet(700, 472)
-    p = s.plane(230, 236, 58, (-3, 3), (-3, 3), names=(t["east"], t["north"]), num=num)
+    p = s.plane(250, 236, 54, (-3, 3), (-3, 3), names=("", t["north"]), numbers=False)
+    edge_numbers(s, p, num, -3, 3, 62, 50)
+    s.text(462, 241, t["east"], at="start", size=15)
     for x in range(-3, 4):
         for y in range(-3, 4):
             s.dot(*p(x, y), GREY, 2.5)
@@ -82,21 +92,24 @@ def draw(lang, t, num):
     s.dot(*p(0, 0), INK, 6)
     s.text(600, 110, t["at"] + pair(t, num, 2, 0), size=15)
     s.dot(560, 290, GREY, 4)
-    s.arrow(560, 290, 560, 290 - 58 * 2, GREY, 2.5)
+    s.arrow(560, 290, 560, 290 - 54 * 2, GREY, 2.5)
     s.text(560, 314, t["true"], size=14)
     s.dot(645, 290, GREY, 4)
-    s.arrow(645, 290, 645, 290 - 58 / 2, BLUE, 2.5)
+    s.arrow(645, 290, 645, 290 - 54 / 2, BLUE, 2.5)
     s.text(645, 334, t["quarter"], size=14)
     s.save("02", lang, t["t2"])
 
     # 3. Oliver and the feather
     s = Sheet(700, 480)
-    p = s.plane(290, 245, 88, (-2, 2), (-2, 2), names=(t["east"], t["north"]), num=num)
+    p = s.plane(290, 245, 88, (-2, 2), (-2, 2), names=(t["east"], t["north"]), numbers=False)
+    edge_numbers(s, p, num, -2, 2, 40, 14)
     s.ring(*p(0, 0), 2 * 88, colour=GREY)
     for k in range(12):
+        if k == 2:  # here is the feather with its own arrow
+            continue
         x, y = round_feather(k * pi / 6)
         wind_arrow(s, p, round_wind, x, y, 1 / 4, BLUE, 2.5)
-    s.arrow(*p(2, 0), *p(2, 2), ORANGE, 3, '8 6')
+    s.arrow(p(2, 0)[0] + 9, p(2, 0)[1] - 4, p(2, 2)[0] + 9, p(2, 2)[1], ORANGE, 3, '8 6')
     s.add(kit.person("oliver", p(2, 2)[0] + 34, p(2, 2)[1] + 78, .8, look=-1))
     s.text(p(2, 2)[0] + 56, p(2, 2)[1] + 32, t["oliver"], at='start', size=15)
     x, y = round_feather(1)
@@ -108,7 +121,7 @@ def draw(lang, t, num):
     s.dot(*p(0, 0), INK, 6)
     s.text(p(0, 0)[0] - 10, p(0, 0)[1] - 12, t["pole"], at='end', size=15)
     s.dot(*p(*PILLOW), INK, 5)
-    s.text(p(2, 0)[0] + 10, p(2, 0)[1] - 12, t["start"], at='start', size=15)
+    s.text(p(2, 0)[0] + 10, p(2, 0)[1] + 28, t["start"], at='start', size=15)
     feather(s, *p(x, y), -150, .9)
     s.text(p(1, 2.1)[0], p(1, 2.1)[1], t["feather"], at='start', size=15)
     s.save("03", lang, t["t3"])
@@ -141,9 +154,6 @@ def draw(lang, t, num):
     pts = [p(*low_feather(i * .0313)) for i in range(51)]
     s.curve(pts, INK, 3)
     head_on(s, pts, 24, INK)
-    other = [p(1.2 * exp(i * .0125), 2 * exp(-i * .0125)) for i in range(41)]
-    s.curve(other, GREY, 2)
-    head_on(s, other, 25, GREY)
     s.dot(*p(*LOW_START), ORANGE, 5)
     s.text(p(.5, 2)[0] + 10, p(.5, 2)[1] + 2, pair(t, num, .5, 2).replace("0.5", "½").replace("0,5", "½"), at='start', size=14)
     s.text(p(2, .5)[0] - 4, p(2, .5)[1] - 18, pair(t, num, 2, .5).replace("0.5", "½").replace("0,5", "½"), at='middle', size=14)

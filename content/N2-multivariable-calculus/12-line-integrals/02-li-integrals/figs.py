@@ -9,7 +9,7 @@ TEXT = {
     "en": dict(
         sep=",", wind="wind", walk="walk", along="along the way", across="across", gives="gives", long="length of the walk: 5", push="length of the shadow: 2.2",
         east="x", north="y", piece="piece", sum="sum", pole="pole", vane="vane", straight="straight", bent="bent", prof="Professor Abel", oliver="Oliver",
-        time="t", rate="wind · velocity", before="here the straight way is ahead", fence="The fence on the map", flat="Rolled out flat", length="length along the fence", high="height", area="area π + 1",
+        time="t", rate="wind · velocity", before="here the straight way is ahead", fence="The fence on the map", flat="Rolled out flat", length="length along the fence, in metres", high="height, in metres", area="area π + 1",
         road=[("A straight step", "wind · step"), ("Three signs", "behind, ahead, across"), ("Many pieces", "the mistake stays small"),
               ("An integral", "wind · velocity, added"), ("Two ways", "5/6 and 13/15"), ("A fence", "height · length")],
         t1="One wind and four walks", t2="The shadow of the wind on a slanting walk", t3="A walk in four pieces, each with the wind at its middle",
@@ -17,12 +17,14 @@ TEXT = {
     "vi": dict(
         sep=";", wind="gió", walk="đường đi", along="dọc đường", across="ngang đường", gives="cho", long="đường dài 5", push="bóng dài 2,2",
         east="x", north="y", piece="khúc", sum="tổng", pole="cột", vane="chong chóng", straight="đường thẳng", bent="đường cong", prof="Giáo sư Abel", oliver="Oliver",
-        time="t", rate="gió · vận tốc", before="đoạn này đường thẳng được nhiều hơn", fence="Hàng rào trên bản đồ", flat="Trải phẳng ra", length="độ dài dọc hàng rào", high="chiều cao", area="diện tích π + 1",
-        road=[("Một bước thẳng", "gió · bước đi"), ("Ba thứ dấu", "sau lưng, trước mặt, ngang"), ("Cắt nhiều khúc", "sai số vẫn nhỏ"),
+        time="t", rate="gió · vận tốc", before="đoạn này đường thẳng được nhiều hơn", fence="Hàng rào trên bản đồ", flat="Trải phẳng ra", length="độ dài dọc hàng rào, mét", high="chiều cao, mét", area="diện tích π + 1",
+        road=[("Một bước thẳng", "gió · bước đi"), ("Cộng, trừ, bằng 0", "sau lưng, trước mặt, ngang"), ("Cắt nhiều khúc", "sai số vẫn nhỏ"),
               ("Một tích phân", "cộng gió · vận tốc"), ("Hai con đường", "5/6 và 13/15"), ("Hàng rào", "chiều cao · chiều dài")],
         t1="Một ngọn gió và bốn đoạn đường", t2="Bóng của gió trên đoạn đường chéo", t3="Con đường cắt bốn khúc, mỗi khúc lấy gió ở giữa",
         t4="Đường thẳng và đường cong trong cùng một ngọn gió", t5="Hai đồ thị theo thời gian và phần diện tích phía dưới", t6="Hàng rào trên một phần tư đường tròn, và hàng rào trải phẳng", t7="Con đường đã đi"),
 }
+
+GREEN = '#5b8c3a'  # the bent way: blue is the wind in every picture of this tale
 
 
 def pair(t, num, x, y):
@@ -110,25 +112,26 @@ def draw(lang, t, num):
             x, y = i / 4, j / 4
             w = bent_wind(x, y)
             if i or j:
-                s.arrow(*p(x, y), *p(x + w[0] / 4, y + w[1] / 4), GREY, 1.6, head=8)
+                s.arrow(*p(x, y), *p(x + w[0] / 4, y + w[1] / 4), BLUE, 1.6, head=8)
     s.curve([p(*straight(i / 40)) for i in range(41)], ORANGE, 4)
-    s.curve([p(*parabola(i / 40)) for i in range(41)], BLUE, 4)
-    for k, (name, colour) in enumerate((("straight", ORANGE), ("bent", BLUE), ("wind", GREY))):
+    s.curve([p(*parabola(i / 40)) for i in range(41)], GREEN, 4)
+    for k, (name, colour) in enumerate((("straight", ORANGE), ("bent", GREEN), ("wind", BLUE))):
         s.line(556, 100 + 30 * k, 586, 100 + 30 * k, colour, 4 if k < 2 else 1.6)
         s.text(596, 105 + 30 * k, t[name], at='start', size=15)
     s.dot(*p(0, 0), INK, 6)
     s.dot(*p(1, 1), INK, 6)
     s.text(p(0, 0)[0] - 22, p(0, 0)[1] - 12, t["pole"], at='end', size=15)
-    s.add(kit.person("abel", 620, 410, .9, look=-1), kit.person("oliver", 90, 210, .8))
-    s.rect(586, 284, 14, 122, '#b08a5b', INK, 1.2)
-    s.dot(590, 348, ORANGE, 3)
-    s.text(620, 442, t["prof"], size=14)
-    s.text(90, 236, t["oliver"], size=14)
+    s.add(kit.person("abel", 80, 250, .9, look=1), kit.person("oliver", 610, 410, .8, look=-1))
+    s.rect(104, 124, 14, 122, '#b08a5b', INK, 1.2)
+    s.line(574, 356, 590, 356, ORANGE, 5)  # the handle that has come off
+    s.line(576, 350, 576, 362, ORANGE, 4)
+    s.text(80, 276, t["prof"], size=14)
+    s.text(610, 436, t["oliver"], size=14)
     s.save("04", lang, t["t4"])
 
     # 5. the two rates
     s = Sheet(700, 400)
-    for k, (f, name, colour, total) in enumerate(((straight_rate, "straight", ORANGE, "5/6"), (bent_rate, "bent", BLUE, "13/15"))):
+    for k, (f, name, colour, total) in enumerate(((straight_rate, "straight", ORANGE, "5/6"), (bent_rate, "bent", GREEN, "13/15"))):
         p = s.plane(70 + 340 * k, 348, 230, (0, 1), (0, 3), names=("t", ""), unit_y=82, num=num)
         pts = [p(i / 40, float(f(i / 40))) for i in range(41)]
         s.poly([p(0, 0), *pts, p(1, 0)], fill=colour, opacity=.18)

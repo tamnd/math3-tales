@@ -7,9 +7,9 @@ by: "A feather, somewhere above the third vane"
 
 The reader of the wind vanes hung her pillow on a vane to air it, because a vane was the nearest thing with a point. This is a mistake that one makes once with every pillow. The vane turned, the seam gave way, and the feathers came out one by one and looked at the view.
 
-She lives on a bare slope above the last fields. Forty-nine vanes stand there in seven straight rows, a hundred metres apart, and every morning she walks from vane to vane and writes down what each of them says. Alice and Oliver had come to see this. Instead they saw a pillow that was getting thinner.
+She lives on a bare slope above the last fields. Forty-nine vanes stand there in seven straight rows, a hundred metres apart. These vanes have no turning wings. Each is only an arrow on a pin, and it points where the wind is blowing to. A little plate on a spring hangs beside it and shows how strong the wind is. Every morning she walks from vane to vane and writes both down. Alice and Oliver had come to see this. Instead they saw a pillow that was getting thinner.
 
-Oliver took the empty end of the pillowcase and promised to bring the feathers back. The vane with the pillow pointed north, so he ran north, two hundred metres in one minute. He arrived out of breath and held the pillowcase open. He waited, and not one feather came.
+Oliver took the empty end of the pillowcase and promised to bring the feathers back. The vane with the pillow pointed north, so he ran north, two hundred metres in one minute. He held the pillowcase open and waited, and not one feather came.
 
 Where does a feather go, when the wind is a different one at each place?
 
@@ -17,7 +17,7 @@ Where does a feather go, when the wind is a different one at each place?
 
 In the middle of the slope stands a pole. From there the reader counts hundreds of metres, $x$ to the east and $y$ to the north. The pole is at $(0,0)$, and the pillow was hanging at $(2,0)$, two hundred metres east of it.
 
-What a vane says she also writes as two numbers, one for the east and one for the north. They tell how many hundreds of metres a light thing would be carried in one minute, if it met the same wind all the way. This is a part of her page for that morning.
+The wind at a vane she also writes as two numbers, one for the east and one for the north. They tell how many hundreds of metres a light thing would be carried in one minute, if it met the same wind all the way. This is a part of her page for that morning.
 
 | Place | Wind there | In words |
 |---|---|---|
@@ -32,21 +32,21 @@ What a vane says she also writes as two numbers, one for the east and one for th
 
 Alice read the page twice and found the rule behind it: the two numbers of the place change their seats, and the new first one changes its sign. At the place $(x,y)$ the wind is $(-y,x)$. The rule also gives an arrow for each place between the vanes.
 
-Such a rule is called a **vector field**: it gives one arrow to every place of a region. Nothing grows in this kind of field. The word only says that the whole region is covered. One writes $F$ for the field and $F(x,y)=(-y,x)$ for the arrow at the place $(x,y)$. At the pole the arrow is $(0,0)$, and that is an arrow too, though it is hard to draw.
+Such a rule is called a **vector field**: it gives one arrow to every place of a region. The word field only says that the whole region is covered. One writes $F$ for the field and $F(x,y)=(-y,x)$ for the arrow at the place $(x,y)$. At the pole the arrow is $(0,0)$.
 
-If one draws all forty-nine arrows in their true length, they lie across each other like spilled matches. So on the map every arrow is drawn at one quarter of its length. The factor is the same for all of them, and one can still see where the wind is twice as strong.
+If one draws all forty-nine arrows in their true length, they lie across each other like spilled matches. So on the map every arrow is drawn at one quarter of its length, and one can still see where the wind is twice as strong.
 
 ![Figure 2. The whole map of that morning. All arrows are drawn at one quarter of their length. Far from the pole the wind is strong, and near the pole it is weak.](figs/02-en.svg)
 
 ## Where the feathers went
 
-Oliver had trusted the arrow at $(2,0)$. That arrow was right, but only at its own place. A moment later the feather was a little farther north, and at that place the wind already blew a little to the west. At the next place it blew still more to the west. While Oliver stood at $(2,2)$, the first feather was almost a hundred metres away from him and was leaving to the left.
+Oliver had trusted the arrow at $(2,0)$. That arrow was right, but only at its own place. A moment later the feather was a little farther north, and at that place the wind already blew a little to the west. While Oliver stood at $(2,2)$, the first feather was almost a hundred metres away from him and was leaving to the left.
 
 Look from the pole to the feather. The line of sight is the arrow $(x,y)$, and the wind there is $(-y,x)$. Their product is
 
 $$x\cdot(-y)+y\cdot x=0,$$
 
-and the product 0 means a right angle (Chapter 1). So the wind pushes the feather neither away from the pole nor towards it. One can check this with the square of the distance, $x^2+y^2$. It changes at the speed $2x\cdot x'+2y\cdot y'$, where the dash means "how fast this number changes". The feather does what the wind says, so $x'=-y$ and $y'=x$, and the speed is $-2xy+2xy=0$. The distance stays what it was. The feather goes round in a circle.
+and the product 0 means a right angle (Chapter 1). So the wind pushes the feather neither away from the pole nor towards it. Check it with the square of the distance, $x^2+y^2$. It changes at the speed $2x\cdot x'+2y\cdot y'$, where the dash means "how fast this number changes". The feather does what the wind says, so $x'=-y$ and $y'=x$, and the speed is $-2xy+2xy=0$. The distance stays what it was. The feather goes round in a circle.
 
 ![Figure 3. Oliver ran straight on with the first arrow. The feather met a new arrow at each place and went round the pole. The blue arrows are drawn shorter than they are.](figs/03-en.svg)
 
@@ -73,24 +73,24 @@ Alice had meanwhile sat down in the grass beside the vane at $(2,0)$. After a li
 ::: {.verse}
 **To a Person with a Pillowcase**
 
-| Don't chase a feather through the air.
-|     It never goes for long
-| The way the arrow pointed where
-|     It started. You'd be wrong.
+| The arrow at the starting place
+|     Is right, but only there.
+| So do not give a feather chase
+|     Along it through the air.
 |
 | It asks each arrow on its track
-|     Which way it ought to blow.
+|     Which way the wind will blow.
 | If all the arrows lead it back,
 |     Sit down, and let it go.
 :::
 
 ## Three other mornings
 
-The reader was glad about her pillow and unhappy about the seam. Alice asked to see the pages of some other mornings before anybody put a pillow on a vane again.
+The reader was glad about her pillow and unhappy about the seam. Alice asked to see the pages of some other mornings.
 
 On the first page the wind was $(1,\frac12)$ at all places. Here Oliver's way of thinking is right, and a feather goes straight on for ever.
 
-On the second page the wind at $(x,y)$ was $(x,y)$, the line of sight itself. So a feather goes straight away from the pole. The speed at which its distance grows is the distance. In one direction we know this from N1: such a number grows like $e^t$, by the factor $e\approx2.72$ in each minute. After $2\pi$ minutes, when the round wind brings a feather home, this wind would have carried it from 200 metres to about 107 kilometres, if it blows by the same rule so far out.
+On the second page the wind at $(x,y)$ was $(x,y)$, the line of sight itself. So a feather goes straight away from the pole. The speed at which its distance grows is the distance itself. We know such numbers from N1: they grow like $e^t$, by the factor $e\approx2.72$ in each minute. After $2\pi$ minutes this wind would have carried a feather from 200 metres to about 107 kilometres, if it blows by the same rule so far out.
 
 On the third page the wind was $(x,-y)$. A feather goes away from the middle to the east and at the same time comes down from the north. Let one go at $(\frac12,2)$. The first number doubles in about 0.69 minutes, because $e^{0.69}$ is about 2, and the second one halves in the same time.
 
@@ -108,39 +108,39 @@ The product does not change, and not only at these three moments. Its speed is $
 
 ## What one can ask such a map
 
-Oliver now had a great respect for the map and wanted to ask it everything. Some questions are too large for it.
+Oliver now wanted to ask the map everything.
 
 | Question | Answer |
 |---|---|
 | Does each place have its own flow line? | Yes, exactly one, if $P$ and $Q$ in $F=(P,Q)$ have partial derivatives without jumps. |
 | How long can one follow it? | Some time for certain, but the map does not promise for ever. |
 | Does the drawn line tell the time? | No. With $(-2y,2x)$ a feather runs on the same circle, and the round takes 3.14 minutes. |
-| And if the wind changes during the walk? | Then this map is too small. It knows one arrow for each place and no clock. |
+| And if the wind changes during the walk? | Then this map is not enough, because it has only one arrow for each place. |
 
-The first two answers we take on trust. One sees a part of the reason: where two flow lines cross, one arrow would have to send the same feather in two directions. But two lines could also touch gently and part again, and it takes a theorem about differential equations to exclude this. It is the theorem of Picard and Lindelöf, and its proof belongs in a book about such equations.
+The first two answers we take on trust. One sees a part of the reason: where two flow lines cross, one arrow would have to send the same feather in two directions. But two lines could also touch gently and part again. The theorem of Picard and Lindelöf excludes this, and its proof belongs in a book about differential equations.
 
 Not every vector field is a wind. In Chapter 4 every place of a mountain had its **gradient**: an arrow $\nabla f$ that points up the steepest way and stands at a right angle to the contour line. So every smooth mountain $f$ gives a field. The round bowl with the height $\frac12(x^2+y^2)$ has the slopes $x$ to the east and $y$ to the north, and its arrows are those of the second page. The third page belongs to the saddle $\frac12(x^2-y^2)$. A feather that follows such arrows always climbs, because the arrow points uphill at every place where it is not zero.
 
-![Figure 5. Two hills from above. The thin lines are contour lines, and the arrows are the gradients. Everywhere the arrow is at a right angle to the contour line.](figs/05-en.svg)
+![Figure 5. A bowl and a saddle from above. The thin lines are contour lines, and the arrows are the gradients. Everywhere the arrow is at a right angle to the contour line.](figs/05-en.svg)
 
 ## The road so far
 
 ![Figure 6. From one vane to the whole way of a feather.](figs/06-en.svg)
 
-In the evening the reader counted her feathers, and one was missing. Alice found it at the foot of the pole. It had fallen down there in the morning, at the one place with the arrow $(0,0)$, and it had not moved all day.
+In the evening the reader counted her feathers, and one was missing. Alice found it at the foot of the pole. It had slipped out early in the morning, when the reader carried the pillow past the pole on her way to the vane. At $(0,0)$ there was no wind, and it had not moved all day.
 
 ::: {.verse}
 **Four Mornings**
 
-| The first wind brought the feathers back,
-|     The second blew them straight.
-| The third one left an empty sack,
-|     And we were left to wait.
+| One wind goes round, and all come back.
+|     One blows them straight ahead.
+| One drives them out on every track,
+|     And faster as they spread.
 |
-| The fourth one made them sink and slide
+| The fourth one makes them sink and slide
 |     Along a bending lane,
-| And east times north, when multiplied,
-|     Came out the same again.
+| Where east times north, when multiplied,
+|     Comes out the same again.
 :::
 
 A feather goes where the wind goes. A person has shoes and a will of his own, and he crosses the wind in any direction he likes. Sometimes it pushes him from behind, sometimes it stands in his way. How much does the wind give him on his whole walk?

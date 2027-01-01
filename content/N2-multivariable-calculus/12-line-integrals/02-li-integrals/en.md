@@ -30,9 +30,9 @@ But the professor does not always go where the wind goes. When he walks east, on
 
 ![Figure 1. The same wind, blue, and four walks, orange. The number tells what the wind gives on the walk.](figs/01-en.svg)
 
-All four walks meet the same wind, and no two of them get the same. On the last one the wind blows exactly across the way. It is as strong as before, and it gives nothing.
+All four walks meet the same wind, and no two of them get the same. On the last one the wind blows exactly across the way. It is as strong as before and gives nothing.
 
-Now a slanting walk: $(4,3)$, which is 500 metres long. Alice let the professor go 400 metres east and then 300 north, and she wrote $8+3=11$. On the slanting line itself he gets the same. Let the wind cast a shadow on the way, straight down on the line: the shadow is the part of the push that goes along. It has the length 2.2, and $2.2\cdot5=11$.
+Now a slanting walk: $(4,3)$, which is 500 metres long. Alice let the professor go 400 metres east and then 300 north, and she wrote $8+3=11$. On the slanting line itself he gets the same. Let the wind cast a shadow on the way, straight down on the line: the shadow is the part of the push that goes along. How long is it? One step of length 1 on this way is $(\frac45,\frac35)$, a fifth of $(4,3)$, and along it the wind pushes with $2\cdot\frac45+1\cdot\frac35=2.2$. That is the shadow, and $2.2\cdot5=11$.
 
 ![Figure 2. The walk (4, 3). Only the part of the wind along the way counts, the shadow of the blue arrow. The part across gives nothing.](figs/02-en.svg)
 
@@ -43,15 +43,15 @@ $$F\cdot d=2\cdot4+1\cdot3=11.$$
 ::: {.verse}
 **The Two Columns**
 
-| The wind that meets you from behind
-|     Goes down as plus, my dear.
-| The wind ahead is less inclined
-|     To help you: minus here.
+| The wind that pushes from behind
+|     Is written down as plus.
+| The wind ahead is not so kind:
+|     It takes the same from us.
 |
-| And if it blows across your way
-|     With all the strength it knew,
-| The ledger has for it today
-|     A nought, and so have you.
+| And if it blew across the way,
+|     However strong it grew,
+| The ledger has no more to say
+|     Than nought for me and you.
 :::
 
 ## A wind that is not the same twice
@@ -75,11 +75,11 @@ So the sums run to one number. With a clock one finds it without cutting. Let th
 
 $$\int_0^1(t^2+t)\,dt=\tfrac13+\tfrac12=\tfrac56\approx0.833.$$
 
-This number is called the **line integral** of the wind along the path. It is written $\int F\cdot d\mathbf r$, where $d\mathbf r$ reminds us of the small step. If $F$ is a force, as the push on our door, it is called the **work** of the force. This work has nothing to do with the professor's trouble. He may sweat a great deal for the number 0.
+This number is called the **line integral** of the wind along the path. It is written $\int F\cdot d\mathbf r$, where $d\mathbf r$ reminds us of the small step. If $F$ is a force, as the push on our door, it is called the **work** of the force. It does not measure the professor's trouble. He may sweat a great deal while the work of the wind is 0.
 
 ## The bent path gets more
 
-There is also a footpath from the pole to the same vane. It follows the curve $y=x^2$, first flat and then steep. Oliver went there with the handle of the door, which had come off. He goes by the same four steps as the professor.
+There is also a footpath from the pole to the same vane. It follows the curve $y=x^2$, first flat and then steep. Oliver went there with the handle of the door, which had come off. The ledger counts every walker as if he carried the whole door, and both ways are calculated in the same four steps.
 
 | Step | The straight way | The bent way |
 |---|---|---|
@@ -88,14 +88,14 @@ There is also a footpath from the pole to the same vane. It follows the curve $y
 | 3. Wind there, times velocity | $(t^2,t)\cdot(1,1)=t^2+t$ | $(t^4,t)\cdot(1,2t)=t^4+2t^2$ |
 | 4. Add from 0 to 1 | $\frac13+\frac12=\frac56$ | $\frac15+\frac23=\frac{13}{15}$ |
 
-Now $\frac56=\frac{25}{30}$ and $\frac{13}{15}=\frac{26}{30}$. The bent path gets $\frac1{30}$ more, although it has the same two ends and the same wind blows over the same slope. The straight path is the shortest, and here the shortest gets less. Alice looked at some moments to see where the difference comes from.
+Now $\frac56=\frac{25}{30}$ and $\frac{13}{15}=\frac{26}{30}$. The bent path gets $\frac1{30}$ more, although it has the same two ends and the same wind blows over the same slope. Alice looked at some moments to see where the difference comes from.
 
 | Time $t$ | 0 | $\frac14$ | $\frac12$ | $\frac34$ | 1 |
 |---|---:|---:|---:|---:|---:|
 | straight, $t^2+t$ | 0 | 0.31 | 0.75 | 1.31 | 2 |
 | bent, $t^4+2t^2$ | 0 | 0.13 | 0.56 | 1.44 | 3 |
 
-In the first part the straight way is ahead. In the last part the bent way goes north, where the wind is strong, and there it gains more than it has lost.
+At first the straight way gets more at the same moment, and later the bent way. To find the reason, look at both ways when they have come equally far north, at the same $y$. The straight way is then at $x=y$, and the bent way at $x=\sqrt y$, which is farther east. The push to the north is $x$, so the bent way has more of it at every $y$: at $y=\frac14$ it is $\frac12$ against $\frac14$. On its way north it gets $\frac23$, and the straight way only $\frac12$. On the way east the push is $y^2$, and there the bent way, which lies farther south, gets less: $\frac15$ against $\frac13$. It wins $\frac16$ and loses $\frac2{15}$, and $\frac1{30}$ is left.
 
 ![Figure 4. Two ways from the pole to the vane, with the wind at some places, drawn at a quarter of its length.](figs/04-en.svg)
 
@@ -105,17 +105,17 @@ If a path has a corner, it has no velocity there. One then calculates each smoot
 
 A round walk is possible too. In the round wind $(-y,x)$ let the door go once round the pole at the distance 1, against the clock. At this distance the arrows have the length 1 and point along the circle. The way is $2\pi$ long, so the wind gives $1\cdot2\pi$. In the wind $(x,y)$, which blows straight away from the pole, the same round gives 0. It was windy all the way, but the wind was always square to the steps.
 
-A bound costs no integral at all. On the straight way the strongest wind was $\sqrt2$, at the vane, and the way is $\sqrt2$ long. So no clock and no calculation could bring the sum above $\sqrt2\cdot\sqrt2=2$, or below $-2$.
+How large a sum can be at most, one sees without any integral. On the straight way the strongest wind was $\sqrt2$, at the vane, and the way is $\sqrt2$ long. So the sum cannot be above $\sqrt2\cdot\sqrt2=2$, or below $-2$.
 
 ## The fence has no direction
 
-In the evening the reader was painting a fence. It stands on a quarter of a circle of radius 2, from $(2,0)$ to $(0,2)$, and at the place $(x,y)$ it is $1+\frac{xy}4$ high. To know how much paint she needs, she also cuts a way into pieces and adds. But a piece counts with its height times its length, and nobody asks where the piece points to.
+In the evening the reader was painting the fence of her garden. Here the numbers are metres. The fence stands on a quarter of a circle of radius 2, from $(2,0)$ to $(0,2)$, and at the place $(x,y)$ it is $1+\frac{xy}4$ metres high. To know how much paint she needs, she also cuts a way into pieces and adds. But a piece counts with its height times its length, and nobody asks where the piece points to.
 
-Take $(2\cos t,2\sin t)$ with $t$ from 0 to $\frac\pi2$. The speed is 2, so the time $\Delta t$ makes $2\,\Delta t$ of fence, and the height is $1+\cos t\sin t$. The area is
+Take $(2\cos t,2\sin t)$ with $t$ from 0 to $\frac\pi2$. The speed is 2, so the time $\Delta t$ makes $2\,\Delta t$ of fence, and the height is $1+\cos t\sin t$. The area in square metres is
 
 $$\int_0^{\pi/2}(1+\cos t\sin t)\cdot2\,dt=\pi+1\approx4.14.$$
 
-![Figure 6. The fence on the map and the same fence rolled out flat. Its area is π + 1, from whichever end one paints.](figs/06-en.svg)
+![Figure 6. The fence on the map and the same fence rolled out flat. Its area is π + 1 square metres, from whichever end one paints.](figs/06-en.svg)
 
 Here the small length is written $ds$, and the sum is $\int f\,ds$, the line integral of a function. It serves for lengths, for the areas of fences and for the weight of a wire. For a wind one needs the other kind, because there the direction counts.
 

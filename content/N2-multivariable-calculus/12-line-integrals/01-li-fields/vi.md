@@ -5,9 +5,9 @@ quote: "Tôi sinh ra để nằm dưới một cái tai. Chẳng ai dặn trư�
 by: "Một chiếc lông, đang bay qua chong chóng thứ ba"
 ---
 
-Người đọc chong chóng gió đem gối ra phơi, và treo luôn lên một chiếc chong chóng, vì quanh đó chẳng có gì khác để treo. Với mỗi chiếc gối, người ta chỉ dại như thế được một lần. Chong chóng xoay, đường chỉ bục ra, và từng chiếc lông chim thò đầu ra ngắm cảnh.
+Bác đọc chong chóng gió một hôm đem gối ra phơi, rồi treo luôn lên một chiếc chong chóng, vì quanh đó chẳng có gì khác để treo. Với mỗi chiếc gối, người ta chỉ dại như thế được một lần. Chong chóng xoay, đường chỉ bục ra, và từng chiếc lông chim thò đầu ra ngắm cảnh.
 
-Bác sống trên một sườn núi trống, phía trên những thửa ruộng cuối cùng. Ở đó có bốn mươi chín chiếc chong chóng gió đứng thành bảy hàng thẳng, chiếc nọ cách chiếc kia một trăm mét. Sáng nào bác cũng đi hết lượt, chong chóng chỉ hướng nào, gió mạnh đến đâu, bác ghi hết vào sổ. Cô bé Alice và cậu Oliver lên đây để xem việc ấy, nhưng thứ hai bạn thấy đầu tiên lại là một chiếc gối đang xẹp dần.
+Bác sống trên một sườn núi trống, phía trên những thửa ruộng cuối cùng. Ở đó có bốn mươi chín chiếc chong chóng gió đứng thành bảy hàng thẳng, chiếc nọ cách chiếc kia một trăm mét. Loại chong chóng này không có cánh quay, chỉ có một mũi tên xoay theo gió: gió thổi về phía nào, mũi tên chỉ về phía ấy. Bên cạnh treo một tấm bản nhỏ gắn lò xo, cho biết gió mạnh đến đâu. Sáng nào bác cũng đi hết lượt và ghi cả hai thứ vào sổ. Cô bé Alice và cậu Oliver lên đây để xem việc ấy, nhưng vừa đến nơi, hai bạn lại thấy một chiếc gối đang xẹp dần.
 
 Oliver cầm cái vỏ gối, hứa sẽ đem lông về. Chiếc chong chóng treo gối chỉ về hướng bắc, nên cậu chạy về hướng bắc, hai trăm mét trong một phút. Tới nơi, cậu vừa thở vừa giăng miệng vỏ gối ra chờ. Chờ mãi mà không có lấy một chiếc lông.
 
@@ -32,9 +32,9 @@ Gió ở mỗi chiếc chong chóng, bác cũng ghi bằng hai số, một số 
 
 Alice đọc trang sổ hai lần thì thấy quy luật: hai số chỉ chỗ đứng đổi chỗ cho nhau, rồi số đứng trước đổi dấu. Tại $(x;\ y)$ gió là $(-y;\ x)$. Nhờ quy luật ấy, những chỗ nằm giữa các chong chóng cũng có mũi tên.
 
-Một quy tắc như thế gọi là **trường vector**: mỗi chỗ trong một vùng ứng với một mũi tên. Chữ "trường" ở đây không phải trường học, mà gần với chữ "trường" trong "quảng trường", chỉ cả một khoảng rộng. Ta viết $F$ cho cả trường, và $F(x;\ y)=(-y;\ x)$ cho mũi tên tại $(x;\ y)$. Ở chân cột, mũi tên là $(0;\ 0)$. Đó cũng là một mũi tên, tuy hơi khó vẽ.
+Một quy tắc như thế gọi là **trường vector**: mỗi chỗ trong một vùng ứng với một mũi tên. Chữ "trường" ở đây không phải trường học, mà gần với chữ "trường" trong "quảng trường", chỉ cả một khoảng rộng. Ta viết $F$ cho cả trường, và $F(x;\ y)=(-y;\ x)$ cho mũi tên tại $(x;\ y)$. Ở chân cột, mũi tên là $(0;\ 0)$.
 
-Nếu vẽ cả bốn mươi chín mũi tên đúng độ dài thật, chúng sẽ nằm chồng lên nhau như que diêm đổ ra bàn. Vì vậy trên bản đồ, mũi tên nào cũng được vẽ bằng một phần tư độ dài thật. Mọi mũi tên cùng thu nhỏ như nhau, nên nhìn vẫn biết chỗ nào gió mạnh gấp đôi chỗ nào.
+Nếu vẽ cả bốn mươi chín mũi tên đúng độ dài thật, chúng sẽ nằm chồng lên nhau như que diêm đổ ra bàn. Vì vậy trên bản đồ, mũi tên nào cũng được vẽ bằng một phần tư độ dài thật. Nhìn vào vẫn biết chỗ nào gió mạnh gấp đôi chỗ nào.
 
 ![Hình 2. Cả bản đồ gió sáng hôm ấy. Mũi tên nào cũng vẽ bằng một phần tư độ dài thật. Càng xa cột gió càng mạnh.](figs/02-vi.svg)
 
@@ -74,8 +74,8 @@ Trong lúc ấy Alice đã ngồi xuống bãi cỏ cạnh chiếc chong chóng 
 **Gửi người cầm vỏ gối**
 
 | Lông bay, chớ chạy theo sau,
-| Mũi tên một chỗ, biết đâu muôn phương.
-| Mỗi nơi mỗi gió chủ trương,
+| Mũi tên một chỗ, biết đâu dặm trường.
+| Mỗi nơi gió rẽ một phương,
 | Lông nghe từng chỗ, vẽ đường thành cong.
 | Nếu mà khép lại một vòng
 | Thì ngồi mà đợi, chớ hòng đuổi theo.
@@ -83,11 +83,11 @@ Trong lúc ấy Alice đã ngồi xuống bãi cỏ cạnh chiếc chong chóng 
 
 ## Ba buổi sáng khác
 
-Bác đọc chong chóng mừng vì có lại chiếc gối. Còn đường chỉ bục thì bác không vui. Alice xin xem trang sổ của vài buổi sáng khác, trước khi có ai lại treo gối lên chong chóng.
+Bác đọc chong chóng mừng vì có lại chiếc gối. Còn đường chỉ bục thì bác không vui. Alice xin xem trang sổ của vài buổi sáng khác.
 
 Trang thứ nhất, chỗ nào gió cũng là $(1;\ \frac12)$. Với ngọn gió này thì Oliver nghĩ đúng: chiếc lông cứ bay thẳng mãi.
 
-Trang thứ hai, gió tại $(x;\ y)$ là $(x;\ y)$, tức là chính hướng nhìn từ cột. Chiếc lông bay thẳng ra xa cột, và khoảng cách đang là bao nhiêu thì tăng nhanh bấy nhiêu. Theo N1, một số như vậy tăng như $e^t$, mỗi phút gấp $e\approx2{,}72$ lần. Sau $2\pi$ phút, khi ngọn gió quay tròn đã đưa lông về tới nơi, thì ngọn gió này đưa chiếc lông từ 200 mét ra tận chừng 107 kilômét, nếu ở xa đến thế gió vẫn thổi theo quy tắc cũ.
+Trang thứ hai, gió tại $(x;\ y)$ là $(x;\ y)$, tức là chính hướng nhìn từ cột. Chiếc lông bay thẳng ra xa cột, và khoảng cách đang là bao nhiêu thì tăng nhanh bấy nhiêu. Theo N1, một số như vậy tăng như $e^t$, cứ mỗi phút lại gấp lên $e\approx2{,}72$ lần. Sau $2\pi$ phút, ngọn gió này đưa chiếc lông từ 200 mét ra tận chừng 107 kilômét, nếu ở xa đến thế gió vẫn thổi theo quy tắc cũ.
 
 Trang thứ ba, gió là $(x;\ -y)$. Chiếc lông vừa bay xa về phía đông vừa sà từ phía bắc xuống. Hãy thả một chiếc ở $(\frac12;\ 2)$. Sau khoảng $0{,}69$ phút, số thứ nhất tăng gấp đôi, vì $e^{0{,}69}$ gần bằng 2, và cũng trong thời gian ấy số thứ hai giảm một nửa.
 
@@ -105,26 +105,26 @@ Tích hai số không đổi, và không chỉ ở ba lúc ấy. Tốc độ tha
 
 ## Hỏi được bản đồ những gì
 
-Oliver bây giờ rất nể tấm bản đồ và hỏi đủ thứ. Nhưng bản đồ không biết hết mọi chuyện.
+Oliver bây giờ rất nể tấm bản đồ và hỏi đủ thứ.
 
 | Câu hỏi | Trả lời |
 |---|---|
 | Chỗ nào cũng có một đường dòng đi qua ư? | Có, đúng một đường, nếu $P$ và $Q$ trong $F=(P;\ Q)$ có các đạo hàm riêng liên tục. |
 | Đi theo được bao lâu? | Chắc chắn là được một lúc, còn đi mãi thì bản đồ không hứa. |
 | Nhìn nét vẽ có biết giờ không? | Không. Với gió $(-2y;\ 2x)$, chiếc lông vẫn bay trên vòng tròn cũ, nhưng chỉ mất $3{,}14$ phút. |
-| Nếu đang đi mà gió đổi thì sao? | Khi ấy bản đồ này không đủ. Nó chỉ có một mũi tên cho mỗi chỗ, và không có đồng hồ. |
+| Nếu đang đi mà gió đổi thì sao? | Khi ấy bản đồ này không đủ, vì mỗi chỗ nó chỉ có một mũi tên. |
 
-Hai câu trả lời đầu, ta tạm tin mà chưa chứng minh. Lý do thì thấy được một phần: nếu hai đường dòng cắt nhau, một mũi tên sẽ phải đưa cùng một chiếc lông đi hai hướng. Nhưng hai đường cũng có thể chỉ chạm nhẹ vào nhau rồi tách ra, và muốn loại trừ chuyện đó thì cần một định lý về phương trình vi phân. Đó là định lý Picard và Lindelöf, và phần chứng minh thì phải tìm trong sách về phương trình vi phân.
+Hai câu trả lời đầu, ta tạm tin mà chưa chứng minh. Lý do thì thấy được một phần: nếu hai đường dòng cắt nhau, một mũi tên sẽ phải đưa cùng một chiếc lông đi hai hướng. Nhưng hai đường cũng có thể chỉ chạm nhẹ vào nhau rồi tách ra. Định lý Picard và Lindelöf loại trừ chuyện đó, còn phần chứng minh thì phải tìm trong sách về phương trình vi phân.
 
 Trường vector không phải lúc nào cũng là gió. Ở Chương 4, mỗi chỗ trên núi có một **gradient**: mũi tên $\nabla f$ chỉ hướng lên dốc nhất và vuông góc với đường mức. Vậy ngọn núi $f$ trơn nào cũng cho ta một trường. Chiếc bát tròn có độ cao $\frac12(x^2+y^2)$ dốc $x$ về phía đông và $y$ về phía bắc, và các mũi tên của nó chính là trang sổ thứ hai. Trang thứ ba thuộc về mặt yên ngựa $\frac12(x^2-y^2)$. Chiếc lông nào đi theo những mũi tên như thế thì chỉ có lên, vì ở mọi chỗ mà mũi tên khác vector 0, mũi tên đều chỉ lên dốc.
 
-![Hình 5. Hai quả đồi nhìn từ trên xuống. Nét mảnh là đường mức, mũi tên là gradient. Ở đâu mũi tên cũng vuông góc với đường mức.](figs/05-vi.svg)
+![Hình 5. Cái bát và mặt yên ngựa nhìn từ trên xuống. Nét mảnh là đường mức, mũi tên là gradient. Ở đâu mũi tên cũng vuông góc với đường mức.](figs/05-vi.svg)
 
 ## Con đường đã đi
 
 ![Hình 6. Từ một chiếc chong chóng đến cả chặng bay của chiếc lông.](figs/06-vi.svg)
 
-Buổi tối, bác đọc chong chóng đếm lại lông, thấy thiếu một chiếc. Alice tìm ra nó ngay dưới chân cột. Từ sáng nó đã rơi xuống đúng chỗ có mũi tên $(0;\ 0)$, và cả ngày chẳng nhúc nhích.
+Buổi tối, bác đọc chong chóng đếm lại lông, thấy thiếu một chiếc. Alice tìm ra nó ngay dưới chân cột. Sáng sớm, lúc bác ôm gối đi ngang qua cột để ra chỗ phơi, nó đã tuột ra và rơi xuống đó. Ở $(0;\ 0)$ trời lặng gió, nên cả ngày nó chẳng nhúc nhích.
 
 ::: {.verse}
 **Bốn buổi sáng**
@@ -136,8 +136,8 @@ Buổi tối, bác đọc chong chóng đếm lại lông, thấy thiếu một 
 |
 | Sáng thứ ba, gió tỏa,
 | Lông xa cột, xa dần.
-| Sáng thứ tư, một số
-| Chẳng đổi, cứ đem nhân.
+| Sáng thứ tư, đông, bắc
+| Vẫn một tích khi nhân.
 :::
 
 Chiếc lông thì gió đưa đâu đi đó. Con người có giày, có ý riêng, muốn cắt ngang ngọn gió theo hướng nào cũng được. Lúc thì gió đẩy sau lưng, lúc thì gió chắn trước mặt. Vậy trên cả quãng đường, gió cho người đi bộ được bao nhiêu?
@@ -146,7 +146,7 @@ Chiếc lông thì gió đưa đâu đi đó. Con người có giày, có ý ri�
 
 > **Trường vector.** Một trường vector trên miền $D$ của $\mathbb R^n$ là một ánh xạ $F:D\to\mathbb R^n$. Trong mặt phẳng, $F(x;\ y)=(P(x;\ y);\ Q(x;\ y))$.
 >
-> **Đường dòng.** Đường $\mathbf r(t)$ trong $D$ là một đường dòng của $F$ nếu $\mathbf r'(t)=F(\mathbf r(t))$ với mọi thời điểm $t$ của nó.
+> **Đường dòng.** Đường $\mathbf r(t)$ trong $D$ là một đường dòng của $F$ nếu $\mathbf r'(t)=F(\mathbf r(t))$ với mọi thời điểm $t$.
 >
 > **Qua mỗi điểm một đường.** Nếu các đạo hàm riêng của $F$ tồn tại và liên tục, và $D$ là tập mở, thì qua mỗi điểm của $D$ có đúng một đường dòng, ít nhất là trong một khoảng thời gian ngắn.
 >
@@ -158,7 +158,7 @@ Ký hiệu $\mathbb R^n$ chỉ tất cả các bộ $n$ số, còn $F:D\to\mathb
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Trường vector | Bốn mươi chín chong chóng, mỗi chiếc một mũi tên | Mô tả gió, sức nặng hay độ dốc ở mọi chỗ cùng lúc |
+| Trường vector | Bốn mươi chín chiếc chong chóng, mỗi chiếc một mũi tên | Mô tả gió, sức nặng hay độ dốc ở mọi chỗ cùng lúc |
 | Một tỉ lệ cho mọi mũi tên | Bản đồ vẽ thu còn một phần tư | So được chỗ mạnh với chỗ yếu |
 | Đường dòng | Chiếc lông đến đâu hỏi gió ở đó | Theo dõi một vật trôi |
 | Gió $(-y;\ x)$ | Mũi tên vuông góc với hướng nhìn từ cột | Biết chiếc lông sẽ quay về |

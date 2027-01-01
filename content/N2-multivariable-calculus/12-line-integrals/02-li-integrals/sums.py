@@ -64,6 +64,10 @@ if __name__ == '__main__':
     assert [round(float(bent_rate(t)), 2) for t in TIMES] == [0, 0.13, 0.56, 1.44, 3]
     assert isclose(simpson(straight_rate, 0, 1), 5 / 6) and isclose(simpson(bent_rate, 0, 1), 13 / 15)
     assert Q(1, 3) + Q(1, 2) == Q(5, 6) and Q(1, 5) + Q(2, 3) == Q(13, 15) and Q(13, 15) - Q(5, 6) == Q(1, 30)
+    # the two pushes apart: to the north x dy, to the east y squared dx, at the same height the bent way lies at x = root of y
+    assert isclose(simpson(lambda y: y, 0, 1), 1 / 2) and abs(simpson(sqrt, 0, 1) - 2 / 3) < 1e-4
+    assert Q(2, 3) - Q(1, 2) == Q(1, 6) and Q(1, 3) - Q(1, 5) == Q(2, 15) and Q(1, 6) - Q(2, 15) == Q(1, 30)
+    assert dot(STEADY, (Q(4, 5), Q(3, 5))) == Q(11, 5)
     assert abs(in_pieces(parabola, 400) - Q(13, 15)) < Q(1, 100000)
     assert round(5 / 6, 3) == 0.833 and round(13 / 15, 3) == 0.867
     # round the pole
