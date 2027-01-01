@@ -1,6 +1,7 @@
 """Check of the numbers of the tale "Terms That Are Not Alike"."""
 from math import atan, cos, erfc, exp, pi, sin, sqrt, tan
 from random import Random
+from statistics import median
 
 # kind of goods: (pieces, mean in kg, spread in kg)
 CART = ((300, .15, .03), (40, 1.0, .2), (60, .5, .3))
@@ -37,6 +38,16 @@ def share(sizes):
 def riders(t):
     """The mean place of the five fields of the wheel on the carousel."""
     return sum(cos(t * x) for x in WHEEL) / 5, sum(sin(t * x) for x in WHEEL) / 5
+
+
+def spots(n=SPOTS, start=START):
+    """The spots of the lantern alone, in the same night as in means."""
+    rng = Random(start)
+    out = []
+    for _ in range(n):
+        out.append(tan(pi * (rng.random() - .5)))
+        rng.choice(WHEEL)
+    return out
 
 
 def means(n=SPOTS, start=START):
@@ -83,6 +94,12 @@ if __name__ == '__main__':
     lantern, wheel = means()
     assert [round(lantern[n - 1], 2) for n in (1, 10, 100, 1000)] == [-.15, .73, .91, 3.28]
     assert [round(wheel[n - 1], 2) for n in (1, 10, 100, 1000)] == [4, 2.2, 1.12, .94]
+    night = spots()
+    assert abs(sum(night) / SPOTS - lantern[-1]) < 1e-9 and [round(median(night[:n]), 2) for n in (1, 10, 100, 1000)] == [-.15, -.11, -.15, -.05]
+    # the parcel: the days on which its jump k is more than a tenth of the spread of the sum
+    assert [round(100 * sum(10 * k > sqrt(n) for k in range(1, n + 1)) / n, 1) for n in (25, 400, 10000)] == [100, 99.5, 99.9]
+    assert [10 > sqrt(n) for n in (25, 400, 10000)] == [True, False, False]
+    assert round(max(ten.values()), 3) == .039
     assert abs(atan(1) / pi * 2 - .5) < 1e-15
     # far from 0 by more than 1: always one half, tried with means of 100 spots
     rng = Random(START)

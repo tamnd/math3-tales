@@ -6,13 +6,13 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import COWS, MEAN, SPREAD, VARIANCE, WHEEL, means, riders, steps
 
 TEXT = {
-    'en': dict(goods=['300 apples', '40 lamps', '60 fish'], board='bridge: 120 kg', kg='kg', thin='thin cow', fat='fat cow', dash='one hill with mean 435', ten='ten steps: 1, 2, 3, ..., 10', four='four steps: 1, 2, 4, 8',
-               gate='gate: 0, 0, 0', one='1 bun', far='4 buns', mean='mean place', lantern='lantern', wall='wall', step='one step', shown='mean of the first n numbers', n='n', spots='lantern', wheel='wheel',
+    'en': dict(goods=['300 apples', '40 lamps', '60 fish'], board='goods: 120 kg', kg='kg', thin='thin cow', fat='fat cow', dash='one hill with mean 435', ten='ten steps: 1, 2, 3, ..., 10', four='four steps: 1, 2, 4, 8',
+               gate='gate: 0, 0, 0', one='1 bun', far='4 buns', mean=('mean', 'place'), high='highest bar 0.039', flat='each bar 1/16', lantern='lantern', wall='wall', step='one step', shown='mean of the first n numbers', n='n', spots='lantern', wheel='wheel',
                road=[('One scale', 'apples, lamps, fish'), ('Small shares', 'a hill'), ('A cow', 'two hills'), ('Doubling steps', 'a flat board'), ('The carousel', 'needs no hanger'), ('The lantern', 'never a hill')],
                titles=['A cart with apples, lamps and fish on a large scale in front of a bridge', 'Two narrow hills at 415 and 455 kilograms and one wide wrong hill at 435', 'Bars that form a hill for ten steps, and sixteen equal bars for doubling steps',
                        'Five riders on a circle and their mean place inside it', 'Rays with equal angles from a lantern to a wall', 'Running means of the wheel and of the lantern up to 1000 trials', 'The road of this tale']),
-    'vi': dict(goods=['300 quả táo', '40 chiếc đèn', '60 con cá'], board='cầu: 120 kg', kg='kg', thin='bò gầy', fat='bò béo', dash='một ngọn đồi, trung bình 435', ten='mười bước: 1, 2, 3, ..., 10', four='bốn bước: 1, 2, 4, 8',
-               gate='cổng: 0, 0, 0', one='1 bánh', far='4 bánh', mean='vị trí trung bình', lantern='đèn lồng', wall='tường', step='một bước', shown='trung bình của n số đầu tiên', n='n', spots='đèn lồng', wheel='vòng quay',
+    'vi': dict(goods=['300 quả táo', '40 chiếc đèn', '60 con cá'], board='hàng: 120 kg', kg='kg', thin='bò gầy', fat='bò béo', dash='một ngọn đồi, trung bình 435', ten='mười bước: 1, 2, 3, ..., 10', four='bốn bước: 1, 2, 4, 8',
+               gate='cổng: 0, 0, 0', one='1 bánh', far='4 bánh', mean=('vị trí', 'trung bình'), high='cột cao nhất 0,039', flat='mỗi cột 1/16', lantern='đèn lồng', wall='tường', step='một bước', shown='trung bình của n số đầu tiên', n='n', spots='đèn lồng', wheel='vòng quay',
                road=[('Một bàn cân', 'táo, đèn, cá'), ('Mỗi phần đều nhỏ', 'có đồi'), ('Một con bò', 'hai ngọn đồi'), ('Bước dài gấp đôi', 'tấm ván phẳng'), ('Đu quay', 'không cần móc áo'), ('Đèn lồng', 'không bao giờ có đồi')],
                titles=['Chiếc xe chở táo, đèn và cá trên bàn cân lớn, trước một cây cầu', 'Hai ngọn đồi hẹp ở 415 và 455 kilôgam, và một ngọn đồi rộng sai ở 435', 'Các cột thành đồi với mười bước, và mười sáu cột bằng nhau với bước gấp đôi',
                        'Năm kỵ sĩ trên vòng tròn và vị trí trung bình ở bên trong', 'Các tia sáng cách đều góc từ đèn lồng tới tường', 'Trung bình của vòng quay và của đèn lồng đến 1000 lần thử', 'Con đường của câu chuyện này']),
@@ -45,9 +45,9 @@ def cow(s, x, y, fat):
 
 def cart(t, num):
     s = Sheet(700, 320)
-    s.rect(20, 268, 430, 14, '#a9a39a', INK, 2, r=3)
+    s.rect(20, 268, 380, 14, '#a9a39a', INK, 2, r=3)
     s.line(60, 282, 60, 300, INK, 5)
-    s.line(410, 282, 410, 300, INK, 5)
+    s.line(360, 282, 360, 300, INK, 5)
     s.line(20, 300, 680, 300, INK, 2)
     s.path('M470 300Q570 246 670 300', stroke='#8f6d3f', width=9)
     for x, y in ((510, 281), (540, 274), (570, 272), (600, 274), (630, 281)):
@@ -56,7 +56,7 @@ def cart(t, num):
     s.text(575, 199, t['board'], bold=True)
     s.line(575, 212, 575, 270, INK, 3)
     s.path('M70 160L90 230H330L350 160Z', fill='#c9a26b', stroke=INK, width=2.5)
-    s.line(350, 172, 412, 214, INK, 5)
+    s.line(350, 172, 408, 226, INK, 5)
     for x in (140, 280):
         s.add(f'<circle cx="{x}" cy="240" r="28" fill="#fffdf7" stroke="{INK}" stroke-width="5"/>')
         for k in range(4):
@@ -75,7 +75,7 @@ def cart(t, num):
         s.add(f'<g transform="rotate(-12 {x} {y})"><ellipse cx="{x}" cy="{y}" rx="18" ry="6.5" fill="{BLUE}" stroke="{INK}" stroke-width="1.2"/><path d="M{x + 17} {y}l11 -7v14z" fill="{BLUE}" stroke="{INK}" stroke-width="1.2"/><circle cx="{x - 11}" cy="{y - 1}" r="1.6" fill="#fff"/></g>')
     for (x, y), words in zip(((116, 100), (218, 78), (318, 104)), t['goods'], strict=True):
         s.text(x, y, words, size=15)
-    s.add(master(434, 268, .95, -1))
+    s.add(master(434, 300, 1, -1))
     return s
 
 
@@ -103,7 +103,7 @@ def cows(t, num):
 
 def boards(t, num):
     s = Sheet(700, 290)
-    for x0, sizes, unit, up, words, marks in ((185, range(1, 11), 2.9, 5000, t['ten'], (-40, -20, 0, 20, 40)), (525, (1, 2, 4, 8), 9.4, 1500, t['four'], (-15, -5, 5, 15))):
+    for x0, sizes, unit, up, words, top, marks in ((185, range(1, 11), 2.9, 5000, t['ten'], t['high'], (-40, -20, 0, 20, 40)), (525, (1, 2, 4, 8), 9.4, 1500, t['four'], t['flat'], (-15, -5, 5, 15))):
         law = steps(sizes)
         s.line(x0 - 158, 230, x0 + 158, 230, INK, 2)
         for a, p in law.items():
@@ -112,6 +112,7 @@ def boards(t, num):
         for a in marks:
             s.text(x0 + a * unit, 252, num(a), size=15)
         s.text(x0, 278, words, bold=True)
+        s.text(x0 - 158, 60 if top == t['high'] else 124, top, at='start', size=15)
     s.curve([(185 + a * 2.9, 230 - 2 * curve(a, 0, sqrt(385)) * 5000) for a in range(-54, 55)], ORANGE, 2.5)
     return s
 
@@ -136,9 +137,10 @@ def carousel(t, num):
     s.text(x0 - r - 16, y0 - 10, t['far'], at='end', bold=True)
     u, v = riders(pi / 4)
     s.dot(x0 + r * u, y0 - r * v, ORANGE, 8)
-    s.line(x0 + r * u, y0 - r * v + 9, x0 + 70, y0 + 48, ORANGE, 1.5)
-    s.text(x0 + 30, y0 + 66, t['mean'], ORANGE, bold=True)
-    s.text(x0 + 30, y0 + 86, f'({num(u, 2)}; {num(v, 2)})' if num(.5) == '0,5' else f'({num(u, 2)}, {num(v, 2)})', ORANGE, bold=True)
+    s.line(x0 + r * u, y0 - r * v + 9, x0 + 48, y0 + 26, ORANGE, 1.5)
+    for k, words in enumerate(t['mean']):
+        s.text(x0 + 10, y0 + 42 + 19 * k, words, ORANGE, at='start', bold=True, size=15)
+    s.text(x0 + 10, y0 + 81, f'({num(u, 2)}; {num(v, 2)})' if num(.5) == '0,5' else f'({num(u, 2)}, {num(v, 2)})', ORANGE, at='start', bold=True, size=15)
     assert WHEEL.count(0) == 3
     s.add(kit.person('oliver', 90, 352, 1), kit.person('alice', 620, 352, 1, -1))
     return s
