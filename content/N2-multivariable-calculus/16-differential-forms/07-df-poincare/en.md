@@ -5,11 +5,11 @@ quote: "One room, no corners, and the stove stands in the middle. In this house 
 by: "An estate agent in front of a round house"
 ---
 
-Under the empty table lay a slip of paper that nobody had lost.
+Alice was holding a slip of paper that nobody had lost.
 
-Sevlumma's list did not know it, and for a thing without an owner there is no drawer. On the slip stood only $y^2\,dx+2xy\,dy$. Oliver put it into the mill, and out came $2y\,dy\wedge dx+2y\,dx\wedge dy$, so 0. That was a hint. Everything that has come out of the mill gives 0 the second time. So perhaps the slip had come out of the mill too, and somewhere there was a height whose slopes it told.
+It had been lying under the empty table. Sevlumma's list did not know it, and for a thing without an owner there is no drawer. On the slip stood only $y^2\,dx+2xy\,dy$. In the mill it gave $2y\,dy\wedge dx+2y\,dx\wedge dy$, so 0. Everything that has come out of the mill gives 0 the second time. So perhaps the slip had come out of the mill too, and somewhere there was a height whose slopes it told.
 
-But a hint is not a height. How does one find the height if one has only the slopes? And is there always one?
+How does one find the height if one has only the slopes? And is there always one?
 
 ## Straight out from the hut
 
@@ -37,7 +37,7 @@ So for the small step the slip gives $h(Q)-h(P)$, the climb. That holds for each
 
 ![Figure 2. The thin triangle. Because its inside gives 0, the small step is the difference of the two ways out.](figs/02-en.svg)
 
-For this reason one needs two things. The slip must give 0 in the mill, and the whole triangle must lie in the land. The second is sure if one place sees all others, so if the straight way from there to each place never leaves the land. Such land is called **star-shaped**. It need not be round and may have as many spikes and bays as it likes.
+For this reason one needs two things. The slip must give 0 in the mill, and the whole triangle must lie in the land. The second is sure if one place sees all others, so if the straight way from it to each place never leaves the land. Such land is called **star-shaped**. It need not be round and may have as many spikes and bays as it likes.
 
 ::: {.verse}
 **The Slip without a Name**
@@ -67,13 +67,13 @@ In the mill it gives 0, at each place except at the post itself, where it is not
 |---|---:|---:|---:|---:|---:|
 | Sum, rounded | $0$ | $1.57$ | $3.14$ | $4.71$ | $6.28$ |
 
-At the end she stands at the place where she began. A height would have to have one number there, and she has two, 0 and $2\pi$. So for this form there is no height on the land round the post. Around a closed way a height gives the sum 0, and here it gives $2\pi$. The name $d\theta$ is a little white lie, because in the whole land there is no $\theta$ that the mill could have ground.
+At the end she stands at the place where she began. A height would have to have one number there, and she has two, 0 and $2\pi$. So for this form there is no height on the land round the post. Around a closed way a height gives the sum 0, and here it gives $2\pi$. So the name $d\theta$ promises too much: on the whole land round the post there is no height $\theta$ that the mill could have ground.
 
 ![Figure 3. Left the staircase, right its plan. On the stairs each place has one height. On the plan one place has many.](figs/03-en.svg)
 
-Where does the proof break? Nobody sees the whole land, whichever place he chooses, because the post hides what is behind it. And a triangle with the post inside is not land all through.
+Where does the proof break? Nobody sees the whole land, whichever place he chooses, because the post hides what is behind it. And a triangle with the post inside is not land all through. A string that is laid round the post cannot be pulled together to one point without leaving the land. This is what we mean here by a **hole**.
 
-If one puts up a fence from the post straight to the west, as far as the land goes, all is well again. Now the place $(1,0)$ to the east of the post sees all others, nobody can go round any more, and the angle becomes a proper height, from $-\pi$ on the one side of the fence to $\pi$ on the other. So the local calculation was right everywhere. Only the land as a whole has something against it.
+If one puts up a fence from the post straight to the west, as far as the land goes, all is well again. Now the place $(1,0)$ to the east of the post sees all others, nobody can go round any more, and the angle becomes a proper height, from $-\pi$ on the one side of the fence to $\pi$ on the other. So near each single place the calculation was right. It fails only when one takes the whole land, because there one can go round the post.
 
 ![Figure 4. With a fence from the post to the west the angle is a height again. On the two sides of the fence it differs by 2π.](figs/04-en.svg)
 
@@ -81,23 +81,23 @@ If one puts up a fence from the post straight to the west, as far as the land go
 
 "And if I take a hole out of space?" asked Oliver. "A small ball?"
 
-One can go round a ball as well. But a string that is tied round a ball can be pushed off over the top, and then it is pulled together. In space without a ball each form for one step that gives 0 in the mill has a height after all. That we take on trust here.
+One can go round a ball as well. Then a ball is missing from space, as the post is missing from the plan. But a string that is tied round a ball can be pushed off over the top, and then it is pulled together. In space without a ball each form for one step that gives 0 in the mill has a height after all. That we take on trust here.
 
-Only a whole globe cannot get past the missing ball. The source from Chapter 15, which sends $4\pi$ through each globe round it, is a form for *two* steps. Outside the middle nothing arises, so the mill gives 0. If it had come out of the mill, the sum over the globe would be a sum over the edge of the globe. This edge is empty, and the sum would be 0 and not $4\pi$. So this form did not come out of the mill either, and it has found a hole that no string notices.
+But a whole globe round the missing ball cannot be pulled together to one point, because the missing ball is in the way. This is a hole of another kind. The source from Chapter 15, which sends $4\pi$ through each globe round it, is a form for *two* steps. Outside the middle nothing arises, so the mill gives 0. If it had come out of the mill, the sum over the globe would be a sum over the edge of the globe. This edge is empty, and the sum would be 0 and not $4\pi$. So this form did not come out of the mill either, and it finds the hole that no string finds.
 
 ![Figure 5. A string round the missing ball slips off over the top. A globe round it stays where it is.](figs/05-en.svg)
 
 | Land | Test | Sum | What it finds |
 |---|---|---:|---|
-| star-shaped | each closed way, each globe | $0$ | no hole |
+| star-shaped | each closed way, each globe | $0$ | nothing |
 | plane without a place | once round | $2\pi$ | a hole for strings |
 | space without a place | a globe round it | $4\pi$ | a hole for globes |
 
-In star-shaped land there is nothing to find for any number of steps. Each form that gives 0 in the mill is there made by the mill. This is the **Poincaré lemma**. For one step we have just seen the reason. For two steps one goes straight out as well, but takes a whole step along and not just a place, and so sweeps over a triangle. The form $dx\wedge dy$ for example gives the area of the triangle, $\frac12(x\,dy-y\,dx)$, and that is the measuring wheel from Chapter 13. In general we take the lemma on trust. What is missing is the same calculation with more letters and a good deal of work with signs.
+In star-shaped land there is nothing to find for any number of steps. Each form that gives 0 in the mill is there made by the mill. This is the **Poincaré lemma**. For one step we have just seen the reason. For more steps one goes straight out from one place as well and adds up on the way, but the calculation has more letters and much work with signs. We take it on trust.
 
-So closed forms are good at finding holes. One takes all forms that give 0, counts those from the mill as nothing, and looks at what remains. How many holes a land has, and of what kind, one can read from that. But this is where another volume begins, G4 about manifolds.
+So closed forms can find holes. One takes all closed forms of the land and counts two of them as the same if their difference has come out of the mill. On the land round the post each closed form for one step is then the same as a number times $d\theta$. That too we take on trust. So one number is left over, and the land has one hole. With two posts there would be two numbers. How one counts like this in any land is told in volume G4 about manifolds.
 
-![Figure 6. The picture from Tale 16.4 once more. The ring is no longer empty. In land without a hole it disappears.](figs/06-en.svg)
+![Figure 6. The picture from Tale 16.4 once more. The ring is no longer empty. In star-shaped land it disappears.](figs/06-en.svg)
 
 ## The road so far
 
@@ -115,10 +115,10 @@ They sat down at the empty table. Two questions had brought them up here. *When 
 | The mountain has no drawer here,
 |     It stands there by itself.
 |
-| We asked it how it goes from here,
-|     To each side, near and far,
-| And then we summed the little steps
-|     And read from where we are.
+| We asked it how it changes here
+|     With every step we take,
+| And then we added step to step
+|     To see what sum they make.
 |
 | What goes on inside, field or net,
 |     The edge of it will say,
@@ -138,7 +138,7 @@ It was getting light outside. The night had been long enough for a whole chapter
 >
 > **The turn:** on the plane without the origin $d\theta=\dfrac{-y\,dx+x\,dy}{x^2+y^2}$ is closed and not exact, because $\displaystyle\oint d\theta=2\pi$ once round.
 
-Closed means $d\omega=0$, and exact means $\omega=d\eta$ for some $\eta$, as in Tale 16.4. Each exact form is closed. The lemma says the converse, but only for land of this kind. The sign $\oint$ stands for the sum over a closed way. That a land is not star-shaped does not yet mean that it has a hole: two bays round a corner can also hide from each other. The lemma then says nothing, and one must look by other means.
+Such an $h$ is also called a potential of $\omega$, as in Chapter 12. Closed means $d\omega=0$, and exact means $\omega=d\eta$ for some $\eta$, as in Tale 16.4. Each exact form is closed. The lemma says the converse, but only for land of this kind. The sign $\oint$ stands for the sum over a closed way. That a land is not star-shaped does not yet mean that it has a hole: two bays round a corner can also hide from each other. The lemma then says nothing, and one must look by other means.
 
 ## Alice's notebook
 

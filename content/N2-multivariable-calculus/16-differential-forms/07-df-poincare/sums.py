@@ -52,8 +52,6 @@ if __name__ == '__main__':
         assert isclose(along(turn, (1, 0), (x, y)), atan2(y, x), abs_tol=1e-5)
     # 4 pi through a globe of any radius, strength 1 / r^2
     assert all(isclose(4 * pi * r * r / r**2, 4 * pi) for r in (.5, 1, 7)) and round(4 * pi, 2) == 12.57
-    # the cone over a step: half of x dy - y dx
-    assert isclose(.5 * (2 * 1 - 1 * -1), 1.5) and isclose(.5 * cross((2, 1), (1, 2)), 1.5)
     # questions
     assert isclose(along(lambda x, y: (2 * x + y, x), (0, 0), (2, 3)), 2 * 2 + 2 * 3)
     print('ok')

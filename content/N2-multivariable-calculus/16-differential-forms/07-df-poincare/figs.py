@@ -11,28 +11,28 @@ TEXT = {
         out='way out: h(P)', home='way home: − h(Q)', small='small step', nought='inside 0',
         stairs='the stairs', plan='the plan', post='post', west='fence', one='(1, 0)',
         string='string', globe='globe', slips='slips off', stays='stays: 4π',
-        closed='closed: dω = 0', exact='exact: ω = dη', ring='dθ', hole='only with a hole', no='not closed',
+        closed='closed: dω = 0', exact='exact: ω = dη', ring='dθ', hole='not in star-shaped land', no='not closed',
         road=[('A slip', 'the mill says 0'), ('Straight out', 'bite by bite'), ('Thin triangle', 'the height is right'), ('Spiral stairs', '2π, and no height'), ('Globe and ball', '4π, a hole in space'), ('The holes', 'another volume')],
         titles=['A land with six spikes and bays; from the hut in the middle straight ways lead to many places, and none leaves the land',
                 'A thin triangle from O to P, by a small orange step to Q and back to O, with h(P) on the way out, minus h(Q) on the way home and 0 inside',
                 'Left a spiral staircase round a post with the heights 0, 1.57, 3.14, 4.71 and 6.28, right its plan, where 0 and 6.28 stand at the same place',
                 'Rays round a post with the angles from minus pi to pi and a fence from the post to the west',
                 'Left a ball with a string round it that slips off over the top, right the ball inside a larger globe',
-                'Nested fields: inside exact, round it closed, and in the ring between them d theta, only with a hole',
+                'Nested fields: inside exact, round it closed, and in the ring between them d theta, which does not exist in star-shaped land',
                 'Six boxes: a slip, straight out, thin triangle, spiral stairs, globe and ball, the holes']),
     'vi': dict(
         hut='nhà gỗ, độ cao 0', land='vùng đất hình sao',
         out='đường ra: h(P)', home='đường về: − h(Q)', small='bước nhỏ', nought='phía trong 0',
         stairs='cầu thang', plan='bản vẽ', post='cột', west='hàng rào', one='(1; 0)',
         string='sợi dây', globe='mặt cầu', slips='tuột ra được', stays='ở nguyên: 4π',
-        closed='đóng: dω = 0', exact='khớp: ω = dη', ring='dθ', hole='chỉ khi có lỗ', no='không đóng',
+        closed='đóng: dω = 0', exact='khớp: ω = dη', ring='dθ', hole='không có trên đất hình sao', no='không đóng',
         road=[('Một mẩu giấy', 'cối xay cho 0'), ('Đi thẳng ra', 'cộng từng miếng'), ('Tam giác mảnh', 'độ cao ấy đúng'), ('Cầu thang xoắn', '2π, không có độ cao'), ('Mặt cầu, quả bóng', '4π, lỗ trong không gian'), ('Những cái lỗ', 'một tập khác')],
         titles=['Một vùng đất có sáu mũi nhọn và các vịnh; từ nhà gỗ ở giữa có đường thẳng đến nhiều chỗ, không đường nào rời khỏi vùng đất',
                 'Tam giác mảnh từ O đến P, qua một bước nhỏ màu cam sang Q rồi về O, ghi h(P) trên đường ra, trừ h(Q) trên đường về và 0 ở phía trong',
                 'Bên trái là cầu thang xoắn quanh cột với các độ cao 0; 1,57; 3,14; 4,71 và 6,28, bên phải là bản vẽ của nó, nơi 0 và 6,28 ở cùng một chỗ',
                 'Các tia quanh cây cột với các góc từ trừ pi đến pi và một hàng rào từ cột về phía tây',
                 'Bên trái là quả bóng với sợi dây quanh nó đang tuột qua đỉnh, bên phải là quả bóng nằm trong một mặt cầu lớn hơn',
-                'Hai vùng lồng nhau: trong cùng là khớp, bao quanh là đóng, và trong vành ở giữa là d theta, chỉ khi có lỗ',
+                'Hai vùng lồng nhau: trong cùng là khớp, bao quanh là đóng, và trong vành ở giữa là d theta, không có trên vùng đất hình sao',
                 'Sáu ô: một mẩu giấy, đi thẳng ra, tam giác mảnh, cầu thang xoắn, mặt cầu và quả bóng, những cái lỗ']),
 }
 
@@ -73,27 +73,27 @@ def triangle(t, num):
 def stairs(t, num):
     s = Sheet(700, 400)
     s.text(190, 28, t['stairs'], bold=True, size=18), s.text(520, 28, t['plan'], bold=True, size=18)
-    cx, base, n, rise, rx, ry, turned = 190, 350, 20, 262, 120, 13, -.5
+    # seen exactly from the side, so that equal climbs look equal
+    cx, base, n, rise, rx, turned = 190, 346, 20, 270, 112, -.5
 
-    def at(w, r=1.0, z=None):
-        return cx + rx * r * cos(w + turned), base - (rise * w / 2 / pi if z is None else z) - ry * r * sin(w + turned)
-    steps = [(2 * pi * k / n, 2 * pi * (k + 1) / n) for k in range(n)]
+    def at(w, r=1.0):
+        return cx + rx * r * cos(w + turned), base - rise * w / 2 / pi
+    steps = [(2 * pi * k / n, 2 * pi * (k + 1) / n) for k in range(n + 1)]
 
     def tread(a, b):
-        z = rise * a / 2 / pi
-        top = [at(a, .16, z), at(a, 1, z), at(b, 1, z), at(b, .16, z)]
-        xs, low = [p[0] for p in top], max(p[1] for p in top)
-        s.rect(min(xs), low - 2, max(xs) - min(xs), 8, DARK, INK, 1), s.poly(top, WOOD, INK, 1)
+        xs = [at(w, r)[0] for w in (a, b) for r in (.1, 1)]
+        s.rect(min(xs), at(a)[1], max(xs) - min(xs), 8, WOOD if sin((a + b) / 2 + turned) < 0 else '#b08a5a', INK, 1)
     back = [p for p in steps if sin(sum(p) / 2 + turned) > 0]
     for a, b in back:
         tread(a, b)
-    s.rect(cx - 15, 52, 30, base - 52 + 12, DARK, INK, 1.5, r=3)
+    s.rect(cx - 15, 46, 30, base - 46 + 12, DARK, INK, 1.5, r=3)
     for a, b in (p for p in steps if p not in back):
         tread(a, b)
     for k, w in enumerate(QUARTERS):
-        x, y = at(w, 1.04)
-        dx, dy, where = ((14, 8, 'start'), (12, -8, 'start'), (-12, 4, 'end'), (-12, 6, 'end'), (14, 4, 'start'))[k]
-        s.dot(x, y, ORANGE, 5), s.text(x + dx, y + dy, num(w, 2) if k else '0', ORANGE, at=where, bold=True, size=17)
+        x, y = at(w)
+        side = -1 if k in (2, 3) else 1
+        s.line(x, y, cx + side * 132, y, ORANGE, 1.5, dash='3 3'), s.dot(x, y, ORANGE, 5)
+        s.text(cx + side * 138, y + 6, num(w, 2) if k else '0', ORANGE, at='start' if side > 0 else 'end', bold=True, size=17)
     px, py, r = 520, 200, 105
     s.add(f'<circle cx="{px}" cy="{py}" r="{r}" fill="#f0e2cb" stroke="{INK}" stroke-width="1.5"/>')
     for a, _ in steps:
@@ -121,7 +121,7 @@ def fence(t, num):
         s.line(x - 30 - 19 * k, y - 12, x - 30 - 19 * k, y + 12, DARK, 5)
     s.text(x - 160, y - 26, 'π', ORANGE, bold=True, size=22), s.text(x - 160, y + 42, '− π', ORANGE, bold=True, size=22)
     s.text(x - 262, y + 6, t['west'], DARK, at='end', bold=True, size=15)
-    s.dot(x, y, INK, 10), s.text(x + 18, y + 30, t['post'], size=15, at='start')
+    s.dot(x, y, INK, 10), s.rect(x + 14, y + 17, 42, 20, '#fff', '#fff', 1), s.text(x + 35, y + 32, t['post'], size=15, bold=True)
     s.dot(x + 85, y, ORANGE, 6), s.text(x + 85, y - 12, t['one'], ORANGE, bold=True, size=15)
     return s
 

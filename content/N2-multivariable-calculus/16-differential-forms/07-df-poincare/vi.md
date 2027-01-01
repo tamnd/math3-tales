@@ -5,15 +5,15 @@ quote: "Nhà một phòng, không góc khuất, bếp lò đặt chính giữa. 
 by: "Người môi giới trước một ngôi nhà tròn"
 ---
 
-Dưới gầm chiếc bàn trống có một mẩu giấy mà chẳng ai đánh mất.
+Alice cầm trong tay một mẩu giấy mà chẳng ai nhận là của mình.
 
-Danh sách của bà Sevlumma không có nó, và một vật không chủ thì không có ngăn kéo nào để cất. Trên mẩu giấy chỉ ghi $y^2\,dx+2xy\,dy$. Oliver bỏ nó vào cối xay, và cối cho ra $2y\,dy\wedge dx+2y\,dx\wedge dy$, tức là 0. Đó là một dấu hiệu. Mọi thứ đã từ cối xay mà ra thì lần thứ hai đều cho 0. Vậy có lẽ mẩu giấy này cũng từ cối mà ra, và ở đâu đó có một độ cao mà nó đang kể các độ dốc.
+Nó nằm dưới gầm chiếc bàn trống. Danh sách của bà Sevlumma không có nó, và một vật không chủ thì không có ngăn kéo nào để cất. Trên mẩu giấy chỉ ghi $y^2\,dx+2xy\,dy$. Bỏ vào cối xay, nó cho $2y\,dy\wedge dx+2y\,dx\wedge dy$, tức là 0. Mọi thứ đã từ cối xay mà ra thì lần thứ hai đều cho 0. Vậy có lẽ mẩu giấy này cũng từ cối mà ra, và ở đâu đó có một độ cao mang đúng những độ dốc ghi trên giấy.
 
-Nhưng dấu hiệu chưa phải là độ cao. Chỉ có độ dốc trong tay thì tìm độ cao bằng cách nào? Và lúc nào cũng có một độ cao chăng?
+Chỉ có độ dốc trong tay thì tìm độ cao bằng cách nào? Và có phải lúc nào cũng có một độ cao như thế không?
 
 ## Từ nhà gỗ đi thẳng ra
 
-Alice muốn biết độ cao ở chỗ $(2;3)$. Cô đặt độ cao ở nhà gỗ, tại $(0;0)$, bằng 0, rồi đi thẳng tới chỗ ấy và cộng những gì mẩu giấy nói dọc đường.
+Alice muốn biết độ cao ở chỗ $(2;3)$. Cô đặt độ cao ở nhà gỗ, tại $(0;0)$, bằng 0, rồi đi thẳng tới chỗ ấy và cộng những gì mẩu giấy cho dọc đường.
 
 Ở thời điểm $t$, từ 0 đến 1, ta đứng tại $(2t;3t)$. Ở đó mẩu giấy đọc là $9t^2\,dx+12t^2\,dy$. Đường đi theo hướng $(2;3)$, nên mỗi đơn vị thời gian mẩu giấy cho $9t^2\cdot2+12t^2\cdot3=54t^2$. Cộng lại được $\int_0^154t^2\,dt=18$.
 
@@ -21,7 +21,7 @@ Với một chỗ $(x;y)$ bất kỳ, mọi việc cũng vậy. Ta đứng tại
 
 $$h(x;y)=\int_0^13xy^2\,t^2\,dt=xy^2.$$
 
-Tại $(2;3)$ ta lại được 18. Và các độ dốc của $xy^2$ là $y^2$ và $2xy$, đúng như mẩu giấy nói. Đã tìm ra chủ của nó.
+Tại $(2;3)$ ta lại được 18. Và các độ dốc của $xy^2$ là $y^2$ và $2xy$, đúng như mẩu giấy ghi. Thế là mẩu giấy đã có chủ.
 
 ![Hình 1. Vùng đất mà từ một chỗ nhìn thấy toàn bộ. Từ nhà gỗ có đường thẳng ra đến mọi chỗ, và đường ấy không rời khỏi vùng đất.](figs/01-vi.svg)
 
@@ -33,18 +33,18 @@ Oliver vẽ hai chỗ sát nhau, $P$ và $Q$, cùng với nhà gỗ $O$. Đó l�
 
 $$h(P)+(\text{bước nhỏ từ }P\text{ sang }Q)-h(Q)=0.$$
 
-Vậy với bước nhỏ ấy, mẩu giấy cho $h(Q)-h(P)$, tức là độ cao leo được. Điều đó đúng với mọi bước nhỏ theo mọi hướng, và nói mẩu giấy cho biết độ dốc của $h$ chính là nói như thế. Thử bằng số: từ $(2;3)$ sang $(2{,}1;3)$, mẩu giấy cho $9\cdot0{,}1=0{,}9$, và $2{,}1\cdot9-18=0{,}9$.
+Vậy với bước nhỏ ấy, mẩu giấy cho $h(Q)-h(P)$, tức là độ cao leo được. Điều đó đúng với mọi bước nhỏ theo mọi hướng. Mẩu giấy ghi đúng các độ dốc của $h$, nghĩa là như vậy. Thử bằng số: từ $(2;3)$ sang $(2{,}1;3)$, mẩu giấy cho $9\cdot0{,}1=0{,}9$, và $2{,}1\cdot9-18=0{,}9$.
 
 ![Hình 2. Tam giác mảnh. Vì phía trong cho 0, bước nhỏ là hiệu của hai đường đi ra.](figs/02-vi.svg)
 
-Lý do này cần hai điều. Mẩu giấy phải cho 0 trong cối xay, và cả tam giác phải nằm trong vùng đất. Điều thứ hai chắc chắn đúng nếu có một chỗ nhìn thấy mọi chỗ khác, tức là đường thẳng từ đó đến mọi chỗ không khi nào rời khỏi vùng đất. Vùng đất như thế gọi là **hình sao**. Nó không cần tròn, và muốn có bao nhiêu mũi nhọn, bao nhiêu vịnh cũng được.
+Lý do này cần hai điều. Mẩu giấy phải cho 0 trong cối xay, và cả tam giác phải nằm trong vùng đất. Điều thứ hai chắc chắn đúng nếu có một chỗ nhìn thấy mọi chỗ khác, tức là đường thẳng từ đó đến mọi chỗ không khi nào rời khỏi vùng đất. Vùng đất như thế gọi là **hình sao**. Nó không cần tròn, và muốn có bao nhiêu mũi nhọn, bao nhiêu chỗ lõm cũng được.
 
 ::: {.verse}
 **Mẩu giấy không tên**
 
 | Ai kia viết mẩu giấy này,
-| Không tên, không tuổi, chẳng bày là chi.
-| Bỏ vào cối chẳng ra gì,
+| Không tên, không tuổi, chẳng hay giấy gì.
+| Xay ra chẳng được chút chi,
 | Thì cầm lấy giấy mà đi ra ngoài.
 |
 | Từ nhà thẳng một đường dài,
@@ -67,37 +67,37 @@ Trong cối xay nó cho 0 ở mọi chỗ, chỉ trừ ngay tại cây cột, n�
 |---|---:|---:|---:|---:|---:|
 | Tổng, đã làm tròn | $0$ | $1{,}57$ | $3{,}14$ | $4{,}71$ | $6{,}28$ |
 
-Cuối cùng cô đứng đúng chỗ đã bắt đầu. Một độ cao phải có một con số ở đó, mà cô lại có hai số, 0 và $2\pi$. Vậy với dạng này, trên vùng đất quanh cột không có độ cao nào. Đi hết một đường khép kín, một độ cao cho tổng 0, còn ở đây tổng là $2\pi$. Cái tên $d\theta$ là một lời nói dối nho nhỏ vô hại, vì trên cả vùng đất không có $\theta$ nào để cối xay đã xay ra nó.
+Cuối cùng cô đứng đúng chỗ đã bắt đầu. Một độ cao phải có một con số ở đó, mà cô lại có hai số, 0 và $2\pi$. Vậy với dạng này, trên vùng đất quanh cột không có độ cao nào. Đi hết một đường khép kín, một độ cao cho tổng 0, còn ở đây tổng là $2\pi$. Vậy cái tên $d\theta$ hứa hơi quá: trên cả vùng đất quanh cột không có độ cao $\theta$ nào để bỏ vào cối mà xay ra nó.
 
 ![Hình 3. Bên trái là cầu thang, bên phải là bản vẽ của nó. Trên cầu thang mỗi chỗ có một độ cao. Trên bản vẽ một chỗ có nhiều độ cao.](figs/03-vi.svg)
 
-Lời chứng minh hỏng ở đâu? Dù chọn chỗ nào, cũng không ai nhìn thấy cả vùng đất, vì cây cột che mất phần ở sau nó. Và một tam giác có cây cột ở trong thì không phải chỗ nào cũng là đất.
+Lời chứng minh hỏng ở đâu? Dù chọn chỗ nào, cũng không ai nhìn thấy cả vùng đất, vì cây cột che mất phần ở sau nó. Và một tam giác có cây cột ở trong thì không phải chỗ nào cũng là đất. Một sợi dây vòng quanh cột không thể kéo thắt lại thành một điểm mà không ra khỏi vùng đất. Ở đây ta gọi chỗ như thế là một **lỗ thủng**.
 
-Nếu dựng một hàng rào từ cây cột thẳng về phía tây, đến tận cùng vùng đất, thì mọi việc lại ổn. Giờ chỗ $(1;0)$ ở phía đông cây cột nhìn thấy mọi chỗ khác, không ai đi vòng quanh được nữa, và góc trở thành một độ cao thật sự, từ $-\pi$ ở bên này hàng rào đến $\pi$ ở bên kia. Vậy phép tính ở từng chỗ nhỏ vẫn đúng khắp nơi. Chỉ cả vùng đất gộp lại mới phản đối.
+Nếu dựng một hàng rào từ cây cột thẳng về phía tây, đến tận cùng vùng đất, thì mọi việc lại ổn. Giờ chỗ $(1;0)$ ở phía đông cây cột nhìn thấy mọi chỗ khác, không ai đi vòng quanh được nữa, và góc trở thành một độ cao thật sự, từ $-\pi$ ở bên này hàng rào đến $\pi$ ở bên kia. Vậy ở quanh từng chỗ một thì phép tính vẫn đúng. Chỉ khi xét cả vùng đất thì mới hỏng, vì ở đó đi vòng quanh cột được.
 
 ![Hình 4. Có hàng rào từ cây cột về phía tây, góc lại là một độ cao. Ở hai bên hàng rào, nó chênh nhau 2π.](figs/04-vi.svg)
 
 ## Một cái lỗ trong không gian
 
-"Thế nếu cháu lấy khỏi không gian một cái lỗ?" Oliver hỏi. "Một quả bóng nhỏ chẳng hạn?"
+"Thế nếu cháu khoét một lỗ trong không gian thì sao ạ?" Oliver hỏi. "Nhỏ bằng quả bóng thôi."
 
-Đi vòng quanh một quả bóng cũng được. Nhưng sợi dây buộc quanh quả bóng có thể đẩy tuột qua đỉnh, rồi kéo thắt lại. Trong không gian bớt đi một quả bóng, mọi dạng chờ một bước mà cho 0 trong cối xay vẫn có một độ cao. Điều này ở đây ta tạm tin.
+Đi vòng quanh một quả bóng cũng được. Khi ấy không gian thiếu một quả bóng, như bản vẽ thiếu chỗ của cây cột. Nhưng sợi dây buộc quanh quả bóng có thể đẩy tuột qua đỉnh, rồi kéo thắt lại. Trong không gian bớt đi một quả bóng, mọi dạng chờ một bước mà cho 0 trong cối xay vẫn có một độ cao. Điều này ở đây ta tạm tin.
 
-Chỉ có một mặt cầu trọn vẹn là không vượt qua được quả bóng bị lấy đi. Nguồn nước của Chương 15, nguồn gửi $4\pi$ qua mọi mặt cầu quanh nó, là một dạng chờ *hai* bước. Ngoài điểm giữa không có gì sinh ra, nên cối xay cho 0. Nếu dạng này từ cối mà ra, tổng trên mặt cầu sẽ là một tổng trên biên của mặt cầu. Biên ấy rỗng, và tổng sẽ bằng 0 chứ không phải $4\pi$. Vậy dạng này cũng không từ cối mà ra, và nó đã tìm thấy một cái lỗ mà không sợi dây nào nhận biết được.
+Nhưng cả một mặt cầu quanh quả bóng bị lấy đi thì không thể kéo thắt lại thành một điểm, vì vướng chỗ thiếu ấy. Đây là một loại lỗ khác. Nguồn nước của Chương 15, nguồn gửi $4\pi$ qua mọi mặt cầu quanh nó, là một dạng chờ *hai* bước. Ngoài điểm giữa không có nguồn nào, nên cối xay cho 0. Nếu dạng này từ cối mà ra, tổng trên mặt cầu sẽ là một tổng trên biên của mặt cầu. Biên ấy rỗng, và tổng sẽ bằng 0 chứ không phải $4\pi$. Vậy dạng này cũng không từ cối mà ra, và nó tìm ra cái lỗ mà không sợi dây nào tìm ra.
 
 ![Hình 5. Sợi dây quanh quả bóng bị lấy đi thì tuột qua đỉnh được. Mặt cầu quanh nó thì ở nguyên tại chỗ.](figs/05-vi.svg)
 
 | Vùng đất | Phép thử | Tổng | Nó tìm thấy gì |
 |---|---|---:|---|
-| hình sao | mọi đường khép kín, mọi mặt cầu | $0$ | không có lỗ |
+| hình sao | mọi đường khép kín, mọi mặt cầu | $0$ | không thấy gì |
 | mặt phẳng thiếu một điểm | một vòng quanh điểm ấy | $2\pi$ | cái lỗ chặn sợi dây |
 | không gian thiếu một điểm | một mặt cầu quanh điểm ấy | $4\pi$ | cái lỗ chặn mặt cầu |
 
-Trong vùng đất hình sao thì không tìm thấy gì, dù dạng chờ bao nhiêu bước. Ở đó, mọi dạng cho 0 trong cối xay đều do cối xay làm ra. Đó là **bổ đề Poincaré**. Với một bước, ta vừa thấy lý do. Với hai bước, ta cũng đi thẳng ra, nhưng mang theo cả một bước chứ không chỉ một chỗ, và như thế quét qua một tam giác. Chẳng hạn $dx\wedge dy$ cho diện tích của tam giác, $\frac12(x\,dy-y\,dx)$, và đó là chiếc bánh xe đo diện tích ở Chương 13. Trường hợp tổng quát ta tạm tin. Phần còn thiếu vẫn là phép tính ấy, với nhiều chữ hơn và nhiều công sức cho các dấu.
+Trong vùng đất hình sao thì không tìm thấy gì, dù dạng chờ bao nhiêu bước. Ở đó, mọi dạng cho 0 trong cối xay đều do cối xay làm ra. Đó là **bổ đề Poincaré**. Với một bước, ta vừa thấy lý do. Với nhiều bước hơn, ta cũng từ một chỗ đi thẳng ra và vừa đi vừa cộng, nhưng phép tính có nhiều chữ hơn và phải lo nhiều về dấu. Phần ấy ta tạm tin.
 
-Vậy các dạng đóng rất giỏi tìm lỗ. Ta lấy mọi dạng cho 0, coi những dạng từ cối xay mà ra là không có gì, rồi nhìn xem còn lại những gì. Một vùng đất có bao nhiêu lỗ, và lỗ loại nào, có thể đọc ra từ đó. Nhưng đây là chỗ bắt đầu của một tập khác, tập G4 về đa tạp.
+Vậy các dạng đóng tìm được lỗ. Ta lấy mọi dạng đóng trên vùng đất, và coi hai dạng là như nhau nếu hiệu của chúng từ cối xay mà ra. Trên vùng đất quanh cột, mọi dạng đóng chờ một bước khi ấy đều như một số nhân với $d\theta$. Điều này ta cũng tạm tin. Vậy còn lại một con số, và vùng đất có một lỗ. Nếu có hai cây cột thì sẽ còn hai con số. Cách đếm ấy trên vùng đất bất kỳ thuộc về tập G4 về đa tạp.
 
-![Hình 6. Lại bức tranh của Truyện 16.4. Vành ở giữa không còn trống nữa. Trên vùng đất không lỗ thủng, nó biến mất.](figs/06-vi.svg)
+![Hình 6. Lại bức tranh của Truyện 16.4. Vành ở giữa không còn trống nữa. Trên vùng đất hình sao, nó biến mất.](figs/06-vi.svg)
 
 ## Con đường đã đi
 
@@ -111,7 +111,7 @@ Mọi người ngồi xuống bên chiếc bàn trống. Hai câu hỏi đã đ�
 **Chiếc bàn đã trống**
 
 | Chuông đồng, phấn trắng cất xong,
-| Bát canh nằm ngửa ở trong tủ tường.
+| Bát kia nằm ngửa ở trong tủ tường.
 | Núi kia vẫn đứng trong sương,
 | Chẳng ngăn kéo nhỏ nào nhường chỗ cho.
 |
@@ -120,7 +120,7 @@ Mọi người ngồi xuống bên chiếc bàn trống. Hai câu hỏi đã đ�
 | Rồi đem bước nhỏ cộng vào,
 | Tổng nằm ngay ở hàng rào ngoài biên.
 |
-| Trong lòng đất có gì riêng
+| Trong vùng đất có gì riêng
 | Cứ đi một lượt quanh triền là hay.
 | Chỉ khi có lỗ nơi này,
 | Xin tìm lối khác, nhãn đây chưa bàn.
@@ -138,7 +138,7 @@ Ngoài trời đang sáng dần. Đêm vừa rồi đủ dài cho cả một ch�
 >
 > **Góc quay:** trên mặt phẳng bỏ gốc tọa độ, $d\theta=\dfrac{-y\,dx+x\,dy}{x^2+y^2}$ là dạng đóng mà không khớp, vì $\displaystyle\oint d\theta=2\pi$ khi đi một vòng.
 
-Đóng nghĩa là $d\omega=0$, còn khớp nghĩa là $\omega=d\eta$ với một $\eta$ nào đó, như ở Truyện 16.4. Mọi dạng khớp đều đóng. Bổ đề nói điều ngược lại, nhưng chỉ cho những vùng đất kiểu này. Ký hiệu $\oint$ là tổng trên một đường khép kín. Một vùng đất không phải hình sao thì chưa chắc đã có lỗ: hai cái vịnh ở hai bên một góc khuất cũng không nhìn thấy nhau. Khi ấy bổ đề không nói gì, và phải tìm hiểu bằng cách khác.
+Độ cao $h$ như vậy còn gọi là **hàm thế** của $\omega$, như ở Chương 12. Đóng nghĩa là $d\omega=0$, còn khớp nghĩa là $\omega=d\eta$ với một $\eta$ nào đó, như ở Truyện 16.4. Mọi dạng khớp đều đóng. Bổ đề nói điều ngược lại, nhưng chỉ cho những vùng đất kiểu này. Ký hiệu $\oint$ là tổng trên một đường khép kín. Một vùng đất không phải hình sao thì chưa chắc đã có lỗ: hai chỗ lõm ở hai bên một góc khuất cũng không nhìn thấy nhau. Khi ấy bổ đề không nói gì, và phải tìm hiểu bằng cách khác.
 
 ## Sổ tay của Alice
 
