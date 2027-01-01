@@ -1,7 +1,7 @@
 ---
 title: Thứ lọt qua cửa lò
 form: 2
-quote: "Tôi cho viên nhỏ vào trước, xếp theo độ bóng. Mặt số chỉ số ba. Với ai nó cũng chỉ thế."
+quote: "Tôi cho viên nhỏ vào trước, xếp theo độ bóng. Mặt số đáp: ba. Ai hỏi nó cũng đáp vậy."
 by: "Oliver ghi trong sổ than, thứ tư"
 ---
 
@@ -43,7 +43,7 @@ Chữ $v$ ở vế phải là một mẻ trên đường ấy, do ai đó chọn
 
 Như vậy cỗ máy gồm hai khâu. Khâu đầu là ánh xạ thương $q$. Nó đưa mẻ than tới đường thẳng của mẻ ấy và quên hết mọi thứ thuộc $K$. Khâu sau là $\bar T$. Nó đưa đường thẳng tới con số của đường ấy.
 
-![Hình 3. Cỗ máy làm việc qua hai khâu. Trước hết q đưa mẻ than tới đường thẳng, sau đó đường thẳng nhận con số của mình.](figs/03-vi.svg)
+![Hình 3. Cỗ máy làm việc qua hai khâu. Trước hết q đưa mẻ than tới đường thẳng, sau đó đường thẳng nhận con số của mình. Dấu ↦ đọc là "đi tới".](figs/03-vi.svg)
 
 Khâu sau có làm mất gì không? Giả sử $\bar T$ cho số $0$ ở đường thẳng của $v$. Khi đó $T(v)=0$, nên $v$ thuộc hạt nhân, và đường thẳng của $v$ là $K$, tức vector 0 của không gian thương. Một ánh xạ tuyến tính chỉ đưa riêng vector 0 về $0$ thì không bao giờ nhập hai thứ khác nhau làm một. Vậy $\bar T$ không làm mất gì. Nó cũng tuyến tính, vì $T$ tuyến tính và muốn cộng hai đường thì ta cộng hai mẻ của chúng. Thêm nữa, mỗi số mà mặt số có thể hiện ra đều thuộc về một đường nào đó. Tập hợp các số ấy là **ảnh** của $T$.
 
@@ -51,14 +51,14 @@ Khâu sau có làm mất gì không? Giả sử $\bar T$ cho số $0$ ở đư�
 
 $$V/\ker T\cong\operatorname{im}T$$
 
-Dấu $\cong$ nói rằng có một phép đổi tên như thế. Câu này là **định lý đẳng cấu thứ nhất**, và nó đúng cho mọi ánh xạ tuyến tính giữa hai không gian bất kỳ. Cỗ máy nào thuộc loại này cũng làm hai việc. Nó quên hạt nhân của mình, rồi viết phần còn lại bằng một cách gọi khác.
+Dấu $\cong$ nói rằng có một phép đổi tên như thế. Câu này là **định lý đẳng cấu thứ nhất**, và nó đúng cho mọi ánh xạ tuyến tính giữa hai không gian bất kỳ.
 
 ::: {.verse}
 **Mặt số**
 
 | Rút ra một xẻng than mềm,
 | Lấy than cứng đổ bù thêm vào lò.
-| Cái kim chẳng nhích, chẳng lo:
+| Cái kim đứng lặng, là do
 | Nó đong tổng số, không dò loại than.
 :::
 
@@ -73,11 +73,11 @@ Trên vách lò còn hai mặt số nữa. Một cái chỉ sức nóng, bằng 
 | $(0,3)$ | 6 | 0 |
 | Bước $(1,-1)$ | 0 | 1 |
 
-Sức nóng thì đọc được từ đường thẳng. Than cứng thì không, vì trên cùng một đường nó có nhiều giá trị khác nhau. Hàng cuối cho biết lý do. Bước $(1,-1)$ làm sức nóng đổi $0$, còn làm lượng than cứng đổi $1$.
+Sức nóng thì đọc được từ đường thẳng. Than cứng thì không, vì trên cùng một đường nó có nhiều giá trị khác nhau. Hàng cuối cho biết lý do. Bước $(1,-1)$ không làm sức nóng thay đổi, nhưng làm lượng than cứng tăng $1$.
 
-Phép thử chung là thế này. Cho $W$ là không gian con của $V$. Một ánh xạ tuyến tính $S$ trên $V$ cho ta một ánh xạ trên $V/W$ khi và chỉ khi $S$ đưa mọi vector của $W$ về vector 0. Nếu có một $w$ thuộc $W$ mà $S(w)$ khác $0$, thì $0$ và $w$ nằm chung một lớp kề mà giá trị lại khác nhau. Nếu $S$ qua được phép thử thì trên $V/W$ có đúng một ánh xạ như thế, vì đường nào cũng có một mẻ, và mẻ ấy định luôn giá trị. Người ta nói $S$ **phân tích qua** $V/W$.
+Phép thử chung là thế này. Cho $W$ là không gian con của $V$. Một ánh xạ tuyến tính $S$ trên $V$ cho ta một ánh xạ trên $V/W$ khi và chỉ khi $S$ đưa mọi vector của $W$ về vector 0. Nếu có một $w$ thuộc $W$ mà $S(w)$ khác $0$, thì $0$ và $w$ nằm chung một lớp kề mà giá trị lại khác nhau. Nếu $S$ qua được phép thử thì trên $V/W$ có đúng một ánh xạ như thế, vì đường nào cũng có một mẻ, và mẻ ấy quyết định luôn giá trị. Người ta nói $S$ **phân tích qua** $V/W$.
 
-$W$ không nhất thiết phải là cả hạt nhân. Lấy ba loại than và mặt số $x+y+z$, và chỉ thỏa thuận bỏ qua các bước dọc theo $(1,-1,0)$. Mặt số vẫn đọc được từ các lớp kề này. Nhưng ánh xạ trên các lớp kề vẫn đưa lớp kề của $(0,1,-1)$ về $0$, mà lớp kề ấy không phải là vector 0. Thành ra khâu sau còn phải quên nốt một phần. Chỉ khi $W$ là cả hạt nhân thì khâu sau mới không làm mất gì.
+$W$ không nhất thiết phải là cả hạt nhân. Lấy ba loại than và mặt số $x+y+z$, và chỉ hẹn nhau bỏ qua các bước dọc theo $(1,-1,0)$. Mặt số vẫn đọc được từ các lớp kề này. Nhưng ánh xạ trên các lớp kề vẫn đưa lớp kề của $(0,1,-1)$ về $0$, mà lớp kề ấy không phải là vector 0. Thành ra khâu sau còn phải quên nốt một phần. Chỉ khi $W$ là cả hạt nhân thì khâu sau mới không làm mất gì.
 
 ## Lại nói về số chiều
 
@@ -85,9 +85,9 @@ Hôm thứ ba ta đã thấy: số chiều của $V/W$ bằng số chiều của
 
 $$\dim V-\dim\ker T=\dim\operatorname{im}T$$
 
-Với mấy mẻ than thì đó là $2-1=1$. Bạn đã biết định luật này từ cuốn sách đầu tiên, nơi người ta đếm cột có phần tử trụ và cột không có. Bây giờ nó có thêm một lý do khác. Cái đi ra chính là cái đi vào, nhìn theo kiểu bỏ qua hạt nhân.
+Với mấy mẻ than thì đó là $2-1=1$. Bạn đã biết định luật này từ cuốn sách đầu tiên, nơi người ta đếm cột có phần tử trụ và cột không có phần tử trụ. Bây giờ nó có thêm một lý do khác: ảnh là bản sao của $V/\ker T$.
 
-Vậy $V/K$ có phải là một phần của mặt phẳng không? Oliver bảo cậu đã tìm ra chỗ ở của nó. Mỗi đường thẳng gặp trục than cứng đúng một lần, tại $(c,0)$, nên trên trục ấy mỗi đường có đúng một điểm. Điều này đúng, và trục ấy là một bản sao của $V/K$. Nhưng Alice tìm ra những điểm $(0,c)$ trên trục than mềm, và chúng cũng làm được việc y như thế.
+Vậy $V/K$ có phải là một phần của mặt phẳng không? Oliver bảo cậu biết nó nằm ở đâu. Mỗi đường thẳng gặp trục than cứng đúng một lần, tại $(c,0)$, nên trên trục ấy mỗi đường có đúng một điểm. Điều này đúng, và trục ấy là một bản sao của $V/K$. Nhưng Alice tìm ra những điểm $(0,c)$ trên trục than mềm, và chúng cũng làm được việc y như thế.
 
 ![Hình 4. Hai bản sao của không gian thương. Mỗi đường thẳng có một điểm trên trục này và một điểm trên trục kia. Mặt số không ưu tiên trục nào.](figs/04-vi.svg)
 
@@ -97,7 +97,7 @@ Một không gian con gặp mỗi lớp kề đúng một lần gọi là một 
 
 Quên đi có khi nào lại có lợi? Trong gian lò có một hàng bảy ngọn đèn, để người ở chỗ thang máy đánh tín hiệu xuống. Đèn sáng là $1$, đèn tắt là $0$, và ta tính như trên đồng hồ hai giờ, nghĩa là $1+1=0$. Hơi nước dày, nên thỉnh thoảng có một trong bảy ngọn bị nhìn nhầm. Có tìm ra được đó là ngọn nào không?
 
-Ta đánh số đèn từ 1 đến 7 và viết mỗi số bằng ba chữ số $0$ và $1$, lần lượt cho bốn, hai và một:
+Ta đánh số đèn từ 1 đến 7 và viết mỗi số bằng ba chữ số $0$ và $1$: hàng bốn, hàng hai, hàng đơn vị. Chẳng hạn $5=4+1$ viết là $101$.
 
 | Đèn | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|
@@ -105,11 +105,15 @@ Ta đánh số đèn từ 1 đến 7 và viết mỗi số bằng ba chữ số 
 
 Cỗ máy $S$ cộng ba chữ số của mọi ngọn đèn đang sáng, cộng riêng từng cột, với $1+1=0$ và không nhớ sang cột khác. Người ở chỗ thang máy đã hẹn chỉ gửi những tín hiệu có $S=000$, chẳng hạn $1110000$, vì $001+010+011=000$. Vậy các tín hiệu là hạt nhân của $S$.
 
-Bây giờ đèn 5 bị nhìn nhầm, và bà Gessolk thấy $1110100$. Bà cộng $001+010+011+101$ được $101$, và đó là số năm. Cỗ máy đã gọi đúng tên ngọn đèn sai.
+Bây giờ đèn 5 bị nhìn nhầm, và bà Gessolk thấy $1110100$. Bà cộng $001+010+011+101$ được $101$, và đó là số năm. Tổng ấy chính là số của ngọn đèn bị nhìn nhầm.
 
 ![Hình 5. Tín hiệu gửi đi và tín hiệu nhìn thấy. Chữ số của các đèn sáng cộng lại thành 101, chính là số của ngọn đèn bị nhầm.](figs/05-vi.svg)
 
-Lý do nằm trong định lý của chúng ta. Cái bà nhìn thấy là tín hiệu cộng với chỗ nhầm, mà $S$ thì tuyến tính. Vậy $S$ của cái nhìn thấy là $S(\text{tín hiệu})+S(\text{nhầm})$, và phần đầu là $000$. Cỗ máy quên hết tín hiệu, chỉ giữ lại lớp kề. Có $2^7=128$ cách bật tắt bảy ngọn đèn và $16$ tín hiệu, nên có $128/16=8$ lớp kề, một lớp cho "không nhầm" và mỗi ngọn đèn một lớp. Nếu nhầm cả hai ngọn thì cỗ máy vẫn gọi tên một ngọn, và lần này nó gọi sai. Quy tắc cần lời bảo đảm rằng có nhiều nhất một chỗ nhầm.
+Lý do là $S$ tuyến tính. Cái bà nhìn thấy là tín hiệu cộng với chỗ nhầm. Vậy $S$ của cái nhìn thấy là $S(\text{tín hiệu})+S(\text{nhầm})$, và phần đầu là $000$. Cỗ máy quên hết tín hiệu, chỉ giữ lại số của ngọn đèn.
+
+Định lý của chúng ta đếm được các trường hợp. Chỉ với đèn 1, 2 và 4 đã tạo được đủ $8$ tổng từ $000$ đến $111$. Vậy $S$ có $8$ giá trị, và các tín hiệu có $8$ lớp kề: một lớp cho "không nhầm" và mỗi ngọn đèn một lớp. Có $2^7=128$ cách bật tắt bảy ngọn đèn, mà các lớp kề đông như nhau, nên mỗi lớp có $128/8=16$ phần tử. Nói riêng, có $16$ tín hiệu.
+
+Nếu nhầm hai ngọn thì cỗ máy vẫn báo một ngọn, nhưng đó chẳng phải ngọn nào trong hai ngọn bị nhầm. Quy tắc cần lời bảo đảm rằng có nhiều nhất một chỗ nhầm.
 
 ## Con đường đã đi
 
@@ -117,7 +121,7 @@ Lý do nằm trong định lý của chúng ta. Cái bà nhìn thấy là tín h
 
 Đến tối, hơi nước làm mọi thứ ẩm sũng. Bà Gessolk tháo tấm màn dày treo trước ấm nước lớn, tấm màn che hết các ống phía sau, để đem đi giặt. Trong lúc chờ khô, bà bảo, đành dùng tạm hai tấm màn mỏng.
 
-Việc trước đây quên một lần là xong, nay quên làm hai lần có được không?
+Trước đây ta quên một lượt là xong. Nay chia ra quên hai lượt thì có được không?
 
 ## Bí mật toán học
 

@@ -83,12 +83,10 @@ def plane(t, num):
     for c in range(-3, 8):
         a, b = level(c, xs, ys)
         s.line(*p(*a), *p(*b), INK if c == 0 else ORANGE if c == 3 else '#e9b98a', 4 if c in (0, 3) else 1.6)
-    for c in range(-3, 3):   # the numbers of the lines stand at their lower ends
+    for c in (-3, 0, 3, 5, 7):   # some lines carry their equation at the lower end
         a, b = level(c, xs, ys)
-        s.text(p(*b)[0] + 8, p(*b)[1] + 18, num(c), at='start', size=16, bold=c == 0)
-    for c in range(3, 8):
-        a, b = level(c, xs, ys)
-        s.text(p(*b)[0] + 8, p(*b)[1] + 18, num(c), at='start', size=16, bold=c == 3)
+        side = b[0] == xs[1]
+        s.text(p(*b)[0] + (10 if side else 0), p(*b)[1] + (6 if side else 24), f'x + y = {num(c)}', at='start' if side else 'middle', size=16, bold=c in (0, 3))
     s.text(p(-2, 2)[0] - 10, p(-2, 2)[1] + 5, 'K', at='end', size=18, bold=True)
     s.arrow(*p(0, 0), *p(1, -1), BLUE, 4)
     s.rect(p(1, -1)[0] - 62, p(1, -1)[1] - 1, 52, 21, '#fff')
@@ -96,7 +94,8 @@ def plane(t, num):
     for v, who in zip(LOADS, t['names'], strict=True):
         assert dial(v) == 3
         s.dot(*p(*v), INK, 7)
-        s.text(p(*v)[0] + 12, p(*v)[1] - 14, who, at='start', size=15, bold=True)
+        s.rect(p(*v)[0] + 11, p(*v)[1] - 31, 10 + 7.9 * len(who), 21, '#fff')
+        s.text(p(*v)[0] + 14, p(*v)[1] - 15, who, at='start', size=15, bold=True)
     return s
 
 
@@ -134,7 +133,9 @@ def copies(t, num):
             s.rect(p(0, c)[0] - 7, p(0, c)[1] - 7, 14, 14, ORANGE)
             s.text(p(c, 0)[0] + 8, p(c, 0)[1] + 24, num(c), BLUE, 'start', 15, bold=True)
             s.text(p(0, c)[0] - 14, p(0, c)[1] + 6, num(c), ORANGE, 'end', 15, bold=True)
-    s.add(person('oliver', 610, 300, .72, -1), person('alice', 330, 118, .72, -1))
+    s.add(person('oliver', 610, 250, .72, -1), person('alice', 360, 118, .72, -1))
+    s.text(610, 274, f"{t['names'][1]}: (c, 0)", BLUE, size=16, bold=True)
+    s.text(390, 84, f"{t['names'][2]}: (0, c)", ORANGE, 'start', size=16, bold=True)
     return s
 
 

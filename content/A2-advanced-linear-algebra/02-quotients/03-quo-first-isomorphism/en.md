@@ -43,7 +43,7 @@ The letter $v$ on the right is one load of the line, picked by somebody. On Tues
 
 So the machine has two parts. The first is the quotient map $q$. It takes a load to its line and forgets everything in $K$. The second is $\bar T$. It takes the line to its number.
 
-![Figure 3. The machine in two steps. First q takes the load to its line, then the line gets its number.](figs/03-en.svg)
+![Figure 3. The machine in two steps. First q takes the load to its line, then the line gets its number. Read the sign ↦ as "goes to".](figs/03-en.svg)
 
 What does the second part lose? Suppose $\bar T$ gives $0$ for the line of $v$. Then $T(v)=0$, so $v$ lies in the kernel, and the line of $v$ is $K$, the zero of the quotient. A linear map that sends only the zero to zero keeps different things apart. So $\bar T$ loses nothing. It is also linear, because $T$ is linear and one adds lines by adding their loads. And each number that the dial can show belongs to some line. The set of these numbers is the **image** of $T$.
 
@@ -51,7 +51,7 @@ A linear map that loses nothing and reaches everything is an isomorphism. Chapte
 
 $$V/\ker T\cong\operatorname{im}T$$
 
-The sign $\cong$ says that there is such a change of names. The sentence is the **first isomorphism theorem**, and it holds for every linear map between any two spaces. Each machine of this sort does two things. It forgets its kernel, and it writes the rest in other words.
+The sign $\cong$ says that there is such a change of names. The sentence is the **first isomorphism theorem**, and it holds for every linear map between any two spaces.
 
 ::: {.verse}
 **The Dial**
@@ -63,8 +63,8 @@ The sign $\cong$ says that there is such a change of names. The sentence is the 
 |
 | He changed a soft one for a hard.
 | He held his breath, he stood on guard.
-| The pointer rested, even where
-| It was, as if no change were there.
+| The pointer stood as still as stone:
+| It read the sum, and that alone.
 :::
 
 ## Which dials can read a line?
@@ -90,7 +90,7 @@ On Tuesday we saw that $V/W$ has the dimension of $V$ less the dimension of $W$.
 
 $$\dim V-\dim\ker T=\dim\operatorname{im}T$$
 
-For the coal it is $2-1=1$. You know this law from the first book, where one counted the columns with a pivot and the columns without one. Now it has another reason. What comes out is what went in, seen without the kernel.
+For the coal it is $2-1=1$. You know this law from the first book, where one counted the columns with a pivot and the columns without one. Now it has another reason: the image is a copy of $V/\ker T$.
 
 Is $V/K$ then a part of the plane? Oliver had found where it lives. Each line meets the axis of hard coal once, in $(c,0)$, so this axis has exactly one point for each line. That is true, and the axis is a copy of $V/K$. But Alice found the points $(0,c)$ on the axis of soft coal, and they serve as well.
 
@@ -110,11 +110,15 @@ Number the lamps from 1 to 7 and write each number with three digits $0$ and $1$
 
 A machine $S$ adds the digits of all lamps that are on, place by place, with $1+1=0$ and nothing carried. The people at the lift have agreed to send only signals with $S=000$, such as $1110000$, because $001+010+011=000$. So the signals are the kernel of $S$.
 
-Now lamp 5 is misread, and Gessolk sees $1110100$. She adds $001+010+011+101$ and gets $101$, and this is five. The machine has named the wrong lamp.
+Now lamp 5 is misread, and Gessolk sees $1110100$. She adds $001+010+011+101$ and gets $101$, and this is five. The sum is the number of the misread lamp.
 
 ![Figure 5. What was sent and what was seen. The digits of the lit lamps add up to 101, which is the number of the lamp with the mistake.](figs/05-en.svg)
 
-The reason is our theorem. What she sees is signal plus mistake, and $S$ is linear. So $S$ of what she sees is $S(\text{signal})+S(\text{mistake})$, and the first part is $000$. The machine forgets the whole signal and keeps the coset. There are $2^7=128$ rows of lamps and $16$ signals, so there are $128/16=8$ cosets, one for "no mistake" and one for each of the seven lamps. If two lamps are wrong, the machine still names one, and then it is the wrong one. The rule needs the promise that there is at most one mistake.
+The reason is that $S$ is linear. What she sees is signal plus mistake. So $S$ of what she sees is $S(\text{signal})+S(\text{mistake})$, and the first part is $000$. The machine forgets the whole signal and keeps only the number of the lamp.
+
+Our theorem counts the cases. With lamps 1, 2 and 4 alone one can make each of the $8$ sums from $000$ to $111$. So $S$ has $8$ values, and there are $8$ cosets of the signals: one for "no mistake" and one for each of the seven lamps. There are $2^7=128$ rows of lamps, and all cosets are equally large, so each has $128/8=16$ members. In particular there are $16$ signals.
+
+If two lamps are misread, the machine still names one lamp, but it is neither of the two. The rule needs the promise that there is at most one mistake.
 
 ## The road so far
 

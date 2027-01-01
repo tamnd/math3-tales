@@ -67,7 +67,10 @@ if __name__ == '__main__':
     for m in good:   # each message, each single mistake: the check names the lamp
         for k in range(1, 8):
             assert check(flip(m, k)) == digits(k)
-    # two mistakes are too many: lamps 1 and 2 look like lamp 3
+    assert len({check(tuple(w[k] if k in (0, 1, 3) else 0 for k in range(7))) for w in words}) == 8   # lamps 1, 2, 4 make each sum
+    for j, k in product(range(1, 8), repeat=2):   # two mistakes name a third lamp
+        if j != k:
+            assert check(flip(flip(WORD, j), k)) in {digits(n) for n in range(1, 8) if n not in (j, k)}
     assert check(flip(flip(WORD, 1), 2)) == digits(3)
     # questions
     assert check((1, 0, 0, 1, 1, 1, 0)) == digits(6) and check(flip((1, 0, 0, 1, 1, 1, 0), 6)) == (0, 0, 0)
