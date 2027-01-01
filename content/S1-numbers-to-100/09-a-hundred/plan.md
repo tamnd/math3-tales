@@ -4,13 +4,13 @@ The place is Flora's room of lost things. Whoever finds something brings it to h
 
 ## 1. The Professor's Button (`01-ten-tens`)
 
-First seen: nine strings of ten buttons, and nine loose ones. Question: which string is not ready? The hand threads nine, and one place stays free. The professor finds his own button in his bucket and hands it in, as the rule of the room says. Then the ten strings go on one ring. Sentence: *One more, and it is full.* / *Thêm một chiếc là đầy.* Numbers: 99, 1, 100. Mistake: Oliver writes 1010. The hand shows one ring, no string beside it, no loose button: 1, 0, 0.
+First seen: nine strings of ten buttons, and nine loose ones. Question: which string is not ready? The hand threads nine, and one place stays free. The professor finds his own button in his bucket and hands it in, as the rule of the room says. Then the ten strings go on one ring. Sentence: *One more, and it is full.* / *Thêm một chiếc là đầy.* Numbers: 99, 1, 100. Mistake: Oliver writes 1010. Alice draws three boxes, and each box takes one digit: one ring, no string beside it, no loose button, so 1, 0, 0.
 
-Pictures: 1 the strings (which one is not ready?), 2 the last string large (is it full?), 3 the coat (what is wrong?), 4 the bucket (what falls out?), 5 ten strings (count in tens), 6 the empty board and the ring (how many of each?), 7 the board and the way home (what does each box say?), 8 ten paper strips (which dot is missing?).
+Pictures: 1 the strings (which one is not ready?), 2 the last string large (is it full?), 3 the coat (what is wrong?), 4 the bucket (what falls out?), 5 ten strings (count in tens), 6 the empty board and the ring (how many of each?), 7 the board and the way home (why do two boxes say zero?), 8 ten paper strips (which dot is missing?).
 
 ## 2. The Whistle Is in Sixty-Four (`02-hundred-chart`)
 
-First seen: a ferry that waits, and a book that says 64. Question: how does one find a box without opening all of them? The finger goes down the left edge and then across. Sentence: *Down for ten, across for one.* / *Xuống một ô là mười, sang một ô là một.* Numbers: 1, 11 to 61, 64. Mistake: Alice looks in the row that ends with 60. Oliver opens the boxes one by one and reaches 12.
+First seen: a ferry that waits, and a book that says 64. Question: how does one find a box without opening all of them? The finger goes down the left edge and then across. Sentence: *Down for ten, across for one.* / *Xuống một ô, thêm mười. Sang một ô, thêm một.* Numbers: 1, 11 to 61, 64. Mistake: Alice looks in the row that ends with 60. Oliver opens the boxes one by one and reaches 12. The path starts on 1, so there is one step less across than the last digit says.
 
 Pictures: 1 the ferry and the book (what does it wait for?), 2 the cupboard (where are 1, 10 and 11?), 3 the boxes that Oliver opens (what is in them?), 4 the left edge (what do the next doors say?), 5 two rows large (where does the row go on?), 6 the way (follow it), 7 box 12 (what has Oliver found?), 8 the chart for the table.
 

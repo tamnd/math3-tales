@@ -27,13 +27,13 @@ Cả ba người ngắm nghía một lúc lâu.
 
 Nhưng trên bàn hết cúc rồi. Dưới gầm bàn cũng không có. Oliver đã chui vào xem.
 
-Cạch! Cửa mở, giáo sư Abel bước vào. Ông rét run. Hôm nay cái áo khoác không chịu khép lại.
+Cạch! Cửa mở, giáo sư Abel bước vào, tay xách chiếc xô câu cá. Ông rét run. Hôm nay cái áo khoác không chịu khép lại.
 
 ![Áo của giáo sư bị làm sao thế?](figs/03-vi.svg)
 
 "Ông tìm khắp nơi rồi," giáo sư nói. "Chỉ còn cái xô là chưa. Ông sợ làm cá thức giấc."
 
-Ông dốc ngược cái xô. Chẳng có con cá nào rơi ra.
+Ông dốc ngược cái xô. Chẳng có con cá nào rơi ra. Xưa nay trong xô ấy làm gì có cá.
 
 Chỉ nghe *keng* một tiếng.
 
@@ -51,23 +51,25 @@ Giáo sư vỗ tay. Ông mừng cho cô Flora.
 
 Mười, hai mươi, ba mươi, bốn mươi, năm mươi, sáu mươi, bảy mươi, tám mươi, chín mươi, một trăm!
 
-Một trăm chiếc cúc mà treo rải rác mười cái móc thì khó xách. Cô Flora buộc cả mười xâu vào một chiếc vòng lớn.
+Cô Flora muốn xách tất cả đi một lượt. Cô bèn buộc mười xâu vào một chiếc vòng lớn.
 
 Giờ phải ghi lên bảng. Oliver cầm phấn. Cậu nghĩ: mười xâu, mỗi xâu mười chiếc. Thế là cậu viết số mười, rồi viết thêm số mười nữa: 1010.
 
 Alice ngắm một lúc. Cô bé lau bảng đi, vẽ ba cái ô. Trên ba ô, cô bé vẽ một chiếc vòng, một xâu cúc, một chiếc cúc.
 
-"Mỗi thứ có mấy?" cô bé hỏi.
+"Mỗi ô một chữ số thôi," cô bé nói. "Mỗi thứ có mấy nào?"
 
-![Chỉ đếm thứ nào đứng riêng thôi nhé. Có mấy chiếc vòng? Ngoài vòng còn mấy xâu? Còn mấy chiếc cúc rời?](figs/06-vi.svg)
+![Có mấy chiếc vòng? Còn mấy xâu ở ngoài vòng? Còn mấy chiếc cúc ở ngoài xâu?](figs/06-vi.svg)
 
 Oliver nhìn lên hàng móc. Cho chắc, cậu chui xuống gầm bàn xem lại lần nữa.
 
 Vòng thì có một. Ngoài vòng không còn xâu nào. Cúc rời cũng không còn chiếc nào.
 
+Thế là Oliver viết: một, không, không. Ba ô, ba chữ số. Số 1010 lúc nãy có bốn chữ số. Thừa mất một chữ số, biết cho vào ô nào?
+
 *Mười chục là một trăm.*
 
-![Mỗi ô ghi số mấy?](figs/07-vi.svg)
+![Hai ô ghi số không. Ở đó không có gì nhỉ?](figs/07-vi.svg)
 
 ::: {.verse}
 **Chiếc cuối cùng**
@@ -76,9 +78,9 @@ Vòng thì có một. Ngoài vòng không còn xâu nào. Cúc rời cũng khôn
 | Mười xâu treo cạnh nhau.
 | Chín mươi chín còn thiếu,
 | Chiếc cuối cùng ở đâu?
-
+|
 | Dưới đáy xô, cúc nằm
-| Ngủ quên từ hôm rằm.
+| Im lìm trong tối tăm.
 | Cô Flora xâu nốt:
 | Mười chục là một trăm!
 :::
@@ -89,7 +91,7 @@ Mai ông lại đến. Ông định hỏi xem có ai nhặt được chiếc cú
 
 ## Đến lượt em
 
-Em cắt mười dải giấy, mỗi dải dài bằng bàn tay người lớn. Trên mỗi dải, em chấm mười chấm thật to. Riêng dải cuối cùng chỉ chấm chín thôi.
+Em nhờ người lớn cắt mười dải giấy, mỗi dải dài bằng bàn tay người lớn. Em chấm mười chấm thật to lên một dải. Cứ thế làm đủ chín dải, ai rảnh thì chấm giúp em. Dải cuối cùng chỉ chấm chín thôi.
 
 ![Thiếu chấm nào?](figs/08-vi.svg)
 
@@ -109,22 +111,22 @@ Số **một trăm** viết là 100: một trăm, ngoài ra không còn chục n
 
 1. Trên móc có 8 xâu đầy, ngoài ra không có gì nữa. Có bao nhiêu chiếc cúc?
 2. Oliver có 9 xâu đầy và 10 chiếc cúc rời. Thế đã được một trăm chưa? Sao em biết?
-3. Giáo sư quay lại xin chiếc cúc của mình. Cô Flora gỡ một chiếc khỏi vòng lớn. Bây giờ cô ghi số mấy lên bảng?
+3. Giáo sư quay lại xin chiếc cúc của mình. Cô Flora gỡ một chiếc khỏi xâu cuối cùng. Bây giờ cô ghi số mấy lên bảng?
 
 ::: {.answers}
-**Trả lời.** 1. Tám mươi chiếc: mười, hai mươi, ba mươi, cứ thế đến tám mươi. 2. Được rồi. 10 chiếc cúc rời xâu thành một xâu nữa, vậy là đủ mười xâu. 3. Cô ghi 99. Vòng không còn đầy nữa nên không còn một trăm. Chỉ có 9 xâu đầy và 9 chiếc nữa.
+**Trả lời.** 1. Tám mươi chiếc: mười, hai mươi, ba mươi, cứ thế đến tám mươi. 2. Được rồi. 10 chiếc cúc rời xâu thành một xâu nữa, vậy là đủ mười xâu. 3. Cô ghi 99. Vòng không còn đầy nữa nên không còn một trăm. Chỉ có 9 xâu đầy và 9 chiếc nữa. Còn trên bàn của em có 1 cuộn, ngoài cuộn không còn dải nào, cũng không còn chấm lẻ nào: 100.
 :::
 
 ## Dành cho người lớn
 
 **Ý chính.** Mười đơn vị buộc thành một chục, mười chục lại buộc thành một trăm. Ở số 99, cả hai hàng đều đã đầy, nên chỉ thêm một là mọi thứ đổi hết. Các số lớn hơn sau này cũng viết theo đúng cách ấy.
 
-**Khi bé nhầm.** Nhiều bé viết 1010 hoặc 10010, vì bé nghe thế nào thì viết thế ấy. Khoan bảo là sai. Hãy bày các dải giấy ra và hỏi: "Có mấy cuộn to? Ngoài cuộn còn mấy dải? Còn mấy chấm lẻ?" Mỗi câu trả lời là một chữ số.
+**Khi bé nhầm.** Bé có thể viết 1010 như Oliver: nghĩ "mười chục" thì viết mười, rồi lại viết mười. Khoan bảo là sai. Hãy bày các dải giấy ra và hỏi: "Có mấy cuộn to? Ngoài cuộn còn mấy dải? Còn mấy chấm lẻ?" Mỗi câu trả lời là một chữ số.
 
 **Ngày mai.** Trên đường đi, cùng bé đếm mười bước rồi giơ một ngón tay. Mười bước nữa, giơ thêm một ngón. Khi cả mười ngón đều giơ lên là đã đi được một trăm bước.
 
 ## Ghi chú lịch sử
 
-**Một trăm hạt để gẩy.** Ở thành phố Sydney có một bảo tàng giữ một chiếc bàn tính của nước Nga. Bàn tính có mười hai sợi dây thép, trên dây xâu những hạt gỗ. Hai dây chỉ có bốn hạt. Các dây còn lại đều có mười hạt: bốn hạt màu gỗ, hai hạt đen, rồi lại bốn hạt màu gỗ. Nhờ thế, nhìn qua là thấy ngay chỗ giữa. Dây hơi cong, nên gẩy hạt sang bên nào thì hạt nằm yên bên ấy. Bây giờ em đếm thử nhé. Có mười dây, mỗi dây mười hạt. Tất cả là bao nhiêu hạt?
+**Một trăm hạt để gảy.** Một bảo tàng ở Sydney có chiếc bàn tính Nga. Bàn tính có mười hai sợi dây thép, trên dây xâu những hạt gỗ. Hai dây chỉ có bốn hạt. Các dây còn lại đều có mười hạt: bốn hạt màu gỗ, hai hạt đen, rồi lại bốn hạt màu gỗ. Nhờ thế, nhìn qua là thấy ngay chỗ giữa. Dây hơi cong, nên gảy hạt sang bên nào thì hạt nằm yên bên ấy. Mười dây đủ hạt, mỗi dây mười hạt. Thế là số hạt ở đó vừa bằng số cúc của cô Flora.
 
 *Nguồn: Bảo tàng Powerhouse, Sydney, "Abacus, Schoty", hiện vật 372324, collection.powerhouse.com.au, mở ngày 1 tháng 1 năm 2027.*
