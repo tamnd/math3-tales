@@ -3,14 +3,14 @@ from math import cos, radians, sin
 from pathlib import Path
 
 import kit
-from lighthouse import DARK, INK, quay, strip
+from lighthouse import DARK, quay, strip
 from sheet import Sheet, both
 from sums import HOME, PER_HELPER, RICE, WRONG, by, crates, helpers
 
 sys.path.append(str(Path(__file__).parents[1]))
-from labels import box, even_strip, fan, sailor, ship, ulla  # noqa: E402
+from labels import box, even_strip, fan, sailor, ship, ulla, with_wan  # noqa: E402
 
-SIGN = ('万',)
+SIGN = ('wan',)
 PEOPLE = ('nell', 'sorrel', 'edmund', 'clara', 'officer', 'dealer')
 TALL = dict(nell=136, sorrel=120, edmund=130, clara=124, officer=128, dealer=132, abel=146, alice=104, oliver=118)     # as in kit.person
 TEXT = {
@@ -39,7 +39,7 @@ def draw(lang, t, num):
     quay(s, 300, door_at=None)
     cargo(s, 430, 262, 1.15)
     s.add(ulla(65, 378, 1.35), kit.person('abel', 400, 380, 1.35, look=-1, arm=12))
-    s.add(f'<rect x="130" y="244" width="206" height="112" rx="4" fill="#fffdf7" stroke="{DARK}" stroke-width="2.6"/><text x="233" y="330" font-size="84" font-weight="600" text-anchor="middle" fill="{INK}">25万</text>')
+    s.add(f'<rect x="130" y="244" width="206" height="112" rx="4" fill="#fffdf7" stroke="{DARK}" stroke-width="2.6"/>{with_wan(233, 330, '25', '', 84)}')
     s.save('01', lang, t['label'])
 
     s = Sheet(700, 400)

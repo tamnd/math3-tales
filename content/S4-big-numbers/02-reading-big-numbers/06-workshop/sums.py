@@ -10,7 +10,7 @@ BUTTONS = (0, 1, 0, 0, 1, 0, 1)                             # 100 101 on the boa
 SEVENS = (7000707, 707007, 7007007)
 CRATES = (99899, 103000, 80999)
 COVERED, OTHER = '45 210', 456999
-LABELS = ('120000', '1万2000', '12000', '12万')
+LABELS = ('120000', '1 wan 2000', '12000', '12 wan')            # the pictures draw the sign for the word wan
 SNIP = '507294'
 
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
@@ -110,8 +110,8 @@ if __name__ == '__main__':
     assert vietnamese(SEVENS[2]) == 'bảy triệu không trăm linh bảy nghìn không trăm linh bảy'
     assert sorted(CRATES) == [80999, 99899, 103000]
     assert [d for d in range(10) if int(COVERED.replace(' ', str(d))) > OTHER] == [7, 8, 9]
-    value = {t: int(t.replace('万', '') if len(t.split('万')[-1]) == 4 else t.replace('万', '0000')) if '万' in t else int(t) for t in LABELS}
-    assert value['12万'] == value['120000'] == 120000 and value['1万2000'] == value['12000'] == 12000
+    value = {t: int(t.split(' wan')[0]) * 10000 + int(t.split(' wan')[1] or 0) if 'wan' in t else int(t) for t in LABELS}
+    assert value['12 wan'] == value['120000'] == 120000 and value['1 wan 2000'] == value['12000'] == 12000
     rest = {int(''.join(c)) for c in combinations(SNIP, 4)}
     assert max(rest) == 7294 and int(SNIP.replace('0', '').replace('2', '')) == 5794 < 7294
     print('S4 2.6: the numbers are right')

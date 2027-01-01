@@ -22,6 +22,21 @@ def groups(digits, size=3):
     return ([digits[:first]] if first else []) + [digits[i:i + size] for i in range(first, len(digits), size)]
 
 
+def wan(x, y, size, colour=INK):
+    """The Chinese sign for ten thousand, drawn with its three strokes, because the fonts of the book do not have it. (x, y) is the middle of its foot on the line of the letters, and it is as wide as size."""
+    k = size / 100
+    return (f'<g transform="translate({x:.1f} {y + 8 * k:.1f}) scale({k:.3f})" fill="none" stroke="{colour}" stroke-width="10.5" stroke-linejoin="miter"><path d="M-44 -80 H44"/>'
+            '<path d="M-10 -80 C-10 -42 -16 -16 -42 2"/><path d="M-12 -51 H31 C30 -26 28 -12 24 -5 Q21 0 12 -1 L0 -3"/></g>')
+
+
+def with_wan(x, y, before, after, size, colour=INK):
+    """A number with the sign behind its ten thousands, for example 1 and 2000. (x, y) is the middle of the line of the letters."""
+    digit, sign = size * .556, size * .98
+    left = x - (digit * (len(before) + len(after)) + sign) / 2 + digit * len(before)
+    words = lambda u, at, t: f'<text x="{u:.1f}" y="{y}" font-size="{size}" font-weight="600" text-anchor="{at}" fill="{colour}">{t}</text>' if t else ''          # noqa: E731
+    return words(left, 'end', before) + wan(left + sign / 2, y, size * .9, colour) + words(left + sign, 'start', after)
+
+
 def button(x, y, r=26, turn=0, ghost=False):
     """The brown button of Ulla's sleeve with its two holes. ghost: only its outline, for a place where it was before."""
     if ghost:
@@ -94,7 +109,7 @@ def packed(s, x, y, counts, k=.8):
 
 def even_strip(s, x, y, groups, size=74, signs=(), names=18):
     """A folded strip on which each digit has a field of the same width, wherever the folds are. So two strips under each other have all their digits under each other. x: the right end, y: the upper edge.
-    groups: as in strip(). signs: one word for each fold, on a card above it. Returns at(i), the middle of the field with the place i, 0 at the right."""
+    groups: as in strip(). signs: one word for each fold, on a card above it, and 'wan' draws the sign. Returns at(i), the middle of the field with the place i, 0 at the right."""
     field, high, tilt, places, right = size * .84, size * 1.45, size * .16, [], x
     for i, group in enumerate(reversed(groups)):
         left = right - field * len(group)
@@ -112,7 +127,9 @@ def even_strip(s, x, y, groups, size=74, signs=(), names=18):
     for i, word in enumerate(reversed(signs), 1):
         px = x - field * sum(len(g) for g in list(groups)[-i:])
         fold = y + tilt if i % 2 else y
-        tag(s, round(px, 1), round(fold + 4, 1), word, dx=0, dy=-46, size=names)
+        tag(s, round(px, 1), round(fold + 4, 1), ' ' if word == 'wan' else word, dx=0, dy=-46, size=names)
+        if word == 'wan':
+            s.add(wan(round(px, 1), round(fold - 42 + names * .36, 1), names))
     return lambda i: places[i]
 
 

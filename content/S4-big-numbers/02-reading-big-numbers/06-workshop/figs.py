@@ -7,7 +7,7 @@ from sheet import Sheet, both
 from sums import BUTTONS, COVERED, CRATES, GAME, LABELS, OTHER, ROUNDS, SEVENS, SNIP, STRIP, WRONG_FOLDS
 
 sys.path.append(str(Path(__file__).parents[1]))
-from labels import big, digit_card, fields, groups, sleeper, ulla  # noqa: E402
+from labels import big, digit_card, fields, groups, sleeper, ulla, with_wan  # noqa: E402
 
 TEXT = {
     'en': dict(cat='Ulla stands at her table with a teapot, and a black cat sleeps on the left end of a long flat strip. At the right one reads 030456', flat='The flat strip 18020350', game='Two sheets with six fields each and one free field on each of them, five open cards and one card face down',
@@ -117,8 +117,11 @@ def draw(lang, t, num):
 
     s = Sheet(700, 220)
     for (x, y, turn), words in zip(((180, 62, -3), (520, 62, 2), (180, 162, 2), (520, 162, -3)), LABELS, strict=True):
-        words = words if '万' in words else big(int(words))
-        s.add(f'<g transform="translate({x} {y}) rotate({turn})"><rect x="-130" y="-38" width="260" height="76" rx="6" fill="#fffdf7" stroke="{DARK}" stroke-width="2.6"/><text y="19" font-size="54" font-weight="600" text-anchor="middle" fill="{INK}">{words}</text></g>')
+        if 'wan' in words:
+            inside = with_wan(0, 19, *(part.strip() for part in words.split('wan')), 54)
+        else:
+            inside = f'<text y="19" font-size="54" font-weight="600" text-anchor="middle" fill="{INK}">{big(int(words))}</text>'
+        s.add(f'<g transform="translate({x} {y}) rotate({turn})"><rect x="-130" y="-38" width="260" height="76" rx="6" fill="#fffdf7" stroke="{DARK}" stroke-width="2.6"/>{inside}</g>')
     s.save('10', lang, t['pairs'])
 
     s = Sheet(700, 220)
