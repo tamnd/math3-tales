@@ -113,7 +113,7 @@ Is she allowed to? The real numbers are a vector space over the fractions, becau
 | $3-2\sqrt2$ | 0.17 | 3 |
 | $3+2\sqrt2$ | 5.83 | 3 |
 
-A piece as long as a finger costs three coins, and a piece as long as a sofa costs nothing. And other lengths, $\sqrt3$ or $\pi$? Enlarge $1,\sqrt2$ to a basis of all real numbers over the fractions, and set the price of all other members of the basis to 0. Now each length has a price, and the sums are still right. Nobody can draw up the full price list. But that it exists teaches something: "the prices of the parts add up" is not enough for a proportional price. One more condition is needed, and "no price is below 0" will do. Then a longer piece never costs less than a shorter one, and each length is squeezed between fractions, for which the price is proportional.
+A piece as long as a hand costs three coins, and a piece as long as a sofa costs nothing. And other lengths, $\sqrt3$ or $\pi$? Enlarge $1,\sqrt2$ to a basis of all real numbers over the fractions, and set the price of all other members of the basis to 0. Now each length has a price, and the sums are still right. Nobody can draw up the full price list. But that it exists teaches something: "the prices of the parts add up" is not enough for a proportional price. One more condition is needed, and "no price is below 0" will do. Then a longer piece never costs less than a shorter one, and each length is squeezed between fractions, for which the price is proportional.
 
 ![Figure 6. Prices of the lengths a + b√2 for whole numbers a and b from −4 to 4. The line is the proportional price. All these points obey the rule f(s + t) = f(s) + f(t).](figs/06-en.svg)
 
