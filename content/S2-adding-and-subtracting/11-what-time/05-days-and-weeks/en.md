@@ -15,15 +15,13 @@ On this door are seven hooks in a ring, and each has the name of a day. A red ri
 
 "And what will you call the three new days?" asks Rosamund.
 
-Oliver has not thought of that. She takes the hammer out of his hand and gives him the ribbon.
+Oliver has not thought of that. She takes the hammer out of his hand and gives him the ribbon. "Count with this," she says. Round the name of today she draws a yellow frame, so that he can find it again.
 
-Today is Tuesday. In one day it will be Wednesday. So that is where the first hop goes.
+![Oliver makes the first hop. Where must the ribbon hang after it?](figs/02-en.svg)
 
-![The first hop. Where must the ribbon hang after it?](figs/02-en.svg)
+Today is Tuesday, and in one day it will be Wednesday. So that is one. Oliver hops on. Thursday, two. Friday, three. Saturday, four. Sunday, five. Monday, six.
 
-Oliver hops on. Wednesday, one. Thursday, two. Friday, three. Saturday, four. Sunday, five. Monday, six.
-
-And now? After the last name there is no wall and no hole. The ring goes on.
+And now? A ring has no end. It just goes on.
 
 ![Six hops are done. Where will the ribbon hang after the seventh?](figs/03-en.svg)
 
@@ -33,7 +31,7 @@ At Tuesday! Seven days later it is Tuesday again.
 
 So he needs no new hooks at all. He can use the old ones again. Seven of the ten days are done. Ten take away seven is three.
 
-![One pancake is one day. Seven days are done. Three hops more: on which day are the pancakes?](figs/04-en.svg)
+![One pancake is one day. The seven brown ones are the days that are done. Three hops more: on which day are the pancakes?](figs/04-en.svg)
 
 "On Thursday!" calls Alice. She has put her finger on Tuesday and counted: one, two, three.
 
@@ -42,6 +40,8 @@ So he needs no new hooks at all. He can use the old ones again. Seven of the ten
 ![Alice counts as in row A, Oliver as in row B. Which day is one day after Tuesday?](figs/05-en.svg)
 
 One day after Tuesday is Wednesday. So the one belongs to Wednesday, and not to today. Today is where we stand before we hop. Alice tries once more: Wednesday, Thursday, Friday.
+
+Oliver hangs the ribbon back into the yellow frame. From now on it may only go one hook each morning.
 
 Ten mornings later the whole square smells of butter.
 
@@ -56,8 +56,8 @@ Oliver eats seven pancakes, and then three more. His stomach says that seven wou
 
 | Tuesday's ribbon hops away,
 | Wednesday is the first new day.
-| Seven hops, and round it came:
-| there it hangs, the day's the same.
+| Seven hops, and home it goes:
+| Tuesday is the hook it knows.
 | Three hops more, and then we eat
 | Friday's pancakes, hot and sweet.
 :::
@@ -73,7 +73,7 @@ Seven cups, or seven socks, make a ring. Say the seven days of the week, one for
 3. Now ask for eight days, for ten days and for fourteen days. Can you find the day without all the hops?
 4. How many days is it until something nice happens in your week? Hop there and count.
 
-If the bean is small and little children are near, take a spoon.
+A small child can swallow a bean. If one is near, take a spoon instead.
 
 ## The mathematical secret
 
@@ -101,6 +101,6 @@ So for ten days from Tuesday you only hop **three** times, because 10 = 7 + 3. W
 
 ## History notes
 
-**Weeks of ten days.** In the same years in which France tried hours of a hundred minutes, it also had weeks of ten days. The days were called first day, second day, third day, and so on up to the tenth. In such a week, ten days from Tuesday would be Tuesday again, if there were a Tuesday. But now only every tenth day was a day of rest, and not every seventh. After about twelve years, on 1 January 1806, the old calendar came back, and with it the week of seven days.
+**Weeks of ten days.** In the same years in which France tried hours of a hundred minutes, it also had weeks of ten days. The days were called first day, second day, third day, and so on up to the tenth. In such a week, ten days from Tuesday would be Tuesday again, if there were a Tuesday. But now only every tenth day was a day of rest, and not every seventh. In April 1802 a law made Sunday the day of rest again, at least for the officials of the state. On 1 January 1806 the whole old calendar came back.
 
-*Source: "The French Revolutionary Calendar", after the article "calendar" of the Encyclopaedia Britannica, University of Pennsylvania, ccat.sas.upenn.edu, and "The French Republican calendar", napoleon-empire.org, both opened on 1 January 2027.*
+*Source: "The French Revolutionary Calendar", after the article "calendar" of the Encyclopaedia Britannica, University of Pennsylvania, ccat.sas.upenn.edu; "The French Republican calendar" and "Articles organiques" of 8 April 1802, article 57, both napoleon-empire.org; all opened on 1 January 2027.*

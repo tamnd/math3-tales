@@ -66,13 +66,20 @@ def pancakes(x, y, n):
     return g + ''.join(f'<ellipse cx="{x + (-1) ** i * 2}" cy="{y - 6 - 9 * i}" rx="32" ry="8" fill="#e0a44e" stroke="{DARK}" stroke-width="1.8"/>' for i in range(n)) + f'<path d="M{x - 9} {y - 13 - 9 * (n - 1)} h16 v7 h-16 Z" fill="#ffe98a" stroke="{DARK}" stroke-width="1.4"/>'
 
 
+def flat_cake(x, y, done):
+    """One pancake, seen a little from above, with a piece of butter: brown for a day that is done, pale for a day that is still to come."""
+    edge, top, middle = ('#7a4618', '#b87333', '#945521') if done else ('#d9b56e', '#fff0c4', '#f9dd9a')
+    return (f'<path d="M{x - 20} {y - 2} v6 a20 13 0 0 0 40 0 v-6 Z" fill="{edge}" stroke="{INK}" stroke-width="1.8"/><ellipse cx="{x}" cy="{y - 2}" rx="20" ry="13" fill="{top}" stroke="{INK}" stroke-width="1.8"/>'
+            f'<ellipse cx="{x}" cy="{y - 2}" rx="14" ry="8.5" fill="{middle}"/><path d="M{x - 6} {y - 4} l6 -4 l7 3 l-6 4 Z" fill="#ffe14d" stroke="{DARK}" stroke-width="1"/>')
+
+
 TEXT = {
     'en': dict(ring='Seven hooks in a ring, each with the name of a day. A red ribbon hangs at Tuesday. Oliver stands beside the ring with a hammer', one='The ring of hooks. An arrow with the number 1 goes from Tuesday on to the next hook', six='The ring of hooks. Six arrows go from Tuesday on to Monday, and the ribbon hangs at Monday',
-               seven='The ribbon hangs at Tuesday again. In the middle of the ring are ten pancakes, seven dark and three light', count='Four hooks in two rows: Tuesday, Wednesday, Thursday, Friday. In row A the numbers 1, 2, 3 stand at Tuesday, Wednesday and Thursday. In row B three arrows with 1, 2, 3 go from Tuesday to Friday',
-               feast='The ribbon hangs at Friday. Beside the ring stands a table with three plates of pancakes. Rosamund, Alice and Oliver stand behind it, and the cat sits in front', cups='Seven cups in a ring. Beside one cup lies a bean'),
+               seven='The ribbon hangs at Tuesday again. In the middle of the ring are ten pancakes, seven brown and three pale', count='Four hooks in two rows: Tuesday, Wednesday, Thursday, Friday. In row A the numbers 1, 2, 3 stand at Tuesday, Wednesday and Thursday. In row B three arrows with 1, 2, 3 go from Tuesday to Friday',
+               feast='The ribbon hangs at Friday. Beside the ring stands a table with three plates of pancakes. Rosamund, Luka, Alice, Nell and Oliver stand behind it, and the cat sits in front', cups='Seven cups in a ring. A bean lies beside the red cup'),
     'vi': dict(ring='Bảy cái móc xếp thành vòng, mỗi móc có tên một ngày. Dải ruy băng đỏ treo ở thứ Ba. Oliver cầm búa đứng bên cạnh', one='Vòng bảy cái móc. Một mũi tên ghi số 1 đi từ thứ Ba sang móc bên cạnh', six='Vòng bảy cái móc. Sáu mũi tên đi từ thứ Ba tới thứ Hai, ruy băng treo ở thứ Hai',
-               seven='Ruy băng lại treo ở thứ Ba. Giữa vòng có mười chiếc bánh, bảy chiếc sẫm màu, ba chiếc nhạt màu', count='Hai hàng, hàng nào cũng có bốn móc: thứ Ba, thứ Tư, thứ Năm, thứ Sáu. Ở hàng A, các số 1, 2, 3 nằm ở thứ Ba, thứ Tư, thứ Năm. Ở hàng B, ba mũi tên ghi 1, 2, 3 đi từ thứ Ba tới thứ Sáu',
-               feast='Ruy băng treo ở thứ Sáu. Cạnh vòng móc là bàn có ba đĩa bánh. Bà Rosamund, Alice và Oliver đứng sau bàn, chú mèo ngồi phía trước', cups='Bảy chiếc cốc xếp thành vòng. Cạnh một chiếc cốc có một hạt đậu'),
+               seven='Ruy băng lại treo ở thứ Ba. Giữa vòng có mười chiếc bánh, bảy chiếc nâu sậm, ba chiếc nhạt màu', count='Hai hàng, hàng nào cũng có bốn móc: thứ Ba, thứ Tư, thứ Năm, thứ Sáu. Ở hàng A, các số 1, 2, 3 nằm ở thứ Ba, thứ Tư, thứ Năm. Ở hàng B, ba mũi tên ghi 1, 2, 3 đi từ thứ Ba tới thứ Sáu',
+               feast='Ruy băng treo ở thứ Sáu. Cạnh vòng móc là bàn có ba đĩa bánh. Bà Rosamund, chú Luka, Alice, bà Nell và Oliver đứng sau bàn, chú mèo ngồi phía trước', cups='Bảy chiếc cốc xếp thành vòng. Cạnh chiếc cốc đỏ có một hạt đậu'),
 }
 
 
@@ -97,7 +104,7 @@ def draw(lang, t, num):
     ring(s, 350, 198, 1, lang, later(7), start=TODAY)
     for d in range(FEAST):
         x, y = 350 + 44 * (d % 5 - 2), 186 + 42 * (d // 5)
-        s.add(f'<ellipse cx="{x}" cy="{y}" rx="18" ry="15" fill="{"#8a5526" if d < 7 else "#ffe3a3"}" stroke="{INK}" stroke-width="2"/>')
+        s.add(flat_cake(x, y, d < 7))
     s.save('04', lang, t['seven'])
 
     # 5: two ways of counting
@@ -123,6 +130,7 @@ def draw(lang, t, num):
     for x in range(100, 400, 100):
         s.line(x, 2, x, 398, '#bf9a66', 3)
     ring(s, 200, 180, .64, lang, FRIDAY)
+    s.add(guest('luka', 517, 388, 1.12, 1), guest('nell', 604, 388, 1.12, -1))
     for who, x in (('rosamund', 470), ('alice', 560), ('oliver', 645)):
         s.add(guest(who, x, 400, 1.15, 1) if who == 'rosamund' else kit.person(who, x, 400, 1.15, -1))
     for a in (440, 672):
@@ -140,7 +148,7 @@ def draw(lang, t, num):
         x, y = 350 + 235 * sin(2 * pi * i / 7), 168 - 118 * cos(2 * pi * i / 7)
         s.add(f'<path d="M{x + 24:.1f} {y - 10:.1f} q22 0 18 16 q-4 12 -20 8" fill="none" stroke="{INK}" stroke-width="5"/><path d="M{x - 27:.1f} {y - 22:.1f} L{x - 21:.1f} {y + 24:.1f} Q{x:.1f} {y + 32:.1f} {x + 21:.1f} {y + 24:.1f} L{x + 27:.1f} {y - 22:.1f} Z" fill="{colour}" stroke="{INK}" stroke-width="2.2"/><ellipse cx="{x:.1f}" cy="{y - 22:.1f}" rx="27" ry="8" fill="{CREAM}" stroke="{INK}" stroke-width="2.2"/>')
         if i == 0:
-            s.add(f'<path d="M{x - 50:.1f} {y + 20:.1f} q-14 -2 -12 -14 q4 -12 14 -6 q4 3 10 2 q10 2 4 12 q-6 8 -16 6 Z" fill="#7b3f1d" stroke="{INK}" stroke-width="1.6"/>')
+            s.add(f'<path d="M{x - 8:.1f} {y + 56:.1f} q-14 -2 -12 -14 q4 -12 14 -6 q4 3 10 2 q10 2 4 12 q-6 8 -16 6 Z" fill="#7b3f1d" stroke="{INK}" stroke-width="1.6"/>')
     s.save('07', lang, t['cups'])
 
 

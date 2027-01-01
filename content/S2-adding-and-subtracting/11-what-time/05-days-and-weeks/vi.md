@@ -1,7 +1,7 @@
 ---
 title: Làm gì có thứ Mười ba
 form: 2
-quote: "Ngày nào trong tuần tôi cũng có móc để treo. Riêng hôm nào đó thì chưa có."
+quote: "Ngày nào trong tuần cũng có móc. Riêng ngày để hôm nào thì tôi không có."
 by: "Bà Rosamund trông tháp đồng hồ"
 ---
 
@@ -15,15 +15,13 @@ Trên cửa có bảy cái móc xếp thành vòng, mỗi móc ghi tên một ng
 
 Cậu tìm móc thứ Mười ba mà không thấy. May quá, cậu có mang theo búa, đóng thêm là xong.
 
-Bà Rosamund cầm lấy cái búa, rồi đưa cho cậu dải ruy băng.
+Bà Rosamund cầm lấy cái búa, rồi đưa cho cậu dải ruy băng. "Cháu đếm bằng cái này nhé," bà bảo. Bà vẽ một khung vàng quanh tên của hôm nay, để lát nữa cậu còn tìm lại được.
 
-Hôm nay là thứ Ba. Một ngày nữa là thứ Tư. Vậy bước nhảy đầu tiên phải tới đó.
+![Oliver nhảy bước đầu tiên. Nhảy xong, ruy băng phải treo ở đâu?](figs/02-vi.svg)
 
-![Đây là bước nhảy đầu tiên. Nhảy xong, ruy băng phải treo ở đâu?](figs/02-vi.svg)
+Hôm nay là thứ Ba, một ngày nữa là thứ Tư. Vậy là một. Oliver nhảy tiếp. Thứ Năm, hai. Thứ Sáu, ba. Thứ Bảy, bốn. Rồi tới thứ Tám à? Làm gì có! Tới Chủ nhật, năm. Thứ Hai, sáu.
 
-Oliver nhảy tiếp. Thứ Tư, một. Thứ Năm, hai. Thứ Sáu, ba. Thứ Bảy, bốn. Chủ nhật, năm. Thứ Hai, sáu.
-
-Còn bây giờ? Sau Chủ nhật chẳng có thứ Tám. Các móc xếp thành vòng, cứ thế mà đi tiếp.
+Còn bây giờ? Các móc xếp thành vòng, cứ thế mà đi tiếp.
 
 ![Nhảy được sáu bước rồi. Bước thứ bảy thì ruy băng treo ở đâu?](figs/03-vi.svg)
 
@@ -31,9 +29,9 @@ Còn bây giờ? Sau Chủ nhật chẳng có thứ Tám. Các móc xếp thành
 
 "*Đi đủ bảy móc lại về chỗ cũ*," Oliver nói.
 
-Thế thì chẳng cần đóng thêm móc nào. Mấy cái móc cũ dùng lại được mà. Trong mười ngày, đã qua bảy ngày. Mười trừ bảy bằng ba.
+Thế thì chẳng cần đóng thêm móc nào. Mấy cái móc cũ dùng lại được mà. Mười ngày thì đã đi được bảy. Mười trừ bảy bằng ba.
 
-![Mỗi chiếc bánh là một ngày. Đã qua bảy ngày. Nhảy thêm ba bước nữa: thứ mấy thì có bánh kếp?](figs/04-vi.svg)
+![Mỗi chiếc bánh là một ngày. Bảy chiếc nâu sậm là bảy ngày đã qua. Nhảy thêm ba bước nữa: thứ mấy thì có bánh kếp?](figs/04-vi.svg)
 
 "Thứ Năm!" Alice reo lên. Cô bé đặt ngón tay vào thứ Ba rồi đếm: một, hai, ba.
 
@@ -42,6 +40,8 @@ Thế thì chẳng cần đóng thêm móc nào. Mấy cái móc cũ dùng lại
 ![Alice đếm như hàng A, Oliver đếm như hàng B. Sau thứ Ba một ngày là thứ mấy?](figs/05-vi.svg)
 
 Sau thứ Ba một ngày là thứ Tư. Vậy số 1 phải ở thứ Tư, không ở hôm nay. Hôm nay là chỗ mình đứng trước khi nhảy. Alice đếm lại: thứ Tư, thứ Năm, thứ Sáu.
+
+Oliver treo ruy băng về chỗ có khung vàng. Từ giờ, mỗi sáng ruy băng chỉ được đi một móc thôi.
 
 Mười ngày sau, cả quảng trường thơm mùi bơ.
 
@@ -58,7 +58,7 @@ Oliver ăn bảy chiếc bánh, rồi ăn thêm ba chiếc nữa. Cái bụng b�
 | Nhảy qua bảy móc lại về thứ Ba.
 | Nhảy thêm ba bước, đâu xa,
 | Tới ngay thứ Sáu, cả nhà bánh thơm.
-| Tuần nào cũng bảy sớm hôm,
+| Một tuần vừa đủ bảy hôm,
 | Đừng tìm thứ Tám mà ôm búa về.
 :::
 
@@ -73,7 +73,7 @@ Em xếp bảy chiếc cốc, hoặc bảy chiếc tất, thành vòng tròn. M�
 3. Bây giờ thử với tám ngày, mười ngày và mười bốn ngày. Em có tìm ra mà không cần nhảy đủ các bước không?
 4. Trong tuần này em đang mong tới ngày nào? Em nhảy tới đó và đếm xem còn bao nhiêu ngày.
 
-Nếu trong nhà có em nhỏ, hãy dùng chiếc thìa thay cho hạt đậu.
+Em nhỏ có thể nuốt phải hạt đậu. Nếu trong nhà có em nhỏ, hãy dùng chiếc thìa thay cho hạt đậu.
 
 ## Bí mật toán học
 
@@ -93,7 +93,7 @@ Vậy muốn biết mười ngày sau thứ Ba là thứ mấy, chỉ cần nh�
 
 ## Dành cho người lớn
 
-**Ý chính.** Các ngày trong tuần đi vòng quanh như giờ trên đồng hồ, nhưng mỗi vòng là bảy. Muốn đếm xa hơn một tuần, ta có thể bỏ đi cả tuần rồi chỉ đếm phần còn lại. Tên ngày của ta nghe giống số, nên trẻ dễ đem cộng. Nhưng tên ngày chỉ có tới thứ Bảy, sau Chủ nhật lại quay về thứ Hai. Sau này bé sẽ gặp lại phần còn lại ấy khi học phép chia có dư.
+**Ý chính.** Các ngày trong tuần đi vòng quanh như giờ trên đồng hồ, nhưng mỗi vòng là bảy. Muốn đếm xa hơn một tuần, ta có thể bỏ đi cả tuần rồi chỉ đếm phần còn lại. Tên ngày của ta nghe giống số, nên trẻ dễ đem cộng. Nhưng tên ngày chỉ có tới thứ Bảy, sau Chủ nhật lại quay về thứ Hai. Nếu bé hỏi sao không có thứ Một: theo cách đếm cũ, Chủ nhật là ngày đầu tuần, nên ngày kế tiếp là thứ Hai. Sau này bé sẽ gặp lại phần còn lại ấy khi học phép chia có dư.
 
 **Khi bé nhầm.** Bé có thể đếm hôm nay là một, như Alice, và ra sớm mất một ngày. Chỉ cần hỏi: "Một ngày nữa là thứ mấy?" Là ngày mai, vậy bước đầu tiên phải tới ngày mai. Nhưng khi nói "nghỉ một tuần, từ thứ Hai tới Chủ nhật", ta đếm cả hai đầu, và thế cũng đúng, vì lúc ấy ta hỏi có bao nhiêu ngày.
 
@@ -101,6 +101,6 @@ Vậy muốn biết mười ngày sau thứ Ba là thứ mấy, chỉ cần nh�
 
 ## Ghi chú lịch sử
 
-**Một tuần có mười ngày.** Vào những năm nước Pháp thử dùng giờ có một trăm phút, tuần lễ ở đó cũng có mười ngày. Tên ngày chỉ là ngày thứ nhất, ngày thứ hai, ngày thứ ba, rồi tới ngày thứ mười. Nếu theo lịch ấy thì cứ mười ngày lại đi hết một vòng. Nhưng như thế mười ngày mới có một ngày nghỉ, trong khi trước kia bảy ngày đã được nghỉ. Khoảng mười hai năm sau, ngày 1 tháng 1 năm 1806, lịch cũ trở lại, và tuần lễ lại có bảy ngày.
+**Một tuần có mười ngày.** Vào những năm nước Pháp thử dùng giờ có một trăm phút, tuần lễ ở đó cũng có mười ngày. Tên ngày chỉ là ngày Một, ngày Hai, ngày Ba, rồi cứ thế tới ngày Mười. Nếu theo lịch ấy thì cứ mười ngày lại đi hết một vòng. Nhưng như thế mười ngày mới có một ngày nghỉ, trong khi trước kia bảy ngày đã được nghỉ. Tháng 4 năm 1802, một đạo luật cho Chủ nhật làm ngày nghỉ trở lại, ít nhất là với các viên chức nhà nước. Ngày 1 tháng 1 năm 1806 thì cả quyển lịch cũ trở lại.
 
-*Nguồn: "The French Revolutionary Calendar", theo mục "calendar" của Encyclopaedia Britannica, Đại học Pennsylvania, ccat.sas.upenn.edu, và "The French Republican calendar", napoleon-empire.org, mở ngày 1 tháng 1 năm 2027.*
+*Nguồn: "The French Revolutionary Calendar", theo mục "calendar" của Encyclopaedia Britannica, Đại học Pennsylvania, ccat.sas.upenn.edu; "The French Republican calendar" và "Articles organiques" ngày 8 tháng 4 năm 1802, điều 57, đều ở napoleon-empire.org; mở ngày 1 tháng 1 năm 2027.*
