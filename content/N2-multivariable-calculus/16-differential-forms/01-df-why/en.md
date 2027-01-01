@@ -7,19 +7,17 @@ by: "The woman at the parcel counter"
 
 There was one label left in the drawer, and four things still had to be put away.
 
-The next morning the hut would be closed for the winter. Until then the kitchen table had to be empty, and that was no small matter. The table is so large that it fits through none of the doors, because the hut was once built round it. All through the year people had put things down on it: a bell, a bent board, two soup bowls, a paper pinwheel. Sevlumma, who draws the maps of these mountains, read out from a list where each thing belonged, and Alice and Oliver carried it there.
+The next morning the hut would be closed for the winter. Until then the kitchen table had to be empty. It is so large that it fits through none of the doors, because the hut was once built round it, and all through the year people had put things down on it: a bell, a bent board, two soup bowls, a paper pinwheel. Sevlumma, who draws the maps of these mountains, read out from a list where each thing belonged, and Alice and Oliver carried it there.
 
-Towards nine o'clock a rope, a garden bed on a baking tray, a net on a hoop and a box were left over. According to the list they belong together in one drawer, and on the drawer goes one label. On it there must stand what one knows about the things inside.
-
-The label was as long as a thumb. What can one say about a rope, a bed, a net and a box that is true for all four and fits on a thumb?
+Towards nine o'clock a rope, a garden bed on a baking tray, a net on a hoop and a box were left over. According to the list they belong together in one drawer. On the drawer goes a label that says what one knows about the things inside, and the label was as long as a thumb. What can one say about a rope, a bed, a net and a box that is true for all four and fits on a thumb?
 
 ## Left the edge, right the inside
 
 Alice began with a draft on wrapping paper. For each of the four things she wrote on the left what one finds at its edge, and on the right what one finds inside.
 
-*The rope* had lain on the map of the hut, from the hollow at $(-1,-1)$ to the summit at $(1,1)$. The edge of a rope is small: it is its two ends. The hollow lies at 800 metres and the summit at 1600. The end counts with plus and the start with minus, so the edge says $1600-800=800$. Inside, along the rope, one climbs bit by bit. By way of $(-1,0)$, the hut $(0,0)$ and $(1,0)$ the heights are 800, 1000, 1200, 1400, 1600, so the climbs are $200+200+200+200=800$. Another way may also go downhill between, and then those parts count with minus. In Chapter 12 each way from the hollow to the summit gave 800.
+*The rope* had lain on the map of the hut, from the hollow at $(-1,-1)$ to the summit at $(1,1)$. The edge of a rope is small: it is its two ends. The hollow lies at 800 metres and the summit at 1600. The end counts with plus and the start with minus, so the edge says $1600-800=800$. Inside, along the rope, one adds the climbs. By way of $(-1,0)$, the hut $(0,0)$ and $(1,0)$ the heights are 800, 1000, 1200, 1400, 1600, so the climbs are $200+200+200+200=800$. On another way a part may go downhill, and it counts with minus. In Chapter 12 each way from the hollow to the summit gave 800.
 
-*The bed* is 2 long and 1 wide. The wind over it blows, at the place $(x,y)$, with the strength $y^2$ to the east and $3xy$ to the north. One walks round it with the bed on the left and adds up how much the wind blows along the way. On the south side $y=0$, and no wind blows along: 0. On the east side $x=2$, and going north one collects $6y$ from $y=0$ to $y=1$, which is 3. On the north side the wind blows with strength 1 to the east, and one walks 2 to the west: $-2$. On the west side $x=0$: 0. Together the edge says $0+3-2+0=1$. Inside, one adds what a small wheel would show, the turning. It is how fast $3xy$ grows to the east, less how fast $y^2$ grows to the north: $3y-2y=y$. That is $\frac12$ on average, on an area of 2, so 1.
+*The bed* is 2 long and 1 wide. The wind over it blows, at the place $(x,y)$, with the strength $y^2$ to the east and $3xy$ to the north. One walks round it with the bed on the left and adds up how much the wind blows along the way. On the south side $y=0$, and no wind blows along: 0. On the east side $x=2$, and going north one collects $6y$ from $y=0$ to $y=1$, which is 3. On the north side the wind blows with strength 1 to the east, and one walks 2 to the west: $-2$. On the west side $x=0$: 0. Together the edge says $0+3-2+0=1$. Inside, one adds how much a small wheel would turn in the wind at each place, and this is called the turning. It is how fast $3xy$ grows to the east, less how fast $y^2$ grows to the north: $3y-2y=y$. That is $\frac12$ on average, on an area of 2, so 1.
 
 ![Figure 1. The rope on the map of the hut and the bed with its four sides. Blue is what is added at the edge, orange what is added inside. The 800 metres of the hollow count with minus, because the rope starts there.](figs/01-en.svg)
 
@@ -40,11 +38,11 @@ Each line is a law of its own, and each has a name of its own. The first is the 
 
 ## The cat lies down
 
-The wrapping paper lay on the table, warm from the lamp, and so Euclid lay down on it. He is a black cat, and a long one. He covered the four things on the left, and with his tail the four numbers on the right.
+The wrapping paper lay on the table, warm from the lamp, and so Euclid lay down on it. He is a long black cat. He covered the four things on the left, and with his tail the four numbers on the right.
 
 ![Figure 3. Alice's table after the cat had lain down on it. The things and the numbers are gone, and the four lines are built alike.](figs/03-en.svg)
 
-Alice wanted to lift him off, and then she left him where he was. There was no rope any more, no bed, no net and no box. And nothing was missing. In each line still stood: *at the edge one adds something, inside one adds what has been made of it, and both give the same.*
+Alice wanted to lift him off, and then she left him where he was. The things and the numbers were covered, and in each line one could still read: *at the edge one adds something, inside one adds what has been made of it, and both give the same.*
 
 ::: {.verse}
 **What the Cat Left Over**
@@ -67,13 +65,13 @@ Alice wanted to lift him off, and then she left him where he was. There was no r
 
 "But what has been made of what?" asked Oliver. He is careful with labels since he once sent a goose to the wrong aunt. "From the heights you made the climbs. From the wind you made the turning, and from the stream the sources. Those are three machines."
 
-That was a fair question, and it grows worse if one looks closely. Take one and the same field of arrows, $(x,y,z)$. Read as a stream through the sides of the box, it has the source 3 at each place. Read as a wind that one walks along on a hoop, it gives nothing at all: its turning is $(0,0,0)$. So nobody can say what the machine should make of these arrows, unless one says first what they are for.
+The question is fair, and it gets harder if one looks closely. Take one and the same field of arrows, $(x,y,z)$. Read as a stream through the sides of the box, it has the source 3 at each place. Read as a wind that one walks along on a hoop, it gives nothing at all: its turning is $(0,0,0)$. So nobody can say what the machine should make of these arrows, unless one says first what they are for.
 
 ![Figure 4. The same arrows, seen from above. On the left somebody walks along and adds what blows along his way. On the right somebody stands at the fence and adds what goes across it.](figs/04-en.svg)
 
-Professor Abel was drying the soup bowls, and he said that one should then not ask the arrows. One should ask the thing that stands under the integral sign, because there it is written what one does with them. "Along" means that one feeds a step into it, and the number depends on the step. "Across" means that one feeds a small window into it, and that takes two steps, one for each of its sides. Such a thing, which waits at each place for a certain number of steps and makes a number of them, is called a **differential form**. The word has nothing to do with the shape of a thing, and nothing with a form that one fills in at an office.
+Professor Abel was drying the soup bowls, and he said that one should then not ask the arrows. One should ask the thing that stands under the integral sign, because there it is written what one does with them. "Along" means that one feeds a step into it, and the number depends on the step. "Across" means that one feeds a small window into it. A window has two directions, for example along the sill and up the frame, so this takes two steps. Such a thing, which waits at each place for a certain number of steps and makes a number of them, is called a **differential form**. The word has nothing to do with a form that one fills in at an office.
 
-| What is added | It waits for | It lives on | The machine makes of it |
+| What is added | It waits for | One adds it over | The machine makes of it |
 |---|---|---|---|
 | a height | no step | places | climb, for one step |
 | wind along | one step | ropes, hoops | turning, for two steps |
@@ -87,19 +85,19 @@ Oliver wrote, in his smallest hand:
 
 $$\int_M d\omega=\int_{\partial M}\omega.$$
 
-Here $M$ is the thing on the table, whichever it may be, and $\partial M$ is its edge. The round letter $\partial$ stood for a derivative until now. In front of a piece of land or a net it means "edge of", and one can tell the two apart by what comes after it. The Greek letter $\omega$, omega, stands for the form, for whatever is added over the edge. It is the last letter of the Greek alphabet and suits a last chapter. The $d$ is the machine. The sign $\int$ means "add up over", and for the two ends of a rope this is only "end minus start".
+Here $M$ is the thing on the table, whichever it may be, and $\partial M$ is its edge. The round letter $\partial$ stood for a derivative until now. In front of a thing like a net it means "edge of". The Greek letter $\omega$, omega, stands for the form, for whatever is added over the edge. The $d$ is the machine. The sign $\int$ means "add up over", and for the two ends of a rope this is only "end minus start".
 
 The label said all this, and there was room left for a string.
 
-What does one gain, apart from ink? For one thing, the sentence needs no mountains. With four numbers, like the loads of four mules, a turning needs one number for each pair of directions: 12, 13, 14, 23, 24, 34. These are six, and six numbers are no arrow in four directions. There the turning is no arrow any more, but the sentence goes on. For another thing, the forms take care of the signs by themselves. How they do it will be seen in the third tale of this chapter.
+What does one gain, apart from ink? First, the sentence also holds where nobody can draw a mountain. Somebody who loads four mules has four numbers, so four directions. A turning needs one number for each pair of them: 12, 13, 14, 23, 24, 34. These are six, and an arrow with four directions has only four. So the turning is no arrow there, but the sentence still holds. Second, the forms take care of the signs by themselves, as the third tale of this chapter will show.
 
-And nothing has been proved yet. We have four laws from four chapters, and a sentence that looks like all of them. That it holds for a cube, and for everything that can be put together from bent cubes, will be shown in the sixth tale. What $d$ does with a form, the fourth tale will say.
+And nothing has been proved yet. We have four laws from four chapters, and a sentence that looks like all of them. What $d$ does with a form, the fourth tale will say. The sixth will show the sentence for a cube and for everything that can be put together from bent cubes.
 
 ## The edge of the edge
 
-"And what stands at the edge of the hoop?" asked Oliver, who likes to finish a thing. He went along the hoop with one finger to find its end. After the third time round he gave the hoop back.
+"And what stands at the edge of the hoop?" asked Oliver. He went along the hoop with one finger to find its end. After the third time round he gave the hoop back.
 
-The hoop has no ends. The skin of the box has none either: one can walk about on it as long as one likes and never comes to a brink. The bed looks different at first, because its edge consists of four sides, and a side does have two ends. But now count them, each end with plus and each start with minus, as with the rope.
+The hoop has no ends. The skin of the box has none either: on it one never comes to a brink. The bed looks different at first, because its edge consists of four sides, and a side does have two ends. But now count them, each end with plus and each start with minus, as with the rope.
 
 | Corner | A side arrives | A side leaves | Together |
 |---|---:|---:|---:|
@@ -133,19 +131,19 @@ Sevlumma tied the label to the drawer. On the back Professor Abel had added some
 | Go round the edge and add it up.
 |     The inside gives it too,
 | If what you add in there was made
-|     From what the edge went through.
+|     From what the edge gave you.
 |
 | And if you seek the edge's edge,
-|     Then look at each of these:
-| A corner has one in, one out.
-|     They cancel, if you please.
+|     Then count the corners round:
+| At each, one side comes in, one goes,
+|     And nothing's to be found.
 :::
 
-The drawer was shut, and Alice was still standing in front of it. On the label there was a letter for something that nobody at this table had ever looked at closely. What does a thing look like that sits at one place, waits for a step and makes a number of it?
+The drawer was shut, and Alice was still standing in front of it. Nobody at this table had yet looked closely at the thing called $\omega$. What does a thing look like that sits at one place, waits for a step and makes a number of it?
 
 ## The mathematical secret
 
-> **One sentence, the general theorem of Stokes:** $\displaystyle\int_M d\omega=\int_{\partial M}\omega$. Here $M$ is a bounded piece with $k$ directions and a side chosen, $\partial M$ is its edge, $\omega$ is a form that waits for $k-1$ steps, and $d\omega$ is the form that waits for $k$ steps and is made from $\omega$.
+> **One sentence, the general theorem of Stokes:** $\displaystyle\int_M d\omega=\int_{\partial M}\omega$. Here $M$ is a bounded piece with $k$ directions, for which it is fixed what counts as plus, $\partial M$ is its edge, $\omega$ is a form that waits for $k-1$ steps, and $d\omega$ is the form that waits for $k$ steps and is made from $\omega$.
 >
 > **Curve $C$ from $A$ to $B$** ($k=1$): $\displaystyle\int_C\nabla f\cdot d\mathbf r=f(B)-f(A)$.
 >
@@ -157,7 +155,7 @@ The drawer was shut, and Alice was still standing in front of it. On the label t
 >
 > **The edge of an edge** is empty: $\partial(\partial M)=\varnothing$.
 
-On the left of each line stands the inside, on the right the edge. The arrow $\nabla f$ holds the slopes of $f$. In the flat field $(P,Q)$ the first number is the wind to the east and the second the wind to the north. $\operatorname{curl}$ is the turning and $\operatorname{div}$ the source, $d\mathbf r$ is a small step, and $d\mathbf S$ is the pole of a small window, as long as the area of the window. The signs are fixed beforehand: end plus and start minus, the region on the left, hoop and poles by the right hand, the poles of a skin outward. The functions must have continuous derivatives on all of $M$ and on its edge.
+On the left of each line stands the inside, on the right the edge. The arrow $\nabla f$ holds the slopes of $f$. In the flat field $(P,Q)$ the first number is the wind to the east and the second the wind to the north. $\operatorname{curl}$ is the turning and $\operatorname{div}$ the source, $d\mathbf r$ is a small step, and $d\mathbf S$ is the pole of a small window: an arrow that stands upright on the window and is as long as the area of the window. The signs are fixed beforehand. For a rope the end is plus and the start is minus. Round a flat region one walks with the region on the left. On a net one chooses the side on which the poles stand, and the right hand then tells the way round the hoop. On a skin the poles point outward. The functions must have continuous derivatives on all of $M$ and on its edge.
 
 ## Alice's notebook
 

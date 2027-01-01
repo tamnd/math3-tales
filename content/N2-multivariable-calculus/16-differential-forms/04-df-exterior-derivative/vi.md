@@ -23,17 +23,19 @@ Trước $dx$ là $y^2$, vi phân của nó là $2y\,dy$. Trước $dy$ là $3xy
 
 $$d(y^2\,dx+3xy\,dy)=2y\,dy\wedge dx+(3y\,dx+3x\,dy)\wedge dy.$$
 
-Phần còn lại thì Truyện 16.3 đã làm. Mảnh $dy\wedge dy$ bằng 0, còn $dy\wedge dx$ là $-dx\wedge dy$. Ta còn $(3y-2y)\,dx\wedge dy=y\,dx\wedge dy$. Mà $y$ chính là thứ nằm ở phía trong luống rau trong bảng của Alice: độ xoáy.
+Phần còn lại thì Truyện 16.3 đã làm. Mảnh $dy\wedge dy$ bằng 0, còn $dy\wedge dx$ là $-dx\wedge dy$. Ta còn $(3y-2y)\,dx\wedge dy=y\,dx\wedge dy$. Mà $y$ chính là độ xoáy Alice đã cộng ở phía trong luống rau trong Truyện 16.1.
 
-Bước mới đến từ vi phân. Vi phân hỏi con số đứng trước thay đổi thế nào khi ta đi thêm một chút. Và đằng sau chuyện ấy là một vòng đi dạo. Tại điểm $(1;1)$, Alice đặt một hình vuông nhỏ cạnh $0{,}1$, rồi cô bé đi quanh nó một vòng trong ngọn gió này.
+Vì sao đó là độ xoáy? Cỗ máy chỉ hỏi các con số đứng trước thay đổi ra sao. Muốn thấy tận mắt thì đi một vòng. Tại điểm $(1;1)$, Alice đặt một hình vuông nhỏ cạnh $0{,}1$, rồi cô đi quanh nó một vòng trong ngọn gió này.
 
 ![Hình 2. Một vòng quanh hình vuông nhỏ. Bốn con số là những gì gió cho ta dọc theo từng cạnh.](figs/02-vi.svg)
 
-Tổng là $0{,}1+0{,}3465-0{,}121-0{,}315=0{,}0105$. Chia cho diện tích $0{,}01$ ta được $1{,}05$, đúng bằng giá trị trung bình của $y$ trên hình vuông nhỏ. Với cạnh $0{,}01$ thì được $1{,}005$. Vậy tại mỗi điểm, cỗ máy cho biết đi một vòng quanh một mảnh tí hon ở đó thì được bao nhiêu, tính cho mỗi đơn vị diện tích. Các dấu cộng trừ của vòng đi đã biến thành dấu của tích ngoài.
+Tổng là $0{,}1+0{,}3465-0{,}121-0{,}315=0{,}0105$. Chia cho diện tích $0{,}01$ ta được $1{,}05$, đúng bằng giá trị trung bình của $y$ trên hình vuông nhỏ. Với cạnh $0{,}01$ thì được $1{,}005$. Vậy tại mỗi điểm, cỗ máy cho biết đi một vòng quanh một mảnh tí hon ở đó thì được bao nhiêu, tính cho mỗi đơn vị diện tích.
+
+Với ngọn gió $P\,dx+Q\,dy$ nào và hình vuông cạnh $h$ tí hon nào cũng vậy. Ta viết $P_y$ cho độ dốc của $P$ về bắc, $Q_x$ cho độ dốc của $Q$ về đông. Cạnh dưới đi về đông, cạnh trên đi về tây, nên với $P$ chỉ còn lại phần chênh lệch. Ở cạnh trên, $P$ lớn hơn chừng $P_y\,h$, cạnh dài $h$ và mang dấu trừ: được $-P_y\,h^2$. Cạnh phải đi lên, cạnh trái đi xuống. Ở cạnh phải, $Q$ lớn hơn chừng $Q_x\,h$: được $+Q_x\,h^2$. Vậy cả vòng cho chừng $(Q_x-P_y)\,h^2$. Cỗ máy cũng cho đúng hai độ dốc ấy: $Q_x\,dx\wedge dy$ từ mảnh thứ hai và $P_y\,dy\wedge dx=-P_y\,dx\wedge dy$ từ mảnh thứ nhất. Dấu trừ của cạnh đi về tây chính là dấu trừ của tích ngoài.
 
 ## Một tay quay, ba mảnh nhãn
 
-Bây giờ các bạn đổ vào cối tất cả những gì ba mảnh nhãn đã hứa, chọn từ những thứ nằm trên bàn tối nay: một độ cao, ngọn gió $(z;x;y)$ thổi qua lưới, và dòng nước $(x;y;z)$ chảy qua hộp.
+Bây giờ hai bạn đổ vào cối tất cả những gì ba mảnh nhãn đã hứa, chọn từ những thứ nằm trên bàn tối nay: một độ cao, ngọn gió $(z;x;y)$ thổi qua lưới, và dòng nước $(x;y;z)$ chảy qua hộp.
 
 | Đổ vào | Rơi ra | Nhãn |
 |---|---|---|
@@ -59,7 +61,7 @@ Bây giờ các bạn đổ vào cối tất cả những gì ba mảnh nhãn đ
 | Vẫn một chiếc tay quay.
 :::
 
-Gradient, rot và độ phân kỳ không phải ba phát minh. Chúng là một quy tắc, dùng cho dạng chờ 0, 1 hoặc 2 bước. Ở xứ có bốn hướng, quy tắc ấy vẫn chạy tiếp, và ở đó sẽ phải dán thêm mảnh nhãn thứ tư.
+Vậy gradient, rot và độ phân kỳ đều từ một quy tắc mà ra, áp dụng cho dạng chờ 0, 1 hoặc 2 bước. Ở xứ có bốn hướng, quy tắc ấy vẫn dùng được, và ở đó sẽ phải dán thêm mảnh nhãn thứ tư.
 
 ## Bột lại đổ vào cối
 
@@ -71,11 +73,11 @@ Hai bạn viết ra giấy. Từ độ cao $x^2y$ đã có $2xy\,dx+x^2dy$. Đ�
 
 ![Hình 4. Độ cao đi hai lần qua cối. Lối nào cũng ra 2x, nhưng thứ tự các bước thì khác nhau.](figs/04-vi.svg)
 
-Đó không phải chuyện tình cờ. Với độ cao $f$ nào cũng vậy, lấy độ dốc theo hướng đông rồi theo hướng bắc thì bằng lấy theo hướng bắc rồi theo hướng đông. Đó là định lý Schwarz ở Chương 6: nếu các độ dốc lần thứ hai liên tục thì thứ tự không quan trọng. Nhưng thứ tự của hai bước thì có quan trọng, nó làm đổi dấu. Vì thế từng cặp triệt tiêu nhau. Với những dạng nhiều chữ hơn, ta làm y như vậy cho từng cặp hướng, nên
+Với độ cao $f$ nào cũng vậy. Mảnh thứ nhất là $f_x\,dx$. Cỗ máy lấy độ dốc về bắc của độ dốc ấy, $f_{xy}$, và đặt nó trước $dy\wedge dx$. Mảnh thứ hai là $f_y\,dy$. Ở đây độ dốc về đông của độ dốc, $f_{yx}$, đứng trước $dx\wedge dy$. Theo định lý Schwarz ở Chương 6, hai số ấy bằng nhau, $f_{xy}=f_{yx}$, nếu các đạo hàm riêng cấp hai liên tục. Nhưng thứ tự của hai bước thì làm đổi dấu. Vì thế cặp này triệt tiêu nhau. Với những dạng nhiều chữ hơn, ta làm y như vậy cho từng cặp hướng, nên
 
 $$d(d\omega)=0$$
 
-với mọi dạng $\omega$ có các độ dốc lần thứ hai liên tục. Trên mảnh nhãn dán ở ngăn kéo của Alice, hai điều gặp nhau ở đây. Biên của biên thì rỗng, và cỗ máy dùng hai lần thì chẳng ra gì. Bên kia là các góc triệt tiêu nhau, bên này là các cặp độ dốc. Chương 15 đã gặp chuyện này dưới dạng hai điều riêng rẽ: rot của gradient bằng 0, và độ phân kỳ của rot bằng 0.
+với mọi dạng $\omega$ có các đạo hàm riêng cấp hai liên tục. Câu này nghe giống một câu ở Truyện 16.1: biên của biên thì rỗng. Hai câu ấy liên quan với nhau thế nào, Truyện 16.6 sẽ cho thấy. Chương 15 đã gặp chuyện này dưới dạng hai điều riêng rẽ: rot của gradient bằng 0, và độ phân kỳ của rot bằng 0.
 
 | Bắt đầu từ | Xay một lần | Xay hai lần |
 |---|---|---:|
@@ -84,13 +86,19 @@ với mọi dạng $\omega$ có các độ dốc lần thứ hai liên tục. Tr
 
 ## Hai từ cho cái ngăn kéo
 
-Nếu ngăn kéo trống, nghĩa là $d\omega=0$, thì $\omega$ gọi là **dạng đóng**. Nếu chính $\omega$ đã rơi ra từ cối, nghĩa là $\omega=d\eta$ với một dạng $\eta$ nào đó, thì nó gọi là **dạng khớp**. Giáo sư Abel vừa lau khô ngăn kéo vừa nói hai từ ấy, và dặn thêm rằng ở nhà chúng mang nghĩa khác. "Đóng" ở đây chẳng liên quan gì tới các tập đóng của Chương 2, cũng chẳng giống cánh cửa đóng. Còn "khớp" nghĩa là có một $\eta$ vừa khít với nó.
+Nếu ngăn kéo trống, nghĩa là $d\omega=0$, thì $\omega$ gọi là **dạng đóng**. Nếu chính $\omega$ đã rơi ra từ cối, nghĩa là $\omega=d\eta$ với một dạng $\eta$ nào đó, thì nó gọi là **dạng khớp**. Giáo sư Abel vừa lau khô ngăn kéo vừa nói hai từ ấy, và dặn thêm rằng ngày thường chúng mang nghĩa khác. "Đóng" ở đây chẳng liên quan gì tới các tập đóng của Chương 2, cũng chẳng giống cánh cửa đóng. Còn "khớp" nghĩa là có một $\eta$ vừa khít với nó.
 
-Theo phép tính vừa rồi, dạng khớp nào cũng đóng. Nhờ vậy ta có một phép thử nhanh. Dạng $y^2dx+x\,dy$, thứ đã tính hóa đơn cho con mèo, cho ra $(1-2y)\,dx\wedge dy$. Đó không phải là 0, nên dạng này không đến từ độ cao nào cả. Ở Truyện 16.2 phải đi hai con đường mới thấy điều ấy, còn bây giờ chỉ cần một vòng quay.
+Theo phép tính vừa rồi, dạng khớp $d\eta$ nào cũng đóng, miễn là các đạo hàm riêng cấp hai của $\eta$ liên tục. Nhờ vậy ta có một phép thử nhanh. Dạng $y^2dx+x\,dy$, thứ đã tính hóa đơn cho con mèo, cho ra $(1-2y)\,dx\wedge dy$. Đó không phải là 0, nên dạng này không đến từ độ cao nào cả. Ở Truyện 16.2 phải đi hai con đường mới thấy điều ấy, còn bây giờ chỉ cần một vòng quay.
 
-![Hình 5. Dạng nào rơi ra từ cối cũng đóng. Trong phần vành bao quanh có gì không thì vẫn chưa biết.](figs/05-vi.svg)
+![Hình 5. Dạng nào rơi ra từ cối cũng đóng. Còn phần đóng mà không khớp có gì không thì chưa biết.](figs/05-vi.svg)
 
-Để làm việc trong bếp còn thiếu một quy tắc: cỗ máy làm gì với một tích? Hãy lấy $x\,dy$ và $z\,dx$. Tích ngoài của chúng là $xz\,dy\wedge dx=-xz\,dx\wedge dy$, và cỗ máy biến nó thành $-x\,dx\wedge dy\wedge dz$. Nếu chỉ cho máy chạy trên thừa số thứ hai thì được $x\,dy\wedge dz\wedge dx=+x\,dx\wedge dy\wedge dz$. Riêng thừa số thứ nhất thì cho $dx\wedge dy\wedge z\,dx=0$. Vậy trước phần của thừa số thứ hai phải có dấu trừ. Bước mới được đặt vào ở đầu hàng, và muốn tới thừa số thứ hai thì nó phải vượt qua thừa số thứ nhất, vốn đã chờ sẵn một bước. Vượt một bước thì đổi dấu một lần, vượt $k$ bước thì đổi dấu $k$ lần.
+Còn với một tích $\alpha\wedge\beta$ thì cỗ máy làm gì? Như trong quy tắc tích ở tập N1, nó làm việc một lần với thừa số thứ nhất, một lần với thừa số thứ hai. Nhưng nếu $\alpha$ chờ một bước thì mảnh thứ hai mang dấu trừ:
+
+$$d(\alpha\wedge\beta)=d\alpha\wedge\beta-\alpha\wedge d\beta.$$
+
+Lý do nằm ở chỗ đứng của bước mới. Cỗ máy đặt nó vào đầu hàng. Muốn tới thừa số thứ hai, nó phải vượt qua cái bước mà $\alpha$ đang chờ, tức là một lần đổi chỗ. Nếu $\alpha$ chờ $k$ bước thì dấu đổi $k$ lần. Còn đứng trước là một độ cao thì chẳng phải vượt gì, và dấu cộng giữ nguyên.
+
+Alice thử với $\alpha=x\,dy$ và $\beta=z\,dx$. Tích là $xz\,dy\wedge dx=-xz\,dx\wedge dy$, và cỗ máy biến nó thành $-x\,dx\wedge dy\wedge dz$. Ở vế kia, $d\alpha\wedge\beta$ là $dx\wedge dy\wedge z\,dx=0$, còn $\alpha\wedge d\beta$ là $x\,dy\wedge dz\wedge dx=x\,dx\wedge dy\wedge dz$. Thêm dấu trừ vào trước thì hai vế bằng nhau.
 
 ## Con đường đã đi
 
@@ -102,14 +110,14 @@ Trên danh sách, bà Sevlumma sửa số 3 thành số 1. Oliver bóc đi hai m
 **Xay hai lần**
 
 | Bột kia đổ lại mà xay,
-| Ra toàn trống rỗng, rắc đầy mặt mâm.
-| Tính hai dốc, nhớ hay nhầm,
-| Trước sau vẫn chỉ một phần như nhau.
+| Xay xong thò thử bàn tay: chẳng còn.
+| Hai lần lấy dốc trên non,
+| Đông hay bắc trước vẫn tròn một thôi.
 |
-| Bước thì đổi chỗ trước sau,
-| Dấu liền đổi, cộng vào nhau hết rồi.
-| Mép khăn, mép lưới, mép nồi:
-| Đi quanh một lượt về nơi bắt đầu.
+| Bước đi hễ đổi chỗ rồi
+| Là thêm dấu ngược, cộng đôi hết liền.
+| Mép khăn, mép lưới, mép viền:
+| Đi quanh một lượt lại nguyên chỗ đầu.
 :::
 
 Chiếc cối sạch sẽ đã nằm lại trong tủ. Nhưng mọi thứ đi qua nó đêm nay đều viết theo những hướng thẳng: đông, bắc, lên trên. Tấm lưới thì phồng, sông băng thì tròn, còn ngọn núi ngoài kia chẳng theo hướng nào. Làm sao cộng một dạng trên một thứ bị uốn cong?
@@ -122,11 +130,11 @@ Chiếc cối sạch sẽ đã nằm lại trong tủ. Nhưng mọi thứ đi qu
 >
 > **Trong mặt phẳng:** $d(P\,dx+Q\,dy)=(Q_x-P_y)\,dx\wedge dy$.
 >
-> **Hai lần thì hết:** nếu các độ dốc lần thứ hai liên tục thì $d(d\omega)=0$.
+> **Hai lần thì hết:** nếu các đạo hàm riêng cấp hai liên tục thì $d(d\omega)=0$.
 >
 > **Tích:** với $k$-dạng $\alpha$ thì $d(\alpha\wedge\beta)=d\alpha\wedge\beta+(-1)^k\,\alpha\wedge d\beta$.
 >
-> **Dạng đóng:** $d\omega=0$. **Dạng khớp:** $\omega=d\eta$ với một $\eta$ nào đó. Dạng khớp nào cũng đóng.
+> **Dạng đóng:** $d\omega=0$. **Dạng khớp:** $\omega=d\eta$ với một $\eta$ nào đó. Nếu các đạo hàm riêng cấp hai của $\eta$ liên tục thì dạng khớp $d\eta$ là dạng đóng.
 
 Ở đây $P_x$ là cách viết gọn của độ dốc $\dfrac{\partial P}{\partial x}$, còn tổng theo $I$ chạy qua các danh sách hướng của Truyện 16.3. Các hàm $a_I$ phải có độ dốc liên tục thì cỗ máy mới chạy được. Trong dòng nói về không gian, các con số của 1-dạng đọc theo thứ tự $dx,dy,dz$, còn các con số của 2-dạng đọc theo thứ tự $dy\wedge dz$, $dz\wedge dx$, $dx\wedge dy$.
 
@@ -138,7 +146,7 @@ Chiếc cối sạch sẽ đã nằm lại trong tủ. Nhưng mọi thứ đi qu
 | Bước mới | Một vòng quanh hình vuông nhỏ | Hiểu thứ rơi ra là gì |
 | $d(d\omega)=0$ | Bột lại đổ vào cối | Biết rằng gradient không xoáy |
 | Dạng đóng | Ngăn kéo trống | Thử xem có thể có độ cao hay không |
-| Dạng khớp | Nó rơi ra từ cối | Tìm một tổng chỉ cần cuối trừ đầu |
+| Dạng khớp | Nó rơi ra từ cối | Tổng dọc đường chỉ bằng độ cao cuối trừ độ cao đầu |
 | Quy tắc tích | Bước mới phải vượt qua | Lấy đạo hàm của tích các dạng |
 
 ## Thử nghĩ xem

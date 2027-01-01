@@ -8,7 +8,7 @@ TEXT = {
     'en': dict(
         labels=['Slopes', 'Turning', 'Sources'], goes='{}', into=['waits for 0, 1 or', '2 steps'], out=['waits for', 'one step more'],
         total='together', per='for each unit of area: {}', east='{} ⋅ {}',
-        forms=['f', 'P dx + Q dy + R dz', 'P dy∧dz + Q dz∧dx + R dx∧dy', 'g dx∧dy∧dz'], small=['height', 'arrows along', 'arrows across', 'number per space'], names=['gradient', 'curl', 'divergence'], waits='waits for {}',
+        forms=['f', 'P dx + Q dy + R dz', 'P dy∧dz + Q dz∧dx + R dx∧dy', 'g dx∧dy∧dz'], small=['height', 'arrows along', 'arrows across', 'amount per volume'], names=['gradient', 'curl', 'divergence'], waits='waits for {}',
         first='first the slope to the east', second='first the slope to the north', zero='together 0',
         closed='closed: dω = 0', exact='exact: ω = dη', inring='?', no='not closed', road=[('One mill', 'three labels'), ('The rule', 'd goes to the front'), ('A small round', 'for each unit of area'), ('Slope, turn, source', 'one and the same d'), ('Ground twice', 'gives 0'), ('Closed, exact', 'two words, one test')],
         titles=['A hand mill with a funnel, a crank with the letter d, a drawer and three labels: slopes, turning, sources. Alice stands beside it',
@@ -20,9 +20,9 @@ TEXT = {
     'vi': dict(
         labels=['Độ dốc', 'Độ xoáy', 'Nguồn'], goes='{}', into=['chờ 0, 1', 'hoặc 2 bước'], out=['chờ thêm', 'một bước nữa'],
         total='cộng lại', per='cho mỗi đơn vị diện tích: {}', east='{} ⋅ {}',
-        forms=['f', 'P dx + Q dy + R dz', 'P dy∧dz + Q dz∧dx + R dx∧dy', 'g dx∧dy∧dz'], small=['độ cao', 'mũi tên dọc theo', 'mũi tên băng qua', 'số trên thể tích'], names=['gradient', 'rot', 'độ phân kỳ'], waits='chờ {}',
+        forms=['f', 'P dx + Q dy + R dz', 'P dy∧dz + Q dz∧dx + R dx∧dy', 'g dx∧dy∧dz'], small=['độ cao', 'mũi tên dọc theo', 'mũi tên băng qua', 'mật độ thể tích'], names=['gradient', 'rot', 'độ phân kỳ'], waits='chờ {}',
         first='độ dốc về đông trước', second='độ dốc về bắc trước', zero='cộng lại: 0',
-        closed='đóng: dω = 0', exact='khớp: ω = dη', inring='?', no='không đóng', road=[('Một cái cối', 'ba mảnh nhãn'), ('Quy tắc', 'd đứng lên đầu'), ('Một vòng nhỏ', 'tính cho mỗi diện tích'), ('Dốc, xoáy, nguồn', 'cùng một chữ d'), ('Xay hai lần', 'thì được 0'), ('Đóng và khớp', 'hai từ, một phép thử')],
+        closed='đóng: dω = 0', exact='khớp: ω = dη', inring='?', no='không đóng', road=[('Một cái cối', 'ba mảnh nhãn'), ('Quy tắc', 'd đứng lên đầu'), ('Một vòng nhỏ', 'cho mỗi đơn vị diện tích'), ('Dốc, xoáy, nguồn', 'cùng một chữ d'), ('Xay hai lần', 'thì được 0'), ('Đóng và khớp', 'hai từ, một phép thử')],
         titles=['Chiếc cối xay tay có phễu, tay quay mang chữ d, ngăn kéo và ba mảnh nhãn: độ dốc, độ xoáy, nguồn. Alice đứng bên cạnh',
                 'Hình vuông cạnh 0,1 với bốn mũi tên đi quanh, ghi 0,1, 0,3465, trừ 0,121 và trừ 0,315',
                 'Bốn ô cho các dạng chờ 0, 1, 2 và 3 bước, nối bằng các mũi tên ghi chữ d, dưới mũi tên là gradient, rot và độ phân kỳ',
@@ -74,7 +74,8 @@ def chain(t, num):
     s = Sheet(700, 250)
     wide = (70, 150, 232, 126)
     x = 8
-    edges = []
+    edges, words = [], []
+    half = (26, 56, 58, 58) if num(.5) == '0,5' else (24, 46, 48, 64)
     for i, w in enumerate(wide):
         s.rect(x, 62, w, 52, SAND, INK, 1.4, r=5)
         s.text(x + w / 2, 94, t['forms'][i], size=15 if i != 0 else 20, bold=True)
@@ -82,12 +83,13 @@ def chain(t, num):
         s.text(x + w / 2, 176 if i else 176, t['small'][i], size=14)
         s.line(x + w / 2, 118, x + w / 2, 158, '#c9c9c9', 1.5, dash='4 4')
         edges.append((x, x + w))
+        words.append((x + w / 2 - half[i], x + w / 2 + half[i]))
         x += w + 35
     for i in range(3):
         a, b = edges[i][1], edges[i + 1][0]
         s.arrow(a + 3, 88, b - 3, 88, ORANGE, 4, head=11), s.text((a + b) / 2, 74, 'd', ORANGE, bold=True, italic=True, size=18)
-        s.arrow(a - 4, 205, b + 4, 205, BLUE, 2.5, head=10)
-        s.text((a + b) / 2, 232, t['names'][i], BLUE, bold=True, size=16)
+        s.arrow(words[i][1] + 6, 171, words[i + 1][0] - 6, 171, BLUE, 2.5, head=10)
+        s.text((words[i][1] + words[i + 1][0]) / 2, 204, t['names'][i], BLUE, bold=True, size=16)
     return s
 
 

@@ -6,11 +6,11 @@ from sums import CORNERS, ROPE, SIDES, height
 
 TEXT = {
     'en': dict(
-        east='east', north='north', hollow='hollow', top='summit', hut='hut', turn='inside: y', hoop='hoop', net='net', out='out {}', nothing='through the three hidden sides: 0',
+        less='minus', plus='plus', east='east', north='north', hollow='hollow', top='summit', hut='hut', turn='inside: y', hoop='hoop', net='net', out='out {}', nothing='through the three hidden sides: 0',
         words=[['rope', 'at the edge the heights', 'inside the climbs', '800'], ['bed', 'at the edge the wind along', 'inside the turning', '1'],
                ['net', 'at the edge the wind along', 'inside the turning', 'π'], ['box', 'at the edge the stream', 'inside the sources', '3']],
         along='along', across='across', zero='together 0', more='together more than 0',
-        road=[('Four things', 'each with an edge'), ('Two sums', 'at the edge and inside'), ('Along or across', 'ask the form'), ('One machine', 'one more step each time'), ('One sentence', 'inside = edge'), ('The edge’s edge', 'one arrives, one leaves')],
+        road=[('Four things', 'each with an edge'), ('Two sums', 'at the edge and inside'), ('Along or across', 'the form tells'), ('One machine', 'one more step each time'), ('One sentence', 'inside = edge'), ('The edge’s edge', 'one arrives, one leaves')],
         titles=['Left the map of the hut with contour lines and a rope from the hollow to the summit, the ends marked with minus 800 and plus 1600 and four climbs of 200. Right the bed 2 by 1 with wind arrows and the sums 0, 3, minus 2 and 0 at its sides',
                 'Left a net in the form of a cap on its hoop with arrows along the hoop and the turning through the net. Right a box with the amount 1 going out through each of three sides',
                 'A table with four lines, and a black cat lying on it that covers the names on the left and the numbers on the right',
@@ -18,11 +18,11 @@ TEXT = {
                 'The four sides of the bed drawn apart as arrows counterclockwise, with plus where a side arrives at a corner and minus where one leaves',
                 'Six boxes: four things, two sums, along or across, one machine, one sentence, the edge of the edge']),
     'vi': dict(
-        east='đông', north='bắc', hollow='chỗ trũng', top='đỉnh', hut='nhà gỗ', turn='ở trong: y', hoop='vành', net='lưới', out='ra {}', nothing='qua ba mặt khuất: 0',
+        less='trừ', plus='cộng', east='đông', north='bắc', hollow='chỗ trũng', top='đỉnh', hut='nhà gỗ', turn='ở trong: y', hoop='vành', net='lưới', out='ra {}', nothing='qua ba mặt khuất: 0',
         words=[['dây thừng', 'ở biên: độ cao', 'ở trong: các đoạn lên', '800'], ['luống rau', 'ở biên: gió dọc theo', 'ở trong: độ xoáy', '1'],
                ['tấm lưới', 'ở biên: gió dọc theo', 'ở trong: độ xoáy', 'π'], ['cái hộp', 'ở biên: nước băng qua', 'ở trong: các nguồn', '3']],
         along='dọc theo', across='băng qua', zero='cộng lại: 0', more='cộng lại: lớn hơn 0',
-        road=[('Bốn món đồ', 'món nào cũng có biên'), ('Hai tổng', 'ở biên và ở trong'), ('Dọc hay băng qua', 'phải hỏi cái dạng'), ('Một cỗ máy', 'mỗi lần thêm một bước'), ('Một câu', 'ở trong = ở biên'), ('Biên của biên', 'một tới, một đi')],
+        road=[('Bốn món đồ', 'món nào cũng có biên'), ('Hai tổng', 'ở biên và ở trong'), ('Dọc hay băng qua', 'xem nó là dạng nào'), ('Một cỗ máy', 'mỗi lần thêm một bước'), ('Một câu', 'ở trong = ở biên'), ('Biên của biên', 'một tới, một đi')],
         titles=['Bên trái là bản đồ quanh nhà gỗ với các đường mức và sợi dây từ chỗ trũng tới đỉnh, hai đầu ghi trừ 800 và cộng 1600, bốn đoạn lên 200. Bên phải là luống rau 2 nhân 1 với mũi tên gió và các tổng 0, 3, trừ 2, 0 ở bốn cạnh',
                 'Bên trái là tấm lưới hình chỏm trên vành với mũi tên dọc vành và độ xoáy qua lưới. Bên phải là cái hộp, qua mỗi mặt trong ba mặt có 1 đi ra',
                 'Một bảng bốn dòng, có con mèo đen nằm lên trên, che các tên ở bên trái và các con số ở bên phải',
@@ -72,8 +72,8 @@ def rope_and_bed(t, num):
     for q in ROPE[1:-1]:
         s.dot(*p(*q), INK, 4)
     s.dot(*p(-1, -1), BLUE, 9), s.dot(*p(1, 1), BLUE, 9)
-    s.text(p(-1, -1)[0] + 16, p(-1, -1)[1] + 22, f"{t['hollow']} {num(-800)}", at='start', bold=True)
-    s.text(p(1, 1)[0] + 6, p(1, 1)[1] - 16, f"{t['top']} +1600", at='middle', bold=True)
+    s.text(p(-1, -1)[0] + 16, p(-1, -1)[1] + 22, f"{t['hollow']}: {t['less']} 800", at='start', bold=True)
+    s.text(p(1, 1)[0] + 6, p(1, 1)[1] - 16, f"{t['top']}: {t['plus']} 1600", at='middle', bold=True)
     s.text(p(0, 0)[0] + 8, p(0, 0)[1] - 8, t['hut'], at='start', size=15)
     u, x0, y0 = 128, 400, 250
 
