@@ -1,54 +1,82 @@
-"""The numbers of P1 4.2: the brass band on a wedge, and the lamp in front of the long wall."""
+"""The numbers of P1 4.2: the wedge of the ferry, the shapes, and the lamp in front of the long wall."""
 from fractions import Fraction as F
-from math import atan, degrees, exp, isclose, log, pi, tan
+from math import atan, exp, log, pi, sqrt, tan
+from random import Random
 
-HALVES = [1, 3, 5, 7, 9, 11]                            # evenings of 36 on which the band stopped in each half hour from six to nine
+CROSSINGS = [11, 9, 7, 5, 3, 1]              # 36 crossings, by the delay in pieces of ten minutes
+MEAN = 20
+HALF = 60 * (1 - 1 / sqrt(2))                # half of the wood lies on each side of this mark
 
+def thick(x):
+    """The thickness of the wedge at x minutes, for each minute."""
+    return F(60 - x) / 1800
 
-def chance(a, b):
-    """The band stops between a and b hours after six; the thickness is 2t/9."""
-    return (F(b) ** 2 - F(a) ** 2) / 9
+def wood(a, b):
+    """The chance of a delay between a and b: the area of a slanted piece."""
+    return (thick(a) + thick(b)) / 2 * (b - a)
 
+def low(h):
+    """The mean if each delay is rounded down to a multiple of h minutes."""
+    n = int(60 / F(h))
+    return sum(k * F(h) * wood(k * F(h), (k + 1) * F(h)) for k in range(n))
 
-def stairs(n):
-    """The mean if each time is moved to the left end of its slice, and to the right end; n slices."""
-    h = F(3, n)
-    return sum(k * h * chance(k * h, (k + 1) * h) for k in range(n)), sum((k + 1) * h * chance(k * h, (k + 1) * h) for k in range(n))
+def pull(a, b):
+    """The pull of the stretch from a to b of the wall, a and b >= 0: the integral of x / (pi (1 + x^2))."""
+    return log((1 + b * b) / (1 + a * a)) / (2 * pi)
 
+def beyond(b):
+    """The chance that the spot is farther to the right than b."""
+    return .5 - atan(b) / pi
 
-def beyond(x):
-    """The chance that the spot is further away than x ropes, on either side."""
-    return 2 / pi * atan(1 / x)
+def cut(left, right):
+    """The balance point times the weight of the board when it is sawn off at -left and at right."""
+    return pull(0, right) - pull(0, left)
 
+def running(draw, n, seed):
+    """The running means of n draws with a fixed start of the generator."""
+    rng, s, out = Random(seed), 0., []
+    for k in range(1, n + 1):
+        s += draw(rng)
+        out.append(s / k)
+    return out
 
-def share(a, b):
-    """What the stretch from a to b ropes adds to the mean distance, both sides together."""
-    return log((1 + b * b) / (1 + a * a)) / pi
+def delay(rng): return 60 * (1 - sqrt(1 - rng.random()))
+def spot(rng): return tan(pi * (rng.random() - .5))
 
-
-STRETCHES = [(1, 10), (10, 100), (100, 1000), (1000, 10000)]
-BOARDS = {'flat': F(3, 2), 'up': F(2), 'down': F(1)}     # the play: where the three boards balance
+def integral(g, a, b, n=20_000):
+    h = (b - a) / n
+    return h * sum(g(a + (k + .5) * h) for k in range(n))
 
 if __name__ == '__main__':
-    # the book: 36 evenings, by half hours and by hours
-    assert sum(HALVES) == 36 and [F(k, 36) for k in HALVES] == [chance(F(k, 2), F(k + 1, 2)) for k in range(6)]
-    assert [HALVES[2 * k] + HALVES[2 * k + 1] for k in range(3)] == [4, 12, 20] and chance(0, 3) == 1
-    # the mean of 2t/9 on [0, 3] is 2t^3/27 at 3; the slices close in on it
-    assert F(2 * 3 ** 3, 27) == 2 and stairs(3) == (F(13, 9), F(22, 9)) and stairs(6) == (F(7, 4) - F(1, 72), F(7, 4) - F(1, 72) + F(1, 2))
-    lo, hi = stairs(300)
-    assert lo < 2 < hi and hi - lo == F(1, 100)
-    # at eight o'clock the pulls agree: integral of (2 - t) 2t/9 on [0, 2] and of (t - 2) 2t/9 on [2, 3]
-    def G(t): return (F(2) * t ** 2 - F(2, 3) * t ** 3) / 9
-    assert G(2) - G(0) == F(8, 27) and -(G(3) - G(2)) == F(8, 27)
-    # the other boards of the play
-    assert F(3 ** 2, 2 * 3) == BOARDS['flat'] and 3 - BOARDS['up'] == BOARDS['down']
-    # the lamp: the gap beside the wall, and the chances
-    assert round(degrees(atan(1 / 10)), 1) == 5.7 and round(degrees(atan(1 / 100)), 2) == .57 and isclose(tan(pi / 4), 1)
-    assert [round(1 / beyond(x)) for x in (10, 100, 1000)] == [16, 157, 1571] and isclose(beyond(1), .5)
-    assert [round(share(a, b), 2) for a, b in STRETCHES] == [1.25, 1.46, 1.47, 1.47] and round(2 / pi * log(10), 2) == 1.47 and round(share(0, 1), 2) == .22
-    assert [round(share(0, 10 ** k), 1) for k in (1, 2, 3)] == [1.5, 2.9, 4.4]
-    # five coins are the fair price for a wall of about 2,600 ropes on each side
-    assert 2500 < exp(5 * pi / 2) < 2650 and isclose(share(0, 2576), 5, abs_tol=.001)
-    # puzzles: a flat board from 2 to 6; the wedge that falls; x^-4 against x^-2
-    assert F(2 + 6, 2) == 4 and 3 - F(2) == 1 and F(3, 2) * 1 == F(3, 2)
-    print('P1 4.2: all numbers agree')
+    assert sum(CROSSINGS) == 36 and [F(k, 36) for k in CROSSINGS] == [wood(10 * k, 10 * k + 10) for k in range(6)] and wood(0, 60) == 1
+    assert round(float(thick(0)), 4) == .0333 and thick(30) == F(1, 60)
+    # strips
+    assert sum(10 * k * c for k, c in enumerate(CROSSINGS)) == 550 and low(10) == F(550, 36) and round(float(low(10)), 2) == 15.28
+    assert [round(float(low(h)), 2) for h in (5, 1, F(1, 10))] == [17.57, 19.5, 19.95]
+    assert all(low(h) < 20 < low(h) + F(h) for h in (10, 5, 1, F(1, 10)))
+    assert all(low(h) == 20 - F(h) / 2 + F(h) ** 2 / 360 for h in (20, 10, 5, 2, 1, F(1, 10)))
+    # the integral by its antiderivative and by thin strips
+    assert F(30 * 60 ** 2 - F(60 ** 3, 3), 1800) == MEAN and abs(integral(lambda x: x * (60 - x) / 1800, 0, 60) - 20) < 1e-6
+    # pulls to the two sides of 20, and of the middle 30
+    assert abs(integral(lambda x: (20 - x) * (60 - x) / 1800, 0, 20) - integral(lambda x: (x - 20) * (60 - x) / 1800, 20, 60)) < 1e-6
+    assert wood(0, 20) == F(5, 9) and wood(20, 60) == F(4, 9)
+    assert round(HALF, 1) == 17.6 and abs(float(wood(F(0), F(HALF))) - .5) < 1e-9 and wood(0, 30) == F(3, 4)
+    # the post: thickness e^(-x/10)/10
+    assert abs(integral(lambda x: x * exp(-x / 10) / 10, 0, 400) - 10) < 1e-3 and round(10 * log(2), 1) == 6.9 and round(1 - exp(-1), 2) == .63
+    # the lamp and the wall
+    assert [round(pull(0, 10 ** k), 2) for k in (1, 2, 3, 4)] == [.73, 1.47, 2.2, 2.93]
+    assert [round(1 / beyond(10 ** k)) for k in (1, 2, 3)] == [32, 314, 3142] and abs(beyond(1) - .25) < 1e-12
+    assert abs(integral(lambda x: x / (pi * (1 + x * x)), 0, 100, 200_000) - pull(0, 100)) < 1e-4
+    assert abs(cut(1000, 1000)) < 1e-12 and round(cut(1000, 2000), 2) == .22 and round(cut(1000, 10_000), 2) == .73
+    assert round(cut(2000, 1000), 2) == -.22 and round(cut(100, 200), 2) == .22 and round(cut(100, 1000), 2) == .73
+    # running means, 10,000 draws: an illustration
+    a = running(delay, 10_000, 7)
+    b = running(spot, 10_000, 7)
+    assert abs(a[-1] - 20) < .5
+    jump = max(abs(q - p) for p, q in zip(b[99:], b[100:], strict=False))
+    print('last running means', round(a[-1], 2), round(b[-1], 2), 'largest jumps of the lamp', round(jump, 2))
+    # think about it
+    assert abs(integral(lambda x: x * x / 1800, 0, 60) - 40) < 1e-6
+    assert abs(integral(lambda x: x * 2 / x ** 3, 1, 1000, 400_000) - 2 * (1 - 1 / 1000)) < 1e-3
+    assert abs(integral(lambda x: 1 / x, 1, 1000, 400_000) - log(1000)) < 1e-3
+    print('ok')
