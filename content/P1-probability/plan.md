@@ -107,14 +107,14 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 4.1 | The Point Where It Balances | Điểm giữ thăng bằng | Edmund puts the weights on a rod. The fair price is the place where the rod stays level, even if nobody ever gets exactly that |
+| 4.1 | The Point Where It Balances | Điểm thăng bằng | Edmund puts the weights on a rod. The fair price is the place where the rod stays level, even if nobody ever gets exactly that |
 | 4.2 | A Rod without Gaps | Thanh cân không kẽ hở | The delays have a thickness and no bars. They balance a board, and one board cannot be balanced |
 | 4.3 | One Definition for Both | Một định nghĩa cho cả hai | A lamp fails at once with some chance, or later. It is neither the one kind nor the other, and they fit it in from below |
 | 4.4 | Fifty Hats | Năm mươi chiếc mũ | All hats come back in a wrong order. On average one person has the right one, with ten guests and with fifty. They only had to add |
-| 4.5 | How Far from the Middle? | Cách điểm giữa bao xa? | Two insurances have the same fair price. With the one Edmund sleeps, and with the other one he does not |
+| 4.5 | How Far from the Balance Point? | Cách điểm thăng bằng bao xa? | Two insurances have the same fair price. With the one Edmund sleeps, and with the other one he does not |
 | 4.6 | A Promise from Two Numbers | Lời hứa từ hai con số | They know only the mean and the spread. That is enough to promise that the largest damage is rare |
 | 4.7 | The Mean of the Squares | Trung bình của bình phương | First the mean and then the square, or first the square and then the mean? For a curve like a bowl the order has a winner |
-| 4.8 | Count the Days That Are Left | Đếm những ngày còn lại | The mean of a waiting time is the sum of the chances that one is still waiting. Edmund had multiplied for an hour |
+| 4.8 | Count the Letters That Are Left | Đếm những lá thư còn lại | The mean of a waiting time is the sum of the chances that one is still waiting. Edmund had multiplied for an hour |
 
 ### Chapter 5: King for a Day | Làm vua một ngày
 
@@ -146,7 +146,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 7.2 | The Sum at the Edge | Tổng ở mép bảng | From the large table one gets the two small ones at the edge. From the small ones nobody gets the large one |
 | 7.3 | If the Table Is a Product | Khi cái bảng là một tích | The sea wind and the hill wind know nothing of each other exactly if each cell is a product. Then the day of the kite feast can be computed |
 | 7.4 | Two Winds Added | Cộng hai ngọn gió | How strong is the pull of both? They slide one law over the other one, and two flat laws give a roof |
-| 7.5 | They Go Up Together | Cùng lên với nhau | One number says if two things rise together. For one pair it is 0, and yet the one knows all about the other |
+| 7.5 | They Go Up Together | Cùng lên cùng xuống | One number says if two things rise together. For one pair it is 0, and yet the one knows all about the other |
 | 7.6 | A Straw on a Round Table | Cọng rơm trên bàn tròn | How often is a straw longer than the side of the triangle? Three people throw it in three ways and are all right |
 | 7.7 | Tall Fathers, Less Tall Sons | Cha cao, con bớt cao | The kite maker shows a cloud of points in the form of an egg. The best line through it is less steep than Oliver bets |
 
@@ -157,21 +157,21 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | One Mean for Each Soil | Mỗi loại đất một trung bình | They sort the trees by soil and take the mean in each group. From the means comes the mean of all |
 | 8.2 | A Slice through the Cloud | Một lát cắt qua đám mây | The blossom weighs exactly 3.2 grams. No tree has exactly that, and they cut a slice all the same |
 | 8.3 | A Guess That Is Itself a Chance | Phỏng đoán cũng là may rủi | Before one looks at the soil, the best guess is not yet a number. It is a rule that waits for the soil |
-| 8.4 | Between the Soils and inside Them | Giữa các loại đất và bên trong | Part of the spread comes from the soils and part from the trees. The two parts add up exactly |
+| 8.4 | Between the Soils and inside Them | Giữa các loại đất và trong từng loại | Part of the spread comes from the soils and part from the trees. The two parts add up exactly |
 | 8.5 | The Buyer Pays for Squares | Người mua trả theo bình phương | They try other rules, and each loses. The best guess is a shadow, as in A1 |
-| 8.6 | The Mean of What You May See | Trung bình của điều được thấy | Now one may only ask certain questions. The best guess is the one that agrees with all sums that these questions can see |
+| 8.6 | The Mean of What You May See | Trung bình theo những gì nhìn thấy | Now one may only ask certain questions. The best guess is the one that agrees with all sums that these questions can see |
 | 8.7 | Nobody Knows How Many Baskets | Chẳng ai biết bao nhiêu giỏ | A sum with an unknown number of terms. The mean number times the mean basket is right, if nobody stops because he has seen the next basket |
 
 ### Chapter 9: The Cupboard with Two Dice | Chiếc tủ hai con xúc xắc
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 9.1 | All Chances on One Hanger | Mọi cơ may trên một móc áo | The archivist hangs the whole table on the powers of one letter. The slope at one is the mean |
+| 9.1 | All Chances on One Hanger | Cả bảng xác suất trên một móc áo | The archivist hangs the whole table on the powers of one letter. The slope at one is the mean |
 | 9.2 | Two Dice, One Product | Hai con xúc xắc, một tích | To add two chances, they multiply two hangers. Nobody has to slide anything any more |
 | 9.3 | Will the Name Die Out? | Dòng họ có tắt không? | A family with a chance number of children in each generation. The answer is where a curve meets a line, and at first Oliver takes the wrong meeting |
 | 9.4 | One Curve with All Means | Một đường cong chứa mọi trung bình | For laws without steps they use the exponential function. The first slope is the mean, the second one gives the spread, and it goes on |
-| 9.5 | The Same Sums, as Often | Cùng tổng, cùng độ thường | The two odd dice in the door of the cupboard. The hangers are the same, and so is the law of the sum |
-| 9.6 | How Rare Is That Far? | Xa thật xa thì hiếm đến đâu? | With one curve they bound the chance of values that lie far out. The bound falls much faster than a promise from the mean and the spread |
+| 9.5 | The Same Sums, as Often | Hai con xúc xắc lạ, những tổng quen | The two odd dice in the door of the cupboard. The hangers are the same, and so is the law of the sum |
+| 9.6 | So Far Out, How Rare Is It? | Lệch xa đến thế thì hiếm đến đâu? | With one curve they bound the chance of values that lie far out. The bound falls much faster than a promise from the mean and the spread |
 
 ### Chapter 10: In the Long Run | Về lâu về dài
 
@@ -189,10 +189,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 11.1 | Sand over a Board with Pins | Cát chảy qua bàn đinh | Each grain goes left or right at each pin. Below is always nearly the same hill |
-| 11.2 | When Are Two Curves Nearly One? | Khi nào hai đường cong gần là một? | A staircase comes nearer to a slope at each place where the slope does not jump. That is the meaning of near here |
-| 11.3 | A Thousand Coins by Hand | Một nghìn đồng xu bằng tay | They compute how likely exactly 500 heads are, with the great numbers of Stirling. The bars grow into the hill |
+| 11.2 | When Are Two Curves Nearly One? | Khi nào hai đường cong gần như là một? | A staircase comes nearer to a slope at each place where the slope does not jump. That is the meaning of near here |
+| 11.3 | A Thousand Coins by Hand | Tính tay một nghìn đồng xu | They compute how likely exactly 500 heads are, with the great numbers of Stirling. The bars grow into the hill |
 | 11.4 | Compare the Hangers | So những chiếc móc áo | If the curves of the archive come near each other, so do the laws. A crate of numbers and a crate of curves arrive at the market, and they need to open only one |
-| 11.5 | Why Always This One | Sao cứ là ngọn đồi này | They take the hanger of one term, add and shrink. Only the mean and the spread are left, and all else goes to 0 |
+| 11.5 | Why Always This One | Sao cứ phải là ngọn đồi này? | They take the hanger of one term, add and shrink. Only the mean and the spread are left, and all else goes to 0 |
 | 11.6 | Terms That Are Not Alike | Những số hạng không giống nhau | Apples, lamps and fish in one sum. It is the hill again, if no single one decides everything |
 | 11.7 | The Order for the Great Fair | Đơn hàng cho phiên chợ lớn | From a hundred customers they tell the market master how much is enough for ten thousand, with a number for the risk |
 | 11.8 | How Good Is the Hill? | Ngọn đồi khít đến đâu? | For small sums the hill is a bad fit, and there is a bound on how bad. The market master writes it on the board under the price |
@@ -206,7 +206,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 12.3 | Can It Get Everywhere? | Nó có tới được khắp nơi? | A walk that only goes around the ring is on even places on even nights. The garden, where it may stay, breaks this rhythm |
 | 12.4 | How Long until the Garden? | Bao lâu thì tới vườn? | They look only at the first step and get the answer from itself |
 | 12.5 | Does It Come Back? | Nó có trở lại không? | On a street a fair walk comes back for sure, and on a net of streets too. With one direction more it can get lost |
-| 12.6 | Weights That Stay | Những trọng lượng đứng yên | They look for five weights that a night does not change. 2/5 for the garden, and 3/20 for each of the others |
+| 12.6 | Weights That Stay | Những trọng số đứng yên | They look for five weights that a night does not change. 2/5 for the garden, and 3/20 for each of the others |
 | 12.7 | Two Paper Tigers | Hai con cọp giấy | They let two paper tigers walk, one from the garden and one from the long run. Once they meet, they go on together. So the beginning is forgotten |
 | 12.8 | Three Nights, One Bowl of Milk | Ba đêm, một bát sữa | Forward and backward the long run looks the same. Murloda wants to leave a bowl of milk for three nights. They compare all plans, and the best one has no running in it |
 
@@ -214,11 +214,11 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 13.1 | Chance from a Rule | May rủi làm bằng quy tắc | A little machine in the hall multiplies, adds and takes the remainder. Nothing in it is chance, and it looks like chance. A bad one draws stripes |
+| 13.1 | Chance from a Rule | May rủi từ một quy tắc | A little machine in the hall multiplies, adds and takes the remainder. Nothing in it is chance, and it looks like chance. A bad one draws stripes |
 | 13.2 | Read the Curve Backwards | Đọc ngược đường cong | From one fair number between 0 and 1 they get a waiting time for the tea: they go to this height on the curve and look down |
-| 13.3 | One Throw for Five Places | Một lần ném cho năm chốn | A paper tiger needs its next place, with weights that are not alike, from a single throw. Five sticks of one length, and on each at most two colours |
+| 13.3 | One Throw for Five Places | Một lần gieo cho năm chốn | A paper tiger needs its next place, with weights that are not alike, from a single throw. Five sticks of one length, and on each at most two colours |
 | 13.4 | Throw Away What Does Not Fit | Bỏ đi những gì không khít | They want points under a crooked curve. They throw into a box around it and keep what lies below |
-| 13.5 | Two Hills from One Turn | Một vòng xoay hai ngọn đồi | From an angle and a distance come two errors of the tea cups at once, and nobody has added up the hill |
+| 13.5 | Two Hills from One Turn | Một vòng xoay ra hai ngọn đồi | From an angle and a distance come two errors of the tea cups at once, and nobody has added up the hill |
 | 13.6 | How Wrong Is the Mean? | Trung bình sai bao nhiêu? | The paper tiger has walked ten thousand times. They say how often it met the bowl of milk, give or take, and they make the "give or take" smaller without more nights |
 | 13.7 | Only the Ratios | Chỉ cần biết tỉ lệ | They know for each room of the hotel how much more it weighs than its neighbour, and not the sum of all. A walk that sometimes stays where it is finds the law |
 | 13.8 | Too Tidy for Chance | Ngăn nắp quá thì không phải may rủi | Two pages with the throws of a coin, one real and one made up by a guest. They measure how far each is from the law, and the tidy one is the false one |
@@ -258,7 +258,7 @@ One thing has one name in the whole volume. The words for numbers, sets and peop
 | generating function, moment generating function | hàm sinh xác suất, hàm sinh mômen |
 | branching process | quá trình phân nhánh |
 | convergence in probability, almost sure convergence, convergence in distribution | hội tụ theo xác suất, hội tụ hầu chắc chắn, hội tụ theo phân phối |
-| weak and strong law of large numbers | luật yếu và luật mạnh của số lớn |
+| weak and strong law of large numbers | luật yếu số lớn và luật mạnh số lớn |
 | central limit theorem | định lý giới hạn trung tâm |
 | Markov chain, state, transition matrix | xích Markov, trạng thái, ma trận chuyển |
 | class, period, recurrent, transient | lớp, chu kỳ, hồi quy, không hồi quy |
