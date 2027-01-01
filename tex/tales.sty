@@ -164,6 +164,8 @@
 \definecolor{sepia}{HTML}{7A4E24}
 \definecolor{sand}{HTML}{DCC9A3}
 \newtcolorbox{talehistory}[1]{enhanced,breakable,coltext=ink,colback=paper,colframe=sand,boxrule=.7pt,arc=3pt,left=12pt,right=12pt,top=15pt,bottom=8pt,before skip=30pt plus 4pt,after skip=10pt,title={\taleglass\hspace{.6em}#1},fonttitle=\bfseries\large,coltitle=white,attach boxed title to top left={xshift=12pt,yshift=-\tcboxedtitleheight/2},boxed title style={colback=sepia,colframe=sepia,arc=3pt,boxrule=0pt,left=7pt,right=8pt,top=3.5pt,bottom=3.5pt},before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt plus 1pt}},parbox=false}
+% The page for the grown-up: small letters in a quiet frame, so that a child knows that this is not the story.
+\newtcolorbox{talegrownup}[1]{enhanced,breakable,coltext=ink,colback=white,colframe=soft!60!white,boxrule=.5pt,leftrule=4pt,arc=2pt,left=11pt,right=11pt,top=8pt,bottom=8pt,before skip=22pt plus 4pt,after skip=12pt,title={#1},fonttitle=\bfseries\normalsize,coltitle=ink,colbacktitle=white,titlerule=0pt,toptitle=7pt,bottomtitle=0pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}},parbox=false}
 \newcommand\talelead[1]{{\bfseries\color{sepia}#1}}
 % The second \nopagebreak comes after the colour, because TeX may end a page after a change of the colour.
 \newenvironment{talesource}{\par\nopagebreak\begingroup\footnotesize\color{soft}\raggedright\setlength{\parskip}{2pt}\nopagebreak}{\par\endgroup\addvspace{13pt}}
