@@ -112,6 +112,6 @@ A ferry with two rows of five seats is called a **ten frame**, and when it is fu
 
 ## History notes
 
-**Five-two.** In Cambodia people speak Khmer. Five is called "pram" there, and two is called "pii". For seven they have no new word. They say "pram pii", and that is five-two. Six is "pram muoy", five-one. Eight is "pram bei", five-three. Only ten has a new name again, "dap". So a child in Cambodia hears the full front bench in the word. Put up one whole hand and two fingers, and say it: pram pii.
+**Five-two.** In Cambodia people speak Khmer. Five is "pram" in Khmer, and two is called "pii". For seven they have no new word. They say "pram pii", and that is five-two. Six is "pram muoy", five-one. Eight is "pram bei", five-three. Only ten has a new name again, "dap". So a child in Cambodia hears the full front bench in the word. Put up one whole hand and two fingers, and say it: pram pii.
 
 *Source: Simon Ager, Omniglot, "Numbers in Khmer", omniglot.com/language/numbers/khmer.htm, opened on 1 January 2027.*

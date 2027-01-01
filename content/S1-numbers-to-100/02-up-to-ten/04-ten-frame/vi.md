@@ -114,6 +114,6 @@ Con đò hai dãy, mỗi dãy năm chỗ như thế gọi là **khung 10**, và 
 
 ## Ghi chú lịch sử
 
-**Năm-hai.** Ở Campuchia, người ta nói tiếng Khmer. Số năm đọc là "pram", số hai đọc là "pii". Đến số bảy họ chẳng đặt từ mới. Họ nói "pram pii", nghĩa là năm-hai. Số sáu là "pram muoy", năm-một. Số tám là "pram bei", năm-ba. Phải đến số mười mới có tên riêng, là "dap". Thế là cứ nghe tên số bảy, các bạn nhỏ ở đó lại nghe thấy cả dãy ghế trước đầy người. Em giơ một bàn tay với hai ngón nữa rồi đọc thử xem: pram pii.
+**Năm-hai.** Ở Campuchia, và ở cả Việt Nam nữa, có những người nói tiếng Khmer. Số năm đọc là "pram", số hai đọc là "pii". Đến số bảy họ chẳng đặt từ mới. Họ nói "pram pii", nghĩa là năm-hai. Số sáu là "pram muoy", năm-một. Số tám là "pram bei", năm-ba. Phải đến số mười mới có tên riêng, là "dap". Thế là cứ nghe tên số bảy, các bạn nhỏ ấy lại nghe thấy cả dãy ghế trước đầy người. Em giơ một bàn tay với hai ngón nữa rồi đọc thử xem: pram pii.
 
 *Nguồn: Simon Ager, Omniglot, "Numbers in Khmer", omniglot.com/language/numbers/khmer.htm, mở ngày 1 tháng 1 năm 2027.*
