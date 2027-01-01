@@ -1,32 +1,36 @@
 """The pictures of A2 7.3, drawn from the numbers of sums.py."""
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import ALICE, FIRST_WAY, OLIVER, SIX_WAY
+from sums import ALICE, FIRST_WAY, KNOCKS, OLIVER, SIX_WAY
 
 TEXT = {
     'en': dict(
         go=[['row 2 minus', '3 times row 1'], ['column 2 minus', '2 times column 1']], back=[['row 2 plus', '3 times row 1'], ['column 2 plus', '2 times column 1']],
-        corner='the corner', mess='first a mess', names=['Alice', 'Oliver'], left='left: 2 and 10',
-        arrow=['arrow of dial 1', 'arrow of dial 2'], order=['order 1', 'order 2'], reads=['a beat, minus 2 copies: nothing', 'a beat of dial 2, minus 2 copies,', 'minus 1 copy of dial 1: nothing'],
+        corner='the corner', mess='first a mess', moves=[['row 1 plus', 'row 2'], ['column 2 minus', 'column 1'], 'exchange the columns', ['row 2 minus', '3 times row 1'], ['column 2 minus', '2 times column 1']], names=['Alice', 'Oliver'], left='left: 2 and 10',
+        arrow=['knock 1', 'knock 2'], order=['order 1', 'order 2'], reads=['a beat, minus 2 copies: nothing', 'a beat of knock 2, minus 2 copies,', 'minus 1 copy of knock 1: nothing'],
+        beside='knocks', track=[['row 2 is added to row 1:', 'knock 1 is subtracted from knock 2'], ['(x − 3) times row 1 is added to row 2:', '(x − 3) times knock 2 is subtracted from knock 1']],
         machines=['2 and 3', '2 and 2', 'stairs 2 and 1'], counts=['1 knock', '2 knocks', '2 knocks'], y='y = x − 2',
-        road=[('No sponge', 'moves with a way back'), ('Divide', '2, 3 become 1, 6'), ('Back to back', 'same result'), ('Empty parcels', 'columns of xI − A'), ('Recipes', '1 and (x − 2)(x − 3)'), ('Count', 'entries other than 1')],
+        road=[('A way back', '4 − 2·2 = 0,  0 + 2·2 = 4'), ('Each divides the next', '2, 3 becomes 1, 6'), ('The result is fixed', 'divisor 2, size 20: 2, 10'), ('Empty orders', '(x − 2) · (1, 0) = (0, 0)'), ('Knocks change', '(0, 1) becomes (−1, 1)'), ('Count', '1, y, y²: two knocks')],
         titles=['The table 2, 4, 6, 8 becomes 2, 0, 0, −4 in two moves, with arrows forwards above and backwards below',
                 'Six tables from 2, 0, 0, 3 to 1, 0, 0, −6, with the corner marked: 2, 2, 2, 1, 1, 1',
                 'Above the three tables of Alice, below the five tables of Oliver, both from 2, 6, 4, 2 to 2, 0, 0, −10',
-                'The table x − 2, −1, 0, x − 2 with an arrow of the machine beside each row and an order below each column',
+                'The table x − 2, −1, 0, x − 2 with a knock beside each row and an order below each column',
+                'Three tables of recipes with the knocks beside their rows: first (1, 0) and (0, 1), then (1, 0) and (−1, 1), at the end (0, 0) and (−1, 1)',
                 'Three stacks of boxes: 1 and (x − 2)(x − 3), then x − 2 twice, then 1, y and y²',
-                'The steps of the tale: no sponge, divide, back to back, empty parcels, recipes, count']),
+                'The steps of the tale, each with its example: way back, each divides the next, fixed result, empty orders, knocks change, count']),
     'vi': dict(
         go=[['hàng 2 trừ', '3 lần hàng 1'], ['cột 2 trừ', '2 lần cột 1']], back=[['hàng 2 cộng', '3 lần hàng 1'], ['cột 2 cộng', '2 lần cột 1']],
-        corner='số ở góc', mess='bày bừa trước đã', names=['Alice', 'Oliver'], left='còn lại: 2 và 10',
-        arrow=['mũi tên của mặt số 1', 'mũi tên của mặt số 2'], order=['đơn 1', 'đơn 2'], reads=['một nhịp, trừ 2 bản: rỗng', 'một nhịp của mặt số 2, trừ 2 bản,', 'trừ 1 bản của mặt số 1: rỗng'],
+        corner='số ở góc', mess='bày bừa trước đã', moves=[['hàng 1 cộng', 'hàng 2'], ['cột 2 trừ', 'cột 1'], 'đổi chỗ hai cột', ['hàng 2 trừ', '3 lần hàng 1'], ['cột 2 trừ', '2 lần cột 1']], names=['Alice', 'Oliver'], left='còn lại: 2 và 10',
+        arrow=['cú gõ 1', 'cú gõ 2'], order=['đơn 1', 'đơn 2'], reads=['một nhịp, trừ 2 bản: rỗng', 'một nhịp của cú gõ 2, trừ 2 bản,', 'trừ 1 bản của cú gõ 1: rỗng'],
+        beside='cú gõ', track=[['cộng hàng 2 vào hàng 1:', 'trừ cú gõ 1 khỏi cú gõ 2'], ['cộng (x − 3) lần hàng 1 vào hàng 2:', 'trừ (x − 3) lần cú gõ 2 khỏi cú gõ 1']],
         machines=['2 và 3', '2 và 2', 'cầu thang 2 và 1'], counts=['1 cú gõ', '2 cú gõ', '2 cú gõ'], y='y = x − 2',
-        road=[('Cất bọt biển', 'phép nào cũng có về'), ('Số trước là ước', '2, 3 thành 1, 6'), ('Quay lưng', 'cùng một kết quả'), ('Gói hàng rỗng', 'các cột của xI − A'), ('Công thức', '1 và (x − 2)(x − 3)'), ('Đếm', 'các phần tử khác 1')],
+        road=[('Có đường về', '4 − 2·2 = 0,  0 + 2·2 = 4'), ('Số trước là ước', '2, 3 thành 1, 6'), ('Một kết quả', 'ước 2, cỡ 20: còn 2, 10'), ('Đơn rỗng', '(x − 2) · (1, 0) = (0, 0)'), ('Cú gõ đổi theo', '(0, 1) thành (−1, 1)'), ('Đếm', '1, y, y²: hai cú gõ')],
         titles=['Bảng 2, 4, 6, 8 thành 2, 0, 0, −4 sau hai phép, mũi tên đi ở trên và mũi tên về ở dưới',
                 'Sáu bảng từ 2, 0, 0, 3 tới 1, 0, 0, −6, số ở góc được tô màu: 2, 2, 2, 1, 1, 1',
                 'Hàng trên là ba bảng của Alice, hàng dưới là năm bảng của Oliver, đều đi từ 2, 6, 4, 2 tới 2, 0, 0, −10',
-                'Bảng x − 2, −1, 0, x − 2, cạnh mỗi hàng là một mũi tên của máy, dưới mỗi cột là một đơn hàng',
+                'Bảng x − 2, −1, 0, x − 2, cạnh mỗi hàng là một cú gõ, dưới mỗi cột là một đơn hàng',
+                'Ba bảng công thức, cạnh mỗi hàng là cú gõ của nó: đầu tiên (1, 0) và (0, 1), rồi (1, 0) và (−1, 1), cuối cùng (0, 0) và (−1, 1)',
                 'Ba chồng ô: 1 và (x − 2)(x − 3), rồi hai lần x − 2, rồi 1, y và y²',
-                'Các bước của truyện: cất bọt biển, số trước là ước, quay lưng, gói hàng rỗng, công thức, đếm']),
+                'Các bước của truyện, mỗi bước một ví dụ: có đường về, số trước là ước, một kết quả, đơn rỗng, cú gõ đổi theo, đếm']),
 }
 
 
@@ -58,6 +62,11 @@ def corner(t, num):
         if c < 2:
             s.arrow(x + 116, y + 42, x + 206, y + 42, INK, 2.5)
         s.text(x + 48, y + 112, f"{t['corner']}: {m[0][0]}", ORANGE, size=15, bold=True)
+    for k, (x, y) in enumerate([(231, 66), (461, 66), (0, 0), (231, 216), (461, 216)]):
+        if k != 2:
+            s.text(x, y, t['moves'][k][0], BLUE, size=13)
+            s.text(x, y + 42, t['moves'][k][1], BLUE, size=12)
+    s.text(463, 168, t['moves'][2], BLUE, size=13)
     s.text(300 + 48, 30, t['mess'], size=15)
     s.path('M642 88H676V174H20V238H46', stroke=INK, width=2.5)
     s.poly([(58, 238), (44, 231), (44, 245)], fill=INK)
@@ -93,6 +102,25 @@ def orders(t, num):
     return s
 
 
+def knocks(t, num):
+    s = Sheet(700, 430)
+    stages = [[['x − 2', '0'], ['0', 'x − 3']], [['x − 2', 'x − 3'], ['0', 'x − 3']], [['1', '0'], ['0', '(x − 2)(x − 3)']]]
+    s.text(96, 26, t['beside'], ORANGE, size=16, bold=True)
+    for k, (m, pair) in enumerate(zip(stages, KNOCKS, strict=True)):
+        y = 40 + 140 * k
+        new = (None, 1, 0)[k]
+        for i, (a, b) in enumerate(pair):
+            if i == new:
+                s.rect(58, y + 4 + 42 * i, 76, 34, ORANGE, r=6, opacity=.35)
+            s.text(96, y + 27 + 42 * i, f'({a}, {b})'.replace('-', '−'), ORANGE if i != new else INK, size=17, bold=True)
+        s.matrix(160, y, m, w=118 if k == 2 else 70, h=42)
+        if k < 2:
+            s.arrow(230, y + 92, 230, y + 132, BLUE, 3)
+            s.text(250, y + 108, t['track'][k][0], BLUE, at='start', size=15, bold=True)
+            s.text(250, y + 129, t['track'][k][1], ORANGE, at='start', size=15, bold=True)
+    return s
+
+
 def stacks(t, num):
     s = Sheet(700, 290)
     lists = [['1', '(x − 2)(x − 3)'], ['x − 2', 'x − 2'], ['1', 'y', 'y²']]
@@ -115,7 +143,7 @@ def road(t, num):
     return s
 
 
-PICTURES = [there_and_back, corner, race, orders, stacks, road]
+PICTURES = [there_and_back, corner, race, orders, knocks, stacks, road]
 
 
 def draw(lang, t, num):

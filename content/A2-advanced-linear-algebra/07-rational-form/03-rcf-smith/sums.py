@@ -96,6 +96,26 @@ STAIR_WAY.append(prows(STAIR_WAY[-1], 1, 0, Y))
 STAIR_WAY.append(pcols(STAIR_WAY[-1], 1, 0, Y))
 
 
+# the knocks beside the rows of RECIPE_WAY: at the start, after the first row move, after the last one
+def beats(p, v, a=(2, 3)):
+    """The recipe p applied to the arrow v on the machine with the numbers a on the diagonal."""
+    return tuple(sum(c * d ** k for k, c in enumerate(p)) * w for d, w in zip(a, v, strict=True))
+
+
+def minus(v, w):
+    return tuple(a - b for a, b in zip(v, w, strict=True))
+
+
+KNOCKS = [((1, 0), (0, 1))]
+KNOCKS.append((KNOCKS[0][0], minus(KNOCKS[0][1], KNOCKS[0][0])))
+KNOCKS.append((minus(KNOCKS[1][0], beats(X3, KNOCKS[1][1])), KNOCKS[1][1]))
+
+
+def empty(table, pair):
+    """Each column of the table, read as an order for the two knocks, delivers nothing."""
+    return all(tuple(map(sum, zip(*(beats(table[i][j], pair[i]) for i in range(2)), strict=True))) == (0, 0) for j in range(2))
+
+
 def pdet(t):
     if len(t) == 1:
         return t[0][0]
@@ -128,6 +148,17 @@ if __name__ == '__main__':
     v = (-1, 1)
     beat = (2 * v[0], 3 * v[1])
     assert beat == (-2, 3) and v[0] * beat[1] - v[1] * beat[0] == -1
+    # the knocks change with the rows, and the orders stay empty
+    assert KNOCKS == [((1, 0), (0, 1)), ((1, 0), (-1, 1)), ((0, 0), (-1, 1))]
+    assert [empty(t, KNOCKS[k]) for t, k in zip(RECIPE_WAY, (0, 1, 1, 1, 2, 2), strict=True)] == [True] * 6
+    assert not empty(RECIPE_WAY[1], KNOCKS[0]) and beats((0, 1), v) == beat and beats(X3, v) == (1, 0)
+    assert (9 * 1 + 4 * -1, 9 * 0 + 4 * 1) == (5, 4)
+    # the order (x, 1) for the two knocks, minus 1 times column 1, has no beat left: 2 copies and 1 copy
+    assert (padd((0, 1), pmul((-1,), X2)), (1,)) == ((2,), (1,)) and beats((0, 1), (1, 0)) == (2, 0)
+    # the minors of 2, 3, 6 on a diagonal
+    three = [[(2,), (), ()], [(), (3,), ()], [(), (), (6,)]]
+    sizes = [sorted({abs(m[0]) if m else 0 for m in minors(three, k)}) for k in (1, 2, 3)]
+    assert sizes == [[0, 2, 3, 6], [0, 6, 12, 18], [36]] and [gcd(*q) for q in sizes] == [1, 6, 36]
     # the stair, with y = x - 2
     assert STAIR_WAY[1] == (((-1,), Y, ()), (Y, (), ()), ((), (), Y))
     assert STAIR_WAY[-1] == (((-1,), (), ()), ((), (0, 0, 1), ()), ((), (), Y))

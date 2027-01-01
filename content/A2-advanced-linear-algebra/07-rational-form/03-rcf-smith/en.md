@@ -19,7 +19,7 @@ She allowed three moves. One may exchange two rows. One may change the sign of a
 | Change the sign of a row | Change it again |
 | Add $5$ times row 1 to row 2 | Subtract $5$ times row 1 from row 2 |
 
-May one halve a row, if all its numbers are even? The way back would be doubling. But if doubling were a move, one could double the row $3,5$ of some other table, and for that there is no way back in whole numbers. So neither of the two is allowed.
+May one halve a row? A move must be possible in each table, and halving is not: the row $3,5$ would leave the whole numbers. So halving is no move. Doubling would need halving as its way back, so it is no move either.
 
 Oliver began. The $6$ is three times the $2$ above it, so he subtracted three times row 1 from row 2. Then the $4$ is two times the $2$ beside it, so he subtracted two times column 1 from column 2:
 
@@ -33,7 +33,7 @@ With a change of sign, $2$ and $4$ are left. And nothing was lost: with two time
 
 The next table had $2$ and $3$ on the diagonal and zeros beside them. Oliver put down the chalk. This one had been tidied before he came, he said.
 
-The pattern maker turned the chalk round and gave it back to him. A table with zeros can still have something to hide. In a really tidy one, each number on the diagonal divides the next one, and $2$ does not divide $3$. So he had to make a mess first and add row 2 to row 1:
+The pattern maker turned the chalk round and gave it back to him. In a really tidy table each number on the diagonal divides the next one, and $2$ does not divide $3$. So he had to make a mess first and add row 2 to row 1:
 
 $$\begin{gathered}\begin{pmatrix}2&0\\0&3\end{pmatrix}\to\begin{pmatrix}2&3\\0&3\end{pmatrix}\to\begin{pmatrix}2&1\\0&3\end{pmatrix}\\[4pt]\to\begin{pmatrix}1&2\\3&0\end{pmatrix}\to\begin{pmatrix}1&2\\0&-6\end{pmatrix}\to\begin{pmatrix}1&0\\0&-6\end{pmatrix}\end{gathered}$$
 
@@ -47,7 +47,7 @@ A diagonal in which each number divides the next is called the **Smith normal fo
 
 ## Back to back
 
-Two people tidy one desk, and afterwards there are two different desks. Oliver was sure that it is the same with tables. So the pattern maker gave the same table to him and to Alice, sat them back to back, and told them not to peep.
+Oliver was sure that two people who tidy the same table end with two different tables. So the pattern maker gave the same table to him and to Alice, sat them back to back, and told them not to peep.
 
 | Alice | | Oliver | |
 |---|---|---|---|
@@ -61,7 +61,7 @@ Alice needed two moves, Oliver four, and both ended with $2$ and $10$. They coul
 
 ![Figure 3. Two ways through the same mess. The divisor 2 and the size 20 of the determinant go along on each of them.](figs/03-en.svg)
 
-For larger tables one takes the small determinants of each size in between, the minors, and their greatest common divisors do not change either. So the result belongs to the table and not to the person who tidies.
+For larger tables one also takes the small determinants of each size in between. They are called minors. Take $2$, $3$ and $6$ on a diagonal. The numbers have the greatest common divisor $1$. The determinants of two rows and two columns are $0$ or $6$, $12$, $18$ up to the sign, and their greatest common divisor is $6$. The whole determinant is $36$. These three numbers, $1$, $6$ and $36$, stay the same under each move. So the tidy table can only be $1$, $6:1=6$ and $36:6=6$. Whoever tidies, the result is the same.
 
 ::: {.verse}
 **Back to Back**
@@ -79,23 +79,39 @@ For larger tables one takes the small determinants of each size in between, the 
 
 ## An order that delivers nothing
 
-Now to the machines. For the machine with the plate $A$ the pattern maker writes another table on the slate, $xI-A$. In Chapter 5 it was a formula whose determinant one takes. Here it is a list of orders.
+Now to the machines. For the machine with the plate $A$ the pattern maker writes another table on the slate, $xI-A$. In Chapter 5 we took its determinant. Here it is a list of orders.
 
-Take $A=\begin{pmatrix}2&0\\0&3\end{pmatrix}$, and let $x$ be one beat, as on the slips of 7.1. A beat doubles the arrow of dial 1. So $x-2$, applied to this arrow, delivers nothing. For dial 2 it is $x-3$. If $A$ has more in it, such as a machine that makes $(1,2)$ out of $(0,1)$, then the order for dial 2 reads: a beat, minus $2$ copies of itself, minus $1$ copy of the arrow of dial 1. So each column of $xI-A$ is an order that delivers nothing, and each row belongs to an arrow.
+Take $A=\begin{pmatrix}2&0\\0&3\end{pmatrix}$, and let $x$ be one beat, as on the slips of 7.1. Knock 1 is the arrow $(1,0)$ of dial 1, knock 2 is the arrow $(0,1)$ of dial 2. A beat doubles knock 1. So the order $x-2$ for knock 1 delivers nothing. For knock 2 it is $x-3$. Each column of $xI-A$ is such an order, and each row belongs to a knock. In the machine with the plate $\begin{pmatrix}2&1\\0&2\end{pmatrix}$ the beat makes $(1,2)$ out of knock 2. Its second column reads: a beat of knock 2, minus $2$ copies of knock 2, minus $1$ copy of knock 1.
 
-![Figure 4. The table xI − A read as slips. Rows are arrows, and each column is an order with an empty parcel.](figs/04-en.svg)
+![Figure 4. The table xI − A for the plate with the rows 2, 1 and 0, 2. Rows are knocks, and each column is an order with an empty parcel.](figs/04-en.svg)
 
-If two orders deliver nothing, so does their sum, and so does one of them after ten more beats. This is what a move on the columns does. A move on the rows takes other arrows as knocks. So one may tidy, and it stays a list of orders for the same machine. The moves are the old ones, with recipes in the place of whole numbers. The "smaller" remainder is now the one of lower degree. A row may be multiplied by a number that is not $0$, since one can divide by it again, but not by $x$.
+Are there other orders that deliver nothing? Only those that one can put together from the columns. For the columns say what each beat is worth: a beat of knock 1 is $2$ copies of it, a beat of knock 2 is $3$ copies. So with multiples of the columns each order can be freed of its beats. What is left is $c_1$ copies of knock 1 and $c_2$ copies of knock 2, without any beat. They deliver $(c_1,c_2)$, and that is nothing only if both numbers are $0$. The same works for each plate. The columns give **all** empty orders.
 
-The table for $2$ and $3$ goes the same way as the numbers $2$ and $3$ did:
+## The knocks change too
+
+A move on the columns makes new empty orders out of old ones, and with the way back no order is lost. The knocks stay as they are.
+
+A move on the rows is different. Take an order with $5$ copies of knock 1 and $4$ copies of knock 2. It delivers $(5,4)$. Now add row 2 to row 1. The order reads $9$ and $4$, and it should still deliver $(5,4)$. So knock 2 has to change, from $(0,1)$ to $(-1,1)$:
+
+$$9\cdot(1,0)+4\cdot(-1,1)=(5,4)$$
+
+What row 1 has too much, knock 2 takes away again. The rule is: if row 2 is added to row 1, knock 1 is subtracted from knock 2.
+
+The moves are the old ones, with recipes in the place of whole numbers. The "smaller" remainder is now the one of lower degree. A row may be multiplied by a number that is not $0$, since one can divide by it again, but not by $x$. The table for $2$ and $3$ goes the same way as the numbers $2$ and $3$ did:
 
 $$\begin{gathered}\begin{pmatrix}x-2&0\\0&x-3\end{pmatrix}\to\begin{pmatrix}x-2&x-3\\0&x-3\end{pmatrix}\to\begin{pmatrix}x-2&-1\\0&x-3\end{pmatrix}\\[4pt]\to\begin{pmatrix}-1&x-2\\x-3&0\end{pmatrix}\to\begin{pmatrix}-1&0\\0&(x-2)(x-3)\end{pmatrix}\end{gathered}$$
 
-In the last step two moves are made at once. After a change of sign, $1$ and $(x-2)(x-3)$ are left. And what does that say about the machine? The first order says that $1$ times the first knock is nothing. A knock that is nothing can be left out. The second says that one knock remains, with the recipe $(x-2)(x-3)$. One is enough, as Alice found in 7.2 with both hands. If one follows the rows, the tidying even names it: it is $(-1,1)$. Its first beat is $(-2,3)$, and these two reach the whole plane.
+In the last step two moves are made at once. After a change of sign, $1$ and $(x-2)(x-3)$ are left.
+
+Now follow the knocks. The first move added row 2 to row 1, so knock 2 is $(-1,1)$ from then on. The last step added $x-3$ times row 1 to row 2. So knock 1 loses $x-3$ times knock 2. A beat makes $(-2,3)$ out of $(-1,1)$, and minus $3$ copies of $(-1,1)$ this is $(1,0)$. Knock 1 was $(1,0)$, and $(1,0)-(1,0)$ is nothing.
+
+![Figure 5. The knocks stand beside their rows. Both row moves change a knock, and at the end knock 1 is nothing. The column moves in between change no knock.](figs/05-en.svg)
+
+The tidy list says the same. Its first order is $1$ times knock 1, and that delivers nothing, so knock 1 can be left out. Its second order says that knock 2 is emptied by $(x-2)(x-3)$. One knock is enough, as Alice found in 7.2 with both hands, and here it is $(-1,1)$. Together with its beat $(-2,3)$ it reaches the whole plane.
 
 ## Count what is not 1
 
-For the machine that doubles both dials the table is $x-2$, $x-2$ on the diagonal. The first divides the second, so there is nothing to tidy, and no $1$ is left either. Two knocks. Oliver need not have tried it so often.
+For the machine that doubles both dials the table is $x-2$, $x-2$ on the diagonal. The first divides the second, so there is nothing to tidy, and there is no $1$. Two knocks.
 
 Now came the plate with nine numbers that had kept him awake. It has a stair of two steps for the number $2$, and one more step beside it. To save chalk we write $y$ for $x-2$.
 
@@ -103,7 +119,7 @@ $$\begin{pmatrix}y&-1&0\\0&y&0\\0&0&y\end{pmatrix}\to\begin{pmatrix}-1&y&0\\y&0&
 
 Columns 1 and 2 change places, then the $-1$ in the corner clears its row and its column, and the clearing leaves $y^2$. Put in order, $1$, $x-2$ and $(x-2)^2$ remain. Each divides the next. Two of them are not $1$, so this machine needs two knocks.
 
-![Figure 5. Three machines and what is left of their tables. The number of knocks is the number of entries that are not 1.](figs/05-en.svg)
+![Figure 6. Three machines and what is left of their tables. The number of knocks is the number of recipes that are not 1.](figs/06-en.svg)
 
 | Machine | What is left | Knocks |
 |---|---|---|
@@ -113,24 +129,24 @@ Columns 1 and 2 change places, then the $-1$ in the corner clears its row and it
 
 That as many knocks are enough, one reads from the list. That fewer are never enough, we take on trust, and for one knock the reason follows in section 7.5.
 
-There is one thing that this table does not forgive. In the machine that doubles both dials, let one $2$ be $2.001$. Then the two recipes have no common factor, a $1$ appears, and one knock is enough. So with measured or rounded numbers the count can jump because of the last digit. Tidying is for exact numbers.
+Tidying is for exact numbers. In the machine that doubles both dials, let one $2$ be $2.001$. Then the two recipes have no common factor, a $1$ appears, and one knock is enough. So with measured or rounded numbers the count can jump because of the last digit.
 
 ## The road so far
 
-![Figure 6. From a sponge to the number of knocks.](figs/06-en.svg)
+![Figure 7. From a sponge to the number of knocks.](figs/07-en.svg)
 
 ::: {.verse}
 **Only What You Can Undo**
 
-| Exchange them, turn a sign, or add
-| A multiple, that's all.
-| What has no way to what you had
-| Does not go on the wall.
+| Exchange two rows, or turn a sign,
+| Or add one to the other.
+| Whatever changed in any line
+| Comes back by such another.
 |
-| And when each one divides the next,
-| Then lay the chalk away.
-| A one is but an empty text,
-| The others have their say.
+| When every one divides the next,
+| The tidying is done.
+| Now count, and take one knock for each
+| That differs from a one.
 :::
 
 Alice and Oliver now have three ways to describe a machine: two recipes from Chapter 5, the minimal and the characteristic polynomial, and the list that is left on the slate. The pattern maker nodded towards the far end of the vault, where two plates hang on an iron door. They have both recipes in common. Are they one machine?
@@ -141,11 +157,11 @@ Alice and Oliver now have three ways to describe a machine: two recipes from Cha
 >
 > **Theorem.** With these operations each $M$ becomes a diagonal matrix $\operatorname{diag}(d_1,d_2,\dots,d_r,0,\dots,0)$ in which each $d_i$ divides $d_{i+1}$. If the $d_i$ are positive, or have leading coefficient $1$, they are determined by $M$ alone. This is the **Smith normal form**.
 >
-> **Reason for the second part.** Let $D_j$ be the greatest common divisor of all $j\times j$ minors of $M$. The operations do not change it, and $d_1=D_1$, $\ d_j=D_j/D_{j-1}$.
+> **Reason for the second part.** Let $D_j$ be the greatest common divisor of all $j\times j$ minors of $M$. The operations do not change it. With $D_0=1$ we get $d_j=D_j/D_{j-1}$ for $j\le r$.
 >
 > **For machines.** For an $n\times n$ matrix $A$ over $F$, the number of $d_i\neq1$ in the form of $xI-A$ is the least number of vectors from which the polynomials in $A$ reach all of $F^n$.
 
-How to read the signs: $\operatorname{diag}$ lists the numbers on the diagonal, and everything else is $0$. A minor is the determinant of a part that one gets from $j$ rows and $j$ columns. $D_1$ is the greatest common divisor of the entries themselves. In the example with $2$ and $3$ we have $D_1=1$ and $D_2=6$, so $d_1=1$ and $d_2=6$. For $xI-A$ the last $D_n$ is the characteristic polynomial.
+How to read the signs: $\operatorname{diag}$ lists the numbers on the diagonal, and everything else is $0$. A minor is the determinant of a part that one gets from $j$ rows and $j$ columns. $D_1$ is the greatest common divisor of the entries themselves. In the example with $2$ and $3$ we have $D_1=1$ and $D_2=6$, so $d_1=1$ and $d_2=6:1=6$. For $xI-A$ the last $D_n$ is the characteristic polynomial.
 
 ## Alice's notebook
 
@@ -154,8 +170,9 @@ How to read the signs: $\operatorname{diag}$ lists the numbers on the diagonal, 
 | Moves that can be undone | No sponge | Nothing gets lost |
 | Each divides the next | $2$ and $3$ become $1$ and $6$ | Only then is it tidy |
 | Greatest common divisor | Back to back | The result does not depend on the way |
-| $xI-A$ | A list of empty parcels | Bring a machine onto the slate |
-| Entries that are not $1$ | The knocks that remain | Know it before you go to bed |
+| $xI-A$ | A list of all empty orders | Bring a machine onto the slate |
+| Row 2 added to row 1 | Knock 2 loses knock 1 | Know which knock is left |
+| Recipes that are not $1$ | The knocks that remain | Know it before you go to bed |
 
 ## Think about it
 
@@ -169,6 +186,6 @@ How to read the signs: $\operatorname{diag}$ lists the numbers on the diagonal, 
 
 ## History notes
 
-**A prize for an old answer.** In 1882 the Academy of Sciences in Paris offered its Grand Prix for a problem about sums of squares. Henry Smith in Oxford had solved it in a paper of 1867. He wrote to Charles Hermite, who saw what had happened and asked him to hand in a solution all the same, so that the Academy should not look foolish. Smith did, but he died before the prize was given. Two full prizes were awarded, one to him and one to Hermann Minkowski. The form of our tables is named after him. There, too, two people may arrive at one result without having looked at each other's slate.
+**A prize for an old answer.** In 1882 the Academy of Sciences in Paris offered its Grand Prix for a problem about sums of squares. Henry Smith in Oxford had solved it in a paper of 1867. He wrote to Charles Hermite, who saw what had happened and asked him to hand in a solution all the same, so that the Academy should not look foolish. Smith did, but he died before the prize was given. Two full prizes were awarded, one to him and one to Hermann Minkowski. The form of our tables is named after him.
 
 *Source: MacTutor History of Mathematics, "Henry Smith".*
