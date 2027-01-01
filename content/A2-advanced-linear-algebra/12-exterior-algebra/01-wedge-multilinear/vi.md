@@ -5,7 +5,7 @@ quote: "Tôi chưa làm mất kiện nào bao giờ. Chỉ có hai lần đếm 
 by: "Bác gác kho, vào dịp kiểm kê cuối năm"
 ---
 
-Tối thứ Hai, bác gác kho của Xưởng Tối cộng sổ và biết được rằng trong phòng bưu kiện không có miếng đồng nào. Lúc ấy bác đang đứng ngay trên nó.
+Tối thứ Hai, bác gác kho của Xưởng Tối cộng sổ xong thì thấy phòng bưu kiện chẳng có miếng đồng nào. Lúc ấy bác đang đứng ngay trên một miếng.
 
 Phòng bưu kiện là chỗ thang máy dừng cuối cùng. Trong phòng có một cái bàn dài, một ngọn đèn, rất nhiều dây buộc, và nền lát gạch vuông. Bác gác kho đã có tuổi, mặc áo khoác xanh xám, tai giắt bút chì, thứ gì đưa xuống đây bác cũng viết cho một cái nhãn. Mỗi năm một lần bác kiểm kê hết thảy. Việc này mất một tuần: món nào cũng phải có hai người đếm, rồi bác cộng hai số lại, chia đôi. Năm nay hai người ấy là cô bé Alice và cậu bạn Oliver.
 
@@ -42,24 +42,24 @@ Sau bàn có một tấm thảm. Mép trước của nó cũng là $u=(2,1)$ nh�
 | $w=(-1,-2)$ | 3 | −3 |
 | cả hai, tức là $v+w=(0,1)$ | 2 | 2 |
 
-![Hình 3. Mép thảm đi ra theo v, trở về theo w. Phần thảm còn trên nền là tấm có hai cạnh u và v + w.](figs/03-vi.svg)
+![Hình 3. Mép thảm đi ra theo v, trở về theo w. Hai tam giác tô đậm bằng nhau. Tấm thảm ở hàng cuối có hai cạnh u và v + w.](figs/03-vi.svg)
 
-Tấm thảm ở hàng cuối thì cứ nhìn xuống nền mà đếm: $2$ viên. (Ở đầu bên trái, lúc kéo về thảm để lộ thừa một tam giác hẹp, còn ở đầu bên phải lại thiếu đúng tam giác ấy.) Nếu giữ dấu thì cột cuối đúng, vì $5-3=2$. Nếu bỏ dấu, bác gác kho sẽ phải tin rằng $5+3=2$, mà điều ấy thì đến cuốn sổ cũng chưa bao giờ dám đòi ở bác.
+Tấm thảm ở hàng cuối thì cứ nhìn xuống nền mà đếm: $2$ viên. (Hình 3 tô đậm hai tam giác hẹp bằng nhau. Lúc kéo về, thảm để lộ thừa tam giác bên trái và để lộ thiếu tam giác bên phải.) Nếu giữ dấu thì cột cuối đúng, vì $5-3=2$. Nếu bỏ dấu, bác gác kho sẽ phải tin rằng $5+3=2$, mà chuyện ấy thì đến cuốn sổ cũng chưa bao giờ bắt bác tin.
 
 ::: {.verse}
 **Tấm thảm**
 
-| Lăn ra, thảm phủ kín sàn,
-| Năm ô mất dạng dưới ngàn hoa thêu.
-| Cuốn về ba, sót bao nhiêu?
+| Đẩy ra, thảm phủ kín sàn,
+| Năm ô khuất hẳn dưới ngàn hoa thêu.
+| Kéo về ba, phủ bao nhiêu?
 | Hai ô là đúng, dẫu nhiều kẻ sai.
 | Có anh cộng tuốt cả hai:
-| Tám ô, ghi sổ, coi bài toán xong.
-| Hôm sau kiểm thảm, ngồi trông:
-| Sáu ô có sổ mà không có gì.
+| Tám ô vào sổ, ngáp dài: thế xong.
+| Hôm sau giở thảm ngồi trông:
+| Sáu ô trong sổ mà không thấy gì.
 :::
 
-Vậy dấu là cái giá phải trả để có một quy tắc công bằng với từng cạnh. Công bằng ở đây gồm hai điều, trong lúc cạnh kia được giữ yên. Một cạnh dài gấp đôi thì kết quả gấp đôi. Một cạnh là tổng của hai cạnh thì kết quả là tổng của hai kết quả. Đó chính là tuyến tính, một lần cho chỗ thứ nhất và một lần cho chỗ thứ nhì. Quy tắc có hai chỗ như vậy gọi là **song tuyến tính**. Có $k$ chỗ thì gọi là **$k$-tuyến tính**, và tên chung cho tất cả là **đa tuyến tính**.
+Vậy phải có dấu thì quy tắc mới công bằng với từng cạnh. Công bằng ở đây gồm hai điều, trong lúc cạnh kia được giữ yên. Một cạnh dài gấp đôi thì kết quả gấp đôi. Một cạnh là tổng của hai cạnh thì kết quả là tổng của hai kết quả. Đó chính là tuyến tính, một lần cho chỗ thứ nhất và một lần cho chỗ thứ nhì. Quy tắc có hai chỗ như vậy gọi là **song tuyến tính**. Có $k$ chỗ thì gọi là **$k$-tuyến tính**, và tên chung cho tất cả là **đa tuyến tính**.
 
 ## Dấu từ đâu ra
 
@@ -71,7 +71,7 @@ $$\begin{aligned}0&=f(v+w,\,v+w)\\&=f(v,v)+f(v,w)+f(w,v)+f(w,w)\\&=0+f(v,w)+f(w,
 
 Vậy $f(w,v)=-f(v,w)$. Đã mong hai điều kia thì không còn cách nào khác. Một quy tắc đa tuyến tính cho $0$ mỗi khi có hai cạnh bằng nhau được gọi là **thay phiên**. Ngày thường, thay phiên là lần lượt làm một việc, như hai người chia nhau canh đêm. Ở đây cộng và trừ thay phiên nhau: cứ mỗi lần hai cạnh đổi chỗ là dấu đổi.
 
-Có một chiếc đồng hồ mà ở đó phải cẩn thận. Nếu mặt đồng hồ chỉ có hai giờ thì $1+1=0$, nghĩa là $-1$ cũng là $1$, và chẳng ai thấy được dấu đổi. Trên đồng hồ ấy, quy tắc "số ngang của cạnh này nhân số ngang của cạnh kia" có thể nói là đổi dấu mỗi khi đổi chỗ, nói vậy cũng không sai. Nhưng đưa cạnh $(1,0)$ hai lần thì nó cho $1$. Nó không thay phiên. Vì thế người ta đòi số $0$ trước rồi để dấu tự theo sau, chứ không làm ngược lại.
+Cũng có những thế giới số mà ở đó $1+1=0$, chẳng hạn chiếc đồng hồ chỉ có hai giờ. Ở đó $-1$ và $1$ là cùng một số, nên chẳng ai thấy được dấu đổi. Trên đồng hồ ấy, hãy lấy quy tắc "số ngang của cạnh này nhân số ngang của cạnh kia". Đổi chỗ hai cạnh thì kết quả giữ nguyên, mà ở đó giữ nguyên cũng chính là đổi dấu. Nhưng đưa cạnh $(1,0)$ hai lần thì nó cho $1$, vậy nó không thay phiên. Vì thế người ta đòi số $0$ trước, rồi dấu tự theo sau.
 
 Hai điều mong muốn ấy còn cho nhiều hơn một cái dấu. Gọi $e_1$ là cạnh sang ngang một viên, $e_2$ là cạnh lên một viên. Khi đó $u=2e_1+e_2$ và $v=e_1+3e_2$. Quy tắc công bằng tách hai tổng thành bốn mảnh:
 
@@ -80,9 +80,9 @@ Hai điều mong muốn ấy còn cho nhiều hơn một cái dấu. Gọi $e_1$
 | $2e_1$ | $2\,f(e_1,e_1)=0$ | $6\,f(e_1,e_2)$ |
 | $e_2$ | $f(e_2,e_1)=-f(e_1,e_2)$ | $3\,f(e_2,e_2)=0$ |
 
-Cộng lại được $5\,f(e_1,e_2)$. Vậy với hai cạnh này trong mặt phẳng, quy tắc thay phiên nào cũng cho kết quả gấp $5$ lần kết quả của một viên gạch. Nếu một viên gạch được tính là $1$ thì đó đúng là quy tắc trong bìa sổ. Người thợ in không nghĩ ra nó. Ông ấy không có quyền chọn.
+Cộng lại được $5\,f(e_1,e_2)$. Vậy với hai cạnh này trong mặt phẳng, quy tắc thay phiên nào cũng cho kết quả gấp $5$ lần kết quả của một viên gạch. Nếu một viên gạch được tính là $1$ thì đó đúng là quy tắc trong bìa sổ. Người thợ in chẳng có gì để chọn.
 
-![Hình 4. Bốn mảnh. Hai mảnh có hai cạnh bằng nhau thì mất. Hai mảnh còn lại là cùng một loại gạch, nhìn từ hai phía.](figs/04-vi.svg)
+![Hình 4. Bốn mảnh. Hai mảnh có hai cạnh bằng nhau thì mất. Hai mảnh còn lại là cùng một loại gạch. Từ e₁ sang e₂ tay xoay ngược chiều kim đồng hồ, từ e₂ sang e₁ thì xoay cùng chiều.](figs/04-vi.svg)
 
 ## Chồng giấy nghiêng
 
@@ -92,7 +92,7 @@ Nếu cộng vào cạnh này một phần của cạnh kia thì sao? Hãy thay 
 
 Cũng mẹo ấy cho biết khi nào quy tắc thay phiên phải bằng $0$. Nếu một cạnh ghép được từ các cạnh kia thì ta cứ bớt dần các phần ấy đi cho đến khi còn vector 0, mà quy tắc công bằng cho $0$ khi có một cạnh không có chiều dài. Vậy các cạnh phụ thuộc tuyến tính thì cho $0$. Ba cạnh cùng nằm trên nền nhà lúc nào cũng phụ thuộc tuyến tính, nên trong mặt phẳng, quy tắc thay phiên nào cho ba cạnh cũng bằng $0$. Chúng tạo thành một chiếc hộp không có chiều cao.
 
-## Ba cạnh và một đám thứ tự
+## Ba cạnh, sáu thứ tự
 
 Chiếc hộp trong không gian có ba cạnh ở mỗi góc. Giữ yên một cạnh thì với hai cạnh còn lại, mọi chuyện lại như trên. Vậy mỗi lần hai cạnh đổi chỗ là dấu đổi, và một thứ tự được tính là $1$ hay $-1$ tùy số lần đổi chỗ để trở về $1,2,3$.
 
@@ -103,9 +103,9 @@ Chiếc hộp trong không gian có ba cạnh ở mỗi góc. Giữ yên một c
 | 2 3 1 và 3 1 2 | 2 | + |
 | 3 2 1 | 3 | − |
 
-Xếp lại khéo thì ít lần, xếp lại vụng thì nhiều lần. Nhưng với một thứ tự đã cho, số lần ấy luôn luôn chẵn, hoặc luôn luôn lẻ (Chương 7 của A1). Vì vậy dấu không bao giờ lập lờ.
+Xếp lại khéo thì ít lần, xếp lại vụng thì nhiều lần. Nhưng với một thứ tự đã cho, số lần ấy luôn luôn chẵn, hoặc luôn luôn lẻ. Chương 7 của tập một, tập A1, đã chứng tỏ điều này. Vì vậy dấu không bao giờ lập lờ.
 
-Nếu mỗi cạnh trong ba cạnh là một tổng của $e_1$, $e_2$ và $e_3$ thì quy tắc công bằng tạo ra $3\cdot3\cdot3=27$ mảnh. Mảnh nào có một $e$ xuất hiện hai lần thì bằng $0$. Còn lại $6$ mảnh, mỗi mảnh ứng với một thứ tự trong bảng, kèm theo dấu của nó. Đó chính là định thức của ma trận $3$ nhân $3$ có các hàng là ba cạnh, nhân với giá trị ở chiếc hộp đơn vị. Cũng như thế, với $n$ cạnh trong không gian $n$ chiều, $n^n$ mảnh rút lại còn $n!$, và chỉ có một quy tắc thay phiên, sai khác một thừa số. Định thức ở A1 là quy tắc duy nhất có thể cho chiếc hộp một **thể tích có dấu**.
+Nếu mỗi cạnh trong ba cạnh là một tổng của $e_1$, $e_2$ và $e_3$ thì quy tắc công bằng tạo ra $3\cdot3\cdot3=27$ mảnh. Mảnh nào có một $e$ xuất hiện hai lần thì bằng $0$. Còn lại $6$ mảnh, mỗi mảnh ứng với một thứ tự trong bảng, kèm theo dấu của nó. Đó chính là định thức của ma trận $3$ nhân $3$ có các hàng là ba cạnh, nhân với giá trị ở chiếc hộp đơn vị. Cũng như thế, với $n$ cạnh trong không gian $n$ chiều, $n^n$ mảnh rút lại còn $n!$, và chỉ có một quy tắc thay phiên, sai khác một số nhân. Nếu hộp đơn vị được tính là $1$ thì quy tắc ấy là định thức, và con số này là **thể tích có dấu** của chiếc hộp.
 
 ![Hình 6. Sáu thứ tự của ba cạnh. Mỗi đường nối là một lần đổi chỗ hai cạnh kề nhau, và lần nào cũng đi từ dấu cộng sang dấu trừ.](figs/06-vi.svg)
 
@@ -113,15 +113,15 @@ Nếu mỗi cạnh trong ba cạnh là một tổng của $e_1$, $e_2$ và $e_3$
 
 ![Hình 7. Từ hai lần đếm đến một quy tắc.](figs/07-vi.svg)
 
-Oliver trả lại cây bút chì chưa dùng đến. Cậu đo lại tấm đồng theo thứ tự cạnh của Alice. Bác gác kho ghi $5$ và $5$, chia đôi số $10$, rồi gỡ cái nhãn *Không có đồng* ra khỏi khuy áo của chính mình, chẳng hiểu nó đã buộc vào đấy từ lúc nào. Xong bác dán lên tường một tờ thông báo.
+Oliver trả lại cây bút chì chưa dùng đến. Cậu đo lại tấm đồng theo thứ tự cạnh của Alice. Bác gác kho ghi $5$ và $5$, chia đôi số $10$, rồi gỡ cái nhãn *Không có đồng* ra khỏi khuy áo của chính mình. Xong bác dán lên tường một tờ thông báo.
 
 ::: {.verse}
 **Thông báo**
 
-| Đếm, gọi cạnh thấp trước,
-| Cạnh cao gọi theo sau.
-| Hai người cùng một lối,
-| Hai sổ mới khớp nhau.
+| Hai người đếm một tấm
+| Phải gọi cạnh như nhau:
+| Cạnh nào cùng gọi trước,
+| Cạnh nào cùng gọi sau.
 |
 | Gọi ngược, dấu liền đổi,
 | Số viên chẳng hụt hao.

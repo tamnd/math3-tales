@@ -5,7 +5,7 @@ import kit
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
 from sums import ORDERS, U, V, W, add, area
 
-COPPER = '#d98a5b'
+COPPER, PALE = '#d98a5b', '#dce8f3'
 PORTER = ('edmund', dict(coat='#5f7565', hair='#8c8c8c'))
 VW = add(V, W)
 TEXT = {
@@ -19,13 +19,13 @@ TEXT = {
               ('The edge v + w twice', 'so the sign must turn'), ('Four pieces', '5 times one tile'), ('n edges', 'the determinant')],
         titles=['A copper sheet with four slanted sides in a rectangle of 3 by 4 tiles. The porter stands beside it',
                 'The same sheet twice. On the left an arrow turns from u to v, on the right from v to u',
-                'Three pictures of a rug: 5 tiles covered, 3 tiles uncovered, 2 tiles left',
+                'Three pictures of a rug: 5 tiles covered, 3 tiles uncovered, 2 tiles left. Two equal triangles are dark in the second one',
                 'Four boxes: two flat lines with the number 0, six blue tiles, and one orange tile with a minus',
                 'Three slanted sheets over the same base u. Their upper sides lie on one dashed line',
                 'Six orders of 1, 2, 3 in a ring, with plus and minus in turn',
                 'Six steps: two countings, fair to each edge, the same edge twice, v + w twice, four pieces, n edges']),
     'vi': dict(
-        box='hình chữ nhật', corners='các góc nhạt', copper='đồng', tile='1 viên',
+        box='hình chữ nhật', corners='các góc màu nhạt', copper='đồng', tile='1 viên',
         order=['u trước, v sau', 'v trước, u sau'],
         rug=['đẩy ra theo v', 'kéo về theo w', 'phần còn lại'], gone='để lộ ra',
         pieces=['2e₁ và e₁', '2e₁ và 3e₂', 'e₂ và e₁', 'e₂ và 3e₂'], none='0', plus='6 viên', minus='−1 viên',
@@ -34,7 +34,7 @@ TEXT = {
               ('Đưa v + w hai lần', 'nên dấu phải đổi'), ('Bốn mảnh', 'gấp 5 lần một viên'), ('n cạnh', 'định thức')],
         titles=['Tấm đồng bốn cạnh xiên trong hình chữ nhật 3 nhân 4 viên gạch. Bác gác kho đứng bên cạnh',
                 'Cùng một tấm vẽ hai lần. Bên trái mũi tên xoay từ u sang v, bên phải từ v sang u',
-                'Ba hình tấm thảm: phủ 5 viên, để lộ 3 viên, còn lại 2 viên',
+                'Ba hình tấm thảm: phủ 5 viên, để lộ 3 viên, còn lại 2 viên. Hình giữa có hai tam giác bằng nhau tô đậm',
                 'Bốn ô: hai đoạn thẳng dẹt ghi số 0, sáu viên màu xanh, và một viên màu cam có dấu trừ',
                 'Ba tấm xiên trên cùng một đáy u. Cạnh trên của chúng nằm trên một đường đứt nét',
                 'Sáu thứ tự của 1, 2, 3 xếp thành vòng, dấu cộng và dấu trừ xen nhau',
@@ -70,7 +70,7 @@ def sheet(t, num):
     s = Sheet(700, 330)
     p = Plane(60, 295, 66)
     grid(s, p, (0, 4), (0, 4))
-    s.poly([p(0, 0), p(3, 0), p(3, 4), p(0, 4)], '#fff', INK, 2, .75)
+    s.poly([p(0, 0), p(3, 0), p(3, 4), p(0, 4)], PALE, INK, 2.5)
     for x in (1, 2):
         s.line(*p(x, 0), *p(x, 4), '#d8d2c4', 1.2)
     for y in (1, 2, 3):
@@ -87,7 +87,7 @@ def sheet(t, num):
     s.arrow(*p(0, 0), *p(*V), INK, 4, head=16)
     s.text(p(1.2, .85)[0], p(1.2, .85)[1], 'u', size=19, bold=True)
     s.text(p(.86, 1.8)[0], p(.86, 1.8)[1], 'v', size=19, bold=True)
-    for i, (word, calc, colour) in enumerate(((t['box'], '3 · 4 = 12', '#fff'), (t['corners'], '1 + 1 + 1 + 1 + 1½ + 1½ = 7', '#fff'), (t['copper'], '12 − 7 = 5', COPPER))):
+    for i, (word, calc, colour) in enumerate(((t['box'], '3 · 4 = 12', 'none'), (t['corners'], '1 + 1 + 1 + 1 + 1½ + 1½ = 7', PALE), (t['copper'], '12 − 7 = 5', COPPER))):
         y = 70 + 62 * i
         s.rect(356, y - 15, 20, 20, colour, INK, 1.5)
         s.text(388, y, word, at='start', bold=True)
@@ -122,6 +122,8 @@ def rug(t, num):
             para(s, p, (0, 0), U, V, BLUE, .45 if k == 0 else .2, INK if k == 0 else GREY)
         if k == 1:
             para(s, p, V, U, W, ORANGE, .5)
+            for o in ((0, 0), U):
+                s.poly([p(*o), p(*add(o, V)), p(*add(o, VW))], INK, INK, 1.2, .55)
             s.arrow(*p(*V), *p(*VW), ORANGE, 4, head=15)
             s.arrow(*p(*add(U, V)), *p(*add(U, VW)), ORANGE, 4, head=15)
             s.text(p(.28, 2.35)[0], p(.28, 2.35)[1], 'w', size=18, bold=True)

@@ -9,7 +9,7 @@ On Monday evening the porter of the Dark Works added up his book and learned tha
 
 The parcel room is the lowest stop of the lift. It has a long table, one lamp, a great deal of string, and a floor of square tiles. The porter is an old man in a grey-green coat, with a pencil behind his ear, and he writes a label for everything that comes down. Once a year he counts it all. The count takes a week, two people must count each thing, and at the end the porter adds the two numbers and halves the sum. This year the two people were Alice and Oliver.
 
-They had begun with an easy one, a single copper sheet flat on the floor, with four straight sides that lean. Alice measured it from the right and Oliver from the left, and both of them used the rule that is printed in the cover of the book. Alice wrote $5$. Oliver wrote $-5$. Together this is $0$, and half of $0$ is $0$. The porter has a high opinion of his book. He wrote *No copper* on a label and looked about for something to tie it to.
+They had begun with an easy one, a single copper sheet flat on the floor, with four straight sides that lean. Alice measured it from the right and Oliver from the left, and both of them used the rule that is printed in the cover of the book. Alice wrote $5$. Oliver wrote $-5$. Together this is $0$, and half of $0$ is $0$. The porter trusts his book. He wrote *No copper* on a label and looked about for something to tie it to.
 
 How can a sheet have less than nothing? And why would anybody print a rule in a book that says so?
 
@@ -26,7 +26,7 @@ The $5$ is honest copper. The sheet lies in a rectangle of $3$ by $4$ tiles, and
 
 ![Figure 1. The copper sheet on the tiles. The pale corners are 7 tiles together, so 5 tiles are left for the copper.](figs/01-en.svg)
 
-The minus sign says something else. Put a hand on the first edge and turn it to the second by the shorter way. Alice's hand goes against the clock, and Oliver's goes with it. So the rule gives two answers at once. The size says how many tiles are covered. The sign says which way one turned. A number like this is called a **signed area**, and we write it $f(\text{first edge},\text{second edge})$. Here $f(u,v)=5$ and $f(v,u)=-5$.
+The minus sign says something else. Put a hand on the first edge and turn it to the second by the shorter way. Alice's hand goes against the clock, and Oliver's goes with it. So the rule gives two answers at once. The size says how many tiles are covered, and the sign says which way one turned. A number like this is called a **signed area**, and we write it $f(\text{first edge},\text{second edge})$. Here $f(u,v)=5$ and $f(v,u)=-5$.
 
 ![Figure 2. The same sheet twice. From u to v the hand turns against the clock, from v to u with the clock.](figs/02-en.svg)
 
@@ -42,9 +42,9 @@ Behind the table lay a rug. Its front edge was the same $u=(2,1)$ as before. One
 | $w=(-1,-2)$ | 3 | −3 |
 | both, which is $v+w=(0,1)$ | 2 | 2 |
 
-![Figure 3. The front edge goes out along v and back along w. The rug that is left on the floor is the sheet of u and v + w.](figs/03-en.svg)
+![Figure 3. The front edge goes out along v and back along w. The two dark triangles have the same size. The rug of the last row is the sheet of u and v + w.](figs/03-en.svg)
 
-The rug in the last row can be counted on the floor. It is $2$ tiles. (At the left end the way back uncovers a narrow triangle too many, and at the right end the same triangle too few.) With the signs the column is right, because $5-3=2$. Without them the porter would have to believe that $5+3=2$, and that was a thing which not even his book had ever asked of him.
+The rug in the last row can be counted on the floor. It is $2$ tiles. (Figure 3 marks two narrow triangles of the same size. The way back uncovers the left one too many and the right one too few.) With the signs the column is right, because $5-3=2$. Without them the porter would have to believe that $5+3=2$, and that was a thing which not even his book had ever asked of him.
 
 ::: {.verse}
 **The Rug**
@@ -70,9 +70,9 @@ Professor Abel, who had come down with the last lift to see how the count was go
 
 $$\begin{aligned}0&=f(v+w,\,v+w)\\&=f(v,v)+f(v,w)+f(w,v)+f(w,w)\\&=0+f(v,w)+f(w,v)+0.\end{aligned}$$
 
-So $f(w,v)=-f(v,w)$. The two wishes leave no other way. A multilinear rule that gives $0$ whenever two of its edges are equal is called **alternating**. At home the word means that two things take turns, like the left foot and the right. Here plus and minus take turns: each time two edges change places, the sign turns.
+So $f(w,v)=-f(v,w)$. The two wishes leave no other way. A multilinear rule that gives $0$ whenever two of its edges are equal is called **alternating**. In everyday speech the word means that two things take turns, like the left foot and the right. Here plus and minus take turns.
 
-There is a clock on which this needs care. If it has only two hours, then $1+1=0$, so $-1$ is $1$, and nobody can see a sign turn. On this clock the rule "first number of one edge times first number of the other" does turn its sign under each change, for what that is worth. But for the edge $(1,0)$ taken twice it gives $1$. It is not alternating. That is why one asks for the $0$ and lets the sign follow, and not the other way round.
+There are also number worlds in which $1+1=0$, for example a clock with only two hours. There $-1$ and $1$ are the same number, and nobody can see a sign turn. Take on this clock the rule "first number of one edge times first number of the other". An exchange of the edges keeps its value, and there this is the same as a change of sign. But for the edge $(1,0)$ taken twice it gives $1$, so it is not alternating. That is why one asks for the $0$ and lets the sign follow.
 
 The two wishes give more than the sign. Let $e_1$ be the edge of one tile across and $e_2$ the edge of one tile up. Then $u=2e_1+e_2$ and $v=e_1+3e_2$. A fair rule takes both sums apart into four pieces:
 
@@ -81,19 +81,19 @@ The two wishes give more than the sign. Let $e_1$ be the edge of one tile across
 | $2e_1$ | $2\,f(e_1,e_1)=0$ | $6\,f(e_1,e_2)$ |
 | $e_2$ | $f(e_2,e_1)=-f(e_1,e_2)$ | $3\,f(e_2,e_2)=0$ |
 
-The sum is $5\,f(e_1,e_2)$. So every alternating rule for two edges in the plane gives $5$ times what it gives for one tile. If it counts one tile as $1$, it is the rule in the cover. The printer did not invent it. He had no choice.
+The sum is $5\,f(e_1,e_2)$. So every alternating rule for two edges in the plane gives $5$ times what it gives for one tile. If it counts one tile as $1$, it is the rule in the cover. The printer had no choice.
 
-![Figure 4. The four pieces. Two have equal edges and vanish. The other two are one kind of tile, seen from its two sides.](figs/04-en.svg)
+![Figure 4. The four pieces. Two have equal edges and vanish. The other two are one kind of tile. From e₁ to e₂ the hand turns against the clock, from e₂ to e₁ with the clock.](figs/04-en.svg)
 
 ## A pile that leans
 
-What happens if one adds to one edge a piece of the other? Take $v+u$ in place of $v$. The rule is fair, so $f(u,v+u)=f(u,v)+f(u,u)$, and the last number is $0$. It stays $5$, and it would also stay $5$ with $v-u$ or with $v+100u$. The porter knows this from a pile of paper. Push the pile so that it leans, and it has a new side, but still the same number of sheets, each as long as before.
+What happens if one adds to one edge a piece of the other? Take $v+u$ in place of $v$. The rule is fair, so $f(u,v+u)=f(u,v)+f(u,u)$, and the last number is $0$. It stays $5$, and it would also stay $5$ with $v-u$ or with $v+100u$. The porter knows this from a pile of paper. Push the pile so that it leans. It still has the same number of sheets, each as long as before.
 
 ![Figure 5. A leaning pile. The second edge is v − u, v and v + u. The base and the height do not change, and the area is 5 each time.](figs/05-en.svg)
 
 The same trick shows when an alternating rule must give $0$. If one edge is made of the others, one can take these pieces away until it is $0$, and a fair rule gives $0$ for an edge without length. So dependent edges give $0$. Three edges flat on the floor are always dependent, and so every alternating rule for three edges in the plane is $0$. They make a box without height.
 
-## Three edges and a crowd of orders
+## Three edges, six orders
 
 A box in space has three edges at a corner. Hold one of them still, and for the other two everything is as before. So each exchange of two edges turns the sign, and an order is worth $1$ or $-1$ according to the number of exchanges that lead back to $1,2,3$.
 
@@ -104,9 +104,9 @@ A box in space has three edges at a corner. Hold one of them still, and for the 
 | 2 3 1 and 3 1 2 | 2 | + |
 | 3 2 1 | 3 | − |
 
-One may sort in a clever way or in a clumsy one, with more or fewer exchanges. But it is always an even number, or always an odd one (Chapter 7 of A1). So the sign is safe.
+One may sort with more exchanges or with fewer, but for one order their number is always even, or always odd. Chapter 7 of the first volume, A1, shows this. So the sign is safe.
 
-If each of the three edges is a sum of $e_1$, $e_2$ and $e_3$, a fair rule makes $3\cdot3\cdot3=27$ pieces. All those in which one $e$ comes twice are $0$. What is left is $6$ pieces, one for each order in the table, each with its sign. This is the determinant of the $3$ by $3$ matrix that has the edges as rows, times the value for the unit box. In the same way, with $n$ edges in $n$ dimensions the $n^n$ pieces shrink to $n!$, and there is one alternating rule only, up to a factor. The determinant of A1 was the only rule that could give a box its **signed volume**.
+If each of the three edges is a sum of $e_1$, $e_2$ and $e_3$, a fair rule makes $3\cdot3\cdot3=27$ pieces. All those in which one $e$ comes twice are $0$. What is left is $6$ pieces, one for each order in the table, each with its sign. This is the determinant of the $3$ by $3$ matrix that has the edges as rows, times the value for the unit box. In the same way, with $n$ edges in $n$ dimensions the $n^n$ pieces shrink to $n!$, and there is one alternating rule only, up to a factor. If the unit box counts as $1$, it is the determinant, and this number is the **signed volume** of the box.
 
 ![Figure 6. Six orders of three edges. A line between two orders is one exchange, and it always leads from a plus to a minus.](figs/06-en.svg)
 
@@ -114,20 +114,20 @@ If each of the three edges is a sum of $e_1$, $e_2$ and $e_3$, a fair rule makes
 
 ![Figure 7. From two countings to one rule.](figs/07-en.svg)
 
-Oliver gave back the pencil, unused. He measured the sheet again with the edges in Alice's order, and the porter wrote $5$ and $5$, halved the $10$, and took the label *No copper* off his own coat button, where it had ended up. Then he put a notice on the wall.
+Oliver gave back the pencil, unused. He measured the sheet again with the edges in Alice's order. The porter wrote $5$ and $5$, halved the $10$, and took the label *No copper* off his own coat button. Then he put a notice on the wall.
 
 ::: {.verse}
 **Notice**
 
-| Name the low edge, then the high,
-|     When you count a sheet.
-| Do not ask the porter why,
-|     And our books will meet.
+| One edge first and one edge next,
+|     Both of you one way:
+| Then the porter is not vexed
+|     On the counting day.
 |
-| Change the two, and you will see
-|     Plus and minus change.
-| Name one twice, and there will be
-|     Nought, and that's not strange.
+| Change the two: the tiles remain,
+|     But the sign has turned.
+| Name one edge, and it again:
+|     Nought is all you've earned.
 :::
 
 On Tuesday morning the lift came down with a box. It would not stand on the floor and it would not lie on it. Alice looked for the corner and counted the edges that started there. One, two, three, and then one more. How many different sheets can one lay on four edges?
