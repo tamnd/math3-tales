@@ -27,9 +27,9 @@ The question of the chapter: two coats share a hook as soon as there are more co
 | 5.4 | Four tickets with 0, 0, 1, 1 fail. In general 2n - 1 numbers hold n with a sum that n divides, and 2n - 2 can fail (Erdos, Ginzburg, Ziv). The proof for all n is taken on trust | Five is an accident of the number three | The table for two, three and four |
 | 5.5 Colourings of numbers | The fullest crate has at least 6 of 17 tags. Its differences cannot lie in it, so they lie in two crates | The boxes are used up after one use | One real filling, two rounds and a last tag |
 | 5.5 | A difference of two differences is a difference of two tags of the first crate | The second round could send tags back to the first crate | The ladder with three rungs |
-| 5.5 | With one more crate: 2, 5, 17, 66. Each number comes from the one before | Each number of crates needs a new trick | The table of the crates |
-| 5.5 | The proof gives 17. A search through all cases gives 14, and 13 can be filled | 17 is the exact number | The filling of 1 to 13 |
-| 5.6 Patterns | Enough points force a shape | One can always spoil the shape | Oliver pulls nails and moves them |
+| 5.5 | With one more crate: 2, 5, 16, 65. Each number is the one before, times the number of crates, plus 1 | Each number of crates needs a new trick | The table of the crates |
+| 5.5 | The proof needs 16 tags, and the tale has 17. A search through all cases gives 14, and 13 can be filled | The number of the proof is the exact number | The filling of 1 to 13 |
+| 5.6 Patterns | Enough points force a shape | One can always spoil the shape | Oliver moves the fifth nail through eighteen rooms and learns something about this board only |
 | 5.6 | The string round the nails: five, four or three corners. The hull sorts all pictures into three cases | There are too many pictures for a proof | A string round a board |
 | 5.6 | Three corners and two sides of a line: two corners on one side | The boxes are always full of numbers | The line through the two inner nails |
 | 5.6 | Four nails can fail. Five corners need nine nails (taken on trust), and the picture with eight is drawn | The same three cases work for five corners | Eight nails without a frame of five |
@@ -44,6 +44,18 @@ The question of the chapter: two coats share a hook as soon as there are more co
 | 5.4 | A man pays with three tickets, or not at all | Oliver wants a day for a hundred sums | What if one has to use the boxes again? |
 | 5.5 | The cellar has three crates and a rule on the wall | Oliver is sent back with a tag to the crate from which he comes | What if nobody gives any boxes, and there is only a board? |
 | 5.6 | Five new nails and a picture that nobody has hung yet | Oliver moves the fifth nail for a quarter of an hour | The workshop: a bowl, dots and a guess |
+
+## The workshop
+
+| Part | What happens | What is hidden |
+| --- | --- | --- |
+| The play `round-plate` | A button walks round seven places. The reader writes the numbers. No place may come twice | With seven numbers it always fails. So each row of seven whole numbers has neighbours with a sum that 7 divides |
+| The fifth card | Four open cards name a hidden one | Two cards have the same suit, and one of the two ways round a ring of 13 has at most 6 steps |
+| The game of the dent | Two people put dots, and a frame without a dent loses | The second player wins with the tale of the five nails |
+| Puzzle 9 | The proof of the number 4 that 5.2 promises | Rows and columns as boxes, at the right moment |
+| Puzzle 10 | The theorem on shapes without dents that 5.3 promises | The lemma of the stain for a mat of half the size |
+
+All answers stand after the puzzles, so a reader of the PDF also guesses first.
 
 ## What is not proved here
 
