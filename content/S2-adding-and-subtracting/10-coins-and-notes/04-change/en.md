@@ -5,7 +5,7 @@ quote: "I cost thirty-six shells. From up here that looks like nothing at all."
 by: "The red kite"
 ---
 
-Oliver goes to the shop with one piece of money. He comes back with three, and with a kite.
+Oliver goes to the shop with one note. He comes back with three coins and a kite.
 
 ![Left, Oliver on his way to the shop. Right, Oliver on his way home. What does he have each time?](figs/01-en.svg)
 
@@ -21,7 +21,7 @@ He draws a line on the counter. At the one end he writes the price, and at the o
 
 ![How far is it from the price to the note?](figs/02-en.svg)
 
-Edmund does not take anything away. His finger starts at the kite and hops to the note, and for each hop he lays down a coin.
+His finger starts at the price and hops to the note, and for each hop he lays down a coin.
 
 *From the price up to the note.*
 
@@ -35,13 +35,15 @@ Alice walks along with her finger. Edmund does it a second time, and she says th
 
 The coins lie there. Two and two and ten is fourteen. Those are the same coins that Oliver brought back.
 
-But is he rich now? Alice fetches two strips of paper. The blue strip is as long as fifty shells. On the other one she draws lines: a long part for the kite, and a part for each coin.
+But is he rich now? Edmund cuts strips of paper. The blue strip stands for the note. Under it Alice lays a long strip for the kite, and then a strip for each coin.
 
 ![Above is what Oliver gave. Below is what he got. Which row is longer?](figs/04-en.svg)
 
 Oliver looks for a long time. Nothing sticks out on the right, and nothing is missing. Thirty-six and fourteen is fifty.
 
-He has fewer shells than before. Most of his note has turned into a kite.
+Alice covers the kite strip with her hand. "Fifty take away thirty-six is fourteen," she says.
+
+So Oliver has fewer shells than before. Most of his note has turned into a kite.
 
 *Kite and change together make up the note.*
 
@@ -52,8 +54,8 @@ He has fewer shells than before. Most of his note has turned into a kite.
 | And one red kite to fly about.
 | Count up: a two, a two, a ten,
 | And you are at the note again.
-| Have I got more? No, I have less.
-| The rest became a kite, I guess.
+| So did my money grow? Oh no!
+| The rest is where the breezes blow.
 :::
 
 Outside the wind is blowing. Oliver runs, and the cat runs after the string.
@@ -82,9 +84,9 @@ What you get back is called the **change**. As a calculation: 50 − 36 = 14.
 
 1. A pencil costs 17 shells. You pay with a 20. How much change do you get?
 2. Can Edmund ever give back more than you gave him? How do you know?
-3. A lantern costs 47 shells, and you pay with a 50. This is how much you get back. What do you say to the shopkeeper?
+3. A new purse costs 47 shells, and you pay with a 50. This is how much you get back. What do you say to the shopkeeper?
 
-![The lantern of question 3. Left, the price and your note. Right, what you get back.](figs/06-en.svg)
+![The purse of question 3. Left, the price and your note. Right, what you get back.](figs/06-en.svg)
 
 ::: {.answers}
 **Answers.** In the shop at home the change from 20 is 7 for the cup, 12 for the spoon and 4 for the sock. 1. Three shells: eighteen, nineteen, twenty. 2. No, not if he counts correctly. The thing and the change together make up the note, so the change is only a part of it. 3. "That is too much!" With the ten you are already at 57, and you gave only 50. The right change is 3: a two and a one.
@@ -100,6 +102,6 @@ What you get back is called the **change**. As a calculation: 50 − 36 = 14.
 
 ## History notes
 
-**Change made with a cut.** About nine hundred years ago people in England paid with silver pennies. What if something cost only half a penny? Then they cut a penny into two halves. They cut it into four quarters too. Near the village of Burwell five such pieces were found: two whole pennies, two halves and one quarter. Somebody had his change cut off, like a piece of cake.
+**Change made with a cut.** About nine hundred years ago people in England paid with silver pennies. What if something cost only half a penny? Then they cut a penny into two halves. They cut it into four quarters too. Near the village of Burwell two whole pennies, two halves and one quarter were found. Perhaps somebody once got his change like a piece of cake, cut off with a blade.
 
 *Source: Cotswold Archaeology, Virtual Museum, "Medieval Coins", cotswoldarchaeology.co.uk, opened on 1 January 2027.*

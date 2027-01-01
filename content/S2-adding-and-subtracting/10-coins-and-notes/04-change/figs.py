@@ -8,9 +8,9 @@ from itertools import accumulate
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
-from lane import CREAM, DARK, jump, lane, money, open_line, pay, price, strips
+from lane import CREAM, DARK, jump, lane, open_line, price, strips
 from sheet import Sheet, both
-from shop import board, cup, kite, sock, spoon
+from shop import board, cup, kite, money, pay, purse, sock, spoon
 
 PRICE, NOTE, CHANGE = 36, 50, [2, 2, 10]
 STOPS = list(accumulate(CHANGE, initial=PRICE))
@@ -31,11 +31,11 @@ TEXT = {
     'en': dict(way='Two pictures of Oliver. At the left he walks to the shop, and he has one note of 50. At the right he comes back with a red kite and three coins: 2, 2 and 10',
                line='A line. At one place stands 36 with the kite over it, and farther right stands 50 with the blue note over it', jumps='The same line with three jumps. Over them lie a 2, a 2 and a 10. Two slips of paper on the line are empty',
                bar='A long strip with the number 50, and under it a strip of the same length in four parts: 36, 2, 2 and 10', home='A cup for 13, a wooden spoon for 8 and a sock for 16. In front lie a note of 20 and the coins 1, 1, 2, 2, 5 and 10',
-               wrong='A label with the price 47, a note of 50, and the coins 10, 2 and 1'),
+               wrong='A purse with the price 47, a note of 50, and the coins 10, 2 and 1'),
     'vi': dict(way='Hai tranh vẽ Oliver. Bên trái cậu đi đến tiệm, có một tờ 50. Bên phải cậu đi về với cái diều đỏ và ba đồng xu: 2, 2 và 10',
                line='Một vạch thẳng. Chỗ số 36 có cái diều ở trên, xa hơn về bên phải là số 50 với tờ tiền xanh', jumps='Vẫn vạch ấy, có ba bước nhảy. Phía trên là đồng 2, đồng 2 và đồng 10. Hai mẩu giấy trên vạch còn trống',
                bar='Một băng giấy dài ghi 50, bên dưới là một băng dài đúng bằng thế chia bốn phần: 36, 2, 2 và 10', home='Cái cốc giá 13, cái thìa gỗ giá 8, chiếc tất giá 16. Phía trước có tờ 20 và các đồng xu 1, 1, 2, 2, 5 và 10',
-               wrong='Nhãn giá ghi 47, một tờ 50, và ba đồng xu 10, 2 và 1'),
+               wrong='Cái ví giá 47, một tờ 50, và ba đồng xu 10, 2 và 1'),
 }
 
 
@@ -95,11 +95,11 @@ def draw(lang, t, num):
     pay(s, 222, 286, [1, 1, 2, 2, 5, 10], 1.0, 16)
     s.save('05', lang, t['home'])
 
-    s = Sheet(700, 230)
+    s = Sheet(700, 270)
     board(s)
-    s.add(price(50, 115, 47, 1.25), money(50, 300, 115, 1.15))
-    s.line(412, 40, 412, 190, '#c9a464', 3, '2 11')
-    pay(s, 450, 115, WRONG, 1.15, 16)
+    s.add(purse(112, 52, 1.2), price(56, 200, 47, 1.2), money(50, 300, 140, 1.15))
+    s.line(412, 40, 412, 230, '#c9a464', 3, '2 11')
+    pay(s, 450, 140, WRONG, 1.15, 16)
     s.save('06', lang, t['wrong'])
 
 
