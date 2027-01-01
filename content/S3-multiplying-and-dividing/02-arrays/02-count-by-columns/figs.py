@@ -2,6 +2,8 @@
 
 threads() lays one thread over each row or column that it gets. NOT_TIED are the eggs that have no thread when only the edge is tied.
 """
+from math import hypot
+
 import kit
 from market import INK, MARKET, cloth, egg_box, guest, hall, table, tray
 from sheet import Sheet, both
@@ -18,13 +20,16 @@ assert COLUMNS + ROWS == 10 and len(EDGE) == 9 and len(NOT_TIED) == 15     # the
 
 
 def wool(s, x1, y1, x2, y2, colour, k=1.0):
-    """A thread of wool from edge to edge, with a knot at each end. Red wool is plain, and blue wool has white flecks."""
+    """A thread of wool from edge to edge, with two short tails at each end, so that no end looks like the red dot of the tray. Red wool is plain, and blue wool has white flecks."""
     s.line(x1, y1, x2, y2, '#fff', 9 * k)
     s.line(x1, y1, x2, y2, colour, 5.6 * k)
     if colour == BLUE:
         s.line(x1, y1, x2, y2, '#dbe8f2', 2 * k, '5 9')
-    for x, y in ((x1, y1), (x2, y2)):
-        s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{8 * k:.1f}" fill="{colour}" stroke="#fff" stroke-width="2"/>')
+    long = hypot(x2 - x1, y2 - y1)
+    a, b = (x2 - x1) / long * 11 * k, (y2 - y1) / long * 11 * k
+    for x, y, way in ((x1, y1, -1), (x2, y2, 1)):
+        for side in (-.8, .8):
+            s.line(x, y, x + way * a - side * b, y + way * b + side * a, colour, 4.4 * k)
 
 
 def threads(s, at, rows=(), columns=(), last=MARKET, out=44, k=1.0):
@@ -46,9 +51,9 @@ TEXT = {
     'en': dict(tray='A market tray full of eggs, a ball of red wool and a ball of blue wool', red='Red threads run across the tray, one over each row', blue='Blue threads run down the tray, one over each column',
                both='Red and blue threads on the same tray, and each egg lies where two threads cross', edge='One red thread over the top row and one blue thread over the first column',
                cat='The black cat lies on the workbench with red and blue wool round him; Nora, Oliver and Alice look at him', home='An open egg box with threads of red and blue wool over its cups'),
-    'vi': dict(tray='Một khay chợ đầy trứng, một cuộn len đỏ và một cuộn len xanh', red='Chỉ đỏ căng ngang khay, mỗi hàng một sợi', blue='Chỉ xanh căng dọc khay, mỗi cột một sợi',
-               both='Chỉ đỏ và chỉ xanh trên cùng một khay, quả trứng nào cũng nằm ở chỗ hai sợi chỉ bắt chéo', edge='Một sợi chỉ đỏ trên hàng đầu, một sợi chỉ xanh trên cột đầu',
-               cat='Mèo đen nằm trên bàn thợ, mình quấn len đỏ và len xanh; cô Nora, Oliver và Alice đứng nhìn', home='Hộp trứng mở nắp, có len đỏ và len xanh căng qua các hõm'),
+    'vi': dict(tray='Một khay chợ đầy trứng, một cuộn len đỏ và một cuộn len xanh', red='Len đỏ căng ngang khay, mỗi hàng một sợi', blue='Len xanh căng dọc khay, mỗi cột một sợi',
+               both='Len đỏ và len xanh trên cùng một khay, quả trứng nào cũng nằm ở chỗ hai sợi len bắt chéo', edge='Một sợi len đỏ trên hàng đầu, một sợi len xanh trên cột đầu',
+               cat='Mèo đen nằm trên bàn thợ, mình quấn len đỏ và len xanh; cô Nora, Oliver và Alice đứng nhìn', home='Hộp trứng mở nắp, có len đỏ và len xanh căng qua các ổ'),
 }
 
 

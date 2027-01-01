@@ -7,7 +7,7 @@ by: "The egg in the corner"
 
 On the road to the town there is a hole, and then a stone, and then a hole again. At each of them the eggs jump.
 
-So Nora the carpenter has put a full tray on her workbench, with two balls of wool beside it. Oliver and Alice are to tie the eggs down.
+So Nora the carpenter has put a full tray on her workbench, with two balls of wool beside it. On each of her trays she paints a red dot, in the corner where the first row begins. Oliver and Alice are to tie the eggs down.
 
 ![How would you lay the threads? Show it with your finger.](figs/01-en.svg)
 
@@ -21,13 +21,13 @@ Then he winds his wool up again, for Alice wants a turn on the same tray. She ta
 
 Oliver's threads are longer. Alice has more of them. Who has tied down more eggs?
 
-They count, and they whisper, because the hens behind the market are asleep. Oliver counts by rows: six, twelve, eighteen, twenty-four. Four times six is twenty-four.
+They count. Oliver counts by rows: six, twelve, eighteen, twenty-four. Four times six is twenty-four.
 
 Alice counts by columns: four, eight, twelve, sixteen, twenty, twenty-four. Six times four is twenty-four.
 
-It is the same number. It is the same tray, too, and nobody has taken an egg away.
+It is the same number. It is the same tray, too, and nobody has taken an egg away. But Oliver had to say only four numbers, and Alice had to say six.
 
-Nora lifts the tray and shakes it a little. Under the blue threads the eggs still roll up and down. "We need both colours," she says. So the red wool goes on again.
+Nora lifts the tray and shakes it a little. Under the blue threads the eggs still roll up and down. Under the red threads they would roll from side to side. "We need both colours," she says. So the red wool goes on again.
 
 ![Put a finger on one egg. How many threads go over it? Now try another egg.](figs/04-en.svg)
 
@@ -35,9 +35,11 @@ Nora lifts the tray and shakes it a little. Under the blue threads the eggs stil
 
 There are more threads now, and still twenty-four eggs.
 
-Nora brings another market tray, just like the first one. Alice ties one blue thread down the side, and Oliver ties one red thread along the top. Then Alice stops. She does not want to count a whole tray again.
+Nora brings another market tray, just like the first one. She ties one red thread along the top and one blue thread down the side. Then she stops.
 
-"I can see it from the edge," she says. "Six under the red thread and four under the blue thread. That makes ten eggs!"
+"When I measure a board, I look only at two edges," she says. "Six eggs under the red thread, and four under the blue thread. That makes ten eggs on this tray."
+
+Ten? Oliver and Alice look at each other.
 
 ![Follow the red thread with a finger, and then the blue one. Which egg do you touch twice?](figs/05-en.svg)
 
@@ -45,19 +47,23 @@ Oliver follows the red thread to the corner. He follows the blue thread, and he 
 
 *Two threads, but one egg.*
 
-"Then it is nine," says Alice.
+Then it is nine. Nora sees it now.
 
-"Nine eggs are tied down," says Oliver. He counts the others. Fifteen eggs have no thread at all, and they will jump at the first hole.
+"Only nine eggs are tied down," says Alice. She counts the others. Fifteen eggs have no thread at all, and they will jump at the first hole.
 
-Alice looks at the tray for a long time. The two threads have not counted the tray. They have counted only its edge.
+Nora looks at the tray for a long time. Her two threads go over the top row and the first column, and over nothing else.
 
-But the red thread shows one whole row: six eggs. And the blue thread goes over one egg of each row, so it shows how many rows there are. Four rows, and six in each. Alice does not add the two numbers any more. She goes row by row, up to twenty-four.
+"But they can tell us something," says Alice. "The red thread shows one whole row. That is six eggs."
+
+And the blue thread? How many rows does it touch?
+
+It goes over one egg of each row. So there are four rows, and six eggs in each. Nora chooses the rows, because then she has to say only four numbers. She says them one by one, up to twenty-four.
 
 Where is the rest of the wool?
 
 ![How many threads go round Euclid? How many cats are there?](figs/06-en.svg)
 
-"Two threads, but one cat," says Nora. She unties him, and she begins with the red one.
+"Two threads, but one cat," says Oliver. Nora unties him, and she begins with the red one.
 
 ::: {.verse}
 **The Egg in the Corner**
@@ -95,7 +101,7 @@ By rows the market tray is 4 × 6 = 24. By columns it is 6 × 4 = 24.
 3. Oliver counts the eggs under all the red threads, and then the eggs under all the blue threads. He gets 48. But only 24 eggs are on the tray. Where do the others come from?
 
 ::: {.answers}
-**Answers.** *Now you.* A box for six has 2 long threads over 3 cups each, and 3 short threads over 2 cups each: six cups both times. Along the edge four cups have a thread, because the cup in the corner has both. In a box for ten, with 2 rows of 5, it is ten cups, and six along the edge. 1. By rows it goes fast: ten, twenty. By columns you say two, four, six and so on, ten numbers in all. Both ways give 20. 2. Seven eggs have a thread: five and three are eight, but the corner egg was in both. On the tray are 15 eggs. 3. There are no others. He has counted each egg two times, once under its red thread and once under its blue one.
+**Answers.** *Now you.* A box for six has 2 long threads over 3 cups each, and 3 short threads over 2 cups each: six cups both times. Along the edge four cups have a thread, because the cup in the corner has both. In a box for ten, with 2 rows of 5, it is ten cups, and six along the edge. 1. By rows it goes fast: ten, twenty. By columns you say two, four, six and so on, ten numbers in all. Both ways give 20. 2. Seven eggs have a thread: five and three are eight, but the corner egg was in both. On the tray are 15 eggs. 3. There are no others. He has counted each egg two times, once under its red thread and once under its blue one. *The tea towel.* How many threads go across, and how many go down.
 :::
 
 ## For the grown-up
@@ -108,6 +114,6 @@ By rows the market tray is 4 × 6 = 24. By columns it is 6 × 4 = 24.
 
 ## History notes
 
-**A tea towel has rows and columns.** Cloth is made of threads that cross. On a loom many threads are stretched side by side, and they are called the warp. Another thread is the weft. It goes over and under them, across the whole cloth. Take a tea towel, hold it against the window and look closely. Some threads go across and some go down. Where they cross there are two threads, but it is one place. Nobody has to count all these places in a towel, and nobody would be ready by supper.
+**A tea towel has rows and columns.** Cloth is made of threads that cross. On a loom many threads are stretched side by side, and they are called the warp. Another thread is the weft. It goes over and under them, across the whole cloth. Take a tea towel, hold it against the window and look closely. Some threads go across and some go down. Where they cross there are two threads, but it is one place. If you wanted to know how many such places a towel has, you would not have to touch each one. Two numbers would be enough. Which two?
 
 *Source: Science and Industry Museum, Manchester, "The story of the Jacquard loom", scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom, opened on 1 January 2027.*
