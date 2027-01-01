@@ -1,104 +1,166 @@
-"""The pictures of tale 5.4: one line on an iron door, a window for one number, and the stair on which everything cancels."""
-from math import cos, radians, sin
+"""The six pictures of A2 5.4: a framed line, a number that is no plate, and a table that cancels."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import A, PLATES, RECIPE, SQUARE, TRACE_LINE
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, arrow, cat, line, person, save, text
-
-DARK, FLOOR, STEAM, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-ISOLKA = ('nell', dict(h=126, coat='#7b5a74', hair='#5b4634'))
-IRMIRK = ('dealer', dict(coat='#3f4f5c', hair='#35302c'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gauge(x, y, r, n, rim=INK, lo=-10, hi=10, size=None, show=True):
-    """A gauge with a hand. Nought is at the top when lo = -hi."""
-    a = radians(-130+260*(n-lo)/(hi-lo))
-    b = [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{max(2, r*.12):.1f}"')]
-    b += [line(x+(r*.76)*sin(t), y-(r*.76)*cos(t), x+(r*.88)*sin(t), y-(r*.88)*cos(t), INK, 1.1) for t in (radians(-130+260*k/10) for k in range(11))]
-    b += [line(x, y, x+r*.7*sin(a), y-r*.7*cos(a), INK, max(2, r*.07)), dot(x, y, max(2.5, r*.09), INK)]
-    return b+([text(x, y+r*.68, minus(n), size or r*.5, INK, 'middle', 'font-weight="700"')] if show else [])
+TEXT = {
+    'en': dict(
+        line='det(AI − A) = det 0 = 0', number='one number', plate='a plate with four entries', says='the line', hears='the hummer', trace='the second line, with the trace', hum='hums',
+        lines=['x² line', 'x line', 'last line'], total='sum', before='in 5.3', now='now', dials='dials', need='plates at most',
+        powers='power', na='times A', ni='times I', back='one beat back', forward='more beats',
+        start='the plate A', frame='put A into the determinant', breaks='number, not plate', partner='partner plate', match='compare the powers', cancel='multiply by A², A, I and add', end='χ(A) = 0',
+        titles=['Oliver holds a framed blackboard with one line on it. The draughtswoman stands beside a table with a machine',
+                'On the left one cell with 0. On the right a plate with four entries 0. Below, the plate −3, 4, 6, 3, which hums',
+                'Three lines with A squared and A times B nought, each once with plus and once with minus, and the sum 0',
+                'Bars for 2, 3, 5 and 10 dials: 5, 10, 26 and 101 plates against 3, 4, 6 and 11',
+                'A table: the powers of A from minus one to three as numbers of A and of I',
+                'Two ways from the plate A to the result. The short one is broken, the long one goes through three boxes']),
+    'vi': dict(
+        line='det(AI − A) = det 0 = 0', number='một con số', plate='một ma trận bốn ô', says='dòng chữ', hears='hộp ù', trace='dòng thứ hai, dùng vết', hum='kêu ù ù',
+        lines=['dòng của x²', 'dòng của x', 'dòng cuối'], total='tổng', before='theo mục 5.3', now='bây giờ', dials='mặt số', need='số ma trận nhiều nhất phải cần',
+        powers='lũy thừa', na='số lần A', ni='số lần I', back='lùi một nhịp', forward='thêm nhịp',
+        start='ma trận A', frame='thế A vào định thức', breaks='ra số, không ra ma trận', partner='bạn đồng hành', match='so từng lũy thừa', cancel='nhân với A², A, I rồi cộng', end='χ(A) = 0',
+        titles=['Oliver cầm tấm bảng đóng khung có một dòng chữ. Bà họa viên đứng cạnh chiếc bàn có cỗ máy',
+                'Bên trái là một ô số 0. Bên phải là ma trận bốn ô đều bằng 0. Bên dưới là ma trận −3, 4, 6, 3 còn kêu ù ù',
+                'Ba dòng có A bình phương và A nhân B không, mỗi thứ một lần cộng một lần trừ, tổng bằng 0',
+                'Các cột cho 2, 3, 5 và 10 mặt số: 5, 10, 26 và 101 ma trận so với 3, 4, 6 và 11',
+                'Một bảng: các lũy thừa của A từ trừ một đến ba, viết theo số lần A và số lần I',
+                'Hai con đường từ ma trận A đến kết quả. Đường ngắn bị gãy, đường dài đi qua ba ô']),
+}
 
 
-def tin(x, y, row, w=34, h=30, size=20, c=INK):
-    """A label: a strip of tin with one window for each dial. (x, y) is the middle."""
-    n = len(row); x0 = x-n*w/2
-    b = [rect(x0-7, y-h/2-5, n*w+14, h+10, TIN, f'rx="4" stroke="{INK}" stroke-width="1.6"')]
-    for i, v in enumerate(row):
-        b += [rect(x0+i*w+3, y-h/2, w-6, h, PAPER, f'stroke="{INK}" stroke-width="1.2"'), text(x0+i*w+w/2, y+size*.35, minus(v), size, c)]
-    return b
+def plate(s, x, y, rows, num, colour=BLUE, w=46, h=36):
+    return s.matrix(x, y, [[num(v) for v in row] for row in rows], w, h, fill=lambda i, j: (colour, .3 if rows[i][j] else .08))
 
 
-def pane(x, y, s, rows, c=INK, size=24):
-    """A square with four windows. (x, y) is the corner at the top left."""
-    b = [rect(x, y, 2*s, 2*s, TIN, f'rx="6" stroke="{INK}" stroke-width="3"')]
-    for i, r in enumerate(rows):
-        for k, v in enumerate(r):
-            b += [rect(x+k*s+7, y+i*s+7, s-14, s-14, PAPER, f'stroke="{INK}" stroke-width="1.8"'), text(x+k*s+s/2, y+i*s+s/2+size*.35, v, size, c, 'middle', 'font-weight="700"')]
-    return b
+def scene(t, num):
+    s = Sheet(700, 300)
+    s.line(20, 280, 680, 280, GREY, 1.5)
+    s.rect(70, 30, 300, 90, '#2f4a3f', '#d9a41c', 10, 4)
+    s.text(220, 82, t['line'], '#ffffff')
+    s.add(kit.person('oliver', 220, 280, 1.15, 1, 80))
+    s.line(235, 162, 238, 130, '#2f6f8f', 9)
+    s.line(208, 192, 192, 130, '#2f6f8f', 9)
+    s.dot(192, 126, '#f0c8a0', 5)
+    s.dot(238, 126, '#f0c8a0', 5)
+    s.add(kit.person(('clara', dict(coat='#446', hair='#222')), 420, 280, 1.1, -1, 20))
+    s.line(366, 196, 350, 191, INK, 3)
+    s.line(350, 186, 350, 196, INK, 3)
+    s.rect(490, 206, 180, 12, '#b58a5a', INK, 1.5)
+    for x in (502, 646):
+        s.rect(x, 218, 11, 62, '#b58a5a', INK, 1.5)
+    s.rect(512, 96, 136, 110, SAND, INK, 2, 8)
+    plate(s, 532, 108, A, num)
+    return s
+
+
+def number_or_plate(t, num):
+    s = Sheet(700, 350)
+    s.text(150, 32, t['says'], size=17, bold=True)
+    s.text(470, 32, t['hears'], size=17, bold=True)
+    s.cell(127, 72, 46, 36, '0', GREY, .3, bold=True)
+    s.text(150, 158, t['number'], size=16)
+    plate(s, 421, 52, [[0, 0], [0, 0]], num)
+    s.text(470, 158, t['plate'], size=16)
+    s.text(300, 98, '≠', ORANGE, size=34, bold=True)
+    s.line(40, 184, 660, 184, PALE, 2)
+    s.text(150, 220, t['trace'], size=16)
+    s.cell(127, 248, 46, 36, '0', GREY, .3, bold=True)
+    plate(s, 421, 228, TRACE_LINE, num, ORANGE)
+    s.text(300, 274, '≠', ORANGE, size=34, bold=True)
+    s.text(470, 334, t['hum'], size=16)
+    return s
+
+
+def cancel(t, num):
+    s = Sheet(700, 290)
+    for i, (word, left, right) in enumerate(zip(t['lines'], (('+ A²', None), ('− A²', '+ AB₀'), (None, '− AB₀')), ('A²', '− 5A', '− 2I'))):
+        y = 24 + 62 * i
+        s.text(36, y + 28, word, at='start', size=16)
+        if left[0]:
+            s.cell(170, y, 110, 42, left[0], BLUE, .3, bold=True)
+        if left[1]:
+            s.cell(300, y, 110, 42, left[1], ORANGE, .35, bold=True)
+        s.text(460, y + 28, '=', size=20)
+        s.cell(510, y, 120, 42, right, GREY, .2, bold=True)
+    s.line(225, 68, 225, 84, BLUE, 3)
+    s.line(355, 130, 355, 146, ORANGE, 3)
+    s.line(36, 212, 650, 212, INK, 1.5)
+    s.text(36, 250, t['total'], at='start', size=16, bold=True)
+    for x in (225, 355):
+        s.text(x, 250, '0', size=20, bold=True)
+    s.text(460, 250, '=', size=20)
+    s.text(570, 250, 'A² − 5A − 2I', size=17, bold=True)
+    return s
+
+
+def bars(t, num):
+    s = Sheet(700, 340)
+    s.text(36, 30, t['need'], at='start', size=16)
+    base, scale = 280, 2.2
+    for g in (0, 25, 50, 75, 100):
+        s.line(70, base - g * scale, 560, base - g * scale, PALE, 1.5)
+        s.text(60, base - g * scale + 5, num(g), at='end', size=14)
+    for k, (n, (old, new)) in enumerate(PLATES.items()):
+        x = 100 + 118 * k
+        for dx, v, colour in ((0, old, GREY), (42, new, ORANGE)):
+            s.rect(x + dx, base - v * scale, 38, v * scale, colour, opacity=.8)
+            s.text(x + dx + 19, base - v * scale - 6, num(v), size=15, bold=True)
+        s.text(x + 40, 302, num(n), size=16)
+    s.text(315, 328, t['dials'], size=15)
+    for y, word, colour in ((120, t['before'], GREY), (150, t['now'], ORANGE)):
+        s.rect(575, y - 13, 16, 16, colour, opacity=.8)
+        s.text(598, y, word, at='start', size=14)
+    return s
+
+
+def powers(t, num):
+    s = Sheet(700, 330)
+    s.text(150, 30, t['powers'], size=16)
+    s.text(300, 30, t['na'], size=16)
+    s.text(450, 30, t['ni'], size=16)
+    rows = (('A⁻¹', .5, -2.5), ('I', 0, 1), ('A', 1, 0), ('A²', -RECIPE[1], -RECIPE[0]), ('A³', 27, 10))
+    for i, (name, a, b) in enumerate(rows):
+        y = 46 + 54 * i
+        s.text(150, y + 28, name, size=20, bold=True)
+        s.cell(245, y, 110, 42, num(a), ORANGE, .35 if a else .08)
+        s.cell(395, y, 110, 42, num(b), BLUE, .3 if b else .08)
+    s.arrow(540, 120, 540, 70, GREY, 2.5)
+    s.text(552, 100, t['back'], at='start', size=15)
+    s.arrow(540, 180, 540, 300, GREY, 2.5)
+    s.text(552, 245, t['forward'], at='start', size=15)
+    return s
+
+
+def ways(t, num):
+    s = Sheet(700, 300)
+
+    def box(x, y, w, word, fill=SAND, stroke=INK):
+        s.rect(x, y, w, 56, fill, stroke, 2, 8)
+        s.text(x + w / 2, y + 34, word, size=15, bold=True)
+    box(20, 122, 130, t['start'])
+    box(570, 122, 110, t['end'])
+    s.line(150, 138, 264, 74, ORANGE, 3, '8 7')
+    s.line(466, 74, 566, 138, ORANGE, 3, '8 7')
+    s.text(365, 34, t['frame'], size=16)
+    s.text(365, 74, t['breaks'], ORANGE, size=16, bold=True)
+    s.line(338, 46, 352, 58, ORANGE, 3)
+    s.line(352, 46, 338, 58, ORANGE, 3)
+    s.arrow(85, 180, 85, 212, INK, 2.5)
+    box(20, 214, 140, t['partner'])
+    s.arrow(162, 242, 206, 242, INK, 2.5)
+    box(208, 214, 170, t['match'])
+    s.arrow(380, 242, 424, 242, INK, 2.5)
+    box(426, 214, 254, t['cancel'])
+    s.arrow(625, 212, 625, 180, INK, 2.5)
+    return s
+
+
+def draw(lang, t, num):
+    assert SQUARE == [[7, 10], [15, 22]]
+    for i, picture in enumerate((scene, number_or_plate, cancel, bars, powers, ways)):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
 
 
 if __name__ == '__main__':
-    # ---- 1: one line on the iron door
-    W, H = 760, 430
-    b = [rect(0, 0, W, H, BRICK), rect(0, 372, W, 58, FLOOR)]+[line(0, y, W, y, '#4d3a33', 1.2) for y in range(28, 370, 34)]
-    b += [rect(196, 30, 392, 342, IRON, f'rx="8" stroke="{INK}" stroke-width="5"'), rect(212, 46, 360, 326, '#59626b', f'stroke="{INK}" stroke-width="1.6"')]
-    b += [dot(x, y, 3.6, INK) for x in (204, 580) for y in range(50, 370, 40)]
-    b += [text(392, 122, 'det(A · I − A) = det(0) = 0', 27, PAPER, 'middle', 'font-weight="700"'), line(240, 140, 546, 137, PAPER, 2.6), text(496, 172, 'Oliver, 26. 12.', 19, PAPER, 'middle', 'font-style="italic" transform="rotate(-4 496 172)"')]
-    b += [rect(552, 218, 12, 46, INK, 'rx="5"')]
-    b += [person('oliver', 300, 376, 1.12, 1, 62), rect(334, 236, 16, 7, PAPER, f'stroke="{INK}" stroke-width="1" transform="rotate(-50 340 240)"')]
-    b += [person(DUNMIRRA, 60, 376, 1.05, 1, -46), person('abel', 146, 376, 1.08, 1, 20), person('alice', 650, 376, 1.1, -1, -46)]
-    b += [dot(446, 362, 40, GOLD, 'opacity=".28"'), cat(446, 396, .85, INK, 1), dot(440, 364, 3.4, RED), line(433, 369, 448, 361, RED, 3)]
-    save('1-line.svg', W, H, b, 'The iron door of the crank house. High up on it is written in chalk det(A · I − A) = det(0) = 0, underlined, and below it Oliver, 26. 12. Oliver points up at it. Dunmirra and the professor stand on the left, Alice on the right. The cat sits in front of the door and looks away from the line')
-
-    # ---- 2: a window is for one number
-    W, H = 760, 330
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    b += pane(60, 78, 100, (('t − 2', '−1'), ('−1', 't − 1')), INK, 25)
-    b += [rect(67, 85, 86, 86, 'none', f'stroke="{RED}" stroke-width="5" rx="3"')]
-    b += pane(520, 82, 84, (('2', '1'), ('1', '1')), BLUE, 28)
-    b += [f'<path d="M604 74 C560 0 160 6 119 60" fill="none" stroke="{RED}" stroke-width="4"/>', arrow(119, 58, 109, 82, RED, 4, 16), line(343, 6, 377, 40, RED, 6), line(377, 6, 343, 40, RED, 6)]
-    b += [text(160, 310, 't', 28, INK, 'middle', 'font-weight="700" font-style="italic"'), text(604, 310, 'A', 28, BLUE, 'middle', 'font-weight="700" font-style="italic"')]
-    save('2-window.svg', W, H, b, 'On the left is a square with four windows, in them t − 2, −1, −1 and t − 1. The first window has a red frame. On the right is the plate A with its own four windows, 2, 1, 1 and 1. A red arrow wants to push the whole plate into the one window, and the arrow is crossed out')
-
-    # ---- 3: the stair
-    W, H = 760, 460
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    X = (200, 372)
-    rows = [((0, 'A²', BLUE),), ((0, '−A²', BLUE), (1, 'AC', GREEN)), ((1, '−AC', GREEN),)]
-    right = ('A²', '−3A', 'I')
-    for i in range(3):
-        y, d = 22+i*112, i*16
-        b += [rect(56-d, y, 648+2*d, 82, '#dfe3e6', f'stroke="{INK}" stroke-width="2"'), rect(56-d, y+82, 648+2*d, 30, IRON, f'stroke="{INK}" stroke-width="2"')]
-        b += [dot(u, y+97, 2.6, INK) for u in range(80, 700, 40)]
-        b += [text(470, y+52, '=', 30, INK, 'middle', 'font-weight="700"'), rect(520, y+16, 116, 50, PAPER, f'rx="5" stroke="{INK}" stroke-width="2.4"'), text(578, y+50, right[i], 27, INK, 'middle', 'font-weight="700"')]
-    for i, r in enumerate(rows):
-        y = 22+i*112
-        for k, s, c in r:
-            b += [rect(X[k]-56, y+16, 112, 50, PAPER, f'rx="5" stroke="{c}" stroke-width="3"'), text(X[k], y+50, s, 27, c, 'middle', 'font-weight="700"')]
-    for k, i, c in ((0, 0, BLUE), (1, 1, GREEN)):
-        y = 22+i*112
-        b += [f'<path d="M{X[k]-60} {y+41} C{X[k]-94} {y+60} {X[k]-94} {y+134} {X[k]-60} {y+153}" fill="none" stroke="{c}" stroke-width="4" stroke-linecap="round"/>']
-    b += [text(372, 432, '0', 34, INK, 'middle', 'font-weight="700"'), text(470, 431, '=', 30, INK, 'middle', 'font-weight="700"'), text(594, 431, 'A² − 3A + I', 27, INK, 'middle', 'font-weight="700"')]
-    b += [dot(200, 418, 34, GOLD, 'opacity=".4"'), cat(200, 450, .8, INK, 1), dot(194, 420, 3.2, RED), line(187, 425, 202, 417, RED, 3)]
-    save('3-stair.svg', W, H, b, 'Three steps of an iron stair. On the top step: A² = A². On the middle step: −A² and AC on the left, −3A on the right. On the lowest step: −AC on the left, I on the right. A blue bow joins A² with −A², and a green bow joins AC with −AC. Below stands 0 = A² − 3A + I, and beside it sits the cat')
-
-    # ---- the play
-    W, H = 460, 240
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    b += pane(30, 50, 66, (('2', '1'), ('1', '1')), BLUE, 26)+[arrow(176, 116, 276, 116, INK, 3, 12), text(226, 98, 't² − ?t + ?', 21, RED, 'middle', 'font-weight="700"')]+pane(294, 50, 66, (('0', '0'), ('0', '0')), GREEN, 26)
-    save('play-still.svg', W, H, b, 'The plate 2, 1, 1, 1 goes into the recipe t² less so many t plus a number. The two numbers are question marks. On the right all four windows show nought')
+    both(draw, TEXT)
