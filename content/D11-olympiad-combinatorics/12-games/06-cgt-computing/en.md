@@ -19,7 +19,7 @@ Eleven skittles stood in a row, so close together that the ball could hit one of
 
 ![Figure 1. Eleven skittles, and the way of the ball: through the row, along the wall, and back.](figs/01-en.svg)
 
-At home eleven pen caps are enough, and a finger does the work of the ball. Play a few times with eleven, and then with any other number of skittles. Is there a length of the row at which you would rather not begin?
+At home eleven pen caps are enough, and a finger does the work of the ball. Play a few times with eleven, and then with another number of skittles. Is there a row at which you would rather let the other person begin?
 
 ## Through the middle
 
@@ -31,7 +31,7 @@ If the number is even, no skittle stands in the middle. But then two stand there
 
 So a single row is good for the person who begins, however long it is. That covers every length at once, and the whole game seems to be over after five minutes.
 
-The champion knelt down and set up the skittles again, this time in two rows: one skittle by itself, then a wide gap, and then four. They stood up a little too late. The ball was still on its second time round the room, hit them behind the knee, and the champion sat down on all five. They begged the skittles' pardon, one after the other, and began again from the left.
+The champion knelt down and set up the skittles again, this time in two rows: one skittle by itself, then a wide gap, and then four. The ball was still on its second time round the room. It hit them behind the knee, and the champion sat down on all five skittles, begged their pardon and began again.
 
 ## One and four
 
@@ -81,10 +81,10 @@ One can reach 3, 3, 2 and 0. The smallest one that is missing is 1. **The row of
 | And came back where it started.
 | One row had stood there. Now there were
 | Two shorter rows, well parted.
-| Each row must have its number now,
-| Each number must be known,
-| And who will put the two in one?
-| The ball rolled on alone.
+| Look up the number of each row,
+| And put the two in one:
+| Lay out the groups, strike out the pairs,
+| And then the sum is done.
 :::
 
 Now it is your turn. Draw a table like the last one for a row of 5, which has five different shots, and then one for a row of 6, which has six. Write down the numbers of the rows that remain, put two rows together without carrying, and look for the smallest number that is missing. The result stands under the next picture.
@@ -93,7 +93,7 @@ Now it is your turn. Draw a table like the last one for a row of 5, which has fi
 
 ![Figure 5. The numbers of the rows from 0 to 11. Above stands the length of the row, in the box its number. Only the empty row has the number 0.](figs/05-en.svg)
 
-From a row of 5 one reaches the numbers 1, 2, 0, 3 and 3, and 4 is missing. From a row of 6 one reaches 4, 0, 1, 1, 2 and 0, and 3 is missing. Alice and Oliver went on in the same way up to eleven, with one pencil and two opinions about who should hold it.
+From a row of 5 one reaches the numbers 1, 2, 0, 3 and 3, and 4 is missing. From a row of 6 one reaches 4, 0, 1, 1, 2 and 0, and 3 is missing. Alice and Oliver went on in the same way up to eleven.
 
 The 0 never comes back. We could have known that: the shot through the middle leaves two equal rows, and they have the number 0 together. So 0 is never missing in a row with at least one skittle.
 
@@ -101,7 +101,7 @@ But the table knows more than Oliver's plan. From eleven skittles one wants to l
 
 ![Figure 6. Four shots that win at a row of eleven. The numbers in the boxes are equal each time, the lengths only once.](figs/06-en.svg)
 
-So in the next game Alice knocked down the fourth skittle and the fifth. A murmur went through the chairs, because three and six look like a mistake. Somebody offered to lend her his glasses. Ten minutes later she gave them back and knocked down the last skittle.
+So in the next game Alice knocked down the fourth skittle and the fifth. A murmur went through the chairs, because three and six look like a mistake. Somebody offered to lend her his glasses. But it was she who knocked down the last skittle.
 
 The sign for all this is a move that cuts a game into two games that have no effect on each other. Then a table does the work, from the small cases to the large ones. If someone pushed the skittles together after each shot, there would be only one row all the time. Nothing would be cut, and the game would be a pile of pebbles from which one takes one or two.
 
@@ -111,13 +111,15 @@ Is there a short rule too? For the pile from which one takes one or two, the num
 
 The champion opened the cupboard with the spare skittles and took out a roll of paper. Somebody had worked out the numbers up to the row of 200 by hand, in three colours of ink. They pushed it, and it rolled under the chairs as far as the opposite window. Alice cut the roll into strips of twelve numbers and laid the strips one below the other.
 
-![Figure 7. The strips from 0 to 95. The number in the first column says with which length the strip begins. The dark boxes are the places where a number differs from the one that stands at the bottom of its column.](figs/07-en.svg)
+![Figure 7. The strips from 0 to 95. The number at the left says with which length the strip begins, and the number at the top says how much one has to add. So the row of 76 stands in the strip of 72 below the 4. The dark boxes are the places where a number differs from the one that stands at the bottom of its column.](figs/07-en.svg)
 
 Here something repeats, only very late. Fourteen numbers don't fit, and the last of them belongs to the row of 70. **From 71 on, a row that is longer by twelve has the same number.** We haven't worked out these numbers in this tale. They come from the roll, by the same rule as the 1 of the row of 4.
 
 But the roll ends at 200, and a pattern in a table is no proof (12.1). What about a row of 1,000?
 
-Take a row of more than 167 skittles. After a shot at least 166 of them are left, in at most two rows, so the longer one has at least 83. Take twelve skittles out of this longer one. It still has at least 71, so its number doesn't change. In this way each shot at the long row belongs to a shot at a row that is shorter by twelve, and what remains has the same number both times. It works backwards too, by putting twelve in. So from both rows one can reach exactly the same numbers, and the same one is missing. The row of 168 has the number of the row of 156, then 169 has that of 157, and so it goes on without an end.
+The idea is to take twelve skittles out of what a shot leaves. If a part has at least 83 skittles, it still has at least 71 without these twelve, and so it keeps its number. Two parts have 166 skittles together if both have 83. So as soon as at least 166 are left after a shot, the longer part has at least 83. And a shot takes two at most, so at least 166 are left from each row of 168 or more.
+
+Now compare the row of 168 with the row of 156. To each shot at the long row belongs a shot at the short one, with twelve skittles fewer in the longer part, and what remains has the same number both times. It works backwards too. A shot at the row of 156 leaves at least 154, so the longer part has at least 77. That is more than 71, and it keeps its number if one puts twelve in. So from both rows one can reach exactly the same numbers, and the same one is missing. The row of 168 has the number of the row of 156, then 169 has that of 157, and so it goes on without an end.
 
 ![Figure 8. A long row after a shot. If one takes twelve skittles out of the longer part, the numbers stay as they are.](figs/08-en.svg)
 
@@ -128,8 +130,6 @@ Why it is twelve, the proof doesn't say. And not every game is so kind. There ar
 ## The road so far
 
 ![Figure 9. From the shot through the middle to a table that never ends.](figs/09-en.svg)
-
-One skittle and four skittles: if neither person makes a mistake, the winner was decided before the champion had picked them up off the floor. One can find out who it is, but only from the other end, beginning with the row in which nothing stands.
 
 The champion rolled up the paper, put the ball on top of the cupboard so that it would stay there for once, and hung a small sign on the door handle. It said that the champion had a day off tomorrow. The round table would be open all the same. Under it somebody had already written in pencil: and who will sit at it?
 

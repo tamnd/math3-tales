@@ -19,15 +19,15 @@ Một chiếc bàn kê bên cửa sổ phía đông, một chiếc kê bên cử
 
 Ở nhà, bạn chỉ cần hai cái đĩa con và mười hai hạt đậu. Ván đầu cứ đi qua đi lại và trông vào may mắn. Trước ván thứ hai, hãy tự hỏi: nếu chỉ có một bàn thôi thì có dễ chịu hơn không?
 
-## Hai bàn đều đẹp
+## Hai bàn đều thắng
 
-Oliver bảo cả hai bàn cậu đều quen cả rồi. Có một đống sỏi thì cứ viết một dải giấy, bắt đầu từ số 0, và đánh dấu từng số là thế thắng hay thế thua cho người sắp đi (truyện 12.1). Ở bàn trái, 0 và 3 là thế thua. Ở bàn phải, 0 và 4 là thế thua. Nếu mỗi bàn kê trong một phòng riêng thì bàn nào cậu cũng thắng. Ở bàn trái, cậu chỉ cần bốc hai viên để còn lại ba.
+Oliver bảo hai bàn này cậu quen cả rồi. Có một đống sỏi thì cứ viết một dải giấy, bắt đầu từ số 0, và đánh dấu từng số là thế thắng hay thế thua đối với người sắp đi (truyện 12.1). Ở bàn trái, 0 và 3 là thế thua. Ở bàn phải, 0 và 4 là thế thua. Nếu mỗi bàn kê trong một phòng riêng thì bàn nào cậu cũng thắng. Ở bàn trái, cậu chỉ cần bốc hai viên để còn lại ba.
 
-Cậu bốc hai viên ở bàn trái. Ba viên nằm đó, một thế thua cho nhà vô địch. Ít ra là thế, nếu nhà vô địch chịu đi ở bàn ấy. Nhưng nhà vô địch thong thả sang bàn bên kia, bốc ba trong bảy viên. Giờ bên trái còn ba, bên phải còn bốn. Cả hai đống đều là thế thua, và đến lượt Oliver. Cậu bốc hai viên bên trái, nhà vô địch bốc nốt viên cuối ở đó. Cậu bốc một viên bên phải, nhà vô địch bốc nốt ba viên cuối.
+Cậu bốc hai viên ở bàn trái. Ba viên nằm đó là một thế thua, nếu nhà vô địch chịu đi ở bàn ấy. Nhưng nhà vô địch thong thả sang bàn bên kia, bốc ba trong bảy viên. Giờ bên trái còn ba, bên phải còn bốn. Cả hai đống đều là thế thua, và đến lượt Oliver. Cậu bốc hai viên bên trái, nhà vô địch bốc nốt viên cuối ở đó. Cậu bốc một viên bên phải, nhà vô địch bốc nốt ba viên cuối.
 
-![Hình 2. Ván của Oliver. Các con số cho biết số sỏi trên bàn trái và trên bàn phải.](figs/02-vi.svg)
+![Hình 2. Ván của Oliver. Các con số cho biết số sỏi trên bàn trái và trên bàn phải. Cặp ô sẫm nghĩa là cả hai bàn gộp lại là thế thua đối với người sắp đi.](figs/02-vi.svg)
 
-"Thua" nghĩa là: thua cho người phải đi *ở bàn này*. Khi có hai bàn thì chẳng ai phải đi ở bàn này cả. Người ta có thể bỏ sang bàn khác.
+"Thế thua" nghĩa là: ai phải đi *ở bàn này* thì thua. Khi có hai bàn thì chẳng ai bị buộc phải đi ở bàn này. Người ta có thể sang bàn kia.
 
 Vậy các dấu thắng, thua cho ta biết gì về hai bàn gộp lại? Nếu cả hai đống là thế thua thì gộp lại cũng là thế thua. Người này đi ở bàn nào, người kia cứ đáp lại đúng ở bàn ấy, và đi nước cuối ở cả hai bàn. Nếu một bên thắng, một bên thua thì gộp lại là thế thắng, vì ta đi ở bàn thắng và để lại hai thế thua. Còn nếu cả hai bên là thế thắng? Alice tìm những ví dụ nhỏ nhất.
 
@@ -40,11 +40,11 @@ Thắng với thắng gộp lại thì có khi thắng, có khi thua. Hai loại
 
 ## Trông giống cái gì?
 
-Ta đã biết rõ các loại ở những đống sỏi nào rồi nhỉ? Ở những đống được bốc bao nhiêu tùy ý (truyện 12.4). Ở đó loại chính là con số: hai đống triệt tiêu nhau khi bằng nhau, và chỉ khi ấy. Alice bèn thử nói xem mỗi đống sỏi trên hai bàn này trông giống đống nào trong số đó.
+Loại đống sỏi nào thì ta đã hiểu rõ rồi? Loại được bốc bao nhiêu tùy ý (truyện 12.4). Ở đó mỗi con số là một loại riêng: hai đống triệt tiêu nhau khi bằng nhau, và chỉ khi ấy. Alice bèn thử nói xem mỗi đống sỏi trên hai bàn này trông giống đống nào trong số đó.
 
 Một đống như vậy có tính chất gì? Từ đống hai viên, ta đưa được về một hoặc 0. Từ đống năm viên, ta đưa được về bất kỳ số nào trong 4, 3, 2, 1, 0. Ta tới được mọi số nhỏ hơn, nhưng không thể ở yên tại số của mình.
 
-Lấy bàn trái, nơi được bốc một hoặc hai viên. Bàn trống trông như một đống rỗng, nên nó mang số 0. Từ một viên chỉ tới được 0, nên nó trông như đống một viên: số 1. Từ hai viên tới được 0 và 1. Vậy nó mang số 2. Còn từ ba viên? Từ đó tới được đống hai viên và đống một viên. Hai đống ấy mang số 2 và số 1, còn số 0 thì thiếu. Không có đống nào của trò Nim như vậy cả. Nhưng đống ba viên được đánh dấu gì? Nó là thế thua, giống bàn trống. Nó có ba viên sỏi mà trông như chẳng có gì. Alice cho nó số 0.
+Lấy bàn trái, nơi được bốc một hoặc hai viên. Bàn trống trông như một đống rỗng, nên nó mang số 0. Từ một viên chỉ tới được 0, nên nó trông như đống một viên: số 1. Từ hai viên tới được 0 và 1. Vậy nó mang số 2. Còn từ ba viên? Từ đó tới được đống hai viên và đống một viên. Hai đống ấy mang số 2 và số 1, còn số 0 thì thiếu. Trong trò Nim, đống nào không có nước đi tới 0? Chỉ có đống rỗng. Vậy đống ba viên trông như một đống rỗng, và Alice cho nó mang số 0. Điều này khớp với dấu của nó, vì đó là thế thua, giống như bàn trống.
 
 Bây giờ có thể nói quy tắc trong một câu. Hãy nhìn số của mọi thế mà một nước đi tới được. **Số của một thế** là số tự nhiên nhỏ nhất còn thiếu trong những số ấy.
 
@@ -55,8 +55,8 @@ Bây giờ có thể nói quy tắc trong một câu. Hãy nhìn số của mọ
 
 | Hỏi từng đống nhỏ quanh tôi:
 | Bạn mang số mấy? Ba nơi trả lời.
-| Một xưng, ba nói, 0 cười,
-| Số hai chưa có ai ngồi, phần tôi.
+| Có 0, có một, ba rồi,
+| Số hai còn trống, tôi ngồi vào đây.
 :::
 
 Việc còn lại trôi chảy. Từ bốn viên tới được đống 3 và đống 2, mang số 0 và 2, vậy đống 4 mang số 1. Từ năm viên tới được đống 4 và đống 3, mang số 1 và 0, vậy đống 5 mang số 2. Ở bàn phải còn được bốc cả ba viên. Bạn hãy tự viết số cho các đống từ 0 tới 7 viên trước khi nhìn hình.
@@ -67,15 +67,15 @@ Bên trái, các số lặp lại 0, 1, 2 mãi. Bên phải là 0, 1, 2, 3. Đ�
 
 ## Vì sao lại là số nhỏ nhất?
 
-Trông nó như một quy tắc ai đó nghĩ ra lúc ăn sáng. Nhưng số nhỏ nhất còn thiếu có hai tính chất, và ta chỉ cần có thế.
+Số nhỏ nhất còn thiếu có hai tính chất, và ta chỉ cần có thế.
 
-Thứ nhất, không ai ở yên được. Chính con số ấy thiếu trong những số tới được, nên nước đi nào cũng làm nó đổi. Thứ hai, muốn xuống tới đâu cũng được. Những số nhỏ hơn *không* thiếu, nên số nào trong đó cũng có một nước đi tới.
+Thứ nhất, không ai ở yên được. Chính con số ấy thiếu trong những số tới được, nên nước đi nào cũng làm nó đổi. Thứ hai, muốn xuống tới đâu cũng được. Những số nhỏ hơn *không* thiếu, nên có nước đi tới bất kỳ số nào trong đó.
 
 Từ đây thấy ngay số 0 nghĩa là gì. Từ một thế mang số 0, không nước nào dẫn tới một thế khác cũng mang số 0. Từ một thế mang số khác 0 luôn có nước dẫn tới số 0, vì 0 nhỏ hơn nên không thể thiếu. Còn khi không đi được nữa thì chẳng tới được số nào, số 0 thiếu, và thế ấy mang số 0. Đó chính là hai câu mà ta đã dùng để đánh dấu thắng, thua. **Số 0 nghĩa là thế thua**, mọi số khác nghĩa là thế thắng.
 
 Giờ tới hai bàn. Giả sử hai bàn mang cùng một số và đến lượt nhà vô địch. Nhà vô địch tới một bàn, mà không ai ở yên được, nên số ở đó phải đổi. Có hai trường hợp.
 
-Số ấy nhỏ đi. Khi đó ta sang bàn kia và đi xuống đúng số ấy, vì ở đó nó không thiếu. Hai số lại bằng nhau.
+Số ấy nhỏ đi. Khi đó bàn kia mang số lớn hơn, nên từ đó có nước đi tới mọi số nhỏ hơn. Ta sang bàn kia và đi xuống đúng số ấy. Hai số lại bằng nhau.
 
 Số ấy lớn lên. Chuyện này có thật: ở bàn trái, từ đống 3 viên mang số 0 có thể tới đống 2 viên mang số 2. Khi đó ta ở lại chính bàn ấy. Số cũ nhỏ hơn số mới, nên có một nước đi trở về nó. Sỏi thì không quay lại, nhưng con số thì quay lại.
 
@@ -83,7 +83,7 @@ Số ấy lớn lên. Chuyện này có thật: ở bàn trái, từ đống 3 v
 
 Vậy sau mỗi nước của ta, hai số lại bằng nhau, sỏi mỗi lúc một ít, và nước cuối cùng là của ta. Hai trò chơi mang số bằng nhau gộp lại là thế thua. Còn nếu hai số khác nhau? Ta đi từ số lớn xuống bằng số nhỏ, và từ đó trở đi ta là người đáp lại. Hai trò chơi mang số khác nhau gộp lại là thế thắng.
 
-## Năm câu đáp lại
+## Năm nước đáp
 
 Bên trái số 2, bên phải số 3. Alice phải đi từ ba xuống hai, nên cô bốc một trong bảy viên. Trên hai bàn còn 5 và 6 viên, đều mang số 2. Từ đây nhà vô địch có năm nước đi.
 
@@ -101,17 +101,21 @@ Nước đầu tiên của cô không có lựa chọn thứ hai. Ở bàn trái
 
 ![Hình 6. Mọi thế có nhiều nhất 5 viên bên trái và 7 viên bên phải. Trong mỗi ô ghi hai số của hai bàn. Ô nào có hai số bằng nhau thì màu sẫm. Vòng tròn là lúc bắt đầu, mũi tên là nước đầu tiên của Alice.](figs/06-vi.svg)
 
-Nếu có bàn thứ ba, hay bàn thứ mười? Khi ấy các con số hoạt động như những đống ba, bốn, năm viên. Ta chia mỗi số thành nhóm 4, 2, 1, và nhóm nào cũng phải có bạn (truyện 12.4). Ai đi xuống thì đó là một nước bốc sỏi, và ta đáp lại như ở đó. Ai đi lên thì ta đưa con số trở về. Còn nước sửa của ta thì luôn đi xuống, nên chẳng có gì cản. Điều này cũng giải thích ba đống 1, 1 và 3 viên khi chỉ được bốc nhiều nhất hai viên. Số của chúng là 1, 1 và 0, mà 1 với 1 thì triệt tiêu nhau.
+Nếu có bàn thứ ba, hay bàn thứ mười? Khi ấy các con số hoạt động như những đống ba, bốn, năm viên. Ta chia mỗi số thành nhóm 4, 2, 1, và nhóm nào cũng phải có đôi (truyện 12.4). Ai đi xuống thì đó là một nước bốc sỏi, và ta đáp lại như ở đó. Ai đi lên thì ta đưa con số trở về. Còn nước sửa của ta thì luôn đi xuống, nên chẳng có gì cản. Điều này cũng giải thích ba đống 1, 1 và 3 viên khi chỉ được bốc nhiều nhất hai viên. Số của chúng là 1, 1 và 0, mà 1 với 1 thì triệt tiêu nhau.
 
-Nhiều trò chơi gộp lại cũng là một trò chơi, nên nó cũng phải có một số. Số nào? Alice đặt thêm một đống sỏi cạnh hai bàn, loại được bốc tùy ý, và hỏi đống ấy phải to bao nhiêu để triệt tiêu cả hai. Với hai số 2 và 3, đó là đống một viên. Khi ấy bàn thứ nhất có nhóm 2, bàn thứ hai có nhóm 2 và nhóm 1, đống sỏi có nhóm 1, và nhóm nào cũng có bạn. Mà một đống sỏi chỉ triệt tiêu thứ gì mang cùng số với nó. Vậy hai bàn gộp lại mang số 1, và đó là $2\oplus 3$, tổng Nim của hai số.
+Nhiều trò chơi gộp lại cũng là một trò chơi, nên nó cũng phải có một số. Hãy lấy bàn trái một viên, mang số 1, và bàn phải hai viên, mang số 2. Một nước đi dẫn tới 0 và 2, tới 1 và 1, hoặc tới 1 và 0. Khi một bàn trống thì chỉ còn tính bàn kia, nên thế đầu mang số 2 và thế cuối mang số 1. Ở thế giữa, hai số bằng nhau, nên cả hai bàn gộp lại mang số 0. Trong các số 2, 0 và 1, số nhỏ nhất còn thiếu là 3. Vậy hai bàn này gộp lại mang số 3, và đó là $1\oplus 2$, tổng Nim của hai số (truyện 12.4).
+
+Đây không phải chuyện tình cờ. Hãy đặt thêm một đống ba viên, loại được bốc tùy ý, cạnh hai bàn ấy. Các nhóm là 1, rồi 2, rồi 2 và 1, nhóm nào cũng có đôi, nên cả ba gộp lại là thế thua. Mà một đống sỏi chỉ triệt tiêu thứ gì mang cùng số với nó. Cũng như vậy, hai số 2 và 3 của hai bàn trong truyện cho $2\oplus 3=1$.
 
 ## Khi người đi sau cùng lại thua
 
 Dấu hiệu của cách làm này là một trò chơi tách ra thành nhiều phần, không phần nào ảnh hưởng tới phần khác. Nhưng dòng cuối của bảng luật thì phải đọc thật kỹ.
 
-Giả sử ai đi nước cuối cùng thì *thua*. Mỗi bàn có một viên: bạn bốc một, người kia phải bốc viên cuối và thua. Vậy thế này giờ là thế thắng. Còn mỗi bàn hai viên thì, đi qua mọi trường hợp, lại là thế thua. Ở thế đầu, hai số là 1 và 1, ở thế sau là 2 và 2. Cả hai lần chúng bằng nhau, mà kết quả thì khác. Với luật này, chỉ nhìn các con số thì không quyết định được gì.
+Giả sử ai đi nước cuối cùng thì *thua*. Mỗi bàn có một viên: bạn bốc một, người kia phải bốc viên cuối và thua. Hai số bằng nhau, vậy mà thế này giờ là thế thắng.
 
-Chúng cũng không giúp được khi hai người có những nước đi khác nhau, như trong cờ vua, một bên đi quân trắng, một bên đi quân đen. Các con số chỉ hỏi *ta* tới được đâu. Ở đó thì còn phải hỏi ta là ai.
+Có thể tìm một quy tắc khác cho các con số không? Không có quy tắc nào dùng được cho mọi trò chơi. Trong truyện sau (truyện 12.6), từ một hàng con ky, mỗi lượt ta lấy đi một con, hoặc hai con đứng sát nhau. Ở đó hàng 4 con và hàng 8 con đều mang số 1. Nhưng nếu ai đi nước cuối thì thua, hàng 4 con là thế thua: bạn lấy kiểu gì thì người kia cũng có cách để lại cho bạn đúng một con. Còn hàng 8 con là thế thắng, vì bạn có thể để lại hai hàng ba con. (Chỗ này ta nhờ máy tính đi qua mọi trường hợp.) Cùng một số mà hai kết quả khác nhau.
+
+Các con số cũng không giúp được khi hai người có những nước đi khác nhau, như trong cờ vua, một bên đi quân trắng, một bên đi quân đen. Các con số chỉ cho biết từ một thế *có thể* tới được đâu. Với cờ vua thì còn phải hỏi ta cầm quân trắng hay quân đen.
 
 ## Con đường đã đi
 
@@ -119,19 +123,19 @@ Chúng cũng không giúp được khi hai người có những nước đi khá
 
 Cuối cùng có mười bảy cái ghế nằm bên cửa sổ phía tây, bên cửa sổ phía đông không còn cái nào. Ở đó chỉ còn giáo sư vẫn ngồi trên bậu cửa. Suốt buổi ông chẳng chạy lần nào, vì theo ông, ngồi ở phía đông cũng tính ra được phía tây sắp có chuyện gì.
 
-Nhà vô địch khiêng hai chiếc bàn nhỏ đi rồi mang về một cái giỏ. Trong giỏ có mười một con ky và một quả bóng. Họ dựng mấy con thành một hàng trên sàn. Mỗi lượt được đánh đổ một con ky, hoặc hai con đứng sát nhau. Nhưng nếu quả bóng lăn vào giữa hàng thì sau đó thành hai hàng. Lúc ấy còn là một trò chơi nữa không?
+Nhà vô địch khiêng hai chiếc bàn nhỏ đi rồi mang về một cái giỏ. Trong giỏ có mười một con ky và một quả bóng. Họ dựng mấy con thành một hàng trên sàn. Mỗi lượt được đánh đổ một con ky, hoặc hai con đứng sát nhau. Nhưng nếu quả bóng lăn vào giữa hàng thì sau đó thành hai hàng. Lúc ấy là một trò chơi hay hai trò chơi?
 
 ## Bí mật toán học
 
-> **Số của một thế.** Trong trò chơi hai người có cùng các nước đi, ai đi nước cuối cùng thì thắng, mỗi thế được gắn với số nhỏ nhất trong các số $0,1,2,\dots$ mà không nước đi nào từ đó tới được. Số ấy gọi là **số Grundy**. Số tự nhiên nhỏ nhất còn thiếu được viết là $\operatorname{mex}$, chẳng hạn $\operatorname{mex}\{0,1,3\}=2$.
+> **Số của một thế.** Trong trò chơi mà hai người có cùng các nước đi (impartial), ai đi nước cuối cùng thì thắng, mỗi thế được gắn với số nhỏ nhất trong các số $0,1,2,\dots$ mà không nước đi nào từ đó tới được. Số ấy gọi là **số Grundy**, còn gọi là số Sprague-Grundy. Số tự nhiên nhỏ nhất còn thiếu được viết là $\operatorname{mex}$, chẳng hạn $\operatorname{mex}\{0,1,3\}=2$.
 >
-> **Số 0.** Một thế là thế thua cho người sắp đi khi và chỉ khi số của nó bằng 0.
+> **Số 0.** Một thế là thế thua đối với người sắp đi khi và chỉ khi số của thế ấy bằng 0.
 >
-> **Nhiều trò chơi cùng lúc.** Mỗi lượt chọn một trò và đi một nước ở đó. Nếu hai trò mang số $a$ và $b$ thì gộp lại chúng mang số $a\oplus b$. Vậy hai trò gộp lại là thế thua khi và chỉ khi $a=b$.
+> **Nhiều trò chơi cùng lúc.** Mỗi lượt chọn một trò và đi một nước ở đó. Nếu hai trò mang số $a$ và $b$ thì gộp lại chúng mang số $a\oplus b$. Vậy hai trò gộp lại là thế thua khi và chỉ khi $a=b$. Đó là **định lý Sprague và Grundy**.
 >
 > **Hai chiếc bàn.** Bên trái bốc 1 hoặc 2 viên, số của đống là số dư khi chia cho 3. Bên phải bốc 1, 2 hoặc 3 viên, số của đống là số dư khi chia cho 4. Với 5 và 7 viên, hai số là 2 và 3, và nước thắng duy nhất biến 7 thành 6.
 
-Cách đọc các ký hiệu: trong dấu ngoặc nhọn là những số tới được. Nếu trong đó trống thì mex bằng 0. Ký hiệu $\oplus$ là tổng Nim ở truyện 12.4: chia hai số thành nhóm $1,2,4,\dots$ rồi giữ lại những nhóm không có bạn.
+Cách đọc các ký hiệu: trong dấu ngoặc nhọn là những số tới được. Nếu trong đó trống thì mex bằng 0. Ký hiệu $\oplus$ là tổng Nim ở truyện 12.4: chia hai số thành nhóm $1,2,4,\dots$ rồi giữ lại những nhóm không có đôi.
 
 ## Sổ tay của Alice
 
@@ -148,10 +152,10 @@ Cách đọc các ký hiệu: trong dấu ngoặc nhọn là những số tới 
 
 1. Trong các số 0, 2, 3 thì số tự nhiên nhỏ nhất còn thiếu là số nào? Còn trong các số 1, 2?
 2. Bên trái có 10 viên, bên phải có 11 viên, luật như trong truyện. Nước đầu tiên của bạn là gì?
-3. Có thêm bàn thứ ba với một đống 5 viên, mỗi lần bốc một hoặc hai viên như ở bàn trái. Đến lượt bạn với 5, 7 và 5. Nước nào thắng mà chẳng cần tính gì?
+3. Có thêm bàn thứ ba với một đống 5 viên, mỗi lần bốc một hoặc hai viên như ở bàn trái. Đến lượt bạn với 5, 7 và 5. Có một nước thắng mà chẳng cần tính gì. Đó là nước nào?
 
 ::: {.answers}
-**Lời giải.** 1. Là số 1, và ở trường hợp sau là số 0. 2. Số dư của 10 khi chia cho 3 là 1, số dư của 11 khi chia cho 4 là 3. Vậy bên phải bạn đi từ 3 xuống 1, tức là bốc hai viên. Ở đó còn chín viên, số dư là 1. 3. Hai đống 5 viên mang cùng một số nên triệt tiêu nhau. Chỉ còn bàn phải là đáng kể, và bạn đưa số của nó về 0: bốc ba viên, còn lại bốn.
+**Lời giải.** 1. Là số 1, và ở trường hợp sau là số 0. 2. Số dư của 10 khi chia cho 3 là 1, số dư của 11 khi chia cho 4 là 3. Vậy bên phải bạn đi từ 3 xuống 1, tức là bốc hai viên. Ở đó còn chín viên, số dư là 1. 3. Hai đống 5 viên mang cùng một số nên triệt tiêu nhau. Chỉ còn bàn phải là đáng kể, và bạn đưa số của nó về 0: bốc ba viên, còn lại bốn. (Bốc một viên ở một đống 5 viên cũng thắng, nhưng khi ấy phải chia nhóm các số 1, 3 và 2.)
 :::
 
 ## Ghi chú lịch sử
@@ -160,6 +164,6 @@ Cách đọc các ký hiệu: trong dấu ngoặc nhọn là những số tới 
 
 *Nguồn: R. Sprague, "Über mathematische Kampfspiele", Tohoku Mathematical Journal 41, 1935; Eric W. Weisstein, "Nim-Value", MathWorld.*
 
-**Nhà vô địch thế giới thích chơi sỏi.** Emanuel Lasker là nhà vô địch cờ vua thế giới từ năm 1894 tới năm 1921, và ông cũng là nhà toán học. Năm 1931 ông viết một cuốn sách về các trò chơi trên bàn cờ của nhiều dân tộc. Sprague lấy từ cuốn sách ấy các từ chỉ thế thắng và thế thua. Ông cũng xét một trò của Lasker. Trò ấy chơi với các đống sỏi như trò Nim, nhưng thay vì bốc sỏi thì được phép chia một đống làm hai. Nhờ các hạng, Sprague nói được mỗi đống đáng giá bao nhiêu.
+**Nhà vô địch thế giới thích chơi sỏi.** Emanuel Lasker là nhà vô địch cờ vua thế giới từ năm 1894 tới năm 1921, và ông cũng là nhà toán học. Năm 1931 ông viết một cuốn sách về các trò chơi trên bàn cờ của nhiều dân tộc. Sprague lấy từ cuốn sách ấy các từ chỉ thế thắng và thế thua. Ông cũng xét một trò của Lasker. Trò ấy chơi với các đống sỏi như trò Nim, và mỗi lượt hoặc bốc sỏi ở một đống, hoặc chia một đống làm hai. Nhờ các hạng, Sprague nói được mỗi đống đáng giá bao nhiêu.
 
 *Nguồn: R. Sprague, như trên; J. J. O'Connor và E. F. Robertson, "Emanuel Lasker", MacTutor History of Mathematics Archive.*

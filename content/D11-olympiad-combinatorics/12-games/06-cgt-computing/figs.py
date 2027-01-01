@@ -25,7 +25,7 @@ TEXT = {
         road=[('Lăn vào giữa', 'năm và năm, rồi bắt chước'), ('Một và bốn', 'không có gì để bắt chước'), ('Hai hàng, hai trò', 'mỗi hàng một số'), ('Bảng số', 'từ 0 tới mười một'), ('Hai số bằng nhau', 'để lại 3 và 6 cũng thắng'), ('Cuộn giấy', 'mười hai, từ 71 trở đi')],
         titles=['Bên trái là căn phòng tròn nhìn từ trên xuống với đường đi của quả bóng, bên phải là mười một con ky đứng thành hàng và nhà vô địch cầm bóng',
                 'Hàng mười một con đổ con thứ sáu, còn 5 và 5; hàng mười con đổ hai con ở giữa, còn 4 và 4',
-                'Năm cột: Oliver để lại 4, hoặc 1 và 3, hoặc 1, 1 và 2, hoặc 1 và 2, hoặc 1, 1 và 1; sau câu đáp lần nào cũng còn 1 và 1',
+                'Năm cột: Oliver để lại 4, hoặc 1 và 3, hoặc 1, 1 và 2, hoặc 1 và 2, hoặc 1, 1 và 1; sau nước đáp lần nào cũng còn 1 và 1',
                 'Bốn cách lăn vào hàng bốn con, với các số 3, 3, 2 và 0',
                 'Các số 0, 1, 2, 3, 1, 4, 3, 2, 1, 4, 2, 6 của các hàng từ 0 tới 11 con',
                 'Bốn cách lăn vào hàng mười một con: còn 5 và 5, 3 và 6, 2 và 7, 1 và 8, lần nào hai số cũng bằng nhau',
@@ -180,6 +180,8 @@ def roll(t, num):
     s = Sheet(700, 336)
     u, h, x0, y0 = 46, 32, 112, 56
     s.text(20, 24, t['start'], GREY, at='start', size=15, bold=True)
+    for r in range(PERIOD):
+        s.text(x0 + u * (r + .5), y0 - 9, f'+{r}', GREY, size=16, bold=True)
     for i in range(8):
         s.text(x0 - 34, y0 + h * i + 22, PERIOD * i, GREY, size=17, bold=True)
         for r in range(PERIOD):

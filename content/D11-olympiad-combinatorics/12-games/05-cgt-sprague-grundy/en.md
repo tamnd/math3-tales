@@ -25,7 +25,7 @@ Oliver said that he knew both tables already. For a pile one writes a strip of p
 
 He took two on the left. Three pebbles lay there, and that was bad for the champion. At least it would have been if the champion had moved there. They went to the other table instead and took three from the seven. Now there were three on the left and four on the right. Both piles were bad, and it was Oliver's turn. He took two on the left, the champion took the last one there. He took one on the right, and the champion took the last three.
 
-![Figure 2. Oliver's game. The numbers show the pebbles on the left and on the right table.](figs/02-en.svg)
+![Figure 2. Oliver's game. The numbers show the pebbles on the left and on the right table. Dark boxes mean that both tables together are bad for the person who has to move now.](figs/02-en.svg)
 
 "Bad" means: bad for the person who has to move *here*. With two tables nobody has to move here. One can go away.
 
@@ -44,7 +44,7 @@ With which kind of pile does one know this already? With the heaps from which on
 
 What does such a heap do? From a heap of two you can make one or zero, and from a heap of five each of the numbers 4, 3, 2, 1, 0. You can reach every smaller number, and you can't stay at your own.
 
-Take the left table, where one takes one or two. The empty table looks like an empty heap, so it gets the number 0. From one pebble you can reach only 0, so it looks like a heap of one: number 1. From two pebbles you can reach 0 and 1. That gives number 2. And from three? You can reach the piles of two and of one. They have the numbers 2 and 1, but the number 0 is missing. No heap does that. But which mark does the pile of three have? It is bad, like the empty table. It has three pebbles and still looks like nothing at all. Alice gave it the number 0.
+Take the left table, where one takes one or two. The empty table looks like an empty heap, so it gets the number 0. From one pebble you can reach only 0, so it looks like a heap of one: number 1. From two pebbles you can reach 0 and 1. That gives number 2. And from three? You can reach the piles of two and of one. They have the numbers 2 and 1, but the number 0 is missing. Which heap has no move to 0? Only the empty one. So the pile of three looks like an empty heap, and Alice gave it the number 0. This fits with its mark, for it is bad, like the empty table.
 
 Now the rule could be said in one sentence. Look at the numbers of all positions that one move can reach. The **number of the position** is the smallest one that is missing there.
 
@@ -53,12 +53,11 @@ Now the rule could be said in one sentence. Look at the numbers of all positions
 ::: {.verse}
 **What the Piles Said**
 
-| I asked the piles that I can reach
-| What numbers they had got.
-| The first said one, the next said three,
-| The last one whispered nought.
-| The smallest one nobody said was two,
-| And so I took it. It will do.
+| I asked the piles one move from me:
+| What numbers may you be?
+| The first said nought, the next said three,
+| The last said one. So two is free,
+| The smallest, and it goes to me.
 :::
 
 It went on quickly. From four pebbles one reaches the piles of 3 and 2 with the numbers 0 and 2, so the pile of 4 has number 1. From five one reaches the piles of 4 and 3 with 1 and 0, so the pile of 5 has number 2. For the right table one may take three as well. Write down the numbers from 0 to 7 yourself before you look at the picture.
@@ -69,7 +68,7 @@ On the left the numbers go 0, 1, 2 round and round, on the right 0, 1, 2, 3. The
 
 ## Why just the smallest one?
 
-It looks like a rule that somebody made up over breakfast. But the smallest missing number has two properties, and we need nothing more.
+The smallest missing number has two properties, and we need nothing more.
 
 First, nobody can stay. The number itself is missing among those that one can reach, so each move changes it. Second, one can go down as one likes. Every smaller number is *not* missing, so there is a move to it.
 
@@ -105,15 +104,19 @@ For her first move there was no second choice. On the left table no pile has the
 
 And a third table, or a tenth? Then the numbers behave like the heaps of three, four and five. Each number is laid in groups of 4, 2 and 1, and everything must have a partner (12.4). If somebody goes down, this is a move with a heap, and you answer as there. If somebody goes up, you bring the number back. And the move that mends always goes down, so nothing stands in its way. This also explains the heaps of 1, 1 and 3 from which one may take at most two pebbles. Their numbers are 1, 1 and 0, and 1 and 1 cancel.
 
-Several games together are again a game, and it must have a number too. Which? Alice put a heap beside the two tables and asked how large it must be to cancel both. For the numbers 2 and 3 it is a heap of 1. The groups are then 2 at the first table, 2 and 1 at the second, and 1 in the heap, and each has a partner. But a heap cancels only what has the same number. So the two tables together have the number 1, and that is $2\oplus 3$, the sum without carrying.
+Several games together are again a game, and it must have a number too. Take one pebble on the left, number 1, and two on the right, number 2. One move leads to 0 and 2, to 1 and 1 or to 1 and 0. Where one table is empty, only the other one counts, so the first has the number 2 and the last has the number 1. In the middle the numbers are equal, and that is 0. Among 2, 0 and 1 the smallest missing number is 3. So both together have the number 3, and that is $1\oplus 2$, the sum without carrying (12.4).
+
+It is no accident. Put a heap of 3 beside these two tables. The groups are 1, then 2, then 2 and 1, and each has a partner, so all three together are bad. But a heap cancels only what has the same number. In the same way the numbers 2 and 3 of our two tables give $2\oplus 3=1$.
 
 ## When the last move loses
 
 The sign for all this is a game that falls into parts, and no part has an effect on another. But one should read the last line of the rules carefully.
 
-Suppose the person who makes the last move of all *loses*. One pebble on each table: you take one, the other person has to take the last and loses. This position is good now. Two pebbles on each table: going through all cases shows that this one is bad. In the first the numbers are 1 and 1, in the second 2 and 2. They are equal both times, and the result isn't. Under this rule the numbers alone decide nothing.
+Suppose the person who makes the last move of all *loses*. One pebble on each table: you take one, the other person has to take the last and loses. The numbers are equal, and still this position is good now.
 
-They don't help either if the two people have different moves, as in chess, where one moves the white pieces and the other the black ones. The numbers ask only what *one* can reach. There it depends on who it is.
+Could there be another rule for the numbers? Not one for all games. In the next tale (12.6) one takes from a row of skittles a single one, or two that stand side by side. A row of 4 and a row of 8 both have the number 1 there. But if the last move loses, the row of 4 is bad: whatever you take, the other person can leave you a single skittle. The row of 8 is good, for you can leave two rows of three. (For this we let a computer go through all cases.) The same number, and two different results.
+
+The numbers don't help either if the two people have different moves, as in chess, where one moves the white pieces and the other the black ones. The numbers ask only what *one* can reach. There it depends on who it is.
 
 ## The road so far
 
@@ -129,7 +132,7 @@ The champion carried the two small tables out and came back with a basket. In it
 >
 > **Number 0.** A position is bad for the person who has to move exactly when its number is 0.
 >
-> **Several games at once.** In each turn one chooses one of the games and moves there. If two games have the numbers $a$ and $b$, both together have the number $a\oplus b$. So two games are bad together exactly when $a=b$.
+> **Several games at once.** In each turn one chooses one of the games and moves there. If two games have the numbers $a$ and $b$, both together have the number $a\oplus b$. So two games are bad together exactly when $a=b$. This is the **theorem of Sprague and Grundy**.
 >
 > **The two tables.** From the left pile one takes 1 or 2, and its number is the remainder by 3. From the right pile one takes 1, 2 or 3, and its number is the remainder by 4. For 5 and 7 the numbers are 2 and 3, and the only winning move makes 7 into 6.
 
@@ -150,10 +153,10 @@ How to read the signs: in the curly brackets stand the numbers that one can reac
 
 1. Which is the smallest missing number among 0, 2, 3? And among 1, 2?
 2. On the left lie 10 pebbles and on the right 11, with the same rules as in the tale. What is your first move?
-3. At a third table stands a pile of 5 pebbles, and there one takes one or two, as on the left. Now it is your turn with 5, 7 and 5. Which move wins without any calculation?
+3. At a third table stands a pile of 5 pebbles, and there one takes one or two, as on the left. Now it is your turn with 5, 7 and 5. One winning move needs no calculation. Which one?
 
 ::: {.answers}
-**Answers.** 1. It is 1, and in the second case it is 0. 2. The remainder of 10 by 3 is 1, the remainder of 11 by 4 is 3. So you go down from 3 to 1 on the right and take two pebbles. Nine are left there, with the remainder 1. 3. The two piles of 5 have the same number and cancel. So only the right table counts, and you make its number 0: take three, and four pebbles are left.
+**Answers.** 1. It is 1, and in the second case it is 0. 2. The remainder of 10 by 3 is 1, the remainder of 11 by 4 is 3. So you go down from 3 to 1 on the right and take two pebbles. Nine are left there, with the remainder 1. 3. The two piles of 5 have the same number and cancel. So only the right table counts, and you make its number 0: take three, and four pebbles are left. (To take one pebble from a pile of 5 wins too, but there you have to lay out the groups of 1, 3 and 2.)
 :::
 
 ## History notes
@@ -162,6 +165,6 @@ How to read the signs: in the curly brackets stand the numbers that one can reac
 
 *Source: R. Sprague, "Über mathematische Kampfspiele", Tohoku Mathematical Journal 41, 1935; Eric W. Weisstein, "Nim-Value", MathWorld.*
 
-**The world champion who liked pebbles.** Emanuel Lasker was world champion in chess from 1894 to 1921, and he was a mathematician as well. In 1931 he wrote a book about the board games of the peoples. From this book Sprague took the words for winning and losing positions. He also treated a game of Lasker's. It is played with heaps like Nim, but instead of taking pebbles one may divide a heap into two. With the ranks Sprague could say for each heap what it is worth.
+**The world champion who liked pebbles.** Emanuel Lasker was world champion in chess from 1894 to 1921, and he was a mathematician as well. In 1931 he wrote a book about the board games of the peoples. From this book Sprague took the words for winning and losing positions. He also treated a game of Lasker's. It is played with heaps like Nim, and in each turn you either take pebbles from a heap or divide a heap into two. With the ranks Sprague could say for each heap what it is worth.
 
 *Source: R. Sprague, as above; J. J. O'Connor and E. F. Robertson, "Emanuel Lasker", MacTutor History of Mathematics Archive.*

@@ -19,7 +19,7 @@ Mười một con ky đứng thành một hàng, sát nhau tới mức quả bó
 
 ![Hình 1. Mười một con ky và đường đi của quả bóng: xuyên qua hàng, men theo tường, rồi trở về.](figs/01-vi.svg)
 
-Ở nhà, chỉ cần mười một cái nắp bút, còn ngón tay thì làm quả bóng. Hãy chơi vài ván với mười một con, rồi với một số con ky tùy bạn chọn. Có độ dài nào khiến bạn không muốn đi trước không?
+Ở nhà, chỉ cần mười một cái nắp bút, còn ngón tay thì làm quả bóng. Hãy chơi vài ván với mười một con, rồi với một số con ky tùy bạn chọn. Có hàng nào mà bạn muốn nhường người kia đi trước không?
 
 ## Lăn vào chính giữa
 
@@ -29,9 +29,9 @@ Nếu số ky là số chẵn thì không có con nào đứng chính giữa. Nh
 
 ![Hình 2. Lượt lăn đầu tiên trúng vào giữa. Hàng mười một con thì đổ một, hàng mười con thì đổ hai. Còn lại hai hàng bằng nhau.](figs/02-vi.svg)
 
-Vậy một hàng ky, dù dài bao nhiêu, cũng là thế thắng cho người đi trước. Câu ấy nói về mọi độ dài cùng một lúc, và cả trò chơi dường như đã xong sau năm phút.
+Vậy một hàng ky, dù dài bao nhiêu, cũng là thế thắng đối với người đi trước. Câu ấy nói về mọi độ dài cùng một lúc, và cả trò chơi dường như đã xong sau năm phút.
 
-Nhà vô địch quỳ xuống dựng lại ky, lần này thành hai hàng: một con đứng riêng, rồi một khoảng trống rộng, rồi bốn con. Nhà vô địch đứng lên hơi muộn. Quả bóng đang đi vòng thứ hai quanh phòng, đâm vào đúng khoeo chân, và nhà vô địch ngồi bệt xuống cả năm con ky. Nhà vô địch xin lỗi từng con một, rồi dựng lại từ trái sang phải.
+Nhà vô địch quỳ xuống dựng lại ky, lần này thành hai hàng: một con đứng riêng, rồi một khoảng trống rộng, rồi bốn con. Quả bóng lúc ấy vẫn đang lăn vòng thứ hai quanh phòng. Nó đâm đúng vào khoeo chân người dựng ky, thế là người ấy ngồi bệt xuống cả năm con, xin lỗi từng con một rồi dựng lại từ đầu.
 
 ## Một và bốn
 
@@ -49,13 +49,13 @@ Cậu chỉ có thể để lại năm thế, nếu coi hai cách lăn đối x�
 | 1 và 2 | một trong hai con | 1 và 1 |
 | 1, 1 và 1 | một con | 1 và 1 |
 
-![Hình 3. Một hàng 1 con và một hàng 4 con. Dòng trên là năm thế Oliver có thể để lại, dòng dưới là câu đáp của nhà vô địch. Lần nào cũng như nhau.](figs/03-vi.svg)
+![Hình 3. Một hàng 1 con và một hàng 4 con. Dòng trên là năm thế Oliver có thể để lại, dòng dưới là nước đáp của nhà vô địch. Lần nào cũng như nhau.](figs/03-vi.svg)
 
-Vậy một và bốn gộp lại là thế thua cho người sắp đi. Hai hàng ấy triệt tiêu nhau, dù trông chẳng giống nhau. Hẳn chúng phải bằng nhau ở điểm nào đó, và điểm đó không phải là độ dài.
+Vậy một và bốn gộp lại là thế thua đối với người sắp đi. Hai hàng ấy triệt tiêu nhau, dù trông chẳng giống nhau. Hẳn chúng phải bằng nhau ở điểm nào đó, và điểm đó không phải là độ dài.
 
 ## Mỗi hàng một con số
 
-Bóng không với qua được chỗ trống. Bên này xảy ra chuyện gì, bên kia chẳng hề hấn gì. Vậy hai hàng ky là hai trò chơi cùng một lúc, y như hai chiếc bàn (truyện 12.5). Ở đó, mỗi thế có một số: số tự nhiên nhỏ nhất mà không nước đi nào tới được. Số 0 nghĩa là thế thua. Nhiều trò chơi gộp lại thì mang số là tổng Nim của các số: ta chia mỗi số thành nhóm 4, 2, 1 rồi giữ lại những nhóm không có bạn (truyện 12.4).
+Bóng không với qua được chỗ trống. Bên này xảy ra chuyện gì, bên kia chẳng hề hấn gì. Vậy hai hàng ky là hai trò chơi cùng một lúc, y như hai chiếc bàn (truyện 12.5). Ở đó, mỗi thế có một số: số tự nhiên nhỏ nhất mà không nước đi nào tới được. Số 0 nghĩa là thế thua. Nhiều trò chơi gộp lại thì mang số là tổng Nim của các số: ta chia mỗi số thành nhóm 4, 2, 1 rồi giữ lại những nhóm không có đôi (truyện 12.4).
 
 Điều mới là ở đây *một* trò chơi có thể tách thành hai. Lăn vào một hàng, có khi còn lại hai hàng. Nhưng điều ấy không gây khó gì, vì ta đã biết hai hàng gộp lại mang số mấy. Ta chỉ cần biết trước số của những hàng ngắn hơn. Vậy hãy bắt đầu từ hàng chẳng có con ky nào.
 
@@ -65,9 +65,9 @@ Tới đây, con số đúng bằng độ dài, và ai cũng tưởng tiếp the
 
 | Bóng trúng | Còn lại | Các số | Gộp lại |
 |---|---|---|---|
-| một con ngoài cùng | 3 | 3 | 3 |
+| một con ở đầu hàng | 3 | 3 | 3 |
 | một con bên trong | 1 và 2 | 1 và 2 | 3 |
-| hai con ngoài cùng | 2 | 2 | 2 |
+| hai con liền nhau ở một đầu hàng | 2 | 2 | 2 |
 | hai con ở giữa | 1 và 1 | 1 và 1 | 0 |
 
 Ta tới được 3, 3, 2 và 0. Số nhỏ nhất còn thiếu là 1. **Hàng 4 mang số 1**, đúng bằng số của con ky đứng riêng. Vì thế chúng triệt tiêu nhau.
@@ -77,10 +77,10 @@ Ta tới được 3, 3, 2 và 0. Số nhỏ nhất còn thiếu là 1. **Hàng 4
 ::: {.verse}
 **Quả bóng**
 
-| Bóng lăn men bức tường tròn,
-| Vòng về, một dãy chẳng còn: thành hai.
-| Mỗi bên một số, ngắn dài,
-| Cộng không có nhớ, bóng ngoài cuộc vui.
+| Bóng lăn qua giữa một hàng,
+| Hàng thành hai đoạn, bóng sang tường này.
+| Tra hai con số ra đây,
+| Cặp đôi gạch hết, đếm ngay nhóm thừa.
 :::
 
 Giờ tới lượt bạn. Hãy kẻ một bảng như bảng vừa rồi cho hàng 5, có năm cách lăn khác nhau, rồi một bảng cho hàng 6, có sáu cách. Ghi số của những hàng còn lại, lấy tổng Nim khi còn hai hàng, và tìm số nhỏ nhất còn thiếu. Kết quả nằm dưới hình tiếp theo.
@@ -89,15 +89,15 @@ Giờ tới lượt bạn. Hãy kẻ một bảng như bảng vừa rồi cho h�
 
 ![Hình 5. Số của các hàng từ 0 tới 11 con ky. Dòng trên là độ dài của hàng, trong ô là số của nó. Chỉ hàng trống mang số 0.](figs/05-vi.svg)
 
-Từ hàng 5 tới được các số 1, 2, 0, 3 và 3, nên thiếu 4. Từ hàng 6 tới được 4, 0, 1, 1, 2 và 0, nên thiếu 3. Cứ thế Alice và Oliver làm tới mười một, với một cây bút chì và hai ý kiến về chuyện ai được cầm.
+Từ hàng 5 tới được các số 1, 2, 0, 3 và 3, nên thiếu 4. Từ hàng 6 tới được 4, 0, 1, 1, 2 và 0, nên thiếu 3. Cứ thế Alice và Oliver làm tới mười một.
 
 Số 0 không trở lại lần nào. Điều này đoán trước được: lăn vào chính giữa thì còn hai hàng bằng nhau, gộp lại mang số 0. Vậy với hàng có ít nhất một con, số 0 không bao giờ thiếu.
 
 Nhưng bảng số biết nhiều hơn cách của Oliver. Từ mười một con, ta muốn để lại hai hàng mang số bằng nhau. Tổng cộng chúng có mười con nếu đổ một, chín con nếu đổ hai. Bạn hãy tìm trong hình: 5 và 5 cùng mang số 4. Nhưng 3 và 6 cũng được, vì cả hai mang số 3. Rồi 2 và 7 cùng mang số 2, 1 và 8 cùng mang số 1.
 
-![Hình 6. Bốn cách lăn thắng với hàng mười một con. Lần nào hai số trong ô cũng bằng nhau, còn hai độ dài thì chỉ bằng nhau một lần.](figs/06-vi.svg)
+![Hình 6. Bốn cách lăn thắng với hàng mười một con. Lần nào hai số trong ô cũng bằng nhau. Còn hai độ dài thì chỉ bằng nhau ở hàng trên cùng.](figs/06-vi.svg)
 
-Ván sau, Alice đánh đổ con thứ tư và con thứ năm. Trên các hàng ghế có tiếng xì xào, vì ba với sáu trông như một cú lăn hỏng. Có người ngỏ ý cho cô mượn kính. Mười phút sau cô trả kính và đánh đổ con ky cuối cùng.
+Ván sau, Alice đánh đổ con thứ tư và con thứ năm. Trên các hàng ghế có tiếng xì xào, vì để lại ba và sáu thì trông như một lượt lăn hỏng. Có người ngỏ ý cho cô mượn kính. Nhưng chính cô là người đánh đổ con ky cuối cùng.
 
 Dấu hiệu của cách làm này là một nước đi cắt trò chơi ra thành hai trò không ảnh hưởng gì tới nhau. Khi đó một bảng số sẽ lo phần còn lại, từ trường hợp nhỏ tới trường hợp lớn. Nếu sau mỗi lượt có ai dồn ky lại cho sát nhau thì lúc nào cũng chỉ có một hàng. Chẳng có gì bị cắt ra cả, và trò chơi trở thành một đống sỏi mỗi lần bốc một hoặc hai viên.
 
@@ -107,13 +107,15 @@ Có quy tắc nào ngắn gọn không? Với đống sỏi được bốc một
 
 Nhà vô địch mở cái tủ cất ky dự trữ và lấy ra một cuộn giấy. Ai đó đã tính tay số của các hàng cho tới hàng 200 con, bằng mực ba màu. Nhà vô địch đẩy một cái, cuộn giấy lăn dưới gầm ghế tới tận cửa sổ đối diện. Alice cắt nó thành từng dải mười hai số rồi xếp dải nọ dưới dải kia.
 
-![Hình 7. Các dải từ 0 tới 95. Cột đầu cho biết dải bắt đầu từ hàng dài bao nhiêu. Ô sẫm là chỗ con số khác với số nằm dưới cùng của cột đó.](figs/07-vi.svg)
+![Hình 7. Các dải từ 0 tới 95. Số bên trái cho biết dải bắt đầu từ hàng dài bao nhiêu, số ở trên cho biết phải cộng thêm mấy. Vậy hàng 76 nằm ở dải 72, dưới số 4. Ô sẫm là chỗ con số khác với số nằm dưới cùng của cột đó.](figs/07-vi.svg)
 
-Ở đây có lặp lại thật, chỉ là rất muộn. Mười bốn số không khớp, và số cuối cùng trong đó là của hàng 70. **Từ 71 trở đi, thêm mười hai con ky thì hàng vẫn mang số cũ.** Trong truyện này ta không tự tính các số ấy. Chúng lấy từ cuộn giấy, theo cùng quy tắc đã cho hàng 4 mang số 1.
+Ở đây có lặp lại thật, chỉ là rất muộn. Có mười bốn chỗ lệch, và chỗ lệch cuối cùng là hàng 70. **Từ 71 trở đi, thêm mười hai con ky thì hàng vẫn mang số cũ.** Trong truyện này ta không tự tính các số ấy. Chúng lấy từ cuộn giấy, theo cùng quy tắc đã cho hàng 4 mang số 1.
 
 Nhưng cuộn giấy hết ở 200, mà một quy luật thấy trong bảng thì chưa phải là chứng minh (truyện 12.1). Hàng 1.000 con thì sao?
 
-Lấy một hàng dài hơn 167 con. Sau một lượt lăn còn ít nhất 166 con, chia thành nhiều nhất hai hàng, nên hàng dài hơn có ít nhất 83 con. Hãy bớt mười hai con ở hàng dài ấy. Nó vẫn còn ít nhất 71 con, nên số của nó không đổi. Như thế, mỗi cách lăn vào hàng dài ứng với một cách lăn vào hàng ngắn hơn mười hai con, và phần còn lại mang cùng một số. Chiều ngược lại cũng vậy, chỉ cần thêm vào mười hai con. Vậy từ hai hàng ấy ta tới được đúng những số như nhau, và số còn thiếu cũng như nhau. Hàng 168 mang số của hàng 156, rồi hàng 169 mang số của hàng 157, và cứ thế tới vô tận.
+Ý định của ta là bớt mười hai con trong phần còn lại sau một lượt lăn. Nếu một đoạn có ít nhất 83 con thì bớt mười hai con nó vẫn còn ít nhất 71, nên vẫn mang số cũ. Hai đoạn cùng có 83 con thì tổng cộng là 166. Vậy hễ sau một lượt lăn còn ít nhất 166 con thì đoạn dài hơn có ít nhất 83 con. Mà mỗi lượt đổ nhiều nhất hai con, nên hàng nào từ 168 con trở lên cũng còn ít nhất 166.
+
+Bây giờ hãy so hàng 168 với hàng 156. Mỗi cách lăn vào hàng dài ứng với một cách lăn vào hàng ngắn, trong đó đoạn dài hơn bớt đi mười hai con, và phần còn lại mang cùng một số. Chiều ngược lại cũng vậy. Lăn vào hàng 156 thì còn ít nhất 154 con, nên đoạn dài hơn có ít nhất 77 con. Như thế là hơn 71, nên thêm mười hai con vào thì nó vẫn mang số cũ. Vậy từ hai hàng ấy ta tới được đúng những số như nhau, và số còn thiếu cũng như nhau. Hàng 168 mang số của hàng 156, rồi hàng 169 mang số của hàng 157, và cứ thế tới vô tận.
 
 ![Hình 8. Một hàng dài sau một lượt lăn. Bớt mười hai con ở phần dài hơn thì các số vẫn như cũ.](figs/08-vi.svg)
 
@@ -123,9 +125,7 @@ Vì sao lại là mười hai thì chứng minh không nói. Cũng không phải
 
 ## Con đường đã đi
 
-![Hình 9. Từ cú lăn vào chính giữa tới một bảng số không bao giờ hết.](figs/09-vi.svg)
-
-Một con ky và bốn con ky: nếu không ai đi nhầm thì người thắng đã được định sẵn từ lúc nhà vô địch còn chưa nhặt chúng lên khỏi sàn. Muốn biết đó là ai cũng được, nhưng phải đi từ đầu bên kia, bắt đầu với hàng chẳng có con ky nào.
+![Hình 9. Từ lượt lăn vào chính giữa tới một bảng số không bao giờ hết.](figs/09-vi.svg)
 
 Nhà vô địch cuộn giấy lại, đặt quả bóng lên nóc tủ cho nó chịu nằm yên một lần, rồi treo lên tay nắm cửa một tấm biển nhỏ. Biển viết rằng mai nhà vô địch được nghỉ, còn chiếc bàn tròn vẫn mở cửa đón khách. Bên dưới đã có ai đó viết thêm bằng bút chì: thế ai sẽ ngồi vào bàn?
 
@@ -137,11 +137,11 @@ Nhà vô địch cuộn giấy lại, đặt quả bóng lên nóc tủ cho nó 
 >
 > $$K(0),\dots,K(11)=0,1,2,3,1,4,3,2,1,4,2,6$$
 >
-> **Hai hàng.** Chúng là thế thua cho người sắp đi khi và chỉ khi hai số của chúng bằng nhau. Vậy 1 và 4 là thế thua. Một hàng duy nhất có ít nhất một con ky luôn là thế thắng.
+> **Hai hàng.** Chúng là thế thua đối với người sắp đi khi và chỉ khi hai số của chúng bằng nhau. Vậy 1 và 4 là thế thua. Một hàng duy nhất có ít nhất một con ky luôn là thế thắng.
 >
-> **Sự lặp lại.** Với $n\ge 71$ ta có $K(n+12)=K(n)$. Để chắc chắn điều này đúng với mọi $n$ như vậy, chỉ cần kiểm tra bảng số tới hàng 167.
+> **Tuần hoàn với chu kỳ 12.** Với $n\ge 71$ ta có $K(n+12)=K(n)$. Để chắc chắn điều này đúng với mọi $n$ như vậy, chỉ cần kiểm tra bảng số tới hàng 167.
 
-Cách đọc các ký hiệu: $a$ và $b$ có thể bằng 0, khi bóng trúng đầu hàng. Ký hiệu $\oplus$ là tổng Nim: chia hai số thành nhóm $1,2,4,\dots$ rồi giữ lại những nhóm không có bạn. Vậy $1\oplus 2=3$ và $3\oplus 3=0$.
+Cách đọc các ký hiệu: $a$ và $b$ có thể bằng 0, khi bóng trúng đầu hàng. Ký hiệu $\oplus$ là tổng Nim: chia hai số thành nhóm $1,2,4,\dots$ rồi giữ lại những nhóm không có đôi. Vậy $1\oplus 2=3$ và $3\oplus 3=0$.
 
 ## Sổ tay của Alice
 
@@ -157,11 +157,11 @@ Cách đọc các ký hiệu: $a$ và $b$ có thể bằng 0, khi bóng trúng �
 ## Thử nghĩ xem
 
 1. Trước mặt bạn là một hàng 4 con và một hàng 7 con, và đến lượt bạn. Hãy tìm một cách lăn để thắng.
-2. Còn lại một hàng 2 con và một hàng 3 con. Đó là thế thắng hay thế thua cho người sắp đi?
-3. Một người bạn nói: "Một và tám là thế thắng cho tớ, vì hai hàng khác nhau đến thế cơ mà." Bảng số nói gì?
+2. Còn lại một hàng 2 con và một hàng 3 con. Đó là thế thắng hay thế thua đối với người sắp đi?
+3. Một người bạn nói: "Gặp một và tám thì tớ thắng, vì hai hàng khác nhau đến thế cơ mà." Bảng số nói gì?
 
 ::: {.answers}
-**Lời giải.** 1. Hai số là 1 và 2. Vậy bạn biến số 2 thành số 1. Ở hàng 7, bạn đánh đổ hai con sao cho còn 2 và 3, vì $2\oplus 3=1$. Hoặc bạn đánh đổ hai con ngoài cùng của hàng 4, còn lại hàng 2, mang số 2. 2. Là thế thắng. Hai số là 2 và 3, không bằng nhau. Ta đánh đổ một con ở đầu hàng ba, còn lại 2 và 2. 3. Cả hai hàng mang số 1, nên chúng triệt tiêu nhau. Người bạn ấy phải đi trước và sẽ thua nếu người kia biết bảng số.
+**Lời giải.** 1. Hai số là 1 và 2. Vậy bạn biến số 2 thành số 1. Ở hàng 7, bạn đánh đổ hai con sao cho còn 2 và 3, vì $2\oplus 3=1$. Hoặc bạn đánh đổ hai con liền nhau ở một đầu của hàng 4, còn lại hàng 2, mang số 2. 2. Là thế thắng. Hai số là 2 và 3, không bằng nhau. Ta đánh đổ một con ở đầu hàng ba, còn lại 2 và 2. 3. Cả hai hàng mang số 1, nên chúng triệt tiêu nhau. Người bạn ấy phải đi trước và sẽ thua nếu người kia biết bảng số.
 :::
 
 ## Ghi chú lịch sử
