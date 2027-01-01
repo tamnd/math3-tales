@@ -59,7 +59,10 @@ if __name__ == '__main__':
     assert [run(T, v) for v in PUSHES] == [(-1, 2), (-2, 1), (-3, 3), (1, 1), (0, 3)]
     assert [dot(run(T, v), run(T, v)) for v in PUSHES] == [dot(run(STRETCH, v), run(STRETCH, v)) for v in PUSHES] == [5, 5, 18, 2, 9]
     assert times(TURN, STRETCH) == T and times(flip(TURN), TURN) == one
-    # the order
+    # one machine for all pushes: the quarter turn on the two rods
+    assert run(TURN, (1, 1)) == (-1, 1) and run(TURN, (1, -1)) == (1, 1)
+    # the order, and no push has the same answer from both orders
+    assert inverse([[x - y for x, y in zip(r, q, strict=True)] for r, q in zip(T, SWAPPED, strict=True)])
     assert times(STRETCH, TURN) == SWAPPED and times(OTHER, TURN) == T and run(SWAPPED, (1, 0)) == (1, 2)
     # a flat machine
     flat, mirror = [[1, 0], [0, 0]], [[1, 0], [0, -1]]
@@ -74,6 +77,7 @@ if __name__ == '__main__':
         assert x == times(TURN, [[(s + 1) / 2, (s - 1) / 2], [(s - 1) / 2, (s + 1) / 2]])
         x = mean(x)
     assert [round(float(s), 5) for s in NUMBERS] == [3.0, 1.66667, 1.13333, 1.00784, 1.00003]
+    assert step(F(1, 5)) == F(13, 5) and all(0 <= step(F(k, 7)) - 1 < (F(k, 7) - 1) / 2 for k in range(8, 99))
     # the two crosses: twice (1, 0) is (1, 1) + (1, -1)
     assert run(T, (2, 0)) == (-2, 4) and dot((-3, 3), (1, 1)) == 0 and dot((-3, 3), (-3, 3)) == 9 * dot((1, 1), (1, 1))
     # think about it

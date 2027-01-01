@@ -8,7 +8,7 @@ TEXT = {
     'en': dict(
         goes='goes in', comes='comes out', inner='inner product', disc='the disc', stretch='after the stretch', turn='after the turn', first='first stretch, then turn', other='first turn, then stretch', step='step', start='start',
         times='times', arm='arm',
-        road=[('Any machine', 'with or without a mark'), ('Machine, then partner', 'always positive'), ('The one positive root', 'the stretch P'), ('Equal lengths', 'only a turn is missing'), ('Stretch, then turn', 'T = U P'), ('Two crosses', 'one in, one out')],
+        road=[('Any machine', 'with or without a mark'), ('Machine, then partner', 'always positive'), ('The one positive root', 'the stretch P'), ('Equal lengths', 'nothing more to pull'), ('Stretch, then U', 'U: a turn or a mirror'), ('Two crosses', 'one in, one out')],
         titles=['Three crosses at right angles and below them their answers. Only the middle one is at a right angle again',
                 'Three circles around one point. On each a blue and an orange dot, a quarter turn apart',
                 'A disc, a long ellipse, and the same ellipse after a quarter turn, each with two rods at right angles',
@@ -19,7 +19,7 @@ TEXT = {
     'vi': dict(
         goes='đi vào', comes='đi ra', inner='tích vô hướng', disc='cái đĩa', stretch='sau khi kéo giãn', turn='sau khi quay', first='kéo trước, quay sau', other='quay trước, kéo sau', step='bước', start='lúc đầu',
         times='gấp', arm='cánh',
-        road=[('Máy bất kỳ', 'có dấu hay không'), ('Máy, rồi máy bạn', 'luôn không âm'), ('Một căn không âm', 'phép kéo giãn P'), ('Độ dài bằng nhau', 'chỉ thiếu phép quay'), ('Kéo trước, quay sau', 'T = U P'), ('Hai chữ thập', 'một vào, một ra')],
+        road=[('Máy bất kỳ', 'có dấu hay không'), ('Máy, rồi máy bạn', 'luôn không âm'), ('Một căn không âm', 'phép kéo giãn P'), ('Độ dài bằng nhau', 'không phải kéo nữa'), ('Kéo trước, U sau', 'U: quay hoặc gương'), ('Hai chữ thập', 'một vào, một ra')],
         titles=['Ba chữ thập vuông góc và bên dưới là câu trả lời. Chỉ cột giữa còn góc vuông',
                 'Ba đường tròn cùng tâm. Trên mỗi đường có một chấm xanh và một chấm cam, cách nhau một góc vuông',
                 'Một cái đĩa, một hình elip dài, và chính hình elip ấy sau khi quay góc vuông, cái nào cũng có hai thanh vuông góc',
@@ -55,11 +55,11 @@ def crosses(t, num):
 def circles(t, num):
     s = Sheet(700, 430)
     p = s.plane(350, 300, 52, (-4, 4), (-2, 4), num=num)
-    place = {(2, 1): (12, -8, 'start'), (-1, 2): (-10, -16, 'end'), (3, 3): (14, -8, 'start'), (-3, 3): (-12, -8, 'end'), (1, -1): (-8, 34, 'end'), (1, 1): (0, -28, 'end')}
-    for v in ((1, 0), (1, 1), (1, -1)):
+    place = {(2, 1): (10, 20, 'start'), (-1, 2): (-8, -14, 'end'), (3, 3): (14, -8, 'start'), (-3, 3): (-12, -8, 'end'), (3, 0): (12, -10, 'start'), (0, 3): (12, -10, 'start')}
+    for v in ((1, 0), (2, -1), (1, 1)):
         a, b = run(STRETCH, v), run(T, v)
         r = hypot(*a) * 52
-        s.ring(*p(0, 0), r, r, GREY, 1.5, '4 5') if r < 150 else s.arc(*p(0, 0), r, 20, 160, GREY, 1.5)
+        s.ring(*p(0, 0), r, r, '#d3ccbb', 2, '') if r < 150 else s.arc(*p(0, 0), r, 0 if r < 200 else 20, 180 if r < 200 else 160, '#d3ccbb', 2)
         for w, colour, dash in ((a, BLUE, ''), (b, ORANGE, '8 4')):
             s.arrow(*p(0, 0), *p(*w), colour, 3, dash)
             s.dot(*p(*w), colour, 6)
@@ -108,8 +108,11 @@ def steps(t, num):
             s.line(x0 + u * float(low), y, x0 + u * float(a), y, INK, 4)
             m = float(a + low) / 2
             s.arrow(x0 + u * m, y + 6, x0 + u * m, y + 62, INK, 2)
-        s.dot(x0 + u * float(low), y, ORANGE, 7)
-        s.dot(x0 + u * float(a), y, BLUE, 7)
+        s.dot(x0 + u * float(low), y, ORANGE, 7 if k < 3 else 5)
+        if k < 3:
+            s.dot(x0 + u * float(a), y, BLUE, 7)
+        else:
+            s.ring(x0 + u * float(a), y, 9, 9, BLUE, 3, '')
         s.text(x0 + u * float(a) + 6, y - 14, num(round(float(a), 3)), BLUE, 'start', 15, True)
         s.text(x0 + u * float(low) - 6, y - 14, num(round(float(low), 3)), ORANGE, 'end', 15, True)
     s.text(x0 + u, 316, '1', size=15, bold=True)
