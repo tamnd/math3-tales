@@ -11,25 +11,25 @@ from stairs import at, bend, block, dots, stair
 TEXT = {
     'en': dict(
         beats=['start', '1 beat', '2 beats', '3 beats', '4 beats'], sets=['4', '3 and 1', '2 and 2', '2, 1 and 1', '1, 1, 1 and 1'],
-        x='first dial', y='second dial', upper='upper step: (1, 0)', lower='lower step: (1, 1)', zero='falls to 0', mix=['a mixture', 'after 1 beat', 'after 2 beats'], gone='0',
+        x='first dial', y='second dial', upper='(1, 0)', lower='(1, 1)', zero='falls to 0', names=['lower step', 'upper step'], mix=['a mixture', 'after 1 beat', 'after 2 beats'], gone='0',
         road=[('Falling', 'one step at each beat'), ('Five sets', 'the same weight'), ('What is left', 'the ranks of the powers'),
               ('Dots', 'a row is lost at each beat'), ('Chain', 'a step is a vector'), ('Independent', 'k steps, k dimensions')],
         titles=['A stair of four steps at five moments: the numbers 2, 5, 1, 3 fall one step at each beat until the stair is empty',
                 'Five sets of stairs with four steps in all: 4, 3 and 1, 2 and 2, 2 and 1 and 1, and four single steps',
                 'The five sets as columns of dots. The top row is drawn as rings and has 1, 2, 2, 3 and 4 of them',
-                'Two arrows on squared paper: (1, 0) falls onto (1, 1), and (1, 1) falls to 0',
+                'Two arrows on squared paper: (1, 0) falls onto (1, 1), and (1, 1) falls to 0. Beside it a stair with (1, 0) on the upper step and (1, 1) on the lower one',
                 'A stair with a, b, c on its three steps. After one beat b and c are left, after two beats only c',
                 'A stair with the steps 6, 6t, 3t squared and t cubed, and an arrow from each step to the one below it',
                 'Six steps: falling, five sets, what is left, dots, chain, independent']),
     'vi': dict(
-        beats=['lúc đầu', '1 nhịp', '2 nhịp', '3 nhịp', '4 nhịp'], sets=['4', '3 và 1', '2 và 2', '2, 1 và 1', '1, 1, 1 và 1'],
-        x='mặt số thứ nhất', y='mặt số thứ hai', upper='bậc trên: (1; 0)', lower='bậc dưới: (1; 1)', zero='rơi về 0', mix=['hỗn hợp', 'sau 1 nhịp', 'sau 2 nhịp'], gone='0',
+        beats=['lúc đầu', '1 nhịp', '2 nhịp', '3 nhịp', '4 nhịp'], sets=['4', '3 và 1', '2 và 2', '2; 1 và 1', '1; 1; 1 và 1'],
+        x='mặt số thứ nhất', y='mặt số thứ hai', upper='(1; 0)', lower='(1; 1)', zero='rơi về 0', names=['bậc dưới', 'bậc trên'], mix=['hỗn hợp', 'sau 1 nhịp', 'sau 2 nhịp'], gone='0',
         road=[('Rơi', 'mỗi nhịp một bậc'), ('Năm bộ', 'nặng như nhau'), ('Còn lại bao nhiêu', 'hạng của các lũy thừa'),
               ('Các chấm', 'mỗi nhịp mất một hàng'), ('Chuỗi', 'mỗi bậc là một vector'), ('Độc lập', 'k bậc cần k chiều')],
-        titles=['Cầu thang bốn bậc ở năm thời điểm: các số 2, 5, 1, 3 mỗi nhịp rơi một bậc cho đến khi cầu thang trống',
-                'Năm bộ cầu thang, mỗi bộ có tất cả bốn bậc: 4, 3 và 1, 2 và 2, 2 và 1 và 1, bốn bậc rời',
-                'Năm bộ vẽ thành các cột chấm. Hàng trên cùng vẽ bằng vòng tròn rỗng, có 1, 2, 2, 3 và 4 vòng',
-                'Hai mũi tên trên giấy kẻ ô: (1; 0) rơi xuống (1; 1), còn (1; 1) rơi về 0',
+        titles=['Cầu thang bốn bậc ở năm thời điểm: các số 2; 5; 1; 3 mỗi nhịp rơi một bậc cho đến khi cầu thang trống',
+                'Năm bộ cầu thang, mỗi bộ có tất cả bốn bậc: bộ 4; bộ 3 và 1; bộ 2 và 2; bộ 2; 1 và 1; bộ bốn bậc rời',
+                'Năm bộ vẽ thành các cột chấm. Hàng trên cùng vẽ bằng vòng tròn rỗng, lần lượt có 1; 2; 2; 3 và 4 vòng',
+                'Hai mũi tên trên giấy kẻ ô: (1; 0) rơi xuống (1; 1), còn (1; 1) rơi về 0. Bên cạnh là cầu thang có (1; 0) ở bậc trên và (1; 1) ở bậc dưới',
                 'Cầu thang ba bậc mang a, b, c. Sau một nhịp còn b và c, sau hai nhịp chỉ còn c',
                 'Cầu thang có các bậc 6, 6t, 3t bình phương và t lập phương, mỗi bậc có mũi tên chỉ xuống bậc dưới',
                 'Sáu bước: rơi, năm bộ, còn lại bao nhiêu, các chấm, chuỗi, độc lập']),
@@ -69,16 +69,22 @@ def icicles(lang, t, num):
 
 def plane(lang, t, num):
     s = Sheet(700, 280)
-    p = s.plane(190, 230, 130, (0, 2), (0, 1), names=(t['x'], t['y']))
+    p = s.plane(90, 230, 130, (0, 1), (0, 1), names=(t['x'], t['y']))
     u = (1, 0)
     w = at(HIDDEN, u)
     s.arrow(*p(0, 0), *p(*u), ORANGE, 5, head=16)
     s.arrow(*p(0, 0), *p(*w), BLUE, 5, head=16)
     bend(s, p(1, 0)[0] + 12, p(1, 0)[1] - 8, p(1, 0)[0] + 46, p(1, .5)[1], p(1, 1)[0] + 12, p(1, 1)[1] + 6)
     s.text(p(1, 1)[0] + 20, p(1, 1)[1] - 10, t['lower'], at='start', bold=True)
-    s.text(p(1, 0)[0] + 48, p(1, 0)[1] - 16, t['upper'], at='start', bold=True)
+    s.text(p(1, 0)[0] + 32, p(1, 0)[1] - 24, t['upper'], at='start', bold=True)
     bend(s, p(.5, .5)[0] - 14, p(.5, .5)[1] - 10, p(.12, .42)[0], p(.12, .42)[1], p(.05, .12)[0], p(.05, .12)[1], dash='5 4')
     s.text(p(.07, .62)[0], p(.07, .62)[1], t['zero'], at='start', size=14)
+    x, y, w, h = 430, 230, 110, 60
+    stair(s, x, y, 2, w, h, names=t['names'])
+    for j, (word, colour) in enumerate(((t['lower'], BLUE), (t['upper'], ORANGE))):
+        s.cell(x + (j + .5) * w - 30, y - (j + 1) * h - 32, 60, 26, word, colour, .28, bold=True)
+    bend(s, x + 1.2 * w, y - 2 * h - 20, x + .7 * w, y - 2 * h - 34, x + .5 * w, y - h - 38)
+    bend(s, x + .2 * w, y - h - 20, x - .1 * w, y - h - 24, x - .15 * w, y - 10, dash='5 4')
     return s
 
 

@@ -1,7 +1,7 @@
 ---
 title: Xuống cầu thang
 form: 2
-quote: "Đã nhận hàng. Bốn bậc, đúng như đơn. Chúng tôi đã đứng trước hàng và chờ. Xin gửi cho thứ gì biết rơi."
+quote: "Đã nhận hàng. Bốn bậc, đúng như đơn. Chúng tôi đã đứng ngay trước bộ cầu thang mà chờ. Xin gửi cho thứ gì biết rơi."
 by: "Ông Edmund ở cửa hiệu ven biển, viết trên bưu thiếp"
 ---
 
@@ -19,17 +19,17 @@ $$(a;\ b;\ c;\ d)\ \mapsto\ (b;\ c;\ d;\ 0)$$
 
 Sau nhịp thứ tư thì chẳng còn gì, dù lúc đầu trên cầu thang có những số nào. Cỗ máy $N$ có tính chất ấy gọi là **lũy linh**: có một số nguyên $k$ sao cho $N^k=0$. Nghĩa là sau $k$ nhịp, *mọi* cú đẩy đều thành vector 0. Chữ "linh" ở đây nghĩa là số 0: một lũy thừa của máy bằng 0.
 
-Loại máy này ta gặp rồi. Trong truyện 6.1, bớt phần kéo giãn đi thì phần còn lại thả mũi tên rơi xuống giá, rồi rơi mất. Vì vậy cả truyện này chỉ nói về chuyện rơi. Hiểu xong chuyện rơi, cuối cùng ta mới trả phần kéo giãn về chỗ cũ.
+Loại máy này ta gặp rồi. Trong truyện 6.1, bớt phần kéo giãn đi thì phần còn lại thả mũi tên rơi xuống giá, rồi rơi mất. Vì vậy cả truyện này chỉ nói về chuyện rơi. Hiểu hết chuyện rơi rồi, đến truyện 6.4 ta mới trả phần kéo giãn về chỗ cũ.
 
-## Bốn bậc với bốn bậc không giống nhau
+## Cũng bốn bậc mà mỗi bộ một khác
 
 Oliver thấy tấm bưu thiếp thật bất công. Bốn bậc là bốn bậc, cậu nghĩ, bác thợ mộc ghép chúng thế nào thì có gì quan trọng. Cậu bèn mở cả năm bộ ra.
 
 ![Hình 2. Năm bộ trong danh mục. Bộ nào cũng có tất cả bốn bậc.](figs/02-vi.svg)
 
-Có một cầu thang dài. Có bộ gồm một cầu thang ba bậc và một bậc rời. Có hai cầu thang hai bậc. Có một cầu thang hai bậc đứng cạnh hai bậc rời, và có bốn bậc rời. Bộ cuối cùng chính là bộ đã đi ra biển. Ở một bậc rời, con số chẳng còn chỗ nào để rơi, ngoài rơi ra ngoài. Sau một nhịp là xong hết, thế mà người ta đã đứng trước bộ ấy cả tuần.
+Có một cầu thang dài. Có bộ gồm một cầu thang ba bậc và một bậc rời. Có hai cầu thang hai bậc. Có một cầu thang hai bậc đứng cạnh hai bậc rời, và có bốn bậc rời. Bộ cuối cùng chính là bộ đã đi ra biển. Trên một bậc rời, con số chỉ có nước rơi ra ngoài. Sau một nhịp là xong hết, thế mà người ta đã đứng trước bộ ấy cả tuần.
 
-Đã đủ chưa? Ai cắt bốn bậc thành các cầu thang thì trước hết phải chọn chiếc dài nhất: $4$; hoặc $3$ và còn thừa $1$; hoặc $2$ và phần thừa là $2$, hay là $1$ và $1$; hoặc toàn $1$. Vậy có năm bộ. Với năm bậc thì có bảy bộ. Các cầu thang đứng cạnh nhau theo thứ tự nào cũng được.
+Đã đủ chưa? Ai cắt bốn bậc thành các cầu thang thì bắt đầu từ chiếc dài nhất. Chiếc ấy có $4$ bậc thì hết gỗ. Có $3$ bậc thì còn thừa một bậc rời. Có $2$ bậc thì còn thừa hai bậc, ghép thành một chiếc hoặc để rời cả hai. Có $1$ bậc thì tất cả đều là bậc rời. Vậy có năm bộ. Với năm bậc thì có bảy bộ. Các cầu thang đứng cạnh nhau theo thứ tự nào cũng được.
 
 Alice đặt lên mỗi bậc một đồng xu rồi cho cả năm bộ chạy cùng lúc. Sau mỗi nhịp, hai bạn đếm số xu còn lại.
 
@@ -38,12 +38,12 @@ Alice đặt lên mỗi bậc một đồng xu rồi cho cả năm bộ chạy c
 | 4 | 4 | 3 | 2 | 1 | 0 |
 | 3 và 1 | 4 | 2 | 1 | 0 | 0 |
 | 2 và 2 | 4 | 2 | 0 | 0 | 0 |
-| 2, 1 và 1 | 4 | 1 | 0 | 0 | 0 |
-| 1, 1, 1 và 1 | 4 | 0 | 0 | 0 | 0 |
+| 2; 1 và 1 | 4 | 1 | 0 | 0 | 0 |
+| 1; 1; 1 và 1 | 4 | 0 | 0 | 0 | 0 |
 
-Không có hai hàng nào giống nhau. Đây chính là thứ phải ghi vào danh mục! Nhân tiện, sau nhịp thứ nhất vẫn còn dễ lầm bộ thứ hai với bộ thứ ba, vì bộ nào cũng còn $2$ đồng xu. Đến nhịp thứ hai mới phân biệt được.
+Không có hai hàng nào giống nhau. Đây chính là thứ phải ghi vào danh mục! Sau nhịp thứ nhất vẫn còn dễ lầm bộ thứ hai với bộ thứ ba, vì bộ nào cũng còn $2$ đồng xu. Đến nhịp thứ hai mới phân biệt được.
 
-Mỗi đồng xu thay cho một con số được tự do chọn. Còn $2$ đồng xu nghĩa là trong thứ đi ra vẫn còn hai con số tự do. Quyển A1 gọi đó là hạng của tấm biển: số chiều của tất cả những gì có thể đi ra. Vậy mỗi hàng của bảng là các hạng của $I,N,N^2,N^3,N^4$, và muốn tìm chúng thì không cần thấy cầu thang, chỉ cần tấm biển.
+Mỗi đồng xu thay cho một con số muốn chọn thế nào cũng được. Còn $2$ đồng xu nghĩa là trong thứ đi ra vẫn còn hai con số tự do. Quyển A1 gọi đó là hạng của tấm biển: số chiều của tất cả những gì có thể đi ra. Vậy mỗi hàng của bảng là các hạng của $I,N,N^2,N^3,N^4$, và có thể đếm các hạng ấy ngay trên tấm biển, không cần thấy cầu thang. Lát nữa ta sẽ thử với một tấm biển hai hàng, còn với những tấm lớn hơn thì ở truyện 6.5.
 
 ::: {.verse}
 **Trích danh mục**
@@ -53,16 +53,18 @@ Mỗi đồng xu thay cho một con số được tự do chọn. Còn $2$ đồ
 | Bộ hai, bậc lẻ kèm ba,
 | Nhịp ba vừa dứt, thế là hết rơi.
 | Bộ ba hai chiếc một đôi,
-| Hai lần là lặng, chẳng rời nhau giây.
-| Bộ tư chia lẻ thế này:
-| Một chồng hai bậc, kề ngay hai hòn.
-| Bộ năm bốn bậc cỏn con,
-| Rơi ngay nhịp một, chẳng còn gì nghe.
+| Hai lần là lặng, nghỉ ngơi cả làng.
+| Bộ tư hai bậc một thang,
+| Thêm hai bậc lẻ xếp hàng kế bên.
+| Bộ năm nằm bẹt như nền,
+| Mới nghe một nhịp, đã yên cả rồi.
+| Cân lên thì giống nhau thôi,
+| Muốn phân biệt được, phải ngồi xem rơi.
 :::
 
 ## Đếm theo hàng
 
-Thợ in không chịu in cầu thang, nhưng trong hộp chữ có đầy những dấu chấm. Alice vẽ cho mỗi cầu thang một cột chấm, bậc thấp nhất nằm trên cùng, thành ra các cột rủ xuống như những nhũ băng. Đó là **sơ đồ chấm**. Mỗi nhịp, hàng trên cùng biến mất, vì đó là những bậc thấp nhất.
+Thợ in không chịu in cầu thang, nhưng trong hộp chữ có đầy những dấu chấm. Alice vẽ cho mỗi cầu thang một cột chấm rồi lật ngược lại, bậc thấp nhất nằm trên cùng, thành ra các cột rủ xuống như những nhũ băng. Làm thế thì những bậc rơi ra trước nằm ở hàng thứ nhất, và ta đếm hàng từ trên xuống, đúng như khi đọc sách. Đó là **sơ đồ chấm**. Mỗi nhịp, hàng trên cùng biến mất.
 
 ![Hình 3. Năm bộ vẽ bằng chấm. Mỗi cột là một cầu thang, bậc thấp nhất nằm trên cùng. Các vòng tròn rỗng là hàng sẽ mất ở nhịp thứ nhất.](figs/03-vi.svg)
 
@@ -73,10 +75,10 @@ Bây giờ đừng nhìn cột mà nhìn hàng. Hàng thứ nhất có một ch�
 | 4 | 1 | 1 | 1 | 1 |
 | 3 và 1 | 2 | 1 | 1 | 0 |
 | 2 và 2 | 2 | 2 | 0 | 0 |
-| 2, 1 và 1 | 3 | 1 | 0 | 0 |
-| 1, 1, 1 và 1 | 4 | 0 | 0 | 0 |
+| 2; 1 và 1 | 3 | 1 | 0 | 0 |
+| 1; 1; 1 và 1 | 4 | 0 | 0 | 0 |
 
-Đó đúng là số xu rơi mất sau mỗi nhịp. Bộ 3 và 1 lần lượt có $4,2,1,0$ đồng xu, tức là mất $2,1,1$, và các hàng của bộ ấy cũng có $2,1,1$ chấm.
+Đó đúng là số xu rơi mất sau mỗi nhịp. Bộ 3 và 1 lần lượt có $4;\ 2;\ 1;\ 0$ đồng xu, tức là mất $2;\ 1;\ 1$, và các hàng của bộ ấy cũng có $2;\ 1;\ 1$ chấm.
 
 Từ đây đọc ra ngay được hai điều. Bộ này có mấy cầu thang? Nhịp đầu rơi mất bao nhiêu đồng xu thì có bấy nhiêu cầu thang, tức là bằng số chiều bị $N$ đưa về vector 0. Đó là số chiều của hạt nhân. Còn cầu thang dài nhất có mấy bậc? Phải chờ bao lâu mới lặng hẳn thì có bấy nhiêu bậc: đó là số $k$ nhỏ nhất để $N^k=0$.
 
@@ -84,13 +86,13 @@ Từ đây đọc ra ngay được hai điều. Bộ này có mấy cầu thang?
 
 "Tấm biển nào biết rơi thì nhìn là biết ngay," Oliver bảo. "Trên đó phải gần như toàn số 0."
 
-Nếu chính các mặt số là các bậc thang thì cậu nói đúng. Bộ hai bậc có tấm biển $\begin{pmatrix}0&1\\0&0\end{pmatrix}$, các số 1 nằm ngay phía trên đường chéo chính. Nhưng giáo sư Abel, nãy giờ vẫn lục tìm cặp kính giữa đám cầu thang, bèn viết một tấm biển khác lên tờ giấy gói hàng rồi tìm kính tiếp.
+Nếu chính các mặt số là các bậc thang thì cậu nói đúng. Bộ hai bậc có tấm biển $\begin{pmatrix}0&1\\0&0\end{pmatrix}$, các số 1 nằm ngay phía trên đường chéo chính. Nhưng giáo sư Abel, thầy của Alice và Oliver, nãy giờ vẫn lục tìm cặp kính giữa đám cầu thang, bèn viết một tấm biển khác lên tờ giấy gói hàng rồi tìm kính tiếp.
 
 $$N=\begin{pmatrix}1&-1\\1&-1\end{pmatrix},\qquad N\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}x-y\\x-y\end{pmatrix}$$
 
-Trên đó chẳng có số $0$ nào. Nhưng thứ đi ra bao giờ cũng có hai số bằng nhau. Cho chúng vào máy lần nữa thì hiệu bằng $0$, và mất hết. Vậy $N^2=0$. Thế các bậc ở đâu? Alice đẩy $(1;\ 0)$. Máy cho ra $(1;\ 1)$, rồi $(0;\ 0)$. Vậy bậc trên là mũi tên $(1;\ 0)$, bậc dưới là mũi tên $(1;\ 1)$.
+Trên đó chẳng có số $0$ nào. Nhưng thứ đi ra bao giờ cũng có hai số bằng nhau. Cho chúng vào máy lần nữa thì hiệu bằng $0$, và mất hết. Vậy $N^2=0$. Thế các bậc ở đâu? Alice đẩy $(1;\ 0)$. Máy cho ra $(1;\ 1)$, rồi $(0;\ 0)$. Vậy bậc trên là mũi tên $(1;\ 0)$, bậc dưới là mũi tên $(1;\ 1)$. Đếm hạng cũng thấy như thế. Lúc đầu có $2$ con số tự do. Sau một nhịp, chỉ các bội của $(1;\ 1)$ mới đi ra được, tức là còn $1$ con số tự do. Sau hai nhịp thì không còn số nào. Dãy $2;\ 1;\ 0$ là dãy của một cầu thang hai bậc.
 
-![Hình 4. Cầu thang hai bậc trên mặt phẳng. Bậc trên là mũi tên (1; 0). Mũi tên ấy rơi xuống (1; 1), và (1; 1) rơi về 0.](figs/04-vi.svg)
+![Hình 4. Bên trái: hai mũi tên trên giấy. Bên phải: vẫn hai mũi tên ấy, xếp thành bậc thang. Bậc trên là bậc rơi trước, trên giấy thì không nhất thiết phải nằm cao hơn.](figs/04-vi.svg)
 
 Vậy mỗi bậc thang là một vector, không nhất thiết là một mặt số. Bắt đầu từ một vector $u$ rồi thả rơi cho đến ngay trước khi mất, những vector gặp trên đường,
 
@@ -100,7 +102,7 @@ họp thành một **chuỗi**, sách gọi là chuỗi Jordan. Đây chính là
 
 ## Có bớt được bậc nào không?
 
-Bác thợ mộc đề nghị một cách tiết kiệm gỗ. Biết đâu có một bậc chỉ là hỗn hợp của các bậc khác, vậy thì bỏ được? Lấy cầu thang có ba bậc $N^2u$, $Nu$, $u$, và giả sử có một hỗn hợp của chúng bằng vector 0:
+Bác thợ mộc đề nghị một cách tiết kiệm gỗ. Biết đâu có một bậc chỉ là hỗn hợp của các bậc khác (sách gọi là tổ hợp tuyến tính), vậy thì bỏ được? Lấy cầu thang có ba bậc $N^2u$, $Nu$, $u$, và giả sử có một hỗn hợp của chúng bằng vector 0:
 
 $$a\,N^2u+b\,Nu+c\,u=0.$$
 
@@ -114,11 +116,11 @@ Vậy không tiết kiệm được bậc nào. Các bậc của một chuỗi �
 
 $$t^3\ \to\ 3t^2\ \to\ 6t\ \to\ 6\ \to\ 0$$
 
-![Hình 6. Phép lấy đạo hàm trên các đa thức có bậc không quá 3. Đó là một cầu thang bốn bậc. Các hệ số 3, 6, 6 chỉ đổi độ lớn của từng bậc thang.](figs/06-vi.svg)
+![Hình 6. Phép lấy đạo hàm trên các đa thức có bậc không quá 3. Đó là một cầu thang bốn bậc. Các hệ số 3; 6; 6 chỉ đổi độ lớn của từng bậc thang.](figs/06-vi.svg)
 
 Trên các đa thức có bậc không quá $3$, phép lấy đạo hàm $D$ là lũy linh, với $D^4=0$. Với các đa thức có bậc tùy ý thì khác. Ở đó, đa thức nào rồi cũng có ngày rơi về $0$, nhưng đa thức bậc $100$ cần tới $101$ nhịp, và không số nhịp nào đủ cho tất cả. Vậy trên không gian ấy $D$ không lũy linh.
 
-Đến tối thì danh mục mới xong. Trong đó có năm hàng con số, không có hình nào, và thợ in khen đây là thứ hay nhất ông Edmund từng viết. Cửa hiệu ven biển đặt bộ "4, 2, 1, 0". Bộ hàng đến nơi lần này rất đúng, dù bưu điện giao mất ba tuần.
+Đến tối thì danh mục mới xong. Trong đó có năm hàng con số, không có hình nào, và thợ in khen đây là thứ hay nhất ông Edmund từng viết. Cửa hiệu ven biển đặt bộ "4; 2; 1; 0". Bộ hàng đến nơi lần này rất đúng, dù bưu điện giao mất ba tuần.
 
 ## Con đường đã đi
 
@@ -149,20 +151,20 @@ $N^k$ nghĩa là $k$ nhịp, và $N^0=I$ nghĩa là chưa có nhịp nào. $\ope
 
 ## Thử nghĩ xem
 
-1. Một bộ có năm bậc, và số còn lại sau mỗi nhịp là $5,3,1,0$. Bộ ấy gồm những cầu thang nào?
+1. Một bộ có năm bậc, và số còn lại sau mỗi nhịp là $5;\ 3;\ 1;\ 0$. Bộ ấy gồm những cầu thang nào?
 2. Tấm biển có các hàng $0\ 2\ 1$, $0\ 0\ 3$ và $0\ 0\ 0$. Hãy chỉ ra rằng máy lũy linh. Đây là một cầu thang hay nhiều cầu thang?
 3. Một máy lũy linh có tấm biển không toàn số 0 thì có thể có vector riêng ứng với một số khác $0$ không?
 
 ::: {.answers}
 **Lời giải.**
 
-1. Số bị mất là $2,2,1$. Vậy có hai cầu thang, cả hai có ít nhất hai bậc, và một chiếc có ít nhất ba bậc. Đó là bộ 3 và 2.
+1. Số bị mất là $2;\ 2;\ 1$. Vậy có hai cầu thang, cả hai có ít nhất hai bậc, và một chiếc có ít nhất ba bậc. Đó là bộ 3 và 2.
 2. $(x;\ y;\ z)$ thành $(2y+z;\ 3z;\ 0)$, rồi $(6z;\ 0;\ 0)$, rồi $(0;\ 0;\ 0)$. Vậy $N^3=0$ còn $N^2\neq0$. Cầu thang dài nhất có ba bậc, mà không gian cũng chỉ có ba chiều. Đây là một cầu thang.
 3. Không thể. Nếu $Nv=\lambda v$ với $v\neq0$ thì sau $k$ nhịp ta có $\lambda^kv$. Với một số $k$ nào đó, vector ấy phải là vector 0, mà $v\neq0$, nên $\lambda=0$.
 :::
 
 ## Ghi chú lịch sử
 
-**Một từ ra đời trong bản chép tay.** Năm 1870, nhà toán học Mỹ Benjamin Peirce đọc trước Viện Hàn lâm Khoa học Quốc gia ở Washington một công trình có tên "Linear Associative Algebra". Viện không đủ tiền in, nên một người phụ nữ có nét chữ đẹp đã chép lại toàn bộ lên đá in thạch bản, mỗi lượt mười hai trang, để in một trăm bản. Trong đó có câu: "When an expression raised to the square or any higher power vanishes, it may be called nilpotent", nghĩa là biểu thức nào nâng lên bình phương hay lũy thừa cao hơn mà biến mất thì có thể gọi là lũy linh. Cũng trong câu ấy, ông gọi là "idempotent" những biểu thức mà lũy thừa như thế lại cho ra chính nó. Năm 1881, sau khi ông mất, con trai ông là Charles cho in lại công trình trên tạp chí American Journal of Mathematics. Năm bộ trong danh mục của ông Edmund đều lũy linh, và không bộ nào khác 0 mà lại vừa lũy linh vừa "idempotent".
+**Một từ ra đời trong bản chép tay.** Năm 1870, nhà toán học Mỹ Benjamin Peirce đọc trước Viện Hàn lâm Khoa học Quốc gia ở Washington một công trình có tên "Linear Associative Algebra". Viện không đủ tiền in, nên một người phụ nữ có nét chữ đẹp đã chép lại toàn bộ lên đá in thạch bản, mỗi lượt mười hai trang, để in một trăm bản. Trong đó có câu: "When an expression raised to the square or any higher power vanishes, it may be called nilpotent", nghĩa là biểu thức nào nâng lên bình phương hay lũy thừa cao hơn mà biến mất thì có thể gọi là lũy linh. Cũng trong câu ấy, biểu thức nào có một lũy thừa như thế bằng chính mình thì được ông gọi là "idempotent", tiếng Việt là lũy đẳng. Năm 1881, sau khi ông mất, con trai ông là Charles cho in lại công trình trên tạp chí American Journal of Mathematics. Bốn bộ đầu trong danh mục của ông Edmund lũy linh mà không lũy đẳng. Bộ thứ năm có tấm biển toàn số 0, nên vừa lũy linh vừa lũy đẳng.
 
 *Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)", và tiểu sử "Benjamin Peirce", MacTutor, Đại học St Andrews.*

@@ -19,9 +19,9 @@ $$(a,b,c,d)\ \mapsto\ (b,c,d,0)$$
 
 After the fourth beat nothing is left, whatever lay on the stair at the start. A machine $N$ with this property is called **nilpotent**: there is a whole number $k$ such that $N^k=0$. It means that after $k$ beats *every* push has become $0$. The word is made of Latin *nil*, nothing, and *potens*, able: one of its powers is nothing.
 
-We know such machines already. In tale 6.1 one took the stretching away, and what was left let an arrow fall onto the shelf and then into nothing. That is why this whole tale is about falling only. If it is understood, one puts the stretching back in the end.
+We know such machines already. In tale 6.1 one took the stretching away, and what was left let an arrow fall onto the shelf and then into nothing. That is why this whole tale is about falling only. Once we know all about falling, tale 6.4 puts the stretching back.
 
-## Four steps are not four steps
+## Four steps, five sets
 
 Oliver found the postcard unfair. Four steps are four steps, he thought, and it cannot matter how the carpenter joins them. So he unpacked all five sets.
 
@@ -29,7 +29,7 @@ Oliver found the postcard unfair. Four steps are four steps, he thought, and it 
 
 There is one long stair, and there is a set of a stair with three steps and a single step. There are two stairs with two steps each. There is one stair with two steps beside two single ones, and there are four single steps. The last was the set that had gone to the sea. In a single step a number has nowhere to fall but out. After one beat all is over, and the people there had been standing in front of it for a week.
 
-Are these all? Whoever cuts four steps into stairs has to choose the length of the longest first: $4$, or $3$ and what is left is $1$, or $2$ and what is left is $2$ or $1$ and $1$, or only $1$. So there are five. With five steps there would be seven sets. The order in which the stairs stand beside each other does not matter.
+Are these all? Whoever cuts four steps into stairs begins with the longest one. If it has $4$ steps, nothing is left. If it has $3$, one single step is left. If it has $2$, two steps are left, as one stair or as two single steps. If it has $1$, all steps are single. So there are five sets. With five steps there would be seven sets. The order in which the stairs stand beside each other does not matter.
 
 Alice laid a coin on each step and let the sets run side by side. After each beat they counted the coins.
 
@@ -41,9 +41,9 @@ Alice laid a coin on each step and let the sets run side by side. After each bea
 | 2, 1 and 1 | 4 | 1 | 0 | 0 | 0 |
 | 1, 1, 1 and 1 | 4 | 0 | 0 | 0 | 0 |
 
-No two lines are equal. So that is what must stand in the catalogue! After one beat, by the way, one would still confuse the second set with the third, since both have $2$ coins left. Only the second beat separates them.
+No two lines are equal. So that is what must stand in the catalogue! After one beat one would still confuse the second set with the third, since both have $2$ coins left. Only the second beat separates them.
 
-A coin stands for a number that one can choose freely. If $2$ coins are left, the outcome still holds two free numbers. In the language of A1 this is the rank of the plate: the dimension of all that can come out. So the list in the table is the list of the ranks of $I,N,N^2,N^3,N^4$, and to find it one needs no stairs at all, only the plate.
+A coin stands for a number that one can choose freely. If $2$ coins are left, the outcome still holds two free numbers. In the language of A1 this is the rank of the plate: the dimension of all that can come out. So the list in the table is the list of the ranks of $I,N,N^2,N^3,N^4$, and the ranks can be counted on the plate alone, without a look at the stairs. We shall do it below with a plate of two rows, and in tale 6.5 with larger ones.
 
 ::: {.verse}
 **From the Catalogue**
@@ -66,7 +66,7 @@ A coin stands for a number that one can choose freely. If $2$ coins are left, th
 
 ## Counting by rows
 
-The printer will not print stairs, but he has a full box of dots. Alice made a column of dots for each stair, the lowest step at the top, so that the columns hang like icicles. This is the **dot diagram**. At each beat the top row disappears, for there lie the lowest steps.
+The printer will not print stairs, but he has a full box of dots. Alice made a column of dots for each stair and turned it upside down, with the lowest step at the top, so that the columns hang like icicles. Then the steps that fall out first stand in the first row, and one can count the rows from the top, as one reads. This is the **dot diagram**. At each beat the top row disappears.
 
 ![Figure 3. The five sets as dots. Each column is a stair, and its lowest step is at the top. The rings are the row that disappears at the first beat.](figs/03-en.svg)
 
@@ -88,13 +88,13 @@ From this one reads two things right away. How many stairs has the set? As many 
 
 "One sees at once whether a plate can fall," said Oliver. "It must be nearly all zeros."
 
-If the numbers on the dials are the steps themselves, he is right. The set with two steps has the plate $\begin{pmatrix}0&1\\0&0\end{pmatrix}$, and the ones stand just above the main diagonal. But Professor Abel, who had been looking for his glasses among the stairs, wrote another plate on the wrapping paper and went on looking.
+If the numbers on the dials are the steps themselves, he is right. The set with two steps has the plate $\begin{pmatrix}0&1\\0&0\end{pmatrix}$, and the ones stand just above the main diagonal. But Professor Abel, who teaches Alice and Oliver and had been looking for his glasses among the stairs, wrote another plate on the wrapping paper and went on looking.
 
 $$N=\begin{pmatrix}1&-1\\1&-1\end{pmatrix},\qquad N\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}x-y\\x-y\end{pmatrix}$$
 
-There is not one $0$ in it. But what comes out always has two equal numbers. If one puts that in again, the difference is $0$, and all is gone. So $N^2=0$. Where are the steps? Alice pushed $(1,0)$. It became $(1,1)$, and then $(0,0)$. So the upper step is the arrow $(1,0)$ and the lower one the arrow $(1,1)$.
+There is not one $0$ in it. But what comes out always has two equal numbers. If one puts that in again, the difference is $0$, and all is gone. So $N^2=0$. Where are the steps? Alice pushed $(1,0)$. It became $(1,1)$, and then $(0,0)$. So the upper step is the arrow $(1,0)$ and the lower one the arrow $(1,1)$. The ranks say the same. At the start there are $2$ free numbers. After one beat only the multiples of $(1,1)$ can come out, and that is $1$ free number. After two there is none. The list $2,1,0$ belongs to one stair with two steps.
 
-![Figure 4. The stair with two steps in the plane. The upper step is the arrow (1, 0). It falls onto the arrow (1, 1), and this one falls to 0.](figs/04-en.svg)
+![Figure 4. Left: the two arrows on paper. Right: the same two arrows as steps. The upper step is the one that falls first, and on the paper it need not lie higher.](figs/04-en.svg)
 
 A step is therefore a vector, and not necessarily a dial. If one starts with a vector $u$ and lets it fall until just before the end, the vectors that one meets,
 
@@ -104,7 +104,7 @@ form a **chain**, the handbook says a Jordan chain. This is our stair with $k$ s
 
 ## Do the steps need so much room?
 
-The carpenter had a suggestion for saving wood. Perhaps one of the steps is only a mixture of the others, and one could leave it out? Take a stair with the three steps $N^2u$, $Nu$, $u$, and suppose that a mixture of them gave nothing:
+The carpenter had a suggestion for saving wood. Perhaps one of the steps is only a mixture of the others (the handbook says a linear combination), and one could leave it out? Take a stair with the three steps $N^2u$, $Nu$, $u$, and suppose that a mixture of them gave nothing:
 
 $$a\,N^2u+b\,Nu+c\,u=0.$$
 
@@ -167,6 +167,6 @@ $N^k$ means $k$ beats, and $N^0=I$ means no beat at all. $\operatorname{rank}$ i
 
 ## History notes
 
-**A word from a private print.** In 1870 the American mathematician Benjamin Peirce read a memoir on "Linear Associative Algebra" to the National Academy of Sciences in Washington. The Academy could not afford to print it, so a lady with a fine hand wrote it out on lithograph stones, twelve pages at a time, for a hundred copies. In it stands the sentence: "When an expression raised to the square or any higher power vanishes, it may be called nilpotent." The same sentence goes on to name an expression "idempotent" when such a power gives the expression itself. In 1881, after his death, his son Charles reprinted the memoir in the American Journal of Mathematics. The five sets in Edmund's catalogue are all nilpotent, and one that is not zero can never be idempotent as well.
+**A word from a private print.** In 1870 the American mathematician Benjamin Peirce read a memoir on "Linear Associative Algebra" to the National Academy of Sciences in Washington. The Academy could not afford to print it, so a lady with a fine hand wrote it out on lithograph stones, twelve pages at a time, for a hundred copies. In it stands the sentence: "When an expression raised to the square or any higher power vanishes, it may be called nilpotent." The same sentence goes on to name an expression "idempotent" when such a power gives the expression itself. In 1881, after his death, his son Charles reprinted the memoir in the American Journal of Mathematics. The first four sets in Edmund's catalogue are nilpotent and not idempotent. The fifth has the zero plate, and that is both.
 
 *Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)" and the biography "Benjamin Peirce", MacTutor, University of St Andrews.*
