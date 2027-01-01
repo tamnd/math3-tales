@@ -32,7 +32,7 @@ Let $\mathbf n$ be the pole of the net with the length $1$ and $\mathbf F$ the a
 | $(-0.6,0,0.8)$ | $2\cdot(-0.6)$ | $-1.2$ |
 | $(-1,0,0)$, against the wind | $2\cdot(-1)$ | $-2$ |
 
-The first line and the last are the same net. Only the label sits on the other side. So the size belongs to the wind and the net, and the sign belongs to the label.
+The first line and the last are the same net. Only the label sits on the other side, and so only the sign is different.
 
 What goes through is called the **flux**, from the Latin word for flowing. One uses the word also where nothing flows, for example for light or for the force of a magnet.
 
@@ -44,7 +44,7 @@ $$\iint_S\mathbf F\cdot d\mathbf S=\iint_S\mathbf F\cdot\mathbf n\,dS.$$
 
 In the calculation something pleasant happens. The long pole $\mathbf N=\mathbf r_u\times\mathbf r_v$ has the direction of $\mathbf n$, and its length is just the factor between ground and cloth. So $\mathbf n\,dS$ is $\mathbf N\,du\,dv$, without any root. One takes the pole as it is.
 
-They tried it with rain. Let it fall straight down, one litre on each square metre of ground in a minute, so $\mathbf F=(0,0,-1)$. On the round tent the pole is $(u,v,1)$, and $\mathbf F\cdot\mathbf N=-1$, at every place. Then the sum is minus the area of the ground, $-9\pi\approx-28.27$ litres in a minute. The tent has $64.1$ square metres of cloth and gets no more rain than the flat circle on which it stands. The three rings from Wednesday show how this comes about:
+They tried it with rain. Let it fall straight down, one litre on each square metre of ground in a minute, so $\mathbf F=(0,0,-1)$. This arrow does not tell how fast the drops are. It points where the rain goes, and its length says how many litres go in a minute through one square metre held square to the rain. On the round tent the pole is $(u,v,1)$, and $\mathbf F\cdot\mathbf N=-1$, at every place. Then the sum is minus the area of the ground, $-9\pi\approx-28.27$ litres in a minute. The minus says that the rain goes against the poles, from outside to inside. The tent has $64.1$ square metres of cloth and gets no more rain than the flat circle on which it stands. The three rings from Wednesday show how this comes about. Here only the litres are counted, without the minus:
 
 | Ring | Cloth, in m² | Rain on one m² of cloth | Rain on the ring |
 |---|---:|---:|---:|
@@ -56,7 +56,7 @@ The third column is $1$ divided by the length of the pole. The steeper the cloth
 
 ![Figure 3. Rain on the tent, cut through the middle. Between two grey lines the same rain falls everywhere. Near the top it meets 0.52 metres of cloth, near the edge 1.46 metres.](figs/03-en.svg)
 
-The same holds for the wind of last night. It blew to the east with $2$ metres per second. Its shadow is the tent seen from the west, a shape under an arch, $6$ metres wide and $4.5$ metres high, with the area $\frac23\cdot6\cdot4.5=18$ square metres. The factor $\frac23$ comes from the integral of $4.5-\frac12y^2$. So $2\cdot18=36$ cubic metres go in through the western half, and if the cloth does not hold the wind up, $36$ go out through the eastern half. With all labels outside this makes $-36+36=0$. Nothing collects in the tent. The candles lean over, but the tent does not blow up like a balloon.
+The same holds for the wind of last night. It blew to the east with $2$ metres per second. Its shadow is the tent seen from the west, a shape under an arch, $6$ metres wide and $4.5$ metres high, with the area $\frac23\cdot6\cdot4.5=18$ square metres. The factor $\frac23$ comes from the integral of $4.5-\frac12y^2$. So $2\cdot18=36$ cubic metres go in through the western half, and if the cloth does not hold the wind up, $36$ go out through the eastern half. Through the ground goes nothing, because the wind blows along it. With all labels outside this makes $-36+36=0$: the air in the tent does not become more or less.
 
 ::: {.verse}
 **Two Candles**
@@ -66,15 +66,15 @@ The same holds for the wind of last night. It blew to the east with $2$ metres p
 | "It comes!" the one began to shout.
 | The other one said: "No."
 |
-| They quarrelled till the morning light
-| Which one of them was wrong.
-| A label would have set it right,
-| And is not even long.
+| They quarrelled till the night was done,
+| And both of them were right.
+| But neither told the other one
+| Which way was plus that night.
 :::
 
 ## The box and the ball
 
-Is the flux through a closed skin always $0$? Nell took a box with edges of one metre, one corner at $(0,0,0)$ and the opposite one at $(1,1,1)$, and thought of a wind that grows stronger away from the corner: at the place $(x,y,z)$ it is $(x,y,z)$. All six labels are outside.
+With the wind of last night the flux through the closed tent was $0$. With the rain it was not, but there we had left out the ground, and a tent without a floor is not closed. Is the flux through a closed skin always $0$? Nell took a box with edges of one metre, one corner at $(0,0,0)$ and the opposite one at $(1,1,1)$, and thought of a wind that grows stronger away from the corner: at the place $(x,y,z)$ it is $(x,y,z)$. All six labels are outside.
 
 | Face | Pole outward | $\mathbf F\cdot\mathbf n$ on this face | Flux |
 |---|---|---:|---:|
@@ -83,9 +83,9 @@ Is the flux through a closed skin always $0$? Nell took a box with edges of one 
 | $y=1$ and $y=0$ | $(0,1,0)$, $(0,-1,0)$ | $1$ and $0$ | $1$ and $0$ |
 | $z=1$ and $z=0$ | $(0,0,1)$, $(0,0,-1)$ | $1$ and $0$ | $1$ and $0$ |
 
-![Figure 4. The box pulled apart a little. Three faces let 1 out, the three at the corner (0, 0, 0) let nothing in.](figs/04-en.svg)
+![Figure 4. The box pulled apart a little. The three orange faces let 1 out each. The three blue ones meet at the corner (0, 0, 0), which is marked with a dot on each of them, and nothing goes through them.](figs/04-en.svg)
 
-Together that is $3$. So in each second three cubic metres more go out than come in, and somewhere in the box new air must appear. With the ball of radius $a$ around $(0,0,0)$ it is even faster. There the wind points straight outward, along the pole, and has the length $a$ everywhere on the skin. So the flux is $a$ times the area, $a\cdot4\pi a^2=4\pi a^3$. That is three times the volume of the ball, $\frac43\pi a^3$, and for the box we got three times the volume too. Alice put a question mark beside it. The answer is a great theorem and stands in Chapter 15.
+Together that is $3$. So in each second three cubic metres more go out than come in, and somewhere in the box new air must appear. With the ball of radius $a$ around $(0,0,0)$ the calculation is even shorter. There the wind points straight outward, along the pole, and has the length $a$ everywhere on the skin. So the flux is $a$ times the area, $a\cdot4\pi a^2=4\pi a^3$. That is three times the volume of the ball, $\frac43\pi a^3$, and for the box we got three times the volume too. Alice put a question mark beside it. The answer is a great theorem and stands in Chapter 15.
 
 ## The sash
 
@@ -93,9 +93,13 @@ In the evening Nell sewed a sash for Professor Abel, who was to open the feast. 
 
 He came round the circle, and the last label sat behind the first one, on the back of the same piece of cloth.
 
-![Figure 5. Left a sash without a twist: all labels stay on one side. Right Nell's sash. Follow the poles from the blue one all the way round, and the last, orange one stands at the same place on the other side. Dashed poles are behind the cloth.](figs/05-en.svg)
+![Figure 5. Left a sash without a twist: all labels stay on one side. Right Nell's sash. Follow the poles from the blue one at u = 0 all the way round, and the last, orange one at u = 2π stands at the same place on the other side. Dashed poles are behind the cloth.](figs/05-en.svg)
 
-He had not made a mistake. Let the middle line be a circle of radius $2$ and the sash one unit wide. While one goes round by the angle $u$, the sash turns over by $u/2$, and the pole of length $1$ at the middle line can be calculated as on Tuesday:
+He had not made a mistake. Let the middle line be a circle of radius $2$ and the sash one unit wide. While one goes round by the angle $u$, the sash turns over by $u/2$. So at the distance $v$ from the middle line, with $v$ from $-\frac12$ to $\frac12$, one is at the place
+
+$$\mathbf r(u,v)=\Bigl(\bigl(2+v\cos\tfrac u2\bigr)\cos u,\ \bigl(2+v\cos\tfrac u2\bigr)\sin u,\ v\sin\tfrac u2\Bigr).$$
+
+On the middle line, where $v=0$, the two arrows at the start $u=0$ are $\mathbf r_u=(0,2,0)$ and $\mathbf r_v=(1,0,0)$. Multiplied crosswise they give $(0,0,-2)$, and the pole of length $1$ is $(0,0,-1)$. The other lines are found in the same way:
 
 | Angle $u$ on the way round | Pole |
 |---|---|
@@ -107,7 +111,7 @@ He had not made a mistake. Let the middle line be a circle of radius $2$ and the
 
 From line to line the pole only leans a little further and never jumps. But the first line and the last belong to the same place. Could one put the labels differently? At each place there are only two sides, and a neighbour has to sit on the same side as his neighbour. So the first label decides all others, and both choices for the first one end in the same trouble.
 
-A choice of sides without a jump, with one pole of length $1$ at each place, is called an **orientation**. The word comes from the way one once turned maps and churches to the east, the Orient. Tents, balls, boxes and tyres have one, in fact two, because one can turn all labels over at the same time. The twisted sash, which mathematicians call the **Möbius band**, has none. Each small piece of it has two sides, but the whole has only one, and about the flux through the whole sash one cannot even ask.
+A choice of sides without a jump, with one pole of length $1$ at each place, is called an **orientation**. The word comes from the way one once turned maps and churches to the east, the Orient. Tents, balls and tyres have one, in fact two, because one can turn all labels over at the same time. With a box one has to say a little more, since at its edges the pole does jump, from one face to the next. There each face gets its own choice, and the choices must fit: all labels outside, or all labels inside. The twisted sash, which mathematicians call the **Möbius band**, has no orientation. On a small piece of it one can tell two sides apart, but not on the whole, and so the flux through the whole sash has no meaning.
 
 ## The road so far
 
@@ -119,13 +123,13 @@ Late at night a second tailor arrived, with his own book under his arm. He had m
 
 ## The mathematical secret
 
-> **Orientation.** An orientation of a surface gives each place a unit normal $\mathbf n$ that changes without a jump. With $\mathbf n$ also $-\mathbf n$ is an orientation. For a closed skin we take the one that points outward.
+> **Orientation.** An orientation of a surface gives each place a unit normal $\mathbf n$ that changes without a jump. With $\mathbf n$ also $-\mathbf n$ is an orientation. For a closed skin we take the one that points outward. If a closed skin has edges, like a box, each smooth piece gets its own $\mathbf n$, and all of them point outward.
 >
 > **Flux.** If $\mathbf F$ is a continuous vector field and $\mathbf r$ on $D$ a regular surface whose poles $\mathbf r_u\times\mathbf r_v$ stand on the chosen side, then
 >
 > $$\iint_S\mathbf F\cdot d\mathbf S=\iint_S\mathbf F\cdot\mathbf n\,dS=\iint_D\mathbf F(\mathbf r)\cdot(\mathbf r_u\times\mathbf r_v)\,du\,dv.$$
 >
-> With $-\mathbf n$ it changes its sign. Several pieces: add, all with the same orientation.
+> With $-\mathbf n$ it changes its sign. Several pieces whose sides fit together: add.
 >
 > **Graph** $z=f(x,y)$, poles upward, $\mathbf F=(P,Q,R)$: $\ \iint_D(-Pf_x-Qf_y+R)\,dx\,dy$.
 >

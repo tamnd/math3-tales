@@ -71,6 +71,7 @@ if __name__ == '__main__':
         rv = [(p - q) / 2 / e for p, q in zip(sash(u, e), sash(u, -e), strict=True)]
         assert all(abs(x / 2 - y) < 1e-6 for x, y in zip(cross(ru, rv), pole(u), strict=True))
         assert isclose(dot(pole(u), pole(u)), 1)
+    assert sash(0) == (2, 0, 0) and cross((0, 2, 0), (1, 0, 0)) == (0, 0, -2)
     shown = [tuple(round(x, 2) + 0 for x in pole(u)) for u in TURNS]
     assert shown == [(0, 0, -1), (0, .71, -.71), (-1, 0, 0), (0, -.71, .71), (0, 0, 1)], shown
     assert all(abs(x - y) < 1e-9 for x, y in zip(sash(0, .3), sash(2 * pi, -.3), strict=True))

@@ -14,7 +14,7 @@ GREEN = '#3f7d4e'
 TEXT = {
     'en': dict(
         wind='wind, 2 m/s', flux='flux', inward='+36: it comes to me', outward='−36: it goes away', net='net, 1 m²', one='pole (1, 0, 0)', two='pole (0.6, 0, 0.8)', thru='m³ per second', high='height', rain='rain', shadow='the shadow, 28.27 m²',
-        cloth='cloth', plain='a sash without a twist', twisted='Nell’s sash', start='start', end='end',
+        cloth='cloth', plain='a sash without a twist', twisted='Nell’s sash',
         road=[('Two candles', 'plus or minus?'), ('A net', 'only along the pole'), ('Rain', 'the shadow counts'),
               ('Closed skin', 'the box lets out 3'), ('The sash', 'one side only'), ('The label', 'first choose a side')],
         titles=['Wind blows into the western side of the round tent. Alice inside with a candle counts plus 36, Oliver outside with a candle counts minus 36',
@@ -25,13 +25,13 @@ TEXT = {
                 'Six boxes: two candles, a net, rain, closed skin, the sash, the label']),
     'vi': dict(
         wind='gió, 2 m/s', flux='thông lượng', inward='+36: gió tới chỗ tớ', outward='−36: gió đi mất', net='lưới, 1 m²', one='sào (1; 0; 0)', two='sào (0,6; 0; 0,8)', thru='m³ mỗi giây', high='chiều cao', rain='mưa', shadow='bóng của lều, 28,27 m²',
-        cloth='vải', plain='dải khăn không xoắn', twisted='dải khăn của bà Nell', start='đầu', end='cuối',
+        cloth='vải', plain='dải khăn không xoắn', twisted='dải khăn của bà Nell',
         road=[('Hai ngọn nến', 'cộng hay trừ?'), ('Tấm lưới', 'chỉ tính dọc cây sào'), ('Mưa', 'cái bóng mới đáng kể'),
-              ('Lớp vỏ kín', 'hộp thả ra 3'), ('Dải khăn', 'chỉ có một mặt'), ('Cái nhãn', 'chọn mặt trước đã')],
+              ('Lớp vỏ kín', 'hộp cho thoát ra 3'), ('Dải khăn', 'chỉ có một phía'), ('Cái nhãn', 'trước hết, chọn phía')],
         titles=['Gió thổi vào phía tây của chiếc lều tròn. Alice cầm nến trong lều đếm cộng 36, Oliver cầm nến bên ngoài đếm trừ 36',
                 'Những khối khí nhìn từ bên: qua tấm lưới vuông góc với gió có 2 mét khối mỗi giây, qua tấm lưới nghiêng có 1,2',
                 'Chiếc lều cắt qua giữa, các vạch mưa cách đều. Cùng một lượng mưa gặp mảnh vải ngắn ở gần đỉnh và mảnh vải dài ở gần mép',
-                'Chiếc hộp có sáu mặt tách rời. Các mặt x = 1, y = 1 và z = 1 mỗi mặt thả ra 1, ba mặt kia thả ra 0',
+                'Chiếc hộp có sáu mặt tách rời. Các mặt x = 1, y = 1 và z = 1 mỗi mặt cho thoát ra 1, qua ba mặt kia không có gì',
                 'Hai dải khăn vòng theo đường tròn, trên khăn có các cây sào. Bên trái mọi sào chỉ cùng một phía. Bên phải cây sào xoay dần trên đường đi và cuối cùng ngược với lúc đầu',
                 'Sáu ô: hai ngọn nến, tấm lưới, mưa, lớp vỏ kín, dải khăn, cái nhãn']),
 }
@@ -127,6 +127,8 @@ def box(t, num):
         s.poly([p(*q) for q in pts], ORANGE if v else BLUE, INK, 1.5, .5 if v else .3)
         if not hidden:
             p.arrow(mid, tip, GREEN, 3)
+        if not v:
+            p.dot(add((0, 0, 0), n, gap), INK, 5)
         x, y = p(*tip)
         dx, dy, at = {(0, 1): (10, 8, 'start'), (0, 0): (-10, 2, 'end'), (1, 1): (12, -2, 'start'), (1, 0): (-10, 8, 'end'), (2, 1): (12, 6, 'start'), (2, 0): (12, 12, 'start')}[(k, v)]
         s.text(x + dx, y + dy, f'{"xyz"[k]} = {v}, ' + t['flux'] + f' {1 if v else 0}', ORANGE if v else BLUE, at=at, bold=True)
@@ -155,8 +157,11 @@ def sashes(t, num):
         s.text(x0, 30, t[name], bold=True)
         x, y = p(2, 0, 0)
         if half:
-            s.text(*[q + d for q, d in zip(p(2, 0, -.85), (-8, 20), strict=True)], t['start'], BLUE, bold=True)
-            s.text(*[q + d for q, d in zip(p(2, 0, .85), (0, -10), strict=True)], t['end'], ORANGE, bold=True)
+            s.text(*[q + d for q, d in zip(p(2, 0, -.85), (-8, 20), strict=True)], 'u = 0', BLUE, bold=True)
+            s.text(*[q + d for q, d in zip(p(2, 0, .85), (0, -10), strict=True)], 'u = 2π', ORANGE, bold=True)
+            for name, u, dx, dy in (('π/2', pi / 2, -22, 6), ('π', pi, 14, 6), ('3π/2', 3 * pi / 2, 26, 6)):
+                x, y = p(2 * cos(u), 2 * sin(u), 0)
+                s.text(x + dx, y + dy, name, size=15)
     return s
 
 
