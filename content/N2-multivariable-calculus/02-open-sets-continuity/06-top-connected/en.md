@@ -1,268 +1,164 @@
 ---
-title: One Meadow or Two?
+title: Can They Meet?
+form: 2
+quote: "We could not see each other for three days. Since we can, we have less to say."
+by: "The sheep of the west, about the sheep of the east"
 ---
 
-::: sofar
-**The story so far.** All forty sheep are found. They have slept a little at the northern fence, at the highest place of the meadow, and now there is hay at the rack in the south-east. After that they must walk to the fold, which is at the gate in the west, and it must be done before dark. Under the grass something is running.
+A sheep knows only one word, and for three days two of them had been saying it in turns. One lay in the west of the round meadow, at $(-50,\ 0)$. The other lay in the east, at $(50,\ 0)$. Here the numbers count steps to the east and to the north from the middle post, and the fence stands $100$ steps away from it.
+
+Whenever the sheep in the west heard her friend, she got up, looked in the direction of the word, and walked straight ahead. And each time she came back with thistles in her wool. Round the middle post everything is thistles, out to a distance of $20$ steps, and no sheep goes through thistles.
+
+"Shouldn't we tell her?" asked Oliver.
+
+The shepherd thought that a sheep has to find out some things for herself. But he let Alice draw a map, on which the thistles do not belong to the meadow. What is left is a ring of grass.
+
+![Figure 1. The ring of grass round the thistles. The straight way is closed, and the way round the north is free.](figs/01-en.svg)
+
+## What a way is
+
+Alice wrote a way for the sheep on the back of the map. A way tells where she is at each moment. Let the time be $t=0$ when she starts and $t=1$ when she arrives. Then a **path** in a set $A$ is a continuous function $\gamma$, gamma, that gives a place $\gamma(t)$ of $A$ for each time $t$ from $0$ to $1$. Here "continuous" means that she nowhere jumps, and "in $A$" means that she stands on grass all the time. Alice took the half circle of radius $50$ round the north side:
+
+$$\gamma(t)=(-50\cos\pi t,\ 50\sin\pi t)$$
+
+| Time $t$ | Her place | Height there |
+|---:|---|---:|
+| 0 | $(-50,\ 0)$ | -3 |
+| 1/4 | $(-35.4,\ 35.4)$ | 0.71 |
+| 1/2 | $(0,\ 50)$ | 4 |
+| 3/4 | $(35.4,\ 35.4)$ | 4.95 |
+| 1 | $(50,\ 0)$ | 3 |
+
+At each time she is $50$ steps from the middle post, and no thistle reaches so far. The heights come from the slope of tale 2.5, $h=\frac{0.6x+0.8y}{10}$. We shall need them soon.
+
+So these two can meet. And it is the same for any two places of the ring. From the first place you go straight outwards or inwards until you are $50$ steps from the middle post, then along the circle, and then straight to the second place. A set in which any two places are joined by a path in the set is called **path-connected**.
+
+The way straight ahead is a path too. From $a$ to $b$ it is
+
+$$\gamma(t)=(1-t)a+tb$$
+
+At the time $0$ this is $a$, at the time $1$ it is $b$, and at the time $\frac12$ it is the place halfway. For the two sheep the halfway place is $(0,0)$, where the thistles are thickest. A set that contains the straight way between any two of its places is called **convex**. The whole round meadow without thistles is convex. If $a$ and $b$ are at most $100$ steps from the post, then by the triangle inequality
+
+$$\lVert(1-t)a+tb\rVert\le(1-t)\cdot100+t\cdot100=100$$
+
+Each convex set is path-connected, for the straight way is a path. The ring shows that the reverse is wrong. To be in one piece, a meadow need not let everybody walk straight ahead.
+
+## The height on the way
+
+On the second evening the two sheep stood side by side at last. They looked at each other for some time, and then each went home to her own grass.
+
+Oliver had walked behind the sheep of the west with his measuring stick. She starts at the height $-3$ and arrives at the height $3$. "Is there a place on the way where the height is $0$?" he asked. He had not noticed one.
+
+There must be one. The height after the time $t$ is $h(\gamma(t))$. This is a function of a single number, and it is continuous, because it is a chain of two continuous functions. In N1 a continuous function on an interval takes each value between two of its values. That was the **intermediate value theorem**. So at some time the height is $0$, and at some time it is $1$, and at some time it is $-\frac12$. On the half circle the height $0$ is at $(-40,\ 30)$, since $0.6\cdot(-40)+0.8\cdot30=-24+24=0$.
+
+If she had gone round the south, she would have met the height $0$ at $(40,\ -30)$. A way with a hundred loops would meet it too. So we need not know the way. In a path-connected set a continuous function that has two values also has all values between them.
+
+![Figure 2. Two ways on the map and their heights over the time. Both begin at -3 and end at 3, so both cross the line of the height 0.](figs/02-en.svg)
+
+## The goat on the ridge
+
+Behind the meadow a path runs along a ridge, so narrow that it has only two directions. One morning the goat lay down on it. The sheep that stood on the left of her stayed on the left, and those on the right stayed on the right, until the goat felt hungry in the afternoon.
+
+When she lies down in the meadow, nobody even notices. One takes a step to the side.
+
+![Figure 3. On a line one missing place divides everything. In the plane one walks round it.](figs/03-en.svg)
+
+The line $\mathbb R$ without the number $0$ is not path-connected. A path from $-1$ to $1$ would have to take the value $0$, by the theorem just now. But for $n\ge2$ the space $\mathbb R^n$ without one place is path-connected: if the straight way runs through the missing place, take a detour over some third place beside it. So it is the extra direction that makes room.
+
+::: {.verse}
+**Two Sheep**
+
+| A sheep in the west and a sheep in the east
+|     Had called for a week at the least, at the least,
+| And neither could see through the thistle and dew
+|     The friend that was there, and was calling her too.
+|
+| They met by the north, on a path like a bow,
+|     And stood there, with nothing to say but hello.
+| "So this," said the one, "is the face to the call."
+|     "I thought," said the other, "you'd surely be tall."
 :::
 
-Forty sheep cannot be driven. They can only be asked to follow somebody. The herder went first, with her crook on her shoulder, and she walked away from the hay rack to the west without looking back. Behind her went a sheep, and behind this one the next, each with her nose almost in the wool of the one in front. It looked like a necklace that somebody pulls off a table.
+## The brook
 
-The others went last. The old ewe had finished her hay as she did everything, by thinking about it, and behind her came only Alice, Oliver, the professor, Barsev and the goat. Euclid had stayed at the rack. He was lying on the back of Perhaps, the mule, because she was warm. Perhaps was eating.
+In the next night it rained. The brook that runs through the meadow from the north fence to the south fence is otherwise so thin that a sheep walks through it without wetting her knees. In the morning all places with $\lvert x\rvert<10$ lay under water, some of the thistles and the middle post among them. The sheep in the west said her word, and the sheep in the east said hers.
 
-"Won't she come?" asked Alice.
+Can they meet now? Oliver looked for a way along the north fence and then along the south fence, and found none. But that somebody finds no way does not prove that there is none. Alice proved it with one function. Let $f(x,y)=x$, the steps to the east. In the west $f=-50$, and in the east $f=50$. On each path from one sheep to the other $f$ would have to take the value $0$. But where $x=0$ there is water. So there is no path at all.
 
-"At five," said Barsev.
+![Figure 4. The meadow after the rain. Each path from the west to the east would have to cross the line x = 0, and it is under water.](figs/04-en.svg)
 
-It was ten minutes to five.
+To show that a set is path-connected, one gives the ways. To show that it is not, one looks for a continuous function that skips a value.
 
-Then they heard it. It began on the right, far up in the fog, and it sounded as if somebody carried a tray with a hundred glasses down a staircase. It came nearer. It did not hurry, but it did not stop either. There was a ditch in front of them, a shallow old one with grass in it, and they had not even noticed it. Now a brown tongue came down the ditch, pushing dry leaves in front of it. It ran past their feet and was gone in the fog, and behind it everything was water.
+| The set | Is the straight way always free? | Is there always some way? |
+|---|---|---|
+| The round meadow | Yes, it is convex | Yes |
+| The ring round the thistles | No | Yes |
+| The plane without one place | No | Yes |
+| The line without one place | No | No |
+| The meadow after the rain | No | No |
 
-The necklace broke.
+## Sheep with hats
 
-## Twice not forty
+Against the rain the shepherd has hats. He hands them out by a rule of his own: a sheep gets a hat if, near her, all the others wear hats, and she gets none if near her nobody does. So round each place in the grass there is a small circle in which the hats are all alike.
 
-"How many have you got?" called the herder from the other side. One could see only her hat.
+Write $1$ for a hat and $0$ for none. Then the rule says that this function is continuous, for near each place it does not change at all. In a path-connected meadow it is everywhere $1$ or everywhere $0$. If both occurred, then on a path between them the value $\frac12$ would occur too, and nobody wears half a hat.
 
-Alice counted. "Seventeen!"
+After the rain it is different. In the west all sheep wore hats, and in the east none did. Nobody saw a jump, because the only place for a jump is under water.
 
-"I've got twenty-three!"
+![Figure 5. Hats after the rain. Round each place in the grass the hats are all alike, and still the two sides differ.](figs/05-en.svg)
 
-"That's forty!" called Oliver.
+A set is called **connected** if each continuous function on it that has only the values $0$ and $1$ is constant. So each path-connected set is connected. For open sets the reverse is true as well, and the reason is a joke with hats. Give a hat to each place that one can reach from a fixed place $a$ by a path. Each place of an open set has a rope, as in tale 2.1, and inside the disc of the rope everybody can walk to everybody. So in such a disc either all can be reached from $a$ or none, and the rule of the shepherd is kept. If the set is connected, all wear hats, for $a$ wears one. For sets that are not open this can fail. There are connected curves with two places that no path joins, and for these you have to take our word.
 
-"No," said the voice in the fog. "That's twice not forty."
+![Figure 6. Round meadow, ring, meadow after the rain: convex, only path-connected, neither of them.](figs/06-en.svg)
 
-The water was four metres wide. It was only ten centimetres deep, and it was not fast. But it had been snow an hour ago. The old ewe walked up to it, looked into it for a long time, and did not see the bottom. She took one step back. The other sixteen took one step back as well.
+## The road so far
 
-"Couldn't they just go through?" asked Alice. "I would."
+![Figure 7. What one asks about two sheep, and what answers it.](figs/07-en.svg)
 
-"You would," called the herder. "They wouldn't. They don't step on a thing that moves. And I'm not carrying them. Seventeen times sixty kilos, and one free hand."
+By the evening the water had gone down again. The two sheep did not use the opportunity. They called to each other across the thistles, each from her own side, and the shepherd said that this was how they liked it.
 
-The professor wanted to know it exactly and put one foot in. "It's wet," he said. He could judge that.
-
-Somebody was hammering on the other bank. The fog opened a little, and there stood Edmund with a new sign on each side of him.
-
-*WEST MEADOW, 23 sheep. EAST MEADOW, 17 sheep. Two meadows, two leases, two rents. Edmund & Sons, Branch for Both Sides.*
-
-"It's *one* meadow!" called the herder.
-
-"It was," said Edmund. "Until ten to five. Show me how a sheep gets from the one into the other, with dry feet, and I'll take the signs away. If she can't get there, it isn't the same meadow. That's only fair."
-
-It was not fair at all, but it was a clear question.
-
-## A number that nobody can leave out
-
-"We go around it," said Alice. "Water has to stop somewhere."
-
-Oliver was off already. He ran along the water, first to the left, down to the southern fence. The ditch went on under the wire. Then he came back, ran past them, and counted his steps up the slope. After two hundred he turned around. When he stood in front of them again, he was out of breath, and he looked like somebody who brings bad news and is a little proud of it.
-
-"There's no way around," he said. "I can prove it."
-
-He held out his hand, and Alice gave him the big map. The ditch was on it, a fine straight line. *Old ditch, dry*, it said. It ran from the south to the north, one length to the east of the post all the way.
-
-"Look only at how far east we are," said Oliver. "Only at this one number. Here at the hay it's two. At the gate it's minus three. And when a sheep walks, the number doesn't jump. It gets a bit smaller, or it gets a bit larger. So on the way from two to minus three it has to be one at some moment. It doesn't matter how she walks. She can go in circles. It's like on the mountain with the glass: a path leaves out no height."
-
-"I remember," said Alice.
-
-"And where the number's one, there's the ditch." He laid his finger on the line and moved it up the paper. "So each way goes through the water. Each one. There's nothing to look for."
-
-It was quiet. It was a good proof, and that was the bad thing about it. On the other bank Edmund took out a hammer and hit his signs once more on the head.
-
-![Figure 1. The big map at ten to five. East of the ditch stand seventeen sheep, west of it twenty-three, and the fold is on the left at the gate.](figs/6-map.svg)
-
-Is Oliver right? Seventeen sheep, two signs and a proof are waiting. Before you read on, think about what you would ask him.
-
-## Five o'clock
-
-Alice did not say anything for a while. She looked at the map, where Oliver's finger still was. Then she licked her own finger and rubbed next to it.
-
-"What's that?" she asked.
-
-"What?"
-
-"This red thing. At the top, where the ditch goes to."
-
-They bent over it. Oliver smelled at it.
-
-"Raspberry," he said.
-
-They all looked at the professor. The professor looked at the fog. "I had to hold the sandwich *somewhere*," he said.
-
-"So you don't know how it goes on under the jam," said Alice to Oliver.
-
-"It goes on *straight*. It's a ditch."
-
-"But is there *water* in it? Everywhere? You've been at two hundred paces. And at three hundred?"
-
-Oliver opened his mouth. He was sure about the two and about the minus three, and he was sure that no sheep in the world could leave out the one. Those were the difficult parts, and he had checked them twice. The easy part was that there was water everywhere on the line. He had not checked it at all.
-
-Somewhere on the mountain a clock struck five, thin and far away.
-
-At the rack Perhaps lifted her head. She swallowed what she had in her mouth. Then she turned around, with the cat on her back, and walked off. She did not walk to the gate. She walked up the slope, to the north, past seventeen sheep, four people and a goat, as one walks past furniture.
-
-"That's the wrong way!" said Oliver. "Home's over *there*!"
-
-"She's going home," said Barsev, and he put his hands into his pockets.
-
-"But the gate's in the west!"
-
-"She knows that."
-
-The old ewe looked after the mule. She looked at the water. One could see that she was comparing the two. Then she set out behind the mule, and behind her the next one, and the next, nose to wool, and there was the necklace again, at least a short one.
-
-## Under the jam
-
-They walked with the water on their left. After two hundred paces they saw the print of Oliver's boots where he had turned around. Nobody said anything about it. After three hundred the water was only half as wide, and it was louder.
-
-And then there was a stone. It was grey and square and stood in the grass, with a flat top not larger than a big plate, and in its side a two was carved. From under its foot came the water. It pushed out of the ground as if it had waited there all winter, fell into the ditch and ran away to the south.
-
-Above the stone the ditch went on, a fine straight line up to the fence. There was grass in it. It was dry.
-
-Perhaps did not look at the stone. She walked past it on the upper side, over the dry ditch, and turned left. A track ran there through the old grass, exactly as wide as a mule. She had not found the way just now. She had made it, on many afternoons.
-
-Seventeen sheep went after her. One could hear each of them step over the ditch, a small jump and a bell.
-
-![Figure 2. Between stone two and the fence there are twenty-one metres of dry grass. The mule does not wait for anybody.](figs/6-gap.svg)
-
-Oliver stood beside the stone with the map. He paced it out from the stone to the wire. It was twenty-one metres.
-
-"How far east are we?" asked Alice.
-
-"One," said Oliver. "Exactly one." He bent down and laid his hand flat on the grass in the ditch. "I was *right*. She couldn't leave it out. She's walked over the one."
-
-"With dry feet."
-
-"With dry feet." He looked so unhappy that Alice gave him the rest of her cheese. "It was a perfect proof," he said with his mouth full. "It's only for a different meadow."
-
-"For which one?"
-
-"For one where the water comes from up there. Over the fence, from the outside. Then it'd be two."
-
-Out of the fog, from the west, came somebody with a roll of paper on her back. It was Sevlumma. Twenty-three sheep without a herder had walked past her window, she said, with a great deal of dignity, and after them a herder without her sheep. So she had taken her lantern and followed the noise. She had come up along the water on the one side, just as they had on the other. And here there was no other side.
-
-She saw the stone. She stopped and laid her hand on it, as she had done with the first one. "That's where you are," she said.
-
-## The fold
-
-The herder stood at the gate and touched each back with her crook. "Thirty-eight," she said. "Thirty-nine." Then there was a pause, because the old ewe had stopped in the middle of the gate to think. "Come along, my dear. You've got a bed." And then: "Forty."
-
-She shut the gate, and it was not even dark.
-
-The goat was in the fold already. Nobody had seen her cross the water, and she did not want to talk about it.
-
-Edmund pulled out his signs. "Eight hundred and seventy metres," he said. "Straight across it's five hundred and ten. That's a poor sort of *one* meadow, if one has to walk like that."
-
-"You wanted dry feet," said the herder. "You didn't say short."
-
-"In the next lease," said Edmund.
-
-::: {.play #dry-feet}
-![](figs/play-still.svg)
-
-**With dry feet.** You lead the mule in the fog from the hay to the gate, and you see only what is near. You may walk on grass and not into water. There are three meadows. If there is no way, say so, but do not say it as early as Oliver did. On paper, one player draws a meadow on squared paper with water in it and covers it. The other one names squares and hears *grass* or *water*, until they have a way or can prove that there is none.
-:::
+Tomorrow is the last day on the mountain. Alice and Oliver now know the meadow by ropes, bells, folds and steps, and they have never seen it. What will be left of all this when the fog lifts?
 
 ## The mathematical secret
 
-A **path** in a set $A$ is a continuous map $\gamma$ from $[0,1]$ into $A$. One can read it as a walk that takes one hour: at the time $t$ one is at the place $\gamma(t)$, one never jumps, and one never leaves $A$. The set $A$ is **path-connected** if one can walk in this way from each of its places to each other one. That is *one* meadow.
+> **Path:** a path in $A\subseteq\mathbb R^n$ is a continuous $\gamma:[0,1]\to A$. It joins $\gamma(0)$ and $\gamma(1)$.
+>
+> **Path-connected:** any two places of $A$ are joined by a path in $A$.
+>
+> **Convex:** for all $a$ and $b$ in $A$ and $0\le t\le1$ the place $(1-t)a+tb$ is in $A$. A convex set is path-connected, and the reverse is not always true.
+>
+> **Intermediate values:** if $A$ is path-connected, $f:A\to\mathbb R$ is continuous, and $c$ lies between $f(a)$ and $f(b)$, then $f(x)=c$ for some $x$ in $A$.
+>
+> **Connected:** each continuous function from $A$ to $\{0,1\}$ is constant. Path-connected sets are connected. For open sets in $\mathbb R^n$ the two words mean the same.
 
-If the straight way between each two places lies in the set, the set is **convex**. The round meadow was convex until ten to five. With the water it is not convex any more, but it is still path-connected.
+How to read the signs: $[0,1]$ is the set of all times from $0$ to $1$, with both ends. The arrow in $\gamma:[0,1]\to A$ says that each time gets a place of $A$. The braces $\{0,1\}$ hold only the two numbers $0$ and $1$.
 
-Oliver's thought is a true theorem, the **intermediate value theorem** for path-connected sets. If $A$ is path-connected and $f$ is continuous on $A$, and if $f$ takes the values $a$ and $b$, then it takes each value between them. For the proof one walks from the one place to the other, and then $f(\gamma(t))$ is a continuous function on an interval, as in the first year.
+## Alice's notebook
 
-Turned around, it shows that something is *not* in one piece. Suppose the whole line is wet. Then look at the dry places of the meadow, with $f(x,y)=x$:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Path | The sheep that goes round the thistles | Say exactly what a way is |
+| Path-connected, convex | The ring of grass, the whole round meadow | Know if there is a way, and if it is the straight one |
+| Intermediate values | The height 0 on every way | Find a value without knowing the way |
+| A skipped value | The brook at $x=0$ | Prove that there is no way |
+| Hats | 1 in the west, 0 in the east | Recognise pieces without walking |
 
-$$f=2\text{ at the hay},\quad f=-3\text{ at the gate},\quad f\ne 1$$
+## Think about it
 
-Here the value 1 is missing, so there is no way. This is how one proves "two". It is not enough to have searched for a long time. One needs a continuous number that leaves out a value. And for this one must know *each* place where the value could be. In our meadow the dry places between the stone and the fence have $x=1$ too, so the value is not missing, and the proof says nothing.
+1. The two roads $x=0$ and $y=0$ cross at the middle post. Together they are the set with $xy=0$. Is it path-connected? Is it convex?
+2. The set of all places with $xy=1$ is a curve with two branches. Show that it is not path-connected.
+3. At the goat's post it is $7$ degrees warm, and at the post straight across from it $4$ degrees. The temperature is continuous along the fence. Show that somewhere two posts straight across from each other have the same temperature.
 
-![Figure 3. Three sets. The ring is one piece, though not convex. On the left and on the right of a strip there are two. The plane without a cross is four.](figs/6-sets.svg)
-
-## Try it at home: how to cut a sheet
-
-Take a sheet of paper and a pair of scissors. Cut from the lower edge straight up, and stop one finger before the upper edge. Lift the sheet at one corner. All of it comes along. Now cut the last finger. That was the piece where the mule walked.
-
-Take a second sheet and cut a hole in the middle, as large as you like. It is still one piece, but not every straight way is left.
-
-At last take a thread. One snip anywhere, and it is two. A thread has no place to walk around, and that is the difference between a line and a meadow.
-
-## Puzzles
-
-1. The meadow is dry again, and only the post in the middle is forbidden. Is the rest one piece? Which way does a mule take that wants to go straight through the middle?
-2. Two straight ditches full of water cross in the middle of a large field, like the lines $y=x$ and $y=-x$. How many pieces are there? Which number shows that one cannot get from the east to the north?
-3. Alice walks once around the meadow along the fence, and Oliver walks at the same speed, always exactly opposite. Each of them has a thermometer. Must there be a moment at which both read the same? At each place the temperature stays as it is.
-
-::: answers
-**1.** Yes. The mule goes straight, makes a small half circle around the post, and goes on straight. **2.** Four. The number $x^2-y^2$ is positive in the east and negative in the north, and it is nought only in the water. In the east and in the west it is positive both times, so for these two one takes $x$: whoever goes from the one to the other must come to a place with $x=0$, and such a place lies in the north, in the south or in the water. **3.** Yes. Take what Alice reads minus what Oliver reads. After half a round they have changed places, so the number has the opposite sign, or it was nought from the beginning. In between it must have been nought.
+::: {.answers}
+**Answers.** 1. It is path-connected: from each place one walks to the middle post and from there to any other place. It is not convex: halfway between $(1,0)$ and $(0,1)$ lies $(1/2,\ 1/2)$, and there $xy=\frac14$. 2. The function $f(x,y)=x$ takes the value $1$ at $(1,1)$ and $-1$ at $(-1,-1)$. The value $0$ it never takes, since $0\cdot y$ is not $1$. 3. For each place of the fence let $g$ be its temperature minus the temperature straight across. At the goat's post $g=3$, and across from it $g=-3$. The fence is a circle, so it is path-connected, and $g$ is continuous. So $g=0$ somewhere.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Many real sheep walk through ten centimetres of water when the first one does it. A real herder would have laid two planks across.
+**Who proves what everybody sees?** That a continuous line from below to above must cross the height between them looks so plain that for a long time nobody asked for a proof. Bernard Bolzano, a priest and professor, gave one in 1817, in a paper whose title calls it "purely analytic". He did not want to take the reason from a picture of a curve, but from the numbers themselves. In the same work he defined what we call a Cauchy sequence today, four years before Cauchy.
 
-Real springs can start as quickly as this one, when a warm wind blows over snow. But a stream does not have the kindness to keep to a line on a map, not even in a ditch. And no mule has ever refuted a proof. She only went home. The rest was done by Alice, with one question about jam.
+*Source: J. J. O'Connor and E. F. Robertson, "Bernard Bolzano", MacTutor.*
 
-## On the landing
+**A village in thirty pieces.** In Baarle the border between Belgium and the Netherlands is not a line with two sides. Twenty-two pieces of Belgium lie there as islands on dry land, and eight Dutch ones as well. Sometimes the border even runs through houses. So nobody can walk from every piece of Belgium to every other without leaving Belgium. The set is not path-connected, and the people who live there cross its edge on the way to the baker.
 
-They sat on the wall of the fold, all in a row, and Barsev had tea in a can. Alice had the brown book on her knees. Oliver told her what to write. He had thrown in a crust and counted: eighty centimetres wide, twenty deep, half a metre in one second.
-
-| Stone | Where | Stream after it | The wind blows towards |
-|---|---|---|---|
-| 2 | 7 km east, 1 north | 80 litres a second, comes out | Northeast |
-
-"Northeast," said Oliver. "That's where stone three is. So we'll have the wind at our back again. We *are* lucky."
-
-Nobody found this odd.
-
-Sevlumma had unrolled the big map and scratched off the jam with her thumbnail. She drew a small square, and above it a piece of fence. Behind the fence she drew nothing. Then they sang, because a stone gets a verse, and this time it was made by Oliver.
-
-::: verse
-| The water cut the field in two.
-| We proved there was no way.
-| The mule had never read the proof
-| and walked home anyway.
-:::
-
-*We may not walk where cranes are born. We walk around and write.* They hummed the end, because nobody knew it.
-
-Then the fog tore open for as long as one needs to drink a cup of tea. Above the meadow stood the mountain, much nearer than they had thought. A path went up it, to the right, to the left, and to the right again, up to where the snow was still pink. In the snow there were hoof prints. They went up and came down again, on all the days, always in the same place.
-
-"Who leads her up there?" asked Alice.
-
-"Nobody," said Barsev.
-
-"And what does she do there?"
-
-He looked into his cup. "She's never late," he said.
-
-![Figure 4. A path goes up the mountain in a zigzag. Somebody walks it every day, and she takes no map.](figs/6-zigzag.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A piece of Minnesota behind a lake**
-
-On the map of the USA there is a small corner that sticks out to the north above the rest. It belongs to Minnesota, but the Lake of the Woods separates it from the main part. It is "a land area of nearly 124 square miles", about 320 square kilometres. The treaties of 1783 and 1818 made it so, and the men who wrote them had inaccurate maps. In 1824 the astronomer J. L. Tiarks and the surveyor David Thompson looked for the corner and found it in a swamp. One state, and in two pieces, unless one goes over the water.
-
-*Source: E. M. Douglas, "Boundaries, Areas, Geographic Centers and Altitudes of the United States", U.S. Geological Survey Bulletin 817, 2nd edition, 1930.*
-:::
-
-::: card
-**Go and see · Bridges for crabs**
-
-On Christmas Island in the Indian Ocean millions of red crabs live in the forest. Each year, when the first rain of the wet season falls, they set out for the sea, because that is where they breed. This is usually in October or November. Between the forest and the sea there are roads, and for a crab a road with cars is what the ditch was for the old ewe. So on some days parts of the roads are closed, and the park has also built crab bridges over them. Such a bridge is what the gap at stone two was: one dry strip, and the forest and the beach are one piece again.
-
-*Source: Parks Australia, Christmas Island National Park, "Red crab migration".*
-:::
-
-::: links
-**Next tale:** Chapter 3, *Where Is the Mule at Three?* She takes no map and is never late, and Alice wants to know where she goes.
-
-**Look back:** N1 6.1, *The Path Leaves Out No Height*, where Oliver learned what he said here; 2.1, *Inside, Outside or On the Fence*, for the fence that now belongs to the meadow; N2 1.5, for the first line of the brown book.
-
-**A postcard from the station G3** (Curves and Surfaces): *"Dear Oliver, on a ball each fence that comes back to its beginning makes two meadows. On a ring for swimming we have put up such a fence, and the sheep simply walked around the hole. The customer wants his money back. Edmund & Sons, Branch for Round Things."*
-
-**In the Math3 Handbook:** N2, section 2.6, definition `def:path-connected`, proposition `prop:path-connected-ivt`, example `ex:top-sphere-antipodal` and remark `rem:top-connected`.
-:::
+*Source: "The Bizarre Borders of Baarle", Dutch Genealogy.*

@@ -1,268 +1,169 @@
 ---
-title: Một đồng cỏ hay hai?
+title: Có gặp được nhau không?
+form: 2
+quote: "Ba ngày liền chúng tôi không trông thấy nhau. Từ hôm trông thấy, chúng tôi ít chuyện hẳn đi."
+by: "Con cừu phía tây, nói về con cừu phía đông"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đã tìm đủ bốn mươi con cừu. Chúng vừa ngủ một giấc ngắn bên hàng rào phía bắc, ở chỗ cao nhất đồng cỏ, và bây giờ thì có cỏ khô ở cái giàn phía đông nam. Ăn xong, chúng phải đi về chuồng, ở cạnh cổng phía tây, và phải về trước khi trời tối. Dưới lớp cỏ có cái gì đang chảy.
+Cừu chỉ biết một từ, và suốt ba ngày có hai con cừu thay phiên nhau nói từ ấy. Một con nằm ở phía tây đồng cỏ tròn, tại $(-50;\ 0)$. Con kia nằm ở phía đông, tại $(50;\ 0)$. Các con số ở đây là số bước về phía đông và số bước về phía bắc, tính từ cọc giữa, còn hàng rào cách cọc giữa $100$ bước.
+
+Cứ nghe tiếng bạn, con cừu phía tây lại đứng dậy, nhìn về hướng có tiếng kêu rồi đi thẳng tới. Lần nào nó cũng quay về với bộ lông dính đầy gai. Quanh cọc giữa toàn là cây kế, mọc ra đến khoảng cách $20$ bước, mà không con cừu nào đi xuyên qua cây kế.
+
+"Mình có nên bảo nó không?" cậu bạn Oliver hỏi.
+
+Bác chăn cừu cho rằng có những điều cừu phải tự tìm ra. Nhưng bác để cô bé Alice vẽ một tấm bản đồ, trên đó đám cây kế không thuộc về đồng cỏ. Phần còn lại là một vành cỏ.
+
+![Hình 1. Vành cỏ quanh đám cây kế. Lối thẳng bị chặn, lối vòng phía bắc thì đi được.](figs/01-vi.svg)
+
+## Một lối đi là gì
+
+Alice viết ra một lối đi cho con cừu ở mặt sau tấm bản đồ. Một lối đi cho biết ở mỗi lúc con cừu đang ở đâu. Gọi thời gian là $t=0$ khi nó lên đường và $t=1$ khi nó tới nơi. Khi đó một **đường đi** trong tập hợp $A$ là một hàm liên tục $\gamma$, đọc là gam-ma, cho một chỗ $\gamma(t)$ thuộc $A$ ứng với mỗi lúc $t$ từ $0$ đến $1$. "Liên tục" ở đây nghĩa là con cừu không nhảy cóc ở đâu cả, còn "trong $A$" nghĩa là lúc nào nó cũng đứng trên cỏ. Alice chọn nửa đường tròn bán kính $50$ vòng qua phía bắc:
+
+$$\gamma(t)=(-50\cos\pi t,\ 50\sin\pi t)$$
+
+| Lúc $t$ | Chỗ của con cừu | Độ cao ở đó |
+|---:|---|---:|
+| 0 | $(-50;\ 0)$ | -3 |
+| 1/4 | $(-35{,}4;\ 35{,}4)$ | 0,71 |
+| 1/2 | $(0;\ 50)$ | 4 |
+| 3/4 | $(35{,}4;\ 35{,}4)$ | 4,95 |
+| 1 | $(50;\ 0)$ | 3 |
+
+Lúc nào con cừu cũng cách cọc giữa $50$ bước, mà cây kế không mọc xa đến thế. Các độ cao lấy từ sườn dốc của truyện 2.5, $h=\frac{0{,}6x+0{,}8y}{10}$. Lát nữa ta sẽ cần đến chúng.
+
+Vậy hai con cừu gặp được nhau. Với hai chỗ bất kỳ của vành cỏ cũng thế. Từ chỗ thứ nhất, ta đi thẳng ra xa hoặc thẳng vào gần cho đến khi cách cọc giữa $50$ bước, rồi đi theo đường tròn, rồi đi thẳng đến chỗ thứ hai. Nếu hai chỗ bất kỳ của một tập hợp luôn được nối bằng một đường đi trong tập hợp ấy, ta nói tập hợp **liên thông đường**.
+
+Lối đi thẳng cũng là một đường đi. Từ $a$ đến $b$, nó là
+
+$$\gamma(t)=(1-t)a+tb$$
+
+Lúc $0$ ta ở $a$, lúc $1$ ta ở $b$, còn lúc $\frac12$ ta ở chính giữa. Với hai con cừu, chỗ chính giữa là $(0;\ 0)$, nơi cây kế mọc dày nhất. Một tập hợp chứa trọn lối thẳng giữa hai chỗ bất kỳ của nó gọi là tập **lồi**. Đồng cỏ tròn, nếu không có cây kế, là tập lồi. Nếu $a$ và $b$ cách cọc giữa nhiều nhất $100$ bước thì theo bất đẳng thức tam giác
+
+$$\lVert(1-t)a+tb\rVert\le(1-t)\cdot100+t\cdot100=100$$
+
+Tập lồi nào cũng liên thông đường, vì lối thẳng là một đường đi. Vành cỏ cho thấy điều ngược lại thì sai. Một đồng cỏ vẫn có thể là một mảnh liền, dù không cho mọi người đi thẳng.
+
+## Độ cao dọc đường
+
+Chiều thứ hai, cuối cùng hai con cừu cũng đứng cạnh nhau. Chúng nhìn nhau một lúc, rồi con nào về chỗ cỏ của con nấy.
+
+Oliver đã cầm gậy đo đi theo sau con cừu phía tây. Nó khởi hành ở độ cao $-3$ và tới nơi ở độ cao $3$. "Dọc đường có chỗ nào độ cao bằng $0$ không nhỉ?" cậu hỏi. Lúc đi, cậu chẳng để ý thấy chỗ nào.
+
+Nhất định phải có. Độ cao ở lúc $t$ là $h(\gamma(t))$. Đây là hàm số của một con số duy nhất, và nó liên tục, vì là hàm hợp của hai hàm liên tục. Trong tập N1, một hàm số liên tục trên một đoạn nhận mọi giá trị nằm giữa hai giá trị của nó. Đó là **định lý giá trị trung gian**. Vậy có lúc độ cao bằng $0$, có lúc bằng $1$, có lúc bằng $-\frac12$. Trên nửa đường tròn, độ cao $0$ nằm ở $(-40;\ 30)$, vì $0{,}6\cdot(-40)+0{,}8\cdot30=-24+24=0$.
+
+Giả sử con cừu vòng qua phía nam thì nó gặp độ cao $0$ ở $(40;\ -30)$. Một lối đi có một trăm vòng lượn cũng sẽ gặp. Thế nên ta không cần biết lối đi. Trong một tập liên thông đường, hàm số liên tục đã nhận hai giá trị thì nhận cả mọi giá trị nằm giữa chúng.
+
+![Hình 2. Hai lối đi trên bản đồ và độ cao của chúng theo thời gian. Cả hai bắt đầu ở -3 và kết thúc ở 3, nên cả hai đều cắt đường độ cao 0.](figs/02-vi.svg)
+
+## Con dê trên sống núi
+
+Phía sau đồng cỏ có một lối mòn chạy dọc sống núi, hẹp đến nỗi chỉ có hai hướng để đi. Một buổi sáng, con dê nằm ngay ra đó. Con cừu nào đứng bên trái con dê thì cứ ở bên trái, con nào đứng bên phải thì cứ ở bên phải, cho đến chiều, khi con dê thấy đói.
+
+Còn khi con dê nằm giữa đồng cỏ thì chẳng ai để ý. Ai đi qua cũng chỉ cần bước tránh sang một bên.
+
+![Hình 3. Trên một đường thẳng, thiếu một chỗ là chia đôi tất cả. Trong mặt phẳng, người ta đi vòng qua chỗ ấy.](figs/03-vi.svg)
+
+Đường thẳng $\mathbb R$ bỏ đi số $0$ không liên thông đường. Theo định lý vừa rồi, một đường đi từ $-1$ đến $1$ buộc phải nhận giá trị $0$. Nhưng với $n\ge2$, không gian $\mathbb R^n$ bỏ đi một chỗ thì liên thông đường: nếu lối thẳng chạy qua chỗ bị bỏ, ta đi tránh qua một chỗ thứ ba nằm lệch sang bên. Vậy chính cái hướng thứ hai đã cho ta chỗ để tránh.
+
+::: {.verse}
+**Hai con cừu**
+
+| Cừu tây gọi một tiếng,
+| Cừu đông đáp một câu.
+| Ba ngày kêu khản cổ
+| Chẳng biết bạn nơi đâu.
+|
+| Vòng qua miền gai góc
+| Đến được trước mặt nhau,
+| Hai bên nhìn một lúc
+| Rồi cùng cúi gặm rau.
+|
+| "Nghe xa thì tha thiết,"
+| Cừu tây bảo cừu đông,
+| "Gần, hóa ra cũng chỉ
+| Là một con đầy lông."
 :::
 
-Bốn mươi con cừu thì không ai lùa được, chỉ mời được chúng đi theo mình. Chị chăn cừu đi đầu, gậy vác trên vai, cứ thế rời giàn cỏ mà đi về phía tây, không ngoái lại. Sau chị là một con cừu, sau con ấy là con tiếp theo, mũi con nào cũng gần như chúi vào lông con đi trước. Trông như một chuỗi hạt bị ai kéo dần khỏi mặt bàn.
+## Con suối
 
-Cừu già ăn cỏ cũng như làm mọi việc khác, vừa làm vừa nghĩ, nên cụ đi cuối cùng. Sau cụ chỉ còn Alice, Oliver, giáo sư, Barsev và con dê. Euclid ở lại giàn cỏ. Nó nằm trên lưng con la Có Lẽ, vì lưng con la ấm. Có Lẽ thì đang ăn.
+Đêm hôm sau trời mưa. Con suối chảy qua đồng cỏ, từ hàng rào phía bắc đến hàng rào phía nam, ngày thường nhỏ đến mức cừu lội qua không ướt đầu gối. Sáng ra, mọi chỗ có $\lvert x\rvert<10$ đều nằm dưới nước, trong đó có một phần đám cây kế và cả cọc giữa. Con cừu phía tây lại nói từ của nó, con cừu phía đông lại nói từ của mình.
 
-"Nó không đi ạ?" Alice hỏi.
+Bây giờ chúng có gặp được nhau không? Oliver đi tìm lối dọc hàng rào phía bắc, rồi dọc hàng rào phía nam, và không thấy lối nào. Nhưng một người không tìm thấy lối thì chưa chứng minh được là không có lối. Alice chứng minh điều đó chỉ bằng một hàm số. Lấy $f(x,y)=x$, số bước về phía đông. Ở chỗ con cừu phía tây $f=-50$, ở chỗ con cừu phía đông $f=50$. Trên mọi đường đi từ con này đến con kia, $f$ buộc phải nhận giá trị $0$. Nhưng nơi $x=0$ là nước. Vậy không có đường đi nào cả.
 
-"Năm giờ," Barsev nói.
+![Hình 4. Đồng cỏ sau cơn mưa. Đường đi nào từ tây sang đông cũng phải cắt đường x = 0, mà đường ấy nằm dưới nước.](figs/04-vi.svg)
 
-Lúc ấy là năm giờ kém mười.
+Muốn chứng tỏ một tập hợp liên thông đường, ta chỉ ra các lối đi. Muốn chứng tỏ nó không liên thông đường, ta tìm một hàm số liên tục bỏ sót một giá trị.
 
-Rồi họ nghe thấy. Tiếng ấy bắt đầu ở bên phải, tít trên cao trong sương, nghe như có ai bưng một khay trăm cái cốc đi xuống cầu thang. Nó đến gần. Nó không vội, nhưng cũng chẳng dừng. Trước mặt họ có một cái mương cũ, nông, cỏ mọc kín, nãy giờ không ai để ý. Bây giờ một cái lưỡi màu nâu trườn xuống theo lòng mương, đẩy lá khô đi trước. Nó chạy qua chân họ rồi mất hút trong sương, và đằng sau nó chỗ nào cũng là nước.
+| Tập hợp | Lối thẳng có luôn đi được không? | Có luôn có lối nào đó không? |
+|---|---|---|
+| Đồng cỏ tròn | Có, vì là tập lồi | Có |
+| Vành cỏ quanh đám cây kế | Không | Có |
+| Mặt phẳng bỏ đi một chỗ | Không | Có |
+| Đường thẳng bỏ đi một chỗ | Không | Không |
+| Đồng cỏ sau cơn mưa | Không | Không |
 
-Chuỗi hạt đứt làm đôi.
+## Cừu đội mũ
 
-## Hai lần không phải bốn mươi
+Để che mưa cho cừu, bác chăn cừu có sẵn một chồng mũ. Bác phát mũ theo quy tắc riêng: con nào thấy quanh mình ai cũng đội mũ thì được phát mũ, con nào thấy quanh mình chẳng ai đội thì không được. Vậy quanh mỗi chỗ trên cỏ đều có một vòng tròn nhỏ mà trong đó mọi con đều giống nhau, hoặc cùng đội mũ, hoặc cùng để đầu trần.
 
-"Bên ấy có mấy con?" chị chăn cừu gọi từ bờ kia. Chỉ nhìn thấy mỗi cái mũ của chị.
+Viết $1$ cho có mũ, $0$ cho không có mũ. Khi ấy quy tắc trên nói rằng hàm số này liên tục, vì ở gần mỗi chỗ nó không hề thay đổi. Trên một đồng cỏ liên thông đường, nó bằng $1$ ở khắp nơi hoặc bằng $0$ ở khắp nơi. Nếu có cả hai thì trên một đường đi nối chúng phải có giá trị $\frac12$, mà không ai đội nửa cái mũ.
 
-Alice đếm. "Mười bảy ạ!"
+Sau cơn mưa thì khác. Phía tây con nào cũng đội mũ, phía đông không con nào đội. Chẳng ai thấy có chỗ nhảy bậc nào, vì chỗ duy nhất có thể nhảy bậc đã nằm dưới nước.
 
-"Bên này hai mươi ba!"
+![Hình 5. Mũ sau cơn mưa. Quanh mỗi chỗ trên cỏ, mọi con cừu đều giống nhau, vậy mà hai bên vẫn khác nhau.](figs/05-vi.svg)
 
-"Thế là đủ bốn mươi rồi!" Oliver gọi.
+Một tập hợp gọi là **liên thông** nếu mọi hàm số liên tục trên đó chỉ nhận các giá trị $0$ và $1$ đều là hàm hằng. Vậy tập liên thông đường nào cũng liên thông. Với các tập mở thì điều ngược lại cũng đúng, và lý do là một trò đùa với mũ. Hãy đội mũ cho mỗi chỗ có thể đi đến được từ một chỗ $a$ cố định. Mỗi chỗ của một tập mở có một sợi dây, như ở truyện 2.1, và trong hình tròn mà sợi dây quét được, từ chỗ nào cũng đi được đến chỗ nào. Vậy trong hình tròn ấy, hoặc mọi chỗ đều đến được từ $a$, hoặc không chỗ nào đến được, và quy tắc của bác chăn cừu được giữ đúng. Nếu tập hợp liên thông thì mọi chỗ đều đội mũ, vì $a$ đội mũ. Với tập không mở, điều này có thể sai. Có những đường cong liên thông mà trên đó có hai chỗ không nối được bằng đường đi nào, và chuyện này thì bạn đành tin lời chúng tôi.
 
-"Không," giọng nói trong sương đáp. "Thế là hai lần không phải bốn mươi."
+![Hình 6. Đồng cỏ tròn, vành cỏ, đồng cỏ sau cơn mưa: lồi, chỉ liên thông đường, không lồi cũng không liên thông đường.](figs/06-vi.svg)
 
-Dòng nước rộng bốn mét. Nó chỉ sâu mười xăng-ti-mét, và chảy không nhanh. Nhưng một tiếng trước nó còn là tuyết. Cừu già đi tới, nhìn xuống nước thật lâu, và không thấy đáy đâu. Cụ lùi một bước. Mười sáu con kia cũng lùi một bước.
+## Con đường đã đi
 
-"Cứ lội qua không được ạ?" Alice hỏi. "Cháu thì cháu lội."
+![Hình 7. Cần hỏi gì về hai con cừu, và lấy gì để trả lời.](figs/07-vi.svg)
 
-"Cháu thì lội," chị chăn cừu gọi. "Chúng nó thì không. Cái gì động đậy là chúng nó không giẫm lên. Mà tôi cũng chẳng vác được. Mười bảy lần sáu mươi cân, trong khi tôi chỉ rảnh có một tay."
+Đến chiều thì nước đã rút. Hai con cừu không tận dụng cơ hội ấy. Chúng gọi nhau qua đám cây kế, mỗi con ở phía của mình, và bác chăn cừu bảo chúng thích như vậy.
 
-Giáo sư muốn biết cho chính xác nên thò một chân xuống. "Ướt," ông nói. Chuyện này thì ông có thẩm quyền.
-
-Bên bờ kia có tiếng búa. Màn sương hé ra một chút, và Edmund đứng đó, hai bên là hai tấm biển mới.
-
-*ĐỒNG CỎ TÂY, 23 cừu. ĐỒNG CỎ ĐÔNG, 17 cừu. Hai đồng cỏ, hai hợp đồng, hai lần tiền thuê. Edmund & Sons, chi nhánh Đôi Bờ.*
-
-"Đây là *một* đồng cỏ!" chị chăn cừu gọi.
-
-"Trước thì đúng," Edmund nói. "Đến năm giờ kém mười. Chị chỉ cho tôi xem một con cừu làm sao đi từ bên này sang bên kia mà chân vẫn khô, thì tôi nhổ biển. Còn nếu nó không sang được, thì đâu phải cùng một đồng cỏ nữa. Thế là công bằng."
-
-Chẳng công bằng tí nào, nhưng câu hỏi thì rõ ràng.
-
-## Con số không ai bỏ qua được
-
-"Thì mình đi vòng," Alice nói. "Nước thì cũng phải hết ở đâu đó chứ."
-
-Oliver đã chạy rồi. Cậu chạy dọc bờ nước, đầu tiên về bên trái, xuống tận hàng rào phía nam. Cái mương chui qua dưới dây thép rồi đi tiếp. Cậu quay lại, chạy qua mặt họ và vừa lên dốc vừa đếm bước. Được hai trăm bước thì cậu quay về, thở không ra hơi, trông như người mang tin xấu đến mà trong bụng cũng hơi tự hào.
-
-"Không có đường vòng đâu," cậu nói. "Anh chứng minh được."
-
-Cậu chìa tay, và Alice đưa cho cậu tấm bản đồ to. Trên đó có cái mương, một đường thẳng mảnh. *Mương cũ, cạn*, bản đồ ghi thế. Nó chạy từ nam lên bắc, chỗ nào cũng cách cây cọc đúng một đoạn về phía đông.
-
-"Em chỉ cần để ý mình ở cách cây cọc bao xa về phía đông thôi," Oliver nói. "Đúng một con số ấy. Ở giàn cỏ này nó là hai. Ở cổng nó là âm ba. Mà cừu đi thì con số không nhảy. Nó nhỏ đi một chút, hoặc lớn lên một chút. Vậy trên đường từ hai đến âm ba, thế nào cũng có lúc nó bằng một. Cừu đi kiểu gì cũng mặc. Đi vòng tròn cũng được. Giống hồ trên núi với cái ống thủy tinh ấy: con đường không bỏ sót độ cao nào."
-
-"Em nhớ," Alice nói.
-
-"Mà chỗ nào con số là một thì chỗ ấy là cái mương." Cậu đặt ngón tay lên đường kẻ và đẩy dần lên phía trên tờ giấy. "Nên đường nào cũng phải qua nước. Tất cả mọi đường. Khỏi phải tìm nữa."
-
-Mọi người im lặng. Đó là một chứng minh hay, và khổ nỗi là nó hay thật. Bên kia bờ, Edmund rút búa ra gõ thêm cho mỗi tấm biển một cái vào đầu.
-
-![Hình 1. Tấm bản đồ to lúc năm giờ kém mười. Phía đông cái mương có mười bảy con cừu, phía tây có hai mươi ba con, còn chuồng thì ở bên trái, cạnh cổng.](figs/6-map.svg)
-
-Oliver có đúng không? Mười bảy con cừu, hai tấm biển và một chứng minh đang chờ. Trước khi đọc tiếp, bạn nghĩ xem mình sẽ hỏi cậu câu gì.
-
-## Năm giờ
-
-Alice không nói gì một lúc. Cô nhìn tấm bản đồ, chỗ ngón tay Oliver vẫn còn đặt. Rồi cô liếm ngón tay mình và di di ngay bên cạnh.
-
-"Cái gì đây?" cô hỏi.
-
-"Cái gì?"
-
-"Cái vết đỏ này. Ở trên cùng, chỗ cái mương đi tới."
-
-Hai anh em cúi xuống. Oliver ngửi thử.
-
-"Mâm xôi," cậu nói.
-
-Tất cả nhìn giáo sư. Giáo sư nhìn màn sương. "Thì tôi cũng phải để cái bánh mì phết mứt ở *đâu đó* chứ," ông nói.
-
-"Vậy là anh đâu có biết dưới vết mứt nó đi thế nào," Alice bảo Oliver.
-
-"Nó đi *thẳng*. Mương mà."
-
-"Nhưng trong mương có *nước* không? Chỗ nào cũng có à? Anh mới lên đến hai trăm bước. Thế ba trăm thì sao?"
-
-Oliver há miệng. Cậu chắc về số hai và số âm ba, và cậu chắc rằng trên đời không con cừu nào bỏ qua được số một. Đó là mấy chỗ khó, và cậu đã xem lại hai lần. Chỗ dễ là khắp cái đường kẻ ấy đâu cũng có nước. Chỗ ấy thì cậu chưa xem lại lần nào.
-
-Ở đâu đó trên núi, đồng hồ điểm năm tiếng, mỏng và xa.
-
-Bên giàn cỏ, Có Lẽ ngẩng đầu. Nó nuốt nốt miếng trong miệng. Rồi nó quay người, con mèo vẫn trên lưng, và đi. Nó không đi về phía cổng. Nó đi lên dốc, về phía bắc, qua mặt mười bảy con cừu, bốn con người và một con dê, như người ta đi ngang mấy cái tủ.
-
-"Nhầm đường rồi!" Oliver nói. "Nhà ở *đằng kia* cơ mà!"
-
-"Nó về nhà đấy," Barsev nói và đút tay vào túi.
-
-"Nhưng cổng ở phía tây ạ!"
-
-"Nó biết."
-
-Cừu già nhìn theo con la. Rồi cụ nhìn dòng nước. Cụ đang so hai thứ với nhau. Cụ cất bước đi sau con la, sau cụ là con tiếp theo, rồi con tiếp theo nữa, mũi chúi vào lông, và chuỗi hạt lại thành chuỗi, ít ra là một chuỗi ngắn.
-
-## Dưới vết mứt
-
-Họ đi, dòng nước ở bên tay trái. Được hai trăm bước thì thấy vết giày của Oliver, chỗ cậu đã quay lại. Không ai nói gì về nó. Đến ba trăm bước thì dòng nước chỉ còn rộng một nửa, và kêu to hơn.
-
-Rồi có một tảng đá. Nó xám, vuông, đứng giữa cỏ, mặt trên phẳng và không to hơn cái đĩa lớn, bên sườn khắc một số hai. Nước chảy ra từ dưới chân nó. Nước đùn từ trong đất lên như thể đã đợi ở đó suốt mùa đông, đổ xuống mương rồi chạy về phía nam.
-
-Phía trên cột đá, cái mương vẫn đi tiếp, một đường thẳng mảnh đến tận hàng rào. Trong mương là cỏ. Cỏ khô ráo.
-
-Có Lẽ chẳng nhìn cột đá. Nó đi qua phía trên, bước qua lòng mương cạn, rồi rẽ trái. Ở đó có một lối mòn xuyên qua lớp cỏ cũ, rộng đúng bằng một con la. Không phải nó vừa mới tìm ra đường. Đường ấy do nó làm ra, qua rất nhiều buổi chiều.
-
-Mười bảy con cừu đi theo. Nghe rõ từng con một bước qua mương, một cái nhảy nhỏ và một tiếng chuông.
-
-![Hình 2. Giữa cột đá số hai và hàng rào có hai mươi mốt mét cỏ khô ráo. Con la chẳng đợi ai.](figs/6-gap.svg)
-
-Oliver đứng cạnh cột đá, tay cầm bản đồ. Cậu đo bằng bước chân từ cột đá đến dây thép. Hai mươi mốt mét.
-
-"Mình đang ở mấy về phía đông?" Alice hỏi.
-
-"Một," Oliver nói. "Đúng một." Cậu áp bàn tay lên đám cỏ trong lòng mương. "Anh *đúng* mà. Nó có bỏ qua số một được đâu. Nó vừa đi qua số một đấy."
-
-"Chân vẫn khô."
-
-"Chân vẫn khô." Trông cậu khổ sở đến mức Alice đưa cho cậu nốt chỗ pho mát của mình. "Chứng minh ấy không sai chỗ nào," cậu nói, miệng đầy pho mát. "Có điều nó là của một đồng cỏ khác."
-
-"Đồng cỏ nào?"
-
-"Đồng cỏ mà nước chảy từ trên kia xuống. Từ ngoài rào vào. Thế thì mới là hai."
-
-Từ trong sương, về phía tây, có người đi tới, trên lưng đeo một cuộn giấy. Đó là Sevlumma. Hai mươi ba con cừu không người chăn đã đi qua cửa sổ nhà bà, rất đường hoàng, rồi đến một người chăn không có cừu. Thế là bà xách đèn, lần theo tiếng nước. Bà đi ngược dòng ở bờ bên này, cũng như họ đã đi ngược dòng ở bờ bên kia. Và đến đây thì không còn bờ bên kia nữa.
-
-Bà nhìn thấy cột đá. Bà dừng lại, đặt tay lên nó như đã làm với cột thứ nhất. "Hóa ra mày ở đây," bà nói.
-
-## Về chuồng
-
-Chị chăn cừu đứng ở cổng, lấy gậy chạm vào lưng từng con. "Ba mươi tám," chị nói. "Ba mươi chín." Rồi chị phải ngừng, vì cừu già đứng lại ngay giữa cổng để nghĩ. "Mời cụ vào. Cụ có giường rồi đấy ạ." Và rồi: "Bốn mươi."
-
-Chị đóng cổng, mà trời vẫn chưa tối hẳn.
-
-Con dê đã ở trong chuồng từ bao giờ. Không ai thấy nó qua nước lúc nào, và nó cũng không muốn nói về chuyện đó.
-
-Edmund nhổ biển. "Tám trăm bảy mươi mét," ông nói. "Đi thẳng thì chỉ năm trăm mười. Phải đi như thế mà cũng gọi là *một* đồng cỏ thì một xoàng quá."
-
-"Ông đòi chân khô," chị chăn cừu nói. "Ông có đòi gần đâu."
-
-"Hợp đồng sau thì đòi," Edmund nói.
-
-::: {.play #dry-feet}
-![](figs/play-still.svg)
-
-**Chân vẫn khô.** Bạn dắt con la trong sương từ giàn cỏ đến cổng, và chỉ thấy những gì ở gần. Không được xuống nước. Có ba đồng cỏ. Nếu không có đường thì hãy nói ra, nhưng đừng nói sớm như Oliver. Nếu chơi trên giấy, một người vẽ đồng cỏ có nước lên giấy kẻ ô rồi che lại. Người kia gọi tên từng ô và được nghe *cỏ* hoặc *nước*, cho đến khi có đường đi hoặc chứng minh được là không có.
-:::
+Ngày mai là ngày cuối cùng trên núi. Alice và Oliver giờ đã biết đồng cỏ qua những sợi dây, tiếng chuông, nếp gấp và bước chân, mà chưa một lần nhìn thấy nó. Khi sương tan, những điều ấy sẽ còn lại gì?
 
 ## Bí mật toán học
 
-Một **đường đi** trong tập $A$ là một ánh xạ liên tục $\gamma$ từ $[0,1]$ vào $A$. Có thể đọc nó như một cuộc đi bộ dài một giờ: lúc $t$ ta ở nơi $\gamma(t)$, ta không bao giờ nhảy cóc, và không bao giờ ra khỏi $A$. Tập $A$ là **liên thông đường** nếu từ nơi nào của nó ta cũng đi được như thế đến mọi nơi khác. Đó là *một* đồng cỏ.
+> **Đường đi:** một đường đi trong $A\subseteq\mathbb R^n$ là một ánh xạ liên tục $\gamma:[0,1]\to A$. Nó nối $\gamma(0)$ với $\gamma(1)$.
+>
+> **Liên thông đường:** hai chỗ bất kỳ của $A$ được nối bằng một đường đi trong $A$.
+>
+> **Lồi:** với mọi $a$ và $b$ trong $A$ và $0\le t\le1$, chỗ $(1-t)a+tb$ thuộc $A$. Tập lồi thì liên thông đường, điều ngược lại không phải lúc nào cũng đúng.
+>
+> **Giá trị trung gian:** nếu $A$ liên thông đường, $f:A\to\mathbb R$ liên tục và $c$ nằm giữa $f(a)$ và $f(b)$ thì $f(x)=c$ với một $x$ nào đó trong $A$.
+>
+> **Liên thông:** mọi hàm số liên tục từ $A$ vào $\{0,1\}$ đều là hàm hằng. Tập liên thông đường thì liên thông. Với các tập mở trong $\mathbb R^n$, hai từ này có cùng nghĩa.
 
-Nếu đoạn thẳng nối hai nơi bất kỳ cũng nằm trong tập thì tập ấy **lồi**. Cho đến năm giờ kém mười, đồng cỏ tròn là lồi. Có nước rồi thì nó không lồi nữa, nhưng vẫn liên thông đường.
+Cách đọc các ký hiệu: $[0,1]$ là tập hợp mọi lúc từ $0$ đến $1$, kể cả hai đầu. Mũi tên trong $\gamma:[0,1]\to A$ nói rằng mỗi lúc ứng với một chỗ của $A$. Dấu ngoặc $\{0,1\}$ chỉ chứa hai số $0$ và $1$.
 
-Ý của Oliver là một định lý đúng, **định lý giá trị trung gian** cho các tập liên thông đường. Nếu $A$ liên thông đường, $f$ liên tục trên $A$ và nhận các giá trị $a$ và $b$, thì nó nhận mọi giá trị nằm giữa hai số ấy. Để chứng minh, ta đi từ nơi này đến nơi kia, và khi đó $f(\gamma(t))$ là một hàm liên tục trên một khoảng, như ở năm thứ nhất.
+## Sổ tay của Alice
 
-Đọc ngược lại, định lý cho thấy một tập *không* liền một mảnh. Giả sử cả đường kẻ đều ngập nước. Khi đó ta xét những chỗ khô của đồng cỏ, với $f(x,y)=x$:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đường đi | Con cừu vòng qua đám cây kế | Nói chính xác một lối đi là gì |
+| Liên thông đường, lồi | Vành cỏ, cả đồng cỏ tròn | Biết có lối đi không, và lối thẳng có được không |
+| Giá trị trung gian | Độ cao 0 trên mọi lối đi | Tìm ra một giá trị mà không cần biết lối đi |
+| Giá trị bị bỏ sót | Con suối ở $x=0$ | Chứng minh rằng không có lối nào |
+| Những chiếc mũ | Phía tây là 1, phía đông là 0 | Nhận ra các mảnh rời mà không phải đi |
 
-$$f=2\text{ ở giàn cỏ},\quad f=-3\text{ ở cổng},\quad f\ne 1$$
+## Thử nghĩ xem
 
-Ở đây thiếu giá trị 1, nên không có đường. Muốn chứng minh là "hai" thì phải làm như vậy, tìm rất lâu vẫn chưa đủ. Ta cần một con số thay đổi liên tục mà lại bỏ sót một giá trị. Thế thì phải biết *mọi* nơi mà giá trị ấy có thể xuất hiện. Trên đồng cỏ của chúng ta, những chỗ khô giữa cột đá và hàng rào cũng có $x=1$, nên giá trị ấy không thiếu, và chứng minh kia chẳng nói được gì.
+1. Hai con đường $x=0$ và $y=0$ cắt nhau ở cọc giữa. Gộp lại, chúng là tập hợp $xy=0$. Tập hợp này có liên thông đường không? Có lồi không?
+2. Tập hợp mọi chỗ có $xy=1$ là một đường cong hai nhánh. Hãy chứng tỏ nó không liên thông đường.
+3. Ở cây cọc của con dê nhiệt độ là $7$ độ, ở cây cọc đối diện qua tâm là $4$ độ. Dọc theo hàng rào, nhiệt độ thay đổi liên tục. Hãy chứng tỏ có hai cây cọc đối diện nhau mà nhiệt độ bằng nhau.
 
-![Hình 3. Ba tập hợp. Cái vành là một mảnh, tuy không lồi. Hai bên một dải trống là hai mảnh. Mặt phẳng bỏ đi một chữ thập là bốn mảnh.](figs/6-sets.svg)
-
-## Thử tại nhà: cắt một tờ giấy
-
-Lấy một tờ giấy và một cái kéo. Cắt thẳng từ mép dưới lên, dừng lại khi còn cách mép trên một ngón tay. Cầm một góc nhấc lên. Cả tờ giấy đi theo. Bây giờ cắt nốt ngón tay cuối cùng. Đó chính là chỗ con la đã đi.
-
-Lấy tờ thứ hai và khoét một cái lỗ ở giữa, to bao nhiêu tùy bạn. Nó vẫn là một mảnh, nhưng không phải đoạn đường thẳng nào cũng còn.
-
-Cuối cùng lấy một sợi chỉ. Cắt một nhát ở đâu cũng được, thế là thành hai. Sợi chỉ không có chỗ để đi vòng, và một đường khác một đồng cỏ ở đúng điểm ấy.
-
-## Câu đố
-
-1. Đồng cỏ lại khô như cũ, chỉ cấm đúng cây cọc ở giữa. Phần còn lại có liền một mảnh không? Con la nào muốn đi thẳng qua giữa đồng thì đi thế nào?
-2. Hai cái mương thẳng đầy nước cắt nhau giữa một cánh đồng lớn, như hai đường $y=x$ và $y=-x$. Có mấy mảnh? Con số nào cho thấy không đi được từ phía đông sang phía bắc?
-3. Alice đi một vòng quanh đồng cỏ, dọc theo rào, còn Oliver đi cùng tốc độ và lúc nào cũng ở đúng phía đối diện. Mỗi người cầm một cái nhiệt kế. Có chắc sẽ có lúc hai nhiệt kế chỉ cùng một số không? Ở mỗi nơi, nhiệt độ giữ nguyên không đổi.
-
-::: answers
-**1.** Có. Con la đi thẳng, vòng nửa vòng tròn nhỏ quanh cây cọc, rồi lại đi thẳng. **2.** Bốn. Con số $x^2-y^2$ dương ở phía đông, âm ở phía bắc, và chỉ bằng không ở trong nước. Ở phía đông và phía tây nó đều dương, nên với hai mảnh này ta dùng $x$: ai đi từ mảnh này sang mảnh kia cũng phải qua một nơi có $x=0$, mà nơi như thế thì nằm ở phía bắc, phía nam hoặc trong nước. **3.** Chắc. Lấy số của Alice trừ số của Oliver. Sau nửa vòng, hai người đổi chỗ cho nhau, nên hiệu ấy đổi dấu, hoặc ngay từ đầu nó đã bằng không. Ở quãng giữa thế nào cũng có lúc nó bằng không.
+::: {.answers}
+**Lời giải.** 1. Tập hợp này liên thông đường: từ chỗ nào cũng đi được đến cọc giữa, rồi từ đó đến mọi chỗ khác. Nó không lồi: chính giữa $(1;\ 0)$ và $(0;\ 1)$ là $(1/2;\ 1/2)$, mà ở đó $xy=\frac14$. 2. Hàm số $f(x,y)=x$ nhận giá trị $1$ tại $(1;\ 1)$ và $-1$ tại $(-1;\ -1)$. Nó không bao giờ nhận giá trị $0$, vì $0\cdot y$ không bằng $1$. 3. Với mỗi chỗ trên hàng rào, gọi $g$ là nhiệt độ ở đó trừ đi nhiệt độ ở chỗ đối diện. Ở cây cọc của con dê $g=3$, ở phía đối diện $g=-3$. Hàng rào là một đường tròn nên liên thông đường, và $g$ liên tục. Vậy $g=0$ ở một chỗ nào đó.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Nhiều con cừu thật vẫn lội qua mười xăng-ti-mét nước nếu con đầu đàn chịu lội. Một người chăn cừu thật thì sẽ bắc hai tấm ván.
+**Ai đi chứng minh điều ai cũng thấy?** Một đường liền nét đi từ dưới lên trên thì phải cắt mọi độ cao ở giữa. Điều ấy nhìn là thấy, nên suốt một thời gian dài không ai đòi chứng minh. Bernard Bolzano, một linh mục kiêm giáo sư, đưa ra chứng minh năm 1817, trong một bài viết mà ngay tên gọi đã nói là "thuần túy giải tích". Ông không muốn lấy lý do từ hình vẽ một đường cong, mà muốn lấy từ chính các con số. Cũng trong bài này, ông định nghĩa cái mà ngày nay ta gọi là dãy Cauchy, trước Cauchy bốn năm.
 
-Có những con suối thật bắt đầu chảy đột ngột như thế, khi gió ấm thổi qua tuyết. Nhưng dòng nước không tử tế đến mức đi đúng theo một đường kẻ trên bản đồ, kể cả khi có mương. Và chưa con la nào bác bỏ một chứng minh. Nó chỉ về nhà. Phần còn lại là việc của Alice, với một câu hỏi về vết mứt.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Bernard Bolzano", MacTutor.*
 
-## Trên bến tàu
+**Một ngôi làng ba mươi mảnh.** Ở Baarle, biên giới giữa Bỉ và Hà Lan không phải là một đường có hai phía. Hai mươi hai mảnh đất của Bỉ nằm ở đó như những hòn đảo trên cạn, và có cả tám mảnh của Hà Lan nữa. Có chỗ biên giới còn chạy xuyên qua nhà. Vì vậy không thể đi từ mảnh nào của Bỉ cũng đến được mọi mảnh khác mà không ra khỏi nước Bỉ. Tập hợp ấy không liên thông đường, và người dân ở đó bước qua biên của nó mỗi khi đi mua bánh mì.
 
-Họ ngồi thành hàng trên bờ tường của chuồng cừu, và Barsev có trà trong một cái bình. Quyển sổ nâu nằm trên đầu gối Alice. Oliver đọc cho cô viết. Cậu đã ném một mẩu vỏ bánh mì xuống nước và đếm: rộng tám mươi phân, sâu hai mươi phân, mỗi giây trôi nửa mét.
-
-| Cột đá | Ở đâu | Dòng nước sau nó | Gió thổi về |
-|---|---|---|---|
-| 2 | 7 km đông, 1 bắc | 80 lít mỗi giây, chảy ra | Đông bắc |
-
-"Đông bắc," Oliver nói. "Cột đá số ba ở phía ấy. Thế là mình lại được gió thổi sau lưng. Mình *may* thật."
-
-Không ai thấy có gì lạ.
-
-Sevlumma đã trải tấm bản đồ ra và lấy móng tay cái cạo vết mứt. Bà vẽ một ô vuông nhỏ, và phía trên nó một quãng hàng rào. Đằng sau hàng rào bà không vẽ gì cả. Rồi họ hát, vì cột đá nào cũng được một khổ thơ, và lần này người làm thơ là Oliver.
-
-::: verse
-| Nước chia đồng cỏ làm đôi,
-| chứng minh ra hẳn hoi rồi: hết đường.
-| Con la chẳng đọc văn chương,
-| năm giờ nó cứ lối thường nó đi.
-:::
-
-*Sếu đang ấp, chớ bước vào, men theo vành núi đếm bao nhiêu dòng.* Đoạn cuối thì họ ngân nga, vì không ai thuộc.
-
-Rồi màn sương rách ra, chừng đủ để uống xong một chén trà. Phía trên đồng cỏ là ngọn núi, gần hơn họ tưởng nhiều. Một con đường đi lên núi, sang phải, sang trái, rồi lại sang phải, lên đến chỗ tuyết còn hồng. Trên tuyết có dấu móng. Dấu đi lên rồi dấu đi xuống, ngày nào cũng thế, lúc nào cũng đúng một chỗ.
-
-"Ai dắt nó lên đó ạ?" Alice hỏi.
-
-"Không ai cả," Barsev nói.
-
-"Thế nó lên đó làm gì ạ?"
-
-Ông nhìn vào chén trà của mình. "Nó chẳng bao giờ trễ," ông nói.
-
-![Hình 4. Một con đường chữ chi đi lên núi. Ngày nào cũng có kẻ đi trên đó, và kẻ ấy không cần bản đồ.](figs/6-zigzag.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Mảnh đất Minnesota ở bên kia hồ**
-
-Trên bản đồ Hoa Kỳ có một góc nhỏ nhô hẳn lên phía bắc. Nó thuộc bang Minnesota, nhưng bị hồ Woods ngăn cách với phần chính của bang. Mảnh đất ấy rộng gần 124 dặm vuông, khoảng 320 ki-lô-mét vuông. Các hiệp ước năm 1783 và 1818 đã tạo ra nó, vì những người viết hiệp ước dùng bản đồ không chính xác. Năm 1824 nhà thiên văn J. L. Tiarks và nhà trắc địa David Thompson đi tìm cái góc ấy và thấy nó nằm trong một đầm lầy. Một bang, mà thành hai mảnh, trừ phi ta đi qua mặt nước.
-
-*Nguồn: E. M. Douglas, "Boundaries, Areas, Geographic Centers and Altitudes of the United States", U.S. Geological Survey Bulletin 817, bản in lần hai, 1930.*
-:::
-
-::: card
-**Đến mà xem · Những cây cầu cho cua**
-
-Trên đảo Christmas ở Ấn Độ Dương có hàng triệu con cua đỏ sống trong rừng. Mỗi năm, khi cơn mưa đầu tiên của mùa mưa đổ xuống, chúng lên đường ra biển, vì chúng sinh sản ở đó. Thường là vào tháng Mười hoặc tháng Mười một. Giữa rừng và biển có những con đường, và với một con cua, con đường có xe chạy cũng giống như cái mương với cừu già. Vì thế có những ngày một số quãng đường bị đóng, và người ta còn xây những cây cầu cho cua bắc qua đường. Một cây cầu như thế chính là cái khe ở cột đá số hai: một dải khô ráo, và rừng với bãi biển lại liền một mảnh.
-
-*Nguồn: Parks Australia, vườn quốc gia Christmas Island, "Red crab migration".*
-:::
-
-::: links
-**Truyện sau:** Chương 3, *Ba giờ con la ở đâu?* Nó không cần bản đồ và chẳng bao giờ trễ, còn Alice thì muốn biết nó đi đâu.
-
-**Quay lại:** N1 6.1, *Con đường không bỏ sót độ cao nào*, ở đó Oliver đã học điều cậu nói hôm nay; 2.1, *Trong, ngoài hay ngay trên rào*, về hàng rào mà bây giờ thuộc về đồng cỏ; N2 1.5, về dòng đầu tiên của quyển sổ nâu.
-
-**Bưu thiếp từ ga G3** (Đường cong và mặt cong): *"Oliver thân mến, trên quả bóng thì hàng rào nào quay về chỗ bắt đầu cũng chia ra hai đồng cỏ. Chúng tôi vừa dựng một hàng rào như thế trên một chiếc phao bơi, và đàn cừu cứ thế đi vòng qua cái lỗ. Khách đang đòi lại tiền. Edmund & Sons, chi nhánh Đồ Tròn."*
-
-**Trong Math3 Handbook:** N2, mục 2.6, định nghĩa `def:path-connected`, mệnh đề `prop:path-connected-ivt`, ví dụ `ex:top-sphere-antipodal` và nhận xét `rem:top-connected`.
-:::
+*Nguồn: "The Bizarre Borders of Baarle", Dutch Genealogy.*
