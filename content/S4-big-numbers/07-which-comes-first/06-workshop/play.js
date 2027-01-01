@@ -26,19 +26,25 @@ Tales.start('cups-brackets', (box, lang) => {
     el('path', { d: 'M12 -17 q10 0 8 7 q-3 6 -10 5', fill: 'none', 'stroke-width': 3 }), el('path', { d: 'M-13 -20 H13 Q13 -2 6 0 H-6 Q-13 -2 -13 -20 Z', fill: '#fff' }),
     el('path', { d: 'M-12 -11 Q0 -8 12 -11', fill: 'none', stroke: '#2f6f8f', 'stroke-width': 2.4 }));
   function draw() {
-    const kids = [el('rect', { x: 0, y: 0, width: 640, height: 370, rx: 8, fill: '#f7e3c4' })], text = el('text', { x: 320, y: 66, 'text-anchor': 'middle', 'font-size': 56, 'font-weight': 700, fill: INK });
-    for (const part of words().split(/([()])/)) if (part) text.append(el('tspan', { fill: /[()]/.test(part) ? RUST : INK }, part));
-    kids.push(text);
+    const kids = [el('rect', { x: 0, y: 0, width: 640, height: 370, rx: 8, fill: '#f7e3c4' })];
+    const wide = c => c === ' ' ? 15 : /[()]/.test(c) ? 20 : 33;
+    let x = 320 - [...words()].reduce((sum, c) => sum + wide(c), 0) / 2;
+    for (const c of words()) {
+      if (c !== ' ') kids.push(el('text', { x: x + wide(c) / 2, y: 66, 'text-anchor': 'middle', 'font-size': 56, 'font-weight': 700, fill: /[()]/.test(c) ? RUST : INK }, c));
+      x += wide(c);
+    }
     if (guess === null) {
       kids.push(el('path', { d: 'M50 346 V144 Q50 104 92 104 H548 Q590 104 590 144 V346 Z', fill: '#bcd9e6', stroke: INK, 'stroke-width': 2.2 }),
         el('text', { x: 320, y: 264, 'text-anchor': 'middle', 'font-size': 110, 'font-weight': 700, fill: RUST }, '?'));
     } else {
-      const { trays, each, loose } = table(), left = loose ? 150 : 20, wide = (620 - left) / 2;
-      for (let i = 0; i < loose; i++) kids.push(cup(40 + 52 * (i % 2), 146 + 66 * Math.floor(i / 2)));
+      // everything is as large as it fits: two trays side by side, and the loose cups in two columns at the left
+      const { trays, each, loose } = table(), left = loose ? 128 : 10, wide = (630 - left) / 2, w = 36 * each + 14, rows = Math.max(Math.ceil(trays / 2), Math.ceil(loose / 2));
+      const k = Math.min(1.5, (wide - 8) / (w + 20), 262 / (rows * 44)), high = Math.min(262 / rows, 46 * k + 26), line = i => 98 + high * i + 32 * k;
+      const big = (x, y, size, ...parts) => el('g', { transform: `translate(${x} ${y}) scale(${size})` }, ...parts);
+      for (let i = 0; i < loose; i++) kids.push(big(30 + 58 * (i % 2), line(Math.floor(i / 2)), k, cup(0, 0)));
       for (let i = 0; i < trays; i++) {
-        const x = left + wide * (i % 2 + .5), y = 150 + 66 * Math.floor(i / 2), w = 36 * each + 14;
-        for (let j = 0; j < each; j++) kids.push(cup(x + 36 * (j - (each - 1) / 2) - 3, y - 6));
-        kids.push(el('path', { d: `M${x - w / 2 - 8} ${y - 12} L${x - w / 2} ${y + 3} H${x + w / 2} L${x + w / 2 + 8} ${y - 12} L${x + w / 2 + 2} ${y - 5} H${x - w / 2 - 2} Z`, fill: WOOD, stroke: INK, 'stroke-width': 1.8 }));
+        kids.push(big(left + wide * (i % 2 + .5), line(Math.floor(i / 2)), k, ...[...Array(each).keys()].map(j => cup(36 * (j - (each - 1) / 2) - 3, -6)),
+          el('path', { d: `M${-w / 2 - 8} -12 L${-w / 2} 3 H${w / 2} L${w / 2 + 8} -12 L${w / 2 + 2} -5 H${-w / 2 - 2} Z`, fill: WOOD, stroke: INK, 'stroke-width': 1.8 })));
       }
     }
     svg.replaceChildren(...kids);
@@ -46,18 +52,19 @@ Tales.start('cups-brackets', (box, lang) => {
     svg.setAttribute('aria-label', guess === null ? (vi ? `Dòng tính ${words()}. Chén còn phủ khăn.` : `The line ${words()}. The cups are still under a cloth.`)
       : vi ? `Dòng tính ${words()}. Số khay: ${t.trays}, số chén trên mỗi khay: ${t.each}, số chén để rời: ${t.loose}.` : `The line ${words()}. Trays: ${t.trays}, cups on each tray: ${t.each}, loose cups: ${t.loose}.`);
   }
+  const tie = s => s.replace(/ ([+×]) /g, '\u00a0$1\u00a0');  // a line of signs stays together on a narrow screen
   function tell() {
     if (guess === null) {
-      say.textContent = vi ? `${words()}: có tất cả mấy cái chén? Em chọn một số.` : `${words()}: how many cups is that? Choose a number.`;
+      say.textContent = tie(vi ? `${words()}: có tất cả mấy cái chén? Em chọn một số.` : `${words()}: how many cups is that? Choose a number.`);
       return;
     }
     const n = total(), { trays, each, loose, step } = table();
     let s = guess === n ? (vi ? 'Đúng rồi. ' : 'That is right. ') : vi ? `Em đoán ${guess}. Em thử đếm số chén nhé. ` : `You said ${guess}. Count the cups. `;
-    s += loose ? (vi ? `Số khay: ${trays}, mỗi khay ${each} cái chén. Để rời: ${loose}. ` : `Trays: ${trays}, with ${each} cups on each. Loose cups: ${loose}. `) : vi ? `Số khay: ${trays}, mỗi khay ${each} cái chén, không có chén nào để rời. ` : `Trays: ${trays}, with ${each} cups on each, and no loose cups. `;
     s += `${words()} = ${step} = ${n}. `;
+    s += loose ? (vi ? `Số khay: ${trays}, mỗi khay ${each} cái chén. Để rời: ${loose}. ` : `Trays: ${trays}, with ${each} cups on each. Loose cups: ${loose}. `) : vi ? `Số khay: ${trays}, mỗi khay ${each} cái chén, không có chén nào để rời. ` : `Trays: ${trays}, with ${each} cups on each, and no loose cups. `;
     if (idle()) s += vi ? 'Ngoặc ở chỗ này chẳng thay đổi gì, vì nhân vốn đã được tính trước cộng.' : 'In this place the brackets change nothing, because times comes before plus anyway.';
     else s += vi ? 'Bây giờ em đặt ngoặc vào chỗ khác xem.' : 'Now lay the brackets in another place.';
-    say.textContent = s;
+    say.textContent = tie(s);
   }
   const button = (label, name, f) => el('button', { type: 'button', 'aria-label': name, onclick: f }, label);
   const placed = [0, 1, 2].map(i => button('', '', () => { place = i; guess = null; show(); }));
