@@ -27,8 +27,8 @@ What the child can do afterwards: write the digits, say what 0 tells, find one m
 
 ## 2.3 Euclid Cannot Go On / Mèo Euclid kẹt rồi
 
-- **First sight:** stairs of crates with a gap, and a ship of crates on which Oliver sits. **Hand:** build a tower like its neighbour and put one more on it. **Mistake:** as high as the neighbour is enough, and count the stack again from one.
-- **Numbers:** stacks of 1 to 8, the stack of 6 is missing, Oliver sits on the sixth crate. **Event:** the sun does not wait, so Euclid goes down again, one crate less each time.
+- **First sight:** stairs of crates with a gap, and a ship of crates on which Oliver stands. **Hand:** build a tower like its neighbour and put one more on it. **Mistake:** as high as the neighbour is enough, and count the stack again from one.
+- **Numbers:** stacks of 1 to 8, the stack of 6 is missing, Oliver stands on the sixth crate. **Event:** the sun does not wait, so Euclid goes down again, one crate less each time.
 - **Sentence:** "One step up, one crate more." / "Lên một bậc, thêm một thùng." **Idea:** "One step down, one crate less." / "Xuống một bậc, bớt một thùng."
 - **Pictures:** 1 Why does the cat stop? 2 Where are the missing crates? 3 Five crates in the gap: is it ready? 4 Is there a step now? 5 The whole stairs with numbers. 6 Down again in the dusk. 7 Four towers on the table, one is gone.
 
@@ -44,12 +44,11 @@ What the child can do afterwards: write the digits, say what 0 tells, find one m
 - **First sight:** two strings hang under the jetty. **Hand:** a finger jumps, and it says nothing at the start. **Mistake:** the start counts as a jump.
 - **Numbers:** posts 0 to 10, the newspaper under the post 3, the lunch under the post 4. **Event:** the wet newspaper.
 - **Sentence:** "No jump yet: that is zero." / "Chưa nhảy bước nào là số 0." **Idea:** "Count the jumps and not the posts." / "Đếm bước nhảy, đừng đếm cọc."
-- **Pictures:** 1 Two strings. 2 Oliver says "one" and has not jumped. 3 The newspaper. 4 Alice stands at the same place. 5 Where does she land? 6 The jetty with its numbers. 7 A row of bowls on the floor.
+- **Pictures:** 1 Two strings. 2 Oliver says "one" and has not jumped. 3 The newspaper. 4 Alice stands at the same place. 5 Where does she land? 6 The jetty with its numbers. 7 Eight shoes in a row from the door.
 
-## 2.6 The workshop / Xưởng
+## 2.6 The workshop, The Ferry Under the Awning / Con đò che bạt
 
-- **Play:** Fill the ferry. Choose how many sit, say how many seats are free, then look. On the table with a strip of ten.
-- **Game for two:** Flash. **Thing to make:** ferry cards from 0 to 10. **Puzzles:** six, five with a picture.
+- **Play:** `fill-ferry` in `06-workshop/play.js`. Eleven buttons say how many sit under the awning, eleven more say how many seats are free, and only then the awning comes off. On the table with ten cups and a tea towel. The table of all cases is in the answers.
+- **Thing to make:** ferry cards from 0 to 10, with the digit on the back. **Game for two:** one breath, with these cards. Nobody wins.
+- **Puzzles:** seven, six with a picture: three ferries at one look (8, 4, 9), turned 4 and 7, a zero and an empty line, the missing tower of 3, the cat at 7, the number of Alice (7), and two passengers in the fog.
 - **Notebook:** a table with a picture word for each tale, one poem, and the door to Chapter 3.
-
-Play: `fill-ferry` in `06-workshop/play.js`, a ferry with ten seats, eleven large buttons for the passengers and eleven for the guess.
