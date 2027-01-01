@@ -30,10 +30,17 @@ def counting(s, red, loose, waiting=()):
     return table(s, X, Y, K, 0, red, loose, waiting=waiting)
 
 
+def spread(s, x, y, w, h):
+    """A cloth on the ground: soft edges, a yellow hem, and one corner that is turned over."""
+    s.path(f'M{x} {y} q{w / 4} -7 {w / 2} 0 t{w / 2} 0 q6 {h / 2} 0 {h - 20} l-24 20 q{-w / 4 + 6} 6 {-w / 2 + 12} 0 T{x} {y + h} q-6 {-h / 2} 0 {-h} Z', fill=CREAM, stroke=DARK, width=2.6)
+    s.path(f'M{x + 7} {y + 6} V{y + h - 8} M{x + w - 7} {y + 6} V{y + h - 26} M{x + 13} {y + 6} V{y + h - 8} M{x + w - 13} {y + 6} V{y + h - 24}', stroke='#e0b24e', width=2.4)
+    s.path(f'M{x + w} {y + h - 20} l-24 20 l-3 -21 Z', fill='#e0b24e', stroke=DARK, width=2)
+
+
 def cloth(s, load, y, k=.66):
     """A new load on a cloth on the ground, in front of the table."""
     wide = heap_width(0, *load, k)
-    s.rect(350 - wide / 2 - 26, y - 132 * k - 12, wide + 52, 132 * k + 26, CREAM, DARK, 2.6, r=8)
+    spread(s, 350 - wide / 2 - 30, y - 132 * k - 12, wide + 60, 132 * k + 26)
     s.add(heap(350 - wide / 2, y, 0, *load, k))
 
 
@@ -43,8 +50,8 @@ def fan(x, y, n, k=.5, step=13):
 
 
 def itch(x, y):
-    """Three small lines beside the nose of Oliver."""
-    return ''.join(f'<path d="M{x + a} {y + b} l{c} {d}" stroke="{RED}" stroke-width="3" stroke-linecap="round"/>' for a, b, c, d in ((-3, -8, -6, -5), (-5, 0, -8, 0), (-3, 8, -6, 5)))
+    """Four lines and a little star beside the nose of Oliver."""
+    return ''.join(f'<path d="M{x + a} {y + b} l{c} {d}" stroke="{kit.PAPER}" stroke-width="8" stroke-linecap="round"/><path d="M{x + a} {y + b} l{c} {d}" stroke="{INK}" stroke-width="3.6" stroke-linecap="round"/>' for a, b, c, d in ((-3, -10, -11, -10), (-6, -2, -15, -2), (-4, 7, -12, 7)))
 
 
 def card(x, y, words):
@@ -88,7 +95,7 @@ def draw(lang, t, num):
     # 4: nine and one are ten, and a band goes round them
     s = Sheet(700, 470)
     lane(s, 130)
-    s.rect(70, 252, 560, 196, CREAM, DARK, 3, r=10)
+    spread(s, 70, 252, 560, 196)
     s.add(kit.person('alice', 130, 244, 1.25, 1, -25), kit.person('oliver', 590, 244, 1.25, -1, 20), fan(530, 150, STAY, .8, 15))
     xs = [146 + 45 * i for i in range(10)]
     assert len(xs) == GROOVES + 1
