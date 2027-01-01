@@ -11,11 +11,11 @@ Trực thang máy ở Xưởng Tối là hai anh em, và cứ chuông reo là ha
 
 $$S=\begin{pmatrix}0&1\\1&0\end{pmatrix}\qquad S\begin{pmatrix}5\\1\end{pmatrix}=\begin{pmatrix}1\\5\end{pmatrix}$$
 
-Hôm trước Alice hỏi làm sao chỉ nhìn công thức mà biết một cỗ máy có dễ chịu hay không. Dễ chịu nghĩa là các phòng đều là đường thẳng, và trên mỗi đường thẳng, một nhịp chỉ là nhân với một con số. Bà họa viên chẳng nói gì, chỉ mời cô bé ra thang máy.
+Hôm trước Alice hỏi làm sao chỉ nhìn công thức mà biết một cỗ máy có dễ chịu hay không. Dễ chịu nghĩa là trong mỗi phòng, một nhịp chỉ là nhân với một con số. Bà họa viên chẳng nói gì, chỉ mời cô bé ra thang máy.
 
 ![Hình 1. Hai người trực thang máy. Chuông reo thì số bên trái sang phải, số bên phải sang trái.](figs/01-vi.svg)
 
-## Mũ giống nhau và mũ trái dấu
+## Hai mũ cùng số và hai mũ đối nhau
 
 Chuông reo hai lần thì mũ ai lại về đầu nấy. Vậy $S^2=I$, và ta có công thức
 
@@ -29,7 +29,7 @@ Hai nhân tử không có mảnh nào chung, vì $(x+1)-(x-1)=2$, và một nử
 | $(4,0)$ | $(0,4)$ | $(2,2)$ | $(2,-2)$ |
 | $(0,2)$ | $(2,0)$ | $(1,1)$ | $(-1,1)$ |
 
-Hai mũ cùng một số thì đổi cũng như không. Ở đây một nhịp là nhân với 1. Hai mũ là hai số đối nhau thì đổi xong, cả hai số cùng đổi dấu. Ở đây một nhịp là nhân với $-1$. Hai phòng là hai đường thẳng, và cú đẩy nào cũng là tổng của hai cú đẩy mà trên đó máy chỉ làm phép nhân.
+Hai mũ cùng một số thì đổi cũng như không. Ở đây một nhịp là nhân với 1. Hai mũ là hai số đối nhau thì đổi xong, cả hai số cùng đổi dấu. Ở đây một nhịp là nhân với $-1$. Hai phòng là hai đường thẳng. Cú đẩy nào cũng tách được thành hai phần, mỗi phần nằm trên một đường thẳng, và ở đó máy chỉ nhân với một số.
 
 ![Hình 2. Cú đẩy (5, 1) và cú đẩy sau một nhịp, (1, 5). Phần (3, 3) thì giữ nguyên, phần kia thì đổi dấu.](figs/02-vi.svg)
 
@@ -37,9 +37,9 @@ Hai mũ cùng một số thì đổi cũng như không. Ở đây một nhịp l
 **Ở cửa thang máy**
 
 | Ba, ba đổi chỗ cho nhau,
-| Vẫn nguyên ba ấy, khác đâu lúc đầu.
-| Hai, trừ hai đổi chỗ nhau,
-| Đảo hai cái dấu, trước sau một đường.
+| Ba ba vẫn thế, khác đâu chút nào.
+| Hai, trừ hai lúc đổi trao,
+| Chỉ hai dấu đảo, số nào có thay.
 :::
 
 Chương 8 của A1 gọi cỗ máy như thế là **chéo hóa được**: máy có một cơ sở gồm toàn vector riêng. Viết theo cơ sở ấy, ma trận của máy chỉ có số trên đường chéo chính, ở đây là 1 và $-1$, còn lại toàn số 0.
@@ -58,31 +58,31 @@ Thế là nhìn công thức mà biết được. Bà họa viên rút trong ng�
 | --- | --- | --- |
 | phép đổi chỗ | $(x-1)(x+1)$ | có |
 | $(a,b)$ thành $(a,0)$ | $x\,(x-1)$ | có, với 0 và 1 |
-| phép trượt $(a,b)$ thành $(a+b,b)$ | $(x-1)(x-1)$ | không, chỉ có một đường |
+| phép trượt $(a,b)$ thành $(a+b,b)$ | $(x-1)(x-1)$ | không, chỉ có một đường thẳng |
 | $D$ ở mục 5.3: 2, 2, 3 trên đường chéo chính | $(x-2)(x-3)$ | có |
 | $J$ ở mục 5.3: như $D$, thêm số 1 ở phía trên | $(x-2)(x-2)(x-3)$ | không |
 
 Hai máy cuối có cùng đa thức đặc trưng, $(x-2)^2(x-3)$. Vậy đa thức đặc trưng không quyết định được. Một nhân tử đứng hai lần ở đó có khi vô hại, như với $D$. Đứng hai lần trong công thức ngắn nhất thì không.
 
-![Hình 3. Bốn cỗ máy trên trường số thực, và những đường thẳng mà mỗi máy giữ nguyên.](figs/03-vi.svg)
+![Hình 3. Ba cỗ máy trong bảng và phép quay một phần tư vòng, sẽ gặp ở phần sau. Trên trường số thực, mỗi máy giữ những đường thẳng này.](figs/03-vi.svg)
 
 ## Xuống tầng hầm
 
-Nãy giờ Oliver cứ nhìn cái thang máy. Dưới tầng hầm có chiếc đồng hồ chỉ có hai giờ, 0 và 1, ai làm việc dưới ấy cũng phải đếm theo đồng hồ này. "Hai bác mà xuống đó," cậu nói, "thì mất một đường cho xem."
+Nãy giờ Oliver cứ nhìn cái thang máy. Dưới tầng hầm có chiếc đồng hồ chỉ có hai giờ, 0 và 1, ai làm việc dưới ấy cũng phải đếm theo đồng hồ này. "Hai bác mà xuống đó," cậu nói, "thì mất một đường thẳng cho xem."
 
 Giáo sư Abel cho rằng đi thang máy thì chẳng ai mất gì cả. Thế là mọi người cùng xuống xem. Trên đồng hồ hai giờ chỉ có ba cú đẩy khác vector 0.
 
-| Cú đẩy | Sau một nhịp | Có ở lại đường của mình không? |
+| Cú đẩy | Sau một nhịp | Có ở lại đường thẳng của mình không? |
 | --- | --- | --- |
 | $(1,0)$ | $(0,1)$ | không |
 | $(0,1)$ | $(1,0)$ | không |
 | $(1,1)$ | $(1,1)$ | có, nhân với 1 |
 
-Chỉ còn một đường. Trên đồng hồ hai giờ $1+1=0$, nên $-1$ cũng chính là 1. Mũ trái dấu ở đây cũng là mũ giống nhau. Nhìn công thức cũng thấy thế. Trên đồng hồ hai giờ
+Chỉ còn một đường thẳng. Trên đồng hồ hai giờ $1+1=0$, nên $-1$ cũng chính là 1. Ở đây hai mũ đối nhau cũng là hai mũ cùng số. Nhìn công thức cũng thấy thế. Trên đồng hồ hai giờ
 
 $$x^2-1=(x+1)(x+1)$$
 
-Một nhân tử đứng đó hai lần. Muốn tách cú đẩy như ban nãy cũng không được, vì phải chia cho 2, mà 2 là 0. Hai anh em vẫn cứ chuông reo là đổi mũ, nhưng giờ mũ nào cũng số 1, và cả tầng hầm chẳng ai hay.
+Một nhân tử đứng đó hai lần. Muốn tách cú đẩy như ban nãy cũng không được, vì phải chia cho 2, mà 2 là 0. Hai anh em vẫn cứ chuông reo là đổi mũ. Nhưng 5 là số lẻ, nên trên đồng hồ hai giờ nó là 1. Giờ mũ nào cũng số 1, và cả tầng hầm chẳng ai hay.
 
 Oliver đã đúng, và giáo sư ngả mũ của chính mình chào cậu. Nói một ma trận "chéo hóa được" thì chưa đủ. Phải nói cả trường đang dùng.
 
@@ -93,28 +93,30 @@ Oliver đã đúng, và giáo sư ngả mũ của chính mình chào cậu. Nói
 
 | Dưới hầm chỉ có hai giờ,
 | Một và trừ một ai ngờ giống nhau.
-| Hai đường trùng khít, nhìn lâu
-| Một đường duy nhất, trên đầu vẫn hai.
+| Hai đường thẳng nhập, tìm lâu
+| Chỉ còn có một, trên lầu vẫn hai.
 :::
 
-Ngược lại, lên đồng hồ thì có khi nào được thêm đường không? Phép quay một phần tư vòng biến $(a,b)$ thành $(-b,a)$, có công thức $x^2+1$. Trên trường số thực không tách ra được nhân tử nào, và không đường thẳng nào đứng yên. Trên đồng hồ năm giờ thì $2\cdot2=4=-1$, nên 2 là một nghiệm, nghiệm kia là 3. Alice thử cú $(1,3)$. Sau một nhịp là $(-3,1)$, ở đó cũng là $(2,1)$. Mà hai lần $(1,3)$ là $(2,6)$, cũng bằng $(2,1)$.
+Ngược lại, tính trên đồng hồ thì có khi nào một cỗ máy lại có thêm đường thẳng không? Phép quay một phần tư vòng biến $(a,b)$ thành $(-b,a)$, có công thức $x^2+1$. Trên trường số thực không tách ra được nhân tử nào, và không đường thẳng nào đứng yên. Trên đồng hồ năm giờ thì $2\cdot2=4=-1$, nên 2 là một nghiệm, nghiệm kia là 3. Alice thử cú $(1,3)$. Sau một nhịp là $(-3,1)$, ở đó cũng là $(2,1)$. Mà hai lần $(1,3)$ là $(2,6)$, cũng bằng $(2,1)$. Trong bảng dưới đây, $i$ là số phức có $i^2=-1$.
 
-| Trường | $x^2+1$ tách thành | Các đường mà phép quay giữ |
+| Trường | $x^2+1$ tách thành | Các đường thẳng mà phép quay giữ |
 | --- | --- | --- |
 | số thực | không tách được | không có |
 | số phức | $(x-i)(x+i)$ | của $(1,-i)$ với $i$, của $(1,i)$ với $-i$ |
 | đồng hồ 5 giờ | $(x-2)(x-3)$ | của $(1,3)$ với 2, của $(1,2)$ với 3 |
 | đồng hồ 2 giờ | $(x+1)(x+1)$ | của $(1,1)$ với 1 |
 
-![Hình 5. Phép quay một phần tư vòng trên đồng hồ năm giờ. Có hai đường thẳng qua 0 mà điểm nào trên đó cũng ở lại đường của mình.](figs/05-vi.svg)
+Trên đồng hồ này, mỗi đường thẳng chỉ có năm điểm. Đường thẳng của $(1,3)$ gồm các bội $(0,0)$, $(1,3)$, $(2,1)$, $(3,4)$ và $(4,2)$, nên vẽ ra trông không giống một đường thẳng.
+
+![Hình 5. Hai mươi lăm cú đẩy trên đồng hồ năm giờ. Số trong chấm cho biết phép quay nhân cú đẩy ấy với mấy.](figs/05-vi.svg)
 
 ## Có lặp hay không, khỏi cần tìm nghiệm
 
-Công thức của một cỗ máy lớn có thể rất dài, nghiệm có thể rất khó tìm. Nhưng nhân tử có lặp hay không thì chẳng cần nghiệm cũng biết. Ta lấy đạo hàm $m'$ của công thức $m$, theo quy tắc $x^k$ thành $k\,x^{k-1}$. Trên đồng hồ, đây chỉ là quy tắc cho các hệ số, không có độ dốc nào cả.
+Công thức của một cỗ máy lớn có thể rất dài, nghiệm có thể rất khó tìm. Nhưng nhân tử có lặp hay không thì chẳng cần nghiệm cũng biết. Ta lấy đạo hàm $m'$ của công thức $m$, theo quy tắc $x^k$ thành $k\,x^{k-1}$. Trên đồng hồ, đây chỉ là quy tắc cho các hệ số, không có độ dốc nào cả. Quy tắc đạo hàm của tích ở đó vẫn đúng, cứ thử với các tích $x^i\cdot x^j$ thì thấy.
 
-Cho $x-c$ là một nhân tử, tức là $m=(x-c)\,h$. Theo quy tắc đạo hàm của tích, $m'=h+(x-c)\,h'$. Tại $c$, giá trị của $m'$ là $h(c)$. Vậy $x-c$ cũng là nhân tử của $m'$ khi và chỉ khi trong $h$ vẫn còn nhân tử này, nghĩa là $x-c$ có mặt hai lần trong $m$. Chỉ cần tìm mảnh chung của $m$ và $m'$, mà việc đó thì phép chia liên tiếp ở mục 5.1 làm được.
+Cho $x-c$ là một nhân tử, tức là $m=(x-c)\,h$. Theo quy tắc đạo hàm của tích, $m'=h+(x-c)\,h'$. Tại $c$, giá trị của $m'$ là $h(c)$. Vậy $x-c$ cũng là nhân tử của $m'$ khi và chỉ khi trong $h$ vẫn còn nhân tử này, nghĩa là $x-c$ có mặt hai lần trong $m$. Với một nhân tử $p$ dài hơn mà không tách được nữa, phép tính cũng như vậy: từ $m=p\,h$ suy ra $m'=p'h+p\,h'$. Nếu $p$ có mặt hai lần thì $p$ là ước của $h$, nên cũng là ước của $m'$. Nếu $p$ chỉ có mặt một lần thì $p$ không là ước của $h$, cũng không là ước của $p'$, vì $p'$ ngắn hơn và khác 0. (Trên mọi trường dùng trong chương này, $p'$ luôn khác 0.) Khi đó $p$ không là ước của $m'$. Vậy chỉ cần tìm mảnh chung của $m$ và $m'$, mà việc đó thì phép chia liên tiếp ở mục 5.1 làm được.
 
-Với $x^2-1$, đạo hàm là $2x$, không có mảnh nào chung. Dưới tầng hầm thì $2x$ bằng 0, cái gì cũng là mảnh chung. Với phép trượt, $(x-1)^2$ có đạo hàm $2\,(x-1)$, mảnh chung là $x-1$. Phép thử này chỉ cho biết có nhân tử lặp hay không. Với phép quay trên trường số thực, chẳng tìm thấy gì lặp, mà vẫn không có đường nào, vì $x^2+1$ không tách được thành các nhân tử $x-c$.
+Với $x^2-1$, đạo hàm là $2x$, không có mảnh nào chung. Dưới tầng hầm thì $2x$ bằng 0, mà công thức nào cũng là ước của 0. Vậy ở đó mảnh chung là cả $x^2-1$. Với phép trượt, $(x-1)^2$ có đạo hàm $2\,(x-1)$, mảnh chung là $x-1$. Phép thử này chỉ cho biết có nhân tử lặp hay không. Với phép quay trên trường số thực, chẳng tìm thấy gì lặp, mà vẫn không có đường thẳng nào, vì $x^2+1$ không tách được thành các nhân tử $x-c$.
 
 ## Con đường đã đi
 
@@ -142,7 +144,7 @@ Các số $c_i$ là các trị riêng của $T$, mỗi số chỉ viết một l
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 | --- | --- | --- |
-| Chéo hóa được | Mũ giống nhau và mũ trái dấu | Trên mỗi đường, một nhịp là nhân với một số |
+| Chéo hóa được | Hai mũ cùng số và hai mũ đối nhau | Trong mỗi phòng, một nhịp chỉ là nhân với một số |
 | Các nhân tử $x-c$ khác nhau | Năm tấm thẻ trong ngăn kéo | Quyết định mà không cần vector riêng |
 | Đa thức đặc trưng thì chưa đủ | $D$ và $J$ | Nhớ hỏi công thức ngắn nhất |
 | Trường cũng quyết định | Hai anh em dưới tầng hầm | Viết tên trường bên cạnh ma trận |
@@ -155,11 +157,11 @@ Các số $c_i$ là các trị riêng của $T$, mỗi số chỉ viết một l
 3. Ba người ngồi quanh bàn tròn, cứ chuông reo là chuyền mũ sang cho người bên trái. Cỗ máy này có chéo hóa được trên trường số thực không? Trên trường số phức?
 
 ::: {.answers}
-**Lời giải.** 1. $x^2-4=(x-2)(x+2)$. Cú đẩy $(1,2)$ thành $(2,4)$, gấp đôi. Cú đẩy $(1,-2)$ thành $(-2,4)$, tức là nhân với $-2$. Đó là hai đường phải tìm. 2. Công thức ngắn nhất là ước của $x^3-x=x(x-1)(x+1)$. Trên trường số thực, đó là ba nhân tử khác nhau, nên có. Trên đồng hồ hai giờ thì đó là $x(x+1)^2$, và phép đổi chỗ là một cỗ máy có $S^3=S$ mà không chéo hóa được. 3. Ba nhịp thì mũ ai về đầu nấy, công thức là $x^3-1=(x-1)(x^2+x+1)$. Nhân tử thứ hai không có nghiệm thực, nên trên trường số thực thì không. Đạo hàm $3x^2$ không có mảnh nào chung với $x^3-1$, nên trên trường số phức có ba nhân tử khác nhau, và máy chéo hóa được.
+**Lời giải.** 1. $x^2-4=(x-2)(x+2)$. Cú đẩy $(1,2)$ thành $(2,4)$, gấp đôi. Cú đẩy $(1,-2)$ thành $(-2,4)$, tức là nhân với $-2$. Đó là hai đường thẳng phải tìm. 2. Công thức ngắn nhất là ước của $x^3-x=x(x-1)(x+1)$. Trên trường số thực, đó là ba nhân tử khác nhau, nên có. Trên đồng hồ hai giờ thì không phải lúc nào cũng được. Ở đó $x^3-x$ là $x(x+1)^2$, và phép đổi chỗ là một cỗ máy có $S^3=S$ mà không chéo hóa được. 3. Ba nhịp thì mũ ai về đầu nấy, công thức là $x^3-1=(x-1)(x^2+x+1)$. Nhân tử thứ hai không có nghiệm thực, nên trên trường số thực thì không. Đạo hàm $3x^2$ không có mảnh nào chung với $x^3-1$, nên trên trường số phức có ba nhân tử khác nhau, và máy chéo hóa được.
 :::
 
 ## Ghi chú lịch sử
 
-**Chàng kỹ sư và chiếc đồng hồ.** Camille Jordan học để làm kỹ sư, rồi làm kỹ sư thật, và phần lớn công trình nghiên cứu của ông ra đời trong những năm ấy. Năm 1870 ông cho in *Traité des substitutions et des équations algébriques*, cuốn sách đầu tiên về lý thuyết nhóm. Trong đó ông đưa mỗi ma trận về một dạng đơn giản, nhìn vào là biết ma trận còn cách dạng đường chéo bao xa. Ngày nay người ta thường học dạng này trên trường số phức trước. Còn Jordan viết trên một trường hữu hạn, tức là trên một chiếc đồng hồ. Có vẻ ông không biết Karl Weierstrass đã có kết quả tương tự. Một cỗ máy có đủ đường thẳng hay không là tùy vào trường, và trường của Jordan là một chiếc đồng hồ.
+**Chàng kỹ sư và trường hữu hạn.** Camille Jordan học để làm kỹ sư, rồi làm kỹ sư thật, và phần lớn công trình nghiên cứu của ông ra đời trong những năm ấy. Năm 1870 ông cho in *Traité des substitutions et des équations algébriques*, cuốn sách đầu tiên về lý thuyết nhóm. Trong đó ông đưa mỗi ma trận về một dạng đơn giản, nhìn vào là biết ma trận còn cách dạng đường chéo bao xa. Ngày nay người ta thường học dạng này trên trường số phức trước. Còn Jordan viết trên một trường hữu hạn. Trong các trường loại này, đơn giản nhất là những chiếc đồng hồ có số giờ là số nguyên tố. Có vẻ ông không biết Karl Weierstrass đã có kết quả tương tự.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Marie Ennemond Camille Jordan", MacTutor History of Mathematics Archive.*
