@@ -31,7 +31,9 @@ Oliver would like to see the suns without a torch. So he cuts ten of them out of
 
 There were eight eggs and two suns in Oliver's sum. Whose two suns were they?
 
-Oliver takes the suns away, and Alice cuts more. This time he goes along the row two times. *One for the left, one for the right.* First each egg gets the sun on its left.
+"They belong to this one," says Oliver, and he lays his finger on the first egg. "I forgot the suns of the others."
+
+He takes the suns away, and Alice cuts more. This time he goes along the row two times. *One for the left, one for the right.* First each egg gets the sun on its left.
 
 ![How many suns lie on the cards? How many are still to come?](figs/04-en.svg)
 
@@ -52,21 +54,21 @@ Oliver does not need to search for the sun before he can say the number. He lays
 
 | One for the left, and the row is done.
 | Each of the eggs has a paper sun.
-| One for the right, and the row comes back,
-| sun after sun on the very same track.
+| One for the right, and we lay once more
+| just such a row as the row before.
 :::
 
-Rufus takes a new label and writes 16. Then he reads it aloud, as he does with all labels: "Sixteen suns." And he pulls his cap down over his eyes.
+Rufus takes a new label. He writes 16, and he draws a little sun beside it, so that nobody thinks of sixteen eggs. Then he reads it aloud, as he does with all labels: "Sixteen suns!" So many suns are too bright for him. He pulls his cap down over his eyes.
 
 ![Have you found the sun that is missing?](figs/06-en.svg)
 
-Only Euclid walks out of the store with his eyes open.
+Only Euclid, the cat, needs no cap. He walks to the door as if nothing had happened. Nobody has looked at his back yet.
 
 ## Now you
 
-You need six sheets of paper and twelve spoons. Pencils will do as well.
+You need six sheets of paper and a big handful of spoons. Pencils will do as well.
 
-![Which spoons are the left ones?](figs/07-en.svg)
+![Which places are still empty?](figs/07-en.svg)
 
 1. Lay the six sheets in a row. Lay one spoon at the left of each sheet. Count these spoons.
 2. Now each sheet will get a spoon on its right as well. Say first how many spoons there will be in all.
@@ -78,7 +80,7 @@ Look at the two rows. Does each spoon above have a partner below?
 
 > If each thing has two, then you have the same row two times. So you only need to know one row, and then you add it to itself.
 
-Eight groups of two are 8 × 2 = 8 + 8 = 16. All the lines from 1 × 2 to 10 × 2 together are called the **table of 2**.
+Eight eggs with two suns each are 8 × 2 suns. The same suns in two rows are 8 + 8. So 8 × 2 = 8 + 8 = 16. If you begin with 1 × 2 = 2 and 2 × 2 = 4 and go on to 10 × 2 = 20, you have the whole **table of 2**.
 
 ## Think about it
 
@@ -87,7 +89,7 @@ Eight groups of two are 8 × 2 = 8 + 8 = 16. All the lines from 1 × 2 to 10 × 
 3. Can there be a bowl of these eggs with exactly 15 suns?
 
 ::: {.answers}
-**Answers.** In the picture with the hand, eight suns lie on the cards, and eight are still to come. 1. Eighteen. One more egg brings two more suns: one for the row above, and one for the row below. 2. Five eggs, because five and five are ten. Oliver's ten suns were enough for five eggs too. 3. No. The two rows are always the same. If you lay 15 suns in two rows, one sun has no partner, as in the picture with the empty place. With the spoons: six and six are twelve.
+**Answers.** In the picture with the hand, eight suns lie on the cards, and eight are still to come. The sun on the finger is the first of these. 1. Eighteen. One more egg brings two more suns: one for the row above, and one for the row below. 2. Five eggs, because five and five are ten. Oliver's ten suns were enough for five eggs too. 3. No. The two rows are always the same. If you lay 15 suns in two rows, one sun has no partner, as in the picture with the empty place. With the spoons: the places on the right are still empty. Six and six are twelve, and each spoon above has a partner below.
 :::
 
 ## For the grown-up
@@ -100,6 +102,6 @@ Eight groups of two are 8 × 2 = 8 + 8 = 16. All the lines from 1 × 2 to 10 × 
 
 ## History notes
 
-**An egg that costs more than two.** In the book "Through the Looking-Glass", Alice comes into a little dark shop, and a sheep sits there and knits. Alice wants to buy an egg. One egg costs fivepence farthing, and that is a little more than five pence. Two eggs cost only twopence. But there is a rule: if you buy two, you must eat them both. So Alice takes one. Lewis Carroll thought this out. In his shop, two times one egg is less than one egg.
+**An egg that costs more than two.** In the book "Through the Looking-Glass" by Lewis Carroll there is another girl who is called Alice. She comes into a little dark shop, and a sheep sits there and knits. The girl wants to buy an egg. One egg costs fivepence farthing, and that is a little more than five pence. Two eggs cost only twopence. But there is a rule: if you buy two, you must eat them both. So she takes one. In this shop, two eggs cost less than one egg.
 
 *Source: Lewis Carroll, "Through the Looking-Glass", chapter V, Project Gutenberg, opened on 1 January 2027.*

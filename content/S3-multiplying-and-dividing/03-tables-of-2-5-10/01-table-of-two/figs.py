@@ -34,17 +34,17 @@ def spoon(x, y, k=1.0):
 TEXT = {
     'en': dict(shine='In the dark store Rufus holds an egg before his torch, and a large round picture beside him shows two yolks in the shining egg', bowl='The bowl with eight eggs from above, and an empty label beside it',
                short='Eight eggs in a row; the first five have a paper sun on each side, and the last three have none', left='Each of the eight eggs has one sun on its left, and a hand brings the next sun',
-               rows='A row of eight suns above the eight eggs, and a row of suns with one empty place below them', end='Rufus pulls his cap over his eyes beside the bowl with the label 16, and the cat walks away with a sun on its back', home='Six sheets of paper in a row, each with a spoon on its left and a spoon on its right'),
+               rows='A row of eight suns above the eight eggs, and a row of suns with one empty place below them', end='Rufus pulls his cap over his eyes beside the bowl; its label shows 16 and a small sun, and the cat walks away with a sun on its back', home='Six sheets of paper in a row, each with a spoon on its left'),
     'vi': dict(shine='Trong kho tối, chú Rufus giơ quả trứng trước đèn pin; khung tròn phóng to cho thấy hai lòng đỏ trong quả trứng', bowl='Nhìn từ trên xuống: cái bát có tám quả trứng, bên cạnh là tờ nhãn còn trống',
                short='Tám quả trứng xếp thành hàng; năm quả đầu có mặt trời giấy ở hai bên, ba quả cuối không có', left='Bên trái mỗi quả trứng có một mặt trời giấy, một bàn tay đang cầm mặt trời tiếp theo',
-               rows='Hàng trên có tám mặt trời, giữa là tám quả trứng, hàng dưới thiếu một mặt trời', end='Chú Rufus kéo mũ che mắt bên cái bát có nhãn 16, mèo đi mất với một mặt trời dính trên lưng', home='Sáu tờ giấy xếp thành hàng, mỗi tờ có một cái thìa bên trái và một cái thìa bên phải'),
+               rows='Hàng trên có tám mặt trời, giữa là tám quả trứng, hàng dưới thiếu một mặt trời', end='Chú Rufus kéo mũ che mắt bên cái bát; nhãn ghi số 16 và có vẽ một mặt trời nhỏ, mèo đi mất với một mặt trời dính trên lưng', home='Sáu tờ giấy xếp thành hàng, mỗi tờ có một cái thìa bên trái'),
 }
 
 
 def row(s, y, top, h):
     """The eggs in a row, each in the middle of its own paper napkin."""
     for x in X:
-        s.rect(x - 41, top, 82, h, '#fffdf7', '#9db9bb', 1.6, r=4)
+        s.rect(x - 37, top, 74, h, '#fffdf7', '#9db9bb', 1.6, r=4)
         s.add(egg(x, y))
 
 
@@ -58,6 +58,9 @@ def draw(lang, t, num):
     s.add(kit.person('alice', 378, 372, 1.45, -1, 50), guest('rufus', 120, 372, k, 1, arm))
     hx, hy = hand('rufus', 120, 372, k, 1, arm)
     s.add(torch(hx - 30, hy, .9, 0), shining(hx + 72, hy, 1.25))
+    other = f'M134 {hy + 24:.1f} L{hx - 2:.1f} {hy + 62:.1f} L{hx + 68:.1f} {hy + 26:.1f}'     # his other arm, and its hand is under the egg
+    s.add(f'<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="{other}" stroke="#eabf98" stroke-width="12"/>'
+          f'<path d="M134 {hy + 24:.1f} L{hx - 2:.1f} {hy + 62:.1f}" stroke="#7fb0cf" stroke-width="15"/><path d="M{hx + 58:.1f} {hy + 24:.1f} Q{hx + 72:.1f} {hy + 32:.1f} {hx + 86:.1f} {hy + 22:.1f}" stroke="#eabf98" stroke-width="10"/></g>')
     s.path(f'M{hx + 92} {hy - 20} L470 118 M{hx + 92} {hy + 20} L470 290', stroke='#ffe08a', width=2.5, opacity=0, extra='stroke-dasharray="3 7" stroke-linecap="round"')
     s.add('<circle cx="560" cy="200" r="130" fill="#2f2d47" stroke="#ffe08a" stroke-width="5"/>', shining(560, 200, 5.4, glow=False))
     s.save('01', lang, t['shine'])
@@ -77,7 +80,7 @@ def draw(lang, t, num):
     row(s, 95, 50, 90)
     suns = 0
     for x in X[:SERVED]:
-        s.add(sun(x - 26, 95, 12), sun(x + 26, 95, 12))
+        s.add(sun(x - 24, 95, 10.5), sun(x + 24, 95, 10.5))
         suns += YOLKS
     assert suns == WRONG
     s.save('03', lang, t['short'])
@@ -87,8 +90,8 @@ def draw(lang, t, num):
     cloth(s)
     row(s, 90, 45, 90)
     for x in X:
-        s.add(sun(x - 26, 90, 12))
-    s.add(big_hand(X[0] + 30, 152, .75, -4), sun(X[0] + 29, 150, 12))
+        s.add(sun(x - 24, 90, 10.5))
+    s.add(big_hand(X[0] + 30, 152, .75, -4), sun(X[0] + 29, 150, 10.5))
     s.save('04', lang, t['left'])
 
     # 5: the same row two times
@@ -109,7 +112,9 @@ def draw(lang, t, num):
     store(s, 300, None)
     table(s, 330, 340, 250, 96)
     s.add(bowl(290, 244, 1.05, 8))
-    label(s, 400, 214, RIGHT, 32)
+    label(s, 402, 214, '', 32, 104)
+    s.text(382, 225, RIGHT, size=32, bold=True)
+    s.add(sun(428, 214, 15))
     s.add(guest('rufus', 130, 344, 1.5, 1, 58))
     s.add('<path d="M102 168 Q98 116 130 116 Q162 116 160 168 Z" fill="#d23b2c" stroke="#2b2b2b" stroke-width="2.4"/><path d="M134 168 H178" stroke="#2b2b2b" stroke-width="9" stroke-linecap="round"/><path d="M134 168 H178" stroke="#a82a1e" stroke-width="5" stroke-linecap="round"/>')
     s.add(walking_cat(580, 344, 1.5), sun(566, 290, 15, 10))
@@ -121,7 +126,7 @@ def draw(lang, t, num):
     for i in range(HOME):
         x = 68 + 113 * i
         s.rect(x - 15, 88, 30, 74, '#fffdf7', DARK, 1.8)
-        s.add(spoon(x - 33, 128, .9), spoon(x + 33, 128, .9))
+        s.add(spoon(x - 33, 128, .9))
     s.save('07', lang, t['home'])
 
 

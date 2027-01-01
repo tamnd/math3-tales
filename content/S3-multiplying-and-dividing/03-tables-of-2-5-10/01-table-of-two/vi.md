@@ -31,7 +31,9 @@ Oliver muốn nhìn thấy mặt trời mà không cần đèn pin. Cậu lấy 
 
 Oliver đã lấy tám quả trứng cộng với hai mặt trời. Hai mặt trời ấy là của quả nào?
 
-Oliver nhặt hết mặt trời ra, còn Alice cắt thêm. Lần này cậu đi dọc hàng trứng hai lượt. *Một bên trái, một bên phải.* Lượt đầu, quả nào cũng được một mặt trời ở bên trái.
+"Của mỗi quả này thôi," Oliver nói, tay chỉ vào quả đầu hàng. "Cháu quên mất mặt trời của mấy quả kia."
+
+Cậu nhặt hết mặt trời ra, còn Alice cắt thêm. Lần này cậu đi dọc hàng trứng hai lượt. *Một bên trái, một bên phải.* Lượt đầu, quả nào cũng được một mặt trời ở bên trái.
 
 ![Trên các tấm thẻ có mấy mặt trời? Còn phải đặt thêm mấy cái nữa?](figs/04-vi.svg)
 
@@ -43,7 +45,7 @@ Alice bắt đầu dời mặt trời. Những cái bên trái được đẩy l
 
 Hai hàng phải giống hệt nhau chứ, vì quả nào cũng có *một bên trái, một bên phải.* Thế mà hàng dưới lại trống một chỗ.
 
-Oliver chưa cần đi tìm vẫn biết phải có bao nhiêu. Cậu đặt ngón tay vào chỗ trống, đếm luôn cả chỗ ấy. Trên tám, dưới tám. Tám quả trứng, mỗi quả hai mặt trời, là mười sáu mặt trời.
+Chẳng cần đi tìm, Oliver cũng biết phải có bao nhiêu. Cậu đặt ngón tay vào chỗ trống, đếm luôn cả chỗ ấy. Trên tám, dưới tám. Tám quả trứng, mỗi quả hai mặt trời, là mười sáu mặt trời.
 
 *Vẫn một hàng ấy, lấy hai lần.*
 
@@ -53,20 +55,20 @@ Oliver chưa cần đi tìm vẫn biết phải có bao nhiêu. Cậu đặt ng�
 | Mặt trời bên trái xếp hàng,
 | Quả nào cũng có nắng vàng kề bên.
 | Hàng sau xếp giống hàng trên,
-| Lại thêm tám nữa mọc lên rạng ngời.
+| Tám trên, tám dưới, sáng lên rạng ngời.
 :::
 
-Chú Rufus lấy một tờ nhãn mới, ghi số 16. Nhãn nào chú cũng đọc to lên, nên chú đọc: "Mười sáu mặt trời." Đọc xong, chú kéo mũ xuống che mắt cho đỡ chói.
+Chú Rufus lấy một tờ nhãn mới. Chú ghi số 16, rồi vẽ thêm một mặt trời nhỏ bên cạnh để không ai tưởng là mười sáu quả trứng. Nhãn nào chú cũng đọc to lên: "Mười sáu mặt trời!" Từng ấy mặt trời thì chói quá. Chú kéo mũ xuống che mắt.
 
 ![Em tìm thấy cái mặt trời bị mất chưa?](figs/06-vi.svg)
 
-Chỉ có mèo Euclid là mở to mắt, ung dung đi ra cửa.
+Chỉ có mèo Euclid là chẳng cần mũ. Mèo ta ung dung đi ra cửa như không có chuyện gì. Chưa ai nhìn lên lưng mèo cả.
 
 ## Đến lượt em
 
-Em lấy sáu tờ giấy và mười hai cái thìa. Không đủ thìa thì dùng bút chì.
+Em lấy sáu tờ giấy và một nắm thìa thật to. Không đủ thìa thì dùng bút chì.
 
-![Những cái thìa nào ở bên trái?](figs/07-vi.svg)
+![Những chỗ nào còn trống?](figs/07-vi.svg)
 
 1. Xếp sáu tờ giấy thành một hàng. Đặt một cái thìa vào bên trái mỗi tờ. Em đếm số thìa.
 2. Lát nữa tờ nào cũng có thêm một cái thìa ở bên phải. Em đoán trước xem tất cả có bao nhiêu thìa.
@@ -76,18 +78,18 @@ Em nhìn hai hàng thìa. Có phải cái nào ở trên cũng có bạn ở dư
 
 ## Bí mật toán học
 
-> Nếu mỗi thứ có hai cái thì ta có cùng một hàng, lấy hai lần. Chỉ cần biết một hàng, rồi cộng hàng ấy với chính nó.
+> Thứ gì cũng có hai cái thì xếp được thành hai hàng giống hệt nhau. Chỉ cần biết một hàng, rồi cộng hàng ấy với chính nó.
 
-2 được lấy 8 lần là 2 × 8 = 8 + 8 = 16. Tất cả các phép nhân từ 2 × 1 đến 2 × 10 gộp lại thành **bảng nhân 2**.
+Tám quả trứng, mỗi quả 2 mặt trời: 2 được lấy 8 lần, viết là 2 × 8. Vẫn những mặt trời ấy, xếp thành hai hàng thì mỗi hàng có 8 cái, tức là 8 + 8. Vậy 2 × 8 = 8 + 8 = 16. Bắt đầu từ 2 × 1 = 2, 2 × 2 = 4, cứ thế đến 2 × 10 = 20, ta có cả **bảng nhân 2**.
 
 ## Thử nghĩ xem
 
 1. Bát có thêm một quả trứng cùng loại. Bây giờ có bao nhiêu mặt trời?
-2. Tờ nhãn ghi số 10 vẫn còn. Nó hợp với một bát trứng khác, cũng toàn quả hai mặt trời. Bát ấy có mấy quả? Vì sao em biết?
+2. Tờ nhãn ghi số 10 vẫn còn. Đem treo nó cho một bát khác, cũng toàn quả hai mặt trời, thì vừa đúng. Bát ấy có mấy quả? Vì sao em biết?
 3. Có bát trứng nào như thế mà có đúng 15 mặt trời không?
 
 ::: {.answers}
-**Trả lời.** Trong bức tranh có bàn tay, trên thẻ đã có tám mặt trời, còn phải đặt thêm tám cái nữa. 1. Mười tám. Thêm một quả trứng là thêm hai mặt trời: hàng trên một, hàng dưới một. 2. Năm quả, vì năm với năm là mười. Mười mặt trời của Oliver cũng chỉ đủ chia cho năm quả. 3. Không. Hai hàng lúc nào cũng giống nhau. Nếu xếp 15 mặt trời thành hai hàng thì có một cái không có bạn, như trong bức tranh có chỗ trống. Còn với mấy cái thìa: sáu với sáu là mười hai.
+**Trả lời.** Trong bức tranh có bàn tay, trên thẻ đã có tám mặt trời, còn phải đặt thêm tám cái nữa, tính cả cái đang ở đầu ngón tay. 1. Mười tám. Thêm một quả trứng là thêm hai mặt trời: hàng trên một, hàng dưới một. 2. Năm quả, vì năm với năm là mười. Mười mặt trời của Oliver cũng chỉ đủ chia cho năm quả. 3. Không. Hai hàng lúc nào cũng giống nhau. Nếu xếp 15 mặt trời thành hai hàng thì có một cái không có bạn, như trong bức tranh có chỗ trống. Còn với mấy cái thìa: những chỗ bên phải còn trống. Sáu với sáu là mười hai, và cái thìa nào ở trên cũng có bạn ở dưới.
 :::
 
 ## Dành cho người lớn
@@ -100,6 +102,6 @@ Em nhìn hai hàng thìa. Có phải cái nào ở trên cũng có bạn ở dư
 
 ## Ghi chú lịch sử
 
-**Một quả đắt hơn hai quả.** Trong truyện "Alice ở xứ trong gương", Alice bước vào một cửa hàng nhỏ tối om, có bà Cừu ngồi đan len. Alice muốn mua một quả trứng. Một quả giá hơn năm xu một chút. Hai quả thì chỉ có hai xu. Nhưng có một điều kiện: mua hai quả thì phải ăn hết cả hai. Thế là Alice chỉ mua một quả. Chuyện này do nhà văn Lewis Carroll nghĩ ra. Ở cửa hàng ấy, hai lần một quả trứng lại rẻ hơn một quả trứng.
+**Một quả đắt hơn hai quả.** Trong truyện "Alice ở xứ trong gương" của nhà văn Lewis Carroll có một cô bé khác, cũng tên là Alice. Cô bé bước vào một cửa hàng nhỏ tối om, có bà Cừu ngồi đan len. Cô bé muốn mua một quả trứng. Một quả giá hơn năm xu một chút. Hai quả thì chỉ có hai xu. Nhưng có một điều kiện: mua hai quả thì phải ăn hết cả hai. Thế là cô bé chỉ mua một quả. Ở cửa hàng ấy, mua hai quả lại rẻ hơn mua một quả.
 
 *Nguồn: Lewis Carroll, "Through the Looking-Glass", chương V, Project Gutenberg, mở ngày 1 tháng 1 năm 2027.*
