@@ -29,7 +29,7 @@ Oliver began with $2$ and $3$ for the rows and $1$ and $2$ for the columns, and 
 
 On the left the two products are equal, $2\cdot6=4\cdot3$. On the right one has $2\cdot5=10$ and $4\cdot4=16$, so these beans come from no pair.
 
-Then it was the clerk's turn. He put one bean into each of the two upper saucers and two beans into each of the two lower ones. Alice multiplied, $1\cdot2=1\cdot2$, and said that no bean had been moved. The clerk shook his head. He had moved one. What had been in the saucers before? Look for it. The answer stands at the end of this page.
+Then it was the clerk's turn. He put one bean into each of the two upper saucers and two beans into each of the two lower ones. Alice multiplied, $1\cdot2=1\cdot2$, and said that no bean had been moved. The clerk shook his head. He had moved one. What had been in the saucers before? Look for it. The answer stands below, among the answers.
 
 Here is a second game with the same saucers. Throw four dice and write the four numbers in a square. In how many of $60$ throws do you expect a square that comes from one pair? Guess a number, write it down, and then throw.
 
@@ -51,7 +51,7 @@ On paper: these are the five tables. Use whole numbers from $-3$ to $3$.
 
 ### Second experiment: two lids
 
-Eat the jam, or at least unscrew the jars. Put marks on the rim of one lid, $4$ of them, all at the same distance, and $3$ marks on the rim of the other. Colour one mark on each lid red. Lay the lids side by side on the table with the red marks at the top. At each beat you turn both lids by one mark, in the same direction. After how many beats are both red marks at the top again?
+Eat the jam, or at least unscrew the jars. Put marks on the rim of one lid, $4$ of them, all at the same distance, and $3$ marks on the rim of the other. Colour one mark on each lid red. Lay the lids side by side on the table with the red marks at the top. At each beat you turn both lids clockwise by one mark. After how many beats are both red marks at the top again?
 
 With $4$ and $3$ it takes $12$ beats. And with $4$ and $6$? Oliver said $24$ at once. Guess too, and then turn.
 
@@ -75,7 +75,9 @@ On paper: draw the sheet, number the squares in the order in which the bean visi
 | 6 and 3 | 18 | | |
 :::
 
-If squares stay empty, put a second bean on one of them and let it walk too. It never meets the first one. This sheet is the table of tale 11.4: the coupled machine pushes each square of the table one step further, and each walk of a bean is a part of the machine that runs by itself.
+If squares stay empty, put a second bean on one of them and let it walk too. It never meets the first one. The sheet belongs to two machines that push their basis vectors round in a ring, one with four of them and one with six. Coupled as in tale 11.4, they send the pair in each square one square further at each beat, and each walk of a bean is a part of the coupled machine that runs by itself.
+
+Two lids with $4$ marks are home after $4$ beats, but two quarter turns were home after $2$. There both bags had changed their sign, and the two signs cancelled. A lid knows no minus sign: after two beats its red mark is at the bottom, and the other lid cannot make up for that.
 
 ### Third experiment: pictures from two strips
 
@@ -118,9 +120,9 @@ It is worth counting. To tell somebody a picture of $100$ by $100$ squares, one 
 
 *The five tables.* Table 1 is $(1,2)$ with $(2,-1)$, table 3 is $(2,3)$ with $(0,1)$, and table 5 is $(2,3)$ with $(3,2)$. Tables 2 and 4 need two pairs, for example $(1,1)$ with $(1,1)$ and $(1,0)$ with $(2,0)$ for table 2, and $(1,0)$ with $(0,1)$ and $(0,1)$ with $(1,0)$ for table 4.
 
-*The lids.* Home after $12$, $12$, $30$, $6$ and $6$ beats. Empty are $0$, $12$, $0$, $30$ and $12$ squares. The bean visits all squares exactly if the two numbers of marks have no common divisor except $1$.
+*The lids.* Home after $12$, $12$, $30$, $6$ and $6$ beats. Empty are $0$, $12$, $0$, $30$ and $12$ squares. The beats until home are the least common multiple of the two numbers of marks. This is the number of all squares, their product, exactly if they have no common divisor except $1$.
 
-*The pictures.* The block needs one pair, the chessboard, the cross and the frame need two, and the staircase needs six. In the staircase each row has a black square that is white in all rows above it, so no row can be made from the others.
+*The pictures.* The block needs one pair, the chessboard, the cross and the frame need two, and the staircase needs six. In the staircase each row has a black square that is white in all rows above it. So no row can be made from the rows above it, the six rows are independent, and the rank is six. Each pair of strips raises the rank by at most one, and so five pairs are not enough.
 :::
 
 ## The notebook of the chapter
@@ -132,7 +134,7 @@ After the last bean had been found under the cupboard, Alice wrote the chapter o
 | 11.1 The bill | What does a pair cost? | The table of all products | Each bilinear rule is a linear machine on the table | Both bags doubled: four times the price |
 | 11.2 The ticket | When are two pairs the same? | $5\mathbf v\otimes\mathbf w=\mathbf v\otimes5\mathbf w$ | One ticket for both | A question must treat all ways of writing alike |
 | 11.3 The table | Which pair made it? | One square with a $1$ for each basis tensor | Size $mn$, and a rank | Most tables come from no single pair |
-| 11.4 The axle | When is the couple home? | $A\otimes B$ | $(A\otimes B)^k=A^k\otimes B^k$ | $12$ and not $24$ |
+| 11.4 The axle | When is the couple home? | $A\otimes B$ | $(A\otimes B)^k=A^k\otimes B^k$ | The couple can be home before its halves |
 | 11.5 The tie | What is a machine made of? | $\alpha\otimes\mathbf w$ | Rank, trace, and why rows meet columns | In the ring one may turn, not jump |
 | 11.6 The dials | Where is the line of a quarter turn? | $\mathbf x+i\,\mathbf y$ | Same plate, more eigenvalues | Say over which field the pairs are made |
 | 11.7 The bill with seven lines | Does it take eight products? | Three partners in place of two | Seven, again and again | It pays only for large plates |
@@ -152,15 +154,15 @@ Below the table she wrote one sentence: *First make the table of all products, a
 | A number crossed from here to there
 |     And left it as before.
 |
-| Some squares no single pair will do,
+| One pair will not make every square,
 |     However long one tries.
-| Then add a second one, or two,
+| Then one must add another pair
 |     Until the square complies.
 :::
 
 ## The next door
 
-It was already dusk when there was a knock at the back door. Outside stood the porter of the parcel room with a string round his neck and an armful of edges. He had heard that one could get tables here for two things at a time, and he wanted one for two edges.
+It was already dusk when there was a knock at the back door. Outside stood the porter of the parcel room with a ball of string in his pocket and an armful of sticks, which were to be the edges of boxes. He had heard that one could get tables here for two things at a time, and he wanted one for two edges.
 
 The clerk wrote him the ticket. The porter looked at it, turned the paper round, and was not content. With him, he said, it made a difference which edge came first. If he took them in the other order, he wrote the same number with a minus sign in front.
 

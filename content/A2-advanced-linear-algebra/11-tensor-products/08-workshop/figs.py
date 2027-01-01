@@ -14,20 +14,20 @@ TEXT = {
         names=['block', 'chessboard', 'cross', 'frame', 'staircase'],
         titles=['Two sets of four saucers with beans. Left 2, 4, 3, 6, right 2, 4, 4, 5, and below them the crosswise products',
                 'Two tables. Left 2, −1 and 4, −2, right 2, 1 and 2, 1 with the numbers of the pair at the sides',
-                'Two lids with 4 and 6 marks at beat 0 and at beat 4. After 4 beats only the left red mark is at the top',
+                'Two lids with 4 and 6 marks at beat 0 and at beat 4. They turn clockwise. After 4 beats only the left red mark is at the top',
                 'A sheet of 4 rows and 6 columns. The squares 0 to 4 stand on a diagonal, and the bean is on square 4 in the top row',
                 'Five pictures of 6 by 6 squares. The block has its two strips at the sides',
-                'The porter in the back door with a bundle of edges. Next to him two tables, 2, 6, 1, 3 and 2, 1, 6, 3']),
+                'The porter in the back door with a bundle of sticks. Next to him two tables, 2, 6, 1, 3 and 2, 1, 6, 3']),
     'vi': dict(
         before='lúc đầu', after='sau đó', goal='bảng phải làm', yours='bảng của bạn', beat='nhịp {}', home='về chỗ cũ', left='nắp trái', right='nắp phải',
         ticket='tấm phiếu', swapped='đổi chỗ trái và phải',
         names=['khối', 'bàn cờ', 'chữ thập', 'khung', 'cầu thang'],
         titles=['Hai bộ bốn đĩa đậu. Bên trái 2, 4, 3, 6, bên phải 2, 4, 4, 5, bên dưới là hai tích nhân chéo',
                 'Hai cái bảng. Bên trái 2; −1 và 4; −2, bên phải 2; 1 và 2; 1, các số của cặp ghi ở cạnh',
-                'Hai cái nắp có 4 và 6 vạch ở nhịp 0 và nhịp 4. Sau 4 nhịp chỉ vạch đỏ bên trái ở phía trên',
+                'Hai cái nắp có 4 và 6 vạch ở nhịp 0 và nhịp 4, xoay theo chiều kim đồng hồ. Sau 4 nhịp chỉ vạch đỏ bên trái ở phía trên',
                 'Tờ giấy 4 hàng 6 cột. Các ô 0 đến 4 nằm theo đường chéo, hạt đậu ở ô số 4 trên hàng đầu',
                 'Năm bức tranh 6 nhân 6 ô. Khối có hai dải giấy ở cạnh',
-                'Bác khuân hàng ở cửa sau ôm một bó cạnh hộp. Bên cạnh là hai bảng 2; 6; 1; 3 và 2; 1; 6; 3'])}
+                'Bác khuân hàng ở cửa sau ôm một bó thanh gỗ. Bên cạnh là hai bảng 2; 6; 1; 3 và 2; 1; 6; 3'])}
 
 
 def show(n):
@@ -89,12 +89,21 @@ def lid(s, x, y, n, beat, r=52):
     s.poly([(x, y - r - 5), (x - 7, y - r - 17), (x + 7, y - r - 17)], fill=GREY)
 
 
+def turning(s, x, y, r):
+    """A short round arrow outside a lid: the lid turns with the clock."""
+    c, d, e, f = (g(math.radians(a)) * r for a in (62, 26) for g in (math.cos, math.sin))
+    s.path(f'M{x + c:.1f} {y - d:.1f} A{r} {r} 0 0 1 {x + e:.1f} {y - f:.1f}', 'none', GREY, 2.2)
+    s.poly([(x + e + 4, y - f + 11), (x + e - 6, y - f + 1), (x + e + 6, y - f - 4)], fill=GREY)
+
+
 def lids(t, num):
     s = Sheet(700, 236)
     for x, beat in ((96, 0), (440, 4)):
         s.text(x + 74, 24, t['beat'].format(beat), size=16, bold=True)
         lid(s, x, 124, 4, beat)
         lid(s, x + 148, 124, 6, beat)
+        turning(s, x, 124, 62)
+        turning(s, x + 148, 124, 62)
         s.text(x, 206, t['left'], GREY, size=15)
         s.text(x + 148, 206, t['right'], GREY, size=15)
     s.arrow(315, 124, 362, 124, INK, 2.5)
@@ -112,7 +121,7 @@ def sheet(t, num):
             if k is None:
                 s.rect(x + c * j, y + c * i, c - 4, c - 4, 'none', GREY, 1, 3)
     i, j = WALK[4]
-    bean(s, x + c * j + 37, y + c * i + 38, -20, 10, WOOD)
+    bean(s, x + c * j + 37, y + c * i + 38, -20, 10)
     return s
 
 
