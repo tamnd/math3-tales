@@ -1,243 +1,180 @@
 ---
-title: Can Eight Be Left?
+title: Wipe Two, Write One
+form: 2
+quote: "This morning I was ten numbers. By noon I was a 1, and I have never felt so concentrated."
+by: "The blackboard in the second hall"
 ---
 
-::: riddle
-| I stay when all the others change their place.
-| You cannot see me, but I can be found.
-| I never show you how to win a race.
-| I tell you when you only run around.
+Oliver had chalk in his hair, on both elbows and, for reasons that he could not explain, in his left shoe. He had been standing at a blackboard for half an hour, in the second hall of the old arcade on the pier. A girl called Alice sat beside him on a tea chest and kept the list of his wrong tries. Behind the long table sat a man who owns a great many cups, always has them upside down, and likes to be asked what is under them. That afternoon only one cup stood before him. Under it, he said, lay the key to the biscuit cupboard, and anybody who made the blackboard end with a 0 might lift the cup. So far the list had three lines, and there was no 0 in it.
 
-*Chapter 2. What the Cups Keep*
+Could Oliver not do it, or could nobody?
+
+## Two away, one back
+
+On the board stand the numbers from $1$ to $10$. In each move one wipes out two of them, whichever one likes, and writes down their difference, the larger minus the smaller. Two equal numbers give $0$. Wipe out $7$ and $4$, and you write $3$. Then there are two threes on the board, and that is allowed.
+
+![Figure 1. The first move of a game. Two numbers go, and one comes, so the board has one number less.](figs/01-en.svg)
+
+After nine moves one number is left. May it be $0$?
+
+Play it before you read on. Write the numbers on ten slips of paper, and keep a few empty slips for the differences. Play three times, and each time write down only the last number. We can wait. There is tea, although there are no biscuits.
+
+Oliver's first game was very tidy. He always took neighbours, $10$ and $9$, then $8$ and $7$, and so on. That gave five ones, then two zeros and a one, and in the end a $1$.
+
+![Figure 2. Oliver's first game. Each box below is the difference of the two boxes above it. The last number is 1.](figs/02-en.svg)
+
+In his second game he always took two numbers that were five apart, $10$ and $5$, then $9$ and $4$, and so on. That gave five fives, then two zeros and a five, and in the end a $5$. In the third he began with $10$ and $1$, took the $9$ that he had just written together with $2$, took the new $7$ together with $3$, and so on up to the old $9$. That ended with $7$. A lady with a parasol advised him to press harder with the chalk.
+
+So there were three games and no $0$. What does that prove? Nothing at all. For the first move there are $45$ couples to choose from, for the second $36$, and so on down to the last. Multiplied together, this makes $2{,}571{,}912{,}000$ different games. Whoever plays one in each minute, day and night, needs about $4{,}900$ years for them. A list of failures only says what did not work so far. To say "nobody can" one needs a reason that is true for all these games at once.
+
+## What the chalk does not touch
+
+Alice had noticed that the numbers on the board jumped about far too much to be watched. So she looked for something duller. After each move of Oliver's first game she added up the whole board.
+
+![Figure 3. The sum of all numbers on the board, before the first move and after each of the nine moves of the first game.](figs/03-en.svg)
+
+The sum falls, and sometimes it stays. But read the numbers under the picture once more: $55$, $37$, $23$, $13$, $7$. Each of them is odd, and so are all the rest. Is that an accident of this one game?
+
+Alice laid seven beans on the table, and four beans below them. This was the couple $7$ and $4$. Each bean in the short row took a partner from the long row, and the couples left the table. Three beans were left, and three is just what one writes on the board.
+
+![Figure 4. Seven beans and four beans. The four couples go away, and the three beans without a partner are the difference.](figs/04-en.svg)
+
+So eight beans have gone, four couples. Let $a$ be the larger number of any two, and $b$ the smaller one. Before the move the two bring $a+b$ to the sum, and after it they bring $a-b$.
+
+$$
+(a+b)-(a-b)=2b
+$$
+
+What goes away is twice the smaller number, and that is always even. Look at the three kinds of couples that there are.
+
+| The couple | Example | Together before | Written after | What goes away |
+|---|---|---:|---:|---:|
+| both even | $10$ and $4$ | $14$ | $6$ | $8$ |
+| both odd | $9$ and $5$ | $14$ | $4$ | $10$ |
+| one even, one odd | $8$ and $3$ | $11$ | $5$ | $6$ |
+
+Whoever takes an even number away from an odd number has an odd number left. The board begins with $1+2+\dots+10=55$. After one move the sum is odd, therefore after two moves, therefore after three, and so on to the ninth. When one number is left, it is itself the sum. So it is odd, and $0$ is even.
+
+That was it. No one has to play for four thousand nine hundred years to know that $0$ never comes.
+
+::: {.verse}
+**The Sponge**
+
+| I wipe a seven and a four,
+|     A three is all I write.
+| The board held fifty-five before,
+|     And eight have taken flight.
+|
+| They leave by twos, the whole way through,
+|     Whatever I may wipe.
+| The sum may fall by eight or two,
+|     But never changes type.
+|
+| So odd it was, and odd it stays
+|     Till nine such moves are done,
+| And nought is even. All my ways
+|     Lead to an odd last one.
 :::
 
-::: sofar
-**The story so far.** The Contest Arcade stands on a pier in the sea and is open for twelve evenings in October. Over its door hang twelve lamps, and whoever lights all of them wins the arcade. Each evening one hall is open, and only the winner of the hall may pull one lever, once. Yesterday that was the champion, with seven points. Oliver and Alice had three. Now four lamps are dark, and from the next hall one has heard cups.
+## The name of the thing
+
+A thing that no allowed move changes is called an **invariant**. Here the invariant is not the sum, for the sum goes from $55$ down to $1$. It is the answer to the question "Is the sum even or odd?"
+
+There is a good picture for what an invariant does. Call each board that can appear in a game a state, and draw an arrow for each move. For ten numbers the map would cover the walls of the hall, so here it is for the three numbers $1$, $2$, $3$.
+
+![Figure 5. All games with the numbers 1, 2 and 3. Beside each board stands its sum. On this map each sum is even.](figs/05-en.svg)
+
+This map begins with the sum $6$ and never leaves the even boards. Ours begins with $55$ and never leaves the odd ones. One may think of two halls with a wall between them and no door in the wall. To prove that the goal is out of reach one needs three checks. In which hall does the game begin? Does each kind of move stay in its hall? And does the goal lie in the other hall? Here the answers are: in the odd one; yes, for a move takes away $2b$; yes, for $0$ is even. One does not have to follow a single game to its end.
+
+## What it does not say
+
+Oliver now drew up a list of the possible last numbers, all the odd ones, and was rather pleased. Alice asked him how he knew that the $9$ could come. He did not know it. The sum says that $0$, $2$, $4$, $6$, $8$ and $10$ cannot come. About the others it is silent. That there is no reason against a thing is not yet a way to do it.
+
+So somebody must show a way. Keep the $10$ and the $1$. The other eight numbers make four couples of neighbours, $2$ and $3$, $4$ and $5$, $6$ and $7$, $8$ and $9$. They leave four ones, these leave two zeros, and these leave one $0$. Now $10-1=9$, and $9-0=9$.
+
+![Figure 6. A way to 9. Eight numbers use one another up, and 10 and 1 are left for the end.](figs/06-en.svg)
+
+The same trick works for each odd number. Keep $1$ and the number one larger than the one that you want.
+
+| You want | You keep | The couples that become $0$ in the end |
+|---:|---|---|
+| $1$ | $2$ and $1$ | $3,4$ and $5,6$ and $7,8$ and $9,10$ |
+| $3$ | $4$ and $1$ | $2,3$ and $5,6$ and $7,8$ and $9,10$ |
+| $5$ | $6$ and $1$ | $2,3$ and $4,5$ and $7,8$ and $9,10$ |
+| $7$ | $8$ and $1$ | $2,3$ and $4,5$ and $6,7$ and $9,10$ |
+| $9$ | $10$ and $1$ | $2,3$ and $4,5$ and $6,7$ and $8,9$ |
+
+A number larger than $10$ cannot come, because a difference is never larger than the larger of its two numbers. Now the answer is complete. The last number can be $1$, $3$, $5$, $7$ or $9$, and nothing else.
+
+![Figure 7. The last numbers that one could imagine. The sum forbids the lower row, and the table shows a way to each number in the upper row.](figs/07-en.svg)
+
+These are two separate pieces of work, and each time you read "find all", you need both.
+
+And with the numbers from $1$ to $8$? Their sum is $36$, which is even, so the invariant has nothing against $0$. Here too one has to show a way, and Oliver's tidy game does it: $1,1,1,1$, then $0,0$, then $0$.
+
+How does one notice that a problem wants an invariant? There are a few kinds of move, one may use them in any order, and the question is whether a certain state can *ever* come. The games are far too many to try, even if each of them is over after nine moves. Then do not follow the moves. Add something up, count something, and look for what each kind of move leaves as it was.
+
+## The road so far
+
+Alice pinned a note on the wall beside the other wrong tries. It had two lines: *The sum begins odd, and each move takes an even number away. So the last number is never 0.* The man with the cups read it twice, and then he lifted the cup himself. There was no key under it. "It has been in the cupboard door since this morning," he said. "I only wanted to see if anyone would bring me a reason."
+
+![Figure 8. From three failed games to a reason, and on to the whole answer.](figs/08-en.svg)
+
+::: {.verse}
+**A Note for the Wall**
+
+| A thousand tries that all fell flat
+|     Are still a thousand tries.
+| One thing that no move changes, that
+|     Is where the reason lies.
+|
+| You had it when you left the door,
+|     You have it all the way.
+| The goal has not. So search no more,
+|     However long you stay.
 :::
 
-By day nobody needs a pier. The glass roof is grey, the barrel organ has a sack over its head, and the gulls walk up and down the street as if they had rented it. Oliver and Alice slept in the inn at the harbour until noon. Then they ate cold potatoes and counted dark lamps, and then they waited for six o'clock. Of all the things they did that day, they did the last one longest.
-
-At six Talbrisk opened the second hall.
-
-It had been a tea room once. There was a stove with an urn on it, and there were small tables along the walls. On the shelves stood cups, up to the ceiling, and no two of them were alike. In the middle was one long table with a rope around it. Seven cups stood there too, but each was as large as a bucket. All seven of them were upside down.
-
-"All must stand upright at midnight!" cried Talbrisk. "Upright at midnight! Upright at midnight! You turn two at a time! Two at a time! Two at a time, and whoever speaks at midnight may be asked."
-
-This time Alice listened to the third one. She wrote it down.
-
-## Tap
-
-The crowd made room, because the champion was coming.
-
-The champion walked along the rope, from the first cup to the seventh, and touched nothing. Then the stick came down on the floor, once. *Tap.*
-
-"Impossible," said the champion. It was five past six.
-
-"Oooh," said the crowd. The champion went to the table at the window and asked for tea, and then did not drink it.
-
-"Why?" said Alice.
-
-It became rather quiet around her. A man with a bag of chips turned round to see who had said it.
-
-"Why what?" asked Talbrisk.
-
-"Why is it impossible?"
-
-"Because the champion says so," said Talbrisk. He seemed to look for something else to say, and he did not find it. He did not even say it three times.
-
-![Figure 1. The hall of cups at five past six. Seven large cups stand upside down on the long table, and the champion has already finished with them.](figs/1-hall.svg)
-
-There was a queue at the long table by now, for everybody wanted to push a cup as large as a bucket. So Oliver looked around for something shorter. Beside the stove hung a slate with a sponge on a string, and nobody stood in front of it at all.
-
-> **LEAVE AN EIGHT, AND THE LAMP IS YOURS**
->
-> 1 &nbsp; 2 &nbsp; 3 &nbsp; 4 &nbsp; 5 &nbsp; 6 &nbsp; 7 &nbsp; 8 &nbsp; 9 &nbsp; 10
->
-> *Wipe away two numbers. Write their difference. Go on until one is left.*
-
-Over the slate hung a lamp with a green shade. A label was tied to it: *Edmund & Sons, Branch for Winners.* The label was brown with age.
-
-"Subtraction," said Oliver, and he rolled up his sleeves. "We'll have that lamp in five minutes."
-
-## Seven, nine, eight
-
-He began carefully. He wiped away the 10 and the 3 and wrote 7. "That one I keep," he said. "The others must kill each other. One and two make one. Four and five make one. Six and seven, eight and nine: one and one." Now he had a 7 and four ones. The ones became noughts, the noughts became one nought, and seven minus nought is seven.
-
-"Seven," said Alice.
-
-"That was only to see how it works." He wrote the ten numbers again. This time he kept 10 minus 1, and the others killed each other, and a nine was left.
-
-"Seven and nine," said Oliver. He was very content. "So eight is easy. It's right in the middle."
-
-It was easy up to the last move. He kept 10 minus 2, and that is eight. The others he let go two by two, as before. Then the slate looked like this.
-
-> 8 &nbsp; 1
-
-"There it is!" said Oliver. "There's the eight. There's only this one beside it."
-
-"You have to take it away," said Alice. "Then it's seven."
-
-"I know what eight minus one is."
-
-He tried it in another order. He tried it with 9 minus 1 instead, and then beside the eight there was a three. He tried it from the back. The stick of the champion came past behind him on the way to the sugar bowl, and the tip touched the floor. *Tap.* "No," said the champion, and walked on.
-
-"No *what*?" Oliver called. But the champion was already sitting at the window again.
-
-![Figure 2. The third game. The eight is there after one move, but at the end a one stands beside it.](figs/1-game.svg)
-
-Alice had not wiped anything. She had made a list.
-
-> 7, 9, 7, 5, 9, 1, 7, 3
-
-"Those are your ends," she said. "Somebody doesn't like even numbers here."
-
-Oliver looked at the list, and then at the slate, and then under the slate, in case there was a trick.
-
-Try it yourself, before you go on. Write the numbers from 1 to 10 on a sheet and play it to the end. What is your last number? Is it odd too?
-
-## Fifty-five lumps
-
-"I need to see it," said Oliver. "On the slate they're just gone. I want to know where they *go*."
-
-At the end of the tea counter sat an old man in a brown waistcoat, with his sleeves rolled up. He had three cups in front of him and was turning them over, two at a time, as other people roll their thumbs. He also had the key to the sugar.
-
-"Fifty-five lumps," said Oliver. "Please. We'll bring them back."
-
-"They all say that," said the old man, and he counted them out twice.
-
-They put ten saucers in a row. One lump lay on the first, two on the second, and so on up to ten. "Now I'm going to wipe away the seven and the four," said Oliver. He pulled the two saucers together. Then he stopped, because he did not know what a difference is when it is made of sugar.
-
-"Seven here and four there," said Alice. "What has the seven got that the four hasn't?"
-
-Oliver took one lump from the left saucer and one from the right one, and put both into the bowl. Then he took one more from the left and one more from the right. He did it four times. Then the right saucer was empty, and on the left there were three.
-
-"Seven minus four," he said. "So that's what it does. They go in *pairs*. One from here and one from there."
-
-"Always?"
-
-"What else could they do? Each one from here takes one from there with it. What's left over is the difference." He did it with the ten and the two, and two pairs went. He did it with five and five, and five pairs went, and both saucers were empty. "It's never one and it's never three. It's always an even number of lumps."
-
-![Figure 3. Seven lumps and four lumps. Four pairs go into the bowl, and the difference stays.](figs/1-sugar.svg)
-
-There were 55 lumps on the table at the start. Somebody wants eight of them to stay. How many must go?
-
-"Forty-seven," said Alice.
-
-"In pairs," said Oliver. Then he heard what he had said. He sat down on the sack with the sugar. "You can't take forty-seven in pairs. Twenty-three pairs is forty-six. There's one lump that has nobody to go with. It doesn't matter in which order. It doesn't matter how *clever* I am." He sounded almost relieved.
-
-"There's always an odd number on the table," said Alice. "At the start it's fifty-five, and an even number goes each time. So it is odd after the first move, and after the second. After the last one there's only one saucer, and it must be odd there too."
-
-"And eight isn't."
-
-"Eight isn't."
-
-They looked at the lamp with the green shade. It would hang there tomorrow too, and next year. "The label is brown," said Oliver. "Now I know why."
-
-They took the lumps back to the old man, and he counted them. Fifty-four, he said. Euclid was sitting under the counter with his eyes shut, and a cat does not eat sugar. Oliver looked at the ceiling.
-
-"You said that they go in pairs," said Alice.
-
-"That one," said Oliver with his mouth full, "had nobody to go with."
+While they ate the biscuits, he took six more cups from the shelf. He put all seven on the table in a row, upside down, and held up both hands. Two hands, two cups, no more and no less, and as many moves as you like. Can all seven stand upright in the end?
 
 ## The mathematical secret
 
-The slate has many states: all lists of numbers that can stand on it. A **move** leads from one state to the next one. Nobody can look at all the games, for there are far too many. Oliver looked at one move, and that was enough.
+> **If the starting state has a property and no allowed move can destroy it, every state that one can reach has it too. So a state without this property can never be reached.**
 
-Take two numbers $a$ and $b$ and write $|a - b|$ in their place. The sum of the whole slate loses $a + b$ and gets $|a - b|$. If $b$ is the smaller number, or if they are equal, then this is
+On the board the property is "the sum is odd". In signs, with $a\ge b$ for the two numbers that one wipes out:
 
-$$(a + b) - (a - b) = 2b.$$
+$$
+S_{\text{new}}=S-(a+b)+(a-b)=S-2b
+$$
 
-So the sum falls by an even number, by twice the smaller one. It can change very much, but it cannot change from odd to even.
+One reads this so: the new sum is the old sum, without the two old numbers, with the new one, and that is the old sum minus twice the smaller number. So $S_{\text{new}}$ and $S$ are both even or both odd.
 
-At the start the sum is $1 + 2 + \cdots + 10 = 55$, which is odd. After nine moves only one number is left, and it is its own sum. So it is odd, and it is not 8.
+The sentence in the box works in one direction only. If a state has the property, one may still be unable to reach it. For $1$, $3$, $5$, $7$ and $9$ we had to find a way for each.
 
-![Figure 4. The sums of the third game, laid out in pairs. The sum gets smaller in each move, but one lump always has no partner.](figs/1-sums.svg)
+## Alice's notebook
 
-A quantity that no move changes is called an **invariant**. Here it is not the sum. It is the answer to the question if the sum is even or odd. From it one gets a test that works for each puzzle with moves:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Invariant | Two halls, and no door between them | It shows that a state can never be reached |
+| The three checks | In which hall does it begin? Does each kind of move stay there? Is the goal in the other one? | They replace all the games together |
+| Even and odd for a sum | Beans that leave in couples | For moves that change a sum by an even number |
+| A way | Keep $10$ and $1$, and let the rest use itself up | It shows that a state can be reached |
 
-*If the invariant has one value now and another value at the goal, then no way leads from here to the goal.*
+## Think about it
 
-The reason is short. The first move does not change the value. The second one does not change it either. So it is still the same after a thousand moves. This is an induction, and it is the shortest one that there is.
+1. The numbers from $1$ to $11$ stand on the board. Can the last number be $0$? Give a reason or a way.
+2. On another board stand three numbers, $2$, $5$ and $9$. Oliver says that the sum is even, so the last number can be any even number up to $9$. Which ones come?
+3. Alice changes the rule. Now one writes the *sum* of the two numbers, not the difference. What is the last number if one begins with $1$ to $10$? What is the invariant?
 
-::: verse
-| Take one from the left and take one from the right,
-| and put them away, two by two, out of sight.
-| Whatever you do and however you try,
-| an odd one stays there without saying why.
+::: {.answers}
+**Answers.**
+
+1. Yes. The sum is $66$, so nothing forbids it, and here is a way: $3-2=1$, and this $1$ and the $1$ on the board give $0$. The eight numbers from $4$ to $11$ make four couples of neighbours, and they become $0$ as before. At last $0-0=0$.
+2. Only $2$ and $6$. There are three games: $5-2=3$ and $9-3=6$; $9-2=7$ and $7-5=2$; $9-5=4$ and $4-2=2$. The sum allows $0$, $4$ and $8$ too, but no game leads there.
+3. Always $55$. Now the whole sum is an invariant, not only its being odd. Each move takes away $a$ and $b$ and puts $a+b$ back.
 :::
 
-## Try it at home: the last saucer
+## History notes
 
-Make ten small heaps of beans, with 1, 2, 3 and so on up to 10 beans. Ask somebody to push any two heaps together and to take beans away in pairs, one from the one heap and one from the other, until one of them is used up. When only one heap is left, you say with your eyes shut: "It is an odd number."
+**Who found the word?** James Joseph Sylvester did, in 1851. In a paper in the Philosophical Magazine he wrote of two expressions that one can build from the coefficients of a polynomial. He proposed "henceforth to call them" *Invariants*. His moves had nothing to do with sponges: one puts new letters in place of the old ones, and the polynomial looks quite different afterwards. But the idea is the same one as on our blackboard. Everything is rewritten, and one looks for what comes out as it went in.
 
-Then do it with the heaps from 1 to 8. Do you still say the same? Add up first.
-
-::: {.play #last-number}
-![](figs/play-still.svg)
-
-**The last number.** Touch two numbers, and their difference takes their place. Leave the number that the slate wants. If you think that it cannot be done, then say so, and say why. *On paper: write the numbers from 1 to 6 in a row, cross out two, write their difference, and go on. Can you leave a 3? Can you leave a 4?*
-:::
-
-## Puzzles
-
-1. On another slate the rule is: wipe away two numbers and write their *sum*. The numbers are 1 to 10 again. Which numbers can be left at the end?
-2. Now the slate has the numbers from 1 to 12, and one writes the difference again. Is an eight still forbidden? If not, leave one.
-3. Oliver never had a number above 10 at the end. Why can the largest number on the slate not grow? So which numbers can be left from 1 to 10? Leave a five.
-
-::: answers
-**1.** Only 55. The sum itself is an invariant now, and at the end one number has it all. **2.** No, because $1 + 2 + \cdots + 12 = 78$ is even. Keep $12 - 4 = 8$. The others are 1 and 3, which give 2, and 2 and 5, which give 3, and then 6 and 7, 8 and 9, 10 and 11, which give three ones. Now $3 - 2 = 1$, so there are four ones, and they become noughts. Eight is left. **3.** A difference of two numbers that are not negative is never larger than the larger one of the two. So the last number is at most 10, and it is odd: 1, 3, 5, 7 or 9. For the five keep $10 - 5$. Then 1 and 2, 3 and 4, 6 and 7, 8 and 9 give four ones, and these become nought.
-:::
-
-## Where the story is not quite true
-
-Oliver had sugar at hand, and it was the right thing at the first try. That is luck. No rule tells you what stays. The sum does not stay, the largest number does not stay, and the number of numbers does not either. One takes a single move, writes down what it does, and asks again and again: what has it not changed?
-
-And in a real tea room nobody lends out fifty-five lumps of sugar and hopes to see them again. There they come in paper, two at a time.
-
-## On the landing
-
-The professor had taken his tea down to the water. He was looking at the pier from below, where the posts stand in the sea.
-
-"What did the champion say?" he asked.
-
-"Impossible," said Alice. "And I asked why, and Talbrisk looked at me as if I'd asked why it's called Tuesday. The champion didn't look at all."
-
-"And is it?"
-
-"The eight is." She opened her notebook. On a new page she had written *What stays*, with a line under it, and below that: *the odd number*. The rest of the page was empty. "But they said it about the cups. That's not sugar. I don't know why yet."
-
-"Then you know something that nobody else up there knows," said the professor. He drank his tea. "That they don't know why."
-
-The clock struck seven, and the posts hummed in the water. When it was quiet, one heard something else through the planks, not loud, two and two. *Clack-clack. Clack-clack.*
-
-"That's the old man with the sugar," said Oliver. He had one foot on the steps already. "He says that he can do it with three."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A cut finger**
-
-Once sugar came as a hard cone, and one cut pieces from it with a pair of nippers. In August 1841 Juliana Rad cut her finger doing this in the town of Dačice in Moravia. She asked her husband Jakub Kryštof, the director of the sugar refinery, to make sugar in cubes that are easy to count. In the autumn he gave her a small box. In it lay 350 cubes, white and red. On 23 January 1843 he got the privilege to make them, and in that autumn a packet with 250 pieces was for sale in Vienna as "tea sugar".
-
-*Source: the town of Dačice, "World primacy", dacice.cz.*
-:::
-
-::: card
-**Where the word comes from · Something that does not vary**
-
-The word "invariant" is by James Joseph Sylvester. In 1851 he wrote about two quantities that one can make from the numbers of a formula. One may turn and stretch the formula, and they stay the same up to a known factor. They already had a name, and it was hard to say: hyperdeterminants. "As I propose henceforth to call them", he wrote, they are "the two Invariants of the form". Since then mathematicians use the short word for everything that stays the same while other things change.
-
-*Source: Earliest Known Uses of Some of the Words of Mathematics, letter I, MacTutor, with the paper in the Philosophical Magazine, 1851.*
-:::
-
-::: links
-**Next tale:** 2.2, *Two Cups at a Time*, where an old man turns cups in front of everybody and nobody can do it after him.
-
-**Look back:** D1 1.6, *Nine People and an Odd Number of Hands*. There the hands came in pairs, and here the sugar goes in pairs.
-
-**A postcard from the station C7** (Combinatorial Optimization): *"Dear Oliver, our merchant exchanges two roads of his round trip, and then two others, and each time the trip gets a little shorter. One thing we never touch: at the end he is at home again. He insists on it. Edmund & Sons, Maps and Soles."*
-
-**In the Math3 Handbook:** D11, section 2.1, the definitions `def:ivt-state-graph` and `def:ivt-invariant`, and the invariant test, proposition `prop:ivt-unreachable`.
-:::
+*Source: Earliest Known Uses of Some of the Words of Mathematics, letter I, entry "Invariant", mathshistory.st-andrews.ac.uk.*
