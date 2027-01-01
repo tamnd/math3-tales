@@ -93,7 +93,7 @@ def draw(lang, t, num):
     at = line(s, 325, [START, 66, END], 26)
     hops(s, at, feet(START, SHORT), 325, RUST, height=40)
     s.add(jonas(at(66) - 2, 318, 1.25, 1), kit.person('oliver', at(END) + 16, 318, 1.15, -1), kit.person('alice', at(END) + 74, 318, 1.15, -1))
-    for i, (x, y) in enumerate(((300, 376), (342, 384), (262, 386))):
+    for x, y in ((300, 376), (342, 384), (262, 386)):
         s.add(apple(x, y, .95))
     puff(s, at(66), 318)
     s.save('06', lang, t['short'])
