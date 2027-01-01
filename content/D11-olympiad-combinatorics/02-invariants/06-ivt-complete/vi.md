@@ -56,8 +56,8 @@ Vậy tốt nhất là mười một ngọn. Ngọn nào được phép tắt? N
 | Số nào đang chẵn hóa ra lẻ liền.
 | Vàng luôn một kiểu đứng riêng,
 | Đỏ, lam cùng kiểu một bên với nhau.
-| Cả ba cùng chẵn hôm nào,
-| Cả hàng mới sáng. Hôm nào cũng không.
+| Muốn cho cả dãy sáng mau,
+| Ba màu cùng chẵn, tìm đâu bây giờ?
 :::
 
 ## Còn mọi thứ khác?

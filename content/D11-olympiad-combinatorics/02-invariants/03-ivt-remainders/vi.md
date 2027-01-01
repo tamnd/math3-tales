@@ -139,12 +139,12 @@ Gọi $r$, $y$ và $b$ là số con đỏ, số con vàng và số con xanh lam.
 
 $$
 \begin{gathered}
-r_{\text{new}}\equiv r-1,\quad y_{\text{new}}\equiv y-1,\\
-b_{\text{new}}\equiv b-1\pmod 3
+r_{\text{mới}}\equiv r-1,\quad y_{\text{mới}}\equiv y-1,\\
+b_{\text{mới}}\equiv b-1\pmod 3
 \end{gathered}
 $$
 
-Ta đọc như sau: nếu chỉ nhìn số dư thì mỗi số trong ba số đều giảm $1$. Chữ nhỏ *new* nghĩa là "mới". Vì vậy $y-r$ giữ nguyên số dư, và $b-y$ cùng $b-r$ cũng thế. Nếu cuối cùng mọi con đều đỏ thì $y=b=0$, nên $b-y$ phải có số dư $0$ ngay từ đầu. Với $15$ và $17$, số dư ấy là $2$.
+Ta đọc như sau: nếu chỉ nhìn số dư thì mỗi số trong ba số đều giảm $1$. Vì vậy $y-r$ giữ nguyên số dư, và $b-y$ cùng $b-r$ cũng thế. Nếu cuối cùng mọi con đều đỏ thì $y=b=0$, nên $b-y$ phải có số dư $0$ ngay từ đầu. Với $15$ và $17$, số dư ấy là $2$.
 
 ## Sổ tay của Alice
 

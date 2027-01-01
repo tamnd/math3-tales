@@ -125,7 +125,7 @@ Họ trả bốn đồng, chiếc máy rung chuông và thò ngăn kéo ra như 
 | Một giờ nước đổ bao sâu?
 | Phần ba, phần sáu, gộp nhau nửa phần.
 | Hai giờ nước ngập trong ngần,
-| Vòi nào vòi nấy hai lần là xong.
+| Mỗi giờ được nửa, hai lần là xong.
 :::
 
 Trên đường ra, họ đi ngang quầy của Edmund & Sons, nơi người ta tặng đèn làm giải thưởng. Trên mặt quầy có một chiếc hộp dẹt với mười lăm viên vuông đánh số và một ô trống. Mọi thứ trong hộp đều đúng thứ tự, trừ viên $14$ và viên $15$ đã đổi chỗ cho nhau. Ai xếp lại đúng thì được một chiếc đèn, tấm bảng ghi như vậy. Chỉ có hai viên! Việc đó thì mất bao lâu?

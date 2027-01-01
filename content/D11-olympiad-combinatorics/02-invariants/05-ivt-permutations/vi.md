@@ -99,7 +99,7 @@ Alice viết lý do lên một tấm thẻ, và anh bán hàng trẻ đọc đi 
 
 ![Hình 7. Từ một cặp ngược đến chiếc hộp có hai nửa không bao giờ gặp nhau.](figs/07-vi.svg)
 
-Người giữ cốc thu những chiếc cốc về, vì trời đã tối. Sau quầy là cánh cửa lớn dẫn ra khỏi tòa nhà trên cầu tàu, và phía trên cửa treo một dãy mười hai ngọn đèn, không ngọn nào đi mượn. Mười một ngọn đang sáng. Oliver đếm hai lần, rồi cậu nhìn thấy những cái cần gạt.
+Người giữ cốc thu những chiếc cốc về, vì trời đã tối. Sau quầy là cánh cửa lớn dẫn ra khỏi tòa nhà trên cầu tàu, và phía trên cửa treo một dãy mười hai ngọn đèn, lần này không có ngọn nào là đèn đi mượn. Mười một ngọn đang sáng. Oliver đếm hai lần, rồi cậu nhìn thấy những cái cần gạt.
 
 ## Bí mật toán học
 

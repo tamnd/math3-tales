@@ -25,7 +25,7 @@ Ván đầu của Oliver rất ngăn nắp. Cậu luôn chọn hai số đứng 
 
 Ván thứ hai, cậu ghép số lớn nhất với số nhỏ nhất, và kết thúc ở $3$. Ván thứ ba, cậu bắt đầu từ $10$ rồi lần lượt lấy hiệu với từng số còn lại trên bảng. Kết quả lại là $1$. Một bà cầm ô che nắng khuyên cậu ấn phấn mạnh tay hơn.
 
-Vậy là ba ván, không ván nào ra $0$. Điều đó chứng minh được gì? Chẳng được gì cả. Nước đầu tiên có $45$ cách chọn hai số, nước thứ hai có $36$ cách, và ít dần cho đến nước cuối. Nhân tất cả lại thì có $2\,571\,912\,000$ ván khác nhau. Ai chơi mỗi phút một ván, suốt ngày đêm, sẽ cần chừng $4900$ năm. Danh sách những lần hỏng chỉ kể lại những gì chưa thành. Muốn nói "không ai làm được" thì phải có một lí do đúng cho tất cả các ván cùng một lúc.
+Vậy là ba ván, không ván nào ra $0$. Điều đó chứng minh được gì? Chẳng được gì cả. Nước đầu tiên có $45$ cách chọn hai số, nước thứ hai có $36$ cách, và ít dần cho đến nước cuối. Nhân tất cả lại thì có $2\,571\,912\,000$ ván khác nhau. Ai chơi mỗi phút một ván, suốt ngày đêm, sẽ cần chừng $4900$ năm. Danh sách những lần hỏng chỉ kể lại những gì chưa thành. Muốn nói "không ai làm được" thì phải có một lý do đúng cho tất cả các ván cùng một lúc.
 
 ## Điều mà viên phấn không chạm tới
 
@@ -39,7 +39,7 @@ Alice xếp bảy hạt đậu lên bàn, rồi xếp bốn hạt thành một h
 
 ![Hình 4. Bảy hạt đậu và bốn hạt đậu. Bốn đôi ra đi, ba hạt không có bạn chính là hiệu.](figs/04-vi.svg)
 
-Thế là tám hạt đã đi, tức là bốn đôi. Với hai số bất kì, gọi $a$ là số lớn hơn và $b$ là số nhỏ hơn. Trước nước đi, hai số góp vào tổng $a+b$. Sau nước đi, phần góp ấy là $a-b$.
+Thế là tám hạt đã đi, tức là bốn đôi. Với hai số bất kỳ, gọi $a$ là số lớn hơn và $b$ là số nhỏ hơn. Trước nước đi, hai số góp vào tổng $a+b$. Sau nước đi, phần góp ấy là $a-b$.
 
 $$
 (a+b)-(a-b)=2b
@@ -82,7 +82,7 @@ Bản đồ nhỏ bắt đầu với tổng $6$ và không bao giờ rời khỏ
 
 ## Điều mà bất biến không nói
 
-Oliver lập danh sách các số cuối cùng có thể gặp, gồm mọi số lẻ đến $9$, và khá hài lòng. Alice hỏi làm sao cậu biết số $9$ có thể xuất hiện. Cậu không biết. Tổng chỉ nói rằng $0$, $2$, $4$, $6$, $8$ và $10$ không thể xuất hiện. Về các số khác, tổng im lặng. Chưa có lí do để cấm một việc thì cũng chưa có nghĩa là đã có cách làm việc ấy.
+Oliver lập danh sách các số cuối cùng có thể gặp, gồm mọi số lẻ đến $9$, và khá hài lòng. Alice hỏi làm sao cậu biết số $9$ có thể xuất hiện. Cậu không biết. Tổng chỉ nói rằng $0$, $2$, $4$, $6$, $8$ và $10$ không thể xuất hiện. Về các số khác, tổng im lặng. Chưa có lý do để cấm một việc thì cũng chưa có nghĩa là đã có cách làm việc ấy.
 
 Vậy phải có người chỉ ra cách làm. Hãy giữ lại $10$ và $1$. Tám số kia ghép thành bốn cặp đứng cạnh nhau: $2$ và $3$, $4$ và $5$, $6$ và $7$, $8$ và $9$. Chúng cho bốn số $1$, bốn số này cho hai số $0$, và hai số này cho một số $0$. Bây giờ $10-1=9$, rồi $9-0=9$.
 
@@ -110,9 +110,9 @@ Làm sao nhận ra một bài toán đang cần bất biến? Các nước đi �
 
 ## Con đường đã đi
 
-Alice ghim lên tường, bên cạnh những lần thử hỏng, một mảnh giấy có hai hàng chữ: *Lúc đầu tổng là số lẻ, và mỗi nước đi lấy bớt một số chẵn. Vì thế số cuối cùng không bao giờ là 0.* Người giữ cốc đọc đi đọc lại, rồi tự tay nhấc chiếc cốc lên. Bên dưới chẳng có chiếc chìa khóa nào. "Chìa cắm sẵn trên cửa tủ từ sáng," ông nói. "Tôi chỉ muốn xem có ai mang đến cho tôi một lí do không."
+Alice ghim lên tường, bên cạnh những lần thử hỏng, một mảnh giấy có hai hàng chữ: *Lúc đầu tổng là số lẻ, và mỗi nước đi lấy bớt một số chẵn. Vì thế số cuối cùng không bao giờ là 0.* Người giữ cốc đọc đi đọc lại, rồi tự tay nhấc chiếc cốc lên. Bên dưới chẳng có chiếc chìa khóa nào. "Chìa cắm sẵn trên cửa tủ từ sáng," ông nói. "Tôi chỉ muốn xem có ai mang đến cho tôi một lý do không."
 
-![Hình 8. Từ ba ván hỏng đến một lí do, rồi đến câu trả lời trọn vẹn.](figs/08-vi.svg)
+![Hình 8. Từ ba ván hỏng đến một lý do, rồi đến câu trả lời trọn vẹn.](figs/08-vi.svg)
 
 ::: {.verse}
 **Mảnh giấy trên tường**
@@ -131,7 +131,7 @@ Trong lúc hai bạn ăn bánh, ông lấy thêm sáu chiếc cốc trên giá x
 
 > **Nếu thế ban đầu có một tính chất, và không nước đi hợp lệ nào làm mất tính chất ấy, thì mọi thế đến được đều có tính chất ấy. Vì vậy, một thế không có tính chất ấy thì không bao giờ đến được.**
 
-Trên tấm bảng, tính chất đó là "tổng là số lẻ". Viết bằng kí hiệu, với $a\ge b$ là hai số bị xóa:
+Trên tấm bảng, tính chất đó là "tổng là số lẻ". Viết bằng ký hiệu, với $a\ge b$ là hai số bị xóa:
 
 $$
 S_{\text{mới}}=S-(a+b)+(a-b)=S-2b
@@ -152,8 +152,8 @@ Câu trong khung chỉ dùng được theo một chiều. Một thế có tính 
 
 ## Thử nghĩ xem
 
-1. Trên bảng có các số từ $1$ đến $11$. Số cuối cùng có thể là $0$ không? Hãy đưa ra một lí do hoặc một cách làm.
-2. Trên một tấm bảng khác có ba số $2$, $5$ và $9$. Oliver nói rằng tổng là số chẵn, nên số cuối cùng có thể là bất kì số chẵn nào không quá $9$. Thật ra những số nào xuất hiện?
+1. Trên bảng có các số từ $1$ đến $11$. Số cuối cùng có thể là $0$ không? Hãy đưa ra một lý do hoặc một cách làm.
+2. Trên một tấm bảng khác có ba số $2$, $5$ và $9$. Oliver nói rằng tổng là số chẵn, nên số cuối cùng có thể là bất kỳ số chẵn nào không quá $9$. Thật ra những số nào xuất hiện?
 3. Alice đổi luật. Bây giờ người chơi viết *tổng* của hai số, chứ không viết hiệu. Nếu bắt đầu với các số từ $1$ đến $10$ thì số cuối cùng là bao nhiêu? Bất biến ở đây là gì?
 
 ::: {.answers}

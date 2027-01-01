@@ -151,6 +151,6 @@ Câu trong khung chỉ nói về chữ "không bao giờ". Nếu cả hai số �
 
 ## Ghi chú lịch sử
 
-**Một triết gia nói về những chiếc cốc.** Vào thế kỉ thứ nhất, nhà văn La Mã Seneca viết thư cho bạn là Lucilius, bàn về những trò chơi chữ nghe cứ như một chứng minh. Ông so sánh chúng với cốc và xúc xắc của người làm trò, những thứ làm ông thích thú chính vì mánh khóe. Rồi ông viết tiếp: hễ có người chỉ cho ông biết trò ấy làm thế nào thì ông hết hứng thú. Vậy là gần hai nghìn năm trước đã có người đứng quanh một chiếc bàn bày cốc. Với trò chơi của chúng ta thì có thể nghĩ ngược lại. Một trò khéo tay thì ở đâu cũng có, còn khi có người chỉ ra vì sao không thể làm được, trò ấy mới đáng kể thành chuyện.
+**Một triết gia nói về những chiếc cốc.** Vào thế kỷ thứ nhất, nhà văn La Mã Seneca viết thư cho bạn là Lucilius, bàn về những trò chơi chữ nghe cứ như một chứng minh. Ông so sánh chúng với cốc và xúc xắc của người làm trò, những thứ làm ông thích thú chính vì mánh khóe. Rồi ông viết tiếp: hễ có người chỉ cho ông biết trò ấy làm thế nào thì ông hết hứng thú. Vậy là gần hai nghìn năm trước đã có người đứng quanh một chiếc bàn bày cốc. Với trò chơi của chúng ta thì có thể nghĩ ngược lại. Một trò khéo tay thì ở đâu cũng có, còn khi có người chỉ ra vì sao không thể làm được, trò ấy mới đáng kể thành chuyện.
 
 *Nguồn: Seneca, Moral Letters to Lucilius, thư 45, bản dịch tiếng Anh của Richard M. Gummere, en.wikisource.org.*
