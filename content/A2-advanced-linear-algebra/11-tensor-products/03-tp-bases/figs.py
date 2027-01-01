@@ -8,7 +8,7 @@ GREEN, PLUM = '#398d76', '#8a5aa0'
 TEXT = {
     'en': dict(
         right='right bag', left='left bag', cross='cross check', side='side by side: 5 numbers', six='coupled: 6 tickets of single things',
-        start='sheet of the day', first='first pair', rest='second pair', layer=['layer 1', 'layer 2'], want='the box', have='made of two triples',
+        start='sheet of the day', first='first pair', rest='second pair', layer=['bolt 1: layer 1', 'bolt 2: layer 2'], nut='nut', washer='washer', want='the box', have='made of two triples',
         road=[('Rows', 'multiples of one list'), ('Cross check', 'is it one pair?'), ('One square each', 'a basis, size 2 · 3'),
               ('Take off pairs', 'one after the other'), ('Tensor rank', 'the least number'), ('Three trays', 'a box, and trouble')],
         titles=['A table 2, 4, 3, 6 with the list (1, 2) above it and 2 and 3 beside it, and the same table with two crossing lines and the products 12 and 12',
@@ -19,7 +19,7 @@ TEXT = {
                 'The road of the tale in six boxes']),
     'vi': dict(
         right='túi phải', left='túi trái', cross='phép thử chéo', side='đặt cạnh nhau: 5 con số', six='ghép lại: 6 tấm phiếu của từng món lẻ',
-        start='tờ cộng của ngày', first='cặp thứ nhất', rest='cặp thứ hai', layer=['lớp 1', 'lớp 2'], want='cái hộp', have='làm từ hai bộ ba',
+        start='tờ cộng cả ngày', first='cặp thứ nhất', rest='cặp thứ hai', layer=['bu lông 1: lớp 1', 'bu lông 2: lớp 2'], nut='đai ốc', washer='vòng đệm', want='cái hộp', have='làm từ hai bộ ba',
         road=[('Các hàng', 'bội của một bộ số'), ('Phép thử chéo', 'có phải một cặp?'), ('Mỗi tấm một ô', 'cơ sở, cỡ 2 · 3'),
               ('Gỡ từng cặp', 'hết cặp này đến cặp khác'), ('Hạng của tensor', 'số cặp ít nhất'), ('Ba khay', 'cái hộp và rắc rối')],
         titles=['Bảng 2, 4, 3, 6 với bộ số (1; 2) phía trên và 2, 3 bên cạnh, rồi cũng bảng ấy với hai đường chéo và hai tích 12, 12',
@@ -110,17 +110,23 @@ def peel(t, num):
     return s
 
 
-def cube(s, x0, box, num):
+def cube(s, x0, box, num, t):
+    """Layer 1 (i = 0) is in front, the nuts go down and the washers go to the right."""
     d, q = 118, 40
-    at = lambda i, j, k: (x0 + d * k + (1 - i) * 1.4 * q, 78 + d * j + i * q)  # noqa: E731
-    for i, colour in ((0, GREY), (1, INK)):
+    at = lambda i, j, k: (x0 + d * k + i * 1.4 * q, 92 + d * j + (1 - i) * q)  # noqa: E731
+    s.text(x0 + d / 2 + 1.4 * q, 62, t['layer'][1], ORANGE, size=14)
+    s.text(x0 + d + 28, 260, t['layer'][0], BLUE, 'start', 14)
+    for k in (0, 1):
+        s.text(at(0, k, 0)[0] - 26, at(0, k, 0)[1] + 5, f'{t["nut"]} {k + 1}', at='end', size=14)
+        s.text(at(0, 1, k)[0], 290, f'{t["washer"]} {k + 1}', size=14)
+    for i, colour in ((1, GREY), (0, INK)):
         c = [at(i, j, k) for j, k in ((0, 0), (0, 1), (1, 1), (1, 0))]
         s.poly(c, BLUE if i == 0 else ORANGE, colour, 1.5, .1)
         s.poly(c, 'none', colour, 1.8)
     for j in (0, 1):
         for k in (0, 1):
             s.line(*at(0, j, k), *at(1, j, k), GREY, 1.4, '4 4')
-    for (i, j, k), n in box.items():
+    for (i, j, k), n in sorted(box.items(), reverse=True):
         x, y = at(i, j, k)
         s.dot(x, y, INK, 20)
         s.dot(x, y, (BLUE, ORANGE)[i] if n == 1 else '#fff' if n == 0 else SAND, 18.5)
@@ -128,13 +134,11 @@ def cube(s, x0, box, num):
 
 
 def box(t, num):
-    s = Sheet(700, 300)
-    for x, b, name in ((70, BOX, 'want'), (430, near(F(1, 10)), 'have')):
-        s.text(x + 87, 30, t[name], bold=True)
-        cube(s, x, b, num)
-    s.line(350, 20, 350, 280, PALE, 1.5)
-    s.text(256, 136, t['layer'][0], BLUE, 'start', 15)
-    s.text(212, 270, t['layer'][1], ORANGE, 'start', 15)
+    s = Sheet(700, 306)
+    for x, b, name in ((84, BOX, 'want'), (442, near(F(1, 10)), 'have')):
+        s.text(x + 87, 28, t[name], bold=True)
+        cube(s, x, b, num, t)
+    s.line(350, 20, 350, 290, PALE, 1.5)
     return s
 
 
