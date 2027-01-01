@@ -123,7 +123,7 @@ Bà Sevlumma gạch dấu trừ đi, và phía dưới tờ phiếu còn đủ c
 | Hai trên hai vách, cân rồi cộng chung.
 :::
 
-Bây giờ các bạn đã có những thứ chờ một bước và những thứ chờ hai bước. Nhưng trên mảnh nhãn vẫn nằm đó với mấy chữ ít ỏi, ở giữa là chữ $d$ nhỏ. Từ thứ chờ một bước, nó làm ra thứ chờ hai bước. Nó lấy bước thứ hai ở đâu ra?
+Bây giờ các bạn đã có những thứ chờ một bước và những thứ chờ hai bước. Nhưng trên mảnh nhãn vẫn chỉ có mấy chữ ít ỏi, ở giữa là chữ $d$ nhỏ. Từ thứ chờ một bước, nó làm ra thứ chờ hai bước. Nó lấy bước thứ hai ở đâu ra?
 
 ## Bí mật toán học
 
