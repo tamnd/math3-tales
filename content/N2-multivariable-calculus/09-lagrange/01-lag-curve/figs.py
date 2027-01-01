@@ -229,7 +229,7 @@ def three(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 200)
+    s = Sheet(700, 214)
     s.road(t['road'])
     return s
 
