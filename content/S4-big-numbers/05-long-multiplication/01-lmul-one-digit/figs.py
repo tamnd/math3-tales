@@ -16,18 +16,18 @@ from flooring import PACKET, STICK, button, packet, paper, stick, tiles, written
 
 BOXES, EACH = 3, 246
 HUNDREDS, TENS, ONES = 2, 4, 6
-K, A = .78, 27                                                                     # the size of sticks and packets, and of a single tile
+K, A = 1.05, 22                                                                     # the size of sticks and packets, and of a single tile
 HOME = (307, 4)
 assert HUNDREDS * 100 + TENS * 10 + ONES == EACH and BOXES * ONES == 18 and BOXES * TENS + 1 == 13 and BOXES * HUNDREDS + 1 == 7
 assert BOXES * EACH == 738 and 738 - 628 == 110 and HOME[0] * HOME[1] == 1228
 
 TEXT = {
-    'en': dict(boxes='William, Alice and Oliver with three boxes; before them lie two packets, four sticks and six single tiles', singles='Three groups of six single tiles', stick='Eight single tiles on the floor, and William, whose cap lies on a stick of ten tiles',
+    'en': dict(boxes='William, Alice and Oliver with three boxes, the first one open and empty; before them lie two packets, four sticks and six single tiles', singles='Three groups of six single tiles', stick='Eight single tiles on the floor, and William, whose cap lies on a stick of ten tiles',
                high='Six packets, two sticks and eight tiles on the floor, a note with the number 628, and William, whose cap stands very high', tens='Twelve sticks in three groups of four, and one more stick beside the cap', sum='The written sum 246 times 3 is 738 with two small digits 1, and William with his cap flat on his head',
-               home='A note with 307 times 4, four rows of seven buttons, a cap and four paper strips'),
-    'vi': dict(boxes='Ông William, Alice và Oliver bên ba chiếc thùng; trước mặt là hai kiện, bốn bó và sáu viên gạch lẻ', singles='Ba nhóm gạch lẻ, mỗi nhóm sáu viên', stick='Tám viên gạch lẻ trên sàn, còn mũ ông William nằm trên một bó mười viên',
+               floor='Seven packets, three sticks and eight single tiles on the floor, and William with his cap flat on his head', home='A note with 307 times 4, four rows of seven buttons, a cap and four paper strips'),
+    'vi': dict(boxes='Ông William, Alice và Oliver bên ba chiếc thùng, thùng thứ nhất đã mở và rỗng; trước mặt là hai kiện, bốn bó và sáu viên gạch lẻ', singles='Ba nhóm gạch lẻ, mỗi nhóm sáu viên', stick='Tám viên gạch lẻ trên sàn, còn mũ ông William nằm trên một bó mười viên',
                high='Sáu kiện, hai bó và tám viên gạch trên sàn, mảnh giấy ghi số 628, còn mũ ông William đội cao chót vót', tens='Mười hai bó chia thành ba nhóm, mỗi nhóm bốn bó, và thêm một bó nữa cạnh chiếc mũ', sum='Phép nhân 246 nhân 3 bằng 738 đặt theo cột, có hai chữ số 1 viết nhỏ, và ông William đội mũ ngay ngắn',
-               home='Mảnh giấy ghi 307 nhân 4, bốn hàng khuy áo, mỗi hàng bảy chiếc, một chiếc mũ và bốn dải giấy'),
+               floor='Bảy kiện, ba bó và tám viên gạch lẻ trên sàn, ông William đội mũ ngay ngắn', home='Mảnh giấy ghi 307 nhân 4, bốn hàng khuy áo, mỗi hàng bảy chiếc, một chiếc mũ và bốn dải giấy'),
 }
 
 
@@ -39,12 +39,17 @@ def ground(s, colour='#dcbb8c'):
             s.line(u, y - 44, u, y, '#cda873', 1.6)
 
 
-def box(s, x, y):
-    """A box of tiles, 132 x 96. (x, y) is the middle of its lower edge."""
+def box(s, x, y, empty=False):
+    """A box for tiles, 132 x 96, with a tile on its label. (x, y) is the middle of its lower edge. empty: the lid is off, and one looks into it."""
+    if empty:
+        s.path(f'M{x - 66} {y - 96} L{x - 54} {y - 124} H{x + 54} L{x + 66} {y - 96} Z', fill='#5b4634', stroke=DARK, width=2.6)
+        s.path(f'M{x - 54} {y - 124} V{y - 98} M{x + 54} {y - 124} V{y - 98}', stroke='#3f3026', width=2)
+    else:
+        s.rect(x - 71, y - 110, 142, 16, '#b88c54', DARK, 2.6, r=3)
     s.rect(x - 66, y - 96, 132, 96, '#c79f68', DARK, 2.6, r=3)
     s.path(f'M{x - 66} {y - 64}h132 M{x - 66} {y - 32}h132', stroke=DARK, width=1.6)
     s.rect(x - 34, y - 62, 68, 32, CREAM, DARK, 1.8, r=4)
-    s.text(x, y - 38, EACH, size=24, bold=True)
+    tiles(s, [(x - 11, y - 57)], 22)
 
 
 def william(s, x, y, k, under=(), look=1, arm=-62):
@@ -62,15 +67,15 @@ def draw(lang, t, num):
     # 1: what is in a box
     s = Sheet(700, 430)
     room(s, None, 250, None)
-    for x in (232, 372, 512):
-        box(s, x, 268)
+    for i, x in enumerate((232, 376, 520)):
+        box(s, x, 268, empty=not i)
     william(s, 84, 330, 1.5, arm=10)
     s.add(kit.person('oliver', 664, 310, 1.35, -1, -62), kit.person('alice', 612, 400, 1.35, -1, -20))
     for i in range(HUNDREDS):
-        s.add(packet(216 + i * 106, 372, K))
+        s.add(packet(206 + i * 136, 378, K))
     for i in range(TENS):
-        s.add(stick(412, 372 - i * 15, K))
-    tiles(s, [(456 + (i % 3) * 32, 312 + (i // 3) * 32) for i in range(ONES)], A)
+        s.add(stick(446, 378 - i * 18, K))
+    tiles(s, [(490 + (i % 3) * 26, 328 + (i // 3) * 27) for i in range(ONES)], A)
     s.save('01', lang, t['boxes'])
 
     # 2: the singles of the three boxes
@@ -87,19 +92,19 @@ def draw(lang, t, num):
     s = Sheet(700, 400)
     room(s, None, 250, (560, 110))
     william(s, 190, 356, 1.75, ['stick'], arm=-30)
-    tiles(s, [(330 + (i % 4) * 46, 292 + (i // 4) * 42) for i in range(8)], 34)
+    tiles(s, [(340 + (i % 4) * 34, 296 + (i // 4) * 34) for i in range(8)], A)
     s.save('03', lang, t['stick'])
 
     # 4: all that lies on the floor, and a cap that is too high
     s = Sheet(700, 500)
     room(s, None, 300, None)
-    william(s, 86, 450, 1.75, ['stick', 'packet'], arm=-62)
-    s.add(kit.person('oliver', 360, 334, 1.35, 1, 52))
+    william(s, 92, 450, 1.75, ['stick', 'packet'], arm=-62)
+    s.add(kit.person('oliver', 360, 316, 1.35, 1, 52))
     for i in range(6):
-        s.add(packet(240 + (i % 3) * 102, 396 + (i // 3) * 64, K))
+        s.add(packet(238 + (i % 3) * 133, 396 + (i // 3) * 80, K))
     for i in range(2):
-        s.add(stick(526, 438 + i * 20, K))
-    tiles(s, [(558 + (i % 4) * 31, 404 + (i // 4) * 31) for i in range(8)], A)
+        s.add(stick(616, 394 + i * 20, K))
+    tiles(s, [(580 + (i % 4) * 26, 424 + (i // 4) * 27) for i in range(8)], A)
     paper(s, 420, 60, 190, 110, -3)
     s.text(515, 134, 628, size=52, bold=True)
     s.save('04', lang, t['high'])
@@ -124,7 +129,18 @@ def draw(lang, t, num):
     william(s, 560, 372, 1.75, look=-1, arm=30)
     s.save('06', lang, t['sum'])
 
-    # 7: at home
+    # 7: everything lies on the floor
+    s = Sheet(700, 420)
+    room(s, None, 200, None)
+    william(s, 76, 360, 1.75, arm=-20)
+    for i in range(7):
+        s.add(packet(212 + (i % 4) * 134, 288 + (i // 4) * 84, K))
+    for i in range(3):
+        s.add(stick(604, 312 + i * 18, K))
+    tiles(s, [(570 + (i % 4) * 26, 354 + (i // 4) * 26 - 2) for i in range(8)], A - 1)
+    s.save('07', lang, t['floor'])
+
+    # 8: at home
     s = Sheet(700, 340)
     s.rect(0, 0, 700, 340, '#dfe8d2')
     for i in range(28):
@@ -135,7 +151,7 @@ def draw(lang, t, num):
     for y in (158, 196, 234, 272):
         s.rect(556, y, 112, 28, GOLD, DARK, 2, r=3)
         s.text(612, y + 22, 10, size=20, bold=True)
-    s.save('07', lang, t['home'])
+    s.save('08', lang, t['home'])
 
 
 both(draw, TEXT)

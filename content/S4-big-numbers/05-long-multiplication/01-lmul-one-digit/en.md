@@ -1,7 +1,7 @@
 ---
 title: What William Keeps under His Cap
 form: 2
-quote: "I have carried many things in my life. Only one of them was a head."
+quote: "Most days there is only a head under me. Today there was a packet of tiles as well."
 by: "William's cap"
 ---
 
@@ -9,7 +9,9 @@ William builds walls and steps and floors. His cap lies flat on his head, like a
 
 Today three boxes of tiles stand before him, and all three hold the same. Alice and Oliver empty the first one. Ten tiles with a red string round them are a stick. Ten sticks are a packet. The rest are single tiles.
 
-![What was in the first box? Count the packets, the sticks and the single tiles.](figs/01-en.svg)
+![The first box is empty now. What was in it?](figs/01-en.svg)
+
+Two packets, four sticks and six tiles. That is two hundred and forty-six.
 
 How many tiles are in all three boxes? William multiplies, and Oliver has the pencil.
 
@@ -23,7 +25,7 @@ And the stick? It does not belong to the single tiles any more. It belongs to th
 
 ![Which things are on the floor now? Where is the stick?](figs/03-en.svg)
 
-Now it is the turn of the sticks. Three times four is twelve. Ten of them become a packet, and two stay. Oliver writes 2. The packet goes under the cap as well. From now on William does not nod.
+Now it is the turn of the sticks. Each box has four, and three times four is twelve. Ten of them become a packet, and two stay. Oliver writes 2. The packet goes under the cap as well. From now on William does not nod.
 
 Three times two packets is six. Oliver writes 6.
 
@@ -49,13 +51,15 @@ Six packets and one more are seven.
 
 "Then we would count it once for each box," says Alice. "But there is only one."
 
-That is so. The stick was tied from the single tiles of all three boxes, and nobody has three of it.
+The stick was tied from the single tiles of all three boxes, and nobody has three of it.
 
 Now William writes the sum on his board. He makes two small digits over the large ones.
 
 ![One small 1 was the stick, and the other was the packet. Which is which?](figs/06-en.svg)
 
-Seven hundred and thirty-eight tiles. The cap lies flat again.
+Seven hundred and thirty-eight tiles. And the cap lies flat again.
+
+![Can you find the 7, the 3 and the 8 of the sum on the floor?](figs/07-en.svg)
 
 William nods. He has wanted to do that for some time.
 
@@ -72,12 +76,12 @@ William nods. He has wanted to do that for some time.
 
 How much is 4 × 307? Take a sheet of paper, a pencil, 28 buttons, a real cap and some strips of paper. Write 10 on each strip.
 
-![Here are 307 and the 4. What will go under the cap?](figs/07-en.svg)
+![This is the sum, and these are its buttons. What will go under the cap?](figs/08-en.svg)
 
 1. Write 307 with the 4 under it, as in the picture. Lay 4 rows of 7 buttons.
 2. Change ten buttons for one strip, and do it again if you can. Write how many buttons are left. Put the strips on your head and the cap on top.
 3. Now come the tens. 307 has none, and four times nothing is nothing. Then look under the cap, and write what you find there.
-4. Now come the hundreds. Say four times three, and write it.
+4. Now come the hundreds. Four times three is twelve. No place is left after them, so you write the whole twelve: one thousand and two hundreds.
 
 Read your number aloud. Then put the buttons away, because they are not for small mouths. And leave real tiles on the floor: they are too heavy for a head.
 
@@ -100,12 +104,12 @@ This is called carrying. In 3 × 246 = 738 one carries 1 to the tens and 1 to th
 
 2. Three times five sticks is 15, but there are only 13. Two are not there, because he has counted one stick three times.
 
-3. No. The most that can come is 9 × 9 and 8 from the cap. That is 89, so 8 go under the cap again. It never gets more than 8.
+3. No. The largest digit is 9, and 9 × 9 is 81. So 8 go under the cap. At the next place the most is 81 and these 8. That is 89, and again 8 go under the cap. It never gets more than 8.
 :::
 
 ## For the grown-up
 
-**The idea.** The small digit over the column is a thing. Here it is ten tiles with a string round them, and it waits until its own kind has its turn. A child who knows this also knows why one begins with the ones, and why the waiting stick is added and not multiplied.
+**The idea.** The small digit over the column is a thing. Here it is ten tiles with a string round them, and it waits until its own kind has its turn. A child who knows this also knows why one begins with the ones, and why the waiting stick is added and not multiplied. Whoever keeps the small digit in the head and does not write it calculates just as well.
 
 **If it goes wrong.** Your child may forget the cap, as Oliver does in two columns. Or it may add the stick first and multiply then. Do not point at the mistake. Ask: "Where is the stick now?" or "How many of these sticks are there?"
 

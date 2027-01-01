@@ -1,15 +1,17 @@
 ---
 title: Dưới mũ ông William có gì?
 form: 2
-quote: "Cả đời tôi đội đủ thứ trên đời. Trong đó chỉ có một thứ là cái đầu."
+quote: "Ngày thường dưới tôi chỉ có mỗi cái đầu. Hôm nay còn thêm cả một kiện gạch."
 by: "Chiếc mũ của ông William"
 ---
 
 Ông William là thợ xây. Ông xây tường, xây bậc thềm, lát sàn. Chiếc mũ của ông nằm bẹp trên đầu, y như cái vung úp trên nồi.
 
-Hôm nay trước mặt ông có ba thùng gạch, thùng nào cũng như thùng nào. Alice và Oliver dỡ thùng thứ nhất. Mười viên gạch buộc một sợi dây đỏ là một bó. Mười bó là một kiện. Còn lại là mấy viên lẻ.
+Hôm nay trước mặt ông có ba thùng gạch lát sàn, thùng nào cũng như thùng nào. Alice và Oliver dỡ thùng thứ nhất. Mười viên gạch buộc một sợi dây đỏ là một bó. Mười bó là một kiện. Còn lại là mấy viên lẻ.
 
-![Thùng thứ nhất có những gì? Em đếm số kiện, số bó, rồi đếm số viên lẻ.](figs/01-vi.svg)
+![Thùng thứ nhất đã dỡ hết. Lúc nãy trong thùng có những gì?](figs/01-vi.svg)
+
+Hai kiện, bốn bó và sáu viên lẻ. Vậy là hai trăm bốn mươi sáu viên.
 
 Cả ba thùng có bao nhiêu viên gạch? Ông William nhân, còn Oliver cầm bút chì.
 
@@ -23,7 +25,7 @@ Thế còn bó gạch vừa buộc? Bó ấy không còn là gạch lẻ nữa, 
 
 ![Trên sàn bây giờ còn gì? Bó gạch đâu rồi?](figs/03-vi.svg)
 
-Giờ mới đến lượt các bó. Bốn nhân ba bằng mười hai. Mười bó gom thành một kiện, còn lại hai bó. Oliver viết số 2. Kiện gạch cũng chui xuống dưới mũ. Từ lúc ấy, ông William không gật đầu nữa.
+Giờ mới đến lượt các bó. Mỗi thùng có bốn bó, bốn nhân ba bằng mười hai. Mười bó gom thành một kiện, còn lại hai bó. Oliver viết số 2. Kiện gạch cũng chui xuống dưới mũ. Từ lúc ấy, ông William không gật đầu nữa.
 
 Hai kiện nhân ba bằng sáu kiện. Oliver viết số 6.
 
@@ -49,13 +51,15 @@ Sáu kiện, thêm một kiện nữa là bảy kiện.
 
 "Thế thì mỗi thùng cậu lại đếm bó ấy một lần," Alice nói. "Mà chỉ có một bó thôi."
 
-Đúng thế. Bó gạch ấy buộc từ gạch lẻ của cả ba thùng, làm gì có đến ba bó như vậy.
+Bó gạch ấy buộc từ gạch lẻ của cả ba thùng, làm gì có đến ba bó như vậy.
 
 Bây giờ ông William đặt tính lên bảng. Ông viết thêm hai chữ số nho nhỏ ở phía trên.
 
 ![Một số 1 nho nhỏ là bó gạch, số 1 kia là kiện gạch. Số nào là bó, số nào là kiện?](figs/06-vi.svg)
 
 Bảy trăm ba mươi tám viên gạch. Chiếc mũ lại nằm bẹp như cũ.
+
+![Em tìm trên sàn xem đâu là 7, đâu là 3, đâu là 8 của kết quả?](figs/07-vi.svg)
 
 Ông William gật đầu. Ông muốn gật từ nãy đến giờ.
 
@@ -72,20 +76,20 @@ Bảy trăm ba mươi tám viên gạch. Chiếc mũ lại nằm bẹp như cũ.
 
 307 × 4 bằng bao nhiêu? Em lấy một tờ giấy, bút chì, 28 chiếc khuy áo, một chiếc mũ thật và mấy dải giấy. Trên mỗi dải, em viết số 10.
 
-![Đây là 307 và 4. Lát nữa dưới mũ sẽ có gì?](figs/07-vi.svg)
+![Đây là phép tính, còn đây là khuy áo của phép tính ấy. Lát nữa dưới mũ sẽ có gì?](figs/08-vi.svg)
 
 1. Đặt tính như trong hình: viết 307, rồi viết 4 thẳng dưới số 7. Xếp khuy thành 4 hàng, mỗi hàng 7 chiếc.
 2. Cứ mười chiếc khuy thì đổi lấy một dải giấy. Đổi đến khi không đổi được nữa. Viết số khuy còn lại. Đặt các dải giấy lên đầu rồi đội mũ lên trên.
 3. Đến hàng chục. Số 307 không có chục nào, mà 0 nhân 4 vẫn bằng 0. Rồi em ngó dưới mũ, có gì thì viết nấy.
-4. Đến hàng trăm. Em đọc 3 nhân 4, rồi viết kết quả.
+4. Đến hàng trăm. 3 nhân 4 bằng 12. Phía trước không còn hàng nào nữa, nên em viết cả số 12: một nghìn và hai trăm.
 
 Em đọc to số của em lên. Xong thì cất khuy đi, kẻo em bé nhặt bỏ vào miệng. Còn gạch thật thì cứ để dưới đất: nặng lắm, không đội được đâu.
 
 ## Bí mật toán học
 
-> Mười cái nhỏ gom thành một cái lớn. Cái lớn ấy đợi các cái lớn khác nhân xong, rồi mới được cộng vào, và chỉ cộng một lần.
+> Mười cái nhỏ gom thành một cái lớn. Cái lớn ấy phải đợi. Hàng lớn nhân xong, ta mới cộng thêm vào, và chỉ cộng một lần.
 
-Ở trường, ta gọi đó là nhớ. Khi đặt tính rồi tính 246 × 3 = 738, ta nhớ 1 sang hàng chục, rồi nhớ 1 sang hàng trăm.
+Ở trường, ta gọi đó là nhớ. Khi đặt tính 246 × 3, ta nhớ 1 sang hàng chục, rồi nhớ 1 sang hàng trăm. Kết quả là 738.
 
 ## Thử nghĩ xem
 
@@ -100,12 +104,12 @@ Em đọc to số của em lên. Xong thì cất khuy đi, kẻo em bé nhặt b
 
 2. Năm bó nhân ba bằng 15 bó, mà thật ra chỉ có 13 bó. Hai bó không có thật, vì cậu đã đếm một bó đến ba lần.
 
-3. Không. Nhiều nhất là 9 × 9, cộng thêm 8 bó dưới mũ, được 89. Vậy lại là 8 chui xuống dưới mũ. Không bao giờ quá 8.
+3. Không. Chữ số lớn nhất là 9, mà 9 × 9 bằng 81, nên 8 bó chui xuống dưới mũ. Sang hàng sau, nhiều nhất là 81 cộng với 8 ấy, được 89. Thế là dưới mũ lại có 8. Không bao giờ quá 8.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Chữ số nho nhỏ viết ở trên là một vật có thật. Ở đây, đó là mười viên gạch buộc dây, nằm đợi đến lượt hàng của mình. Bé hiểu điều này thì cũng hiểu vì sao phải tính từ hàng đơn vị, và vì sao số nhớ thì cộng vào chứ không đem nhân.
+**Ý chính.** Chữ số nho nhỏ viết ở trên là một vật có thật. Ở đây, đó là mười viên gạch buộc dây, nằm đợi đến lượt hàng của mình. Bé hiểu điều này thì cũng hiểu vì sao phải tính từ hàng đơn vị, và vì sao số nhớ thì cộng vào chứ không đem nhân. Trong truyện, sáu viên một thùng, ba thùng, nên đọc là "sáu nhân ba". Khi đặt tính ở trường, bé đọc "3 nhân 6 bằng 18, viết 8 nhớ 1". Kết quả như nhau. Bé nhớ trong đầu, không viết số 1 nhỏ ra, cũng được.
 
 **Khi bé nhầm.** Bé có thể quên số nhớ, như Oliver quên ở cả hai hàng. Bé cũng có thể cộng số nhớ trước rồi mới nhân. Đừng chỉ ngay vào chỗ sai. Hãy hỏi: "Bó gạch bây giờ ở đâu?" hoặc "Có mấy bó như thế?"
 
@@ -113,6 +117,6 @@ Em đọc to số của em lên. Xong thì cất khuy đi, kẻo em bé nhặt b
 
 ## Ghi chú lịch sử
 
-**Nhớ trong tay.** Ngày xưa, ông Leonardo ở thành Pisa, còn gọi là Fibonacci, viết một quyển sách dày về cách tính toán. Đó là năm 1202. Ông không có chiếc mũ nào cho những số phải đợi. Sách của ông bảo giữ chúng trong bàn tay trái, và đó là giữ thật: các ngón của bàn tay ấy co lại, mỗi kiểu co là một số. Tay phải thì rảnh để viết.
+**Nhớ trong tay.** Ngày xưa, ông Leonardo ở thành Pisa, còn gọi là Fibonacci, viết một quyển sách dày về cách tính toán. Đó là năm 1202. Ông không giấu số nhớ dưới mũ. Theo sách của ông, số nhớ nằm trong bàn tay trái: các ngón của bàn tay ấy co lại, mỗi kiểu co là một số. Tay phải thì rảnh để viết.
 
-*Nguồn: Serafina Cuomo, bài giới thiệu sách "Fibonacci's Liber abaci", Aestimatio 1 (2004), ircps.org; Đại học Truman State, "Fibonacci Liber Abbaci", rharriso.sites.truman.edu, đều mở ngày 1 tháng 1 năm 2027.*
+*Nguồn: Serafina Cuomo, bài điểm sách "Fibonacci's Liber abaci", Aestimatio 1 (2004), ircps.org; Đại học Truman State, "Fibonacci Liber Abbaci", rharriso.sites.truman.edu, đều mở ngày 1 tháng 1 năm 2027.*
