@@ -123,5 +123,9 @@ if __name__ == '__main__':
     assert all(.089 < max(saw(x * pi / 4000, m) - (pi - x * pi / 4000) / 2 for x in range(1, 2000)) / pi < .09 for m in (10, 40, 80))
     assert [round(squares(m), 4) for m in (1, 2, 3, 10)] == [.5, .625, .6806, .7749] and squares(5000) < pi ** 2 / 12 < squares(5000) + .0002
     assert round(pi ** 2 / 12, 4) == .8225
+    # the heights on Figure 5, and the peak above the saw
+    high, at = max((saw(x * pi / 2000, 10), x * pi / 2000) for x in range(1, 2000))
+    assert (round(high, 2), round((pi - at) / 2, 2), round(pi / 2, 2)) == (1.71, 1.43, 1.57)
+    assert all(round(max(saw(x * pi / 4000, m) - (pi - x * pi / 4000) / 2 for x in range(1, 2000)), 2) == .28 for m in (10, 40, 80))
     assert 1024 ** 2 == 1048576 and 1024 * log2(1024) == 10240
     print('ok')

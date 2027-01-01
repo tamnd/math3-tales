@@ -8,13 +8,13 @@ TEXT = {
     'en': dict(
         t1='Four boxes with four dials: the hand turns by 0, 1, 2 or 3 quarters for each stroke', rings=('4 strokes', '8 strokes', '8 strokes'), turn=('1/4 turn each', '1/8 turn each', '3/8 turn each'), t2='Three walks with equal steps and equal turns, each of them closed',
         parts=('the noise', 'k = 0', 'k = 1 and 3', 'k = 2'), t3='The noise 1, 2, 3, 4 as the sum of three rows of bars', old='the noise', new='without k = 2', t4='The noise and the noise without the part of k = 2',
-        waves=('1 wave', '3 waves', '10 waves'), t5='The saw and the sums of its first 1, 3 and 10 sines', whole='the square of the whole saw', upto='added up to k', t6='Steps that come closer to the height 0.8225',
-        road=[('Four strokes', '1, 2, 3, 4'), ('Rods that turn', '0 to 3 quarters'), ('Equal steps', 'the ring closes'), ('Four parts', '25 + 2 + 1 + 2 = 30'), ('One part less', 'the squares say the cost'), ('The hum', 'waves without end')], t7='The steps of the tale'),
+        waves=('1 wave', '3 waves', '10 waves'), t5='The saw and the sums of its first 1, 3 and 10 sines', whole='the average of g(t)²', upto='added up to k', t6='Steps that come closer to the height 0.8225',
+        road=[('Four strokes', '1, 2, 3, 4'), ('Rods that turn', '0 to 3 quarters'), ('Equal steps', 'the ring closes'), ('Four parts', '25 + 2 + 1 + 2 = 30'), ('One part less', 'the squares say the cost'), ('The hum', 'infinitely many waves')], t7='The steps of the tale'),
     'vi': dict(
         t1='Bốn chiếc hộp bốn mặt số: sau mỗi tiếng gõ kim quay 0, 1, 2 hoặc 3 góc vuông', rings=('4 tiếng gõ', '8 tiếng gõ', '8 tiếng gõ'), turn=('mỗi lần 1/4 vòng', 'mỗi lần 1/8 vòng', 'mỗi lần 3/8 vòng'), t2='Ba đường đi bước đều, rẽ đều, đường nào cũng khép lại',
         parts=('tiếng ồn', 'k = 0', 'k = 1 và 3', 'k = 2'), t3='Tiếng ồn 1, 2, 3, 4 là tổng của ba hàng cột', old='tiếng ồn', new='đã bỏ k = 2', t4='Tiếng ồn, và tiếng ồn đã bỏ phần k = 2',
-        waves=('1 sóng', '3 sóng', '10 sóng'), t5='Răng cưa và tổng của 1, 3 và 10 hàm sin đầu tiên', whole='bình phương của cả răng cưa', upto='cộng đến k', t6='Những bậc thang đến gần độ cao 0,8225',
-        road=[('Bốn tiếng gõ', '1, 2, 3, 4'), ('Thanh đo biết quay', '0 đến 3 góc vuông'), ('Bước đều', 'vòng khép lại'), ('Bốn phần', '25 + 2 + 1 + 2 = 30'), ('Bỏ bớt một phần', 'biết trước mất bao nhiêu'), ('Tiếng ù', 'sóng nối sóng')], t7='Các bước của câu chuyện'),
+        waves=('1 sóng', '3 sóng', '10 sóng'), t5='Răng cưa và tổng của 1, 3 và 10 hàm sin đầu tiên', whole='trung bình của g(t)²', upto='cộng đến k', t6='Những bậc thang đến gần độ cao 0,8225',
+        road=[('Bốn tiếng gõ', '1, 2, 3, 4'), ('Thanh đo biết quay', '0 đến 3 góc vuông'), ('Bước đều', 'vòng khép lại'), ('Bốn phần', '25 + 2 + 1 + 2 = 30'), ('Bỏ bớt một phần', 'biết trước mất bao nhiêu'), ('Tiếng ù', 'vô số sóng')], t7='Các bước của câu chuyện'),
 }
 
 
@@ -105,13 +105,20 @@ def draw(lang, t, num):
     # 5: the saw and its waves
     s = Sheet(700, 250)
     for j, n in enumerate((1, 3, 10)):
-        x0, wide, y0, unit = 16 + j * 230, 208, 100, 42
-        s.line(x0, y0, x0 + wide, y0, PALE, 1.5)
+        x0, wide, y0, unit = 56 + j * 218, 196, 100, 42
+        for high in (pi / 2, 0, -pi / 2):
+            s.line(x0, y0 - high * unit, x0 + wide, y0 - high * unit, PALE, 1.5)
+            if not j:
+                s.text(x0 - 7, y0 - high * unit + 5, num(high, 2) if high else '0', at='end', size=14)
         for turn in (0, 1):
             left = x0 + turn * wide / 2
             s.line(left, y0 - pi / 2 * unit, left + wide / 2, y0 + pi / 2 * unit, ORANGE, 3)
         s.line(x0 + wide / 2, y0 - pi / 2 * unit, x0 + wide / 2, y0 + pi / 2 * unit, ORANGE, 1.5, dash='4 4')
         s.curve([(x0 + wide * k / 400, y0 - saw(4 * pi * k / 400, n) * unit) for k in range(401)], BLUE, 2.5)
+        if n == 10:
+            peak = max(saw(x * pi / 2000, n) for x in range(1, 2000))
+            s.line(x0, y0 - peak * unit, x0 + wide, y0 - peak * unit, INK, 1.5, dash='3 4')
+            s.text(x0 + wide * .75, y0 - peak * unit - 6, num(peak, 2), size=14, bold=True)
         for part, words in ((0, '0'), (.5, '2π'), (1, '4π')):
             s.text(x0 + wide * part, 186, words, at=('start', 'middle', 'end')[int(2 * part)], size=14)
         s.text(x0 + wide / 2, 216, t['waves'][j], bold=True)
