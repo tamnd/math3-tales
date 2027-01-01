@@ -1,238 +1,184 @@
 ---
-title: Three Colours of Lizard
+title: When Two Lizards Meet
+form: 2
+quote: "I was red at breakfast, blue at lunch, and by tea time I had stopped buying scarves."
+by: "A lizard from the warm end of the box"
 ---
 
-::: sofar
-**The story so far.** It is the second evening of the Contest Arcade. In the old tea room stand seven great cups, and one may turn only two at a time. Alice and Oliver know now why nobody will make them all stand: the number of cups upside down is odd, and it stays odd. Alice keeps a list of such things. It is called *What stays*, and so far everything on it goes by twos. Now it is eight, and a lizard is sitting on her notebook. It is crimson, and a moment ago it was brown.
+Two lizards who meet on a narrow stone are in a difficult position, above all if they are polite. Let one of them be red and the other yellow. Neither wants to keep a colour that the other one has not got. So they bow, and when they look up again both are blue. They live in a large glass box with warm sand, and the box belongs to the man with the cups, who keeps his tea things round it, for the lizards like the warmth of the kettle and he likes the company. Beside it, since spring, a painter has been sitting on a folding chair. He has been promised a picture of the whole family for the front of the biscuit tin, but he has only one tube of paint left. "I shall begin," he told Alice and Oliver, "on the day when they are all the same colour."
+
+On that morning there were $13$ red lizards, $15$ yellow ones and $17$ blue ones. Would he ever open his tube?
+
+## The rule of politeness
+
+If two lizards of different colours meet, both of them take the third colour. If two of the same colour meet, they nod, and nothing happens. No other lizard changes, none goes away, and $13+15+17=45$ stays as it is. Is there an order of meetings after which all $45$ have the same colour?
+
+![Figure 1. The box in the morning: 13 red, 15 yellow and 17 blue lizards.](figs/01-en.svg)
+
+![Figure 2. What a meeting does. Two lizards of different colours meet, and both take the third colour. The numbers below, in the order red, yellow, blue, show what becomes of 13, 15 and 17.](figs/02-en.svg)
+
+You can play this with buttons or beans of three kinds, and it is best to begin with fewer than forty-five. But keep in mind that we are asking for a box with $13$, $15$ and $17$. Try it on paper: you only need three numbers, and at each meeting two of them go down by $1$ and the third goes up by $2$.
+
+Oliver had a plan, and it was a good one. If there are once as many red ones as yellow ones, then these two colours meet, one red with one yellow each time, until none are left of either. Then everything is blue. So he only had to make two of the three numbers equal. Look at what he wrote down.
+
+| Who meets | Red | Yellow | Blue | Yellow minus red | Blue minus yellow | Blue minus red |
+|---|---:|---:|---:|---:|---:|---:|
+| the start | $13$ | $15$ | $17$ | $2$ | $2$ | $4$ |
+| red and blue | $12$ | $17$ | $16$ | $5$ | $-1$ | $4$ |
+| yellow and blue | $14$ | $16$ | $15$ | $2$ | $-1$ | $1$ |
+| red and yellow | $13$ | $15$ | $17$ | $2$ | $2$ | $4$ |
+
+Twice only $1$ was missing. "Just one!" whispered the painter, with the cap of the tube already in his hand. But after the third meeting everything was as it had been at breakfast, and he screwed the cap on again.
+
+## Even and odd have nothing to say
+
+Alice first tried what often helps with such games, the question of even and odd. At the start all three numbers are odd. In the picture of the painter they are $45$, $0$ and $0$, so one is odd and two are even. Then she let one yellow lizard meet a blue one, and both turned red. That made $15$ red, $14$ yellow and $16$ blue ones: one odd number and two even ones. That is the same pattern as in the finished picture.
+
+So even and odd have no objection. That does not mean that it works. It only means that this question was too coarse. Alice looked at the gaps in Oliver's table again: $2,5,2,2$. Then $2,-1,-1,2$. Then $4,4,1,4$. Each gap either stays or jumps by exactly $3$. Here *three* is at work, and not two.
+
+## Three chairs in a ring
+
+Divide each of the three numbers by $3$ and look only at what is left over, the **remainder**. For $13$ it is $1$, for $15$ it is $0$, for $17$ it is $2$. Think of three chairs in a ring with the numbers $0$, $1$ and $2$. Each colour sits on the chair of its remainder. Red sits on $1$, yellow on $0$, blue on $2$. Three colours, three different chairs.
+
+What does a meeting do? A colour that loses one lizard moves back by one chair. The colour that gains two moves forward by two chairs. But in a ring of three chairs, two forward is the same as one back!
+
+![Figure 3. One meeting of red and blue. Red and blue go one chair back, yellow goes two chairs forward, and all three have moved on in the same way.](figs/03-en.svg)
+
+So it makes no difference who meets. Here are the three kinds of meetings, with the remainders that they make out of $1,0,2$.
+
+| Who meets | Red, yellow, blue change by | Remainders before | Remainders after |
+|---|---|---|---|
+| red and yellow | $-1$, $-1$, $+2$ | $1,0,2$ | $0,2,1$ |
+| red and blue | $-1$, $+2$, $-1$ | $1,0,2$ | $0,2,1$ |
+| yellow and blue | $+2$, $-1$, $-1$ | $1,0,2$ | $0,2,1$ |
+
+At each meeting all three colours move back by one chair, together. Colours that sat on three different chairs sit on three different chairs again.
+
+![Figure 4. The chairs at the start and after the next meetings. R, Y and B stand for red, yellow and blue. After three meetings each colour is back on its first chair.](figs/04-en.svg)
+
+And the painter's picture? There one colour has $45$ lizards and the others have $0$. All three numbers can be divided by $3$, so all three colours would have to sit on chair $0$. From three different chairs they never come to one chair. The forty-five lizards will never all be alike, and the painter may fold up his chair.
+
+![Figure 5. What the painter needs, and what he gets. On the left all three colours sit on chair 0, on the right they sit on three different chairs.](figs/05-en.svg)
+
+A thing that no allowed move changes is called an **invariant**. Here the chairs themselves change at each meeting. The invariant is that they are three different chairs.
+
+::: {.verse}
+**The Polite Lizards**
+
+| A red one met a yellow one,
+|     They bowed, and both turned blue.
+| And when the courtesies were done,
+|     The blue were more by two.
+|
+| Now lay in threes what you have there:
+|     Plus two is minus one.
+| Three dancers on a three-step stair
+|     Go down, and round they run.
+|
+| All take one step, and none may wait,
+|     So none will reach his brother,
+| And so, however long or late,
+|     They never match each other.
 :::
 
-The lizard did not want to come off the notebook. When Alice pushed it, it held on more tightly and smiled.
+## One lizard more
 
-"She likes paper," said somebody. "Just wait until it gets cold for her."
+While Alice was still writing down the last line, something moved in the sand. An egg had opened, and a small red lizard climbed out and nodded to everybody. Now there were $14$ red, $15$ yellow and $17$ blue ones.
 
-Behind the stove, where it was warmest, stood a small woman in a green shawl. A grey lizard sat on her shoulder. And the wall behind her was full of them. They sat on the warm bricks, grey ones and brown ones and crimson ones, and they all looked at the one on the notebook.
+The remainders are $2$, $0$ and $2$. Red and blue share a chair, and they will share one for ever. So the remainders have no objection to an all-yellow box. But do we know then that it works? No. Somebody must show the meetings. A yellow one meets a blue one, and that makes $16$ red, $14$ yellow and $16$ blue. Now there are as many red ones as blue ones. They meet two by two, sixteen times, and the whole family is yellow.
 
-"Do they bite?" asked Oliver.
+![Figure 6. With one red lizard more: 14, 15, 17, then 16, 14, 16, and after sixteen more meetings 0, 46, 0.](figs/06-en.svg)
 
-"They're much too polite for that," said the keeper. "Look."
+The same happens in a small box with $4$ red, $5$ yellow and $7$ blue lizards. The remainders are $1$, $2$ and $1$, and they forbid nothing for yellow. Yellow meets blue, which makes $6,4,6$, and after six more meetings there are $0,16,0$. That is seven meetings in all. Take sixteen buttons and do it.
 
-She took the crimson one from the notebook and put it on the wall in front of a brown one. The two looked at each other. It seemed as if each of them had noticed that it had come in the wrong coat. The crimson ran out of the one, and the brown ran out of the other, and then they were both grey.
+Does it always work when two remainders are equal? Somebody has gone through all boxes with at most $30$ lizards in which at least two colours live. In each of them a colour could win exactly when the two others had the same remainder. For larger boxes this is no proof, but it is a good reason to look for one.
 
-"That's how they are," said the keeper. "When two meet and don't wear the same colour, they both change into the third one. When they do wear the same, nothing happens. They can't do anything else."
+## Which number does one ask?
 
-She counted, and she wrote it on the stove pipe with a piece of chalk, as she did every evening. *13 grey, 15 brown, 17 crimson.*
+With cups that are turned two at a time one asks for even and odd, and with the lizards for threes. How does one know? One looks at the changes. Write down what one move can do to a number, and look for a divisor by which all these changes leave the same remainder. If that remainder is $0$, then the number itself keeps its remainder for ever. If it is another one, then all the numbers go on together, like the three colours.
 
-"I'd like to see them all alike," she said. "Only once. All grey or all brown or all crimson, I don't mind which. There were forty-five of them when I came to the pier, and that was eleven years ago." Over the wall hung a lamp with a red shade, and it had a brown label like the others. "Whoever can do it gets the lamp. And you don't pay with coppers here. You only pay with patience."
+| The move | A number changes by | One divides by |
+|---|---|---:|
+| turn two cups | $+2$, $0$ or $-2$ | $2$ |
+| two lizards meet | $-1$ or $+2$ | $3$ |
+| tear one piece of paper into four | $+3$ | $3$ |
+| take four or five sweets out of a bag | $-4$ or $-5$ | only $1$ fits |
 
-"Patience I've got," said Oliver.
+From $-1$ up to $+2$ it is $3$, and so $3$ is the divisor for the lizards. In the last row the two changes are only $1$ apart. There the remainders say nothing, and one needs another idea.
 
-![Figure 1. The warm wall behind the stove. The grey lizards are plain, the brown ones have a stripe, and the crimson ones have dots.](figs/3-wall.svg)
+The third row can be tried at once. Take a sheet of paper and tear it into four pieces. Take any one of the pieces and tear it into four, and so on. Can you get exactly $100$ pieces? And $50$? Each time there are three pieces more, for one goes and four come. Begin with $1$, and the remainder by $3$ is $1$ for ever. Now $50=3\cdot16+2$ has the remainder $2$, so $50$ never comes. But $100=1+3\cdot33$, and after $33$ tearings you have them, and the floor to sweep as well.
 
-## Forty-four
+![Figure 7. Torn paper. There are 1, 4, 7, 10 pieces, and each of these numbers lies on the row with the remainder 1.](figs/07-en.svg)
 
-This time Oliver thought first. "Grey and brown make crimson," he said. "So I let the grey ones meet the brown ones, until there aren't any more."
+## The road so far
 
-He pushed them nose to nose with the tip of his finger, always one grey and one brown, and they did not mind at all. He did this twelve times. Then there was one grey lizard left, and three brown ones, and the rest of the wall was red.
+The painter found that his tube was a yellow one. He bowed to the smallest lizard of all, who had made the whole picture possible by being late for breakfast. The lizard did not know what to do, and bowed too.
 
-"That's too many brown ones," said Oliver. He let a brown one meet a crimson one, and he got two grey ones for it. Three grey, two brown. He let grey and brown meet, and once more. The people came over from the small tables.
+![Figure 8. From even and odd to three chairs, and from a never to a picture.](figs/08-en.svg)
 
-Then it became quiet behind the stove. On the whole wall there was no brown lizard any more. There were forty-four crimson ones and a single grey one.
+::: {.verse}
+**Whom to Ask**
 
-"Forty-four!" whispered the man with the chips. "Only one more!"
+| Ask two, and two has nought to say.
+|     Ask three, and three speaks out.
+| How does one choose? One looks which way
+|     The counts get pushed about.
+|
+| Down one, down one, and up by two:
+|     From lowest push to top
+| Is three. So three's the man for you,
+|     And there the guesses stop.
+:::
 
-The grey one looked about. Whom could it meet? There was nobody there who was not crimson. So it went to the nearest one, very politely, and both of them turned brown.
-
-"Oh," said the crowd.
-
-Now there were two brown ones. One of them met a crimson one, and both turned grey. One of these met the brown one that was left, and both turned crimson. And there they sat: forty-four crimson ones and a single grey one.
-
-"Only one more!" whispered the man with the chips.
-
-Oliver went round like this three times. Then he let his hand drop.
-
-The keeper nodded, and she pointed to the stove pipe. There it stood in old chalk, one below the other. *44 and 1. 44 and 1. 44 and 1.* "I've often been there," she said. "I always thought that I must have been too quick at the end."
-
-![Figure 2. Oliver walks in a ring. The arrows are meetings, and after three of them he is back at the 44.](figs/3-ring.svg)
-
-## Three to a brick
-
-"Odd, odd, odd," said Alice. She had her list on her knees. "Then two of them meet, and it's even, even, odd. So that doesn't stay." She crossed something out. "This isn't about twos."
-
-Oliver did not answer. He sat in front of the wall with his chin in his hands. "They're sitting all over the place," he said after a time, and he began to tidy them up. He did it only to have something to do. The bricks were just long enough for three lizards, and so he sat them three to a brick, first all the grey ones, then the brown ones below, and then the crimson ones.
-
-The grey ones filled four bricks, and one was over. The brown ones filled five bricks, and none was over. The crimson ones filled five bricks, and two were over.
-
-"One, none, two," said Oliver. "How neat."
-
-He let a grey one meet a brown one, because he wanted to see what would become of it. The single grey one was gone from its brick. On the last brown brick a place was empty, and two were sitting there. And two new ones came to the two crimson ones, and that was a full brick and one over.
-
-"None, two, one," said Alice, and she wrote it down.
-
-He took a brown one and a crimson one. "Two, one, none." He took a grey one and a crimson one. "One, none, two. Now we're back at the beginning."
-
-![Figure 3. Three to a brick. Above is the wall as it was, and below it is the wall after a grey and a brown lizard have met. The rings show how many are over.](figs/3-threes.svg)
-
-Look at what Alice has written: *one, none, two*, then *none, two, one*, then *two, one, none*. And now think of a wall on which all are crimson. What would she have to write then?
-
-"There'd be no grey ones," said Oliver slowly. "And no brown ones. That's none over, and again none over. Twice the same." He looked at the list. "And I've never got twice the same. I've always got one of each."
-
-"But *why*?" said Alice. "You can take any two you like."
-
-Oliver fetched a round tray from the stove, and three teacups. He put them on the rim, one here, one there and one there.
-
-"The one who goes away," he said, "that's one step back. One over, none over. That's easy. And the colour that gets two new ones?" He tried it on the bricks. "If one is over and two come, the brick is full. So it's none. If two are over and two come, it's one. If none is over and two come, it's two." He stopped. "But that's a step back too! Two more is the same as one fewer!"
-
-"So all three go one step back," said Alice. "Whoever meets."
-
-"All three, and all at the same time." Oliver turned the tray, and the three cups went round with it. "I can turn it as often as I like. No cup ever catches up with another."
-
-The keeper had been listening, with one hand on the lizard on her shoulder.
-
-"Then it isn't patience," she said.
-
-"No," said Oliver. "I'm sorry."
-
-"Eleven years," said the keeper. For a time she looked at the wall. "Do you know, I'm glad. I always thought it was my fault."
-
-## The stone
-
-She sat down on the coal box. Beside her stood a bowl of warm ash, and in the ash lay an egg.
-
-"Since Easter," she said, when she saw that Alice was looking at it. "Everybody tells me that it's a stone by now."
-
-*Tock*, said the stone.
-
-A crack went round it. Then came a nose, and after the nose came a very small smile, and then a whole lizard sat in the ash, wet and surprised. It was grey.
-
-"Fourteen," said Alice.
-
-Oliver looked at the little one. He looked at the wall. "Fourteen," he said. "Then two are over. Two, none, two." And then he was so loud that the cat went under the table. "Two, none, *two*! The grey ones and the crimson ones have the same! They're sitting in the same place on the tray! They go round together, and so they can both be none at the same time! It won't be crimson. It can't ever be crimson. But it can be *brown*!"
-
-"But there are fourteen of the one and seventeen of the other," said Alice. "If they go away in pairs, then three crimson ones are left over."
-
-That was true. They thought about it, and it was Alice who took a brown one and a crimson one from the wall and put them nose to nose. Both turned grey. "Sixteen," she said. "And sixteen."
-
-After that it went quickly. Grey met crimson, and both were brown, five times, ten times, fifteen times, and the crowd counted with them. Then the little one from the ash was the only grey one left.
-
-"And where's the last crimson one?" asked Oliver.
-
-It was not on the wall. It was not under the stove either, and it was not on the notebook. It took them some time to see it, because nobody had thought of looking there. By the window the champion was sitting behind the cold tea. The stick leaned against the wall. In the crook of the white sleeve lay the crimson lizard, and it was asleep. It must have been there for a good while.
-
-The champion looked at the children, and then at the wall. Then the champion got up, as slowly as one does when somebody is asleep on one's arm, and came over to the stove, and held out the white sleeve to Alice. The little grey one climbed up. The two looked at each other.
-
-And then there were two brown lizards on the sleeve.
-
-"Forty-six," said the champion. That was all that anybody heard from the champion in this hour.
-
-The keeper stood in front of her wall. She looked for a long time, and then she began to laugh, so much that the shawl slipped from her shoulders.
-
-"But I can't see them!" she said.
-
-It was true. The bricks were brown, and the lizards were brown, and on the whole warm wall there was nothing to be seen but eyes.
-
-![Figure 4. All 46 are brown. Look at the wall, and then at the sleeve.](figs/3-eyes.svg)
+Then the owner of the box brought the bill for the tea, and it was four bills: for $1$ crown, for half a crown, for a third and for a quarter. His old till can only put two bills together at a time. It adds them, and because it is a greedy till, it also adds their product. Alice and Oliver were free to choose the order. Which order is the cheapest?
 
 ## The mathematical secret
 
-Write the three numbers of lizards as $(g, b, c)$, for grey, brown and crimson. At a meeting two of the numbers go down by $1$, and the third goes up by $2$. Now look only at the remainders when one divides by $3$. There it makes no difference if a number goes up by $2$ or down by $1$, because the two results differ by exactly $3$:
+> **If all changes that a move can make leave the same remainder when one divides by $m$, then all the counts move through the remainders together, and the difference of two counts keeps its remainder for ever.**
 
-$$+2 \equiv -1 \pmod 3.$$
+Two numbers that have the same remainder by $3$ are called congruent modulo $3$, and one writes $x\equiv y\pmod 3$. For the lizards the whole secret is one line:
 
-So at each meeting all three remainders go one step back, whichever two lizards meet. They change all the time, but the distance from one to the other does not change. This distance is the invariant.
+$$
+-1\equiv2\pmod 3
+$$
 
-| | grey | brown | crimson |
-| --- | --- | --- | --- |
-| at the start | $13$ | $15$ | $17$ |
-| remainders | $1$ | $0$ | $2$ |
-| with the egg | $14$ | $15$ | $17$ |
-| remainders | $2$ | $0$ | $2$ |
+Let $r$, $y$ and $b$ be the three counts. After each meeting
 
-If all lizards are brown in the end, then $g = c = 0$, and the two remainders are equal. So they must have been equal at the start. With 13, 15 and 17 no two remainders are equal, and so no colour can win. With 14, 15 and 17 the grey and the crimson ones agree, and only brown can win. That it really works one sees only by doing it: one meeting of brown and crimson, and then sixteen of grey and crimson.
+$$
+\begin{gathered}
+r_{\text{new}}\equiv r-1,\quad y_{\text{new}}\equiv y-1,\\
+b_{\text{new}}\equiv b-1\pmod 3
+\end{gathered}
+$$
 
-![Figure 5. The tray with the places 0, 1 and 2. Above, the three are always apart. Below, with the egg, grey and crimson sit together, and they go together to 0.](figs/3-tray.svg)
+One reads it so: each of the three counts is smaller by $1$, if one looks only at remainders. So $y-r$ keeps its remainder, and the same goes for $b-y$ and $b-r$. If all lizards are red at the end, then $y=b=0$, so $b-y$ must have had the remainder $0$ from the start. For $15$ and $17$ it is $2$.
 
-::: verse
-| Two lizards met upon a wall,
-| the one was brown, the other grey.
-| They did not say a word at all,
-| and both of them went red that day.
-|
-| One over, none, and two: the three
-| go round and round and change their places.
-| The same is what they'll never be,
-| and that is why they have long faces.
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Remainder | Chairs in a ring | To forget all that does not matter |
+| Two forward is one back | Three chairs, and everybody goes the same way | To see that all kinds of moves do the same |
+| Three different chairs | The painter with one tube | To show that $13$, $15$, $17$ never become alike |
+| The right divisor | From the lowest push to the highest | To choose $2$, $3$ or another number |
+| No objection is no way | The sixteen meetings after the egg | To remember that somebody must show the moves |
+
+## Think about it
+
+1. In a box there are $6$ red, $8$ yellow and $10$ blue lizards. Can they all become alike? And $2$, $5$ and $8$: which colours can win?
+2. A strip of paper is torn into $6$ pieces, then one of the pieces again into $6$, and so on. Which numbers of pieces come? Is $101$ one of them? Is $100$?
+3. A frog sits on a long number line at $0$. It jumps $4$ to the right or $6$ to the left, as often as it likes. Can it come to $7$? Can it come to $2$?
+
+::: {.answers}
+**Answers.**
+
+1. For $6,8,10$ the remainders are $0,2,1$. They are three different ones, so never. For $2,5,8$ all three remainders are $2$, and each colour can win. Red: a red one meets a blue one, which makes $1,7,7$, and then yellow meets blue seven times. Yellow: yellow meets blue twice, which makes $6,3,6$, and then red meets blue six times. Blue: yellow meets blue once, which makes $4,4,7$, and then red meets yellow four times.
+2. Each time there are five pieces more, so the remainder by $5$ is always $1$. $101=1+5\cdot20$ comes after $20$ tearings. $100$ has the remainder $0$ and never comes.
+3. Both jumps are even, so it stays on even numbers and never comes to $7$. It comes to $2$: two jumps to the right and one to the left give $8-6=2$.
 :::
 
-## Try it at home: buttons that meet
+## History notes
 
-Take buttons of three colours, or three kinds of beans: three of the first, four of the second and five of the third. Keep a bowl with more of them beside you. A move takes away one button each of two colours and puts down two of the third. Ask somebody to make them all alike. When they have had enough, add one button of the first colour and say: "Try it again now."
+**A game on five corners.** In the USA Mathematical Olympiad of 2011 the second problem was a game of patience. At each corner of a pentagon stands a number, and the sum is $2011$. In a turn one takes the same whole number $m$ away from two neighbours and gives $2m$ to the corner opposite. One wins at a corner if the whole $2011$ stands there and $0$ everywhere else. One had to prove that for each start there is exactly one corner at which one can win. The solution notes look at remainders by $5$: number the corners from $0$ to $4$, multiply each number by that of its corner and add, and the remainder of this sum does not change. Our three chairs have become five, and again somebody asks what each move leaves alone.
 
-::: {.play #warm-bricks}
-![](figs/play-still.svg)
-
-**Nose to nose.** Touch two colours, and one lizard of each will meet. Try to make them all alike. If you think that it can never be done, say so. In the last family an egg is waiting, and you may choose what hatches. *On paper: write 4, 5, 6. Two numbers go down by 1 and the third goes up by 2. Which number must be one larger, so that the third colour can win?*
-:::
-
-## Puzzles
-
-1. A small family has 2 grey, 3 brown and 5 crimson lizards. Which colour can win, and how many meetings does it need?
-2. The egg of the keeper was grey, and so all could become brown. What if a brown one had hatched instead, or a crimson one?
-3. On a slate stands the number 1. You may double it, or you may take away 3 if it is large enough. Can you ever come to 0?
-
-::: answers
-**1.** The remainders are 2, 0 and 2, so only brown can win. One meeting of brown and crimson gives 4, 2, 4, and then four meetings of grey and crimson give 10 brown ones. That makes five. **2.** With 13, 16 and 17 the remainders are 1, 1 and 2. Grey and brown agree, and all can become crimson. With 13, 15 and 18 they are 1, 0 and 0, and all can become grey. **3.** No. A number that one cannot divide by 3 stays like that when one doubles it, and also when one takes away 3. The 1 is such a number, and 0 is not.
-:::
-
-## Where the story is not quite true
-
-Lizards are not polite. And they do not sit three to a brick because somebody would like to count them.
-
-There is something else, and it is more important. The remainders showed that all of them can never be crimson. They did not show that all of them can be brown. For that somebody had to find the way, and Alice found the first step of it. Tonight the way was there as soon as nothing stood against it. It is not always so kind.
-
-## On the landing
-
-"*Three different remainders*," Alice read from her list. "I've written *without the egg* behind it."
-
-The professor laughed. Then he looked at the water for a while. "What do you do if somebody puts a thing in front of you, and you don't know what stays?"
-
-"I count it," said Oliver. He had won something for the first time that evening, although he had left the lamp hanging, because the keeper wanted to look for her lizards. "By twos. If that doesn't help, by threes. You can count everything."
-
-"Everything?"
-
-"Everything," said Oliver.
-
-The clock struck nine. On the bollard next to theirs sat a man with half-moon spectacles, who held a wooden box between his knees and turned the crank on it. It creaked.
-
-"Is that coffee?" asked Alice.
-
-"Numbers," said the man. "Put two in, and two others come out. You'll never see your own again."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really exists · A coat made of crystals**
-
-Real chameleons do change their colour. When a grown male panther chameleon from Madagascar meets a rival, its green skin turns yellow or orange within a couple of minutes, and later it turns green again. In 2015 four researchers in Geneva showed how it does this. In the skin lie very small crystals of a substance called guanine, in a regular pattern. The animal changes the distances between them. In a calm animal the crystals lie about 30 per cent closer together than in an excited one, and so the skin throws back another colour of the light.
-
-*Source: J. Teyssier, S. Saenko, D. van der Marel and M. Milinkovitch, Photonic crystals cause active colour change in chameleons, Nature Communications 6, 2015.*
-:::
-
-::: card
-**Whose theorem is it? · One corner and no other**
-
-In 2011 the olympiad of the USA had this problem, by Sam Vandervelde. At the corners of a pentagon stand five whole numbers with the sum 2011. In one turn you take the same number away from two neighbours, and you give twice as much to the corner opposite. You win at a corner if it gets 2011 and the other four get 0. Show that you can always win at exactly one corner. Here one counts by fives: number the corners from 0 to 4, multiply each number by that of its corner, and add. The remainder stays, and it names the corner.
-
-*Source: USA Mathematical Olympiad 2011, Problem 2, in the solution notes of Evan Chen, web.evanchen.cc.*
-:::
-
-::: links
-**Next tale:** 2.4, *The Hidden Sum*. The man with the box turns his crank, and there is nothing to count.
-
-**Look back:** 2.2, *Two Cups at a Time*, where one counts by twos. And in T1 1.1, *The Tower with a Round Table*, the bells also know only what is over.
-
-**A postcard from the station D2** (Combinatorics): *"Dear Oliver, we count everything here. Forty-five lizards can wear three colours in 1,081 ways, and yours can come to 360 of them. The other 721 coats hang in our shop and are as good as new. Edmund & Sons, Coats."*
-
-**In the Math3 Handbook:** D11, section 2.3, on remainders and weights, with the pentagon in `ex:ivt-pentagon` and the questions `chk:ivt-remainders`.
-:::
+*Source: USA Mathematical Olympiad 2011, Problem 2, with the solution notes of Evan Chen, web.evanchen.cc.*
