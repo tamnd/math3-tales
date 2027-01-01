@@ -34,7 +34,7 @@ Guest: Farlo with the fiddle. In each tale he has another job: he lays the plank
 - Sentence: "Three and four, and seven are all." / "Ba với bốn, cả thảy là bảy."
 - Numbers: 3 + 4 = 7, 4 + 3 = 7, 7 − 3 = 4, 7 − 4 = 3. Mistake: Oliver counts the dancers anew, counts one of them twice and says eight.
 - Three rings of rope hold the whole and its two parts, as in chapters 4 and 5.
-- Pictures: 1 Who has a hat? 2 Who joins the dance? 3 Who was first this time? 4 Who dances on? 5 What is under your hand? 6 Whose hat is it now? 7 Which cups go to the soup?
+- Pictures: 1 Who has a hat? 2 Who came in last? 3 Who began this time? 4 Who dances on? 5 Who is at the pot? 6 What is under your hand? 7 Whose hat is it now? 8 Which cups go to the soup?
 
 ## 6.5 The Last Flag / Lá cờ cuối cùng
 
