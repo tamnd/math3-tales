@@ -5,7 +5,7 @@ quote: "Ai muốn biết dưới bụng tôi có gì thì ăn tối xong hãy qu
 by: "Mèo Euclid, nằm trên một cái nắp"
 ---
 
-Cô thợ đan giỏ cần que liễu, càng nhiều càng tốt. Hôm nay chú lừa Hanno chỉ chở cho cô được một thùng. Phải là thùng có nhiều que hơn.
+Bà Greta làm nghề đan giỏ, bà cần que liễu, càng nhiều càng tốt. Hôm nay chú lừa Hanno chỉ chở cho bà được một thùng. Phải là thùng có nhiều que hơn.
 
 Trước nhà để sẵn hai thùng. Thùng nào cũng có ba cái nắp. Dưới nắp xanh là các bó to, mỗi bó một trăm que. Dưới nắp đỏ là các bó đỏ, mỗi bó một chục que. Dưới nắp trơn là que lẻ.
 
@@ -55,7 +55,7 @@ Lần này các bó to không trả lời được. Hai bạn hỏi sang bó đ�
 
 *So hàng trăm trước. Hàng trăm bằng nhau thì so hàng chục.*
 
-Vậy là thùng thứ ba được tới nhà cô thợ đan giỏ. Oliver cúi xuống, định mở nốt cái nắp cuối cùng.
+Vậy là thùng thứ ba được chở tới nhà bà Greta. Oliver cúi xuống, định mở nốt cái nắp cuối cùng.
 
 ![Vì sao Oliver không mở được? Mà có cần mở không?](figs/07-vi.svg)
 

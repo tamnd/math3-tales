@@ -5,7 +5,7 @@ quote: "Whoever wants to know what is under me may ask again after dinner."
 by: "Euclid the cat, lying on a lid"
 ---
 
-The basket maker needs willow rods, and she needs a lot of them. Hanno the donkey can take one crate to her today. It has to be the crate with more rods in it.
+Greta, the basket maker, needs willow rods, and she needs a lot of them. Hanno the donkey can take one crate to her today. It has to be the crate with more rods in it.
 
 Two crates stand in front of the house. Each one has three lids. Under the blue lid lie the big bundles, each one a hundred. Under the red lid lie the red bundles, each one a ten. Under the plain lid lie the loose rods.
 
@@ -55,7 +55,7 @@ The big bundles cannot say it this time. So the children ask the red ones. In th
 
 *The hundreds speak first. If they are the same, we ask the tens.*
 
-The third crate goes to the basket maker. Oliver bends down to open its last lid too.
+The third crate goes to Greta. Oliver bends down to open its last lid too.
 
 ![Why can he not open it? And does he have to?](figs/07-en.svg)
 
