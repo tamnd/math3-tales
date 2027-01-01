@@ -9,30 +9,32 @@ from sheet import Sheet, both
 NUMBER_WORDS = 'one two three four five six'.split()
 
 ROW = {name: (100 + 100 * i, 322) for i, name in enumerate(BOATS)}                 # at the landing, from the lighthouse to the oak
-MIXED = dict(yellow=(108, 296), blue=(318, 292), pink=(534, 296), purple=(212, 364), white=(426, 366), red=(630, 370))  # after the cat
+MIXED = dict(yellow=(172, 312), pink=(345, 308), blue=(520, 312), white=(78, 448), purple=(350, 452), red=(620, 448))      # after the cat: three behind and three in front
 OLIVER = ['red', 'blue', 'yellow', 'white', 'purple', 'pink']
 ALICE = OLIVER[::-1]
-MIDDLE = ['white', 'red', 'pink', 'blue', 'purple', 'yellow']
+MIDDLE = ['pink', 'blue', 'red', 'purple', 'white', 'yellow']                      # from the middle to the right, along the front, and up on the left
 
 assert len(BOATS) == len(NUMBER_WORDS) == 6
 for count in (OLIVER, ALICE, MIDDLE):
     assert sorted(count) == sorted(BOATS)                                          # one word for each boat, no boat left out
 assert (OLIVER[-1], ALICE[-1], MIDDLE[-1]) == ('pink', 'red', 'yellow')            # the last word lands on three different boats
+assert all(abs(ROW[n][0] - MIXED[n][0]) > 50 for n in BOATS)                        # not one boat is where it was
 assert set(ROW) == set(MIXED) == set(BOATS) and not set(ROW.values()) & set(MIXED.values())
 
 def top(place):
     return place[0], place[1] - MAST
 
 
-def hops(s, hand, places, count, bend):
+def hops(s, hand, places, count, bend, swing=()):
     """The words as jumps: from the hand to the first mast, from mast to mast, and an arrow where the last word lands.
-    bend: how far the first jump swings out to the side."""
+    bend: how far the first jump swings out to the side. swing: for the jump with this number, the point that it swings out to."""
     stops = [hand] + [top(places[name]) for name in count]
     assert len(stops) - 1 == len(NUMBER_WORDS)                                     # one jump for each word
     for i, ((x1, y1), (x2, y2)) in enumerate(zip(stops, stops[1:], strict=False), 1):
         last = i == len(stops) - 1
         y1, y2 = (y1 if i == 1 else y1 - 8), y2 - 8
         cx, cy = (x1 + bend, y1 + 14) if i == 1 else ((x1 + x2) / 2, min(y1, y2) - 34)
+        cx, cy = dict(swing).get(i, (cx, cy))
         s.path(f'M{x1} {y1} Q{cx} {cy} {x2} {y2}', stroke=CREAM, width=8, opacity=0, extra='stroke-linecap="round" stroke-opacity=".85"')
         s.path(f'M{x1} {y1} Q{cx} {cy} {x2} {y2}', stroke='#c2410c', width=3.6, opacity=0, extra='stroke-linecap="round" stroke-dasharray="1 7.5"')
         if last:
@@ -59,10 +61,10 @@ TEXT = {
                second='Six jumps lead from Alice at the oak tree over all six boats to the red one', cat='The boats have all changed places, and a black cat with the paper crown sits in the red one',
                third='Six jumps start in the middle and lead over all six boats to the yellow one', rope='One long rope goes round all six boats', bucket='The professor fishes, and Alice looks into an empty bucket beside the cat with the crown',
                table='A cup, a spoon, a lemon, a potato, a sponge, a pot lid and a sock lie on a table, and a ring of yellow paper lies on the sock'),
-    'vi': dict(row='Sáu chiếc thuyền xếp hàng dọc cầu tàu, giữa ngọn hải đăng và cây sồi', first='Sáu bước nhảy đi từ chỗ Oliver bên hải đăng, qua cả sáu thuyền, tới thuyền hồng đang đội vương miện giấy',
+    'vi': dict(row='Sáu chiếc thuyền xếp hàng dọc bến, giữa ngọn hải đăng và cây sồi', first='Sáu bước nhảy đi từ chỗ Oliver bên hải đăng, qua cả sáu thuyền, tới thuyền hồng đang đội vương miện giấy',
                second='Sáu bước nhảy đi từ chỗ Alice dưới cây sồi, qua cả sáu thuyền, tới thuyền đỏ', cat='Thuyền nào cũng đổi chỗ, và chú mèo đen đội vương miện giấy ngồi trong thuyền đỏ',
                third='Sáu bước nhảy bắt đầu từ giữa, qua cả sáu thuyền, tới thuyền vàng', rope='Một sợi dây dài vòng quanh cả sáu chiếc thuyền', bucket='Giáo sư câu cá, Alice nhìn vào chiếc xô rỗng, bên cạnh là chú mèo đội vương miện',
-               table='Cốc, thìa, quả chanh, củ khoai tây, miếng bọt biển, vung nồi và chiếc tất nằm trên bàn, một vòng giấy vàng đặt trên chiếc tất'),
+               table='Cốc, thìa, quả chanh, củ khoai tây, miếng rửa bát, vung nồi và chiếc tất nằm trên bàn, một vòng giấy vàng đặt trên chiếc tất'),
 }
 
 
@@ -89,39 +91,43 @@ def draw(lang, t, num):
     harbour(s)
     s.add(kit.person('oliver', 76, 172, .82, 1), kit.person('alice', 624, 172, .82, -1, -5), kit.cat(350, 172, .8, '#26241f'))
     fleet(s, ROW)
-    hops(s, (584, 122), ROW, ALICE, -44)
+    hops(s, (584, 122), ROW | {'pink': (600, 322 - 28)}, ALICE, -44)
+    x, y = top(ROW['pink'])
+    s.add(crown(x, y + 7, .95))                                 # the pink boat wears it until the last word has landed
     s.save('03', lang, t['second'])
 
     # 4: the cat
-    s = Sheet(700, 420)
+    s = Sheet(700, 480)
     harbour(s)
     s.add(kit.person('oliver', 76, 172, .82, 1, 60), kit.person('alice', 612, 172, .82, -1, 50))
-    fleet(s, MIXED, dict(yellow=-7, blue=8, pink=-6, purple=7, white=-9, red=5), cat=True)
-    for x, y in ((566, 330), (384, 340), (276, 326), (160, 330)):
+    fleet(s, MIXED, dict(yellow=-7, pink=6, blue=-8, white=8, purple=-7, red=5), cat=True)
+    for x, y in ((258, 300), (434, 300), (590, 346), (488, 442), (216, 442)):
         for dx, dy in ((-12, -14), (0, -20), (12, -14)):
             s.line(x + dx * .5, y + dy * .4, x + dx, y + dy, '#fff', 3.4)
     s.save('04', lang, t['cat'])
 
     # 5: the third count starts in the middle
-    s = Sheet(700, 420)
+    s = Sheet(700, 480)
     harbour(s)
-    s.add(kit.person('alice', 352, 172, .82, 1), kit.person('oliver', 392, 172, .82, 1, -30))
+    s.add(kit.person('alice', 252, 172, .82, 1), kit.person('oliver', 294, 172, .82, 1, -30))
     fleet(s, MIXED, cat=True)
-    hops(s, (428, 130), MIXED, MIDDLE, 30)
+    hops(s, (330, 130), MIXED, MIDDLE, 30, {3: (668, 214), 6: (34, 206)})
     s.save('05', lang, t['third'])
 
     # 6: one rope round all of them
-    s = Sheet(700, 450)
+    s = Sheet(700, 510)
     harbour(s)
     rope = dict(width=8, opacity=0)
-    back, front = 'M20 322 C20 236 130 232 350 232 S690 236 690 322', 'M20 322 C20 412 60 430 200 430 H500 C650 430 690 424 690 322'
-    for colour, width, dash in (('#7a5a2c', 9, ''), ('#e9cf97', 5.5, 'stroke-dasharray="9 4"')):
+    knot = (432, 213)
+    back, front = 'M16 400 C16 216 60 213 200 213 H520 C650 213 686 230 686 400', 'M16 400 C16 484 40 490 200 490 H520 C660 490 686 484 686 400'
+    strands = (('#7a5a2c', 9, ''), ('#e9cf97', 5.5, 'stroke-dasharray="9 4"'))
+    for colour, width, dash in strands:
         s.path(back, stroke=colour, **(rope | dict(width=width)), extra=dash)
-    s.add(kit.person('oliver', 300, 172, .82, 1, -60), kit.person('alice', 404, 172, .82, -1, -60), kit.cat(520, 172, .9, '#26241f'), crown(522, 126, .6, 6))
-    for colour, width, dash in (('#7a5a2c', 9, ''), ('#e9cf97', 5.5, 'stroke-dasharray="9 4"')):
-        s.path('M326 146 Q340 200 352 232 Q362 200 378 148', stroke=colour, **(rope | dict(width=width)), extra=dash)
+    s.add(kit.person('oliver', 380, 172, .82, 1, -60), kit.person('alice', 484, 172, .82, -1, -60), kit.cat(566, 172, .9, '#26241f'), crown(568, 126, .6, 6))
+    for colour, width, dash in strands:
+        s.path(f'M406 146 Q420 190 {knot[0]} {knot[1]} Q444 190 458 148', stroke=colour, **(rope | dict(width=width)), extra=dash)
     fleet(s, MIXED)
-    for colour, width, dash in (('#7a5a2c', 9, ''), ('#e9cf97', 5.5, 'stroke-dasharray="9 4"')):
+    for colour, width, dash in strands:
         s.path(front, stroke=colour, **(rope | dict(width=width)), extra=dash)
     s.save('06', lang, t['rope'])
 
@@ -142,7 +148,7 @@ def draw(lang, t, num):
     s.dot(520, 250, '#cf4a3c', 8)
     s.add(kit.person('alice', 150, 272, 1.35, 1, -50))
     s.path('M214 214 L222 272 H266 L274 214 Z', fill='#8fa3ad', stroke=INK, width=2.5)
-    s.add(f'<ellipse cx="244" cy="214" rx="30" ry="10" fill="#dfe7ea" stroke="{INK}" stroke-width="2.5"/><path d="M214 212 C216 160 272 160 274 212" fill="none" stroke="{INK}" stroke-width="2.5"/>')
+    s.add(f'<ellipse cx="244" cy="214" rx="30" ry="12" fill="#4a565d" stroke="{INK}" stroke-width="2.5"/><path d="M218 217 Q244 234 270 217 Q244 224 218 217 Z" fill="#75868f"/><path d="M214 212 C216 160 272 160 274 212" fill="none" stroke="{INK}" stroke-width="2.5"/>')
     s.add(kit.cat(62, 272, 1.35, '#26241f'), crown(65, 203, .9, 6))
     s.save('07', lang, t['bucket'])
 
