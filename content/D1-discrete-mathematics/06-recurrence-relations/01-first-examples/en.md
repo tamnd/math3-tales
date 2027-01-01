@@ -66,7 +66,7 @@ There are eighty-nine paths of ten metres. Oliver turned his 10 into an 89. The 
 |     My answer would be wrong.
 | I only know what stone came last:
 |     It's short, or else it's long.
-
+|
 | So lift the last one off the ground:
 |     A shorter path lies there,
 | And just how many can be found
@@ -128,12 +128,12 @@ The letters of Chapter 5, all in wrong envelopes, had a recurrence too. There th
 |     Too big to count, you say?
 | Then look at nothing but the end,
 |     And take one piece away.
-
+|
 | What's left is of the same old kind,
 |     But smaller than before.
 | Say how its number makes the next,
 |     And where to start. No more.
-
+|
 | And if the list goes one, two, three,
 |     Then put away the ink.
 | The next is four, or it is five:

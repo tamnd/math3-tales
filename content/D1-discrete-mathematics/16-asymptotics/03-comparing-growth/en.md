@@ -46,7 +46,7 @@ At a quarter past three Doubler was more than 536 000 kilometres away, which is 
 | At ten he led the race again.
 | At noon he fell to second place,
 | And Steady has not led since then.
-
+|
 | But he who adds the same each time
 | Is caught by him who multiplies.
 | So when you hear the noon bell chime,
@@ -122,7 +122,7 @@ So the winner of the regatta had hardly left the quay. The Snail got the silver 
 | It sees plain $n$, and then
 | The square, the cube go sailing past,
 | And each new power of $n$.
-
+|
 | But anything that doubles will
 | Leave all of them behind.
 | The boat that hardly moved is still

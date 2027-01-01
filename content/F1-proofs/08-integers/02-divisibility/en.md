@@ -113,7 +113,7 @@ Rods can also be measured by rods. Rod 3 goes into rod 6, and rod 6 goes into th
 | Then lay the one stone in a row with its brother:
 | It fits in the pair, and what's more, it will stay
 | A fit for the rest, if you take one away.
-
+|
 | But some fit the row that fit neither alone,
 | So the row cannot tell you a thing of one stone.
 :::

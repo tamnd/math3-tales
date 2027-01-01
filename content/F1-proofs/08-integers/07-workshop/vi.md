@@ -115,7 +115,7 @@ Mấy câu đầu dễ thôi. Đến hai câu cuối thì nên kiếm cái ghế
 | Đem đo lại thước, xem đà vừa chưa.
 | Đến khi chẳng mẩu nào thừa,
 | Thước sau cùng sẽ đo vừa cả hai.
-
+|
 | Hai bình, một chậu chung tay,
 | Đong ra mọi bội thước này, chẳng sai.
 | Lượng không là bội, đừng nài,

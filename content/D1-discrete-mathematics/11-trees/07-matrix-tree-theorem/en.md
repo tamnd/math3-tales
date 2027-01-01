@@ -69,7 +69,7 @@ Eight! And eight came out again when they struck out Arn, Bor or Dun in the plac
 |     Its row and column meet.
 | Where two are joined, put minus one,
 |     And zeros fill the sheet.
-
+|
 | Strike out one island, row and all,
 |     And column too. Then turn.
 | The number that the wheels will show
