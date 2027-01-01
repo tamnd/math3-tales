@@ -20,16 +20,16 @@ TEXT = {
                 'A chart: an arrow that is not 0 leads to one smooth line, an arrow 0 leads to three small pictures']),
     'vi': dict(
         semi='; ', axes=('đông', 'bắc'), hut='nhà gỗ', summit='đỉnh', hollow='chỗ trũng', one='đèo', line='y = −x', ring='cái vòng', high='cao hơn', low='thấp hơn',
-        here=['một đường trơn tru', 'chỗ cắt nhau', 'một điểm đơn độc'], at=['(1,73; 0)', 'đèo (1; −1)', 'đỉnh (1; 1)'], arr=['mũi tên (−600; 300)', 'mũi tên bằng 0', 'mũi tên bằng 0'],
+        here=['một đường trơn', 'chỗ cắt nhau', 'một điểm đơn độc'], at=['(1,73; 0)', 'đèo (1; −1)', 'đỉnh (1; 1)'], arr=['mũi tên (−600; 300)', 'mũi tên bằng 0', 'mũi tên bằng 0'],
         water=['−1', '−0,6', '0', '0,6'], what=['hai điểm', 'hai vũng', 'hình số tám', 'một vũng'], height='độ cao', boots='đôi ủng',
         space='quả trứng và tấm ván', cut='lát cắt ở z = 1', board='tấm ván', arrow='mũi tên', crust='vỏ trứng',
-        q='Mũi tên tại chỗ này thế nào?', yes='khác 0', no='bằng 0', good=['Điểm chính quy', 'Một đường trơn tru đi qua,', 'vuông góc với mũi tên.'], look=['Điểm dừng', 'Đến tận nơi mà xem:', 'cắt nhau, một điểm hay kiểu khác.'],
+        q='Mũi tên tại chỗ này thế nào?', yes='khác 0', no='bằng 0', good=['Điểm chính quy', 'Một đường trơn đi qua,', 'vuông góc với mũi tên.'], look=['Điểm dừng', 'Đến tận nơi mà xem:', 'cắt nhau, một điểm hay kiểu khác.'],
         titles=['Bản đồ với một đường thẳng qua nhà gỗ và một cái vòng. Chúng cắt nhau ở hai đèo',
                 'Ba khung quanh cái đèo. Bên trái hai nhánh nằm cạnh nhau, ở giữa hai nhánh cắt nhau, bên phải hai nhánh trên dưới',
                 'Ba khung: một đường với mũi tên vuông góc, một chỗ cắt nhau, một điểm đơn độc',
                 'Bốn hình vẽ cái sân: hai điểm, hai vòng, hình số tám, một vòng kín',
                 'Bên trái quả trứng trong không gian với tấm ván và mũi tên, bên phải đường dẹt với đường thẳng chạm nó và mũi tên',
-                'Sơ đồ: mũi tên khác 0 dẫn đến một đường trơn tru, mũi tên bằng 0 dẫn đến ba hình nhỏ']),
+                'Sơ đồ: mũi tên khác 0 dẫn đến một đường trơn, mũi tên bằng 0 dẫn đến ba hình nhỏ']),
 }
 
 
@@ -195,8 +195,11 @@ def yard(t, num):
             for part in edge(c):
                 s.poly([q(*a) for a in part], BLUE, 'none', 0, .18)
                 s.poly([q(*a) for a in part], 'none', BLUE, 3.5)
-        for k in (-5, 5):
-            s.path(f'M{x0 + k - 4} {y0 + 5}v-15h7v9l4 2v4z', INK, INK, 1)
+        # the boots, drawn beside their place (0, 0) so that they do not hide the crossing
+        s.line(x0 + 2, y0 - 6, x0 + 8, y0 - 50, GREY, 1.2, '3 3')
+        for k in (7, 17):
+            s.path(f'M{x0 + k - 4} {y0 - 54}v-15h7v9l4 2v4z', INK, INK, 1)
+        s.dot(x0, y0, INK, 4)
         s.text(x0, y0 - 90, f'{t["height"]} {t["water"][i]}: {t["what"][i]}', bold=True, size=15)
     return s
 
