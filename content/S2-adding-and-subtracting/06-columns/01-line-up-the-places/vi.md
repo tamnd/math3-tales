@@ -13,11 +13,11 @@ Trong kho toàn que liễu. Mười que buộc dây đỏ là một bó. Mười
 
 Alice đến bên bàn đếm. Trên bàn có ba cái khay.
 
-![Bảy bó to đâu nhỉ? Em tìm được mấy bó?](figs/01-vi.svg)
+![Bảy bó to đâu nhỉ? Em tìm được mấy bó to?](figs/01-vi.svg)
 
-Ba bó. Chẳng còn bó nào nữa, mà cũng chẳng ai giấu đi bó nào.
+Ba bó to. Chẳng còn bó to nào nữa, mà cũng chẳng ai giấu đi bó nào.
 
-Que thì không đếm nhầm được. Alice và Oliver bèn ngó vào cuốn sổ.
+Vậy chắc cuốn sổ sai ở đâu đó. Alice và Oliver bèn ngó vào xem.
 
 Buổi sáng trên bàn có 307 que, sau đó thêm 46 que nữa. Chú Luka ghi số 46 lên một băng giấy, rồi đặt băng giấy vào sổ, ngay dưới số 307.
 
@@ -31,13 +31,13 @@ Nhưng mỗi cột trong sổ mang màu của một cái khay. Cột xanh ghi b�
 
 "Không, bốn bó thường với sáu que thôi," Alice đáp.
 
-Vậy trong sổ của chú Luka, băng giấy đang nói gì? 4 thành bốn trăm, 6 thành sáu mươi. Thế là 460!
+Thế nằm ở chỗ ấy thì băng giấy thành số mấy? 4 thành bốn trăm, 6 thành sáu mươi. Thế là 460!
 
 Chẳng ai viết sai chữ số nào. Băng giấy chỉ trượt mất một ô.
 
 Alice đặt tay lên băng giấy rồi đẩy.
 
-![Em đẩy cùng bạn ấy nhé. Đến đâu thì băng giấy phải dừng?](figs/03-vi.svg)
+![Em đẩy cùng Alice nhé. Đến đâu thì băng giấy phải dừng?](figs/03-vi.svg)
 
 Đến sát lề bên phải. Ở đó 6 thẳng dưới 7, cùng là que lẻ. Còn 4 nằm ở cột đỏ, cùng chỗ với các bó.
 
@@ -80,7 +80,7 @@ Oliver nhìn tai trái của chú. Rồi cậu nhìn sang tai phải.
 
 ## Đến lượt em
 
-Em lấy giấy kẻ ô, hoặc tự kẻ lấy. Tô màu ba cột: xanh, đỏ, và cột cuối để trắng. Viết số 512, mỗi ô một chữ số. Sau đó cắt ba băng giấy, ghi 46, 7 và 130. Các chữ số phải cách nhau vừa đúng bằng ô của em.
+Em lấy giấy kẻ ô, hoặc tự kẻ lấy. Kẻ bốn cột. Cột bên trái để trắng, dành cho dấu cộng. Ba cột kia tô xanh, đỏ và vàng nhạt. Viết số 512 vào ba cột tô màu, mỗi ô một chữ số. Sau đó cắt ba băng giấy, ghi 46, 7 và 130. Các chữ số phải cách nhau vừa đúng bằng ô của em.
 
 ![Mỗi băng giấy phải dừng ở đâu?](figs/08-vi.svg)
 
@@ -88,20 +88,20 @@ Em lấy giấy kẻ ô, hoặc tự kẻ lấy. Tô màu ba cột: xanh, đỏ,
 2. Cộng lại rồi viết kết quả ở dưới.
 3. Làm như thế với băng giấy 7, rồi với băng giấy 130.
 
-Người lớn nháy mắt một cái rồi đẩy một băng giấy sang chỗ sai. Bây giờ băng giấy ấy thành bao nhiêu? Em đẩy về chỗ cũ nhé.
+Bây giờ người lớn đẩy băng giấy 46 hoặc băng giấy 7 sang chỗ sai. Ở đó băng giấy thành số mấy? Em đẩy về chỗ cũ nhé.
 
 Kết quả là 558, 519 và 642. Băng giấy dài hay ngắn thì cũng dừng ở cùng một lề.
 
 ## Bí mật toán học
 
-> Viết đơn vị thẳng đơn vị. Khi ấy chục thẳng chục, trăm thẳng trăm, và mỗi cột chỉ cộng những thứ cùng loại.
+> Viết các chữ số cùng một hàng thẳng cột với nhau: đơn vị thẳng đơn vị, chục thẳng chục, trăm thẳng trăm. Khi ấy mỗi cột chỉ cộng những thứ cùng loại.
 
 Đó là **đặt tính rồi tính**: 307 + 46 = 353. Chữ số đứng ở hàng nào thì có giá trị của hàng ấy.
 
 ## Thử nghĩ xem
 
-1. Trong sổ ghi 520. Một băng giấy ghi số 9 được đặt xuống dưới. Số 9 phải nằm thẳng dưới chữ số nào?
-2. Chú Luka cộng 130 với 52, được 650. Băng giấy của chú đã làm sao? Sao em biết?
+1. Trong sổ ghi 520. Em đặt băng giấy ghi số 9 xuống dưới. Số 9 phải nằm thẳng dưới chữ số nào?
+2. Chú Luka cộng 130 với 52, được 650. Băng giấy của chú bị làm sao? Sao em biết?
 3. Có một băng giấy nằm ở cột nào cũng được, tổng vẫn đúng. Trên băng giấy ấy ghi số mấy?
 
 ::: {.answers}
@@ -112,7 +112,9 @@ Kết quả là 558, 519 và 642. Băng giấy dài hay ngắn thì cũng dừng
 
 **Ý chính.** Mỗi cột chỉ cộng những thứ cùng loại: que với que, bó với bó. Chỉ cần hàng đơn vị thẳng nhau thì các hàng khác cũng thẳng. Quy tắc này dùng cho số tự nhiên. Sau này, khi cộng số thập phân, bé sẽ đặt dấu phẩy thẳng dấu phẩy.
 
-**Khi bé nhầm.** Bé viết 46 sát đầu bên trái của 307 là đang viết số như viết chữ. Đừng dời chữ số hộ bé. Hãy hỏi: "Chữ số 4 này mang bó to đến hay bó thường?" Nếu bé bỏ mất số 0 của 307, hãy hỏi khay nào đang trống. Thiếu số 0 ấy thì trang sổ ghi 37.
+**Khi bé nhầm.** Bé viết 46 sát đầu bên trái của 307 là đang viết số như viết chữ. Đừng dời chữ số hộ bé. Hãy hỏi: "Chữ số 4 này mang bó to đến hay bó thường?" Nếu bé bỏ mất số 0 của 307, hãy hỏi khay nào đang trống. Thiếu số 0 ấy thì trang sổ ghi 37. Khi chơi đẩy sai chỗ, chỉ dùng băng giấy 46 và 7. Băng giấy 130 mà sang trái một ô thì thành 1300, trang sổ không có cột nào cho số ấy.
+
+**Số 1 nhỏ.** Trong tranh, số nhớ là một số 1 nhỏ. Ở lớp có bé chỉ nhẩm "nhớ 1" mà không viết ra. Bé quen cách nào thì cứ theo cách ấy.
 
 **Ngày mai.** Hãy viết hai giá tiền hay hai số nhà dài ngắn khác nhau, số nọ dưới số kia, rồi cố ý đặt số ngắn sát bên trái. Để bé tìm lỗi của mình. Bé có nghiêm khắc một chút cũng đừng giận.
 

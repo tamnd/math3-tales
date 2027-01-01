@@ -3,7 +3,7 @@
 MORNING and NEW are the numbers of the tale, and the asserts say what the slid strip is worth and what really lies on the counting table.
 """
 import kit
-from lane import DARK, INK, RUST, bundle, columns, digits_of, guest, heap, raft, room, small_book, squares, table
+from lane import DARK, INK, RED, RED_EDGE, RUST, bundle, columns, digits_of, guest, heap, knot, raft, rod, room, small_book, squares, table
 from sheet import Sheet, both
 
 MORNING, NEW = 307, 46
@@ -54,13 +54,13 @@ TEXT = {
                slid='A page with three coloured columns: 307 above, a paper strip with 46 under the 3 and the 0, and the answer 767',
                two='Two pages. At the left the strip with 46 reaches the right edge, with four bundles and six rods below. At the right it lies one square farther left, with four big bundles and six bundles below',
                push='Alice pushes the strip with 46 to the right, and the squares under the 307 are free',
-               sum='The finished addition 307 + 46 = 353 in the squared book', tied='The counting table with three big bundles, five bundles and three rods',
+               sum='Ten rods side by side in a red band, three loose rods, and the finished addition 307 + 46 = 353 in the squared book', tied='The counting table with three big bundles, five bundles and three rods',
                luka='Luka stretches out his hand for a pencil, and Oliver looks at the two pencils behind his ears', home='Squared paper with 512 and three paper strips with 46, 7 and 130'),
     'vi': dict(table='Bàn đếm: khay xanh có ba bó to, khay đỏ có bốn bó, khay gỗ có bảy que và sáu que nữa nằm phía trước',
                slid='Trang giấy có ba cột màu: số 307 ở trên, băng giấy ghi 46 nằm dưới chữ số 3 và chữ số 0, kết quả ghi 767',
                two='Hai trang giấy. Bên trái, băng giấy 46 sát lề phải, bên dưới là bốn bó và sáu que. Bên phải, băng giấy lệch sang trái một ô, bên dưới là bốn bó to và sáu bó',
                push='Alice đẩy băng giấy ghi 46 sang phải, các ô dưới số 307 còn trống',
-               sum='Phép cộng 307 + 46 = 353 đặt tính xong trong cuốn sổ ô vuông', tied='Bàn đếm có ba bó to, năm bó và ba que lẻ',
+               sum='Mười que nằm cạnh nhau trong sợi dây đỏ, ba que lẻ, và phép cộng 307 + 46 = 353 đặt tính xong trong cuốn sổ ô vuông', tied='Bàn đếm có ba bó to, năm bó và ba que lẻ',
                luka='Chú Luka đưa tay tìm bút chì, Oliver nhìn hai cây bút chì gài sau tai chú', home='Giấy kẻ ô ghi số 512 và ba băng giấy ghi 46, 7 và 130'),
 }
 
@@ -97,15 +97,19 @@ def draw(lang, t, num):
     # 3: Alice pushes
     s = Sheet(700, 340)
     room(s, 205)
-    _, (left, right, y) = page(s, 262, 62, lang, .55, sign=False)
+    _, (left, _, y) = page(s, 262, 62, lang, .55, sign=False)
     s.add(kit.person('alice', left - 90, 330, 1.75, 1, 15))
-    s.arrow(right + 16, y, right + 92, y, RUST, 6, head=20)
+    s.arrow(left + 6, y + 54, left + 70, y + 54, RUST, 6, head=20)
     s.save('03', lang, t['push'])
 
     # 5: the sum in the way of each school
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#f7efdc')
-    columns(s, 232, 40, MORNING, NEW, way=lang, size=62, word='nhớ' if lang == 'vi' else '')
+    for i in range(13):
+        s.add(rod(44 + 18 * i + (34 if i > 9 else 0), 226, .98))
+    s.rect(30, 150, 190, 24, RED, RED_EDGE, 2.4, r=4)
+    s.add(knot(150, 162, RED, RED_EDGE, 1.5))
+    columns(s, 404, 40, MORNING, NEW, way=lang, size=62)
     s.save('05', lang, t['sum'])
 
     # 6: the table agrees

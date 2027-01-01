@@ -17,7 +17,7 @@ Alice goes to the counting table with its three trays.
 
 Three. There are no more, and nobody has hidden one.
 
-Rods do not count themselves wrong. So Alice and Oliver look into the book.
+Then something must be wrong in the book. Alice and Oliver look into it.
 
 In the morning 307 rods lay on the table, and then 46 more came. Luka wrote the 46 on a strip of paper. He laid the strip in his book, under the 307.
 
@@ -49,7 +49,7 @@ Luka rubs out his 767, and they add again.
 
 Seven and six are thirteen loose rods. Three stay loose. Ten get a red band. This new bundle waits as a small 1 over the red column.
 
-No bundle, four bundles and the one that waits are five. And the three big bundles stay three.
+In the red column four bundles came, and the one that waits makes five. And the three big bundles stay three.
 
 ![Put your finger on the small 1. Which ten rods are in it?](figs/05-en.svg)
 
@@ -64,9 +64,9 @@ It does, tray by tray.
 ::: {.verse}
 **Back to the Edge**
 
-| The six has slid, the four has too,
-| from plain and red to red and blue.
-| Now push them both the other way,
+| The strip slid left by just one square.
+| Now four big bundles should be there!
+| So push it back, the other way,
 | and forty-six they are, and stay.
 :::
 
@@ -80,7 +80,7 @@ Oliver looks at his left ear. Then he looks at his right ear.
 
 ## Now you
 
-Take squared paper, or draw the squares yourself. Colour three columns: blue, red and plain. Write 512, one digit in each square. Then cut three strips of paper and write 46, 7 and 130 on them. The digits must be as far apart as your squares.
+Take squared paper, or draw the squares yourself. Make four columns. The one at the left stays white, for the plus sign. Colour the others blue, red and light yellow. Write 512 in the coloured squares, one digit in each. Then cut three strips of paper and write 46, 7 and 130 on them. The digits must be as far apart as your squares.
 
 ![Where must each strip stop?](figs/08-en.svg)
 
@@ -88,7 +88,7 @@ Take squared paper, or draw the squares yourself. Colour three columns: blue, re
 2. Add, and write the answer below.
 3. Do the same with the 7, and then with the 130.
 
-A grown-up shuts an eye and pushes one strip to a wrong place. What is it worth now? Push it back.
+Now a grown-up pushes the 46 or the 7 to a wrong place. What is it worth there? Push it back.
 
 The answers are 558, 519 and 642. All three strips stop at the same edge, the long one and the short one too.
 
@@ -112,7 +112,7 @@ This is **adding in columns**: 307 + 46 = 353. The place of a digit tells its wo
 
 **The idea.** A column adds digits of one kind: rods to rods, bundles to bundles. If the last digits stand under each other, all other places are right too. The rule is for whole numbers. Later, with decimal numbers, it is the point that must stand under the point.
 
-**If it goes wrong.** A child who writes 46 under the left end of 307 treats numbers like words. Do not move the digits yourself. Ask: "What did the 4 bring, big bundles or small ones?" If the 0 of 307 gets lost, ask which tray is empty. Without the 0 the page says 37.
+**If it goes wrong.** A child who writes 46 under the left end of 307 treats numbers like words. Do not move the digits yourself. Ask: "What did the 4 bring, big bundles or small ones?" If the 0 of 307 gets lost, ask which tray is empty. Without the 0 the page says 37. In the game with the wrong place take only the 46 and the 7. The 130 has no square left on the page: one step to the left would make it 1300.
 
 **Tomorrow.** Write two prices or two house numbers of different length under each other, and let your child find the mistake in yours. Put the shorter one under the left end on purpose. Your child may be stern with you.
 
