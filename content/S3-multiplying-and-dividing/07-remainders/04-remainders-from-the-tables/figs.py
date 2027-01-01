@@ -1,13 +1,13 @@
-"""The pictures of S3 7.4: 44 eggs, eight open boxes, sleeping hens, and the line of sixes on which one goes back to 42."""
+"""The pictures of S3 7.4: 47 eggs, eight open boxes, sleeping hens, and the line of sixes on which one goes back to 42."""
 import kit
 from landing import GOLD, INK, WOOD, bucket, jump
 from market import chalk_line, cloth, egg, egg_box, hen
 from sheet import Sheet, both
 
-EGGS, BOX = 44, 6
+EGGS, BOX = 47, 6
 FULL, REST = divmod(EGGS, BOX)
 LINE = list(range(0, 49, BOX))
-assert (FULL, REST) == (7, 2) and LINE[FULL] == 42 and LINE[FULL + 1] == 48
+assert (FULL, REST) == (7, 5) and LINE[FULL] == 42 and LINE[FULL + 1] == 48
 HENS = (('brown', 236), ('white', 340), ('grey', 444))
 
 
@@ -40,15 +40,23 @@ def perch(s, asleep):
 
 
 TEXT = {
-    'en': dict(line='44 ÷ 6 = 7 r 2', p1='Eight open egg boxes: seven are full, and the last one has two eggs and four empty nests', p2='Oliver sits on the floor with an open box of two eggs, before three hens on a perch',
-               p3='It is night: the three hens are asleep, and the box still has two eggs and four empty nests', p4='A chalk line with the numbers 0, 6, 12 and so on to 48, and an egg between 42 and 48',
-               p5='Oliver stands at 42 and points ahead over the egg. Seven jumps lead from 0 to 42, and a step back goes from 48 to 42', p6='Professor Abel fishes in the moonlight, beside him a bucket, and Oliver and Alice look on',
+    'en': dict(p1='Eight open egg boxes: seven are full, and the last one has five eggs and one empty nest', p2='Oliver sits on the floor with an open box of five eggs, before three hens on a perch',
+               p3='It is night: the three hens are asleep, and the box still has five eggs and one empty nest', p4='A chalk line with the numbers 0, 6, 12 and so on to 48, and an egg just before 48',
+               p8='The piece of the line from 42 to 48, drawn larger: five small marks after 42, and the egg lies at the fifth one',
+               p5='Oliver stands at 42 and points ahead to the egg. Seven jumps lead from 0 to 42, and a step back goes from 48 to 42', p6='Professor Abel fishes in the moonlight, beside him a bucket, and Oliver and Alice look on',
                p7='Nine slips with the numbers 0, 6, 12 and so on to 48 lie in a row, and a teddy bear stands at the beginning'),
-    'vi': dict(line='44 : 6 = 7 (dư 2)', p1='Tám hộp trứng mở nắp: bảy hộp đầy, hộp cuối có hai quả và bốn ổ trống', p2='Oliver ngồi dưới đất, bên cạnh là hộp mở nắp có hai quả trứng, trước mặt là ba cô gà mái đậu trên sào',
-               p3='Đêm xuống: ba cô gà mái đã ngủ, trong hộp vẫn hai quả trứng và bốn ổ trống', p4='Vạch phấn có các số 0, 6, 12 cứ thế đến 48, và một quả trứng nằm giữa 42 và 48',
-               p5='Oliver đứng ở số 42, tay chỉ về phía trước, dưới chân là quả trứng. Bảy bước nhảy đi từ 0 đến 42, và một bước lùi từ 48 về 42', p6='Giáo sư Abel câu cá dưới trăng, bên cạnh là chiếc xô, Oliver và Alice đứng xem',
+    'vi': dict(p1='Tám hộp trứng mở nắp: bảy hộp đầy, hộp cuối có năm quả và một ổ trống', p2='Oliver ngồi dưới đất, bên cạnh là hộp mở nắp có năm quả trứng, trước mặt là ba cô gà mái đậu trên sào',
+               p3='Đêm xuống: ba cô gà mái đã ngủ, trong hộp vẫn năm quả trứng và một ổ trống', p4='Vạch phấn có các số 0, 6, 12 cứ thế đến 48, và một quả trứng nằm ngay trước số 48',
+               p8='Đoạn vạch phấn từ 42 đến 48 vẽ to ra: sau số 42 có năm vạch nhỏ, quả trứng nằm ở vạch nhỏ thứ năm',
+               p5='Oliver đứng ở số 42, tay chỉ về phía trước, phía trước là quả trứng. Bảy bước nhảy đi từ 0 đến 42, và một bước lùi từ 48 về 42', p6='Giáo sư Abel câu cá dưới trăng, bên cạnh là chiếc xô, Oliver và Alice đứng xem',
                p7='Chín mẩu giấy ghi các số 0, 6, 12 cứ thế đến 48 xếp thành hàng, một chú gấu bông đứng ở đầu hàng'),
 }
+
+
+def small_marks(s, at, y):
+    """One small mark for each number between 42 and 48."""
+    for n in range(43, 48):
+        s.path(f'M{at(n):.1f} {y - 6} v12', stroke='#fffdf7', width=2.4, opacity=0, extra='stroke-linecap="round"')
 
 
 def teddy(x, y, k=1.0):
@@ -60,7 +68,7 @@ def teddy(x, y, k=1.0):
 
 
 def draw(lang, t, num):
-    # 1: eight boxes for 44 eggs
+    # 1: eight boxes for 47 eggs
     s = Sheet(700, 360)
     cloth(s)
     boxes = [BOX] * FULL + [REST]
@@ -75,26 +83,44 @@ def draw(lang, t, num):
         perch(s, asleep)
         s.save(name, lang, words)
 
-    # 4: where is 44?
+    # 4: where is 47?
     s = Sheet(700, 220)
     s.rect(0, 0, 700, 220, '#6f7f86')
     at = chalk_line(s, 44, 140, 12.6, 48, 6, size=26, floor=False)
-    s.path(f'M{at(EGGS)} 126 v-20', stroke=GOLD, width=5, opacity=0)
+    small_marks(s, at, 140)
+    s.path(f'M{at(EGGS)} 126 v-20', stroke=GOLD, width=4, opacity=0)
     s.add(egg(at(EGGS), 74, 1.4))
     s.save('04', lang, t['p4'])
 
     # 5: one step back
-    s = Sheet(700, 400)
-    s.rect(0, 0, 700, 400, '#6f7f86')
+    s = Sheet(700, 372)
+    s.rect(0, 0, 700, 372, '#6f7f86')
     at = chalk_line(s, 44, 270, 12.6, 48, 6, size=26, floor=False)
-    s.add(kit.person('oliver', at(42), 246, 1.35, 1, -18))
+    s.add(kit.person('oliver', at(42), 240, 1.35, 1, -18))
     for n in range(FULL):
-        jump(s, at(6 * n), at(6 * n + 6) - (4 if n < FULL - 1 else 14), 254, 26, '#fffdf7')
+        jump(s, at(6 * n), at(6 * n + 6) - (4 if n < FULL - 1 else 0), 254, 26, '#fffdf7')
     s.path(f'M{at(48)} 322 Q{at(45)} 366 {at(42) + 4} 326', stroke=GOLD, width=5, opacity=0, extra='stroke-linecap="round"')
     s.poly([(at(42), 318), (at(42) - 3, 338), (at(42) + 15, 331)], GOLD)
-    s.add(egg(at(EGGS) + 8, 224, 1.1))
-    s.text(300, 372, t['line'], '#fffdf7', size=34, bold=True)
+    small_marks(s, at, 270)
+    s.path(f'M{at(EGGS)} 256 v-12', stroke=GOLD, width=4, opacity=0)
+    s.add(egg(at(EGGS), 220, 1.05))
     s.save('05', lang, t['p5'])
+
+    # 8: the last piece of the line, drawn larger, between pictures 5 and 6
+    s = Sheet(700, 230)
+    s.rect(0, 0, 700, 230, '#6f7f86')
+    near = lambda n: 90 + 88 * (n - 42)
+    s.path('M20 146 H684', stroke='#fffdf7', width=6, opacity=0, extra='stroke-linecap="round"')
+    for n in range(42, 49):
+        big = n % BOX == 0
+        s.path(f'M{near(n)} {146 - (18 if big else 10)} v{36 if big else 20}', stroke='#fffdf7', width=6 if big else 4, opacity=0, extra='stroke-linecap="round"')
+        if big:
+            s.text(near(n), 206, n, '#fffdf7', size=34, bold=True)
+    assert EGGS - 42 == REST
+    for n in range(42, EGGS):
+        jump(s, near(n), near(n + 1) - 3, 128, 26, GOLD)
+    s.add(egg(near(EGGS), 78, 1.6))
+    s.save('08', lang, t['p8'])
 
     # 6: nearly a fish
     s = Sheet(700, 360)
