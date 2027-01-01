@@ -2,23 +2,27 @@
 from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import POSTS, RING, SEVEN, cards, elbows, heads
+from sums import KINDS, POSTS, RING, SEVEN, cards, elbows, heads
 
 NEAR = (2, 3, 1)  # the queue of Figure 2 without the egg cup: mug, milk carton and cereal box are 1, 2 and 3
 TEXT = {
     'en': dict(
-        front='front', seen='{} seen', fourth='the fourth?', stay='one cup for each saucer',
+        front='front', seen='{} seen', fourth='the fourth?', stay='one cup for each saucer', cup='the egg cup', ways='{} plans',
+        kind=['ring of six', 'F at the common post', 'F at another post', 'no common post'],
         titles=['Six posts with the ropes AB, BC, CD, AD and EF, and fifteen boxes. The boxes AC and BD have two strokes',
                 'The queue milk carton, cereal box, mug, and the same queue with the egg cup at each of four places. It is seen only at the front',
                 'A plate with the numbers 1 to 13 round its rim. Beans lie on 1, 2 and 4',
                 'Seven cards with three numbers each. The number 4 is marked on three of them',
+                'Six posts four times with seven ropes: a ring of six and AC, two rings of three at A and the rope AF, the same rings and BF, two separate rings and CD',
                 'A shelf with cups, each cup on its own saucer']),
     'vi': dict(
-        front='đầu hàng', seen='thấy {}', fourth='hạt thứ tư?', stay='mỗi chiếc đĩa một cái tách',
+        front='đầu hàng', seen='thấy {}', fourth='hạt thứ tư?', stay='mỗi chiếc đĩa một cái tách', cup='cái chén', ways='{} cách',
+        kind=['vòng sáu cọc', 'F buộc vào cọc chung', 'F buộc vào cọc khác', 'không có cọc chung'],
         titles=['Sáu cọc với các dây AB, BC, CD, AD và EF, và mười lăm ô. Ô AC và ô BD có hai nét gạch',
                 'Hàng gồm hộp sữa, hộp bánh, cái ca, và chính hàng ấy khi thêm cái chén ở từng chỗ trong bốn chỗ. Chén chỉ được thấy khi đứng đầu',
                 'Chiếc đĩa có các số từ 1 đến 13 quanh vành. Ba hạt đậu nằm ở số 1, 2 và 4',
                 'Bảy lá bài, mỗi lá ba số. Số 4 được đánh dấu trên ba lá',
+                'Bốn lần sáu cọc với bảy sợi dây: vòng sáu cọc và AC, hai vòng ba cọc ở A và dây AF, cũng hai vòng ấy và BF, hai vòng rời nhau và CD',
                 'Một cái kệ có các tách, tách nào cũng đặt trên đĩa của mình']),
 }
 
@@ -52,7 +56,7 @@ def thing(s, x, y, size, seen):
     else:
         s.rect(x - wide / 2, y - high, wide, high, fill, edge, 1.5, r=3 if size == 1 else 0)
         if size == 1:
-            s.path(f'M{x + 13} {y - 32} q10 0 10 10 q0 10 -10 10', 'none', edge, 2.5)
+            s.path(f'M{x + 13} {y - 32} q5 0 5 9 q0 9 -5 9', 'none', edge, 2.5)
 
 
 def queues(t):
@@ -62,11 +66,13 @@ def queues(t):
         x = 20 + 136 * k + (0 if k == 0 else 4)
         s.line(x - 6, y, x + 122, y, GREY, 2)
         for j, size in enumerate(queue):
-            thing(s, x + 12 + 32 * j, y, size, size == max(queue[:j + 1]))
+            thing(s, x + 12 + 33 * j, y, size, size == max(queue[:j + 1]))
         s.text(x + 58, 170, t['seen'].format(heads(queue)), bold=True)
     s.text(20, 204, t['front'], GREY, at='start', size=15)
     s.arrow(32, 183, 32, 146, GREY, 2)
     s.line(148, 24, 148, 176, PALE, 2)
+    thing(s, 560, 208, 0, True)
+    s.text(578, 204, t['cup'], at='start', size=15)
     return s
 
 
@@ -99,6 +105,21 @@ def deck(t):
     return s
 
 
+def kinds(t):
+    s = Sheet(700, 236)
+    for k, (ropes, ways) in enumerate(KINDS):
+        cx = 92 + 172 * k
+        at = {p: (cx + 66 * sin(pi / 3 * i), 92 - 66 * cos(pi / 3 * i)) for i, p in enumerate(POSTS)}
+        for i, r in enumerate(ropes):
+            last = i == len(ropes) - 1
+            s.line(*at[r[0]], *at[r[1]], ORANGE if last else BLUE, 5 if last else 3)
+        for p, (x, y) in at.items():
+            s.dot(x, y, INK, 13, p)
+        s.text(cx, 200, t['kind'][k], bold=True, size=15)
+        s.text(cx, 222, t['ways'].format(ways), size=15)
+    return s
+
+
 def shelf(t):
     s, y = Sheet(700, 150), 104
     for k in range(7):
@@ -112,7 +133,7 @@ def shelf(t):
 
 
 def draw(lang, t, num):
-    for i, picture in enumerate((posts, queues, plate, deck, shelf)):
+    for i, picture in enumerate((posts, queues, plate, deck, kinds, shelf)):
         picture(t).save(f'{i + 1:02}', lang, t['titles'][i])
 
 

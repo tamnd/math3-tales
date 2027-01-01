@@ -7,6 +7,9 @@ from math import comb
 POSTS = 'ABCDEF'
 RING = ('AB', 'BC', 'CD', 'AD', 'EF')  # the plan of Figure 1: five ropes, one ring of four
 SEVEN, THIRTEEN = (1, 2, 4), (1, 2, 4, 10)
+# The four kinds of plans with seven ropes on six posts, and how many plans are of each kind.
+KINDS = ((('AB', 'BC', 'CD', 'DE', 'EF', 'AF', 'AC'), 360), (('AB', 'BC', 'AC', 'AD', 'DE', 'AE', 'AF'), 90),
+         (('AB', 'BC', 'AC', 'AD', 'DE', 'AE', 'BF'), 360), (('AB', 'BC', 'AC', 'DE', 'EF', 'DF', 'CD'), 90))
 
 
 def elbows(ropes, posts=POSTS):
@@ -60,8 +63,8 @@ if __name__ == '__main__':
         count[shape(p)] += 1
     print(len(seven), 'of', comb(15, 7), 'plans of seven ropes;', count)
     assert not plans(8) and comb(15, 8) == 6435
-    for p in (('AB', 'BC', 'CD', 'DE', 'EF', 'AF', 'AC'), ('AB', 'BC', 'AC', 'AD', 'DE', 'AE', 'AF'), ('AB', 'BC', 'AC', 'AD', 'DE', 'AE', 'BF')):
-        print(p, shape(p), count[shape(p)])
+    print([count[shape(p)] for p, _ in KINDS])
+    assert {shape(p): n for p, n in KINDS} == count and sum(n for _, n in KINDS) == len(seven) == 900 and all(free(p) for p, _ in KINDS)
     # Puzzle 5: one post after the other
     assert len(plans(4, 'ABCD')) == 12 and {shape(p, 'ABCD') for p in plans(4, 'ABCD')} == {shape(('AB', 'BC', 'AC', 'AD'), 'ABCD')} and not plans(5, 'ABCD')
     assert [k for k, m in elbows(('AB', 'BC', 'AC', 'AD'), 'ABCD').items() if not m] == ['AD']
@@ -81,6 +84,9 @@ if __name__ == '__main__':
     assert [x for x in range(1, 14) if x not in (1, 2, 4) and once(cards((1, 2, 4, x), 13))] == [10]
     good = [b for b in combinations(range(1, 8), 3) if once(cards(b, 7))]
     assert len(good) == 14
+    for t in range(1, 13):  # from one card to another, t places on, one bean comes to the old place of exactly one other bean
+        assert sum((a + t - b) % 13 == 0 for a in THIRTEEN for b in THIRTEEN if a != b) == 1
+    assert set(THIRTEEN) & set(cards(THIRTEEN, 13)[9]) == {10} and set(THIRTEEN) & set(cards(THIRTEEN, 13)[4]) == {1}
     print(cards(SEVEN, 7), cards(THIRTEEN, 13), sep='\n')
     # Puzzles
     assert (14 // 2, 15 * 7 // 3, comb(15, 2) // 3) == (7, 35, 35)
@@ -97,3 +103,5 @@ if __name__ == '__main__':
     rounds = [(0, *q) for q in permutations(range(1, 5))]
     sits = {p: sum(abs(r.index(p[0]) - r.index(p[1])) in (1, 4) for r in rounds) for p in pairs}
     assert len(rounds) == 24 and set(sits.values()) == {12}
+    side = [[p for p in pairs if abs(r.index(p[0]) - r.index(p[1])) in (1, 4)] for r in rounds]
+    assert all(len(s) == 5 for s in side) and not any(a & b and a & c and b & c for s in side for a, b, c in combinations(map(set, s), 3))
