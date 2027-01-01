@@ -22,10 +22,12 @@ def peg(x, y, k=1.0):
     return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{DARK}" stroke-width="1.5" stroke-linejoin="round"><path d="M-5 -13 Q0 -18 5 -13 L4.5 15 H1 V-2 H-1 V15 H-4.5 Z" fill="#f0d39a"/><path d="M-5 -4 H5" stroke="{INK}" stroke-width="2"/></g>')
 
 
-def glove(x, y, k, colour, pegs=True, flip=1, cuff='#fffaf0', turn=0):
-    """A glove with its finger tips on the line at y; it is 92 k wide and 128 k long. With pegs each finger has its own."""
+def glove(x, y, k, colour, pegs=True, flip=1, cuff='#fffaf0', turn=0, spread=False):
+    """A glove with its finger tips on the line at y; it is 92 k wide and 128 k long. With pegs each finger has its own. With spread the fingers stand apart, for a hand on a table."""
     g = f'<g transform="translate({x} {y}) rotate({turn}) scale({k * flip} {k})"><g fill="none" stroke-linecap="round">'
     paths = [('M-36 4 L-35 34 Q-32 62 -12 78', 15), *((f'M{a} 4 L{.8 * a + 4:.1f} 60', w) for a, w in FINGERS[1:])]
+    if spread:
+        paths = [('M-58 34 Q-46 60 -12 82', 15), *((f'M{tip} {low} L{.8 * a + 4:.1f} 60', w) for (a, w), (tip, low) in zip(FINGERS[1:], [(-30, 6), (3, -2), (34, 4), (62, 20)], strict=True))]
     assert len(paths) == len(FINGERS)
     for d, w in paths:
         g += f'<path d="{d}" stroke="{INK}" stroke-width="{w + 3}"/>'
@@ -65,11 +67,11 @@ assert all(b - a > 92 for a, b in zip(AT, AT[1:], strict=False)) and all(b - a >
 
 TEXT = {
     'en': dict(line='Six gloves in six colours hang on a line, and each finger has its own peg', gloves='Oliver points at the gloves, and a number stands under each one, from 1 to 6', one='One large red glove hangs on the line with a peg on each finger, and Alice reaches for it',
-               fives='Six gloves on the line with a sign under each. The first three signs say 5, 10 and 15, and the others are empty', pairs='The six gloves hang in three pairs, and each finger still has its peg', shoes='Four pairs of shoes stand side by side, red, black, blue and brown',
-               scarf='Flora stands before a long scarf and holds up a peg', hands='Four hands of four people lie flat on a table with their fingers apart'),
+               fives='Six gloves on the line with a sign under each. The first three signs say 5, 10 and 15, and the others are empty', pairs='The six gloves hang in three pairs, thumb beside thumb, and each finger still has its peg', shoes='Four pairs of shoes stand side by side, red, black, blue and brown',
+               scarf='It is evening, and the line is empty. Flora has a scarf over her arm and holds a peg in her hand', hands='Four hands of four people lie flat on a table with their fingers apart'),
     'vi': dict(line='Sáu chiếc găng sáu màu phơi trên dây, mỗi ngón có một cái kẹp riêng', gloves='Oliver chỉ vào từng chiếc găng, dưới mỗi chiếc có một số, từ 1 đến 6', one='Một chiếc găng đỏ thật to phơi trên dây, mỗi ngón một cái kẹp, Alice với tay lên',
-               fives='Sáu chiếc găng trên dây, dưới mỗi chiếc có một tấm biển. Ba biển đầu ghi 5, 10 và 15, các biển sau còn trống', pairs='Sáu chiếc găng treo thành ba đôi, ngón nào cũng vẫn có kẹp', shoes='Bốn đôi giày xếp cạnh nhau, màu đỏ, đen, xanh và nâu',
-               scarf='Cô Flora đứng trước một chiếc khăn quàng dài, tay giơ một cái kẹp', hands='Bốn bàn tay của bốn người đặt trên bàn, các ngón xòe ra'),
+               fives='Sáu chiếc găng trên dây, dưới mỗi chiếc có một tấm biển. Ba biển đầu ghi 5, 10 và 15, các biển sau còn trống', pairs='Sáu chiếc găng treo thành ba đôi, hai ngón cái quay vào nhau, ngón nào cũng vẫn có kẹp', shoes='Bốn đôi giày xếp cạnh nhau, màu đỏ, đen, xanh và nâu',
+               scarf='Trời sắp tối, dây phơi đã trống. Cô Flora vắt chiếc khăn quàng trên cánh tay, tay cầm một cái kẹp', hands='Bốn bàn tay của bốn người đặt trên bàn, các ngón xòe ra'),
 }
 
 
@@ -128,23 +130,27 @@ def draw(lang, t, num):
     # 7: a scarf has no fingers
     s = Sheet(700, 400)
     meadow(s, 130)
+    s.path('M70 116 A44 44 0 0 1 158 116 Z', fill='#f0913a')
+    s.rect(0, 0, 700, 400, '#5a3f78', opacity=.3)                                  # the light of the evening
     clothes_line(s, 70)
-    s.path('M150 70 Q260 84 380 70 V146 Q260 160 150 146 Z', fill='#cf4a3c', stroke=INK, width=3)
-    for x in (190, 250, 310):
-        s.path(f'M{x} {76 if x != 250 else 78} v76', stroke=CREAM, width=12, opacity=0)
-    for i in range(7):
-        s.line(156 + 36 * i, 149, 154 + 36 * i, 168, '#cf4a3c', 5)
-    s.add(guest('flora', 540, 386, 2, -1, 24), peg(442, 184, 1.7))
+    s.add(guest('flora', 560, 388, 2, -1, 0))
+    for x, long in ((450, 138), (486, 104)):                                       # the scarf lies over the arm, and its two ends hang down
+        s.path(f'M{x} 174 Q{x + 17} 164 {x + 34} 174 V{174 + long} H{x} Z', fill='#cf4a3c', stroke=INK, width=2.6)
+        for d in (24, 44):
+            s.rect(x + 1.5, 174 + long - d, 31, 9, CREAM)
+        for i in range(5):
+            s.line(x + 3 + 7 * i, 176 + long, x + 3 + 7 * i, 190 + long, '#cf4a3c', 3)
+    s.add(peg(432, 176, 1.7))
     s.save('07', lang, t['scarf'])
 
     # 8: hands on the table
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#fbf3e2')
     s.rect(14, 14, 672, 302, '#ecd2a8', DARK, 3, r=26)
-    hands = [('#f0cba8', '#3f78b5', 1.5, 1), ('#d9a273', '#cf4a3c', 1.2, -1), ('#8d5a3b', '#edc03e', 1.5, -1), ('#f0cba8', '#5f8f5b', .95, 1)]
+    hands = [('#f0cba8', '#3f78b5', 1.3, 1), ('#d9a273', '#cf4a3c', 1.1, -1), ('#8d5a3b', '#edc03e', 1.3, -1), ('#f0cba8', '#5f8f5b', .9, 1)]
     assert len(hands) * len(FINGERS) == 20
     for i, (skin, sleeve, k, flip) in enumerate(hands):
-        s.add(glove(104 + 166 * i, 306 - 124 * k, k, skin, pegs=False, flip=flip, cuff=sleeve))
+        s.add(glove(104 + 166 * i, 276 - 124 * k, k, skin, pegs=False, flip=flip, cuff=sleeve, spread=True))
     s.save('08', lang, t['hands'])
 
 
