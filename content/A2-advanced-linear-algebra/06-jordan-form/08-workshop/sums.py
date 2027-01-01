@@ -49,6 +49,7 @@ def rings(falls):
 if __name__ == '__main__':
     # the books: eight coins on a set of 3, 2, 2 and 1, and every other set is named from its calls too
     assert left((3, 2, 2, 1), 3) == [8, 4, 1, 0] == ranks(beside(block(3), block(2), block(2), block(1)), 3)
+    assert fitting((8, 4, 1)) == [(3, 2, 2, 1)] and len(fitting((8, 4))) > 1
     for n in range(1, 9):
         for p in parts(n):
             assert tuple(named(left(p, n + 1))) == p and ranks(beside(*[block(k) for k in p]), n) == left(p, n)
@@ -65,6 +66,7 @@ if __name__ == '__main__':
     half, third = cups(2, HALF, 64, 7), cups(2, THIRDS, 81, 5)
     assert [v[0] for v in half] == [0, 64, 64, 48, 32, 20, 12, 7] and [v[1] for v in half] == [64, 32, 16, 8, 4, 2, 1, HALF]
     assert [v[0] for v in third] == [0, 81, 108, 108, 96, 80] and [v[1] for v in third[:5]] == [81, 54, 36, 24, 16]
+    assert all(x.denominator == 1 for v in third[:5] for x in map(F, v)) and third[5][1].denominator == 3
     assert all(half[m][0] == 64 * noise(m, 1, HALF) for m in range(8)) and all(third[m][0] == 81 * noise(m, 1, THIRDS) for m in range(6))
     assert max(a + b for a, b in half) == 96 and max(a + b for a, b in third) == 144
     # the bell

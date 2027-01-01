@@ -31,9 +31,8 @@ In the first round Oliver was the builder, and Alice clapped.
 | 0 | 8 | |
 | 1 | 4 | 4 |
 | 2 | 1 | 3 |
-| 3 | 0 | 1 |
 
-Alice looked only at the last column. At each clap a stair gives one coin to the cup, as long as it has any. So there are four stairs, three of them have at least two steps, and one has three. "Three, two, two and one," she said, and the newspaper came down.
+Alice looked at the last column. At each clap a stair gives one coin to the cup, as long as it has any. So there are four stairs, and three of them have at least two steps. The coin that is still on the books must lie on one of these three, and that one has three steps. "Three, two, two and one," she said after the second clap. Oliver took the newspaper down. He had been looking forward to the third.
 
 ![Figure 1. The first round, seen from Oliver's side of the newspaper, before the first clap. The four coins on the lowest steps are the next ones to go into the cup.](figs/01-en.svg)
 
@@ -43,7 +42,7 @@ Now play a few rounds yourselves, and write down how many claps you needed. Can 
 
 ### Second experiment: behind the curtain
 
-If you have nobody to sit behind the newspaper, take this curtain. Behind it stand stairs with eight steps in all. Name them after as few beats as you can. The curtain also tells you whether you knew the set or were lucky.
+If you have nobody to sit behind the newspaper, take this curtain. Behind it stand stairs with eight steps in all. Name them after as few beats as you can, and ask yourself each time whether you knew the set or were lucky.
 
 ::: {.play #closed-curtain}
 ![Figure 2. The curtain at the start. One number has been called, and your own set is still a single step.](figs/02-en.svg)
@@ -75,9 +74,9 @@ If $x$ beans were in the lower cup and $y$ in the upper one, there are now $\fra
 
 Each cup loses half of its beans at each beat. Will there ever be more than $64$ in the lower one? After how many beats does it hold the most? Write down your guess, and then play seven beats. At the seventh the upper cup should keep half a bean. Stop there, or ask for a small knife.
 
-Then play again with the number $\frac23$. Put $81$ beans in the upper cup, and at each beat take only a third out of each cup. This goes well for five beats. Will the lower cup do the same as before?
+Then play again with the number $\frac23$. Put $81$ beans in the upper cup, and at each beat take only a third out of each cup. This goes well for four beats, and at the fifth you need the knife again. Will the lower cup do the same as before?
 
-In the evening a letter came up from the neighbour below. He has hung a bell under his ceiling, and it rings as soon as the noise on step 1 reaches $10$. At the start there is a $1$ on the top step. With two steps and the number $0.9$ the bell has nothing to do, since the noise never gets above $3.87$. What is the smallest number, with two digits after the point, at which it rings? And what is it for a stair with three steps?
+In the evening the postman brought a letter from the neighbour who lives below Edmund. He has hung a bell under his ceiling, and it rings as soon as the noise on step 1 reaches $10$. At the start there is a $1$ on the top step. With two steps and the number $0.9$ the bell has nothing to do, since the noise never gets above $3.87$. What is the smallest number, with two digits after the point, at which it rings? And what is it for a stair with three steps?
 
 ::: {.play #neighbours-bell}
 ![Figure 4. The noise of a stair with two steps and the number 0.9, beat by beat. The bell hangs at 10.](figs/04-en.svg)
@@ -98,7 +97,7 @@ On paper: use a calculator. With two steps the noise after $m$ beats is $m\lambd
 
 ## Puzzles
 
-The first three need only counting. The last three need a sentence or two.
+The first three need only counting. The last three need a sentence or two. Ten are too many for one evening.
 
 1. A machine has six dials, and after three beats every push has become $0$. Which sets of stairs can it have?
 2. The characteristic polynomial of a plate of size 6 is $(t-5)^4(t+1)^2$. How many different Jordan forms are possible?
@@ -133,20 +132,20 @@ $$A=\begin{pmatrix}3&1&0\\-1&1&0\\1&1&2\end{pmatrix},\qquad B=\begin{pmatrix}3&1
 - *The coin under the paw.* From eight to six two coins went, from six to three it was three. At the second clap there cannot be more stairs that give a coin than at the first. (Oliver's set was 4 and 4, and the third call should have been four.)
 - *The curtains.* A is 3 and 3 and 2. B is 4 and 2 and 1 and 1. C is 5 and 3. D is 7 and 1. E is 2 and 2 and 2 and 2. D and E can be named after two beats, A and B after three, and C only after four. D has the longest list, but after $8,6,5$ there are two stairs, and only one of them has a second step.
 - *The point.* Alice was fair. After $8,5,2$ the set 4 and 2 and 2 is possible as well. Oliver had been lucky.
-- *The cups.* With $\frac12$ the lower cup holds $0,64,64,48,32,20,12,7$. So it never has more than $64$, and it has them after one beat and after two. With $\frac23$ it holds $0,81,108,108,96,80$. Here it goes up first.
+- *The cups.* With $\frac12$ the lower cup holds $0,64,64,48,32,20,12,7$. So it never has more than $64$, and it has them after one beat and after two. With $\frac23$ it holds $0,81,108,108,96$. Here it goes up first.
 - *The bell.* With two steps it rings from $0.97$ on, where the loudest beat reaches $12.45$. With $0.96$ it is only $9.39$. With three steps $0.83$ is enough, with $10.28$, and $0.82$ gives $9.22$.
 :::
 
 ## The notebook of the chapter
 
-Alice wrote down how one gets from a plate to its stairs. She used a set with the steps 4, 2 and 1, because in it all numbers are different things.
+Alice wrote down how one gets from a plate to its stairs. As an example she took stairs with 4 steps, 2 steps and 1 step. The three have different lengths, so one sees in the picture which dot belongs to which stair.
 
 ![Figure 5. All numbers of a set in one picture. Each column is a stair, and each beat takes away one row.](figs/05-en.svg)
 
 1. Find the roots of the characteristic polynomial. How often a root occurs is the number of all its steps together.
 2. Take one root $\lambda$ and call the ranks of $I$, $T-\lambda I$, $(T-\lambda I)^2$ and so on, until two neighbours are equal.
 3. Write the falls as rows of dots, one under the other. The columns are the stairs for $\lambda$.
-4. If you also want the basis, look for the top step of a longest stair and let it fall. Then go on with the next stair.
+4. If you also want the basis, look for the top step of a longest stair and let it fall. Then go on with the next stair. Choose each new top with care: if its lowest step is a mixture of the lowest steps that you already have, take another top. Question 2 of tale 6.4 shows what goes wrong otherwise.
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
@@ -155,7 +154,7 @@ Alice wrote down how one gets from a plate to its stairs. She used a set with th
 | Nilpotent maps and chains | On a stair everything falls one step at each beat | They are what remains when the stretching is taken away |
 | The Jordan form | Build from the top step down | Over the complex numbers each machine is a set of stairs |
 | Uniqueness | Four numbers, called through a curtain | The ranks decide whether two plates are similar |
-| Rounded numbers | A scale that says $0.0001$ | They warn us: a long stair breaks at the smallest change |
+| Rounded numbers | A scale that says $0.0001$ | They warn us: the smallest change can break a stair |
 | Powers of a block | The neighbour's night: up, and then down | They tell what a machine does in the long run |
 
 ::: {.verse}
@@ -168,8 +167,8 @@ Alice wrote down how one gets from a plate to its stairs. She used a set with th
 |
 | What the first beat takes away
 | Is the number of the stairs.
-| At the second, all must pay
-| That have still a step of theirs.
+| Then the single steps can say
+| They have done with such affairs.
 |
 | Short ones finish, long ones last,
 | And the losses, row by row,

@@ -13,7 +13,7 @@ BOOKS = ('#7fa8d6', '#d8b27a', '#9fb8a0', '#c99a8f', '#b9b3cc')
 TEXT = {
     'en': dict(
         beats='beats', calls='what is left', behind='behind the curtain', mine='your set', before='before the beat', after='after the beat',
-        x='x', y='y', half='half stays', low='½x + y', up='½y', bell='the bell', noise='noise on step 1',
+        x='x', y='y', half='half stays in each cup', low='½x + y', up='½y', bell='the bell', noise='noise on step 1',
         steps=['4 steps', '2 steps', '1 step'], start='at the start', beat='beat', takes='takes', leaves='leaves',
         first='The first row: 3 stairs, and 3 is the dimension of the kernel.', longest='The longest column: all is 0 after 4 beats.',
         titles=['Oliver stands at a table with four stairs of books and a coin on each of the eight steps. Behind an open newspaper stands Alice, under the table sits Euclid',
@@ -23,14 +23,14 @@ TEXT = {
                 'Columns of 4, 2 and 1 dots. The four rows have 3, 2, 1 and 1 dots, and after each row 4, 2, 1 and 0 dots are left']),
     'vi': dict(
         beats='số nhịp', calls='còn lại', behind='sau màn', mine='bộ của bạn', before='trước nhịp', after='sau nhịp',
-        x='x', y='y', half='giữ một nửa', low='½x + y', up='½y', bell='cái chuông', noise='tiếng ồn ở bậc 1',
+        x='x', y='y', half='cốc nào cũng giữ một nửa', low='½x + y', up='½y', bell='cái chuông', noise='tiếng ồn ở bậc 1',
         steps=['4 bậc', '2 bậc', '1 bậc'], start='lúc đầu', beat='nhịp', takes='mất', leaves='còn',
         first='Hàng thứ nhất: có 3 cầu thang, và hạt nhân có số chiều 3.', longest='Cột dài nhất: sau 4 nhịp, tất cả thành 0.',
         titles=['Oliver đứng bên bàn có bốn cầu thang xếp bằng sách, trên mỗi bậc trong tám bậc có một đồng xu. Alice đứng sau tờ báo mở rộng, mèo Euclid ngồi dưới gầm bàn',
                 'Một tấm màn đóng kín, một dãy ô, ô đầu ghi số 8, và một bậc rời là bộ của bạn',
                 'Hai chiếc cốc trên hai bậc, trước và sau một nhịp. Cốc dưới có x rồi có một nửa x cộng y, cốc trên có y rồi còn một nửa y',
                 'Các chấm lên đến 3,87 rồi xuống, cách xa phía dưới đường nét đứt ở mức 10, nơi treo cái chuông',
-                'Các cột 4, 2 và 1 chấm. Bốn hàng có 3, 2, 1 và 1 chấm, và sau mỗi hàng còn lại 4, 2, 1 và 0 chấm']),
+                'Các cột 4; 2 và 1 chấm. Bốn hàng lần lượt có 3; 2; 1 và 1 chấm, sau mỗi hàng còn lại 4; 2; 1 và 0 chấm']),
 }
 
 
@@ -38,7 +38,7 @@ def books(lang, t, num):
     s = Sheet(700, 290)
     table, floor, w, h = 176, 274, 42, 19
     s.add(person('oliver', 52, floor, 1.62, 1, 8))
-    s.add(person('alice', 642, floor, 1.62, -1, 20))
+    s.add(person('alice', 642, floor, 1.62, -1))
     x, n = 142, 0
     for k in (3, 2, 2, 1):
         for j in range(k):
@@ -101,10 +101,9 @@ def cups(lang, t, num):
     s.text(540, 246, t['after'], size=15)
     bend(s, 244, 92, 400, 84, 446, 128, ORANGE, 3)
     s.text(352, 84, '+ y', ORANGE, size=17, bold=True)
-    s.arrow(296, 170, 396, 170, INK, 3)
-    bend(s, 212, 68, 400, 0, 590, 66, GREY, 2, '6 5')
-    s.text(400, 28, t['half'], size=14)
-    s.text(346, 194, t['half'], size=14)
+    s.arrow(296, 170, 396, 170, GREY, 2, dash='6 5')
+    bend(s, 212, 68, 400, 12, 590, 66, GREY, 2, '6 5')
+    s.text(400, 24, t['half'], size=15)
     return s
 
 
@@ -121,7 +120,7 @@ def bell(lang, t, num):
     s.line(x0, y0 - BELL * v, x0 + 60 * u, y0 - BELL * v, ORANGE, 2.5, '7 5')
     s.path('M560 60C574 60 575 76 576 88L583 98L537 98L544 88C545 76 546 60 560 60Z', '#e0b040', INK, 2)
     s.dot(560, 102, INK, 4)
-    s.text(526, 92, t['bell'], at='end', size=15)
+    s.text(528, 100, t['bell'], at='end', size=15)
     r = F(9, 10)
     for m in range(1, 61):
         s.dot(x0 + m * u, y0 - float(noise(m, 1, r)) * v, BLUE, 4)
