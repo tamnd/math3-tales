@@ -12,29 +12,29 @@ from stairs import DARK, bend, stair
 
 TEXT = {
     'en': dict(
-        first='first time', second='second time', true='as they are', tall='all heights fifteen times larger', back=['only ', ' comes back'], steps=['step 1', 'step 2', 'step 3'],
+        first='first time', second='second time', true='as they are', tall='all heights fifteen times larger', back=['only ', ' comes back'], steps=['step 1', 'step 2'],
         size='moved by', axis='steps of the stair', re='real', im='imaginary', exact='exact', measured='measured', up=['whole numbers, fractions, letters', 'Which stairs?'],
         down=['weighed, rounded', 'How far to a lower rank?'],
         road=[('Two weighings', '0 or 0.0001'), ('Two plates', 'a stair or two single steps'), ('The return', 'one round in n beats'),
               ('The n-th root', 'longer stairs, larger faults'), ('Not continuous', 'nothing in the middle'), ('Two drawers', 'exact or measured')],
         titles=['Edmund stands between two scales with the same small box on each. The left dial shows 0.0000, the right dial 0.0001',
                 'Above, two arrows that almost lie on each other. Below, the same arrows with larger heights: one points up, one points down',
-                'A stair with three steps. Arrows fall from step 3 to step 2, from step 2 to step 1. A long dashed arrow goes from below step 1 back to step 3',
+                'A stair with two steps. An arrow falls from step 2 to step 1, another from step 1 to the ground. A long dashed arrow goes from there back to step 2',
                 'The plane of complex numbers with a circle of radius 0.1 around 0 and eight points on it',
                 'Bars for stairs with 2, 4, 8 and 16 steps: their numbers move by 10 to the power −8, −4, −2 and −1',
                 'A counter with two drawers. The upper one is for exact plates, the lower one for measured plates',
                 'Six steps: two weighings, two plates, the return, the n-th root, not continuous, two drawers']),
     'vi': dict(
-        first='lần thứ nhất', second='lần thứ hai', true='vẽ đúng như thật', tall='độ cao phóng lên mười lăm lần', back=['chỉ ', ' quay về'], steps=['bậc 1', 'bậc 2', 'bậc 3'],
+        first='lần thứ nhất', second='lần thứ hai', true='vẽ đúng như thật', tall='độ cao phóng lên mười lăm lần', back=['chỉ ', ' quay về'], steps=['bậc 1', 'bậc 2'],
         size='lệch đi', axis='số bậc của cầu thang', re='thực', im='ảo', exact='chính xác', measured='đo được', up=['số nguyên, phân số, chữ', 'Có những cầu thang nào?'],
         down=['cân được, đã làm tròn', 'Bao xa thì hạng giảm?'],
         road=[('Hai lần cân', '0 hay 0,0001'), ('Hai tấm biển', 'cầu thang hay hai bậc rời'), ('Mang trả lại', 'một vòng mất n nhịp'),
-              ('Căn bậc n', 'nhiều bậc, sai số lớn'), ('Không liên tục', 'chẳng có lưng chừng'), ('Hai ngăn kéo', 'chính xác hay đo được')],
+              ('Căn bậc n', 'cầu thang dài, sai số lớn'), ('Không liên tục', 'chẳng có lưng chừng'), ('Hai ngăn kéo', 'chính xác hay đo được')],
         titles=['Ông Edmund đứng giữa hai chiếc cân, trên mỗi cân là cùng một chiếc hộp nhỏ. Mặt số bên trái chỉ 0,0000, bên phải chỉ 0,0001',
                 'Trên là hai mũi tên gần như chồng lên nhau. Dưới là hai mũi tên ấy với độ cao lớn hơn: một chiếc chếch lên, một chiếc chếch xuống',
-                'Cầu thang ba bậc. Mũi tên rơi từ bậc 3 xuống bậc 2, từ bậc 2 xuống bậc 1. Một mũi tên nét đứt dài đi từ dưới bậc 1 trở về bậc 3',
+                'Cầu thang hai bậc. Một mũi tên rơi từ bậc 2 xuống bậc 1, một mũi tên rơi từ bậc 1 xuống đất. Một mũi tên nét đứt dài đi từ đó trở về bậc 2',
                 'Mặt phẳng số phức có đường tròn bán kính 0,1 quanh số 0 và tám điểm trên đó',
-                'Các cột ứng với cầu thang 2, 4, 8 và 16 bậc: trị riêng lệch 10 lũy thừa −8, −4, −2 và −1',
+                'Các cột ứng với cầu thang 2; 4; 8 và 16 bậc: trị riêng lệch 10 lũy thừa −8; −4; −2 và −1',
                 'Chiếc quầy có hai ngăn kéo. Ngăn trên cho tấm biển chính xác, ngăn dưới cho tấm biển đo được',
                 'Sáu bước: hai lần cân, hai tấm biển, mang trả lại, căn bậc n, không liên tục, hai ngăn kéo']),
 }
@@ -68,19 +68,18 @@ def arrows(lang, t, num):
 
 
 def returned(lang, t, num):
-    s, x, y, w, h = Sheet(700, 292), 190, 246, 100, 44
+    s, x, y, w, h = Sheet(700, 292), 210, 236, 130, 56
     s.line(60, y, 640, y, DARK, 3)
-    stair(s, x, y, 3, w, h, ['', '', ''], r=14)
-    for j in range(3):
-        s.text(x + (j + .5) * w, y - (j + 1) * h + 26, t['steps'][j], size=15)
-    for j in (1, 2):
-        a, b = x + (j + .5) * w, y - (j + 1) * h - 15
-        bend(s, a - 8, b - 16, a - 66, b - 24, a - w + 6, b + h - 18, INK, 2.5)
-    bend(s, x + 34, y - h - 30, x - 46, y - h - 34, x - 40, y - 4, INK, 2.5)
-    s.path(f'M{x - 40} {y + 8}Q{x + 180} {y + 62} {x + 330} {y + 18}Q{x + 470} {y - 60} {x + 410} {y - 150}Q{x + 370} {y - 210} {x + 290} {y - 186}',
+    stair(s, x, y, 2, w, h, ['', ''], r=14)
+    for j in range(2):
+        s.text(x + (j + .5) * w, y - (j + 1) * h + 30, t['steps'][j], size=16)
+    a, b = x + 1.5 * w, y - 2 * h - 15
+    bend(s, a - 8, b - 16, a - 86, b - 30, a - w + 6, b + h - 18, INK, 2.5)
+    bend(s, x + 48, y - h - 30, x - 46, y - h - 40, x - 40, y - 4, INK, 2.5)
+    s.path(f'M{x - 40} {y + 10}C{x + 20} {y + 64} {x + 330} {y + 66} {x + 352} {y - 40}C{x + 366} {y - 110} {x + 310} {y - 176} {a + 32} {b - 4}',
            stroke=ORANGE, width=3, extra='stroke-dasharray="8 6"')
-    s.poly([(x + 272, y - 172), (x + 292, y - 196), (x + 296, y - 176)], fill=ORANGE)
-    s.text(x + 330, 24, t['back'][0] + num(.0001, 4) + t['back'][1], ORANGE, size=17, bold=True)
+    s.poly([(a + 17, b - 1), (a + 36, b - 14), (a + 37, b + 6)], fill=ORANGE)
+    s.text(x + 300, 40, t['back'][0] + num(.0001, 4) + t['back'][1], ORANGE, size=17, bold=True)
     return s
 
 

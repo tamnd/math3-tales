@@ -52,6 +52,11 @@ if __name__ == '__main__':
     flat = ((1, GRAIN), (0, 1))
     u = ((GRAIN, 0), (0, 1))
     assert mul(flat, u) == mul(u, first) and ranks(less(flat, 1), 2) == [2, 1, 0]
+    # a long stair: 52 steps and a grain of 2^-52 give 0.5 and -0.5; the mean of 1.01 and 0.99 is 1
+    for s in (F(1, 2), -F(1, 2)):
+        v = tuple(s ** j for j in range(52))
+        assert at(back(52, F(1, 2 ** 52)), v) == tuple(s * c for c in v)
+    assert F(1, 2 ** 52) < F(1, 10 ** 15) and (F('1.01') + F('0.99')) / 2 == 1
     # more digits
     for d in (4, 8, 16):
         s = F(1, 10 ** (d // 2))

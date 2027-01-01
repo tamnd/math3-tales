@@ -34,7 +34,7 @@ and it is $0$ for $t=1.01$ and for $t=0.99$. These are two different numbers, so
 | Arrows that keep their direction | one line, through $(1,0)$ | two lines, through $(1,0.01)$ and $(1,-0.01)$ |
 | Stairs | one with two steps | two with one step |
 
-Alice looked at the table twice. The plate had moved by a ten-thousandth. Its numbers had moved by a hundredth, which is a hundred times as much. And the stair had not moved a little. It was in two pieces.
+Alice looked at the table twice. The plate had moved by a ten-thousandth. Its numbers had moved by a hundredth, which is a hundred times as much. And the stair was in two pieces.
 
 ![Figure 2. Above: the two arrows of plate B, drawn as they are. One can hardly tell them apart. Below: the same arrows with all heights fifteen times larger.](figs/02-en.svg)
 
@@ -44,9 +44,9 @@ Why a hundredth? We take the $1$ out of both plates and look at what is left. In
 
 "Returned to sender," said the postman. "We keep back the rest as a fee."
 
-Follow a push twice. It falls from step 2 to step 1 and is then carried up again, or the other way round. So after two beats each part has gone round once, and all of it has become $0.0001$ times as large. Now suppose that some arrow only gets stretched by this, by the factor $s$ at each beat. Two beats stretch it by $s^2$. So $s^2=0.0001$, and that is why $s$ is $0.01$ or $-0.01$. The fault had two beats to do its work, and so each beat shows the square root of it.
+Follow a push twice. It falls from step 2 to step 1 and is then carried up again, or the other way round. So after two beats each part has gone round once, and all of it has become $0.0001$ times as large. Now suppose that some arrow only gets stretched by this, by the factor $s$ at each beat. Two beats stretch it by $s^2$. So $s^2=0.0001$, and that is why $s$ is $0.01$ or $-0.01$. One beat alone does not make the push ten thousand times smaller. It makes it a hundred times smaller, and the next beat does the same once more.
 
-![Figure 3. A stair with a return. What falls from step 1 comes back to the top step, a ten-thousandth of it. After as many beats as there are steps, everything has gone round once.](figs/03-en.svg)
+![Figure 3. The stair of plate B, with its return. What falls from step 1 comes back to step 2, a ten-thousandth of it. After two beats everything has gone round once.](figs/03-en.svg)
 
 On a stair with $n$ steps it is the same, only that one round takes $n$ beats. We call the small number at the bottom left $\varepsilon$. This is the Greek letter epsilon, and it is often used for something small. After $n$ beats everything has been multiplied by $\varepsilon$. So each stretching factor $s$ has
 
@@ -75,27 +75,27 @@ Check the last line: $0.1$ multiplied by itself sixteen times is $10^{-16}$.
 
 Suppose that the scales had eight digits. They would say $0.00000000$ and then $0.00000001$, and the numbers of the second plate would be $1.0001$ and $0.9999$. With sixteen digits they would differ from $1$ by $10^{-8}$. So the numbers come nearer and nearer to $1$. But the stair does not come back little by little. However small the fault is, if it is not $0$, there are two single steps.
 
-Could the $1$ above the diagonal at least become smaller, until nobody minds? It cannot. In a Jordan block there is a $1$, or there is no stair. Even $\begin{pmatrix}1&0.0001\\0&1\end{pmatrix}$ has a whole stair with two steps, because one can measure the first direction in smaller units until the entry is $1$. So between one stair and two steps there is nothing in the middle. One says: the Jordan form is **not continuous**. A change of the plate that is as small as you like can make it jump.
+Could the $1$ above the diagonal at least become smaller, until nobody minds? It cannot. In a Jordan block there is a $1$, or there is no stair. Even $\begin{pmatrix}1&0.0001\\0&1\end{pmatrix}$ has a whole stair with two steps. Without the stretching it turns $(0,1)$ into $(0.0001,\ 0)$, and that falls to $0$. Take just these two vectors as the steps. Then each falls exactly onto the next one, and in this basis the entry is $1$. So between one stair and two steps there is nothing in the middle. One says: the Jordan form is **not continuous**. A change of the plate that is as small as you like can make it jump.
 
 ::: {.verse}
-**The Third Weighing**
+**Finer Scales**
 
-| Nought point nought, the needle said,
-| And there was a stair.
-| Nought point nought and one, it said,
+| Nought the needle showed, and so
+| Edmund had a stair.
+| Then a one stood in the row,
 | And it was not there.
 |
-| "Weigh it with a finer eye!"
-| So they did, and then
-| At the last place, small and shy,
-| Sat a one again.
+| Buy a finer pair, and try:
+| Seven noughts, and then
+| In the last place, small and shy,
+| Sits a one again.
 :::
 
 Oliver had not said a word all morning. "Then we cannot know," he said now. "Not with these scales and not with better ones. If a dial shows $0.0000$, there can always be something behind the last digit."
 
 He waited for somebody to correct him. Nobody did. Professor Abel turned to a new page and wrote down the sentence, with Oliver's name beside it.
 
-In one direction, however, one can know. If the numbers of a plate are well apart, such as $2$ and $3$, then a small fault cannot make them equal, and there is no stair. So measured entries can prove that there is *no* stair. What they cannot prove is that there is one. And each plate with a stair has plates without one as close to it as you like: change the numbers on the diagonal of its Jordan form by a few different grains, and they are all different.
+In one direction, however, one can sometimes know. Suppose that no fault of the size that the scales allow can make two numbers of the plate equal. Then there is surely no stair with two steps. But this has to be worked out from the entries, as in question 3 below. It is not enough that the numbers look well apart. A stair with $52$ steps for the number $0$ and the fault $2^{-52}$ in its corner has $0.5$ and $-0.5$ among its numbers, and that fault is smaller than a thousandth of a millionth of a millionth. So measured entries can sometimes prove that there is *no* stair. They can never prove that there is one. Each plate with a stair has plates without one as close to it as you like: change the numbers on the diagonal of its Jordan form by a few different grains, and they are all different.
 
 ## Two drawers
 
@@ -103,11 +103,11 @@ So were the last five tales for nothing? Edmund's counter has two drawers, and t
 
 In the upper drawer lie **exact** plates. Their entries are whole numbers, fractions or letters, and nobody has measured them. The plate behind the curtain was of this kind, and Number Eight is. So is the plate that takes the derivative of a polynomial, and each plate in a proof. Here one counts ranks exactly and gets the stairs, and there is no last digit. If somebody says that the entry *is* $0.0001$, this is exact too, and then there are two single steps.
 
-In the lower drawer lie **measured** and **rounded** plates. Here one does not ask for the stairs but asks another question: how far is it to a plate that loses a direction? That can be answered, and the answer changes only a little if the plate does. The singular values tell it (A1, Chapter 13). For $B-I$ they are $1$ and $0.0001$. So at the distance $0.0001$ there is a plate of rank 1, namely $A-I$. Then you must say yourself which distance still counts as $0$ for you. That is called a **tolerance**, and it belongs in the answer. Programs that compute eigenvalues also use another form of a plate, a triangle that one reaches with turned axes that stay at right angles. This is the Schur form, and it has its place in Chapter 9.
+In the lower drawer lie **measured** and **rounded** plates. Here one does not ask for the stairs but asks another question: how far is it to a plate that loses a direction? That can be answered, and the answer changes only a little if the plate does. The singular values tell it (A1, Chapter 13). Which number does one take away first? The eigenvalues $1.01$ and $0.99$ both carry a large fault, but in their mean it cancels, and the mean is $1$. For $B-I$ the singular values are $1$ and $0.0001$. So at the distance $0.0001$ there is a plate of rank 1, namely $A-I$. Then you must say yourself which distance still counts as $0$ for you. That is called a **tolerance**, and it belongs in the answer. Programs that compute eigenvalues mostly leave the stairs alone. They turn the axes, and keep them at right angles, until there are only zeros below the diagonal. This is the Schur form, and it has its place in Chapter 9.
 
 ![Figure 6. Two drawers. Above, the plates that one knows exactly. Below, the plates that one has measured.](figs/06-en.svg)
 
-Edmund printed: "One stair with two steps, as far as we can weigh." Then he weighed the entry a third time, to be fair to both sides. It said $0.0000$. He went to bed content, with two votes against one.
+Edmund printed: "One stair with two steps, as far as we can weigh." Professor Abel would let this pass only with the tolerance beside it, so Edmund added that a ten-thousandth counts as nothing in this house. Then he weighed the entry a third time, to be fair to both sides. It said $0.0000$. He went to bed content, with two votes against one.
 
 ## The road so far
 
@@ -152,6 +152,6 @@ $|\varepsilon|^{1/n}$ is the positive number that gives $|\varepsilon|$ if one m
 
 ## History notes
 
-**A question that one should not ask a computer.** In October 1976 Gene Golub and James Wilkinson published an article of forty-two pages in the SIAM Review. Its title is "Ill-Conditioned Eigensystems and the Computation of the Jordan Canonical Form". They write that in the presence of rounding errors one cannot even determine whether or not a matrix is defective, that is, whether it has a stair with more than one step. They discuss several methods all the same. Beside these they set another way: compute for the rooms of the matrix a basis that is well defined, usually one with right angles, and leave the stairs alone.
+**A hard question for a computer.** In October 1976 Gene Golub and James Wilkinson published an article of forty-two pages in the SIAM Review. Its title is "Ill-Conditioned Eigensystems and the Computation of the Jordan Canonical Form". They write that in the presence of rounding errors one cannot even determine whether or not a matrix is defective, that is, whether it has a stair with more than one step. They discuss several methods all the same. Beside these they set another way: compute for the rooms of the matrix a basis that is well defined, usually one with right angles, and leave the stairs alone.
 
 *Source: G. H. Golub and J. H. Wilkinson, SIAM Review 18 (1976), pages 578 to 619, abstract.*
