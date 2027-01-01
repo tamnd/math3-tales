@@ -5,13 +5,13 @@ from math import e, log
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 
 sys.path.insert(0, '..')
-from snow import EDGE, SNOW, Map, Room
+from snow import EDGE, SNOW, Map, Room, mix
 from sums import CUPS, snow, step
 
 TEXT = {
     'en': dict(
         east='to the east, x', north='to the north, y', map='The floor from above', cups=['bucket', 'jug', 'cup', 'egg cup', 'thimble'], litre='{} l',
-        gaps='the gaps, in their places', down='the gaps, on the floor', height='height', missing='missing edge', plate='h',
+        gaps='the pieces, in their places', down='the pieces, on the floor', height='height', missing='missing edge', plate='h',
         add='f + g', twice='2f', wall='a wall', old='f', new='g', left='R', right='S',
         road=[('A mistake', 'named first'), ('No jumps', 'f is continuous'), ('One step length', 'for the whole floor'), ('A thin layer', 'gap at most h times floor'),
               ('A net is found', 'f is integrable'), ('Rods anywhere', 'Riemann sums')],
@@ -19,12 +19,12 @@ TEXT = {
                 'Bad pairs crowd around one place', 'Four rods in the middles of four fields', 'Three rules for integrals', 'The road of the tale']),
     'vi': dict(
         east='về đông, x', north='về bắc, y', map='Sàn phòng nhìn từ trên', cups=['cái xô', 'cái bình', 'cái cốc', 'chén con', 'cái đê'], litre='{} l',
-        gaps='các khe hở, ở đúng chỗ', down='các khe hở, đặt xuống sàn', height='chiều cao', missing='mép bị thiếu', plate='h',
+        gaps='các mảnh, ở đúng chỗ', down='các mảnh, đặt xuống sàn', height='chiều cao', missing='mép bị thiếu', plate='h',
         add='f + g', twice='2f', wall='một bức vách', old='f', new='g', left='R', right='S',
-        road=[('Chỗ sai cho phép', 'nói ra trước'), ('Không nhảy bậc', 'f liên tục'), ('Một cỡ bước', 'cho cả sàn'), ('Một lớp mỏng', 'khe hở ≤ h nhân sàn'),
+        road=[('Sai số cho phép', 'nói ra trước'), ('Không nhảy bậc', 'f liên tục'), ('Một cỡ bước', 'cho cả sàn'), ('Một lớp mỏng', 'khe hở ≤ h × diện tích sàn'),
               ('Có một tấm lưới', 'f khả tích'), ('Cắm que tùy ý', 'tổng Riemann')],
         titles=['Năm món đồ đong trên kệ', 'Khe hở của mọi ô nằm dưới một tấm phẳng', 'Tuyết có chiều cao e mũ x cộng y', 'Đống tuyết 1/x và các bước đi',
-                'Các cặp hư dồn về quanh một chỗ', 'Bốn que đo ở giữa bốn ô', 'Ba quy tắc của tích phân', 'Con đường của truyện']),
+                'Các cặp xấu dồn về quanh một chỗ', 'Bốn que đo ở giữa bốn ô', 'Ba quy tắc của tích phân', 'Con đường của truyện']),
 }
 
 
@@ -114,7 +114,7 @@ def heap(t, num):
         a, b = at(x, 1 / x), at(x - d, 1 / (x - d))
         s.line(*a, a[0], y0, GREY, 1, '4 4')
         s.line(*b, b[0], y0, GREY, 1, '4 4')
-        s.line(b[0], y0, a[0], y0, ORANGE, 8)
+        s.rect(b[0] + 1.5, y0 - 4, a[0] - b[0] - 3, 8, ORANGE)
         s.line(a[0], a[1], b[0], a[1], ORANGE, 2)
         s.line(b[0], a[1], *b, ORANGE, 2)
         s.text(a[0], y0 + 22, num(x, 3) if x == .125 else num(x), size=14)
@@ -126,23 +126,35 @@ def heap(t, num):
 
 def pairs(t, num):
     s = Sheet(700, 330)
-    m = Map(s, 205, 305, 290)
-    m.field(0, 0, 1, 1, PALE, 1, INK, 2)
     p = (.6837, .5661)
-    a, b, size = 0, 0, 1
+    quarters, a, b, size = [], 0, 0, 1
     for _ in range(5):
         size /= 2
         a, b = a + size * (p[0] > a + size), b + size * (p[1] > b + size)
-        x, y = m(a, b + size)
-        s.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{size * 290:.1f}" height="{size * 290:.1f}" fill="{BLUE}" fill-opacity=".09" stroke="{BLUE}" stroke-width="1.6" stroke-dasharray="6 4"/>')
-    for k, (dx, dy, gap, turn) in enumerate(((-.42, .28, .17, 1), (-.13, -.36, .13, -1), (.19, .17, .075, 1), (-.115, .03, .045, -1), (.045, -.06, .024, 1))):
-        q, r = (p[0] + dx, p[1] + dy), (p[0] + dx + gap * .8, p[1] + dy + turn * gap * .6)
-        s.line(*m(*q), *m(*r), ORANGE, 1.8)
-        for c in (q, r):
-            s.dot(*m(*c), ORANGE, max(2, 5 - .8 * k))
-    s.dot(*m(*p), INK, 3.5)
-    s.arrow(560, 90, m(*p)[0] + 7, m(*p)[1] - 5, INK, 1.8)
-    s.text(572, 90, 'p', at='start', size=18, bold=True)
+        quarters.append((a, b, size))
+    bad = []
+    for dx, dy, gap, turn in ((-.42, .28, .17, 1), (-.13, -.36, .13, -1), (.19, .17, .075, 1), (-.115, .03, .045, -1), (-.045, .035, .02, 1), (.024, -.048, .01, -1), (-.022, -.02, .008, 1)):
+        q = (p[0] + dx, p[1] + dy)
+        bad.append((q, (q[0] + gap * .8, q[1] + turn * gap * .6)))
+    u, v, k = quarters[2]  # the third quarter is drawn again on the right
+    for m, first, near in ((Map(s, 20, 308, 290), 0, False), (Map(s, 395 - u * 290 / k, 308 + v * 290 / k, 290 / k), 3, True)):
+        if near:
+            m.field(u, v, u + k, v + k, mix(PALE, BLUE, .25), 1, BLUE, 2)
+        else:
+            m.field(0, 0, 1, 1, PALE, 1, INK, 2)
+        for a, b, size in quarters[first:]:
+            x, y = m(a, b + size)
+            s.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{size * m.u:.1f}" height="{size * m.u:.1f}" fill="{BLUE}" fill-opacity=".09" stroke="{BLUE}" stroke-width="1.6" stroke-dasharray="6 4"/>')
+        for q, r in bad[4 if near else 0:None if near else 5]:
+            s.line(*m(*q), *m(*r), ORANGE, 1.8)
+            for c in (q, r):
+                s.dot(*m(*c), ORANGE, 5 if near else max(2, 30 * abs(q[0] - r[0])))
+        s.dot(*m(*p), INK, 5 if near else 3)
+    s.text(m(*p)[0] + 16, m(*p)[1] + 6, 'p', size=18, bold=True)
+    w = 290 * k
+    x, y = 20 + 290 * u, 308 - 290 * (v + k)
+    s.line(x + w, y, 395, 18, BLUE, 1.2)
+    s.line(x + w, y + w, 395, 308, BLUE, 1.2)
     return s
 
 

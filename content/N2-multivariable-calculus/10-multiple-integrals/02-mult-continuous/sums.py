@@ -40,7 +40,7 @@ if __name__ == '__main__':
     long = sum(snow((i + 1) / n, (j + 1) / n) - snow(i / n, j / n) for i in range(n) for j in range(n)) / n**2
     assert abs(LITRES * long - gap(n)) < 1e-9 and LITRES * long < promise(n)
     # the heap 1/x: one step to the left changes the height by exactly 1
-    table = {F(1): F(1, 2), F(1, 2): F(1, 6), F(1, 10): F(1, 110), F(1, 100): F(1, 10100)}
+    table = {F(1): F(1, 2), F(1, 2): F(1, 6), F(1, 4): F(1, 20), F(1, 8): F(1, 72), F(1, 100): F(1, 10100)}
     for x, s in table.items():
         assert step(x) == s and 1 / (x - s) - 1 / x == 1
     # four rods

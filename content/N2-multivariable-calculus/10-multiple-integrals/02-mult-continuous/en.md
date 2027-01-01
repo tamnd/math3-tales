@@ -36,8 +36,8 @@ In this game the one who speaks second wins. If the net comes first, the milkman
 |
 | He named the bucket, jug and cup,
 |     The thimble, last of all.
-| For each of them she found a net,
-|     And none for all was small.
+| The bucket's net was coarse and quick,
+|     The thimble's mesh was small.
 :::
 
 What could Alice know about a room that she had not seen? Only one thing. Nobody had been in there with a spade. The snow had fallen softly through the roof, so its top had no steps and no cracks. In the language of the second chapter, the height $f$ was a **continuous** function: if you stay near enough to a place, the height stays as near to the height of that place as you like.
@@ -52,7 +52,7 @@ So the whole gap is at most $h$ times the area of the floor:
 
 $$U-L\le h\cdot v(Q)$$
 
-On a floor of one square metre a gap of ten litres is a layer of one centimetre. If the milkman names the bucket, Alice must find strips so narrow that in no field the height changes by more than one centimetre. The number of fields does not matter at all. A finer net has more pieces, but they stand on smaller pieces of the same floor.
+On a floor of one square metre a gap of ten litres is a layer of one centimetre. If the milkman names the bucket, it is enough to find strips so narrow that in no field the height changes by more than one centimetre. The number of fields does not matter at all. A finer net has more pieces, but they stand on smaller pieces of the same floor.
 
 Then the milkman opened the door. The snow was lowest in the south-west corner, one decimetre, and it rose towards the north-east. Alice measured and found the height $e^{x+y}$ decimetres at the place that is $x$ metres straight to the east and $y$ metres straight to the north. In the corner opposite it was $e^2\approx7.39$ decimetres.
 
@@ -66,30 +66,33 @@ How much can the height change inside one field? The number $x+y$ is between $0$
 | a jug, 1 litre | 1500 | 0.99 litres | 0.39 litres |
 | a cup, 0.2 litres | 7500 | 0.197 litres | 0.079 litres |
 
-The third column is $1480$ divided by the number of strips. The last column was calculated elsewhere from all the fields. It is smaller, because most of the floor is not as steep as the worst corner. A promise does not have to be exact. It has to be kept.
+The third column is $1480$ divided by the number of strips. The last column was calculated elsewhere from all the fields. It is smaller, because most of the floor is not as steep as the worst corner. So fewer strips would have done as well, but Alice had promised only what she could know in advance.
 
 ## One step length for the whole floor
 
 Alice had used something that she had not said aloud. She had taken *one* width of strips for *all* fields. But "no jumps" only speaks about one place at a time. Near each place there is a step length that keeps the change of the height small, and it may be another one at each place. Is there always one that is good for all places together?
 
-Most people would say yes, and there is a heap that says no. Think of a shed without a west wall. Its floor begins just after $x=0$, and the place $x=0$ itself does not belong to it. The snow rises towards the missing wall, and at $x$ it is $\frac1x$ metres high. There is no jump anywhere. Yet how far may one walk to the west before the height has changed by one metre?
+Most people would say yes, and there is a heap that says no. Think of a shed without a west wall. Its floor begins just after $x=0$, and the place $x=0$ itself does not belong to it. The snow rises towards the missing wall, and at $x$ it is $\frac1x$ metres high. There is no jump anywhere. (The heap has no upper boxes at the missing wall either, because its height has no bound. Here we look only at the steps.) How far may one walk to the west before the height has changed by one metre?
 
 | Start at $x$ | Height there | Step to the west until the height is 1 metre more |
 |---|---:|---:|
 | $1$ | 1 | $\frac12$ |
 | $\frac12$ | 2 | $\frac16$ |
-| $\frac1{10}$ | 10 | $\frac1{110}$ |
+| $\frac14$ | 4 | $\frac1{20}$ |
+| $\frac18$ | 8 | $\frac1{72}$ |
 | $\frac1{100}$ | 100 | $\frac1{10100}$ |
 
-You can check the third row: $\frac1{10}-\frac1{110}=\frac{10}{110}=\frac1{11}$, and there the height is $11$. Every start has its own step, but the steps shrink without end, and no single step length is good for the whole floor.
+You can check the third row: $\frac14-\frac1{20}=\frac4{20}=\frac15$, and there the height is $5$. Every start has its own step, but the steps shrink without end, and no single step length is good for the whole floor.
 
 ![Figure 4. The heap with the height 1/x. Each orange piece is the step after which the height is one metre more. Towards the missing edge the steps shrink to nothing.](figs/04-en.svg)
 
-If one step length is good for all places, we call the function **uniformly continuous**: for each allowed change $\varepsilon$ there is one length $\delta$ (delta) such that any two places closer than $\delta$ have heights that differ by less than $\varepsilon$. The blue room is safe, and the reason is its edge. A floor with its edge, such as the square with all four sides, is never like the shed.
+If one step length is good for all places, we call the function **uniformly continuous**: for each allowed change $\varepsilon$ there is one length $\delta$ (delta) such that any two places closer than $\delta$ have heights that differ by less than $\varepsilon$. The blue room is safe, and the reason is its edge. A floor to which its whole edge belongs, such as the square with all four sides, is called **closed**. It is never like the shed.
 
-Here is why. Suppose no step length were good enough for some $\varepsilon$. Then for each of the lengths $\frac1{10}$, $\frac1{100}$, $\frac1{1000}$ and so on there would be a bad pair: two places that are closer than this length, with heights that differ by $\varepsilon$ or more. Cut the floor into four quarters. One of them has endlessly many of these pairs, or at least the first place of each. Cut this quarter into four again, and go on. The quarters shrink down to one single place $p$. It belongs to the floor, because the floor has its edge. Near $p$ the height does not jump, so close to $p$ all heights differ from the height of $p$ by less than $\frac\varepsilon2$, and from each other by less than $\varepsilon$. But endlessly many bad pairs lie just there, with both their places. That cannot be. In the shed the bad pairs crowd around the missing wall, where there is no $p$ to forbid it.
+Here is why. Suppose no step length were good enough for some $\varepsilon$. Then for each of the lengths $\frac1{10}$, $\frac1{100}$, $\frac1{1000}$ and so on there would be a bad pair: two places that are closer than this length, with heights that differ by $\varepsilon$ or more. Cut the floor into four quarters. One of them has endlessly many of these pairs, or at least the first place of each. Cut this quarter into four again, and go on. The quarters shrink down to one single place $p$. It belongs to the floor, for even if the quarters press against a wall, the wall is part of a closed floor.
 
-![Figure 5. If there were bad pairs for each step length, they would crowd around one place p of the floor. The dashed squares are the quarters that one chooses one after another.](figs/05-en.svg)
+Now look at the surroundings of $p$. The height does not jump at $p$, so close to $p$ all heights differ from the height of $p$ by less than $\frac\varepsilon2$, and from each other by less than $\varepsilon$. But the first places of endlessly many bad pairs lie as close to $p$ as we like. The distance inside the pairs goes down to $0$, from $\frac1{10}$ to $\frac1{100}$ and on. So in the later pairs the second place is close to $p$ as well. Then both heights differ by less than $\varepsilon$, and the pair is not bad. That cannot be. In the shed the bad pairs crowd around the missing wall, and there is no place $p$ of the floor there.
+
+![Figure 5. If there were bad pairs for each step length, they would crowd around one place p of the floor. The dashed squares are the quarters that one chooses one after another. On the right the third quarter, enlarged.](figs/05-en.svg)
 
 Such a floor, closed and bounded, is called **compact**. On it a continuous height also has a highest and a lowest place, which Chapter 2 has shown. So Alice's promise holds for every room of this kind, before anybody opens the door: **a continuous function on a closed box is integrable**. Whether a small jump would spoil everything is another question, and it is waiting behind the next door.
 
@@ -111,11 +114,11 @@ Was it luck that he had chosen the middles? A sum with one rod in each field, a 
 | 10 | 2.669 | 2.950 | 3.260 |
 | 100 | 2.923 | 2.952 | 2.982 |
 
-The choice of the places decides how fast one gets there. That one gets there is sure.
+So the choice of the places only decides how fast one gets there.
 
 ## Five rules on the back of the door
 
-On the back of the blue door the milkman had nailed a board with the rules of the store. Each of them holds for the sums on every net, and what holds for all the sums holds for the number that they approach.
+On the back of the blue door the milkman had nailed a board with the rules of the store, and Alice asked why they are true. The reason for the first one is in the rods. In some field a rod goes through the new snow $g$ and the old snow $f$ below it, and it shows $f+g$. Times the area of the field this is the old part plus the new part. Add all fields: the Riemann sum for $f+g$ is the Riemann sum for $f$ plus the one for $g$, on every net, as long as the rods stand in the same places. When the fields shrink, the three sums come to the three integrals. The other rules follow in the same way. For the fourth one takes nets in which the wall is one of the lines.
 
 | Rule | In the store |
 |---|---|
