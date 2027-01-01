@@ -6,7 +6,8 @@ from math import cos, pi, sin
 from pathlib import Path
 
 import kit
-from cakes import CREAM, DARK, INK, RUST, cloth, counter, guest, nail as brass, shop, strip
+from cakes import CREAM, DARK, INK, RUST, cloth, counter, guest, shop, strip
+from cakes import nail as brass
 from landing import clock
 from sheet import Sheet, both
 

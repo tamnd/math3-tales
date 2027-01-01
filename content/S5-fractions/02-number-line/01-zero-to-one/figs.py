@@ -5,7 +5,7 @@ from fractions import Fraction
 from pathlib import Path
 
 import kit
-from cakes import CREAM, DARK, FULL, INK, NAILS, TRAY, cake, cloth, counter, fraction, guest, point, shop, string, strip
+from cakes import CREAM, DARK, INK, NAILS, TRAY, cake, cloth, counter, fraction, guest, point, shop, string, strip
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
@@ -18,12 +18,12 @@ ROSE = '#e7a0ae'
 TEXT = {
     'en': dict(note='A note in large letters, signed by Berta: Put the candle at 1/2; beside it two candles lie on the cloth', put='Put the candle at', sign='Berta',
                two='The whole counter with the nails 0 to 5: Alice stands at a yellow candle between nail 0 and nail 1, Oliver at a blue candle in the middle of the counter',
-               half='Berta holds half a long cake over the counter, and its left end is over nail 0', end='The half cake lies on the counter from nail 0, and its right end is at the yellow candle',
+               half='Berta holds half a long cake over the other end of the counter, near nail 4', end='The half cake lies on the counter from nail 0, and its right end is at the yellow candle',
                plates='The first two cakes of the counter are marked in thirds, and Oliver holds two plates', blow='Alice, Oliver, Anton and Berta lean over the counter and blow at two candles',
                home='A string with four knots, 0, 1, 2 and 3, a folded strip of paper as long as one step, and three clothes pegs with the cards 1/2, 1/3 and 1/4'),
     'vi': dict(note='Mẩu giấy viết chữ to, ký tên bác Berta: Đặt nến ở 1/2; bên cạnh là hai cây nến', put='Đặt nến ở', sign='Berta',
                two='Cả chiếc quầy với các đinh từ 0 đến 5: Alice đứng cạnh cây nến vàng giữa đinh 0 và đinh 1, Oliver đứng cạnh cây nến xanh ở chính giữa quầy',
-               half='Bác Berta cầm nửa chiếc bánh dài phía trên quầy, đầu bên trái của bánh ở ngay trên đinh 0', end='Nửa chiếc bánh nằm trên quầy, bắt đầu từ đinh 0, đầu bên phải ở đúng chỗ cây nến vàng',
+               half='Bác Berta cầm nửa chiếc bánh dài phía trên quầy, ở đầu kia, gần đinh 4', end='Nửa chiếc bánh nằm trên quầy, bắt đầu từ đinh 0, đầu bên phải ở đúng chỗ cây nến vàng',
                plates='Hai đoạn đầu của quầy có vạch chia ba, Oliver cầm hai chiếc đĩa', blow='Alice, Oliver, bác Anton và bác Berta cúi xuống quầy thổi hai cây nến',
                home='Sợi dây có bốn nút 0, 1, 2, 3, dải giấy gấp dài bằng một bước, và ba chiếc kẹp phơi đồ với ba tấm thẻ 1/2, 1/3, 1/4'),
 }
@@ -55,11 +55,10 @@ def draw(lang, t, num):
     # 3: half a cake in the air
     s = Sheet(700, 430)
     shop(s, 380)
-    s.add(guest('berta', 176, 350, 1.4, -1, 32))
+    s.add(guest('berta', 566, 350, 1.4, -1, 32))
     at = counter(s, 40, 280, 124)
     s.add(candle(at(HALF), 280, YELLOW, 1.2), candle(at(MIDDLE), 280, BLUE, 1.2))
-    cake(s, at(0), 196, 124, 2, here=1, k=.62, gone='none', tray=False)
-    s.path(f'M{at(0)} 204 V264', stroke=INK, width=3, opacity=0, extra='stroke-dasharray="3 8" stroke-linecap="round"')
+    cake(s, 430, 196, 124, 2, here=1, k=.62, gone='none', tray=False)       # not above its place, or the picture would tell where it ends
     s.save('03', lang, t['half'])
 
     # 4: it ends at the candle
@@ -80,7 +79,7 @@ def draw(lang, t, num):
     at = counter(s, 50, 270, 250, last=2, steps=3, front=90, size=27)
     for i in (1, 2, 4, 5):
         s.line(at(Fraction(i, 3)), 271, at(Fraction(i, 3)), 294, DARK, 4)
-    s.add(candle(at(HALF), 270, YELLOW, 1.1), dish(402, 190, 34), dish(402, 178, 34))
+    s.add(candle(at(HALF), 270, YELLOW, 1.1), dish(398, 229, 34), dish(398, 217, 34))
     s.save('05', lang, t['plates'])
 
     # 6: all blow

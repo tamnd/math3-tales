@@ -39,7 +39,7 @@ Let us see what the nails are for. Each number tells how much cake lies between 
 
 Here comes Berta from her oven, with a present for the counter. It is the left half of a long cake.
 
-![Berta puts the left end of the half cake at nail 0. At which candle will the right end be?](figs/03-en.svg)
+![Berta will put the left end of the half cake at nail 0. At which candle will the right end be?](figs/03-en.svg)
 
 She sets it down, very gently. Nobody breathes.
 

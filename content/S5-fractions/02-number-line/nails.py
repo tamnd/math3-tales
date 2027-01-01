@@ -80,13 +80,6 @@ def card(x, y, name, size=26, wide=None):
     return f'<rect x="{x - w / 2:.1f}" y="{y - h / 2:.1f}" width="{w:.1f}" height="{h:.1f}" rx="6" fill="{PAPER_A}" stroke="{DARK}" stroke-width="2.2"/>' + fraction(x, y, name, size)
 
 
-def torn(x, y1, y2, colour=CREAM):
-    """An open edge: here the thing goes on, and the picture does not."""
-    n = max(3, round((y2 - y1) / 16))
-    pts = ''.join(f' L{x + (7 if i % 2 else -7):.1f} {y1 + (y2 - y1) * i / n:.1f}' for i in range(n + 1))
-    return f'<path d="M{x + 90} {y1} {pts} L{x + 90} {y2} Z" fill="{colour}"/>'
-
-
 def hand_of(x, y, k=1.0, look=1, arm=-62, high=118):
     """Where the front hand of Oliver (118) or Alice (104) is, as kit.person draws it."""
     a = radians(arm)
