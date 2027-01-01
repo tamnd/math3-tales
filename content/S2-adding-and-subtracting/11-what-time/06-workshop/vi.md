@@ -67,7 +67,7 @@ Ngày của em dài hơn tám giờ. Vậy em làm thêm dải thứ hai. Dải 
 
    ![Em nhìn cả kim ngắn nữa nhé.](figs/04-vi.svg)
 
-2. Trong bốn giờ này, có hai giờ không hề có, đồng hồ điện tử chẳng bao giờ hiện ra. Đó là hai giờ nào?
+2. Trong bốn tấm biển này, có hai tấm ghi giờ không có thật. Đồng hồ điện tử chẳng bao giờ hiện ra như thế. Đó là hai tấm nào?
 
    ![Em nhìn số phút nhé.](figs/05-vi.svg)
 
