@@ -54,6 +54,7 @@ if __name__ == '__main__':
     # the bowl: curl of a ring field is the slope of r times speed, divided by r
     h = 1e-5
     for r in (.1, .5, .9):
+        assert isclose(turns(r), (1 - 2 * r * r) / (1 - r * r))
         assert isclose(((r + h) * speed(r + h) - (r - h) * speed(r - h)) / (2 * h) / r, curl(r), abs_tol=1e-8)
     n = 20000
     assert abs(sum(curl((k + .5) / n) * 2 * pi * (k + .5) / n / n for k in range(n))) < 1e-8 and speed(1) == 0

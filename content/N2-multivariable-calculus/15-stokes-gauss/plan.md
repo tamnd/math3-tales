@@ -22,7 +22,7 @@ Each law is first seen on small pieces, in a picture and in a small table. The f
 | 15.3 | A closed bag has no edge, so the curl gives 0 through it | A bag must catch something | The bag |
 | 15.3 | It needs two sides | Each surface has two sides | The belt with half a twist |
 | 15.4 Gauss, a box | What goes out through the skin is the sum of the divergence inside | One must look into the box | The box that loses its guarantee when it is opened |
-| 15.4 | At an inner wall out of one half is into the other | The wall counts twice | The box in two halves |
+| 15.4 | At an inner wall out of one half is into the other | The wall counts twice | The wall of wire in the middle of the box |
 | 15.4 | The field $(x,y,z)$ gives three times the volume | A volume is measured from inside | The volume from the skin |
 | 15.5 Gauss, in general | At a source the divergence is 0 near it, and yet $4\pi$ goes out | No divergence, so no flow | The lantern of snow |
 | 15.5 | Cut the bad place out and count the inner skin too, with its arrows out of the solid | Out is away from the middle | The hole in the snowball |
@@ -44,7 +44,7 @@ Each law is first seen on small pieces, in a picture and in a small table. The f
 | 15.5 | Oliver reads by the light of a lantern that it is dark | A cat of snow has the same $4\pi$ as a globe | What can one say about a land where nobody may go in? |
 | 15.6 | An order for 46,656,000 bottles | One bottle arrives | Why does a pinwheel stand still in the wind? |
 | 15.7 | Oliver lies in the grass and blows at a pinwheel | A stair that leads once round and is higher by $2\pi$ | How much of the stream can one try out with a bowl, a strip of paper and a torch? |
-| Workshop | The Professor wants his soup, but the bowl is full of cold water | The arrow in the bowl turns backwards near the wall | Four laws say "edge" and "inside". Is it one law? |
+| Workshop | The Professor wants his soup, but the bowl is full of cold water | The arrow in the bowl turns backwards near the wall | Four theorems say "edge" and "inside". Is it one theorem? |
 
 ## What the tales share
 
@@ -56,4 +56,4 @@ Each law is first seen on small pieces, in a picture and in a small table. The f
 - The land of the cranes has eight stones at its edge and gives 540 litres a second.
 - The hill of 15.7 is $f=x^2y$. Its corners have the heights 1, 4, 8 and 2, and the climbs are $+3$, $+4$, $-6$ and $-1$.
 - The bowl of the workshop has the speed $r-r^3$ and the curl $2-4r^2$. It is a model, and the tale says so.
-- What is taken on trust, and the tales say so: that each surface and each solid of the theorems can be cut into good pieces, and that one may go back beside a hole of the harmless kind (both volume G4); that the rate of change may be taken under the integral sign, and that the law of the pull holds for a skin that runs through the mass (15.6).
+- What is taken on trust, and the tales say so: that each surface can be cut into good pieces, that Gauss's theorem holds for each solid with a good skin, and that one may go back beside a hole of the harmless kind (both volume G4); that the rate of change may be taken under the integral sign, and that the law of the pull holds for a skin that runs through the mass (15.6).

@@ -5,7 +5,7 @@ quote: "Cho mượn: một cái bát to, một dải giấy, một chiếc đèn
 by: "Tờ giấy trên bàn bếp của người coi suối"
 ---
 
-Giáo sư Abel xuống nhà người coi suối để ăn súp. Súp thì có, nhưng không có gì để múc ra mà ăn. Cái bát to duy nhất đang đặt trên bàn, đựng đầy nước lạnh, và trong nước có một cái nắp chai chạy vòng quanh. Oliver đang khuấy. Alice đang vẽ lên một dải giấy, còn người coi suối đang đi tìm pin.
+Giáo sư Abel xuống nhà người coi suối để ăn súp. Súp thì có, nhưng không có gì để đựng. Cái bát to duy nhất đang đặt trên bàn, đựng đầy nước lạnh, và trong nước có một cái nắp chai chạy vòng quanh. Oliver đang khuấy. Alice đang vẽ lên một dải giấy, còn người coi suối đang đi tìm pin.
 
 "Khi nào xong thì xong," bà nói. Giáo sư ngồi xuống bên cửa sổ mà đợi. Trong lúc đợi, ông ăn hết chỗ bánh mì.
 
@@ -19,15 +19,15 @@ Cả bốn thí nghiệm đều làm được trong bếp nhà bạn, riêng th�
 
 Bạn cần một cái bát rộng, một cái thìa và một cái nắp chai. Vẽ một mũi tên vào lòng nắp, để khi nắp nổi thì mũi tên nằm ngửa lên. Đổ nước vào bát.
 
-Trong truyện đầu tiên, con mèo đi vòng quanh hai cái bể. Ở một bể, mỗi vòng đi nó xoay đúng một vòng, ở bể kia nó không xoay chút nào. Còn cái bát vừa khuấy thì sao? Dùng thìa khuấy mười vòng thật rộng và đều, ngược chiều kim đồng hồ. Nhấc thìa ra, đợi mặt nước phẳng lại, rồi thả cái nắp vào. Bây giờ hãy nhìn mũi tên, đừng nhìn cái nắp. Trong lúc nắp chạy quanh bát, mũi tên có thể hết lần này tới lần khác chỉ về phía cửa sổ, mà cũng có thể không.
+Trong truyện đầu tiên, con mèo đi vòng quanh hai cái bể. Ở một bể, cứ đi hết một vòng bể nó lại xoay đúng một vòng, còn ở bể kia nó không xoay chút nào. Còn cái bát vừa khuấy thì sao? Dùng thìa khuấy mười vòng thật rộng và đều, ngược chiều kim đồng hồ. Nhấc thìa ra, đợi mặt nước phẳng lại, rồi thả cái nắp vào. Bây giờ hãy nhìn mũi tên, đừng nhìn cái nắp. Trong lúc nắp chạy quanh bát, mũi tên có thể hết lần này tới lần khác chỉ về phía cửa sổ, mà cũng có thể không.
 
 ![Hình 2. Cái bát nhìn từ trên xuống. Cái nắp chạy quanh tâm. Trong lúc ấy mũi tên của nó xoay thế nào?](figs/02-vi.svg)
 
 Hãy làm ở ba chỗ: sát tâm, giữa đường từ tâm tới thành bát, và sát thành bát. Nếu cái nắp trôi đi thì nhấc lên, đặt lại.
 
 - Khi cái nắp chạy hết một vòng, mũi tên xoay được mấy vòng, ở sát tâm và ở giữa đường?
-- Sát thành bát thì nó xoay theo chiều nào?
-- Câu hỏi thứ ba chỉ cần tới cái đầu. Ngay tại thành bát, nước dính vào thành và đứng yên. Cộng rot trên cả mặt nước, ra tới tận thành bát. Tổng bằng bao nhiêu?
+- Sát thành bát, có chỗ nào mũi tên xoay theo chiều ngược lại không?
+- Câu thứ ba chỉ cần nghĩ, không cần làm. Ngay tại thành bát, nước dính vào thành và đứng yên. Cộng rot trên cả mặt nước, ra tới tận thành bát. Tổng bằng bao nhiêu?
 
 ### Thí nghiệm thứ hai: chiếc thắt lưng và cái kéo
 
@@ -50,7 +50,7 @@ Bạn cần một chiếc đèn pin chỉ có một bóng nhỏ, như đèn củ
 ![Hình 4. Đèn, tấm thẻ và bức tường, nhìn từ bên cạnh.](figs/04-vi.svg)
 
 - Tường cách đèn $40$ xăng-ti-mét. Cái bóng chứa vừa mấy tấm thẻ? Còn nếu tường cách đèn $60$ xăng-ti-mét thì mấy tấm?
-- Giả sử đèn chiếu mạnh như nhau về mọi hướng. Cần bao nhiêu tấm thẻ như thế, tấm nào cũng cách đèn $20$ xăng-ti-mét, để che kín nó?
+- Giả sử đèn chiếu mạnh như nhau về mọi hướng. Cần khoảng bao nhiêu tấm thẻ như thế, tấm nào cũng cách đèn $20$ xăng-ti-mét, để che kín ngọn đèn?
 
 ### Thí nghiệm thứ tư: nơi không ai được vào
 
@@ -59,7 +59,7 @@ Trong vùng đất của sếu, ta không được đi tìm mạch nước. Vùn
 ::: {.play #hidden-springs}
 ![Hình 5. Vùng đất nhìn từ trên xuống, và một lớp vỏ quanh nửa phía tây. Qua lớp vỏ này, tổng lượng chảy ra là 0.](figs/05-vi.svg)
 
-Trên giấy: các cột có tên từ A tới D theo chiều từ tây sang đông, các hàng từ 1 tới 4 theo chiều từ nam lên bắc. Đã có năm lớp vỏ được đo.
+Các cột có tên từ A tới D theo chiều từ tây sang đông, các hàng từ 1 tới 4 theo chiều từ nam lên bắc. Đã có năm lớp vỏ được đo.
 
 | Lớp vỏ quanh | Chảy ra, lít mỗi giây |
 |---|---:|
@@ -71,18 +71,18 @@ Trên giấy: các cột có tên từ A tới D theo chiều từ tây sang đ�
 :::
 
 - Nửa phía tây có trống không? Hãy nói trước bạn nghĩ sao, rồi tìm xem mỗi phần tư trong bốn phần tư cho chảy ra bao nhiêu.
-- Bạn có thể gọi tên chắc chắn những ô nào?
+- Có ô nào bạn biết chắc không?
 
 ## Câu đố
 
 1. Vòi nước cho $12$ lít mỗi phút chảy vào bồn tắm, và phía dưới có $9$ lít mỗi phút chảy đi. Qua một lớp vỏ kín quanh khối nước trong bồn, lượng chảy ra là bao nhiêu, nếu ra là cộng? Còn khối nước bên trong thì sao?
-2. Một cái hộp thiếc hình trụ đứng trong trường $(x;y;z)$. Bán kính của nó là $1$, chiều cao là $2$. Bao nhiêu chảy ra qua lớp vỏ? Hộp đứng ở đâu có quan trọng không?
+2. Một cái hộp thiếc hình trụ đứng trong trường $(x;y;z)$. Bán kính của nó là $1$, chiều cao là $2$. Thông lượng ra qua lớp vỏ của nó là bao nhiêu? Hộp đứng ở đâu có quan trọng không?
 3. Trong trường $(y^2;\,zx;\,x^2)$ có người treo một cái tủ với đủ cả tay nắm và đường gờ trang trí. Tổng lượng chảy ra qua lớp vỏ của nó là bao nhiêu?
-4. Một mái nhà có các góc $(0;0;0)$, $(1;0;0)$, $(1;1;1)$ và $(0;1;1)$. Đi quanh nó theo thứ tự ấy trong trường $(z;x;y)$ có rot là $(1;1;1)$. Tổng quanh mép bằng bao nhiêu? Hãy tính một lần dọc theo bốn cạnh và một lần qua mái nhà.
+4. Một mái nhà có các đỉnh $(0;0;0)$, $(1;0;0)$, $(1;1;1)$ và $(0;1;1)$. Đi quanh nó theo thứ tự ấy trong trường $(z;x;y)$ có rot là $(1;1;1)$. Tổng quanh mép bằng bao nhiêu? Hãy tính một lần dọc theo bốn cạnh và một lần qua mái nhà.
 5. Một hình chóp có đỉnh ở $(0;0;0)$. Đáy của nó có diện tích $B$ và cách đỉnh một khoảng $h$. Hãy tìm thể tích bằng trường $(x;y;z)$. Những mặt nào có đóng góp?
 6. Xét trường $(y;z;x)$. Nó có phải là gió của một ngọn đồi không? Nó có phải là rot của một trường khác không?
-7. Một ngọn nến đặt đúng ở một góc của một hình lập phương bằng kính. Trong $4\pi$ của nó, bao nhiêu đi ra qua ba mặt không chạm vào ngọn nến? Và qua mỗi mặt trong ba mặt ấy là bao nhiêu?
-8. Dưới nước, áp suất ở độ sâu $d$ là $d$, với đơn vị chọn sao cho một lít nước nặng $1$. Nó đẩy vuông góc vào mọi lớp vỏ từ bên ngoài. Một vật treo chìm hẳn trong nước. Hãy chứng tỏ rằng tất cả các lực đẩy ấy cộng lại thì hướng lên trên và bằng đúng trọng lượng của phần nước có thể chứa trong chỗ của vật.
+7. Một ngọn nến đặt đúng ở một đỉnh của một hình lập phương bằng kính. Trong $4\pi$ của nó, bao nhiêu đi ra qua ba mặt không chạm vào ngọn nến? Và qua mỗi mặt trong ba mặt ấy là bao nhiêu?
+8. Dưới nước, áp suất ở độ sâu $d$ là $d$, với đơn vị chọn sao cho một lít nước nặng $1$. Nó đẩy vuông góc vào mọi lớp vỏ từ bên ngoài. Một vật treo chìm hẳn trong nước. Hãy chứng tỏ rằng tất cả các lực đẩy ấy cộng lại thì hướng lên trên và bằng đúng trọng lượng của phần nước bị vật chiếm chỗ.
 9. Trong vùng đất có mười sáu ô, mỗi ô có thể mang một số bất kỳ. Bạn muốn biết chắc mọi con số, dù vùng đất ra sao. Cần ít nhất bao nhiêu lớp vỏ thì làm được?
 
 ::: {.answers}
@@ -93,12 +93,12 @@ Trên giấy: các cột có tên từ A tới D theo chiều từ tây sang đ�
 3. Không có gì cả. Số thứ nhất không phụ thuộc $x$, số thứ hai không phụ thuộc $y$, số thứ ba không phụ thuộc $z$. Vậy độ phân kỳ bằng $0$, và các đường gờ không thay đổi được gì.
 4. Bốn cạnh cho $0$, $\frac32$, $-1$ và $-\frac12$, cộng lại bằng $0$. Mái nhà nghiêng về phía nam, và mũi tên vuông góc với mái, dài bằng diện tích của mái, là $(0;-1;1)$. Với $(1;1;1)$ thì được $-1+1=0$. Rot chạy dọc theo mái mà không đi qua mái.
 5. Mỗi mặt nghiêng gồm những đường thẳng qua đỉnh, và trường chỉ dọc theo các đường ấy. Vậy không có gì đi qua các mặt này. Trên đáy, phần của trường vuông góc với đáy là $h$. Vậy $3V=hB$, tức là $V=\frac13Bh$. Đáy có hình gì cũng được.
-6. Rot của nó là $(-1;-1;-1)$, nên không ngọn đồi nào có thứ gió này. Độ phân kỳ bằng $0$, và trường tốt trong cả không gian, nên nó là rot của một trường. Công thức ở truyện 15.7 cho $\bigl(\frac12z^2-xy;\,-yz;\,0\bigr)$, và rot của trường này là $(y;z;x)$.
-7. Đặt thêm bảy hình lập phương như thế quanh cùng cái góc ấy. Khi đó ngọn nến ở giữa một hình lập phương lớn, và qua lớp vỏ lớn có $4\pi$ đi ra. Tám hình có phần như nhau, mỗi hình $\frac{4\pi}8=\frac\pi2$. Với ba mặt chạm vào ngọn nến, ánh sáng chỉ chạy dọc theo mặt. Vậy qua ba mặt kia có $\frac\pi2$, và qua mỗi mặt có $\frac\pi6$.
+6. Rot của nó là $(-1;-1;-1)$, nên không ngọn đồi nào có thứ gió này. Độ phân kỳ bằng $0$, và trường tốt trong cả không gian, nên nó là rot của một trường. Công thức ở truyện về chong chóng cho $\bigl(\frac12z^2-xy;\,-yz;\,0\bigr)$, và rot của trường này là $(y;z;x)$.
+7. Đặt thêm bảy hình lập phương như thế quanh cùng đỉnh ấy. Khi đó ngọn nến ở giữa một hình lập phương lớn, và qua lớp vỏ lớn có $4\pi$ đi ra. Tám hình có phần như nhau, mỗi hình $\frac{4\pi}8=\frac\pi2$. Với ba mặt chạm vào ngọn nến, ánh sáng chỉ chạy dọc theo mặt. Vậy qua ba mặt kia có $\frac\pi2$, và qua mỗi mặt có $\frac\pi6$.
 8. Gọi $z$ là độ cao, với $z=0$ ở mặt nước. Khi đó độ sâu là $-z$. Trên một mẩu vỏ nhỏ có mũi tên $\mathbf n$, lực đẩy trên mỗi đơn vị diện tích là $-(-z)\,\mathbf n=z\,\mathbf n$. Phần hướng lên của nó chính là lượng mà trường $(0;0;z)$ đưa ra qua mẩu vỏ ấy. Độ phân kỳ của trường này là $1$, nên tất cả các mẩu cộng lại cho thể tích. Với đơn vị đã chọn, đó là trọng lượng của phần nước. Theo hướng đông, lực đẩy ứng với trường $(z;0;0)$ có độ phân kỳ $0$, và theo hướng bắc cũng vậy. Vậy theo chiều ngang không còn lại gì.
 9. Mười sáu. Đặt một lớp vỏ quanh từng ô là đủ. Ít hơn thì không bao giờ đủ, vì mỗi lớp vỏ cho một phương trình, mà ít hơn mười sáu phương trình bậc nhất thì không thể định được mười sáu ẩn. Nếu biết trước rằng chỉ vài ô có số thì có khi dùng ít lớp vỏ hơn.
 
-*Cái nắp.* Ở sát tâm, mỗi vòng đi mũi tên xoay gần đúng một vòng, vì nước ở đó chuyển động gần như một cái đĩa. Ở giữa đường, trong nhiều cái bát nó xoay chậm lại. Sát thành bát nó xoay ngược: bên nắp gần thành bị giữ lại, còn bên về phía tâm bị kéo đi. Nhiều hay ít thì tùy cái bát và tùy cách khuấy. Có một cái bát ta tính được: ở khoảng cách $r$ nước có tốc độ $r-r^3$, với $r=1$ ở thành bát. Rot của nó là $2-4r^2$.
+*Cái nắp.* Ở sát tâm, mỗi vòng đi mũi tên xoay gần đúng một vòng, vì nước ở đó chuyển động gần như một cái đĩa. Ở giữa đường, trong nhiều cái bát nó xoay chậm lại. Sát thành bát, nước có thể làm nó xoay ngược: bên nắp gần thành bị giữ lại, còn bên về phía tâm bị kéo đi. Ở cái bát thật, vành nước chậm có khi hẹp hơn cái nắp, hoặc cái nắp cọ vào thành, và khi đó ta không thấy được điều này. Ta có thể tính với một cái bát tự nghĩ ra. Ở khoảng cách $r$, nước của nó có tốc độ $r-r^3$, với $r=1$ ở thành bát. Tổng dọc theo đường tròn ấy là $2\pi r(r-r^3)=2\pi(r^2-r^4)$. Từ $r$ tới $r+h$ tổng này tăng khoảng $2\pi(2r-4r^3)h$, còn cái vành ở giữa có diện tích khoảng $2\pi rh$. Lấy số trước chia cho số sau thì được rot, là $2-4r^2$. Một cái nắp rất nhỏ xoay với tốc độ bằng nửa rot, là $1-2r^2$. Nó đi quanh bát với tốc độ góc bằng tốc độ của nước chia cho $r$, là $1-r^2$. Khi $r=0{,}5$, hai số ấy là $0{,}5$ và $0{,}75$, nên mỗi vòng đi cái nắp xoay $0{,}5:0{,}75\approx0{,}67$ vòng.
 
 | Khoảng cách $r$ | Rot | Số vòng xoay của một cái nắp rất nhỏ trong mỗi vòng đi |
 |---:|---:|---:|
@@ -109,13 +109,13 @@ Trên giấy: các cột có tên từ A tới D theo chiều từ tây sang đ�
 
 Cái nắp thật thì không rất nhỏ, nên ở sát thành nó không làm đúng hẳn như trong bảng.
 
-*Cả mặt nước.* Tổng bằng $0$. Theo định lý Stokes, nó là tổng dọc theo thành bát, mà ở đó nước đứng yên. Vậy trong mọi cái bát mà nước dính vào thành, phần ở giữa xoay tới bao nhiêu thì phần sát thành xoay ngược lại đúng bấy nhiêu.
+*Cả mặt nước.* Tổng bằng $0$. Theo định lý Stokes, nó là tổng dọc theo thành bát, mà ở đó nước đứng yên. Vậy trong mọi cái bát mà nước dính vào thành, phần rot dương và phần rot âm có độ lớn bằng nhau.
 
 ![Hình 6. Bên trái là cái bát đã khuấy, màu xanh ở chỗ rot dương, màu cam ở chỗ rot âm. Bên phải là rot từ tâm ra tới thành bát. Ở bên phải phần màu cam trông nhỏ hơn. Nhưng nó thuộc về vành ngoài, nơi các đường tròn dài hơn, và hai tổng bằng nhau về độ lớn.](figs/06-vi.svg)
 
-*Chiếc thắt lưng.* Nó vẫn liền một mảnh. Chiếc thắt lưng mới dài $60$ xăng-ti-mét, rộng $3$ xăng-ti-mét, và bị xoắn nhiều lần. Cả mười đường nối đều khớp. Đi một vòng quanh nó là đi hai vòng quanh chiếc cũ, nên ta trở về ở đúng phía mà ta bắt đầu. Nó có hai phía, và định lý Stokes lại dùng được. Nó cũng có hai mép, mép cũ và mép do kéo cắt ra. Mỗi mép đi quanh lỗ hai vòng, và hai mép được đi ngược chiều nhau. Vậy ta được $4\pi-4\pi=0$, đúng như phải thế ở nơi rot bằng $0$.
+*Chiếc thắt lưng.* Nó vẫn liền một mảnh. Chiếc thắt lưng mới dài $60$ xăng-ti-mét, rộng $3$ xăng-ti-mét, và xoắn cả thảy hai vòng. Cả mười đường nối đều khớp. Đi một vòng quanh nó là đi hai vòng quanh chiếc cũ, nên ta trở về ở đúng phía mà ta bắt đầu. Nó có hai phía, và định lý Stokes lại dùng được. Nó cũng có hai mép, mép cũ và mép do kéo cắt ra. Mỗi mép đi quanh lỗ hai vòng, và hai mép được đi ngược chiều nhau. Vậy ta được $4\pi-4\pi=0$, đúng như phải thế ở nơi rot bằng $0$.
 
-*Tấm thẻ.* Cái bóng rộng $10$ xăng-ti-mét khi tường cách đèn $40$, và $15$ xăng-ti-mét khi tường cách đèn $60$. Vậy nó chứa vừa $4$ tấm và $9$ tấm. Cũng từng ấy ánh sáng lẽ ra phải phủ kín cái bóng, nên ở đó ánh sáng loãng đi $4$ lần và $9$ lần. Mặt cầu bán kính $20$ có diện tích $1600\pi$, khoảng $5027$ xăng-ti-mét vuông, và $5027:25\approx201$. Vậy cần khoảng $200$ tấm thẻ, và mỗi tấm hứng khoảng một phần hai trăm ánh sáng.
+*Tấm thẻ.* Cái bóng rộng $10$ xăng-ti-mét khi tường cách đèn $40$, và $15$ xăng-ti-mét khi tường cách đèn $60$. Vậy nó chứa vừa $4$ tấm và $9$ tấm. Nếu bỏ tấm thẻ đi, chừng ấy ánh sáng sẽ trải ra khắp chỗ của cái bóng, nên ở đó nó loãng đi $4$ lần và $9$ lần. Mặt cầu bán kính $20$ có diện tích $1600\pi$, khoảng $5027$ xăng-ti-mét vuông, và $5027:25\approx201$. Vậy cần khoảng $200$ tấm thẻ, và mỗi tấm hứng khoảng một phần hai trăm ánh sáng.
 
 *Vùng đất.* Nửa phía tây không trống. Nửa phía nam cho $3$, mà phần tư phía đông của nó cho $0$, nên phần tư tây nam cho $+3$. Khi đó phần tư tây bắc phải cho $-3$, và phần tư đông bắc cho $+2$.
 
@@ -131,26 +131,26 @@ Không có ô nào là chắc chắn. Ở đây có một mạch nước cho $3$
 
 ## Sổ tay của cả chương
 
-Alice viết cả chương lên một trang giấy. Viết xong thì nồi súp cũng vừa nóng lại.
+Trong lúc đợi nồi súp nóng lại, Alice viết cả chương lên một trang giấy.
 
 | Truyện | Câu hỏi | Câu trả lời | Coi chừng |
 |---|---|---|---|
 | Guồng nước và cái lồng | Nước ở đây có xoáy không, có sinh ra không? | Mũi tên $\operatorname{rot}\mathbf F$ và con số $\operatorname{div}\mathbf F$ | Đi vòng không phải là xoay |
-| Chiếc lưới trên vành | Bao nhiêu đi qua một tấm lưới? | Tổng dọc theo mép của nó | Chọn phía trước, tính dấu sau |
+| Chiếc lưới trên vành | Thông lượng qua một tấm lưới là bao nhiêu? | Tổng dọc theo mép của nó | Chọn phía trước, tính dấu sau |
 | Những tấm lưới khâu liền | Có nhất thiết phải là tấm lưới này không? | Không, lưới nào trên cùng cái vành cũng cho cùng một số | Lưới phải có hai phía |
-| Cái hộp dưới nước | Bao nhiêu chảy ra qua lớp vỏ? | $\iiint\operatorname{div}\mathbf F\,dV$ trên phần bên trong | Lớp vỏ phải kín |
+| Cái hộp dưới nước | Thông lượng ra qua lớp vỏ là bao nhiêu? | $\iiint\operatorname{div}\mathbf F\,dV$ trên phần bên trong | Lớp vỏ phải kín |
 | Cái lỗ trong quả cầu tuyết | Nếu trường hỏng ở một chỗ thì sao? | Cắt bỏ chỗ ấy, và tính cả lớp vỏ trong | Ở mọi nơi mũi tên chỉ ra khỏi khối |
-| Năm trăm bốn mươi lít | Cái rìa nói gì về bên trong? | Mạch nước trừ thay đổi | Đó là một tổng, không phải một địa điểm |
-| Chong chóng bên sườn đồi | Trường nào sinh ra từ trường khác? | $\operatorname{rot}\nabla f=\mathbf 0$ và $\operatorname{div}\operatorname{rot}\mathbf F=0$ | Muốn quay ngược lại, vùng đất không được có loại lỗ làm hỏng |
+| Năm trăm bốn mươi lít | Cái rìa nói gì về bên trong? | Mạch nước trừ thay đổi | Chỉ biết tổng, không biết ở đâu |
+| Chong chóng bên sườn đồi | Trường nào sinh ra từ trường khác? | $\operatorname{rot}\nabla f=\mathbf 0$ và $\operatorname{div}\operatorname{rot}\mathbf F=0$ | Chiều ngược lại chỉ đúng khi miền không có loại lỗ làm hỏng nó |
 
 ::: {.verse}
 **Con suối trong bếp**
 
-| Thìa đưa, nắp chạy theo mau,
-| Giữa dòng xoay tới, mé sau xoay về.
+| Thìa đưa, nắp chạy vòng quanh,
+| Giữa dòng xoay tới, sát thành xoay về.
 | Kéo đi thẳng giữa hai lề,
 | Thắt lưng chẳng đứt, chẳng hề ngắn đi.
-| Đèn soi tấm thẻ đen sì,
+| Đèn soi thẻ nhỏ, lạ chi
 | Bóng trên tường rộng, sáng thì loãng ra.
 | Mạch nào dưới cỏ quanh ta,
 | Hỏi đàn sếu trắng, sếu già lặng im.
@@ -158,10 +158,10 @@ Alice viết cả chương lên một trang giấy. Viết xong thì nồi súp 
 
 ## Cánh cửa tiếp theo
 
-Chín rưỡi tối, Giáo sư mới được ăn súp. Trong lúc ấy Alice lật dải giấy lại và viết lên mặt sau. Dòng đầu là một định luật ở Chương 12: trên một con đường, phần leo được bằng độ cao lúc cuối trừ độ cao lúc đầu. Sau đó là định lý Green ở Chương 13, cho một thửa ruộng phẳng có hàng rào. Ở dưới cô viết định lý Stokes và định lý Gauss.
+Chín rưỡi tối, Giáo sư mới được ăn súp. Trong lúc ấy Alice lật dải giấy lại và viết lên mặt sau. Dòng đầu là một định lý ở Chương 12: trên một con đường, phần leo được bằng độ cao lúc cuối trừ độ cao lúc đầu. Sau đó là định lý Green ở Chương 13, cho một thửa ruộng phẳng có hàng rào. Ở dưới cô viết định lý Stokes và định lý Gauss.
 
-![Hình 7. Bốn định luật: một con đường có hai đầu, một thửa ruộng phẳng có hàng rào, một tấm lưới trên vành, và một cái hộp có lớp vỏ.](figs/07-vi.svg)
+![Hình 7. Bốn định lý, phần bên trong màu xanh và biên màu cam: một con đường có hai đầu, một thửa ruộng phẳng có hàng rào, một tấm lưới trên vành, và một cái hộp có lớp vỏ.](figs/07-vi.svg)
 
 "Cùng một thứ viết bốn lần," Oliver nói.
 
-"Ký hiệu khác nhau, chữ cũng khác nhau," Alice nói. "Với con đường thì ta cộng dọc theo một đường, mà biên chỉ là hai điểm. Với cái hộp thì ta cộng trong không gian, mà biên là một lớp vỏ." Cô đọc lại bốn dòng từ trên xuống dưới. Ta có bốn định luật, và định luật nào cũng nói "biên" và "bên trong". Có phải chỉ là một định luật không?
+"Ký hiệu khác nhau, chữ cũng khác nhau," Alice nói. "Với con đường thì ta cộng dọc theo một đường, mà biên chỉ là hai điểm. Với cái hộp thì ta cộng trong không gian, mà biên là một lớp vỏ." Cô đọc lại bốn dòng từ trên xuống dưới. Ta có bốn định lý, và định lý nào cũng nói "biên" và "bên trong". Có phải chỉ là một định lý không?

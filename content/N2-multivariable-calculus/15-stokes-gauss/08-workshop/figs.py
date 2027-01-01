@@ -217,7 +217,7 @@ def laws(t, num):
     way(s, [h(cos(a), sin(a)) for a in CIRCLE[40:] + [v + 2 * pi for v in CIRCLE[1:41]]], ORANGE, 4.5, 14)
     b = Space(562, 190, 78, az=28, el=24)
     for wall in ([(0, 0, 0), (1, 0, 0), (1, 0, 1), (0, 0, 1)], [(1, 0, 0), (1, 1, 0), (1, 1, 1), (1, 0, 1)], [(0, 0, 1), (1, 0, 1), (1, 1, 1), (0, 1, 1)]):
-        s.poly([b(*v) for v in wall], BLUE, ORANGE, 4.5, .25), s.poly([b(*v) for v in wall], 'none', ORANGE, 4.5)
+        s.poly([b(*v) for v in wall], ORANGE, None, opacity=.35), s.poly([b(*v) for v in wall], 'none', ORANGE, 4.5)
     for v, d in (((.5, 0, .5), (0, -.55, 0)), ((1, .5, .5), (.42, 0, 0)), ((.5, .5, 1), (0, 0, .42))):
         s.arrow(*b(*v), *b(*[i + j for i, j in zip(v, d, strict=True)]), INK, 3, head=10)
     for x, name, edge in zip((90, 262, 436, 612), t['laws'], t['edges'], strict=True):
