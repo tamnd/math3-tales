@@ -58,6 +58,8 @@ if __name__ == '__main__':
         found = all_parties(couples)
         different = tuple(range(2 * couples + 1))
         assert found[different] == {(couples, couples)}  # the wife and the host
+        if couples == 1:  # answer 3: what is left after three couples have gone home
+            assert {w for w, _ in found[(0, 1, 1)]} == {0, 1}
         if couples == 2:
             print('answers 1, 2, 2, 3, 4: the wife can have', sorted({w for w, _ in found[(1, 2, 2, 3, 4)]}))
             assert {w for w, _ in found[(1, 2, 2, 3, 4)]} == {1, 2, 3, 4}

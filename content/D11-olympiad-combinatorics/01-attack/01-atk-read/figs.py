@@ -1,5 +1,5 @@
 """The seven pictures of D11 1.1, drawn from the suppers in sums.py."""
-from math import cos, radians, sin
+from math import atan2, cos, degrees, radians, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import CLINKS, GUESTS, PARTY, PEOPLE, SAME, count
@@ -9,9 +9,9 @@ TEXT = {
     'en': dict(
         land='land', sea='the sea', tickets='ticket hall', street='the street', left='six halls on the left', right='six halls on the right', round_=('round', 'room'),
         host='ticket seller', wife='wife', couple='a guest couple',
-        everybody='clinks with these eight', partner='own partner', nothing='no clink at all',
+        everybody='clinks with these eight', partner='the partner', nothing='no clink at all',
         start='at the supper', gone='go home', others='she', he='he', lost='the wife has', rows=['after 1 couple', 'after 2 couples', 'after 3 couples', 'after 4 couples'],
-        both_=['the wife has 1', 'the wife has 3'],
+        both_=['the wife clinked once', 'the wife clinked three times'],
         road=[('Read', 'and read again'), ('Three lines', 'given, asked, possible'), ('The full list', 'each number once'),
               ('The two ends', '8 and 0 are a couple'), ('One couple less', 'the same puzzle'), ('Look back', 'is there such a supper?')],
         titles=['The arcade from above. The ticket hall stands on the land side, then a street with six halls on each side runs into the sea and ends in a round room',
@@ -26,7 +26,7 @@ TEXT = {
         host='ông bán vé', wife='vợ', couple='một cặp khách',
         everybody='cụng với tám người này', partner='vợ hoặc chồng', nothing='chưa cụng lần nào',
         start='trong bữa tối', gone='ra về', others='vợ', he='chồng', lost='người vợ có', rows=['sau 1 cặp', 'sau 2 cặp', 'sau 3 cặp', 'sau 4 cặp'],
-        both_=['người vợ có 1', 'người vợ có 3'],
+        both_=['người vợ cụng 1 lần', 'người vợ cụng 3 lần'],
         road=[('Đọc', 'rồi đọc lại'), ('Ba dòng chữ', 'đã cho, phải tìm, có thể'), ('Danh sách đầy', 'mỗi số đúng một lần'),
               ('Hai đầu dãy số', '8 và 0 là một cặp'), ('Bớt một cặp', 'vẫn câu đố cũ'), ('Nhìn lại', 'có bữa tối ấy không?')],
         titles=['Phố Thách Đố nhìn từ trên cao. Phòng vé ở phía đất liền, rồi con phố có sáu gian mỗi bên chạy ra biển, cuối phố là căn phòng tròn',
@@ -138,31 +138,40 @@ def ring_places(n, x, y, r, start=90):
     return [(x + r * cos(radians(start - 360 * k / n)), y - r * sin(radians(start - 360 * k / n))) for k in range(n)]
 
 
+def oval(s, a, b, long=46, short=25):
+    """A dashed line round the couple at the places a and b."""
+    s.ring((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, long, short, turn=degrees(atan2(a[1] - b[1], b[0] - a[0])))
+
+
 def supper(t, num):
-    s = Sheet(700, 440)
-    at = dict(zip(PEOPLE, ring_places(10, 350, 220, 178, 108), strict=True))
+    s = Sheet(700, 460)
+    at = dict(zip(PEOPLE, ring_places(10, 350, 230, 178, 108), strict=True))
     for a, b in PARTY:
         s.line(*at[a], *at[b], BLUE, 1.8)
+    for a, b in zip(PEOPLE[::2], PEOPLE[1::2], strict=True):
+        oval(s, at[a], at[b], 86, 29)
     for p, (x, y) in at.items():
         s.dot(x, y, {'wife': ORANGE, 'host': INK}.get(p, BLUE), 18, num(CLINKS[p]))
     (x, y), (u, v) = at['wife'], at['host']
-    s.text(x - 28, y + 6, t['wife'], at='end')
-    s.text(u - 28, v + 4, t['host'], at='end')
+    s.text(x - 34, y + 22, t['wife'], at='end')
+    s.text(u - 40, v - 2, t['host'], at='end')
     return s
 
 
 def same(t, num):
-    s = Sheet(700, 330)
+    s = Sheet(700, 336)
     for side, party in enumerate(SAME.values()):
-        at = ring_places(6, 190 + 340 * side, 158, 108, 120)
+        at = ring_places(6, 190 + 340 * side, 164, 108, 120)
         have = count(party, range(6))
         for a, b in party:
             s.line(*at[a], *at[b], BLUE, 2)
+        for k in (0, 2, 4):
+            oval(s, at[k], at[k + 1], 84, 27)
         for p, (x, y) in enumerate(at):
             s.dot(x, y, INK if p == 0 else ORANGE if p == 1 else BLUE, 18, num(have[p]))
-        s.text(at[0][0] - 10, at[0][1] - 28, t['host'], size=14)
-        s.text(at[1][0] + 10, at[1][1] - 28, t['wife'], size=14)
-        s.text(190 + 340 * side, 314, t['both_'][side], bold=True)
+        s.text(at[0][0] - 10, at[0][1] - 36, t['host'], size=14)
+        s.text(at[1][0] + 10, at[1][1] - 36, t['wife'], size=14)
+        s.text(190 + 340 * side, 322, t['both_'][side], bold=True)
     return s
 
 
