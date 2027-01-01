@@ -124,7 +124,7 @@ def draw(lang, t, num):
     # 7: about four thousand of what?
     s = Sheet(700, 430)
     room(s, 0, 270, window=(90, 100))
-    for side, peeled, x0 in ((-1, True, 152), (1, False, 548)):
+    for _, peeled, x0 in ((-1, True, 152), (1, False, 548)):
         for r in range(11):
             for i in range(11 - r):
                 s.add(potato(round(x0 + (i - (10 - r) / 2) * 25, 1), 400 - r * 17, 1.0, (i * 41 + r * 67) % 70 - 35, peeled))

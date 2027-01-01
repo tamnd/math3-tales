@@ -29,7 +29,8 @@ if __name__ == '__main__':
     door, left = [n for n in range(600, 801) if near(n, 100) == 700], range(672, 732)
     gone = [n for n in door if n not in left]
     assert (door[0], door[-1]) == (650, 749) and len(gone) == 40
-    assert [n for n in gone if n < 700] == list(range(650, 672)) and [n for n in gone if n > 700] == list(range(732, 750)) and (672 - 650, 750 - 732) == (22, 18)
+    assert [n for n in gone if n < 700] == list(range(650, 672))
+    assert [n for n in gone if n > 700] == list(range(732, 750)) and (672 - 650, 750 - 732) == (22, 18)
     pairs = [(n, n + 1) for n in range(1000) if near(n + 1, 10) - near(n, 10) == 10]
     assert all(a % 10 == 4 for a, _ in pairs) and {(4, 5), (64, 65), (374, 375)} <= set(pairs) and len(pairs) == 100
     assert near(39700, 1000) == 40000 == (39 + 1) * 1000

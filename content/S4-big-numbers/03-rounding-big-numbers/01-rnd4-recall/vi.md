@@ -78,7 +78,7 @@ Em cần một chiếc thước dây, giấy, bút chì, và một người lớ
 
 ## Bí mật toán học
 
-> Làm tròn một số là đi tới số tròn gần nó nhất. Nếu đứng đúng chính giữa thì đi lên.
+> Làm tròn một số là đi tới số tròn gần nhất. Nếu đứng đúng chính giữa thì đi lên.
 
 Làm tròn 372 đến hàng chục thì được 370, làm tròn đến hàng trăm thì được 400. Dấu ≈ đọc là "khoảng" hoặc "gần bằng":
 
