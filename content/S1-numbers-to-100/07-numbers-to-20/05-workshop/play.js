@@ -10,7 +10,7 @@ Tales.start('change-over', (box, lang) => {
   const reset = () => { moved = 0; guess = null; };
   const button = (words, act, more = {}) => el('button', { type: 'button', onclick: () => { act(); draw(); }, ...more }, words);
   const change = (i, by) => button(by > 0 ? '+ 1' : '− 1', () => { people[i] += by; reset(); }, {
-    'aria-label': vi ? `${by > 0 ? 'Thêm' : 'Bớt'} một người ở ${name(i)}` : `One person ${by > 0 ? 'more' : 'less'} in the ${name(i)}`,
+    'aria-label': vi ? `${by > 0 ? 'Thêm' : 'Bớt'} một người ở ${name(i)}` : `One person ${by > 0 ? 'more' : 'fewer'} in the ${name(i)}`,
   });
   const steps = [0, 1].map(i => [change(i, -1), change(i, 1)]);
   const guesses = Array.from({ length: 9 }, (_, n) => button(String(n), () => { if (moved === 0) guess = n; }));
@@ -55,6 +55,6 @@ Tales.start('change-over', (box, lang) => {
   }
   const row = (...kids) => el('div', { class: 'row' }, ...kids);
   box.append(svg, ask, row(...guesses), row(over, again), say,
-    row(vi ? 'Đò trước:' : 'First ferry:', ...steps[0], vi ? 'Đò sau:' : 'Second ferry:', ...steps[1]), row(...fill));
+    row(vi ? 'Đò trước:' : 'First ferry:', ...steps[0]), row(vi ? 'Đò sau:' : 'Second ferry:', ...steps[1]), row(...fill));
   draw();
 });

@@ -34,9 +34,9 @@ Ten is a full ferry here, in each tale. The child sees the ferry first and the d
 - The hand: the bow opens, and all four pears come out of the box. Six stay there, and three lie beside it.
 - Sentence: Open the ten. / Mở hộp mười ra. At the end: Take from the ten, then put the rest together. / Lấy ở mười ra, rồi gộp chỗ còn lại.
 - Numbers: 13 - 4 = 9. Mistake: 4 - 3 = 1, so "eleven are left", and Carla gets two pears.
-- Pictures: 1 box and three pears, 2 four empty hands, 3 Carla gets two (is it four?), 4 the open box, 5 six and three, 6 the bow on the cat, 7 a box with a scarf and three blocks beside it.
+- Pictures: 1 box and three pears, 2 four empty plates, 3 Carla gets two (is it four?), 4 the open box, 5 six and three, 6 the bow on the cat, 7 a box with a scarf and three blocks beside it.
 
 ## 7.5 The workshop
 
 - Play `change-over`: two ferries with 4 to 9 people each. The child guesses how many stay in the second when the first is full. Then one person at a time changes over, and the number of all people stays.
-- Game for two: Carla's ferry, with one paper cube (4 to 9) and 18 paper people. Thing to make: two paper ferries. Seven puzzles, most of them pictures. The next door leads to the reeds.
+- Game for two: Carla's ferry, with six slips of paper (4 to 9) in a hat and 18 paper people. Two people sit in the ferry at the start, because then both players win equally often. Thing to make: two paper ferries. Seven puzzles, most of them pictures. The next door leads to the reeds.
