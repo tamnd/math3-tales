@@ -120,3 +120,10 @@ def glass(s, x, y, a=30):
     """A small square mirror; (x, y) is its upper left corner."""
     s.rect(x, y, a, a, '#d3e6ee', BRASS, 2.6, r=2)
     s.path(f'M{x + a * .2:.1f} {y + a * .55:.1f} l{a * .32:.1f} {-a * .32:.1f} M{x + a * .32:.1f} {y + a * .78:.1f} l{a * .42:.1f} {-a * .42:.1f}', stroke='#fff', width=2.4, opacity=0)
+
+
+def box(x, y, k, number):
+    """The music box with a handle and a dial, 130 k wide. (x, y) is the middle of its base."""
+    g = f'<path d="M66 -52 H84 V-74" fill="none" stroke-width="7"/><circle cx="84" cy="-78" r="8" fill="{GOLD}"/><rect x="-66" y="-96" width="132" height="96" rx="6" fill="#8f2d3a"/><rect x="-72" y="-108" width="144" height="16" rx="5" fill="{BRASS}"/>'
+    g += f'<rect x="-36" y="-74" width="72" height="50" rx="8" fill="{CREAM}"/><path d="M-56 -84 v60 M56 -84 v60" stroke="{GOLD}" stroke-width="3"/><text x="0" y="-36" font-size="34" font-weight="600" text-anchor="middle" fill="{INK}" stroke="none">{number}</text>'
+    return _at(x, y, k, g)

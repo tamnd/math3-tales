@@ -5,8 +5,8 @@ from pathlib import Path
 
 sys.path.append(str(Path(__file__).parents[1]))
 import kit  # noqa: E402
-from lighthouse import BRASS, CREAM, DARK, GOLD, INK, RUST, STONE, _at, room  # noqa: E402
-from mirrors import card, dancer  # noqa: E402
+from lighthouse import BRASS, CREAM, DARK, INK, RUST, STONE, _at, room  # noqa: E402
+from mirrors import box, card, dancer  # noqa: E402
 from sheet import Sheet, both  # noqa: E402
 
 ALL, HOME = 36, 28
@@ -19,13 +19,6 @@ TEXT = {
     'vi': dict(t1='Chiếc hộp nhạc đặt số 36, bên cạnh là các vũ công thiếc mang số đang chờ', t2='1 nhảy với 36, 2 nhảy với 18', t3='3 với 12, 4 với 9, còn 5 ngồi uống trà', t4='6 đứng một mình giữa sàn',
                t5='6 nhảy với hình của mình trong gương', t6='Các số đứng thành một hàng, mỗi số có một chiếc cầu nối với bạn nhảy', t7='Chín vũ công và một tấm gương', t8='Danh sách còn trống cho buổi khiêu vũ của số 28'),
 }
-
-
-def box(x, y, k, number):
-    """The music box with a handle and a dial, 130 k wide. (x, y) is the middle of its base."""
-    g = f'<path d="M66 -52 H84 V-74" fill="none" stroke-width="7"/><circle cx="84" cy="-78" r="8" fill="{GOLD}"/><rect x="-66" y="-96" width="132" height="96" rx="6" fill="#8f2d3a"/><rect x="-72" y="-108" width="144" height="16" rx="5" fill="{BRASS}"/>'
-    g += f'<rect x="-36" y="-74" width="72" height="50" rx="8" fill="{CREAM}"/><path d="M-56 -84 v60 M56 -84 v60" stroke="{GOLD}" stroke-width="3"/><text x="0" y="-36" font-size="34" font-weight="600" text-anchor="middle" fill="{INK}" stroke="none">{number}</text>'
-    return _at(x, y, k, g)
 
 
 def partner(n):

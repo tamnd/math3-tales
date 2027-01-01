@@ -49,7 +49,7 @@ Alice mượn cây bút chì. Ở mặt sau tờ giấy, cô bé viết cho mỗ
 **Hai ngọn đèn**
 
 | Đèn bé nháy giây tám,
-| Đèn to thì chưa đâu.
+| Đèn to để về sau.
 | Đến giây mười hai nhé,
 | Hai đèn cùng chào nhau.
 :::
