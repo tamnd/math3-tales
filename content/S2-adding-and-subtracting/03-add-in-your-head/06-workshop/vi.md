@@ -110,7 +110,7 @@ Lời giải nằm ở tận cuối trang.
 | Truyện | Bức tranh nên nhớ | Bức tranh nói gì |
 | --- | --- | --- |
 | Ba quả táo dọn nhà | ba chỗ trống trong giỏ nhỏ | Làm cho tròn chục. Không thêm quả nào, không bớt quả nào. |
-| Đường kẻ trống trơn | bước nhảy dài, bước nhảy ngắn trên đường kẻ | Nhảy kiểu gì cũng được, miễn đừng quên bước nào. |
+| Đường kẻ trống trơn | bước nhảy dài, bước nhảy ngắn trên đường kẻ | Muốn nhảy kiểu gì cũng được, miễn đừng quên bước nào. |
 | Kết quả nấp ở đâu? | dải ruy băng đỏ ở đầu đường kẻ | Đi lùi thì nhìn chỗ đứng. Đi tới thì cộng bước nhảy. |
 | Ngón cái che số 0 | ngón cái bên cạnh số 47 | Đếm quả hay đếm giỏ, nói cho rõ. |
 | Một quả táo quay về | quả táo lăn qua bãi cỏ | Lỡ cho dư một, xin lại một. |

@@ -110,10 +110,10 @@ The answers are at the very end.
 | Tale | The picture to keep | What it tells you |
 | --- | --- | --- |
 | Three Apples Move House | three free places in a basket | Fill the ten. None came and none went. |
-| A Line with Nothing on It | long and short hops over a bare line | Cut the way as you like, and lose no hop. |
+| A Line with Nothing on It | long and short hops over a bare line | Cut the way into any hops you like. Just lose none. |
 | Where Is the Answer Hiding? | a red ribbon at the start of the line | Going back, look at your feet. Going up, add your hops. |
 | A Thumb on the Zero | a thumb next to a 47 | Say what you count: apples or baskets. |
-| One Apple Comes Back | an apple that rolls through the grass | One too many comes home. |
+| One Apple Comes Back | an apple that rolls through the grass | One too many? Then one comes home. |
 
 ::: {.verse}
 **All in the Head**
