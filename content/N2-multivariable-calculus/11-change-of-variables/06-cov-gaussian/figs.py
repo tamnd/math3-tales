@@ -10,7 +10,7 @@ TEXT = {
     'en': dict(
         mistake='mistake in millimetres', ask='area?', known='area 0.32', bell='bell', xbell='x · bell', floor='the floor from above', slices='the heap in slices',
         side='the heap from the side', square='square', inner='radius a', outer='radius a√2', half='a', ground='on the ground: 3.63', paper='on the paper: 3.14',
-        sink='x² + xy + y²', climb='x² + 3xy + y²', height='height', on='along y = −x',
+        sink='−(x² + xy + y²)', climb='−(x² + 3xy + y²)', height='height', on='along y = −x',
         road=[('One bell', 'no formula'), ('Two bells', 'one round heap'), ('Slices', 'J · J'),
               ('Rings', 'factor r, sum π'), ('The bell', 'area √π'), ('A leaning heap', 'one determinant')],
         titles=['Eighty dots in columns under a bell curve, most of them near the mistake 0',
@@ -24,7 +24,7 @@ TEXT = {
     'vi': dict(
         mistake='sai số tính bằng milimét', ask='diện tích?', known='diện tích 0,32', bell='quả chuông', xbell='x · quả chuông', floor='sàn nhìn từ trên', slices='đống tuyết cắt lát',
         side='đống tuyết nhìn từ bên', square='hình vuông', inner='bán kính a', outer='bán kính a√2', half='a', ground='trên mặt đất: 3,63', paper='trên giấy: 3,14',
-        sink='x² + xy + y²', climb='x² + 3xy + y²', height='chiều cao', on='dọc theo y = −x',
+        sink='−(x² + xy + y²)', climb='−(x² + 3xy + y²)', height='chiều cao', on='dọc theo y = −x',
         road=[('Một quả chuông', 'không có công thức'), ('Hai quả chuông', 'một đống tuyết tròn'), ('Cắt lát', 'J · J'),
               ('Cắt vòng', 'hệ số r, tổng π'), ('Quả chuông', 'diện tích √π'), ('Đống nghiêng', 'một định thức')],
         titles=['Tám mươi chấm xếp thành cột dưới đường cong hình chuông, phần lớn ở gần sai số 0',
@@ -184,8 +184,9 @@ def valley(t, num):
     for h in (1, 2, 3, 4):
         s.text(cx - 2.85 * u, base - high * h + 5, num(h), size=16)
         s.line(cx - 2.78 * u, base - high * h, cx + 2.6 * u, base - high * h, '#ddd', 1)
-    s.text(cx + 1.3 * u, 60, t['climb'], colour=ORANGE, at='start', bold=True)
-    s.text(cx + 1.3 * u, 244, t['sink'], colour=BLUE, at='start', bold=True)
+    for y, name, colour in ((64, 'climb', ORANGE), (248, 'sink', BLUE)):  # the heights, with the exponent raised
+        s.text(cx + 1.3 * u, y, 'e', colour=colour, at='start', size=22, bold=True)
+        s.text(cx + 1.3 * u + 13, y - 11, t[name], colour=colour, at='start', size=15, bold=True)
     s.text(cx, base + 52, t['on'], bold=True)
     return s
 

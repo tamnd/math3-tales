@@ -9,9 +9,9 @@ For eleven years the measurer had measured her doorstep every evening, to stay i
 
 The edge of the hill was so smooth that she had written a formula beside it. Over the mistake $x$, in millimetres, it has the height $e^{-x^2}$. (That mistakes like to pile up in this shape is an experience, and the theory of chance explains it. Here we believe her.)
 
-![Figure 1. The hill of the evenings and the bell that goes round it. Each dot stands for fifty evenings.](figs/01-en.svg)
+![Figure 1. The hill of the evenings and the bell that goes round it. Here each dot stands for fifty evenings. The coloured ones lie within one millimetre.](figs/01-en.svg)
 
-On the last day of the visit she asked a plain question. In how many of her $4000$ evenings had she been right within one millimetre? Oliver opened the book and began to count. Alice said that there was no need to count. The dots over the piece from $-1$ to $1$ are to all the dots as the area there is to the whole area under the bell. So one wants two areas. But how large is the whole area?
+On the last day of the visit she asked a plain question. In how many of her $4000$ evenings had she been right within one millimetre? Oliver opened the book and began to count. Alice said that there was no need to count. The dots fill the bell evenly. So the share of the dots that lie between $-1$ and $1$ is the same as the share of the area that lies there. One needs two areas. But how large is the whole area?
 
 ## The basket
 
@@ -21,7 +21,7 @@ $$e^{-x^2}+\frac{e^{-x^2}}{2x^2}$$
 
 The first part was right and the second was too much. She tried to repair it, and the repair needed a repair. By three o'clock the paper basket was full, and Euclid sat on it like a lid.
 
-It was not her fault. For this bell there is no such function that can be written with powers, roots, $e$, logarithms and the functions of angles. This has been proved, and we take it on trust. What made her angry was that only a trifle was missing. For $x\,e^{-x^2}$, with one small $x$ in front, the function is known at once. It is $-\frac12e^{-x^2}$.
+It was not her fault. For this bell there is no such function that can be written with powers, roots, $e$, logarithms and the functions of angles. This has been proved, and we take it on trust. (Functions that one can write in this way are called elementary.) What made her angry was that only a trifle was missing. For $x\,e^{-x^2}$, with one small $x$ in front, the function is known at once. It is $-\frac12e^{-x^2}$.
 
 ![Figure 2. The bell, and the bell times x. For the second curve the area up to each x is known, for the first one no such formula exists.](figs/02-en.svg)
 
@@ -71,13 +71,13 @@ $$2\pi\cdot\frac12\left(1-e^{-R^2}\right)=\pi\left(1-e^{-R^2}\right)$$
 
 For $R=1$ this is $63.2$ per cent of $\pi$, for $R=2$ it is $98.2$, and for $R=3$ already $99.99$. For larger and larger discs it goes to $\pi$.
 
-![Figure 4. The heap in rings. The discs with the radius 1, 2 and 3 already carry nearly everything.](figs/04-en.svg)
+![Figure 4. The heap in rings. The percentages count from the middle: so much of the snow lies on the disc with the radius 1, 2 and 3.](figs/04-en.svg)
 
 One gap is left. The slices, cut off at $a$ and $-a$, fill a square, and the rings fill a disc. But nowhere is the height below $0$, so more floor never means less snow. The disc with the radius $a$ lies in the square, and the square lies in the disc with the radius $a\sqrt2$. The snow over the square is therefore between
 
 $$\pi\left(1-e^{-a^2}\right)\quad\text{and}\quad\pi\left(1-e^{-2a^2}\right)$$
 
-Both go to $\pi$, and the square has no other choice.
+Both go to $\pi$, so the snow over the square goes to $\pi$ as well.
 
 ![Figure 5. A square between two discs.](figs/05-en.svg)
 
@@ -101,10 +101,10 @@ $$J=\sqrt\pi\approx1.7725$$
 | They cut the heap up, ring by ring,
 | The missing letter came for free,
 | And two together told the thing
-| That one had kept with lock and key.
+| That one kept under lock and key.
 :::
 
-The answer for the measurer was now short. For the piece from $-1$ to $1$ there is no such trick, and thin strips give $1.494$. Divided by $1.7725$ this is $0.843$, so about $3370$ of the $4000$ evenings. At this moment Oliver shut the book and announced $3381$. He had counted for six hours, and he looked at Alice's two lines as one looks at a person who has come by train.
+The answer for the measurer was now short. For the piece from $-1$ to $1$ there is no such trick, and thin strips give $1.494$. Divided by $1.7725$ this is $0.843$, so about $3370$ of the $4000$ evenings. At this moment Oliver shut the book and announced $3381$. He had counted for six hours, and he looked at Alice's two lines as a tired walker looks at somebody who has come by train.
 
 If one divides the bell by $\sqrt\pi$, its whole area is $1$, and each piece of area is directly a share. This is how the bell appears in the theory of chance. There such a bell is called a **normal distribution**.
 
@@ -124,11 +124,13 @@ $$\frac{\pi}{\sqrt3/2}=\frac{2\pi}{\sqrt3}\approx3.63$$
 
 ![Figure 6. The leaning heap from above and its picture on the paper. Ovals become circles, and the ground is larger than the paper.](figs/06-en.svg)
 
-It always goes like this, as long as the expression $x^2+xy+y^2$, or whatever stands in its place, is above $0$ everywhere except in the middle. Then the number before $x^2$ is positive, and one can complete the square. Where this square is $0$, only the rest is left, so the rest is above $0$ as well, and it has one letter less. One goes on with the next letter, until all are squares. One determinant is the whole price.
+One can read this number without completing the square. Write the expression as a table with the rows $(1,\frac12)$ and $(\frac12,1)$: the squares on the diagonal, and the one $xy$ shared between the two other places. Its determinant is $1\cdot1-\frac12\cdot\frac12=\frac34$, and this is $\left(\frac{\sqrt3}2\right)^2$. So one divides $\pi$ by the root of this determinant.
 
-The condition is not an ornament. Oliver changed one number and wrote $x^2+3xy+y^2$. Walk along the line $y=-x$: there the expression is $x^2-3x^2+x^2=-x^2$. At $x=1$ the heap is $e^1\approx2.7$ high, at $x=2$ it is $e^4\approx54.6$, and at $x=3$ it is over eight thousand. That is no heap. It is a valley with walls that grow without end, and so does the sum.
+This works for each such expression that is above $0$ everywhere except in the middle. Our example shows why. The number before $x^2$ is the value at $(1,0)$, so it is above $0$, and one can complete the square. This first square, here $\left(x+\frac12y\right)^2$, is $0$ on the line $x=-\frac12y$, and there only the rest $\frac34y^2$ is left. As the expression is above $0$ there, the rest must be above $0$ too, and it has one letter less. With more letters one goes on in the same way, until all are squares.
 
-![Figure 7. The two exponents along the line y = −x. One heap sinks to the ground, the other one climbs out of the picture.](figs/07-en.svg)
+The condition is needed. Oliver changed one number and wrote $x^2+3xy+y^2$. Walk along the line $y=-x$: there the expression is $x^2-3x^2+x^2=-x^2$. At $x=1$ the heap is $e^1\approx2.7$ high, at $x=2$ it is $e^4\approx54.6$, and at $x=3$ it is over eight thousand. That is no heap. Along $y=x$ the expression is $5x^2$ and the height sinks to $0$, but along $y=-x$ it grows without end, and the sum grows without end too.
+
+![Figure 7. The two heights along the line y = −x. One sinks to 0, the other one climbs out of the picture.](figs/07-en.svg)
 
 ## The road so far
 
@@ -150,7 +152,7 @@ In the evening the basket was emptied into the stove, and the room became pleasa
 >
 > If $q(\mathbf{x})\le0$ for some $\mathbf{x}\ne\mathbf{0}$, the integral is infinite.
 
-How to read the signs: the sign $\infty$ says that the sum goes over the whole line, as the limit of longer and longer pieces. $\mathbb{R}^n$ is the set of all lists of $n$ real numbers, and $\mathbf{x}$ is such a list. In $q=x^2+xy+y^2$ the matrix $A$ has the rows $(1,\frac12)$ and $(\frac12,1)$, because the mixed part is shared between two places. Its determinant is $\frac34$, and this is the square of the determinant $\frac{\sqrt3}2$ of the tale. Therefore the formula has a root.
+How to read the signs: the integral is named after Gauss, who is in the history notes. The sign $\infty$ says that the sum goes over the whole line, as the limit of longer and longer pieces. Such an integral is called improper. $\mathbb{R}^n$ is the set of all lists of $n$ real numbers, and $\mathbf{x}$ is such a list. In $q=x^2+xy+y^2$ the matrix $A$ has the rows $(1,\frac12)$ and $(\frac12,1)$, as in the tale.
 
 ## Alice's notebook
 
@@ -160,7 +162,7 @@ How to read the signs: the sign $\infty$ says that the sum goes over the whole l
 | The same heap in two ways | Slices and rings | $J\cdot J=\pi$ |
 | The missing letter | The full paper basket | The factor $r$ makes the sum easy |
 | A square between two discs | Figure 5 | Discs and squares give the same number |
-| Completing the square | Ovals that become circles | One determinant settles a leaning heap |
+| Completing the square | Ovals that become circles | To calculate a leaning heap |
 | First test the exponent | The line $y=-x$ | Some expressions give no heap |
 
 ## Think about it
@@ -179,6 +181,6 @@ How to read the signs: the sign $\infty$ says that the sum goes over the whole l
 
 *Source: K. Conrad, "The Gaussian integral", University of Connecticut.*
 
-**The proof with the second bell.** The area under the bell was first found by Laplace in 1774, and he did it in another way, from a formula of Euler. The proof with rings is the one that most people know today, and it is due to Poisson. It looks like a method that should help with many other areas. But in an article of 2010, which Conrad names, it is argued that it can be used for no other integral. It needs a curve for which the product of two copies depends only on the distance from the middle, and the bell is such a curve.
+**The proof with the second bell.** The area under the bell was first found by Laplace in 1774, and he did it in another way, from a formula of Euler. The proof with rings is the one that most people know today, and it is due to Poisson. It looks like a method that should help with many other areas. But in an article of 2010, which Conrad names, it is argued that it helps for no essentially different curve. It needs a curve for which the product of two copies depends only on the distance from the middle, and this leads back to bells, higher or lower, wider or narrower.
 
 *Source: K. Conrad, "The Gaussian integral", University of Connecticut.*
