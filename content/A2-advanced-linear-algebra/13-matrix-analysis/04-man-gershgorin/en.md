@@ -33,17 +33,17 @@ After half a minute she stood up and wiped her hands. The eigenvalues, she said,
 
 Oliver thought this was a guess with a round shape. He had the equation, so he could test it without solving it. He put in the ends of the circles and got $p(0)=-40$ and $p(2)=30$, then $p(3)=32$ and $p(7)=-40$, then $p(8)=-48$ and $p(12)=140$. In each circle the sign changes between one end and the other. So in each circle the curve goes through $0$, and there is an eigenvalue. Three circles, three eigenvalues, and a polynomial of degree $3$ has no more.
 
-## The largest voice in the row
+## The loudest voice in the push
 
 Why does it work? Alice asked for one eigenvalue in full, and Oliver found one by trial: $p(5)=125-400+315-40=0$. A push that belongs to it is $(-1,4,1)$, since the plate turns it into $(-5,20,5)$.
 
-Look for the largest entry of this push, without the sign. It is the $4$, and it stands in place 2. So read row 2 of the equation $A\mathbf v=5\mathbf v$:
+Think of each entry of the push as a voice, and of its size as the loudness. The loudest voice here is the $4$, and it stands in place 2. So read row 2 of the equation $A\mathbf v=5\mathbf v$:
 
 $$1\cdot(-1)+5\cdot4+1\cdot1=5\cdot4$$
 
-The $4$ has the diagonal entry for itself. The other two voices may add something, but each is at most as large as $4$, and they are multiplied by $1$ and $1$. So together they can push the result away from $5\cdot4$ by at most $(1+1)\cdot4$. Divide by the $4$: the eigenvalue is away from the diagonal entry by at most $2$. Here the two voices even cancel each other.
+The $4$ is multiplied by the diagonal entry. The other two voices may add something, but each is at most as loud as $4$, and they are multiplied by $1$ and $1$. So together they can push the result away from $5\cdot4$ by at most $(1+1)\cdot4$. Divide by the $4$: the eigenvalue is away from the diagonal entry by at most $2$. Here the two voices even cancel each other.
 
-Nothing in this depends on the numbers. Take any eigenvalue $\lambda$ with a push $\mathbf v$, and let $v_i$ be the entry of the largest size. Row $i$ says
+Nothing in this depends on the numbers. Take any eigenvalue $\lambda$ with a push $\mathbf v$, and let $v_i$ be the loudest voice. Row $i$ says
 
 $$(\lambda-a_{ii})\,v_i=\text{the sum of all }a_{ij}v_j\text{ with }j\ne i$$
 
@@ -67,23 +67,23 @@ The judge now had to say when "one in each" is right. He asked everybody to imag
 
 ![Figure 4. The numbers off the diagonal at 0, at one half and at full strength. The discs grow, and each eigenvalue (orange) stays in its own.](figs/04-en.svg)
 
-The same holds for a group: if $k$ discs together touch none of the others, there are exactly $k$ eigenvalues in the group. How they share the discs of the group is their own business. For the plate of the bet the three discs are apart, so Dunmirra was right, for this plate.
+The same holds for a group: if $k$ discs together touch none of the others, there are exactly $k$ eigenvalues in the group. Which disc of the group holds how many, the rule does not say. For the plate of the bet the three discs are apart, so Dunmirra was right, for this plate.
 
 ## Shorter strings
 
-One string can be made shorter for nothing. A plate and the plate with rows and columns exchanged have the same eigenvalues, so one may also go down the columns. The first column has only $1+0$ beside the $10$. Its disc reaches from $9$ to $11$, and since the column discs of $5$ and $1$ end at $7$, the largest eigenvalue is in there.
+One string can be made shorter for nothing. A plate and the plate with rows and columns exchanged have the same eigenvalues, so one may also go down the columns. The first column has only $1+0$ beside the $10$. Its disc reaches from $9$ to $11$. The other two columns have $1+1=2$ beside the $5$ and $1+1=2$ beside the $1$, so their discs end at $7$ and at $3$. The disc of $10$ stands apart, and the largest eigenvalue is in there.
 
-There is a second way. Let the third dial count in pairs, so that the push $(x,y,z)$ is written as $(x,y,\frac z2)$. The machine is the same and so are its eigenvalues, but the plate reads
+There is a second way. Let the third dial count in pairs, so that the push $(x,y,z)$ is written as $(x,y,w)$ with $w=\frac z2$. Row 3 gave $y+z$. In pairs this is half as much, and $z$ is $2w$, so the third dial now shows $\frac12(y+2w)=\frac12y+w$. Row 1 gave $10x+y+z$, and this is now $10x+y+2w$. The machine is the same and so are its eigenvalues, but the plate reads
 
 $$\begin{pmatrix}10&1&2\\1&5&2\\0&\frac12&1\end{pmatrix}$$
 
-The third row has a string of $\frac12$ now. The other two have got longer, with $3$ each, and reach from $7$ to $13$ and from $2$ to $8$. They overlap, but the third disc stands alone. So the smallest eigenvalue lies between $0.5$ and $1.5$.
+A larger unit makes the string of its own row shorter and the strings of the other rows longer. The third row has a string of $\frac12$ now. The other two have grown, with $3$ each, and reach from $7$ to $13$ and from $2$ to $8$. They overlap, but the third disc stands alone. So the smallest eigenvalue lies between $0.5$ and $1.5$.
 
 This answers a question that matters in every workshop: does the plate have an inverse? It has none exactly if it turns some push into the vector 0, that is, if $0$ is an eigenvalue. In the first drawing the number $0$ was on the edge of a circle, and one could not say. Now it is outside of all discs, so the inverse exists. If in each row the diagonal entry is larger in size than all others together, $0$ is always outside. Such a plate is called **strictly diagonally dominant**, and it has an inverse.
 
 ![Figure 5. The discs after the change of unit. Two have grown, the third is small, and 0 is outside of all.](figs/05-en.svg)
 
-For three rows this is a game. But take a row of a thousand rooms, where each gives something to its neighbours. The plate has $3$ at each place on the diagonal, $-1$ beside it for each neighbour, and $0$ elsewhere. Nobody wants the polynomial of degree $1000$. Yet all discs have the centre $3$ and at most the radius $2$, so no eigenvalue is more than $2$ away from $3$, and the plate has an inverse. Engineers look at large tables in this way before they start a long calculation.
+For three rows this is a game. But take a thousand rooms in a row. Each dial shows three times the push of its own room, less the pushes of the rooms next door. The plate has $3$ at each place on the diagonal, $-1$ beside it for each neighbour, and $0$ elsewhere. Nobody wants the polynomial of degree $1000$. Yet all discs have the centre $3$ and at most the radius $2$, so no eigenvalue is more than $2$ away from $3$, and the plate has an inverse.
 
 ## The grain
 
@@ -93,11 +93,11 @@ Dunmirra led him to a small plate by the door. It is a stair with three steps. W
 
 $$\begin{pmatrix}0&1&0\\0&0&1\\\frac1{1000}&0&0\end{pmatrix}$$
 
-What do the eigenvalues do? One would say that they move by a thousandth or so. Try the push $(1,\frac1{10},\frac1{100})$. Each dial takes what the next one has, and the third takes a thousandth of the first. The answer is $(\frac1{10},\frac1{100},\frac1{1000})$. This is exactly a tenth of the push. So $\frac1{10}$ is an eigenvalue now. The dust has moved it a hundred times as far as its own weight.
+What do the eigenvalues do? One would say that they move by a thousandth or so. Try the push $(1,\frac1{10},\frac1{100})$. Each dial takes what the next one has, and the third takes a thousandth of the first. The answer is $(\frac1{10},\frac1{100},\frac1{1000})$. This is exactly a tenth of the push. So $\frac1{10}$ is an eigenvalue now. The dust has moved it by a hundred times its own weight.
 
 And the other two? In three beats a number travels through all three dials and passes the grain once. So three beats multiply every push by $\frac1{1000}$, and each eigenvalue has $\lambda^3=\frac1{1000}$. In fact the characteristic polynomial is $t^3-\frac1{1000}$. It has three complex roots. All have the size $\frac1{10}$, and they stand at equal distances on a circle.
 
-![Figure 6. The three eigenvalues were all at 0. A grain of 0.001 moves them out to the circle with radius 0.1. The dark dot in the middle is drawn as large as the grain.](figs/06-en.svg)
+![Figure 6. The three eigenvalues were all at 0. A grain of 0.001 moves them out to the circle with radius 0.1. The arrows show the way. The tiny dark dot in the middle is as large as the grain.](figs/06-en.svg)
 
 | Dust in the corner | Size of the eigenvalues | How many times the dust |
 |---:|---:|---:|
@@ -105,13 +105,15 @@ And the other two? In three beats a number travels through all three dials and p
 | $10^{-6}$ | $10^{-2}$ | 10 000 |
 | $10^{-9}$ | $10^{-3}$ | 1 000 000 |
 
-On a stair with ten steps a grain of $10^{-10}$ is enough for a tenth.
-
-Is every plate so nervous? If a plate has only its diagonal and dust falls on it, the discs answer at once: each centre moves by the dust on it, each radius is the dust beside it, and no eigenvalue moves further than the largest row sum of the dust. Now let a plate $A$ have a full set of eigenvectors, so that they can serve as coordinates. Write them as the columns of a plate $V$. In these coordinates $A$ has only its diagonal, and the dust $E$ becomes $V^{-1}EV$. Its size is at most $\lVert V^{-1}\rVert\,\lVert E\rVert\,\lVert V\rVert$, where the double bars mean the largest row sum. So every new eigenvalue is at most this far from an old one:
+Is every plate so nervous? If a plate has only its diagonal and dust falls on it, the discs answer at once: each centre moves by the dust on it, each radius is the dust beside it, and no eigenvalue moves further than the largest row sum of the dust. Now let a plate $A$ have a full set of eigenvectors, so that they can serve as coordinates. Write them as the columns of a plate $V$. This is a change of unit again, only with new directions as well. In these coordinates $A$ has only its diagonal, as in the case just now. The dust $E$ is written as $V^{-1}EV$, and its size is at most $\lVert V^{-1}\rVert\,\lVert E\rVert\,\lVert V\rVert$, where the double bars mean the largest row sum. So every new eigenvalue is at most this far from an old one:
 
 $$\kappa(V)\,\lVert E\rVert\qquad\text{with}\quad\kappa(V)=\lVert V\rVert\,\lVert V^{-1}\rVert$$
 
-This is the **theorem of Bauer and Fike**. The factor $\kappa(V)$ is the condition number of tale 13.3, but of the eigenvectors and not of the plate. If the eigenvectors stand far apart in direction, it is small. The stair does not have three of them. All its eigenvectors lie on one line, there is no $V$, and the theorem promises nothing.
+This is the **theorem of Bauer and Fike**. The factor $\kappa(V)$ is the condition number of tale 13.3, taken for the eigenvectors. An example: the plate with the rows $1$, $1$ and $0$, $1.1$ has the eigenvalues $1$ and $1.1$, with the eigenvectors $(1,0)$ and $(1,\frac1{10})$. So
+
+$$V=\begin{pmatrix}1&1\\0&\frac1{10}\end{pmatrix}\qquad V^{-1}=\begin{pmatrix}1&-10\\0&10\end{pmatrix}\qquad\kappa(V)=2\cdot11=22$$
+
+A grain of $0.001$ moves no eigenvalue by more than $0.022$. In the lower left corner it moves both by about $0.009$. The more nearly the eigenvectors point in one direction, the larger $\kappa(V)$ becomes. The stair does not have three of them. All its eigenvectors lie on one line, there is no $V$, and the theorem promises nothing.
 
 ## The road so far
 
@@ -125,10 +127,10 @@ This is the **theorem of Bauer and Fike**. The factor $\kappa(V)$ is the conditi
 | "A thousandth part," it said, "at best.
 |     Who would take note of me?"
 |
-| They struck the stair. In days gone by
-|     It stopped before beat four.
-| It would not stop. It would not die.
-|     At nine they shut the door.
+| They struck the stair. An hour ago
+|     Beat three had left it dumb.
+| Now each third beat, though faint and low,
+|     A thousandth part will come.
 :::
 
 Oliver looked at the white sandwich and decided that he was not hungry. Alice was thinking of the thousand rooms. Somebody has to dust them, and nobody can do it perfectly. Is there a kind of plate whose eigenvalues no dust can move further than its own weight?
@@ -154,7 +156,7 @@ The discs hold for the columns too, because $A$ and its transpose have the same 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Gershgorin disc | A finger on the diagonal, a string as long as the rest | See where the eigenvalues are, without a polynomial |
-| The proof | The largest entry of the push | Know why no eigenvalue escapes |
+| The proof | The loudest voice in the push | Know why no eigenvalue escapes |
 | Separate discs | Islands that nobody can leave | Count eigenvalues |
 | Dominant diagonal | 0 lies outside | Know that there is an inverse |
 | Dust on a stair | A thousandth becomes a tenth | Do not trust equal eigenvalues without eigenvectors |
@@ -176,6 +178,6 @@ The discs hold for the columns too, because $A$ and its transpose have the same 
 
 *Source: J. J. O'Connor and E. F. Robertson, "Semyon Aranovich Gershgorin", MacTutor History of Mathematics, University of St Andrews.*
 
-**Rods that multiply.** Gershgorin knew complex numbers from the workshop as well. In a paper of 1926 he described linkages, mechanisms of joined rods, which add, subtract, multiply and divide complex numbers. Others form the square and the cube of a number. These could also serve to find square roots and cube roots. So the man who gave us the discs had thought about points that move in the plane when somebody pushes a rod.
+**Rods that multiply.** Gershgorin knew complex numbers from the workshop as well. In a paper of 1926 he described linkages, mechanisms of joined rods, which add, subtract, multiply and divide complex numbers. Others form the square and the cube of a number. These could also serve to find square roots and cube roots.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Semyon Aranovich Gershgorin", MacTutor History of Mathematics, University of St Andrews.*

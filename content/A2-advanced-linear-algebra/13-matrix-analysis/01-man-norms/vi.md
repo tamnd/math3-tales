@@ -33,7 +33,7 @@ Câu trả lời $(3;4)$ lớn cỡ nào? Người thứ nhất cộng hai số 
 | Độ dài | $\sqrt{x^2+y^2}$ | $\lVert\mathbf x\rVert_2$ | 5 | tờ thứ ba |
 | Số lớn nhất | số lớn hơn trong $\lvert x\rvert$, $\lvert y\rvert$ | $\lVert\mathbf x\rVert_\infty$ | 4 | tờ thứ hai |
 
-Hai vạch đứng quanh một số có nghĩa là bỏ dấu trừ đi, nên $-3$ và $3$ lớn bằng nhau. Hai cặp vạch kép đọc là "cỡ của", còn ký hiệu nhỏ bên cạnh cho biết đang dùng cây thước nào.
+Hai vạch đứng quanh một số có nghĩa là bỏ dấu trừ đi, nên $-3$ và $3$ lớn bằng nhau. Cặp vạch kép đọc là "cỡ của", còn ký hiệu nhỏ bên cạnh cho biết đang dùng cây thước nào.
 
 Không phải cách đo nào cũng được gọi là thước. Giáo sư Abel đòi ba nết tốt. Chỉ riêng cú đẩy chẳng đẩy gì mới có cỡ $0$, mọi cú khác đều có cỡ lớn hơn $0$. Cú đẩy mạnh gấp ba, dù cùng chiều hay ngược chiều, thì cỡ cũng gấp ba. Và hai cú đẩy gộp lại có cỡ không vượt quá tổng hai cỡ. Cách đo nào có đủ ba nết ấy thì gọi là một **chuẩn**. Cả ba cây thước đều đủ.
 

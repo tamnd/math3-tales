@@ -7,7 +7,7 @@ by: "Một chiếc bánh mì kẹp pho mát"
 
 Chiếc bánh mì kẹp vốn là bữa trưa của bà Dunmirra, đốc công Xưởng Tối dưới lòng Thung lũng Cỗ Máy. Bà đặt nó lên bàn để đánh cược. Bà bảo rằng bà sẽ chỉ ra chỗ nằm của ba trị riêng của một tấm biển trước khi Oliver tìm được chúng, chỉ bằng một viên phấn với một sợi dây, và gần như không phải tính gì.
 
-Oliver việc gì cũng muốn mình là người đầu tiên, nên cậu đã ngồi gọt bút chì. Cô bé Alice, gặp gì cũng hỏi tại sao, thì ngồi bệt xuống sàn, vì viên phấn đang đi về phía ấy. Giáo sư Abel già được cử làm trọng tài. Ông cầm đồng hồ và không được nhắc bài ai.
+Oliver đã nghe đến chữ "trước" là không ngồi yên được, nên cậu lo gọt bút chì. Cô bé Alice thì muốn hiểu hơn là muốn thắng. Cô ngồi bệt xuống sàn, vì viên phấn đang đi về phía ấy. Giáo sư Abel già được cử làm trọng tài. Ông cầm đồng hồ và không được nhắc bài ai.
 
 ## Ba vòng tròn trong nửa phút
 
@@ -33,17 +33,17 @@ Nửa phút sau bà đứng dậy, phủi tay. Các trị riêng nằm trong đ�
 
 Oliver cho rằng đó chỉ là đoán mò, có điều đoán bằng hình tròn. Cậu đã có phương trình, nên có thể kiểm tra mà chưa cần giải. Cậu thay hai đầu của mỗi vòng tròn vào và được $p(0)=-40$, $p(2)=30$, rồi $p(3)=32$, $p(7)=-40$, rồi $p(8)=-48$, $p(12)=140$. Với vòng nào thì dấu ở hai đầu cũng trái nhau. Vậy trong mỗi vòng, đồ thị phải đi qua mức $0$, và ở đó có một trị riêng. Ba vòng tròn, ba trị riêng, mà đa thức bậc $3$ thì không có nhiều hơn.
 
-## Giọng to nhất trong hàng
+## Giọng to nhất trong cú đẩy
 
 Vì sao lại được như thế? Alice muốn xem tận mắt một trị riêng, và Oliver thử vài số thì gặp ngay: $p(5)=125-400+315-40=0$. Một cú đẩy ứng với nó là $(-1;4;1)$, vì tấm biển biến cú đẩy này thành $(-5;20;5)$.
 
-Hãy tìm số có cỡ lớn nhất trong cú đẩy, không kể dấu. Đó là số $4$, đứng ở vị trí thứ hai. Vậy ta đọc hàng thứ hai của đẳng thức $A\mathbf v=5\mathbf v$:
+Hãy coi mỗi số trong cú đẩy là một giọng nói, cỡ của số ấy là độ to của giọng. Giọng to nhất ở đây là số $4$, đứng ở vị trí thứ hai. Vậy ta đọc hàng thứ hai của đẳng thức $A\mathbf v=5\mathbf v$:
 
 $$1\cdot(-1)+5\cdot4+1\cdot1=5\cdot4$$
 
 Số $4$ được nhân với số trên đường chéo chính. Hai giọng kia có thể góp thêm vào, nhưng giọng nào cũng chỉ to nhiều nhất bằng $4$, lại được nhân với $1$ và $1$. Cộng cả hai thì chúng chỉ kéo được kết quả lệch khỏi $5\cdot4$ nhiều nhất là $(1+1)\cdot4$. Chia cho $4$, ta thấy trị riêng cách số trên đường chéo chính nhiều nhất là $2$. Ở đây hai giọng kia còn triệt tiêu lẫn nhau.
 
-Lý lẽ này không dựa vào những con số cụ thể. Lấy một trị riêng $\lambda$ bất kỳ cùng cú đẩy $\mathbf v$ của nó, và gọi $v_i$ là thành phần có cỡ lớn nhất. Hàng thứ $i$ nói rằng
+Lý lẽ này không dựa vào những con số cụ thể. Lấy một trị riêng $\lambda$ bất kỳ cùng cú đẩy $\mathbf v$ của nó, và gọi $v_i$ là giọng to nhất. Hàng thứ $i$ nói rằng
 
 $$(\lambda-a_{ii})\,v_i=\text{tổng của mọi }a_{ij}v_j\text{ với }j\ne i$$
 
@@ -63,41 +63,41 @@ Bây giờ đến các đĩa. Đĩa thứ nhất có tâm $1$, bán kính $1$. �
 
 ![Hình 3. Hai đĩa chồng lên nhau một phần. Cả hai trị riêng nằm trong đĩa lớn, đĩa nhỏ thì trống.](figs/03-vi.svg)
 
-Đến lượt trọng tài phải nói rõ khi nào thì "mỗi vòng một số" là đúng. Ông bảo mọi người hình dung các số ngoài đường chéo chính được vặn lớn dần lên, như vặn ngọn đèn dầu. Lúc còn ở mức $0$ thì chỉ có đường chéo chính, các trị riêng chính là các tâm, và mỗi đĩa chỉ là một điểm. Sau đó các đĩa nở ra, còn các trị riêng bắt đầu đi. Chúng đi liền mạch, không nhảy cóc. Điều này ta tạm tin: khi các hệ số của đa thức thay đổi liên tục thì các nghiệm cũng thay đổi liên tục. Vào lúc nào thì mỗi trị riêng cũng phải ở trong một đĩa nào đó. Nếu cho đến cuối, một đĩa vẫn tách rời mọi đĩa khác thì trị riêng của nó không ra ngoài được, vì muốn ra phải băng qua khoảng trống không có đĩa nào. Kẻ khác cũng không vào được.
+Đến lượt trọng tài phải nói rõ khi nào thì "mỗi vòng một số" là đúng. Ông bảo mọi người hình dung các số ngoài đường chéo chính được vặn lớn dần lên, như vặn ngọn đèn dầu. Lúc còn ở mức $0$ thì chỉ có đường chéo chính, các trị riêng chính là các tâm, và mỗi đĩa chỉ là một điểm. Sau đó các đĩa nở ra, còn các trị riêng bắt đầu đi. Chúng đi liền mạch, không nhảy cóc. Điều này ta tạm tin: khi các hệ số của đa thức thay đổi liên tục thì các nghiệm cũng thay đổi liên tục. Lúc nào mỗi trị riêng cũng phải nằm trong một đĩa nào đó. Nếu cho đến cuối, một đĩa vẫn tách rời mọi đĩa khác thì trị riêng của nó không ra ngoài được, vì muốn ra phải băng qua khoảng trống không có đĩa nào. Kẻ khác cũng không vào được.
 
 ![Hình 4. Các số ngoài đường chéo chính ở mức 0, ở mức một nửa và ở mức đầy đủ. Các đĩa nở ra, và mỗi trị riêng (màu cam) ở yên trong đĩa của mình.](figs/04-vi.svg)
 
-Với cả một nhóm cũng vậy: nếu $k$ đĩa gộp lại không chạm đĩa nào khác thì trong nhóm có đúng $k$ trị riêng. Chúng chia nhau các đĩa trong nhóm ra sao thì không biết được. Với tấm biển đem ra đánh cược, ba đĩa rời nhau, nên bà Dunmirra nói đúng về tấm biển này.
+Cả một nhóm đĩa cũng theo luật ấy: nếu $k$ đĩa gộp lại không chạm đĩa nào khác thì trong nhóm có đúng $k$ trị riêng. Còn đĩa nào trong nhóm chứa mấy số thì luật này không nói. Với tấm biển đem ra đánh cược, ba đĩa rời nhau, nên bà Dunmirra nói đúng về tấm biển này.
 
 ## Rút ngắn sợi dây
 
-Có một sợi dây rút ngắn được mà chẳng mất gì. Đổi hàng thành cột thì tấm biển vẫn giữ nguyên các trị riêng, nên ta cũng có thể xét theo cột. Ở cột thứ nhất, bên cạnh số $10$ chỉ có $1+0$. Đĩa của nó trải từ $9$ đến $11$, và vì hai đĩa theo cột của $5$ và $1$ không vượt quá $7$, trị riêng lớn nhất nằm ở đây.
+Có một sợi dây rút ngắn được mà chẳng mất gì. Đổi hàng thành cột thì tấm biển vẫn giữ nguyên các trị riêng, nên ta cũng có thể xét theo cột. Ở cột thứ nhất, bên cạnh số $10$ chỉ có $1+0$. Đĩa của nó trải từ $9$ đến $11$. Ở hai cột kia, bên cạnh số $5$ có $1+1=2$, bên cạnh số $1$ có $1+1=2$, nên hai đĩa chỉ đến $7$ và đến $3$ là hết. Đĩa của số $10$ đứng riêng, và trị riêng lớn nhất nằm ở đây.
 
-Còn một cách nữa. Cho mặt số thứ ba đếm theo đôi, tức là cú đẩy $(x;y;z)$ được ghi thành $(x;y;\frac z2)$. Cỗ máy vẫn là cỗ máy ấy, các trị riêng vẫn thế, nhưng tấm biển được ghi lại thành
+Còn một cách nữa. Cho mặt số thứ ba đếm theo đôi, tức là cú đẩy $(x;y;z)$ được ghi thành $(x;y;w)$ với $w=\frac z2$. Hàng thứ ba vốn cho $y+z$. Đếm theo đôi thì chỉ còn một nửa, mà $z$ là $2w$, nên mặt số thứ ba bây giờ chỉ $\frac12(y+2w)=\frac12y+w$. Hàng thứ nhất vốn cho $10x+y+z$, bây giờ là $10x+y+2w$. Cỗ máy vẫn là cỗ máy ấy, các trị riêng vẫn thế, nhưng tấm biển được ghi lại thành
 
 $$\begin{pmatrix}10&1&2\\1&5&2\\0&\frac12&1\end{pmatrix}$$
 
-Sợi dây của hàng thứ ba chỉ còn $\frac12$. Hai sợi kia dài ra, mỗi sợi thành $3$, trải từ $7$ đến $13$ và từ $2$ đến $8$. Hai đĩa ấy chồng lên nhau, nhưng đĩa thứ ba đứng riêng. Vậy trị riêng nhỏ nhất nằm giữa $0{,}5$ và $1{,}5$.
+Đơn vị lớn hơn làm sợi dây của chính hàng đó ngắn lại và dây của các hàng khác dài ra. Sợi dây của hàng thứ ba chỉ còn $\frac12$. Hai sợi kia dài ra, mỗi sợi thành $3$, trải từ $7$ đến $13$ và từ $2$ đến $8$. Hai đĩa ấy chồng lên nhau, nhưng đĩa thứ ba đứng riêng. Vậy trị riêng nhỏ nhất nằm giữa $0{,}5$ và $1{,}5$.
 
 Nhờ đó ta trả lời được một câu mà xưởng nào cũng cần hỏi: tấm biển có nghịch đảo không? Nó không có nghịch đảo đúng khi nó đưa một cú đẩy khác vector 0 về vector 0, tức là khi $0$ là một trị riêng. Ở hình vẽ đầu tiên, số $0$ nằm ngay trên mép một vòng tròn nên chưa kết luận được. Bây giờ nó ở ngoài mọi đĩa, vậy nghịch đảo tồn tại. Nếu ở hàng nào số trên đường chéo chính cũng có cỡ lớn hơn tổng cỡ của các số còn lại thì $0$ luôn ở ngoài. Tấm biển như vậy gọi là **chéo trội nghiêm ngặt**, và nó khả nghịch.
 
 ![Hình 5. Các đĩa sau khi đổi đơn vị. Hai đĩa to ra, đĩa thứ ba nhỏ lại, và số 0 ở ngoài tất cả.](figs/05-vi.svg)
 
-Với ba hàng thì đây là trò chơi. Nhưng hãy lấy một dãy một nghìn căn phòng, phòng nào cũng chia bớt cho phòng bên cạnh. Trên đường chéo chính toàn số $3$, cạnh nó là $-1$ cho mỗi phòng kề bên, chỗ khác là $0$. Chẳng ai muốn viết ra một đa thức bậc $1000$. Thế mà mọi đĩa đều có tâm $3$ và bán kính nhiều nhất là $2$, nên không trị riêng nào cách số $3$ quá $2$, và tấm biển khả nghịch. Các kỹ sư vẫn nhìn những bảng số lớn theo cách ấy trước khi bắt tay vào tính toán dài dòng.
+Với ba hàng thì đây là trò chơi. Nhưng hãy lấy một nghìn căn phòng xếp thành dãy. Mỗi mặt số chỉ ba lần cú đẩy của phòng mình, trừ đi cú đẩy của các phòng kề bên. Trên đường chéo chính toàn số $3$, cạnh nó là $-1$ cho mỗi phòng kề bên, chỗ khác là $0$. Chẳng ai muốn viết ra một đa thức bậc $1000$. Thế mà mọi đĩa đều có tâm $3$ và bán kính nhiều nhất là $2$, nên không trị riêng nào cách số $3$ quá $2$, và tấm biển khả nghịch.
 
 ## Hạt bụi
 
 Cuối cùng Oliver cũng có đủ ba số: $5$, và từ phần còn lại $t^2-11t+8=0$ là hai số chừng $0{,}78$ và $10{,}22$. Trọng tài xử cho bà Dunmirra được chiếc bánh. Nhưng chiếc bánh nằm cạnh viên phấn suốt từ nãy, giờ đã trắng xóa. Chút bụi thì nhằm nhò gì, Oliver đang đói nên bảo thế, và cậu xin ăn giúp.
 
-Bà Dunmirra dẫn cậu đến một tấm biển nhỏ cạnh cửa. Nó là một cầu thang ba bậc. Số ở mặt số thứ ba chuyển sang mặt số thứ hai, số ở mặt số thứ hai chuyển sang mặt số thứ nhất, còn số ở mặt số thứ nhất thì mất. Sau ba nhịp chẳng còn gì, và cả ba trị riêng đều bằng $0$. Rồi bà thổi một hạt bụi phấn vào góc dưới bên trái, nơi trước đó là số $0$. Hạt bụi nặng một phần nghìn:
+Bà Dunmirra dẫn cậu đến một tấm biển nhỏ cạnh cửa. Nó là một cầu thang ba bậc. Mỗi nhịp, các con số bước xuống một bậc: từ mặt số thứ ba sang mặt số thứ hai, từ mặt số thứ hai sang mặt số thứ nhất, còn ở mặt số thứ nhất thì rơi mất. Sau ba nhịp chẳng còn gì, và cả ba trị riêng đều bằng $0$. Rồi bà thổi một hạt bụi phấn vào góc dưới bên trái, nơi trước đó là số $0$. Hạt bụi nặng một phần nghìn:
 
 $$\begin{pmatrix}0&1&0\\0&0&1\\\frac1{1000}&0&0\end{pmatrix}$$
 
-Các trị riêng sẽ ra sao? Ai cũng nghĩ chúng chỉ nhích đi chừng một phần nghìn. Hãy thử cú đẩy $(1;\frac1{10};\frac1{100})$. Mặt số thứ nhất và thứ hai lấy số của mặt số kế sau, mặt số thứ ba lấy một phần nghìn của mặt số thứ nhất. Câu trả lời là $(\frac1{10};\frac1{100};\frac1{1000})$, đúng bằng một phần mười của cú đẩy. Vậy bây giờ $\frac1{10}$ là một trị riêng. Hạt bụi đã xô nó đi xa gấp một trăm lần cân nặng của mình.
+Các trị riêng sẽ ra sao? Ai cũng nghĩ chúng chỉ nhích đi chừng một phần nghìn. Hãy thử cú đẩy $(1;\frac1{10};\frac1{100})$. Mặt số thứ nhất và thứ hai lấy số của mặt số kế sau, mặt số thứ ba lấy một phần nghìn của mặt số thứ nhất. Câu trả lời là $(\frac1{10};\frac1{100};\frac1{1000})$, đúng bằng một phần mười của cú đẩy. Vậy bây giờ $\frac1{10}$ là một trị riêng. Hạt bụi đã xô nó đi một đoạn gấp một trăm lần cân nặng của mình.
 
 Còn hai trị riêng kia? Trong ba nhịp, một con số đi hết cả ba mặt số và qua hạt bụi đúng một lần. Vậy ba nhịp nhân mọi cú đẩy với $\frac1{1000}$, nên trị riêng nào cũng thỏa mãn $\lambda^3=\frac1{1000}$. Đa thức đặc trưng chính là $t^3-\frac1{1000}$. Nó có ba nghiệm phức, cả ba đều có cỡ $\frac1{10}$ và đứng cách đều nhau trên một đường tròn.
 
-![Hình 6. Trước đó cả ba trị riêng ở số 0. Một hạt bụi 0,001 đẩy chúng ra tận đường tròn bán kính 0,1. Chấm đen ở giữa được vẽ to đúng bằng hạt bụi.](figs/06-vi.svg)
+![Hình 6. Trước đó cả ba trị riêng ở số 0. Một hạt bụi 0,001 đẩy chúng ra tận đường tròn bán kính 0,1. Các mũi tên chỉ đường đi. Chấm đen bé tí ở giữa to đúng bằng hạt bụi.](figs/06-vi.svg)
 
 | Hạt bụi trong góc | Cỡ của các trị riêng | Gấp mấy lần hạt bụi |
 |---:|---:|---:|
@@ -105,13 +105,15 @@ Còn hai trị riêng kia? Trong ba nhịp, một con số đi hết cả ba m�
 | $10^{-6}$ | $10^{-2}$ | 10 000 |
 | $10^{-9}$ | $10^{-3}$ | 1 000 000 |
 
-Với cầu thang mười bậc, chỉ cần một hạt bụi $10^{-10}$ là các trị riêng đã đi xa một phần mười.
-
-Có phải tấm biển nào cũng dễ giật mình như vậy? Nếu một tấm biển chỉ có đường chéo chính và bụi rơi lên nó, các đĩa trả lời được ngay: mỗi tâm xê dịch đúng bằng phần bụi rơi trúng nó, mỗi bán kính bằng phần bụi ở bên cạnh, và không trị riêng nào đi xa hơn tổng hàng lớn nhất của đám bụi. Bây giờ giả sử tấm biển $A$ có đủ vector riêng để dùng làm hệ tọa độ. Viết chúng thành các cột của một tấm biển $V$. Trong hệ tọa độ ấy, $A$ chỉ còn đường chéo chính, còn đám bụi $E$ trở thành $V^{-1}EV$. Cỡ của nó nhiều nhất là $\lVert V^{-1}\rVert\,\lVert E\rVert\,\lVert V\rVert$, ở đây hai vạch đôi chỉ tổng hàng lớn nhất. Vậy mỗi trị riêng mới cách một trị riêng cũ nào đó nhiều nhất là
+Có phải tấm biển nào cũng dễ giật mình như vậy? Nếu một tấm biển chỉ có đường chéo chính và bụi rơi lên nó, các đĩa trả lời được ngay: mỗi tâm xê dịch đúng bằng phần bụi rơi trúng nó, mỗi bán kính bằng phần bụi ở bên cạnh, và không trị riêng nào đi xa hơn tổng hàng lớn nhất của đám bụi. Bây giờ giả sử tấm biển $A$ có đủ vector riêng để dùng làm hệ tọa độ. Viết chúng thành các cột của một tấm biển $V$. Đây lại là một lần đổi đơn vị, chỉ khác là đổi cả hướng. Trong hệ tọa độ ấy, $A$ chỉ còn đường chéo chính, như trường hợp vừa xét. Đám bụi $E$ được ghi lại thành $V^{-1}EV$, và cỡ của nó nhiều nhất là $\lVert V^{-1}\rVert\,\lVert E\rVert\,\lVert V\rVert$, ở đây cặp vạch kép chỉ tổng hàng lớn nhất. Vậy mỗi trị riêng mới cách một trị riêng cũ nào đó nhiều nhất là
 
 $$\kappa(V)\,\lVert E\rVert\qquad\text{với}\quad\kappa(V)=\lVert V\rVert\,\lVert V^{-1}\rVert$$
 
-Đó là **định lý Bauer và Fike**. Thừa số $\kappa(V)$ là số điều kiện ở truyện 13.3, nhưng tính cho các vector riêng, không tính cho tấm biển. Nếu hướng của các vector riêng khác nhau nhiều thì nó nhỏ. Cầu thang thì không có đủ ba hướng như vậy. Mọi vector riêng của nó nằm trên một đường thẳng, không có $V$ nào cả, và định lý chẳng hứa điều gì.
+Đó là **định lý Bauer và Fike**. Thừa số $\kappa(V)$ là số điều kiện ở truyện 13.3, nhưng tính cho các vector riêng. Ví dụ, tấm biển có hai hàng $1$, $1$ và $0$, $1{,}1$ có hai trị riêng $1$ và $1{,}1$, ứng với hai vector riêng $(1;0)$ và $(1;\frac1{10})$. Vậy
+
+$$V=\begin{pmatrix}1&1\\0&\frac1{10}\end{pmatrix}\qquad V^{-1}=\begin{pmatrix}1&-10\\0&10\end{pmatrix}\qquad\kappa(V)=2\cdot11=22$$
+
+Một hạt bụi $0{,}001$ không xô được trị riêng nào đi quá $0{,}022$. Rơi vào góc dưới bên trái, nó xô cả hai đi chừng $0{,}009$. Hướng của các vector riêng càng gần trùng nhau thì $\kappa(V)$ càng lớn. Cầu thang thì không có đủ ba hướng như vậy. Mọi vector riêng của nó nằm trên một đường thẳng, không có $V$ nào cả, và định lý chẳng hứa điều gì.
 
 ## Con đường đã đi
 
@@ -122,13 +124,13 @@ $$\kappa(V)\,\lVert E\rVert\qquad\text{với}\quad\kappa(V)=\lVert V\rVert\,\lVe
 
 | Bụi từ viên phấn bay ra,
 |     Đậu thang ba bậc, thật thà nói ngay:
-| "Tôi đây nhẹ nhõm thế này,
-|     Một phần nghìn nhỏ, ai hay mà dè."
+| "Tôi đây nhẹ bỗng thế này,
+|     Một phần nghìn nhỏ, chẳng lay nổi gì."
 |
-| Gõ thang rồi đứng lắng nghe:
-|     Ngày xưa ba nhịp im re tức thì.
-| Giờ ngân mãi, chẳng chịu đi,
-|     Chín giờ khép cửa, thầm thì vẫn vang.
+| Gõ thang, nghe tiếng thầm thì:
+|     Mới rồi ba nhịp còn gì nữa đâu.
+| Bây giờ ba nhịp theo nhau,
+|     Còn phần nghìn tiếng lúc đầu vẫn ngân.
 :::
 
 Oliver nhìn chiếc bánh trắng xóa và quyết định là mình không đói. Alice thì nghĩ đến một nghìn căn phòng. Phải có người quét bụi ở đó, mà chẳng ai quét được sạch hoàn toàn. Có loại tấm biển nào mà bụi không thể xô các trị riêng đi xa hơn cân nặng của chính hạt bụi không?
@@ -145,7 +147,7 @@ Oliver nhìn chiếc bánh trắng xóa và quyết định là mình không đ�
 >
 > **Cầu thang.** Với khối Jordan cỡ $n$ của số $0$, nếu đặt $\varepsilon\ne0$ vào góc dưới bên trái thì cả $n$ trị riêng đều có cỡ $\lvert\varepsilon\rvert^{1/n}$.
 
-Cách đọc các ký hiệu: $a_{ij}$ là số ở hàng $i$, cột $j$, và $\sum_{j\ne i}$ là cộng qua mọi chỗ trong hàng trừ chỗ trên đường chéo chính. Đĩa là đường tròn kể cả phần bên trong. Kể cả bội nghĩa là nghiệm kép của đa thức đặc trưng được đếm là hai. $\Lambda$ có các trị riêng trên đường chéo chính và $0$ ở chỗ khác. Cỡ trong định lý Bauer và Fike là tổng hàng lớn nhất, như trong truyện. Cũng có thể dùng tổng cột lớn nhất, hoặc chuẩn đi với độ dài.
+Cách đọc các ký hiệu: $a_{ij}$ là số ở hàng $i$, cột $j$, và $\sum_{j\ne i}$ là cộng qua mọi chỗ trong hàng trừ chỗ trên đường chéo chính. Đĩa là đường tròn kể cả phần bên trong. Kể cả bội nghĩa là nghiệm kép của đa thức đặc trưng được đếm là hai. $\Lambda$ có các trị riêng trên đường chéo chính và $0$ ở chỗ khác. Cỡ trong định lý Bauer và Fike là tổng hàng lớn nhất, như trong truyện. Cũng có thể dùng tổng cột lớn nhất, hoặc chuẩn ứng với độ dài.
 
 Các đĩa cũng dùng được theo cột, vì $A$ và ma trận chuyển vị của nó có cùng đa thức đặc trưng. Ma trận thực có thể có trị riêng phức, và chúng cũng nằm trong các đĩa.
 
@@ -176,6 +178,6 @@ Các đĩa cũng dùng được theo cột, vì $A$ và ma trận chuyển vị 
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Semyon Aranovich Gershgorin", MacTutor History of Mathematics, Đại học St Andrews.*
 
-**Những thanh nối biết nhân.** Gershgorin còn gặp số phức cả trong xưởng máy. Trong một bài báo năm 1926, ông mô tả các cơ cấu gồm nhiều thanh nối với nhau, có thể cộng, trừ, nhân, chia số phức. Có cơ cấu tính bình phương, có cơ cấu tính lập phương, và chúng cũng có thể dùng để khai căn bậc hai, bậc ba. Vậy là người để lại cho ta các đĩa tròn từng nghĩ kỹ về những điểm chạy trên mặt phẳng khi có ai đẩy một thanh nối.
+**Những thanh nối biết nhân.** Gershgorin còn gặp số phức cả trong xưởng máy. Trong một bài báo năm 1926, ông mô tả các cơ cấu gồm nhiều thanh nối với nhau, có thể cộng, trừ, nhân, chia số phức. Có cơ cấu tính bình phương, có cơ cấu tính lập phương, và chúng cũng có thể dùng để khai căn bậc hai, bậc ba.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Semyon Aranovich Gershgorin", MacTutor History of Mathematics, Đại học St Andrews.*

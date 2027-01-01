@@ -117,6 +117,8 @@ if __name__ == '__main__':
     V, W, L = ((1, 1), (0, F(1, 10))), ((1, -10), (0, 10)), ((1, 0), (0, F(11, 10)))
     assert times(V, W) == ((1, 0), (0, 1)) and times(V, times(L, W)) == ((1, 1), (0, F(11, 10)))
     kappa = 2 * 11
+    t = (2.1 ** 2 - 4 * (1.1 - .001)) ** .5  # a grain in the lower left corner
+    assert round((2.1 + t) / 2 - 1.1, 3) == round(1 - (2.1 - t) / 2, 3) == .009 and kappa * DUST == F(22, 1000)
     rng = random.Random(1304)
     for _ in range(2000):
         e = [[rng.uniform(-1, 1) for _ in range(2)] for _ in range(2)]

@@ -7,7 +7,7 @@ TEXT = {
         rows=['row 1', 'row 2', 'row 3'], string='string', voices=['push', 'row 2 multiplies by', 'parts'], most='at most 2 · 4 from the others', own='5 · 4',
         first='first disc, empty', second='second disc', levels=['at 0', 'at one half', 'at full strength'], axes=['real part', 'imaginary part'],
         ring='circle with radius 0.1', grain=['the grain', '0.001'],
-        road=[('A bet', 'a finger and a string'), ('Discs', 'one for each row'), ('The largest voice', 'why nobody escapes'),
+        road=[('A bet', 'a finger and a string'), ('Discs', 'one for each row'), ('The loudest voice', 'why nobody escapes'),
               ('Separate discs', 'one counts'), ('0 lies outside', 'there is an inverse'), ('A grain on a stair', '0.001 becomes 0.1')],
         titles=['A number line from 0 to 12 with circles round 10, 5 and 1, with the radii 2, 2 and 1. They do not touch',
                 'Three bars of height -1, 4 and 1 for the push, and below them the products -1, 20 and 1, with the sum 20',
@@ -15,12 +15,12 @@ TEXT = {
                 'Three number lines. Above there are only the points 1, 5 and 10. Below the discs are half as large, and then full, with an eigenvalue in each',
                 'A number line from 0 to 13 with circles round 10, 5 and 1, with the radii 3, 3 and one half',
                 'Three orange points at equal distances on a circle of radius 0.1 round 0',
-                'Six steps: a bet, discs, the largest voice, separate discs, 0 lies outside, a grain on a stair']),
+                'Six steps: a bet, discs, the loudest voice, separate discs, 0 lies outside, a grain on a stair']),
     'vi': dict(
         rows=['hàng 1', 'hàng 2', 'hàng 3'], string='sợi dây', voices=['cú đẩy', 'hàng 2 nhân với', 'từng phần'], most='hai số kia góp nhiều nhất 2 · 4', own='5 · 4',
         first='đĩa thứ nhất, trống', second='đĩa thứ hai', levels=['ở mức 0', 'một nửa', 'đầy đủ'], axes=['phần thực', 'phần ảo'],
         ring='đường tròn bán kính 0,1', grain=['hạt bụi', '0,001'],
-        road=[('Đánh cược', 'ngón tay và sợi dây'), ('Các đĩa', 'mỗi hàng một đĩa'), ('Giọng to nhất', 'vì sao không ai thoát'),
+        road=[('Đánh cược', 'ngón tay và sợi dây'), ('Các đĩa', 'mỗi hàng một đĩa'), ('Giọng to nhất', 'không ai thoát'),
               ('Đĩa rời nhau', 'đếm được trị riêng'), ('Số 0 ở ngoài', 'có nghịch đảo'), ('Bụi trên cầu thang', '0,001 thành 0,1')],
         titles=['Đường thẳng số từ 0 đến 12 với các đường tròn quanh 10, 5 và 1, bán kính 2, 2 và 1, không chạm nhau',
                 'Ba thanh cao -1, 4 và 1 của cú đẩy, bên dưới là ba tích -1, 20 và 1, tổng bằng 20',
@@ -140,9 +140,9 @@ def spread(t, num):
     s.ring(x0, y0, r, colour=INK, width=1.5)
     for z in CIRCLE:
         x, y = x0 + z.real * 10 * r, y0 - z.imag * 10 * r
-        s.line(x0 + (x - x0) * .16, y0 + (y - y0) * .16, x, y, ORANGE, 2)
+        s.arrow(x0 + (x - x0) * .16, y0 + (y - y0) * .16, x0 + (x - x0) * .9, y0 + (y - y0) * .9, ORANGE, 2)
         s.dot(x, y, ORANGE, 9)
-    s.add(f'<circle cx="{x0}" cy="{y0}" r="11" fill="#fff"/>')
+    s.add(f'<circle cx="{x0}" cy="{y0}" r="14" fill="#fff"/>')
     s.dot(x0, y0, INK, float(DUST) * 10 * r)
     s.text(x0 + r + 12, y0 + 24, num(.1), at='start', bold=True)
     s.text(x0 + 104, y0 - 96, t['ring'], at='start', size=15)
