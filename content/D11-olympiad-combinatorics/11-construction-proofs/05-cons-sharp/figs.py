@@ -9,6 +9,7 @@ from sums import OLIVER, bound, numbers, raw
 
 NOLBREN = ('bernard', dict(coat='#7c8a4a', hair='#a8713c'))
 LEFT = (1, 1, 1, 1, 1, 1)
+RED = '#c62828'
 TEXT = {
     'en': dict(
         titles=['The stairs with all red lamps at the left edge', 'Red lamps at the right and the left by turns', 'Two are sure and three are found', 'The numbers beside the lamps', 'A step hands its numbers down', 'The least sums of six steps', 'The arrangement in which nobody meets four', 'Three parts of the stairs', 'The road of this tale'],
@@ -19,7 +20,7 @@ TEXT = {
     'vi': dict(
         titles=['Cầu thang có mọi đèn đỏ ở mép trái', 'Đèn đỏ lần lượt ở bên phải và bên trái', 'Hai là chắc chắn và ba là thấy được', 'Các con số cạnh ngọn đèn', 'Một bậc trao các số xuống dưới', 'Tổng nhỏ nhất của sáu bậc', 'Cách bày mà không ai gặp bốn ngọn đỏ', 'Ba phần của cầu thang', 'Con đường của truyện này'],
         name='bác Nolbren', red='đèn đỏ', white='đèn trắng', left='mép trái: {}', right='mép phải: {}', sure='chắc chắn', steps='bậc {}', first='Hai ngọn này thì luôn chắc chắn.',
-        bound='với mọi cách bày: ít nhất 2', found='mười chín cách bày: 3, 4 hoặc 5', old='các số của một bậc', down='những số trao xuống', cap='khi có đèn đỏ', sum='tổng {}', least='tổng ít nhất', most='số lớn nhất ít nhất là', tin='bánh',
+        bound='với mọi cách bày: ít nhất 2', found='mười chín cách bày: 3, 4 hoặc 5', old='các số của một bậc', down='những số trao xuống', cap='khi có đèn đỏ', sum='tổng {}', least='tổng nhỏ nhất', most='số lớn nhất ít nhất là', tin='bánh',
         part=['phần thứ nhất', 'phần thứ hai', 'phần thứ ba'], move='đèn đỏ: 2 vị trí', visitor='khách: 0 hoặc 1',
         road=[('Đỏ hết bên trái', 'sáu cái bánh'), ('Khi phải, khi trái', 'mép phải có bốn'), ('Hai là chắc chắn', 'mà chẳng ai thấy hai'), ('Hỏi từng ngọn đèn', 'các tổng phải lớn lên'), ('Tổng là 17', 'chắc chắn có ba'), ('Vị trí 1, 1, 3, 1, 3, 5', 'không ai được bốn')]),
 }
@@ -30,8 +31,8 @@ def lamp(s, x, y, red, r=13, word=None):
     if red:
         for i in range(8):
             a = i * pi / 4 + pi / 8
-            s.line(x + (r + 2) * cos(a), y + (r + 2) * sin(a), x + r * 1.42 * cos(a), y + r * 1.42 * sin(a), ORANGE, 2)
-        s.dot(x, y, ORANGE, r)
+            s.line(x + (r + 2) * cos(a), y + (r + 2) * sin(a), x + r * 1.42 * cos(a), y + r * 1.42 * sin(a), RED, 2)
+        s.dot(x, y, RED, r)
     else:
         s.dot(x, y, '#fff', r)
         s.ring(x, y, r, colour=INK, width=2, dash='')
@@ -133,13 +134,13 @@ def draw(lang, t, num):
         if i:
             last, big = chain[i - 1]
             s.line(x, 260 - last * 12, x + 62, 260 - last * 12, INK, 1.5, '4 3')
-            s.rect(x, 260 - total * 12, 62, 12, ORANGE)
+            s.rect(x, 260 - total * 12, 62, 12, RED)
             s.text(x + 31, 260 - (last + big / 2) * 12 + 5, f'+{big}', size=14, bold=True)
         s.text(x + 31, 252 - total * 12, total, bold=True, size=18)
         s.text(x + 31, 281, t['steps'].format(i + 1), size=15)
         s.text(x + 31, 306, f'≥ {most}', bold=True)
     s.text(60, 30, t['least'], at='start', bold=True)
-    s.rect(60, 46, 16, 12, ORANGE)
+    s.rect(60, 46, 16, 12, RED)
     s.text(84, 57, f"+1: {t['red']}", at='start', size=15)
     s.text(60, 82, f"≥ 3: {t['most']} 3", at='start', size=15)
     s.save('06', lang, next(names))
@@ -167,12 +168,12 @@ def draw(lang, t, num):
                 if j == STINGY[i - 1]:
                     spots.append((u, v))
         for (c, d), (e, f) in pairwise(spots):
-            s.arrow(c + (e - c) * .24, d + (f - d) * .24, c + (e - c) * .74, d + (f - d) * .74, ORANGE, 3)
+            s.arrow(c + (e - c) * .24, d + (f - d) * .24, c + (e - c) * .74, d + (f - d) * .74, RED, 3)
     # a visitor who has met the red lamp of step 4 and keeps to the right
     way = [(x + (j - (i + 1) / 2) * dx, y + tops[2] + (i - 4) * dy) for i, j in ((4, 1), (5, 2), (6, 3))]
     for (c, d), (e, f) in pairwise(way):
         s.arrow(c + (e - c) * .3, d + (f - d) * .3, c + (e - c) * .72, d + (f - d) * .72, BLUE, 3)
-    s.arrow(532, 222, 572, 222, ORANGE, 3)
+    s.arrow(532, 222, 572, 222, RED, 3)
     s.text(532, 250, t['move'], at='start', size=15)
     s.arrow(532, 286, 552, 306, BLUE, 3)
     s.text(532, 334, t['visitor'], at='start', size=15)
