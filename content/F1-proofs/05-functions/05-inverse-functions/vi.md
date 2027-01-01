@@ -44,7 +44,7 @@ Rồi một ông khách nhỏ người đến xin lại mũ, chiếc mũ màu đ
 | "Mũ đen cháu nhé, cháu nhìn giúp cho!"
 | Ngăn đen ba mũ nhỏ to,
 | trao nhầm chiếc lớn, tối mò như đêm.
-
+|
 | Ông cao, chiếc nhỏ nằm êm
 | như hòn sỏi đặt trên thềm nhà ai.
 :::
@@ -112,7 +112,7 @@ Người đọc nhiệt kế của nước khác cũng phải đi ngược. Từ
 | tối về đảo lại: giày đầu, tất theo.
 | Móc nào đúng một áo treo,
 | đường về mở sẵn, vèo vèo là xong.
-
+|
 | Móc chung hai áo thì không,
 | móc đâu còn nhớ áo ông nào rồi.
 :::

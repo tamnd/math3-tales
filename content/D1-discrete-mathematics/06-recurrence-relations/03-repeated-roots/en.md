@@ -64,7 +64,7 @@ It was still only one amount, however one splits it. If it hits the first number
 |     So I took out its brother.
 | It looked the same in every bit
 |     And opened like the other.
-
+|
 | I tried them both, I tried them twice,
 |     I tried them left and right.
 | Two keys that have the selfsame teeth
@@ -137,12 +137,12 @@ On Saturday the meadow was full. The customer walked past 512 paths, took off he
 |     But then it missed the three.
 | Divide the numbers by its powers,
 |     And see what you can see.
-
+|
 | A quarter more, a quarter more:
 |     The quotients climb a stair.
 | So multiply the row by $n$:
 |     The second row is there.
-
+|
 | But use it only if the root
 |     Has come to you as two.
 | If it came once, then leave the $n$:

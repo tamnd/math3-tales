@@ -112,12 +112,12 @@ Under the table she wrote what the plate had taught them. If one has a rule and 
 |     And we said thirty-two.
 | The sixth came by and broke the spell.
 |     We counted: one too few.
-
+|
 | So ask how each last stone can lie,
 |     What each new line will cut.
 | One learns a row by asking why.
 |     With guesses, doors stay shut.
-
+|
 | But if you know what makes it grow
 |     From numbers gone before,
 | Then two may give you all the row,

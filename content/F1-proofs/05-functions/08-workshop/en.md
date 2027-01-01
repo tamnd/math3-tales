@@ -113,12 +113,12 @@ The same dice show why "and" is dangerous for images. If red shows 1, the sum li
 | and it asks nothing more.
 | Two rules together make a chain:
 | the first one goes before.
-
+|
 | If coats share hooks, the rule forgets
 | whose coat it was that came.
 | If hooks stay bare, the asker gets
 | no coat and not a name.
-
+|
 | But if each hook holds one, just one,
 | then turn the rule about:
 | undo the last thing that was done,
