@@ -11,7 +11,7 @@ On Tuesday morning the telescope showed nothing. Murloda turned its ring in and 
 
 "I write down where it was," said Murloda. "Today I don't know."
 
-On Wednesday the line stayed empty too. So the last print that anybody had seen was the one of Monday, in the garden. For Tuesday it had still been worth something, since after a night in the garden the tiger is there again with the chance $\frac12$. And now? How long is such a print good for? Some day it must be worth nothing, said Oliver. Never, said Alice, because each day depends on the day before it, and so on, back to Monday. Which of the two is right? Make a guess before you read on.
+On Wednesday the line stayed empty too. So the last print that anybody had seen was the one of Monday, in the garden. For Tuesday it had still been worth something, because after a night in the garden the tiger is there again with the chance $\frac12$. And now? How long is such a print good for? Some day it must be worth nothing, said Oliver. Never, said Alice, because each day depends on the day before it, and so on, back to Monday. Which of the two is right? Make a guess before you read on.
 
 ::: {.verse}
 **Fog**
@@ -23,8 +23,8 @@ On Wednesday the line stayed empty too. So the last print that anybody had seen 
 |
 | The baker finds his door by smell,
 |     The postman by the wall,
-| And of the prints, if prints there fell,
-|     The fog has hid them all.
+| And prints there may be, who can tell?
+|     The fog lies on them all.
 :::
 
 ## What a print is worth
@@ -33,9 +33,9 @@ Alice wanted to measure it, and she wanted to do it in bets.
 
 Oliver was to pretend that he had slept through Monday. He knew the rule and the five weights of tale 12.6, but not the print. Alice knew the print. A bet goes like this: one names some of the five places and wins if the tiger is in one of them. If the chances of Alice and Oliver are almost the same for each bet, then the print is worth almost nothing.
 
-For Tuesday Alice had $\frac12$ for the garden and $\frac18$ for each other place. Oliver had $\frac25$ and four times $\frac3{20}$. In the bet on the garden Alice's chance is larger by $\frac12-\frac25=\frac1{10}$. In the bet on the garden or the tea house it is larger only by $\frac58-\frac{11}{20}=\frac3{40}$, since for the tea house Oliver has the larger chance. In the bet on the four places without the garden Oliver is ahead, by $\frac1{10}$ again. There are 32 bets, if one counts the two silly ones on no place and on all five. In none of them is the difference larger than $\frac1{10}$.
+For Tuesday Alice had $\frac12$ for the garden and $\frac18$ for each other place. Oliver had $\frac25$ and four times $\frac3{20}$. In the bet on the garden Alice's chance is larger by $\frac12-\frac25=\frac1{10}$. In the bet on the garden or the tea house it is larger only by $\frac58-\frac{11}{20}=\frac3{40}$, since for the tea house Oliver has the larger chance. In the bet on the four places without the garden Oliver is ahead, by $\frac1{10}$ again. Each of the five places is either in the bet or not, which makes $2\cdot2\cdot2\cdot2\cdot2=32$ bets. The two silly ones, on no place and on all five, are counted too. In none of them is the difference larger than $\frac1{10}$.
 
-This largest difference is called the **distance** of the two rows of chances. One finds it by betting on all places at which one of the two has the larger chance.
+This largest difference is called the **distance** of the two rows of chances. One finds it by betting on all places at which Alice has the larger chance. Each such place adds something to her lead, and each other place would take something away. If one bets on all the places at which Oliver is ahead, one gets the same number.
 
 ![Figure 1. The chances for Tuesday, with the print and without it. The garden alone gives the largest difference.](figs/01-en.svg)
 
@@ -53,21 +53,21 @@ Oliver's $\frac25$ goes through the same calculation and comes out as $\frac25$.
 | Thursday | 3 | 0.4028 | 0.4000 | 1/360 |
 | Friday | 4 | 0.4005 | 0.4000 | 1/2160 |
 
-So both were right. The distance never becomes $0$. But after nine nights it is less than one in sixteen million, and for this nobody will wash one plate more or less.
+So Alice was right: the distance never becomes $0$. But Oliver was not far off. After nine nights it is less than one in sixteen million, and for this nobody will wash one plate more or less.
 
-After a print at the tea house the forgetting is slower, because on the next morning the tiger is certainly not at the tea house and not at the orchard. The distances are then $\frac{17}{20}$, $\frac{11}{30}$, and after that about $0.23$ and $0.15$.
+After a print at the tea house the forgetting is slower, because on the next morning the tiger is certainly not at the tea house and not at the orchard. The distances are then $\frac{17}{20}$, $\frac{11}{30}$, and after that about $0.23$ and $0.15$. (Here a machine went through the table, night by night.)
 
 ![Figure 2. The distance to the five weights, night after night, for a print in the garden and for a print at the tea house.](figs/02-en.svg)
 
 ## The one that does not forget
 
-Alice was not content. The sixth came from this one table. And the tin tiger on the tower clock does not forget at all. Its four doors have the weight $\frac14$ each. If one has seen it at the tea house, then after each even number of mornings it is at the tea house or at the orchard, with chance $1$. The weights give this bet $\frac12$. The distance is $\frac12$ after two mornings, and it is $\frac12$ after a hundred.
+Alice was not content. The factor $\frac16$ came from this one table. And the tin tiger on the tower clock does not forget at all. Its four doors have the weight $\frac14$ each. If one has seen it at the tea house, then after each even number of mornings it is at the tea house or at the orchard, with chance $1$. The weights give this bet $\frac12$. The distance is $\frac12$ after two mornings, and it is $\frac12$ after a hundred.
 
 So a walk need not forget where it started. Why does the real tiger do so? Alice wanted a reason that one can see, and that also fits other tables.
 
 ## Two tigers of paper
 
-On Thursday Murloda cut two tigers out of the paper bag in which the beans had been. Alice put hers on the garden, where the last print was. Oliver's tiger was not to know anything about the print. So he wrote twenty slips, eight with "garden" and three with each other place, and drew one. It said "orchard". In this way his tiger starts with the five weights.
+On Thursday Murloda cut two tigers out of the paper bag in which the beans had been. Alice put hers on the garden, where the last print was. Oliver's tiger was not to know anything about the print. So he wrote twenty slips, eight with "garden" and three with each other place, and drew one. It said "orchard". In this way his tiger starts with the five weights. And these weights do not change in a night, as tale 12.6 showed. So whoever has not seen the slips gives Oliver's tiger the same five weights on each later night too.
 
 Then they let both tigers walk by the rule, each with its own coin and its own die. On the table a night lasts one minute.
 
@@ -92,6 +92,8 @@ Now think of any bet on a later morning. If the two have met by then, they are a
 
 $$\text{distance}\ \le\ \text{chance that they have not met yet}$$
 
+And since Oliver's tiger has the five weights every night, this is the same distance as in the table above: what the print is still worth.
+
 ## They keep running into each other
 
 How likely is it that two tigers who stand apart are at the same place after the next night? There are three cases.
@@ -104,11 +106,11 @@ How likely is it that two tigers who stand apart are at the same place after the
 
 So wherever they stand, they meet with a chance of at least $\frac19$. The chance that they have not met after $n$ nights is therefore at most $\left(\frac89\right)^n$, and for 30 nights this is already less than $0.03$. That is all one needs. The start is forgotten.
 
-The bound is rough. In truth the two find each other sooner. Oliver's slip says "garden" with the chance $\frac25$, and otherwise the two are still apart after the first night with the chance $\frac34$. This makes $\frac35\cdot\frac34=0.45$. If one goes on like this with a list of all pairs of places, one gets $0.35$ and then $0.27$, and the distance is much smaller still.
+The bound is rough. In truth the two find each other sooner. Oliver's slip says "garden" with the chance $\frac25$, and otherwise the two are still apart after the first night with the chance $\frac34$. This makes $\frac35\cdot\frac34=0.45$. For the nights after that one needs a list of all pairs of places, and we left it to a machine: about $0.35$ after two nights and $0.27$ after three. The distance is much smaller still.
 
 ![Figure 5. The chance that the paper tigers have not met yet, and the distance of the chances. The bar for the distance is never the higher one.](figs/05-en.svg)
 
-But this reason needs no sixth. Take any walk with finitely many places that gets from each to each and has no rhythm. By tale 12.3 there is a number $N$ of nights after which each place is possible from each place. So two tigers, wherever they stand, meet within $N$ nights with some chance that is not $0$, and this chance comes again and again.
+The factor $\frac16$ did not appear in this reason, and so it also fits other tables. Take any walk with finitely many places that gets from each to each and has no rhythm. By tale 12.3 there is a number $N$ of nights after which each place is possible from each place. So two tigers, wherever they stand, meet within $N$ nights with some chance that is not $0$, and this chance comes again and again.
 
 And two tin tigers? If one starts at the tea house and the other at the kite loft, they change sides every morning, both of them, and they never meet.
 
@@ -125,10 +127,10 @@ But the paper tigers did not lie down. With their paws tied they went on to the 
 ::: {.verse}
 **Two Paper Tigers**
 
-| One started from the garden chair,
-|     The other from the pear,
-| And each, by kite and ferry stair,
-|     Went as its coin said where.
+| One started at the garden gate,
+|     The other by a tree.
+| Each tossed a coin and did not wait
+|     For any company.
 |
 | They met at tea. A thread was wound
 |     Around two paws, and so
@@ -136,7 +138,7 @@ But the paper tigers did not lie down. With their paws tied they went on to the 
 |     Which came from where? Who'd know?
 :::
 
-Nine mornings long the line in the book stayed empty. On the evening before the ninth, the paper tigers lay in the garden, and Murloda shut the window. In the morning they lay at the ferry, still with their paws tied. Nobody had touched the coin. A draught, said Murloda, there is always one with 112 steps. Oliver looked it up in the table. From the garden to the ferry: $\frac18$. It was allowed.
+Nine mornings long the line in the book stayed empty. On the table the paper tigers had long since gone to sleep at the ferry, still with their paws tied.
 
 "Monday is used up," said Alice. "All we have left is five numbers."
 
@@ -152,13 +154,13 @@ What can one do for a tiger that nobody sees, with nothing but five weights?
 >
 > **Two walks together (coupling).** Let two walks start with $\mu$ and with $\nu$, follow the same table $P$, and go on together as soon as they meet. Then
 >
-> $$d(\mu P^n,\nu P^n)\le P(\text{they have not met after }n\text{ steps}).$$
+> $$d(\mu P^n,\nu P^n)\le\mathbb P(\text{they have not met after }n\text{ steps}).$$
 >
 > **Convergence theorem.** If a chain has finitely many places, is irreducible and has the period $1$, and $\pi$ is its stationary distribution, then there are numbers $C$ and $\alpha<1$ such that for each start $\mu$ and all $n\ge0$
 >
 > $$d(\mu P^n,\pi)\le C\,\alpha^n.$$
 
-How to read the signs: the Greek letters $\mu$ and $\nu$ (say "mew" and "new") are rows of chances, and $\mu(B)$ is the sum of the chances of the places in $B$. $\mu P^n$ is the row after $n$ steps, as in tale 12.2. The letter $\alpha$ is "alpha". In front of the bracket on the right, $P$ is the sign for a chance. The $\frac12$ is there because the sum counts everything twice: what $\mu$ has more at some places, $\nu$ has more at the others.
+How to read the signs: the Greek letters $\mu$ and $\nu$ (say "mew" and "new") are rows of chances, and $\mu(B)$ is the sum of the chances of the places in $B$. $\mu P^n$ is the row after $n$ steps, as in tale 12.2. The letter $\alpha$ is "alpha". $P$ is the table, and $\mathbb P$ is the sign for a chance, as in tale 12.1. Why the $\frac12$? Both rows have the sum $1$. So what $\mu$ has more than $\nu$ at some places is exactly what $\nu$ has more at the others. The sum on the right adds up both parts, and the distance is one of them.
 
 For the tiger one may take $C=1$ and $\alpha=\frac89$. The handbook does the last step for all chains of this kind. The theorem speaks about chances. It does not say that the walk itself comes to rest.
 
@@ -168,9 +170,9 @@ For the tiger one may take $C=1$ and $\alpha=\frac89$. The handbook does the las
 |---|---|---|
 | Distance of two rows | The bet in which Alice is furthest ahead of Oliver | Say how much a piece of news is worth |
 | Coupling | Two paper tigers with a thread around their paws | Compare two rows without knowing them |
-| The start is forgotten | At least $\frac19$ each night | Use the five weights when the news is old |
+| The start is forgotten | They meet with chance at least $\frac19$ each night | Use the five weights when the news is old |
 | No forgetting | Two tin tigers that never meet | Look for a rhythm first |
-| The row rests, the tiger walks | A draught in a closed room | Do not expect a last place |
+| A rough bound | $\left(\frac89\right)^n$ for not having met | Say after how many nights it is surely enough |
 
 ## Think about it
 
@@ -179,7 +181,7 @@ For the tiger one may take $C=1$ and $\alpha=\frac89$. The handbook does the las
 3. Two moths fly on a ring of six lamps, each by its own coin to the left or to the right. They start at neighbouring lamps. Can they meet at a lamp? What changes if each moth, on each evening, first tosses a coin whether it stays?
 
 ::: {.answers}
-**Answers.** 1. She has more at the kite loft and at the ferry, by $\frac13-\frac3{20}=\frac{11}{60}$ each. The bet on these two places gives $\frac{11}{30}$. In the garden she has less than $\frac25$. 2. If $x$ is the chance of "on", then the next one is $\frac34x+\frac12(1-x)=\frac12+\frac14x$. So the distance is divided by $4$. It starts with $\frac13$, and after $n$ evenings it is $\frac13\cdot\frac1{4^n}$. For $n=4$ this is $\frac1{768}$, for $n=5$ it is $\frac1{3072}$. So it takes five evenings. 3. No. Number the lamps from 1 to 6. One moth is at an even lamp and the other at an odd one, and on each evening both change from even to odd or back. If they may stay, there is no rhythm any more, and by the theorem the start is forgotten.
+**Answers.** 1. She has more at the kite loft and at the ferry, by $\frac13-\frac3{20}=\frac{11}{60}$ each. The bet on these two places gives $\frac{11}{30}$. In the garden she has less than $\frac25$. 2. If $x$ is the chance of "on", then the next one is $\frac34x+\frac12(1-x)=\frac12+\frac14x$. So the distance is divided by $4$. It starts with $\frac13$, and after $n$ evenings it is $\frac13\cdot\frac1{4^n}$. For $n=4$ this is $\frac1{768}$, for $n=5$ it is $\frac1{3072}$. So it takes five evenings. 3. No. Number the lamps from 1 to 6. One moth is at an even lamp and the other at an odd one, and on each evening both change from even to odd or back. If each may also stay, then one can stay while the other flies to it, and already on the first evening they can meet. There is no rhythm any more, and by the theorem the start is forgotten.
 :::
 
 ## History notes

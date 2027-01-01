@@ -76,6 +76,8 @@ if __name__ == '__main__':
     assert len(bets) == 32 and max(bets)[0] == F(1, 10) == lead(tuesday, WEIGHTS)
     for x, y in ((at('garden'), WEIGHTS), (tuesday, at('tea'))):      # the formula and all 32 bets
         assert lead(x, y) == max(abs(sum(x[p] - y[p] for p in b)) for k in range(6) for b in combinations(PLACES, k))
+    assert FROM_GARDEN[9] < F(1, 16 * 10 ** 6) and [round(float(x), 2) for x in FROM_TEA[2:4]] == [.23, .15]
+    assert [round(float(x), 2) for x in APART[1:4]] == [.45, .35, .27]
     assert FROM_GARDEN[:5] == [F(3, 5), F(1, 10), F(1, 60), F(1, 360), F(1, 2160)]
     assert all(b == a / 6 for a, b in zip(FROM_GARDEN, FROM_GARDEN[1:], strict=False))
     assert meet('garden', 'tea') == F(1, 4) and meet('tea', 'kite') == F(1, 9) and meet('tea', 'orchard') == F(1, 3)

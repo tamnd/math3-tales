@@ -8,7 +8,7 @@ PAPER = '#e8d9b8'
 TEXT = {
     'en': dict(
         places=['garden', 'tea house', 'kite loft', 'orchard', 'ferry'], alice='Alice: with the print', oliver='Oliver: without it', nights='nights since the print', table='nights on the table',
-        garden='print in the garden', tea='print at the tea house', meet='they meet', apart='not met yet', dist='distance', a='from the garden', o='from the orchard',
+        garden='print in the garden', tea='print at the tea house', meet='they meet', apart='not met yet', dist='distance (from night 3 on too small to see)', a='from the garden', o='from the orchard',
         now='this morning', then='next morning',
         road=[('The print fades', '3/5, 1/10, 1/60, ...'), ('Distance', 'the best of all bets'), ('A reason is missing', 'the tin tiger remembers'), ('Two paper tigers', 'together once they meet'), ('Every night', 'at least 1/9 to meet'), ('Five weights', 'the start is forgotten')],
         titles=['Bars for the five places: Alice has 1/2 and four times 1/8, Oliver has 2/5 and four times 3/20', 'Two falling lines of points: the distance after a print in the garden falls faster than after a print at the tea house',
@@ -17,13 +17,13 @@ TEXT = {
                 'Six steps from a fading print to five weights']),
     'vi': dict(
         places=['khu vườn', 'quán trà', 'gác diều', 'vườn quả', 'bến phà'], alice='Alice: biết dấu chân', oliver='Oliver: không biết', nights='số đêm từ khi có dấu chân', table='số đêm trên bàn',
-        garden='dấu chân ở khu vườn', tea='dấu chân ở quán trà', meet='gặp nhau', apart='chưa gặp nhau', dist='khoảng cách', a='từ khu vườn', o='từ vườn quả',
+        garden='dấu chân ở khu vườn', tea='dấu chân ở quán trà', meet='gặp nhau', apart='chưa gặp nhau', dist='khoảng cách (từ đêm 3 nhỏ quá, không thấy được)', a='từ khu vườn', o='từ vườn quả',
         now='sáng nay', then='sáng mai',
-        road=[('Dấu chân mờ dần', '3/5, 1/10, 1/60, ...'), ('Khoảng cách', 'cách đánh cuộc tốt nhất'), ('Còn thiếu lý do', 'con cọp thiếc không quên'), ('Hai con cọp giấy', 'gặp nhau rồi đi chung'), ('Đêm nào cũng vậy', 'ít nhất 1/9 để gặp'), ('Năm trọng lượng', 'nơi xuất phát bị quên')],
+        road=[('Dấu chân mờ dần', '3/5, 1/10, 1/60, ...'), ('Khoảng cách', 'cách cược lợi nhất'), ('Còn thiếu lý do', 'con cọp thiếc không quên'), ('Hai con cọp giấy', 'gặp nhau rồi đi chung'), ('Đêm nào cũng vậy', 'gặp nhau: ít nhất 1/9'), ('Năm trọng số', 'mất dấu nơi xuất phát')],
         titles=['Các thanh cho năm nơi: Alice có 1/2 và bốn lần 1/8, Oliver có 2/5 và bốn lần 3/20', 'Hai dãy điểm đi xuống: khoảng cách sau dấu chân ở khu vườn giảm nhanh hơn sau dấu chân ở quán trà',
                 'Hai đường đi qua năm nơi trong bốn đêm, gặp nhau ở quán trà', 'Hai con cọp giấy có vằn, hai chân trước buộc vào nhau bằng sợi chỉ',
                 'Mỗi đêm một thanh cao cho xác suất chưa gặp nhau và một thanh thấp cho khoảng cách', 'Hai vòng bốn cánh cửa: sáng nay hai con cọp ở hai cửa khác màu, sáng mai chúng đã đổi màu cho nhau',
-                'Sáu bước từ một dấu chân mờ dần đến năm trọng lượng']),
+                'Sáu bước từ một dấu chân mờ dần đến năm trọng số']),
 }
 
 
@@ -83,10 +83,9 @@ def forget(t, num):
     for n in range(9):
         s.text(left + step * n, base + 22, n, size=15)
     s.text(370, base + 46, t['nights'], size=15)
-    s.text(200, 86, t['tea'], BLUE, at='start', bold=True)
-    s.dot(186, 133, ORANGE, 6)
-    s.text(200, 138, t['garden'], ORANGE, at='start', bold=True)
-    s.dot(186, 81, BLUE, 6)
+    for k, (c, word) in enumerate(((BLUE, t['tea']), (ORANGE, t['garden']))):
+        s.rect(390, 62 + 22 * k, 14, 14, c)
+        s.text(412, 74 + 22 * k, word, at='start')
     return s
 
 
@@ -141,10 +140,10 @@ def chances(t, num):
         s.text(x + 25, base + 21, n, size=15)
     s.line(70, base, 670, base, GREY, 1.5)
     s.text(370, base + 46, t['table'], size=15)
-    s.rect(400, 10, 14, 14, '#c9c3b4')
-    s.text(422, 22, t['apart'], at='start')
-    s.rect(400, 34, 14, 14, ORANGE)
-    s.text(422, 46, t['dist'], at='start')
+    s.rect(300, 10, 14, 14, '#c9c3b4')
+    s.text(322, 22, t['apart'], at='start')
+    s.rect(300, 34, 14, 14, ORANGE)
+    s.text(322, 46, t['dist'], at='start')
     return s
 
 
