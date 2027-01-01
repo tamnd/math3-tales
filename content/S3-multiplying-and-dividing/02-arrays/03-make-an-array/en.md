@@ -107,7 +107,7 @@ Twelve fits into more than one tray: 3 × 4 = 12, and 2 × 6 = 12. But 3 × 5 = 
 3. Somebody orders a tray for 7 eggs, with no empty nest. What does this tray look like?
 
 ::: {.answers}
-**Answers.** *Now you.* The picture: no, one bean lies there, and two places are empty. Twelve beans have no gap in rows of two, three and six. In rows of five there is one. Seven beans leave a gap each time. Only one row of seven is full, or seven rows with one bean in each. Ten beans have no gap in rows of two, of five and of ten, and in rows with one bean. 1. Yes. There are 2 rows. 2. Two nests. Three full rows are 15 eggs, and only 3 eggs are left for the fourth row. Rows of six are better: 6, 12, 18. Rows of two, three or nine work, too. 3. It is long and thin: one row with seven nests. Or it is high and thin, with one nest in each row.
+**Answers.** *Now you.* The picture: no, one bean lies there, and two places are empty. Twelve beans have no gap in rows of two, three and six. In rows of five there is one. Seven beans leave a gap each time. Only one row of seven is full, or seven rows with one bean in each. Ten beans have no gap in rows of two, of five and of ten, and in rows with one bean. 1. Yes. There are 2 rows. 2. Two nests. Three full rows are 15 eggs, and only 3 eggs are left for the fourth row. Rows of six are better: 6, 12, 18. Rows of two, three or nine work, too. 3. It is long and thin: one row with seven nests. Or it is high and thin, with one nest in each row. *The straight-line numbers.* 11, 13, 17 and 19.
 :::
 
 ## For the grown-up

@@ -108,7 +108,7 @@ Cô Nora gọi đó là **khay trứng xếp thành hàng và cột**. Ở đây
 3. Hàng rào bên khóm dâu chỉ có một hàng dài 15 chiếc chốt. Hàng rào ấy có mấy cột? Mỗi cột có mấy chiếc?
 
 ::: {.answers}
-**Trả lời.** *Đến lượt em.* Mỗi hàng 4 hạt, có 3 hàng, tất cả là 12 hạt. Muốn biết có mấy hàng thì đếm dọc cột đầu tiên. 1. Tám chiếc: bốn, thêm bốn nữa. 2. Đưa ngón tay theo từng hàng. Hàng trước có năm bạn, hàng sau cũng có năm bạn. Năm với năm là mười. Số hai không phải là hai bạn, mà là hai hàng. 3. Có mười lăm cột, mỗi cột một chiếc.
+**Trả lời.** *Đến lượt em.* Mỗi hàng 4 hạt, có 3 hàng, tất cả là 12 hạt. Muốn biết có mấy hàng thì đếm dọc cột đầu tiên. 1. Tám chiếc: bốn, thêm bốn nữa. 2. Đưa ngón tay theo từng hàng. Hàng trước có năm bạn, hàng sau cũng có năm bạn. Năm với năm là mười. Số hai không phải là hai bạn, mà là hai hàng. 3. Có mười lăm cột, mỗi cột một chiếc. *Bàn cờ vua.* Mỗi hàng 8 ô, có 8 hàng.
 :::
 
 ## Dành cho người lớn

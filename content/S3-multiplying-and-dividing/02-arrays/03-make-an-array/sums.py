@@ -24,3 +24,4 @@ if __name__ == '__main__':
     assert rows(8, 4) == [4, 4]
     assert rows(18, 5) == [5, 5, 5, 3] and 4 * 5 - 18 == 2 and rows(18, 6) == [6, 6, 6]
     assert row_lengths(6) == [1, 2, 3, 6]
+    assert row_lengths(11) == [1, 11] and [n for n in range(11, 20) if len(row_lengths(n)) == 2] == [11, 13, 17, 19]  # History

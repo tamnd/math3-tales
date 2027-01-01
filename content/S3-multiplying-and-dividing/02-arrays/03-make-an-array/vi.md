@@ -108,7 +108,7 @@ Mười hai xếp vừa nhiều loại khay: 4 × 3 = 12, và 6 × 2 = 12. Còn 
 3. Có người đặt khay cho 7 quả trứng, không ổ nào được trống. Chiếc khay ấy trông thế nào?
 
 ::: {.answers}
-**Trả lời.** *Đến lượt em.* Trong hình: chưa, hàng cuối có một hạt và hở hai chỗ. Mười hai hạt thì mỗi hàng hai, ba hay sáu hạt đều không hở, còn mỗi hàng năm hạt thì hở. Bảy hạt thì lần nào cũng hở. Chỉ có một hàng bảy hạt là đầy, hoặc bảy hàng, mỗi hàng một hạt. Mười hạt thì mỗi hàng hai, năm hay mười hạt là đầy, mỗi hàng một hạt cũng đầy. 1. Có. Được 2 hàng. 2. Hai ổ. Ba hàng đầy là 15 quả, chỉ còn 3 quả cho hàng thứ tư. Mỗi hàng 6 ổ thì hơn: 6, 12, 18. Mỗi hàng hai, ba hay chín ổ cũng được. 3. Khay dài và hẹp: một hàng bảy ổ. Hoặc khay cao và hẹp, mỗi hàng một ổ.
+**Trả lời.** *Đến lượt em.* Trong hình: chưa, hàng cuối có một hạt và hở hai chỗ. Mười hai hạt thì mỗi hàng hai, ba hay sáu hạt đều không hở, còn mỗi hàng năm hạt thì hở. Bảy hạt thì lần nào cũng hở. Chỉ có một hàng bảy hạt là đầy, hoặc bảy hàng, mỗi hàng một hạt. Mười hạt thì mỗi hàng hai, năm hay mười hạt là đầy, mỗi hàng một hạt cũng đầy. 1. Có. Được 2 hàng. 2. Hai ổ. Ba hàng đầy là 15 quả, chỉ còn 3 quả cho hàng thứ tư. Mỗi hàng 6 ổ thì hơn: 6, 12, 18. Mỗi hàng hai, ba hay chín ổ cũng được. 3. Khay dài và hẹp: một hàng bảy ổ. Hoặc khay cao và hẹp, mỗi hàng một ổ. *Những số thẳng hàng.* 11, 13, 17 và 19.
 :::
 
 ## Dành cho người lớn

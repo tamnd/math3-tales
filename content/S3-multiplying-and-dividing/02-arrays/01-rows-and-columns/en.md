@@ -111,7 +111,7 @@ Things that stand in equal rows and columns are an **array**. Here are 3 rows of
 3. The fence by the strawberries is one long row of 15 pegs. How many columns does it have? How many pegs are in one column?
 
 ::: {.answers}
-**Answers.** *Now you.* Three rows of 4, and that is 12 beans. Count down the first column, and you have the number of rows. 1. Eight: four, and four more. 2. Run a finger along each row. The first row has five children, and the second row has five too. Five and five is ten. The two is not two children. It is two rows. 3. Fifteen columns, and one peg in each of them.
+**Answers.** *Now you.* Three rows of 4, and that is 12 beans. Count down the first column, and you have the number of rows. 1. Eight: four, and four more. 2. Run a finger along each row. The first row has five children, and the second row has five too. Five and five is ten. The two is not two children. It is two rows. 3. Fifteen columns, and one peg in each of them. *The chessboard.* 8 squares in a row, and 8 rows.
 :::
 
 ## For the grown-up
