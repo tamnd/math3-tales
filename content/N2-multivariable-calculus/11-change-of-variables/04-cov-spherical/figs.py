@@ -8,7 +8,7 @@ from sums import RAMP, SHARE, TILTS, block, when_globe_arrives
 WOOD, PALEWOOD, SNOW = '#d9b384', '#f0dcc0', '#e8f1f7'
 TEXT = {
     'en': dict(
-        names=['globe', 'roller', 'hoop'], means=['mean 2/5 · R²', 'mean 1/2 · R²', 'mean 1 · R²'], axis='axis', above='the floor from above',
+        names=['globe', 'roller', 'hoop'], axis='axis', above='the floor from above',
         sides=['dr', 'r dt', 'dz'], ball=['ds', 's dw', 's sin w dt'], cut='cut through the axis', away='s sin w', tilt='w', s='s', middle='middle',
         degrees='degrees', wide='wide', middleof='mean squared distance', fromm='from the middle: 3/5 · R²', froma='from the axis: 2/5 · R²',
         start='start', finish='finish', m='m',
@@ -22,7 +22,7 @@ TEXT = {
                 'A sloping board, 3 metres long. The globe is at the finish, the roller 20 centimetres behind it, the hoop 90 centimetres behind it. Oliver looks on',
                 'Six steps: the race, the roller, the globe, the volume of the globe, the mean distances, the finish']),
     'vi': dict(
-        names=['quả cầu', 'con lăn', 'cái vòng'], means=['trung bình 2/5 · R²', 'trung bình 1/2 · R²', 'trung bình 1 · R²'], axis='trục', above='mặt đáy nhìn từ trên',
+        names=['quả cầu', 'con lăn', 'cái vòng'], axis='trục', above='mặt đáy nhìn từ trên',
         sides=['dr', 'r dt', 'dz'], ball=['ds', 's dw', 's sin w dt'], cut='bổ dọc qua trục', away='s sin w', tilt='w', s='s', middle='tâm',
         degrees='độ', wide='rộng', middleof='trung bình của bình phương khoảng cách', fromm='tới tâm: 3/5 · R²', froma='tới trục: 2/5 · R²',
         start='xuất phát', finish='đích', m='m',
@@ -39,7 +39,7 @@ TEXT = {
 
 
 def runners(t, num):
-    s, r, cy = Sheet(700, 290), 88, 120
+    s, r, cy = Sheet(700, 262), 88, 110
     for k, cx in enumerate((125, 350, 575)):
         if k == 0:
             # the wood that one sees along the axis: at the distance q the globe is 2 sqrt(1 - q^2) thick
@@ -57,8 +57,7 @@ def runners(t, num):
             s.ring(cx, cy, r, r, INK, 1.5, '')
             s.ring(cx, cy, r - 8, r - 8, INK, 1.5, '')
         s.dot(cx, cy, INK, 5)
-        s.text(cx, 246, t['names'][k], bold=True)
-        s.text(cx, 271, t['means'][k], size=15)
+        s.text(cx, 236, t['names'][k], bold=True)
     return s
 
 
@@ -145,6 +144,9 @@ def net(t, num):
     s.line(*at(1, 0, 0), *at(1.22, 0, 0), INK, 2)
     s.text(at(1.3, 0, 0)[0], at(1.3, 0, 0)[1], t['axis'], size=15)
     s.text(cx, 366, t['names'][0], bold=True)
+    x, y = at(1.02, w0, (a0 + a1) / 2)
+    s.line(x, y, 318, 66, INK, 1.2)
+    s.text(322, 62, t['ball'][2], at='start', bold=True)
     # the cut through the axis
     x0, y0, v = 440, 180, 140
     s.path(f'M{x0} {y0 - v}A{v} {v} 0 0 1 {x0} {y0 + v}Z', PALEWOOD, INK, 2)

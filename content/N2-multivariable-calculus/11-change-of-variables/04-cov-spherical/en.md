@@ -5,7 +5,7 @@ quote: "No pushing, no blowing, and no cats on the course."
 by: "Rules of the race, on the door of the wooden hut"
 ---
 
-A notice hung on the door of the hut. It said: *Race at ten. Three metres downhill, over the long board. Runners: the roller, the globe, the hoop.* All three were of the same wood and of the same height. The roller was solid and had pressed snow for thirty years. The globe was solid too, and the hoop was only a thin ring, with nothing in it but the view.
+A notice hung on the door of the hut. It said: *Race at ten. Three metres downhill, over the long board. Runners: the roller, the globe, the hoop.* All three were of the same wood and had the same diameter. The roller was solid and had pressed snow for thirty years. The globe was solid too, and the hoop was only a thin ring, with nothing in it but the view.
 
 Bets were taken at the window. Oliver put a crown on the roller, because it looked serious. Nobody, he said, bets on a toy. Professor Abel put his crown on the globe and did not say why. Alice kept hers in her pocket. It was a quarter past nine, and one could still calculate. Who would be first?
 
@@ -15,7 +15,7 @@ Whoever rolls downhill does two things. He moves on, and he turns. The height of
 
 How hard it is to turn a body was measured in Chapter 10: take each little piece, multiply its weight by the square of its distance from the axis, and add. This sum is the **moment of inertia**. Divide it by the whole weight, and there remains the mean squared distance of the wood from the axis. For the hoop no sum is needed. All its wood is at the rim, at the distance $R$, so the mean is $R^2$.
 
-![Figure 1. The three runners from the side they roll on, with the axis as a dot. In the roller half of the wood lies inside the dashed circle.](figs/01-en.svg)
+![Figure 1. The three runners from the side they roll on, with the axis as a dot. In the roller half of the wood lies inside the dashed circle. The globe is darker where more wood lies behind the spot.](figs/01-en.svg)
 
 In the roller the wood is everywhere between the axis and the rim. Cut it with the net of the cake, and give each piece a height as well: the distance $r$ from the axis, the turn $t$, and the place $z$ along the axis. These three are called **cylindrical coordinates**. A piece of the floor with the area $r\,dr\,dt$ becomes a block with the height $dz$, so its volume is $r\,dr\,dt\,dz$. The factor is still $r$.
 
@@ -31,7 +31,7 @@ Half of the hoop's. "I have always said that it has good qualities," said Oliver
 
 Now the globe. The measurer had drawn circles on hers long ago, in order to know where she was when she turned it. To find a piece of the wood, one needs three numbers. Go out from the middle by the distance $s$. Tilt the way down from the top by the angle $w$: at the top $w=0$, at the belly $w=\frac\pi2$, at the bottom $w=\pi$. Then turn round the axis by $t$. These are **spherical coordinates**.
 
-![Figure 3. A block in the globe, and beside it the globe cut through the axis. The distance from the axis is s times the sine of w.](figs/03-en.svg)
+![Figure 3. A block in the globe, and beside it the globe cut through the axis. The distance from the axis is s times the sine of w, and the third side of the block is a piece of the circle with this radius.](figs/03-en.svg)
 
 A block of this net has three sides. The step outwards is $ds$. The step downwards runs along a circle with radius $s$, so it is $s\,dw$. The third step runs round the axis, and Oliver at once made it $s\,dt$. Then the block would be $s^2\,ds\,dw\,dt$, and the globe
 
@@ -53,13 +53,15 @@ The three sides stand at right angles to each other, so the small block is almos
 
 $$dV=s^2\sin w\,ds\,dw\,dt$$
 
-It is "almost" in the sense of the second day. The mistake is a small share of each block, and the share goes to $0$ for all blocks together. The determinant of this net has the same value. Two places want care: along the axis the turn means nothing, and the turns $0$ and $2\pi$ are the same. But all this comes from the edge of the paper box, and the edge weighs nothing.
+It is "almost" as it was at the rocks: away from the middle the mistake is only a small share of each block, and the share goes to $0$. The blocks that touch the middle are an exception. From $0$ to $ds$ the integral gives $\frac{ds^3}3$, and with the middle distance $\frac{ds}2$ one gets only $\frac{ds^3}4$. A quarter is missing, however small $ds$ is. But these blocks together are only a tiny ball with the radius $ds$, and its volume goes to $0$.
+
+The determinant has the same value. Its three arrows are at right angles and have the lengths $1$, $s$ and $s\sin w$. Two places want care: along the axis the turn means nothing, and the turns $0$ and $2\pi$ are the same. But all this comes from the edge of the paper box, and the edge weighs nothing.
 
 On the paper the globe is now a box: $s$ from $0$ to $R$, $w$ from $0$ to $\pi$, $t$ from $0$ to $2\pi$. Its volume is the product of three short sums:
 
 $$\begin{gathered}\int_0^R\!s^2\,ds\cdot\int_0^\pi\!\sin w\,dw\cdot\int_0^{2\pi}\!dt\\=\frac{R^3}3\cdot2\cdot2\pi=\frac43\pi R^3\end{gathered}$$
 
-Everyone knows this formula from school, mostly by heart. Here one can see where the $3$, the $4$ and the $\pi$ come from. And it is $\frac23$ of the barrel.
+Many people know this formula by heart from school. Here one can see where it comes from: the $3$ from the squares of $s$, one $2$ from the tilt, and $2\pi$ from the turn. It is $\frac23$ of the barrel.
 
 ## The wood of the globe
 
@@ -73,7 +75,7 @@ By Pythagoras the squared distance from the middle is $x^2+y^2+z^2$. A globe loo
 
 So much wood is near the axis of a globe because it is not only round like the roller, but also thin at its two ends. It was five to ten. Alice took the crown out of her pocket.
 
-How the height is shared we take from physics, on trust. If the mean squared distance is $c\cdot R^2$ and the body rolls without sliding, then for each part that goes into moving on, $c$ parts go into turning. In the same time a runner then gets as far as $\frac1{1+c}$ of the way of a sledge without friction. Weight and radius do not appear in this. So when the globe has its $3$ metres behind it, the others have come to $3\cdot\frac{1.4}{1+c}$:
+How the height is shared we take from physics, on trust. If the mean squared distance is $c\cdot R^2$ and the body rolls without sliding, then for each part that goes into moving on, $c$ parts go into turning. So only the share $\frac1{1+c}$ of the height makes it faster. Beside a sledge that slides down without friction, such a runner behaves as if the board were less steep: it gains speed only $\frac1{1+c}$ times as fast, and in the same time it gets only $\frac1{1+c}$ times as far. Weight and radius do not appear in this. So when the globe has its $3$ metres behind it, the others have come to $3\cdot\frac{1.4}{1+c}$:
 
 | Runner | $c$ | $1+c$ | Way when the globe arrives |
 |---|---:|---:|---:|
@@ -93,18 +95,18 @@ At ten o'clock the measurer cut the string.
 |
 | They let go the string and the three came along,
 | And Oliver cheered for the heavy and strong.
-| The globe came in first and it bumped the cat's chin,
-| The roller came second, and solemnly, in.
+| The globe came in first, and the cat leapt aside,
+| The roller came second, with all of its pride.
 |
-| The hoop had its wood all the way at the rim,
-| And half of the hill went in turning for him.
+| The hoop had its wood at the rim, every bit,
+| And half of the hill went to turning for it.
 | So look where the wood is before you decide,
 | A serious face does not show the inside.
 :::
 
 ![Figure 6. The board at the moment when the globe arrives. The roller is 20 centimetres behind, the hoop 90.](figs/06-en.svg)
 
-Oliver demanded a second race, and for this one he fetched the largest roller from the shed. It had four times the radius and far more weight, and it lost by the same $20$ centimetres, measured from axis to axis. The number $c$ had not changed. Only one thing could have helped: the numbers are true for wood that is equally dense everywhere. A roller with a core of lead has its weight near the axis, and with enough lead it would beat the globe.
+Oliver demanded a second race, and for this one he fetched the largest roller from the shed. It had four times the radius and far more weight, and it lost by the same $20$ centimetres, measured from axis to axis. The number $c$ had not changed. Only one thing could have helped: the numbers are true for wood that is equally dense everywhere. A wooden roller with a core of lead has most of its weight near the axis, and it could beat the globe. A roller of lead through and through could not, because its $c$ is $\frac12$ again.
 
 This can be turned round, and then it tells something about places that nobody can visit. For a globe of one material $c$ is $0.4$. For the Earth, $c$ is given as about $0.33$. So its heavy material must lie deep inside, near the middle, and the stone that we know from above is the lighter part.
 
@@ -112,7 +114,7 @@ This can be turned round, and then it tells something about places that nobody c
 
 ![Figure 7. Two nets for bodies in space, and how they decided the race.](figs/07-en.svg)
 
-Abel collected his winnings and explained at last how he had known. He had not calculated. He had seen this race before. Alice was still looking at her three means. In the line there is one square, in the disc there are two, in the globe three. On paper nothing stops a fourth letter and a fifth. But what would a globe be there, and how much would it hold?
+Abel collected his winnings and explained at last how he had known. He had not calculated, he had seen this race before. Alice was still looking at $x^2+y^2+z^2$. On a line the squared distance from the middle is one square, in a disc it is a sum of two, and in a globe a sum of three. On paper nothing stops a fourth letter and a fifth. But what would a globe be there, and how much would it hold?
 
 ## The mathematical secret
 

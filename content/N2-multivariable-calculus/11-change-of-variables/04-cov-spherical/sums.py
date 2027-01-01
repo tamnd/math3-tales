@@ -50,6 +50,11 @@ if __name__ == '__main__':
     assert abs(mean(lambda s, w: s * s * sin(w), lambda s, w: (s * sin(w)) ** 2, ((0, 1), (0, pi))) - .4) < 1e-4
     # the hollow globe: all wood at the distance 1 from the middle, so 2/3
     assert abs(mean(lambda s, w: sin(w), lambda s, w: sin(w) ** 2, ((0, 1), (0, pi))) - 2 / 3) < 1e-4
+    # the blocks at the middle: the middle distance gives a quarter too little, for each size
+    assert (F(1, 3) - F(1, 2) ** 2) / F(1, 3) == F(1, 4)
+    # a roller of wood (0.7) with a core of lead (11.3) up to 3/10 of the radius is faster than the globe, one of lead alone is not
+    core = lambda a: F(1, 2) * (F(7, 10) + F(106, 10) * a ** 4) / (F(7, 10) + F(106, 10) * a ** 2)
+    assert core(F(3, 10)) < SHARE['globe'] and core(1) == SHARE['roller']
     # the race
     assert [when_globe_arrives(k) for k in SHARE] == [3, F(14, 5), F(21, 10)]
     assert [round(sqrt(1 + c), 2) for c in SHARE.values()] == [1.18, 1.22, 1.41]
