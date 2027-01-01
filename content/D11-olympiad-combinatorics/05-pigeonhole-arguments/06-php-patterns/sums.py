@@ -70,4 +70,5 @@ if __name__ == '__main__':
     # eight nails without a frame of five
     assert len(EIGHT) == 8 and all(turn(*t) for t in combinations(EIGHT, 3)) and len(list(combinations(EIGHT, 5))) == 56
     assert not any(frame(f) for f in combinations(EIGHT, 5))
+    assert string(EIGHT) == [(0, 1), (10, 0), (12, 7), (0, 6)] and (8, 3) in EIGHT  # the frame in the picture
     print('ok')

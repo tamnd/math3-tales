@@ -3,32 +3,33 @@ from itertools import combinations
 from math import hypot
 
 from sheet import BLUE, INK, ORANGE, Sheet, both
-from sums import EIGHT, FIVE, FOUR, HIGH, WIDE, A, B, C, P, Q, rooms, string
+from sums import EIGHT, FIVE, FOUR, HIGH, WIDE, A, B, C, P, Q, inside, string, turn
 
 WOOD, CHALK = '#efe2c8', '#8d8272'
+YELLOW, PINK, SKY = '#f5e08a', '#f2bdb0', '#b9d6f0'  # inside, behind a corner, beyond a side
 BACK = [(1.8, 1.2), (10, 1.6), (8.8, 5.8), (2.8, 5.2)]
 TEXT = {
     'en': dict(good='no dent', bad='a dent at each try', corners=['five corners', 'four corners', 'three corners'], ruler='ruler', one='two corners on this side', other='one corner on this side', frame='no dent',
                road=[('A fifth nail', 'can one spoil the cloth?'), ('Eighteen rooms', 'fail: only this board'), ('A tight string', '5, 4 or 3 corners'),
                      ('Ruler at a corner', 'a corner stays a corner'), ('Ruler through two nails', 'two sides for three corners'), ('The frame', 'two corners, two inner nails')],
                titles=['Two boards with four nails. The left frame has no dent, the right one runs inwards at the inner nail',
-                       'Six chalk lines through four nails cut the board into eighteen numbered rooms',
+                       'Six chalk lines through four nails cut the board into eighteen numbered rooms, six yellow, six pink and six blue',
                        'Three boards with a tight string that has five, four and three corners',
                        'A ruler touches one corner nail of five. Another nail is crossed out',
                        'A triangle with two inner nails P and Q. The line through them has A and B below and C above',
                        'The frame from A, B, Q and P with a ruler at each corner',
-                       'Eight nails on a board without a convex pentagon',
+                       'Eight nails on a board and the string round them. A frame through the four corners and one inner nail has a dent',
                        'Six steps from the fifth nail to the frame']),
     'vi': dict(good='không lõm', bad='kiểu nào cũng lõm', corners=['năm góc', 'bốn góc', 'ba góc'], ruler='thước', one='phía này có hai góc', other='phía này có một góc', frame='không lõm',
                road=[('Cái đinh thứ năm', 'có phá được tấm vải?'), ('Mười tám ô', 'hỏng: chỉ cho tấm gỗ này'), ('Sợi dây căng', '5, 4 hoặc 3 góc'),
                      ('Thước ở một góc', 'góc thì vẫn là góc'), ('Thước qua hai đinh', 'hai phía cho ba góc'), ('Cái khung', 'hai góc, hai đinh trong')],
                titles=['Hai tấm gỗ với bốn cái đinh. Khung bên trái không lõm, khung bên phải lõm vào ở cái đinh bên trong',
-                       'Sáu đường phấn qua bốn cái đinh chia tấm gỗ thành mười tám ô có đánh số',
+                       'Sáu đường phấn qua bốn cái đinh chia tấm gỗ thành mười tám ô có đánh số, sáu ô vàng, sáu ô hồng và sáu ô xanh',
                        'Ba tấm gỗ với vòng dây căng có năm, bốn và ba góc',
                        'Cây thước chạm một cái đinh góc trong năm cái. Một cái khác bị gạch chéo',
                        'Tam giác có hai cái đinh P và Q bên trong. Đường thẳng qua chúng có A và B ở dưới, C ở trên',
                        'Khung tạo bởi A, B, Q và P, mỗi góc có một cây thước',
-                       'Tám cái đinh trên tấm gỗ, không có ngũ giác lồi nào',
+                       'Tám cái đinh trên tấm gỗ và vòng dây quanh chúng. Khung qua bốn góc và một cái đinh bên trong bị lõm',
                        'Sáu bước từ cái đinh thứ năm đến cái khung']),
 }
 
@@ -83,17 +84,38 @@ def first(s, t):
     s.text(366 + 6 * 27, 222, t['bad'])
 
 
+def cut(room, p, q):
+    """The two parts of a room on the two sides of the line through p and q. A part may be empty."""
+    parts = [], []
+    for a, z in zip(room, room[1:] + room[:1], strict=True):
+        u, v = turn(p, q, a), turn(p, q, z)
+        for k in (0, 1):
+            if (u, -u)[k] > -1e-9:
+                parts[k].append(a)
+        if min(abs(u), abs(v)) > 1e-9 and u * v < 0:
+            m = (a[0] + u / (u - v) * (z[0] - a[0]), a[1] + u / (u - v) * (z[1] - a[1]))
+            for part in parts:
+                part.append(m)
+    return [part for part in parts if len(part) > 2]
+
+
 def second(s, t):
     b = Board(s, 62, 10, 48)
+    found = [[(0, 0), (WIDE, 0), (WIDE, HIGH), (0, HIGH)]]
     for p, q in combinations((A, B, C, P), 2):
-        b.through(p, q)
+        found = [part for room in found for part in cut(room, p, q)]
+    assert len(found) == 18
     places = []
-    for nails in rooms(.1).values():
-        cx, cy = (sum(p[k] for p in nails) / len(nails) for k in (0, 1))
-        places.append((cy, cx))
+    for room in found:
+        x, y = (sum(p[k] for p in room) / len(room) for k in (0, 1))
+        places.append((y, x))
+        b.poly(room, YELLOW if inside((x, y)) else PINK if len(string([A, B, C, P, (x, y)])) == 3 else SKY, 'none')
+    for p, q in combinations((A, B, C, P), 2):
+        b.through(p, q, INK)
+    s.rect(62, 10, WIDE * 48, HIGH * 48, stroke=INK, width=2, r=4)
     for k, (y, x) in enumerate(sorted(places)):
         px, py = b.at((x, y))
-        s.text(px, py + 5, k + 1, '#555', size=14)
+        s.text(px, py + 5, k + 1, INK, size=14)
     for p in (A, B, C, P):
         b.nail(p, r=7)
 
@@ -146,8 +168,15 @@ def sixth(s, t):
 
 def seventh(s, t):
     s.rect(110, 10, 480, 300, WOOD, INK, 2, 4)
-    for x, y in EIGHT:
-        s.dot(140 + 35 * x, 34 + 36 * y, INK, 6.5)
+    def at(nails):
+        return [(140 + 35 * x, 34 + 36 * y) for x, y in nails]
+    hull, dent = string(EIGHT), (8, 3)
+    s.poly(at([*hull[:2], dent, *hull[2:]]), '#9cc4e4', BLUE, 3, .7)
+    for a, z in zip(hull, hull[1:] + hull[:1], strict=True):
+        s.line(*at([a])[0], *at([z])[0], INK, 2, '6 5')
+    for x, y in at(EIGHT):
+        s.dot(x, y, INK, 6.5)
+    s.dot(*at([dent])[0], ORANGE, 8)
 
 
 def eighth(s, t):
