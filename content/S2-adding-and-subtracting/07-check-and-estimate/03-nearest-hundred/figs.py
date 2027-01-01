@@ -54,23 +54,24 @@ def shells(x, y, k=1.0):
 
 
 def window(s, at, cx=350, hop=False):
-    """A round window in the sky that shows the wall from 346 to 352 larger, with the nuts at 349 and the small perch at 350."""
-    cy, r, unit = 82, 74, 24
+    """A round window in the sky that shows the wall from 348 to 351 larger, with the nuts exactly at 349 and the small perch at 350."""
+    cy, r, unit = 82, 74, 44
     s.poly([(cx - 26, cy + 60), (at(NUTS), TOP - 14), (cx + 26, cy + 60)], '#fff', INK, 1.6, opacity=.55)
     s.add(f'<clipPath id="w"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath><circle cx="{cx}" cy="{cy}" r="{r}" fill="#eef7f9"/><g clip-path="url(#w)">')
-    place = lambda n: cx + (n - 349.4) * unit                                    # noqa: E731
-    s.rect(cx - r, cy + 20, 2 * r, r, '#7f6f5d')
-    s.rect(cx - r, cy + 14, 2 * r, 9, '#a89782', '#5d5043', 1.5)
-    s.line(cx - r, cy + 38, cx + r, cy + 38, '#fff', 4)
-    for n in range(346, 354):
-        s.line(place(n), cy + (28 if n == 350 else 33), place(n), cy + (48 if n == 350 else 43), '#fff', 3 if n == 350 else 2)
-    s.text(place(349) - 6, cy + 66, NUTS, '#fff', size=18, bold=True)
-    s.add('</g>', perch(place(350), cy + 14, 1))
+    place = lambda n: cx + (n - 349.5) * unit                                    # noqa: E731
+    s.rect(cx - r, cy + 10, 2 * r, r, '#7f6f5d')
+    s.rect(cx - r, cy + 4, 2 * r, 9, '#a89782', '#5d5043', 1.5)
+    s.line(cx - r, cy + 26, cx + r, cy + 26, '#fff', 4)
+    for n in range(347, 353):
+        s.line(place(n), cy + (17 if n == 350 else 21), place(n), cy + (35 if n == 350 else 31), '#fff', 3 if n == 350 else 2)
+    for n in (NUTS, MIDDLE):
+        s.text(place(n), cy + 55, n, '#fff', size=20, bold=True)
+    s.add('</g>', perch(place(350), cy + 4, 1))
     if not hop:
-        s.add(*(nut(place(349) + dx - 4, cy + 4, .72) for dx in (-2, -18, -34)))
+        s.add(*(nut(place(349) + dx, cy + dy, .72) for dx, dy in ((-9, -5), (9, -5), (0, -21))))
     else:
-        s.add(shells(place(349) - 22, cy + 11, .6))
-        jump(s, place(349), place(350) + 2, cy - 18, 20, RUST)
+        s.add(shells(place(349), cy + 1, .5))
+        jump(s, place(349), place(350), cy - 30, 20, RUST)
     s.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{INK}" stroke-width="4"/>')
 
 
@@ -103,8 +104,8 @@ def draw(lang, t, num):
     for i, a in enumerate(range(20, 700, 46)):
         b = 30 + (i * 53) % 90
         s.line(a, b, a - 6, b + 16, '#7f9fb0', 2.6)
-    s.add(shells(at(349), TOP - 3, .6))
-    jump(s, at(349) - 20, at(300) + 26, TOP - 42, 50, '#2f66ad')
+    s.add(shells(at(349), TOP - 3, .5))
+    jump(s, at(349), at(300) + 26, TOP - 42, 50, '#2f66ad')
     s.add(kip(at(300), TOP - 41, 1.1, -1), kit.person('oliver', at(315), 326, 1.15, -1, 60))
     s.save('03', lang, 'Tuesday in the rain: one flight from 349 to 300')
 
@@ -119,6 +120,7 @@ def draw(lang, t, num):
 
     o, ho = holder('oliver', 398, 0, -1, 1.7, 284)
     s, at = scene([390, 400], behind=(o,), first=389, last=403)
+    s.add(f'<circle cx="{at(398) + 1.7 * 48:.1f}" cy="{284 - 1.7 * 97:.1f}" r="7.5" fill="#d9523f" stroke="{DARK}" stroke-width="2"/>')
     s.line(0, ho - 6, at(398), ho, '#c2410c', 6)
     s.line(at(398), ho + 6, at(398), Y - 10, INK, 2.2, '5 5')
     s.save('05', lang, 'The other side, drawn larger: the string comes from the left and ends before the red perch of 400')
