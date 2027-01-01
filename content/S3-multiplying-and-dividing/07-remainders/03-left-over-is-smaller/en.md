@@ -17,7 +17,7 @@ Pim uses it in the evening, when he packs the eggs in bags of five. He fills one
 
 Alice does not trust a plate like that. She would like to see it happen.
 
-Tonight there are 19 eggs. Alice fills a bag with five and ties it. She fills a second one. Then she looks at all the eggs that are still there, and she has an idea. She puts the string away, writes "9 left over" on a slip, and lays all nine on the plate.
+Tonight there are 19 eggs. Alice fills a bag with five and ties it. She fills a second one. Then she looks at all the eggs that are still there, and she has an idea. She stops packing, just to see what the plate will do. She puts the string away, writes "9 left over" on a slip, and lays all nine on the plate.
 
 Four eggs lie down in four hollows. The others look for a hollow too, and there is none. They roll to the left, and they roll to the right.
 
@@ -27,15 +27,13 @@ Four eggs lie down in four hollows. The others look for a hollow too, and there 
 
 Is the plate too small? Look at the eggs that roll about.
 
-Oliver lies across the table with his arms wide open and catches whatever comes. He catches one, and two more, and the last two just before the edge. Now he would like to let go of them, but where? He counts what he has in his arms. Five.
-
-Alice has stopped laughing. She counts them too. *Can I make one more bag?*
+Oliver lies across the table with his arms wide open and catches whatever comes. He catches one, and two more, and the last two just before the edge. Now he would like to let go of them, but where? Alice has stopped laughing. She counts the eggs in his arms. *Can I make one more bag?*
 
 She gets the string out again.
 
-![How many eggs go into the third bag?](figs/03-en.svg)
+![How many eggs did Oliver catch? Are they enough for a bag?](figs/03-en.svg)
 
-Five go into the third bag. Alice ties it, and everything lies still. Each egg on the plate has its hollow, and each hollow has its egg.
+Five eggs, and that is the third bag. Alice ties it, and everything lies still. Each egg on the plate has its hollow, and each hollow has its egg.
 
 ![What is the right number for the slip now?](figs/04-en.svg)
 
@@ -51,7 +49,7 @@ And so it goes on. With 21 eggs there is one on the plate, and with 25 there is 
 
 "It has not happened yet," says Alice. "And it will not."
 
-Then Pim pushes the door shut, and behind the door is a wall that Alice has never looked at. All his other plates hang there, one for each kind of bag. Only one nail is empty.
+Then Pim pushes the door shut, and behind the door is a wall that Alice has never looked at. All his other plates hang there, one for each kind of bag that he uses. Only one nail is empty.
 
 ![Which plate belongs on the empty nail?](figs/06-en.svg)
 
@@ -61,16 +59,16 @@ The last plate is for boxes of six. And the first one has no hollow at all. It i
 **The Plate with Four Hollows**
 
 | One may sit there, two may stay,
-| three or four are quite all right.
-| Comes a fifth one on its way,
-| then the plate is cleared tonight:
-| five together! Tie the string!
-| On the plate is not a thing.
+| three and four will fit all right.
+| Five of them get up and say:
+| "We're a bag, so tie us tight!"
+| Then the plate is free once more.
+| All it ever holds is four.
 :::
 
 ## Now you
 
-Today you pack in threes. Make the plate for it: take a paper plate or a round piece of paper, and draw the hollows. How many does it need, and not one more? You need about 20 building blocks as well.
+Today you pack in threes. Make the plate for it: take a paper plate or a round piece of paper, and draw the hollows. How many does it need, and not one more? You need 20 building blocks as well.
 
 ![How many hollows will you draw?](figs/07-en.svg)
 
@@ -82,7 +80,7 @@ Now try to beat your plate. Take 12 blocks, take 13, take any number. Is there a
 
 ## The mathematical secret
 
-> If as many are left over as go into one bag, or more, you have stopped too early: you can fill one more bag.
+> Can what is left fill one more bag? Then fill it! You have finished only when it cannot.
 
 So the **remainder** is smaller than the number in a bag. With bags of five it can be 0, 1, 2, 3 or 4, and nothing else: **19 ÷ 5 = 3 r 4**.
 
@@ -90,15 +88,15 @@ So the **remainder** is smaller than the number in a bag. With bags of five it c
 
 1. Alice packs 22 eggs in bags of four. She says: "4 bags, and 6 are left over." What would you ask her?
 2. Pim wants to pack in tens. How many hollows must the plate for that have? How do you know?
-3. What would a plate look like that is for packing in hundreds?
+3. What would a plate for packing in hundreds look like?
 
 ::: {.answers}
-**Answers.** 1. "Can you make one more bag?" She can, and then there are 5 bags and 2 eggs left over. 2. Nine. Nine eggs do not fill a ten. When one more comes, there are ten, and they go away together. 3. It would have 99 hollows. Nobody could carry it, and with 199 eggs all its hollows would be full.
+**Answers.** 1. "Can you make one more bag?" She can, and then there are 5 bags and 2 eggs left over. 2. Nine. Nine eggs do not fill a ten. When one more comes, there are ten, and they go away together. 3. It would have 99 hollows. Nobody could carry it, and with 199 eggs all its hollows would be full. And your plate for threes has two hollows. With 11 blocks both are full, and with 12 both are empty.
 :::
 
 ## For the grown-up
 
-**The idea.** The remainder is always smaller than the number by which one divides. That is no rule to learn by heart, because the plate shows why: a fifth egg makes a bag of five. If the eggs come one at a time, the remainder goes 0, 1, 2, 3, 4, and then it starts again at 0. Your child will use this to see at a glance that an answer like "4 r 6" with bags of four cannot be finished.
+**The idea.** The remainder is always smaller than the number you divide by. That is no rule to learn by heart, because the plate shows why: a fifth egg makes a bag of five. If the eggs come one at a time, the remainder goes 0, 1, 2, 3, 4, and then it starts again at 0. Your child will use this to see at a glance that an answer like "4 r 6" with bags of four cannot be finished.
 
 **If it goes wrong.** Your child may draw three hollows, because the packing is in threes. Let the plate hang there and play on. After a few handfuls ask: "Which hollow has never had a block in it?" If too much lies on the plate, ask only: "Can you make one more pile?"
 

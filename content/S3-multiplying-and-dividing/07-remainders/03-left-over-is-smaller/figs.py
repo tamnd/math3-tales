@@ -54,12 +54,12 @@ def block(x, y, colour):
 
 
 TEXT = {
-    'en': dict(eggs='{} eggs', bags='{} bags', p1='A white plate with a blue rim and four hollows', p2='Two bags of five eggs, a plate with an egg in each of its four hollows, and five eggs that roll away over the table',
-               p3='Two full bags and an empty one, and five eggs go to the empty bag', p4='Three bags of five eggs, and a plate with four eggs in four hollows', p5='Plates for 15 to 19 eggs with none, one, two, three and four eggs, and for 20 eggs a question mark',
-               p6='Plates hang on a wall: with no hollow, with one, two and three, then an empty nail, then a plate with five. Alice and Pim look at them', p7='A paper plate without hollows, a pencil and eleven building blocks'),
-    'vi': dict(eggs='{} quả', bags='{} túi', p1='Chiếc đĩa trắng viền xanh có bốn vết lõm', p2='Hai túi trứng, mỗi túi năm quả, chiếc đĩa có trứng ở cả bốn vết lõm, và năm quả trứng lăn ra bàn',
-               p3='Hai túi đầy và một túi rỗng, năm quả trứng đi về phía túi rỗng', p4='Ba túi trứng, mỗi túi năm quả, và chiếc đĩa có bốn quả trong bốn vết lõm', p5='Những chiếc đĩa ứng với 15 đến 19 quả trứng, có 0, 1, 2, 3 và 4 quả, còn 20 quả thì là dấu hỏi',
-               p6='Đĩa treo trên tường: đĩa không có vết lõm nào, đĩa một, hai, ba vết lõm, rồi một chiếc đinh trống, rồi đĩa năm vết lõm. Alice và ông Pim đứng nhìn', p7='Chiếc đĩa giấy chưa có vết lõm nào, bút chì và mười một khối gỗ'),
+    'en': dict(slip='9 left over', eggs='{} eggs', bags='{} bags', p1='A white plate with a blue rim and four hollows', p2='Two bags of five eggs, a plate with an egg in each of its four hollows, and five eggs that roll away over the table',
+               p3='Two full bags and an empty one, and five eggs go to the empty bag', p4='Three bags of five eggs, a plate with four eggs in four hollows, and a slip on which Alice wrote: 9 left over', p5='Plates for 15 to 19 eggs with none, one, two, three and four eggs, and for 20 eggs a question mark',
+               p6='Plates hang on a wall: with no hollow, with one, two and three, then an empty nail, then a plate with five. Alice and Pim look at them', p7='A paper plate without hollows, a pencil and twenty building blocks'),
+    'vi': dict(slip='còn 9 quả', eggs='{} quả', bags='{} túi', p1='Chiếc đĩa trắng viền xanh có bốn hõm', p2='Hai túi trứng, mỗi túi năm quả, chiếc đĩa có trứng ở cả bốn hõm, và năm quả trứng lăn ra bàn',
+               p3='Hai túi đầy và một túi rỗng, năm quả trứng đi về phía túi rỗng', p4='Ba túi trứng, mỗi túi năm quả, chiếc đĩa có bốn quả trong bốn hõm, và mẩu giấy Alice ghi: còn 9 quả', p5='Những chiếc đĩa ứng với 15 đến 19 quả trứng, có 0, 1, 2, 3 và 4 quả, còn 20 quả thì là dấu hỏi',
+               p6='Đĩa treo trên tường: đĩa không có hõm nào, đĩa một, hai, ba hõm, rồi một chiếc đinh trống, rồi đĩa năm hõm. Alice và ông Pim đứng nhìn', p7='Chiếc đĩa giấy chưa có hõm nào, bút chì và hai mươi khối gỗ'),
 }
 
 
@@ -95,11 +95,13 @@ def draw(lang, t, num):
     s.save('03', lang, t['p3'])
 
     # 4: three bags and a full plate
-    s = Sheet(700, 260)
+    s = Sheet(700, 350)
     cloth(s)
     for i in range(3):
         bag(s, 88 + 136 * i, 132)
-    plate(s, 560, 130, 4, 4, 1.02)
+    plate(s, 560, 150, 4, 4, 1.02)
+    s.add(f'<g transform="rotate(-3 220 290)"><rect x="70" y="258" width="300" height="62" rx="4" fill="#fffdf7" stroke="{INK}" stroke-width="2"/></g>')
+    s.text(220, 302, t['slip'], size=32, bold=True)
     s.save('04', lang, t['p4'])
 
     # 5: one egg more each time
@@ -136,8 +138,10 @@ def draw(lang, t, num):
     s.add(f'<circle cx="160" cy="145" r="104" fill="#fff" stroke="{INK}" stroke-width="2.2"/><circle cx="160" cy="145" r="78" fill="none" stroke="#d5d5d0" stroke-width="2.4"/>')
     s.add(f'<g transform="translate(288 232) rotate(-62)" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"><path d="M0 0 L16 -7 V7 Z" fill="#f0cba8"/><rect x="16" y="-7" width="120" height="14" fill="{GOLD}"/></g>')
     colours = ('#cf4a3c', '#3f78b5', '#edc03e', '#4f8a5b')
-    places = [(414 + 66 * (i % 4), 82 + 70 * (i // 4)) for i in range(11)]
-    s.add(*[block(x, y, colours[i * 3 % 4]) for i, (x, y) in enumerate(places)])
+    mixed = '01321030213201323120'                                                  # no row and no column of one colour: the picture does not pack for the child
+    places = [(408 + 60 * (i % 5) + 7 * (i // 5 % 2), 62 + 62 * (i // 5)) for i in range(20)]
+    assert len(mixed) == len(places) == 20
+    s.add(*[block(x, y, colours[int(c)]) for c, (x, y) in zip(mixed, places, strict=True)])
     s.save('07', lang, t['p7'])
 
 
