@@ -159,7 +159,7 @@ This is how one makes large tables small: a million pictures, or the temperature
 3. Four test bowls with dice leave nothing over. Your friend says: "So the rule is proved." What do you answer, and with which number?
 
 ::: {.answers}
-**Answers.** 1. Thirty are enough with probability $1$. They have $30\cdot10^6$ numbers in place of $10^{10}$, that is $0.3$ percent. 2. Both bowls contain the same number of spoons from each jar, so both are multiples of the sum of all columns. They always lie on one line. Each jar in each bowl needs its own throw. 3. It is not proved. But a false rule would pass four test bowls with a probability of at most $\left(\frac16\right)^4=\frac1{1296}$. If that is not enough for him, he may mix a fifth one.
+**Answers.** 1. Thirty are enough with probability $1$. They have $30\cdot10^6$ numbers in place of $10^{10}$, that is $0.3$ per cent. 2. Both bowls contain the same number of spoons from each jar, so both are multiples of the sum of all columns. They always lie on one line. Each jar in each bowl needs its own throw. 3. It is not proved. But a false rule would pass four test bowls with a probability of at most $\left(\frac16\right)^4=\frac1{1296}$. If that is not enough for him, he may mix a fifth one.
 :::
 
 ## History notes

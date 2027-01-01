@@ -15,7 +15,7 @@ Sáng hôm ấy, trên sàn thang có một chiếc bánh xe gang nặng $1000$ 
 
 Các bánh răng quay, máy nghĩ một lát rồi hiện ra $0{,}333$. Cô nhân số ấy với $3$, máy hiện $0{,}999$. Máy không tính nhầm. Chỗ nào không vừa ô kính thì nó bỏ đi, thế thôi.
 
-Trong ô kính có ba bánh số cho ba chữ số, và một bánh thứ tư nhỏ hơn cho biết dấu phẩy nằm ở đâu. Nhờ vậy máy hiện được $1230$, $12{,}3$ và $0{,}0123$, nhưng không hiện được $1234$. Lúc nào cũng chỉ có ba chữ số, còn dấu phẩy thì trôi lên trôi xuống giữa chúng. Vì thế người ta gọi những số như vậy là số **dấu phẩy động**. Trên mặt đồng có khắc một quy tắc, và Alice đọc khe khẽ, vì ở dưới ấy ai cũng nói khẽ. *Hãy tính thật đúng. Rồi hiện số gần nhất vừa ô kính. Nếu có hai số gần như nhau, hãy hiện số lớn hơn.* Cứ mỗi lần quay tay, máy làm tròn như thế một lần.
+Trong ô kính có ba bánh số cho ba chữ số, và một bánh thứ tư nhỏ hơn cho biết dấu phẩy nằm ở đâu. Nhờ vậy máy hiện được $1230$, $12{,}3$ và $0{,}0123$, nhưng không hiện được $1234$. Lúc nào cũng chỉ có ba chữ số, còn dấu phẩy thì trôi lên trôi xuống giữa chúng. Vì thế người ta gọi những số như vậy là số **dấu phẩy động**. Trên mặt đồng có khắc một quy tắc, và Alice đọc khe khẽ, vì ở dưới ấy ai cũng nói khẽ. *Hãy tính thật đúng. Rồi hiện số gần nhất vừa ô kính. Nếu hai số ở hai bên cách đều, hãy hiện số lớn hơn.* Cứ mỗi lần quay tay, máy làm tròn như thế một lần.
 
 ![Hình 1. Số 1234 trong ô kính. Ba chữ số ở lại, bánh nhỏ cho biết chúng đếm hàng chục, còn chữ số 4 bị rơi mất.](figs/01-vi.svg)
 
