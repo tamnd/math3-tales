@@ -39,15 +39,15 @@ Tales.start('common-hedges', (box, lang) => {
         fences.push(line);
       }
     }
-    const side = [[vi ? 'số cả vòng' : 'round', round], [vi ? 'độ dài hàng rào' : 'length of the fence', fence]];
+    const side = [[vi ? 'số của vòng' : 'round', round], [vi ? 'độ dài hàng rào' : 'length of the fence', fence]];
     side.forEach(([w, v], k) => kids.push(text(520, 90 + 110 * k, w, 19), text(520, 128 + 110 * k, num(v, 0), 34, 700)));
     svg.replaceChildren(...kids, ...fences);
     let s;
     if (!n) s = vi ? 'Chưa có ô nào.' : 'No tile yet.';
     else if (n > 1) s = vi ? `Ruộng đang gồm ${n} mảnh rời nhau. Các mảnh phải chung nhau ít nhất một cạnh ô.` : `The field is in ${n} pieces. The pieces must share at least one whole side of a tile.`;
-    else if (round === 8 && fence === 8) s = vi ? 'Số cả vòng là 8, hàng rào dài 8. Điều ước thứ nhất đã xong!' : 'The round is 8 and the fence is 8. That is the first wish!';
-    else if (round === 16) s = vi ? 'Số cả vòng là 16. Không thửa liền mảnh nào được số lớn hơn. Điều ước thứ hai đã xong!' : 'The round is 16. No field in one piece has more. That is the second wish!';
-    else s = vi ? `Ruộng liền một mảnh. Số cả vòng: ${num(round, 0)}. Hàng rào: ${fence}.` : `The field is in one piece. Round: ${num(round, 0)}. Fence: ${fence}.`;
+    else if (round === 8 && fence === 8) s = vi ? 'Số của vòng là 8, hàng rào dài 8. Yêu cầu thứ nhất đã xong!' : 'The round is 8 and the fence is 8. That is the first wish!';
+    else if (round === 16) s = vi ? 'Số của vòng là 16. Không thửa liền mảnh nào được số lớn hơn. Yêu cầu thứ hai đã xong!' : 'The round is 16. No field in one piece has more. That is the second wish!';
+    else s = vi ? `Ruộng liền một mảnh. Số của vòng: ${num(round, 0)}. Hàng rào: ${fence}.` : `The field is in one piece. Round: ${num(round, 0)}. Fence: ${fence}.`;
     say.textContent = s;
   }
   box.append(svg, say, el('div', { class: 'row' },

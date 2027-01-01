@@ -16,26 +16,26 @@ TEXT = {
         tiles='six small rounds', edge='one large round', together='together', round='round', fence='fence',
         books=['upper book 22, lower book 0', 'upper 11 east, lower 11 west', 'both books 11 east'], still='stays where it is',
         results=[('the lid goes 11 east', 'half a turn'), ('the lid stays', 'half a turn'), ('the lid goes 11 east', 'no turn')],
-        wind='the wind', name='(y, 0)', along='along the fence', across='across the fence', cloth='cloth', paper='squared paper',
+        wind='the wind', name='(y, 0)', along='along the fence', across='across the fence', cloth='cloth', paper='squared paper', twice='here squares lie double',
         titles=['Six tiles in two rows. On each of the seventeen small hedges stands an arrow to the east or to the north and a number',
                 'On the left the rounds 0, minus 6, 11 and 6, minus 2, minus 4. On the right only the outer fence with its ten numbers. Both give 5',
                 'Twelve tiles with numbers, four columns and three rows. Three tiles are chosen, and only their outer fence is drawn',
                 'A circle with the radius 5 on squared paper. Twelve crossings lie on it, and straight lines join them to a field with twelve corners',
                 'Three times a jar lid between two books. Arrows show how the books slide, and how the lid moves and turns',
                 'A square with arrows to the east in its northern half and to the west in its southern half, a straw cross in the middle, and the numbers minus 1 and 0',
-                'A round haystack under a cloth. Oliver holds a sheet of squared paper against it, and the paper makes creases']),
+                'A round haystack under a cloth. On it lies a sheet of squared paper with two creases, and in each crease, narrow at the top and wide at the bottom, squares lie double. Oliver stands beside it']),
     'vi': dict(
-        tiles='sáu vòng nhỏ', edge='một vòng lớn', together='cộng lại', round='số cả vòng', fence='hàng rào',
+        tiles='sáu vòng nhỏ', edge='một vòng lớn', together='cộng lại', round='số của vòng', fence='hàng rào',
         books=['sách trên 22, sách dưới 0', 'trên 11 về đông, dưới 11 về tây', 'cả hai 11 về đông'], still='đứng yên',
         results=[('nắp đi 11 về đông', 'quay nửa vòng'), ('nắp đứng tại chỗ', 'quay nửa vòng'), ('nắp đi 11 về đông', 'không quay')],
-        wind='gió', name='(y; 0)', along='dọc theo hàng rào', across='băng qua hàng rào', cloth='tấm vải', paper='giấy kẻ ô',
+        wind='gió', name='(y; 0)', along='dọc theo hàng rào', across='băng qua hàng rào', cloth='tấm vải', paper='giấy kẻ ô', twice='ở đây các ô chồng lên nhau',
         titles=['Sáu ô xếp hai hàng. Trên mỗi đoạn trong mười bảy đoạn giậu có một mũi tên về đông hoặc lên bắc và một con số',
                 'Bên trái là các vòng 0, trừ 6, 11 và 6, trừ 2, trừ 4. Bên phải chỉ có hàng rào ngoài với mười con số. Cả hai đều cho 5',
                 'Mười hai ô có số, bốn cột ba hàng. Ba ô được chọn, chỉ vẽ hàng rào ngoài của ba ô ấy',
                 'Đường tròn bán kính 5 trên giấy kẻ ô. Mười hai giao điểm nằm trên đường tròn, nối lại bằng đoạn thẳng thành một thửa mười hai góc',
                 'Ba lần cái nắp lọ nằm giữa hai quyển sách. Mũi tên cho thấy sách trượt thế nào, nắp đi và quay thế nào',
                 'Hình vuông có các mũi tên về đông ở nửa phía bắc và về tây ở nửa phía nam, giữa có chữ thập rơm, bên cạnh là các số trừ 1 và 0',
-                'Một đống cỏ tròn phủ vải. Oliver áp tờ giấy kẻ ô lên, tờ giấy bị nhăn']),
+                'Một đống cỏ tròn phủ vải. Trên đó có tờ giấy kẻ ô với hai nếp nhăn, trên hẹp dưới rộng, trong mỗi nếp các ô chồng lên nhau. Oliver đứng bên cạnh']),
 }
 
 
@@ -201,19 +201,31 @@ def seventh(t, num):
         r = 190 * (1 - h * h) ** .5
         s.curve([(330 - r + 2 * r * k / 30, 262 - 190 * h + 9 * sin(pi * k / 30)) for k in range(31)], '#8ba3bd', 1.8)
 
-    def sheet(u, v):
-        """A sheet of paper with folds, near the right side of the heap."""
-        return 424 + 104 * u + 7 * sin(9 * u + 2 * v), 84 + 88 * v + 46 * u * u + 8 * sin(7 * u) * (1 - v)
-    edge = [sheet(k / 12, 0) for k in range(13)] + [sheet(1, k / 12) for k in range(13)] + [sheet(1 - k / 12, 1) for k in range(13)] + [sheet(0, 1 - k / 12) for k in range(13)]
-    s.poly(edge, fill='#ffffff', stroke=INK, width=1.8)
-    for k in range(1, 6):
-        s.curve([sheet(k / 6, j / 12) for j in range(13)], BLUE, 1)
-        s.curve([sheet(j / 12, k / 6) for j in range(13)], BLUE, 1)
-    s.add(kit.person('oliver', 590, 282, 1.15, -1))
+    # The paper: three strips of 3 by 8 squares. At the top they fit, further down the heap is too narrow, so the outer strips slide under the middle one.
+    def strip(side, u, v):
+        """The place of a point of the paper. side is -1, 0 or 1, u and v count squares from the middle of the top edge."""
+        q, c = .14 * side, 1.5 * side
+        x, y = 15.5 * (c + (u - c) * cos(q) - v * sin(q)), 15.5 * ((u - c) * sin(q) + v * cos(q))
+        return 372 + x * cos(.14) + y * sin(.14), 104 - x * sin(.14) + y * cos(.14)
+    for side in (-1, 1, 0):
+        left = 3 * side - 1.5
+        s.poly([strip(side, left + a, b) for a, b in ((0, 0), (3, 0), (3, 8), (0, 8))], fill='#ffffff', stroke=INK, width=1.6)
+        for k in range(1, 3):
+            s.line(*strip(side, left + k, 0), *strip(side, left + k, 8), BLUE, 1)
+        for k in range(1, 8):
+            s.line(*strip(side, left, k), *strip(side, left + 3, k), BLUE, 1)
+    for side in (-1, 1):
+        under = [strip(side, 1.5 * side, v) for v in range(9)]
+        s.poly([strip(0, 1.5 * side, 0), under[8], strip(0, 1.5 * side, 8)], fill=ORANGE, opacity=.45)
+        for k in range(1, 9):
+            s.line(*under[k - 1], *under[k], INK, 1.1, dash='4 3')
+    s.add(kit.person('oliver', 560, 292, 1.15, -1))
     s.text(132, 130, t['cloth'], at='end')
     s.line(138, 126, 196, 152, GREY, 1.3)
-    s.text(560, 74, t['paper'], at='start', size=15)
-    s.line(554, 74, 520, 104, GREY, 1.3)
+    s.text(500, 62, t['paper'], at='start', size=15)
+    s.line(494, 60, 440, 98, GREY, 1.3)
+    s.text(500, 100, t['twice'], at='start', size=15)
+    s.line(494, 98, 417, 196, GREY, 1.3)
     return s
 
 

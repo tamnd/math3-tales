@@ -15,7 +15,7 @@ One could. They needed the table, and later also the lid of the jam. This page t
 
 ### First experiment: a field of paper
 
-You need squared paper, a pencil and a die. Draw a field of six large tiles in two rows. It has $17$ small hedges: nine that run to the east and eight that run to the north. Throw the die for each of them and write the number on the hedge. If the number before it was positive, you may make this one negative, just as you like. The number says what the wind does for somebody who walks along this hedge to the east or to the north. For somebody who walks the other way it has the other sign.
+You need squared paper, a pencil, a die and a coin. Draw a field of six large tiles in two rows. It has $17$ small hedges: nine that run to the east and eight that run to the north. For each of them throw the die, and then a coin. A six counts as $0$. Heads means plus, and tails means minus. Write the number on the hedge. It says what the wind does for somebody who walks along this hedge to the east or to the north. For somebody who walks the other way it has the other sign.
 
 Here is the field that Oliver made:
 
@@ -27,9 +27,9 @@ Before you begin and before you look at Figure 2, guess. The six small rounds us
 
 ![Figure 2. On the left the six small rounds, on the right the large one.](figs/02-en.svg)
 
-They do not differ at all. It is $5$ both times. Oliver had thrown the numbers with a die, and there was no wind behind them and no formula. But each of the seven inner hedges is walked twice, once in each direction, and falls out.
+They do not differ at all. It is $5$ both times. Oliver's numbers came from a die and a coin, and there was no wind behind them and no formula. But each of the seven inner hedges is walked twice, once in each direction, and falls out.
 
-The farmer did not trust this. She took the inner hedge with the $0$ and wrote $100$ on it. The two tiles beside it changed from $-6$ to $-106$ and from $-2$ to $98$. The sum stayed $5$. She has written larger numbers since then, and it has not helped.
+The farmer did not trust this. She took the inner hedge with the $0$ and wrote $100$ on it. The two tiles beside it changed from $-6$ to $-106$ and from $-2$ to $98$. The sum stayed $5$.
 
 For the next game we need only the round of each tile. Copy the twelve numbers in Figure 3. Choose some tiles and draw the fence round them. The round of your field is the sum of its numbers, and the length of the fence is counted in sides of a tile. The field must be in one piece, which means that one can go from each tile to each other one through whole sides. Two wishes:
 
@@ -60,9 +60,9 @@ The first corners are $(5,0)$, $(4,3)$, $(3,4)$ and $(0,5)$. The cross products 
 | Count crossings | $69+\frac{12}2-1$ | $74$ |
 | The whole circle | $\pi\cdot5^2$ | about $78{.}5$ |
 
-The circle has about $4{.}5$ squares more, in the twelve thin pieces between the straight lines and the bend. The second line is new. If all corners of a field are crossings, and the fence does not cross itself, then the area is the number of crossings inside, plus half the number of crossings on the fence, minus $1$. Georg Pick found this rule in $1899$. Here it is taken on trust, but Puzzle 7 shows how well it goes with hedges.
+The circle has about $4{.}5$ squares more, in the twelve thin pieces between the straight lines and the bend. The second line is new. If all corners of a field are crossings, and the fence does not cross itself, then the area is the number of crossings inside, plus half the number of crossings on the fence, minus $1$. Georg Pick found this rule in $1899$. Here it is taken on trust. Puzzle 7 shows a part of the reason: if the rule is right for two fields on both sides of a hedge, it is right for the two together.
 
-Now take your own hand, with the fingers closed. Draw its outline on squared paper and choose crossings near the line as corners, about twenty. Walk round and calculate, then count. If the two results are different, you have made a mistake, and the hand is not to blame.
+Now take your own hand, with the fingers closed. Draw its outline on squared paper and choose crossings near the line as corners, about twenty. Walk round and calculate, then count. The two results must be equal.
 
 ### Third experiment: two books and a lid
 
@@ -72,7 +72,7 @@ The lid from the plum jam was $7$ centimetres wide, so its edge was about $22$ c
 
 ![Figure 5. Three ways to slide two books, seen from above. All ways are in centimetres.](figs/05-en.svg)
 
-It is half a turn. The lid itself also goes east, but only half as far as the book, $11$ centimetres. It rolls along the lower book, which does not move, and on $11$ centimetres it rolls out half of its edge.
+It is half a turn. The lid itself also goes east, but only half as far as the book, $11$ centimetres. So it rolls $11$ centimetres along the lower book, which does not move. A wheel that rolls $11$ centimetres lays $11$ centimetres of its edge down on the ground. For the lid this is half of the $22$, and so it is half a turn.
 
 | Upper book | Lower book | The lid goes | The lid turns |
 |---:|---:|---:|---|
@@ -101,8 +101,8 @@ On paper: choose the four numbers, draw the arrows at the places $(\pm1,0)$, $(0
 3. How many crossings of the squared paper lie inside the field of Puzzle 2? Do not count them one by one.
 4. Round the outer fence of a field Alice finds $50$. Round the pond in it she finds $8$. She walked both counterclockwise. What is the sum of the scalar curl over the field without the pond? If the scalar curl is $2$ everywhere there, how large is this field?
 5. The wind from Chapter 13.4 blows round a pole at $(0,0)$. What does it give along each of these walks: twice round the pole counterclockwise, once round it clockwise, and once round the rectangle with $x$ from $1$ to $2$ and $y$ from $-1$ to $1$?
-6. The great-grandfather left a flower bed with four points. Its edge is $(\cos^3t,\,\sin^3t)$ with $t$ from $0$ to $2\pi$. What is its area? It helps to take half of the sum of $x\,dy-y\,dx$.
-7. Two fields of squared paper have a common hedge, and on this hedge lie $k$ crossings, with both ends. Suppose that the rule of Pick is right for each of the two fields. Show that it is right for the large field that one gets without the hedge.
+6. (This one is harder.) The great-grandfather left a flower bed with four points. Its edge is $(\cos^3t,\,\sin^3t)$ with $t$ from $0$ to $2\pi$. What is its area? It helps to take half of the sum of $x\,dy-y\,dx$.
+7. Two fields of squared paper lie side by side. Their common hedge is one unbroken line, and they touch nowhere else. On this hedge lie $k$ crossings, with both ends. Suppose that the rule of Pick is right for each of the two fields. Show that it is right for the large field that one gets without the hedge.
 8. Find a wind whose flux out of each field is the area of this field. Is there only one?
 
 ::: {.answers}
@@ -124,7 +124,7 @@ On paper: choose the four numbers, draw the arrows at the places $(\pm1,0)$, $(0
 
 ## The notebook of the chapter
 
-Later Alice wrote the whole chapter on the back of the grandmother's accounts.
+Later Alice wrote the whole chapter on the back of the grandmother's accounts. To save space she wrote $Q_x$ for $\frac{\partial Q}{\partial x}$, the slope of $Q$ to the east, and $P_y$ for $\frac{\partial P}{\partial y}$, the slope of $P$ to the north. $P_x$ and $Q_y$ are meant in the same way.
 
 | Tale | The question | What one writes down | Take care |
 |---|---|---|---|
@@ -160,7 +160,7 @@ At ten o'clock somebody heard the first drops, and everybody remembered the hay.
 
 Oliver walked once round its foot, with the heap on his left. That was habit by now. The foot was a circle with the radius $2$ metres, and his walk gave $4\pi$, about $12{.}6$ square metres. That was the ground under the hay. The cloth above it was larger, and of this his walk said nothing.
 
-So he took a sheet of squared paper to count squares, and laid it against the cloth. On the table the paper had been flat. Here it made one crease after another, and where there was a crease, squares lay on top of each other.
+So he took a sheet of squared paper to count squares, and laid it against the cloth. On the table the paper had been flat. Here it made one crease after another, and in each crease squares lay on top of each other, and many of them only in part. Which ones should he count?
 
 ![Figure 7. The cloth over the hay, and a sheet of squared paper that does not want to lie on it.](figs/07-en.svg)
 
