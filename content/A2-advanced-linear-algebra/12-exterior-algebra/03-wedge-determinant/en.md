@@ -15,7 +15,7 @@ Oliver read the first four lines and put down his chalk. He said that one sheet 
 
 ## Four lines of the book
 
-Inside the press sits a plate, $\begin{pmatrix}2&1\\1&3\end{pmatrix}$. An edge with the numbers $(x,y)$ comes out as $(2x+y,\ x+3y)$. So the edge $e_1=(1,0)$ becomes $(2,1)$, and $e_2=(0,1)$ becomes $(1,3)$. These are the two columns of the plate, and they are also the two edges of the copper sheet from Monday, which had the signed area $5$. The press had made that one too.
+Inside the press sits a plate, $\begin{pmatrix}2&1\\1&3\end{pmatrix}$. An edge with the numbers $(x,y)$ comes out as $(2x+y,\ x+3y)$. So the edge $e_1=(1,0)$ becomes $(2,1)$, and $e_2=(0,1)$ becomes $(1,3)$. These are the two columns of the plate, and they are also the two edges of the copper sheet from Monday, which had the signed area $5$. The press had made that one too. On Monday the edges were the rows of a table, and now they are the columns. For the determinant this makes no difference: if the rows of a table become its columns, the number stays the same.
 
 A sheet goes in with two edges, and both go through the plate. Here are the four lines that Oliver had read. The areas come from the rule in the cover of the book.
 
@@ -28,15 +28,15 @@ A sheet goes in with two edges, and both go through the plate. Here are the four
 
 The edges fare differently. $(1,0)$ becomes a little more than twice as long and $(0,1)$ more than three times. But each sheet becomes five times as large, whatever its slope, and the sign goes along.
 
-![Figure 2. Three sheets of the book before and after the press. The shapes have little in common, but each area is multiplied by 5.](figs/02-en.svg)
+![Figure 2. The four sheets of the book before and after the press. The shapes have little in common, but each area is multiplied by 5.](figs/02-en.svg)
 
 ::: {.verse}
 **Two Hundred and Twelve**
 
 | From March to June, by candle light,
-|     He measured what went through,
-| And five was five times one all right,
-|     And ten was five times two.
+|     He measured what went through:
+| For one came five, and he was right,
+|     And ten came out for two.
 |
 | So far, so good. But who can say
 |     That number ninety-four
@@ -46,7 +46,7 @@ The edges fare differently. $(1,0)$ becomes a little more than twice as long and
 
 ## Why one sheet is enough
 
-Four lines are no reason, and $212$ are none either. The reason lies on the last place of yesterday's rack. In the plane one can choose two of two edges in one way only. So the label of each sheet is a single number: every sheet is that number times $e_1\wedge e_2$.
+Even $212$ lines do not say why it must be so. The reason lies on the last place of yesterday's rack. In the plane one can choose two of two edges in one way only. So the label of each sheet is a single number: every sheet is that number times $e_1\wedge e_2$.
 
 Call the press $T$. From the edges $u$ and $v$ it makes the sheet $Tu\wedge Tv$, and this is again a rule for two edges. It is fair to each of them, because the press is linear and the wedge is fair. If somebody puts in the same edge twice, the same edge comes out twice, and the wedge is $0$. So the rule is alternating, and from Tuesday we know what this means: it can read the label, in a linear way. The label is one number, and a linear rule from one number to one number can only multiply. By what? One tile tells it.
 
@@ -56,7 +56,7 @@ So the sheet with the label $6$ goes to $6\cdot5=30$, and number ninety-four goe
 
 And the cat, who has no edges at all? One can cover him with small tiles, and each tile grows by the same factor. The smaller the tiles, the better they fit the ears. That nothing goes wrong at the rim we take on trust here. A course on integrals proves it. So the new cat has five times the area of the old one.
 
-The number does not depend on who laid the floor. Suppose somebody lays slanted tiles with the edges $(1,1)$ and $(0,1)$. In these tiles the press has a plate with other entries, since $T(1,1)=(3,4)=3\,(1,1)+1\,(0,1)$ and $T(0,1)=(1,3)=1\,(1,1)+2\,(0,1)$. It reads $\begin{pmatrix}3&1\\1&2\end{pmatrix}$, and $3\cdot2-1\cdot1$ is again $5$. We never asked for a special tile. We asked how many times as large the sheet became, and any tile can answer that.
+The number does not depend on who laid the floor. Suppose somebody lays slanted tiles with the edges $(1,1)$ and $(0,1)$. In these tiles the press has a plate with other entries, since $T(1,1)=(3,4)=3\,(1,1)+1\,(0,1)$ and $T(0,1)=(1,3)=1\,(1,1)+2\,(0,1)$. It reads $\begin{pmatrix}3&1\\1&2\end{pmatrix}$, and $3\cdot2-1\cdot1$ is again $5$. We calculated with the tile $e_1\wedge e_2$ because it is the easiest. But the question is how many times as large a sheet becomes, and every tile gives the same answer to that.
 
 ## Two presses in a row
 
@@ -66,7 +66,7 @@ What do both do together, first $T$ and then $S$? The first multiplies the parce
 
 $$\det(ST)=\det S\cdot\det T=-2\cdot5=-10$$
 
-One can check it. The tile's edges go to $(2,1)$ and $(1,3)$, and then to $(1,4)$ and $(3,2)$. The rule gives $1\cdot2-4\cdot3=-10$. If the presses change places, the plate is another one, $\begin{pmatrix}2&2\\6&1\end{pmatrix}$, but the number is the same: $2-12=-10$. Plates mind the order. The numbers that they do to the last parcel do not.
+One can check it. The tile's edges go to $(2,1)$ and $(1,3)$, and then to $(1,4)$ and $(3,2)$. The rule gives $1\cdot2-4\cdot3=-10$. If the presses change places, the plate is another one, $\begin{pmatrix}2&2\\6&1\end{pmatrix}$, but the number is the same: $2-12=-10$. The order changes the plate, but not the factor.
 
 ![Figure 3. One tile goes through both presses. The second edge is green. The areas are 1, 5 and −10, and the last sheet has been turned over.](figs/03-en.svg)
 
@@ -79,20 +79,20 @@ In the corner stood a third press with a sack over it. Its plate is $\begin{pmat
 | $S$ after $T$ | −10 | ten times as large, turned over | factor $-\frac1{10}$ |
 | under the sack | 0 | flat | none |
 
-Even the machine at the bottom of the Works can be judged in this way. Number Eight forgets at each beat what stood on dial $1$: a push on this dial alone gives $0$ on all eight dials. A parcel with eight edges that contains this one loses it, and so Number Eight has the determinant $0$.
+Even Number Eight, the machine at the bottom of the Works, can be judged in this way. She has eight dials, and what they show is a vector with eight numbers. If dial $1$ shows $1$ and the others show $0$, then one beat later all eight show $0$. So she sends this edge to $0$, each parcel with all eight edges is pressed flat, and her determinant is $0$.
 
 ::: {.verse}
 **Notice at the Presses**
 
 | The first one multiplies by five,
 |     The next by minus two.
-| Whatever sheet you may contrive,
-|     Ten times comes rolling through,
+| Put in a sheet. It will arrive
+|     Ten times as large, and you
 |
-| But upside down, for minus ten
-|     Has turned its face about.
-| And if a nought stands there, well then
-|     No sheet at all comes out.
+| Will find it turned. The minus sign
+|     Has put it on its head.
+| A press with nought will take your nine
+|     And give you nought instead.
 :::
 
 ## One shelf before the last
@@ -109,17 +109,25 @@ What becomes of the sheet $13$? Its edges go to the first and the third column, 
 | 13 | 1 | 1 | 2 |
 | 23 | 3 | 3 | −1 |
 
-This is the **compound matrix** of $M$ for two edges. For all three edges at once there is again one number, $\det M=-7$. And because sheets go through two presses one after the other just as edges do, the compound matrix of a product is the product of the compound matrices.
+This is the **compound matrix** of $M$ for two edges. For all three edges at once there is again one number, $\det M=-7$.
+
+Two presses can stand in a row here too. The sheet $u\wedge v$ goes through $M$ and becomes $Mu\wedge Mv$. Then it goes through a press $N$ and becomes $NMu\wedge NMv$. The press with the plate $NM$ makes the same of it in one step. So the compound matrix of a product is the product of the two compound matrices.
 
 ![Figure 4. Two rows and two columns of the plate make one place of the table for sheets.](figs/04-en.svg)
 
-The labels help when a flat tile travels through a larger room. First a press lifts it into space, with the edges $(1,1,0)$ and $(0,1,2)$. As a sheet in space it has the label $1,2,2$. Then a second press with the rows $(1,2,0)$ and $(0,1,3)$ puts it back on the floor. Its table for sheets has one row, and this is the label of these two rows, which we know from Tuesday: $1,3,6$. So the whole journey has the factor
+The labels help when a flat tile travels from the floor into space and back. The press $B$ lifts it, and then the press $A$ puts it down again.
+
+$$B=\begin{pmatrix}1&0\\1&1\\0&2\end{pmatrix},\qquad A=\begin{pmatrix}1&2&0\\0&1&3\end{pmatrix}$$
+
+After $B$ the tile has the edges $(1,1,0)$ and $(0,1,2)$. As a sheet in space it has the label $1,2,2$.
+
+On the floor there is only one kind of sheet, so the table of $A$ for sheets has only one row. Its places are $1\cdot1-2\cdot0=1$, $1\cdot3-0\cdot0=3$ and $2\cdot3-0\cdot1=6$. We know these three numbers from Tuesday: they are the label of the two rows of $A$. One row times one column gives the factor of the whole journey.
 
 $$1\cdot1+3\cdot2+6\cdot2=19.$$
 
-Multiplying the two plates gives $\begin{pmatrix}3&2\\1&7\end{pmatrix}$, and $21-2$ is $19$. In the other order, a box in space is pressed flat on the floor and then lifted. Its factor is $0$, because three edges on the floor are dependent.
+The product of the two plates gives the same: $AB=\begin{pmatrix}3&2\\1&7\end{pmatrix}$, and $21-2$ is $19$. In the other order, $A$ first presses a box from space flat on the floor, and then $B$ lifts what is left. This factor is $0$, because three edges on the floor are dependent.
 
-![Figure 5. A tile goes through a room with three dimensions and comes back. Label times label gives the factor 19.](figs/05-en.svg)
+![Figure 5. A tile goes from the floor into space and back. The two floors are drawn to the same scale. Label times label gives the factor 19.](figs/05-en.svg)
 
 ## The road so far
 
@@ -160,7 +168,7 @@ This holds over every field and in finite dimension. The last rule is the formul
 3. For a press $P$ one has $P$ after $P$ $=$ $P$. Which numbers can $\det P$ be? Think of a shadow on the floor.
 
 ::: {.answers}
-**Answers.** 1. $Te_1=(1,0)$ and $Te_2=(1,2)$, so $\det T=1\cdot2-0\cdot1=2$. 2. A sheet has two edges, so its area is multiplied by $4$. A box has three, so $\det=8$. The table for sheets is $4$ times the unit matrix. 3. With $d=\det P$ we get $d\cdot d=d$, so $d$ is $0$ or $1$. A shadow is flat, and its number is $0$. The number $1$ belongs only to the press that does nothing, because then there is a way back, and $P$ after $P$ $=$ $P$ leaves only that.
+**Answers.** 1. $Te_1=(1,0)$ and $Te_2=(1,2)$, so $\det T=1\cdot2-0\cdot1=2$. 2. A sheet has two edges, so its area is multiplied by $4$. A box has three, so $\det=8$. The table for sheets is $4$ times the unit matrix. 3. With $d=\det P$ we get $d\cdot d=d$, so $d$ is $0$ or $1$. A shadow is flat, and its number is $0$. With the number $1$ there is a way back. Go it once on both sides of $P$ after $P$ $=$ $P$: on the left $P$ remains, and on the right nothing was done. So $1$ belongs only to the press that does nothing.
 :::
 
 ## History notes

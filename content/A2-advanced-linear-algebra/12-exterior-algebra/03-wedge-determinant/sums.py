@@ -82,7 +82,8 @@ if __name__ == '__main__':
     assert act(M, (1, 0, 0)) == (1, 3, 0) and act(M, (0, 0, 1)) == (0, 2, 1) and 1 * 2 - 3 * 0 == 2
     n = ((1, 0, 2), (0, 1, 1), (1, 1, 0))
     assert compound(mul(M, n)) == mul(compound(M), compound(n))
-    # through the larger room and back
+    # through the larger room and back. The columns of OUT, and the three places of the row
+    assert tuple(zip(*OUT, strict=True)) == ((1, 1, 0), (0, 1, 2)) and (1 * 1 - 2 * 0, 1 * 3 - 0 * 0, 2 * 3 - 0 * 1) == (1, 3, 6)
     assert mul(BACK, OUT) == ((3, 2), (1, 7)) and det(mul(BACK, OUT)) == 19
     assert compound(BACK) == ((1, 3, 6),) and compound(OUT) == ((1,), (2,), (2,)) and 1 * 1 + 3 * 2 + 6 * 2 == 19
     assert det(mul(OUT, BACK)) == 0 == by_rows(mul(OUT, BACK))
