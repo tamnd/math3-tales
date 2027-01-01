@@ -5,9 +5,9 @@ quote: "I was not asleep. I was keeping a number warm."
 by: "Euclid the cat, on a slip of paper"
 ---
 
-Crates with small mirrors stand before door 300, where Clara the lamp maker lives. They are for two shops. One shop sells mirrors only in pairs, and the other sells them only in boxes of five. Each crate has to go to one shop or to the other, and no mirror may be left over there. On each lid lies a slip that says how many mirrors are inside.
+Two crates with small mirrors stand in the room behind door 300, where Clara the lamp maker lives. The mirrors are for two shops. One shop sells mirrors only in pairs, and the other sells them only in boxes of five. Each crate has to go to one shop or to the other, and no mirror may be left over there. On each crate sticks a slip that says how many mirrors are inside.
 
-Oliver has brought paper, and he takes out his pencil to work it out.
+"Three thousand four hundred and seventy-five," Oliver reads. He has brought paper, and he takes out his pencil to work it out.
 
 ![How many mirrors are in the crate?](figs/01-en.svg)
 
@@ -17,7 +17,7 @@ Oliver looks at his pencil. It has no point yet.
 
 He sharpens it and divides by 5. He gets 695, and nothing is left over. He divides by 2. He gets 1737, and there is one mirror left. That makes a whole page, and at the bottom of the page stands what Clara said before he began.
 
-There is a second crate. But Euclid the cat has found its slip first, and he is lying on it.
+There is a second crate. But Euclid the cat has pulled down its slip, and now he is lying on it.
 
 ![Where is the rest of the number?](figs/02-en.svg)
 
@@ -33,7 +33,7 @@ Oliver takes the first slip once more and puts his thumb on it.
 
 Under the thumb it says 347, and these are tens. So 347 times there are ten mirrors, and then there are 5 more.
 
-Alice fetches ten mirrors out of the crate. She lays them in pairs, and then she lays them in fives.
+Alice takes ten mirrors from Clara's table. She lays them in pairs, and then she lays them in fives.
 
 ![Ten mirrors, laid in two ways. How many are left over each time?](figs/04-en.svg)
 
@@ -41,28 +41,28 @@ None. And as it is with this ten, so it is with the next, and with all 347. Each
 
 Only the 5 at the end is still there. It is one box of five. In pairs it makes two pairs, and one mirror stays alone.
 
-And the 8 that peeps out under the cat? Four pairs. One box of five, and three too many. He may lie on as many tens as he likes.
+And the 8 that peeps out under the cat? Four pairs. One box of five, and three too many. And with a 0 at the end there would be only tens. The cat may lie on as many tens as he likes.
 
-"Then I can do threes too," says Alice. "I look if there is a 3 at the end, or a 6, or a 9." She tries it at once with 13, for 13 has a 3 at the end.
+"Then I can do threes too," says Alice. "I look if there is a 3 at the end, or a 6, or a 9." She tries it at once with 13, for 13 has a 3 at the end, and she takes three more mirrors from the table.
 
 What do you think? Lay it, with buttons or with paper.
 
 ![Look at the ten first. What happens to it in threes?](figs/05-en.svg)
 
-Four threes, and one mirror is left over. The three at the end was not to blame. It was the ten. In pairs it comes out, in fives it comes out, and in threes one mirror always stays behind. This ten does make trouble.
+The ten makes three threes, and one mirror is left over. The other three mirrors make one more three. So the 3 at the end was not to blame. It was the ten. In pairs it comes out, in fives it comes out, and in threes one mirror always stays behind. This ten does make trouble.
 
-Alice turns the mirror in her hand. Thirteen was her own number, and the crate does not miss it. She may keep that one, says Clara.
+Alice turns the one mirror in her hand. It comes from the table, so no crate misses it. She may keep it, says Clara.
 
 ::: {.verse}
 **The Last Digit**
 
-| The tens go home in pairs, in fives.
-| They do not fight, they do not stay.
-| But see who at the end arrives!
+| In pairs, in fives the tens go out,
+| And not one mirror has to stay.
+| If somebody is still in doubt,
 | The last small digit has its say.
 :::
 
-When supper is ready, Euclid gets up. On the slip it says 20 768, and it is quite warm. Oliver puts the pencil back into his pocket. He has sharpened it for nothing.
+When supper is ready, Euclid gets up. On the slip it says 20 768, and it is quite warm. Oliver puts the pencil back into his pocket. For this number he has not needed it.
 
 ## Now you
 
@@ -93,14 +93,14 @@ We say that 3475 is **divisible** by 5 and not divisible by 2. A number is divis
 
 2. No. However long it is, everything before the 7 is tens, and they go in pairs. The 7 is always three pairs and one more.
 
-3. Yes, 147 = 3 × 49. But 1 + 3 = 4, and neither 4 nor 13 goes in threes. It works with all numbers. From each ten one mirror is left over in threes, and from each hundred one too. So 147 leaves 1 from the hundred, 4 from the four tens, and the 7 loose ones. Those are 12 mirrors, and they make four threes.
+3. Yes, 147 = 3 × 49. But 1 + 3 = 4, and neither 4 nor 13 goes in threes. It works with all numbers. In threes, each ten leaves one mirror over, and each hundred leaves one too, because 100 is 33 threes and one more. So 147 leaves 1 from the hundred, 4 from the four tens, and the 7 loose ones. Those are 12 mirrors, and they make four threes.
 :::
 
 ## For the grown-up
 
-**The idea.** The rule of the last digit is not a trick to learn by heart. It works because 10 itself is divisible by 2 and by 5. Somebody who has seen one ten laid in pairs and in fives knows the reason, and knows too why the rule stops at 3.
+**The idea.** The rule of the last digit is not a trick to learn by heart. It works because 10 itself is divisible by 2 and by 5. Somebody who has seen one ten laid in pairs and in fives knows the reason, and knows too why it does not work for 3.
 
-**If it goes wrong.** Many children do as Alice did and use the last digit for every number: "26 ends in 6, so it goes in threes." Do not explain. Ask for 26 buttons in threes, or for 13, and then for a ten alone. The one that is left over from the ten shows what happened.
+**If it goes wrong.** Your child may do as Alice did and use the last digit for every number: "26 ends in 6, so it goes in threes." Do not explain. Ask for 26 buttons in threes, or for 13, and then for a ten alone. The one that is left over from the ten shows what happened.
 
 **Tomorrow.** Read house numbers, prices and car plates with a thumb. "Pairs? Fives? Both?" Take turns, and let your child ask you about a number of which only the last digit can be seen.
 

@@ -9,13 +9,13 @@ from lighthouse import CREAM, DARK, INK, WOOD, _at, crate, room  # noqa: E402
 from mirrors import glass, loaf  # noqa: E402
 from sheet import Sheet, both  # noqa: E402
 
-FIRST, TRY = 3475, 13
+FIRST, SECOND, TRY = 3475, '20\u2009768', 13
 CARDS = ('746', '315', '680', '1203', '5552', '9085')
 
 TEXT = {
-    'en': dict(t1='Clara with a cup, Oliver with a pencil, and between them a crate with the number 3475', t2='Euclid lies on a slip of paper, and only the last digit, 8, can be seen', t3='A thumb lies on the slip, and only the 5 can be seen',
+    'en': dict(t1='Clara with a cup, Oliver with a pencil, and between them a crate with the number 3475; at the left Euclid sits before a second crate', t2='Euclid lies on a slip of paper, and only the last digit, 8, can be seen', t3='A thumb lies on the slip, and only the 5 can be seen',
                t4='Ten mirrors in pairs, and ten mirrors in fives', t5='Thirteen mirrors: ten in threes, and three beside them', t6='Six cards with numbers and a thumb'),
-    'vi': dict(t1='Bà Clara cầm tách trà, Oliver cầm bút chì, ở giữa là thùng gương ghi số 3475', t2='Mèo Euclid nằm trên tờ giấy, chỉ thò ra chữ số cuối cùng là 8', t3='Ngón tay cái che tờ giấy, chỉ còn thấy số 5',
+    'vi': dict(t1='Bà Clara cầm tách trà, Oliver cầm bút chì, ở giữa là thùng gương ghi số 3475; bên trái, mèo Euclid ngồi trước thùng thứ hai', t2='Mèo Euclid nằm trên tờ giấy, chỉ thò ra chữ số cuối cùng là 8', t3='Ngón tay cái che tờ giấy, chỉ còn thấy số 5',
                t4='Mười tấm gương xếp từng đôi, và mười tấm gương xếp từng nhóm năm', t5='Mười ba tấm gương: mười tấm xếp từng nhóm ba, và ba tấm bên cạnh', t6='Sáu tấm thẻ ghi số và một ngón tay cái'),
 }
 
@@ -50,6 +50,7 @@ def group(s, x, y, size, a=30):
 def draw(lang, t, num):
     s = Sheet(700, 320)
     room(s, 300, 214, window=(600, 104))
+    s.add(crate(56, 250, 1.0), kit.cat(58, 292, .9))                          # the second crate has lost its slip, and somebody sits before it
     s.add(crate(350, 292, 1.75, FIRST), kit.person('clara', 150, 300, 1.5, 1, 8), kit.person('oliver', 548, 300, 1.5, -1, 22), kit.person('alice', 640, 304, 1.5, -1))
     s.add(_at(221, 166, 1.1, '<path d="M-11 -14 H11 L8 2 H-8 Z" fill="#7fb0d6"/><path d="M11 -11 q9 2 0 9" fill="none" stroke-width="3"/><path d="M-4 -20 q4 -6 0 -12 M4 -20 q4 -6 0 -12" fill="none" stroke="#8a8a8a"/>'))
     s.add(_at(488, 152, 1.0, f'<path d="M-32 -7 H18 V7 H-32 Z" fill="#d9a441"/><path d="M-32 -7 H-27 V7 H-32 Z" fill="{CREAM}"/>', 12))     # the pencil has no point yet
@@ -57,14 +58,16 @@ def draw(lang, t, num):
 
     s = Sheet(700, 290)
     bench(s, 30)
-    slip(s, 150, 76, 420, 170, '8', 120, 550)
-    s.add(loaf(300, 238, 1.75))
+    slip(s, 130, 76, 440, 170, SECOND[-1], 108, 552)
+    s.text(468, 199.9, SECOND[:-1], size=108, bold=True, at='end')          # the other digits lie under him, and their edges peep out
+    s.add(loaf(302, 232, 1.86))
     s.save('02', lang, t['t2'])
 
     s = Sheet(700, 260)
     bench(s, 30)
-    slip(s, 170, 50, 390, 160, '5', 130, 536)
-    s.add(thumb(434, 124, 1.75))
+    slip(s, 190, 50, 370, 160, 5, 130, 540)
+    s.text(452, 176.8, FIRST // 10, size=130, bold=True, at='end')
+    s.add(thumb(448, 126, 1.75))
     s.save('03', lang, t['t3'])
 
     s = Sheet(700, 250)
