@@ -13,15 +13,15 @@ Each tale has one trouble. In 2.1 the two numbers are added. In 2.2 the egg in t
 - Sentence: Across is a row, down is a column. / Nằm ngang là hàng, đứng dọc là cột.
 - Numbers: 14, 15 and 16 from three people, 3 rows of 5, 5 + 3 = 8, 7 pegs stay behind, 15 beans at home.
 - Mistake: Oliver adds the two numbers and takes 8 pegs. Seven pegs still stand in the board.
-- Pictures: 1 how many pegs; 2 three people, three numbers, what is yours; 3 a board with six pegs in it, where does the next one go; 4 the full board, how many now; 5 two pencils at the board, which one shows a row; 6 eight pegs beside the board, which ones did Oliver forget; 7 the fence and the cat; 8 the beans at home.
+- Pictures: 1 how many pegs; 2 three people, three numbers, what is yours; 3 a board with six pegs in it, where does the next one go; 4 the full board, how many now; 5 two pencils at the board, which one shows a row; 6 eight pegs beside the board, which ones did Oliver forget; 7 a line round each row, how many rows begin in the first column; 8 the fence and the cat; 9 the beans at home.
 
-## 2.2 Long Threads, Short Threads / Sợi chỉ dài, sợi chỉ ngắn
+## 2.2 Long Threads, Short Threads / Sợi len dài, sợi len ngắn
 
 - First sight: a market tray, red wool and blue wool. Question: how do you tie the eggs down for a bad road?
 - The hand: lay one red thread over each row and one blue thread over each column. Then follow two threads to the corner.
-- Sentence: Two threads, but one egg. / Hai sợi chỉ, vẫn một quả trứng.
+- Sentence: Two threads, but one egg. / Hai sợi len, vẫn một quả trứng.
 - Numbers: 4 rows of 6, 6 columns of 4, both 24. At the edge 9 eggs, and 15 eggs with no thread.
-- Mistake: Alice counts only the edge and says 10. Oliver sees that the corner egg has two threads.
+- Mistake: Nora measures a board along two edges, so she counts only the edge and says 10. Oliver sees that the corner egg has two threads, and Alice sees what the two threads can tell.
 - Pictures: 1 the tray and the wool; 2 long threads; 3 short threads; 4 both kinds, how many threads go over your egg; 5 only the edge, which egg has two; 6 the cat in the wool; 7 the egg box at home.
 
 ## 2.3 Three Holes in the Last Row / Hàng cuối hở ba chỗ

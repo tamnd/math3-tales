@@ -54,11 +54,11 @@ def saw(x, y, turn=0, k=1.0):
 
 TEXT = {
     'en': dict(loose='Wooden pegs with blue heads lie all over a workbench beside a saw', three='Oliver holds up a slip with 14, Alice one with 15, and Nora one with 16; Nora has a pencil behind each ear',
-               start='A board with three rows of five holes; six pegs stand in it, and the others lie below', full='The board with a peg in each hole', pencils='One pencil lies along the bottom row of the board, and another stands beside a column',
-               eight='Eight pegs lie beside the board, and some pegs still stand in it', fence='Pegs stand in a line as a fence in front of a strawberry plant, and a black cat sleeps between the fence and the plant', beans='Beans lie in rows on a cloth between two spoons'),
+               start='A board with three rows of five holes; six pegs stand in it, and the others lie below', full='The board with a peg in each hole', pencils='One pencil lies across below the last row of the board, and another stands beside a column',
+               eight='Eight pegs lie beside the board, and some pegs still stand in it', ring='The full board; a red line goes round each of the three rows, and a yellow line goes round the first column', fence='Pegs stand in a line as a fence in front of a strawberry plant, and a black cat sleeps between the fence and the plant', beans='Beans lie in rows on a cloth between two spoons'),
     'vi': dict(loose='Những chiếc chốt gỗ đầu xanh nằm lung tung trên bàn thợ, cạnh một chiếc cưa', three='Oliver giơ mảnh giấy ghi 14, Alice giơ 15, cô Nora giơ 16; mỗi bên tai cô Nora cài một chiếc bút chì',
-               start='Tấm ván có ba hàng, mỗi hàng năm lỗ; sáu chiếc chốt đã cắm vào, số còn lại nằm bên dưới', full='Tấm ván lỗ nào cũng có chốt', pencils='Một chiếc bút chì nằm dọc theo hàng dưới cùng của tấm ván, chiếc kia đứng cạnh một cột',
-               eight='Tám chiếc chốt nằm cạnh tấm ván, trên ván vẫn còn chốt', fence='Chốt cắm thành một hàng rào trước khóm dâu tây, mèo đen ngủ giữa hàng rào và khóm dâu', beans='Hạt đậu xếp thành hàng trên khăn, cạnh hai chiếc thìa'),
+               start='Tấm ván có ba hàng, mỗi hàng năm lỗ; sáu chiếc chốt đã cắm vào, số còn lại nằm bên dưới', full='Tấm ván lỗ nào cũng có chốt', pencils='Một chiếc bút chì nằm ngang dưới hàng cuối cùng của tấm ván, chiếc kia đứng cạnh một cột',
+               eight='Tám chiếc chốt nằm cạnh tấm ván, trên ván vẫn còn chốt', ring='Tấm ván đầy chốt; ba vạch đỏ khoanh ba hàng, một vạch vàng khoanh cột đầu tiên', fence='Chốt cắm thành một hàng rào trước khóm dâu tây, mèo đen ngủ giữa hàng rào và khóm dâu', beans='Hạt đậu xếp thành hàng trên khăn, cạnh hai chiếc thìa'),
 }
 
 
@@ -112,12 +112,23 @@ def draw(lang, t, num):
     s = Sheet(700, 390)
     cloth(s)
     board(s, 220, 195, set(HOLES) - set(TAKEN))
-    s.add('<path d="M476 70 Q590 40 690 84 Q704 200 684 330 Q590 360 482 332 Q460 200 476 70 Z" fill="#e7a24a" stroke="#8a5a1c" stroke-width="3"/>')
+    s.add('<path d="M462 70 Q572 44 668 82 Q680 200 664 328 Q572 354 466 330 Q446 200 462 70 Z" fill="#e7a24a" stroke="#8a5a1c" stroke-width="3"/>')
     for x, y, turn in SACK:
-        s.add(peg(x - 6, y, turn))
+        s.add(peg((x - 590) * .92 + 566, y, turn))
     s.save('06', lang, t['eight'])
 
-    # 7: the fence
+    # 7: three rows, and each one begins in the first column
+    s = Sheet(700, 290)
+    cloth(s)
+    at = board(s, 350, 145, HOLES)
+    for r in range(1, ROWS + 1):
+        x, y = at(r, 1)
+        s.rect(x - 27, y - 27, (COLUMNS - 1) * GAP + 54, 54, 'none', '#cf4a3c', 4, r=27)
+    x, y = at(1, 1)
+    s.rect(x - 34, y - 34, 68, (ROWS - 1) * GAP + 68, 'none', '#e0a300', 7, r=30)
+    s.save('07', lang, t['ring'])
+
+    # 8: the fence
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#e4f1f2')
     s.path('M0 190 Q200 160 400 186 T700 176 V330 H0 Z', fill='#b3cf99')
@@ -134,9 +145,9 @@ def draw(lang, t, num):
     for x in fence:
         s.add(f'<path d="M{x - 7} 308 V262 H{x + 7} V308 Z" fill="{BODY}" stroke="{INK}" stroke-width="2"/><circle cx="{x}" cy="254" r="12" fill="{BLUE}" stroke="{INK}" stroke-width="2"/>')
     s.path('M0 306 Q350 296 700 306 V330 H0 Z', fill='#8fbd78')
-    s.save('07', lang, t['fence'])
+    s.save('08', lang, t['fence'])
 
-    # 8: now you
+    # 9: now you
     s = Sheet(700, 360)
     cloth(s, '#e9d7e6')
     for r, c in HOLES:
@@ -144,8 +155,7 @@ def draw(lang, t, num):
         s.add(f'<g transform="translate({x} {y}) rotate({(r * 37 + c * 53) % 60 - 30})"><path d="M-20 -3 C-20 -16 20 -16 20 -3 C20 12 8 13 0 8 C-8 13 -20 12 -20 -3 Z" fill="#f3e9d2" stroke="{DARK}" stroke-width="2.2"/><path d="M-5 5 q5 4 10 0" fill="none" stroke="#6f4323" stroke-width="2.6"/></g>')
     spoon = lambda x, y, turn, long: f'<g transform="translate({x} {y}) rotate({turn})"><path d="M0 0 H{long}" stroke="{INK}" stroke-width="13" stroke-linecap="round"/><path d="M0 0 H{long}" stroke="#c98f4e" stroke-width="8" stroke-linecap="round"/><ellipse cx="-20" cy="0" rx="30" ry="19" fill="#c98f4e" stroke="{INK}" stroke-width="2.4"/></g>'
     s.add(spoon(258, 306, 0, 270), spoon(140, 74, 90, 140))
-    s.save('08', lang, t['beans'])
-
+    s.save('09', lang, t['beans'])
 
 
 both(draw, TEXT)

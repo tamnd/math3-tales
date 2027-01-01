@@ -31,9 +31,9 @@ The last peg goes into the last hole.
 
 ![Look again. How many pegs are there?](figs/04-en.svg)
 
-You do not have to touch each peg now. Run your finger along the top row: five. Along the next row: ten. Along the last row: fifteen.
+You do not have to touch each peg now. Run your finger along the top row. Then along the next row, and then along the last one. Say a number aloud at the end of each row.
 
-"Fifteen!" say all three of them at the same time.
+"Five, ten, fifteen!" say all three of them at the same time.
 
 Nora has a pencil behind each ear. The one at her left ear lies flat. The one at her right ear stands up. That is how she keeps two words in her head, and she says them like this:
 
@@ -51,13 +51,15 @@ He wants to do it fast. He looks along the top row, and there are five. He looks
 
 ![Oliver has his eight pegs. Is he ready to go?](figs/06-en.svg)
 
-Seven pegs are still in the board. Oliver looks at them, and they have nothing to say.
+Seven pegs are still in the board. Oliver looks at them. Why are they still there?
 
 Alice puts a finger on the first column. "What did you count here?" she asks.
 
-"Three pegs," says Oliver. He puts the eight pegs back into their holes, one by one. Then he stops. Beside each peg in the column a whole row begins.
+"Three pegs," says Oliver. He puts the eight pegs back into their holes, one by one. Then he stops.
 
-*Across is a row, down is a column.*
+![The yellow line goes round the first column. Put your finger on one of its pegs, and run along the row. How many rows can you find like this?](figs/07-en.svg)
+
+Each peg in the first column is the first peg of a whole row.
 
 The five tells him how many pegs are in one row. The three tells him how many rows there are. So he needs five, and five again, and five again. Three times five is fifteen.
 
@@ -67,9 +69,9 @@ This time the board is empty when he goes.
 
 In the evening the fence is ready. It is one long row, and no cat can walk through it.
 
-![Who is on which side?](figs/07-en.svg)
+![Who is on which side?](figs/08-en.svg)
 
-Euclid does not want to walk through it. He was there before the fence was.
+Euclid does not want to walk through it, and he does not want to walk round it. He was there before the fence was.
 
 ::: {.verse}
 **Behind My Ears**
@@ -79,22 +81,22 @@ Euclid does not want to walk through it. He was there before the fence was.
 | My right-ear pencil points up high:
 | a column runs from high to low.
 |
-| I lose my ruler now and then,
+| I lose my ruler and my pen,
 | my hammer and my pot of glue.
-| But rows and columns, three or ten,
-| I keep behind my ears, those two.
+| But if I lose a word, well, then
+| I touch my ears, and there are two.
 :::
 
 ## Now you
 
 Take fifteen dry beans, or fifteen buttons, and spread them out on a cloth. Ask a grown-up: "How many are there?" Let the grown-up count them with the eyes only.
 
-![Here the beans lie in rows. Where is the row with the spoon? Where is the column?](figs/08-en.svg)
-
 1. Lay the beans in rows. Put five into each row.
 2. Lay one spoon across, below the last row. Lay another spoon down, beside the first column.
 3. Run a finger along each row and count aloud: five, ten, fifteen.
 4. Hide the last column under your hand. What are the two numbers now? How many beans do you still see?
+
+![After step 2 it can look like this. Which spoon shows a row? Which one shows a column?](figs/09-en.svg)
 
 Look for this: where do you find the number that says how many rows there are? At the end the beans go back into their bag.
 
@@ -106,7 +108,7 @@ Things that stand in equal rows and columns are an **array**. Here are 3 rows of
 
 ## Think about it
 
-1. On a coat there are 2 rows of buttons, with 4 buttons in each row. How many buttons are there?
+1. In the shop there is a card with new buttons. It has 2 rows, with 4 buttons in each row. How many buttons are there?
 2. Ten children stand in 2 rows of 5 for a photo. Oliver says: "Two and five is seven." How can you show him that there are more than seven?
 3. The fence by the strawberries is one long row of 15 pegs. How many columns does it have? How many pegs are in one column?
 
@@ -118,7 +120,7 @@ Things that stand in equal rows and columns are an **array**. Here are 3 rows of
 
 **The idea.** In an array the two numbers have different jobs. One says how many things are in a row. The other one counts rows, and not things. That is why one does not add them. The picture stays useful for years: for the tables, for division, for long multiplication and for the area of a rectangle.
 
-**If it goes wrong.** Your child may say "3 and 5 is 8". Do not correct the sign. Ask for eight beans to be taken away, and look together at what still lies there. Then ask: "What did you count with the three?" If the words row and column get mixed up, lay the two spoons down again.
+**If it goes wrong.** Your child may say "3 and 5 is 8". That is a true sum, but it does not count the beans. Do not say "you must multiply". Ask for eight beans to be taken away, and look together at what still lies there. Then ask: "What did you count with the three?" If the words row and column get mixed up, lay the two spoons down again. Dry beans are not for small brothers and sisters, who put things into the mouth.
 
 **Tomorrow.** Look for rows and columns on the way: windows, tiles, a box of eggs, buttons on a lift. Ask for two numbers each time, and let your child say which one counts the rows.
 
