@@ -49,7 +49,7 @@ So Oliver began again. First he wrote a title, so that one knows what the board 
 | Two and four, then ten: oh dear!
 | Nobody can climb up here.
 | Two and four and six and eight,
-| Now the ladder is first-rate.
+| Now the ladder stands up straight.
 | Each step is as high as the last:
 | Up you go, and not too fast!
 :::
@@ -83,7 +83,7 @@ On a **scale** the same distance always means the same number. Oliver had drawn 
 3. Oliver's first scale begins with 0, 2, 4. If Mina had asked him only about bars up to 4, would anybody have noticed something?
 
 ::: {.answers}
-**Answers.** Four people have no box: they have a hat, a teapot, a boot and a flower pot. On Oliver's board both bars end at the right number, and still the picture is wrong. Who sees only the two bars orders 6 boxes. Thursday's stack fits into Friday's twice, and then there are 2 boxes more. On the left ladder the gaps are too big from 4 to 10 and from 10 to 20. In the new picture Friday needed more than twice as many boxes as Thursday. The bar of the cups ends half way between 4 and 6. 1. Yes. From each number to the next it is 5. 2. In twos. With ones you would need 14 lines, but with twos 7 are enough. 3. No. Up to the 4 the steps are right, always 2. The mistake begins above the 4.
+**Answers.** Four people have no box: they have a hat, a teapot, a boot and a flower pot. On Oliver's board both bars end at the right number, and still the picture is wrong. Anyone who sees only the two bars orders 6 boxes. Thursday's stack fits into Friday's twice, and then there are 2 boxes more. On the left ladder the gaps are too big from 4 to 10 and from 10 to 20. In the new picture Friday needed more than twice as many boxes as Thursday. The bar of the cups ends half way between 4 and 6. 1. Yes. From each number to the next it is 5. 2. In twos. With ones you would need 14 lines, but with twos 7 are enough. 3. No. Up to the 4 the steps are right, always 2. The mistake begins above the 4.
 :::
 
 ## For the grown-up

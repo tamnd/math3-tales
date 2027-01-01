@@ -25,7 +25,7 @@ def draw(lang, t, num):
     days = [t['thu'], t['fri']]
     s = Sheet(700, 470)
     cloth(s, '#e9dfc8')
-    places = [(122 + 228 * (i % 3), 96 + 78 * (i // 3)) for i in range(ORDERED)]
+    places = [(122 + 228 * (i % 3), 112 + 96 * (i // 3)) for i in range(ORDERED)]
     s.add(*[closed_box(x, y, 1.05) for x, y in places])
     eggs = D.six(egg, .86)
     for i, kind in enumerate(('hat', 'teapot', 'boot', 'pot')):
@@ -80,7 +80,7 @@ def draw(lang, t, num):
     b = D.paper(s, 84, 382, 3, 5, gap=54, step=2, width=56, between=32, names=[t['spoons'], t['forks'], t['cups']], title=t['kitchen'], size=20)
     b.bar(1, 8, '#8fa4ae')
     b.bar(2, 6, '#d8b04a')
-    s.add(*[D.cup(482 + 84 * (i % 3) + 42 * (i // 3), 190 + 110 * (i // 3), 1.05) for i in range(5)])
+    s.add(*[D.cup(466 + 82 * (i % 3) + 42 * (i // 3), 190 + 110 * (i // 3), 1.05) for i in range(5)])
     s.save('07', lang, 'A bar graph with the spoons at 8 and the forks at 6, no bar yet for the cups, and five cups beside it')
 
 
