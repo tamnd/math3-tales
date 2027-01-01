@@ -27,7 +27,7 @@ Alice gạt từng đồng sang một bên, mỗi đồng đếm thêm hai. "Hai
 
 "Chưa đủ rồi," chú Rufus nói. Bác thợ làm bánh thở dài.
 
-Oliver im lặng. Trong tay cậu còn hai đồng xu. Cậu lấy ngón cái lật đi lật lại. Không có lỗ. Viền cũng không lượn sóng. Mà sao bé thế!
+Oliver im lặng. Trong mười hai đồng ấy, cậu vừa nhặt lên hai đồng. Cậu lấy ngón cái lật đi lật lại. Không có lỗ. Viền cũng không lượn sóng. Mà sao bé thế!
 
 ![Oliver đang cầm gì? Tất cả là bao nhiêu vỏ sò?](figs/04-vi.svg)
 

@@ -71,7 +71,7 @@ You need nothing but hands. All the people at the table can join in.
 ![Which hand has no partner?](figs/08-en.svg)
 
 1. Everybody lays both hands on the table. Count the hands. Then count the fingers in steps of five, and count each thumb as a finger.
-2. One of you hides one hand behind your back. Say first how many fingers are on the table now.
+2. One of you hides one hand behind the back. Say first how many fingers are on the table now.
 3. Count again, and this time take two hands together as ten.
 
 When does the number of fingers end in 5, and when in 0?

@@ -27,7 +27,7 @@ Alice pushes them to one side, one coin after the other, and with each coin she 
 
 "Not enough," says Rufus, and the baker groans.
 
-Oliver says nothing. Two of the coins have stayed in his hand. He turns them over and over with his thumb. They have no hole and no waves. And how small they are!
+Oliver says nothing. He has picked up two of the twelve coins again. He turns them over and over with his thumb. They have no hole and no waves. And how small they are!
 
 ![What is Oliver holding? How much is it?](figs/04-en.svg)
 
