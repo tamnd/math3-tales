@@ -142,7 +142,7 @@ Họ chơi cho đến khi hết mật ong. Con ruồi bèn bay sang tấm bản 
 
 ## Bí mật toán học
 
-> **Định lý hàm ẩn:** cho $F$ là ánh xạ thuộc lớp $C^1$ từ một tập mở của $\mathbb R^n$ vào $\mathbb R^m$, với $m<n$. Viết $n$ số thành $(u,w)$, trong đó $u$ gồm $n-m$ số và $w$ gồm $m$ số. Giả sử $F(b,d)=c$, và ma trận Jacobi tại $(b,d)$ gồm khối $A$ (các cột của $u$) và khối $B$ (các cột của $w$). Nếu $\det B\ne0$ thì có một tập mở $V$ quanh $b$, một tập mở $W$ quanh $(b,d)$ và một ánh xạ $\varphi$ thuộc lớp $C^1$ từ $V$ vào $\mathbb R^m$, sao cho các nghiệm của $F=c$ trong $W$ đúng là các chỗ $(u,\varphi(u))$ với $u$ thuộc $V$.
+> **Định lý hàm ẩn:** cho $F$ là ánh xạ thuộc lớp $C^1$ từ một tập mở của $\mathbb R^n$ vào $\mathbb R^m$, với $m < n$. Viết $n$ số thành $(u,w)$, trong đó $u$ gồm $n-m$ số và $w$ gồm $m$ số. Giả sử $F(b,d)=c$, và ma trận Jacobi tại $(b,d)$ gồm khối $A$ (các cột của $u$) và khối $B$ (các cột của $w$). Nếu $\det B\ne0$ thì có một tập mở $V$ quanh $b$, một tập mở $W$ quanh $(b,d)$ và một ánh xạ $\varphi$ thuộc lớp $C^1$ từ $V$ vào $\mathbb R^m$, sao cho các nghiệm của $F=c$ trong $W$ đúng là các chỗ $(u,\varphi(u))$ với $u$ thuộc $V$.
 >
 > **Các độ dốc của nó:** ma trận Jacobi của $\varphi$ tại $b$ là $-B^{-1}A$.
 >

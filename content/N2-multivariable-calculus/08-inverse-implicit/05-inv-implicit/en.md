@@ -142,7 +142,7 @@ They played until the honey was gone. Then the fly flew over to the map on the w
 
 ## The mathematical secret
 
-> **Implicit function theorem:** let $F$ be a map of class $C^1$ from an open set of $\mathbb R^n$ to $\mathbb R^m$, with $m<n$. Write the $n$ numbers as $(u,w)$, with $n-m$ numbers in $u$ and $m$ numbers in $w$. Let $F(b,d)=c$, and let the Jacobian matrix at $(b,d)$ consist of the block $A$ (columns of $u$) and the block $B$ (columns of $w$). If $\det B\ne0$, then there are an open set $V$ round $b$, an open set $W$ round $(b,d)$ and a map $\varphi$ of class $C^1$ from $V$ to $\mathbb R^m$, such that the solutions of $F=c$ in $W$ are exactly the places $(u,\varphi(u))$ with $u$ in $V$.
+> **Implicit function theorem:** let $F$ be a map of class $C^1$ from an open set of $\mathbb R^n$ to $\mathbb R^m$, with $m < n$. Write the $n$ numbers as $(u,w)$, with $n-m$ numbers in $u$ and $m$ numbers in $w$. Let $F(b,d)=c$, and let the Jacobian matrix at $(b,d)$ consist of the block $A$ (columns of $u$) and the block $B$ (columns of $w$). If $\det B\ne0$, then there are an open set $V$ round $b$, an open set $W$ round $(b,d)$ and a map $\varphi$ of class $C^1$ from $V$ to $\mathbb R^m$, such that the solutions of $F=c$ in $W$ are exactly the places $(u,\varphi(u))$ with $u$ in $V$.
 >
 > **Its slopes:** the Jacobian matrix of $\varphi$ at $b$ is $-B^{-1}A$.
 >

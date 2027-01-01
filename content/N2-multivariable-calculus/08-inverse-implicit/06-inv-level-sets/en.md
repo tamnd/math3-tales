@@ -119,7 +119,7 @@ For supper there was the egg, but the pantry was locked. "The key lies under the
 
 ## The mathematical secret
 
-> **Regular point:** let $F$ be of class $C^1$ from an open set of $\mathbb R^n$ to $\mathbb R^m$, with $m<n$. A point $a$ is regular if the Jacobian matrix $DF(a)$ has the rank $m$. For one condition this means $\nabla F(a)\ne0$.
+> **Regular point:** let $F$ be of class $C^1$ from an open set of $\mathbb R^n$ to $\mathbb R^m$, with $m < n$. A point $a$ is regular if the Jacobian matrix $DF(a)$ has the rank $m$. For one condition this means $\nabla F(a)\ne0$.
 >
 > **Regular value:** $c$ is a regular value if every point of the level set $F=c$ is regular.
 >

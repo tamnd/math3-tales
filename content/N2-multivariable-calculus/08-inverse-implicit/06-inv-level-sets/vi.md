@@ -119,7 +119,7 @@ Bữa tối có trứng, nhưng tủ thức ăn đã khóa. "Chìa khóa nằm d
 
 ## Bí mật toán học
 
-> **Điểm chính quy:** cho $F$ thuộc lớp $C^1$ từ một tập mở của $\mathbb R^n$ vào $\mathbb R^m$, với $m<n$. Điểm $a$ là chính quy nếu ma trận Jacobi $DF(a)$ có hạng $m$. Với một điều kiện, điều đó nghĩa là $\nabla F(a)\ne0$.
+> **Điểm chính quy:** cho $F$ thuộc lớp $C^1$ từ một tập mở của $\mathbb R^n$ vào $\mathbb R^m$, với $m < n$. Điểm $a$ là chính quy nếu ma trận Jacobi $DF(a)$ có hạng $m$. Với một điều kiện, điều đó nghĩa là $\nabla F(a)\ne0$.
 >
 > **Giá trị chính quy:** $c$ là giá trị chính quy nếu mọi điểm của tập mức $F=c$ đều chính quy.
 >
