@@ -99,6 +99,9 @@ def place(t, num):
     s.rect(446, 236, 66, 7, '#6b4a2c', INK, 1.5, 2)
     for x in (452, 506):
         s.line(x, 243, x, 269, '#6b4a2c', 5)
+    s.line(462, 158, 404, 198, '#fffdf8', 14)
+    s.line(462, 158, 404, 198, '#5d6b52', 11)
+    s.dot(402, 200, '#f0c8a0', 6)
     s.add(person(FORSOLK, 478, 262, .92, 1, 12))
     s.add(person('oliver', 278, 280, .8, 1), person('alice', 306, 286, .8, 1, 35), cat(656, 282, .55, INK, -1))
     return s
@@ -173,7 +176,7 @@ def seven(t, num):
         s.text(x + 26, 78, i + 1, GREY, size=15)
     s.text(360, 52, t['after'].format('1, 2, 3, 4, 5'), GREY, at='start', size=15)
     s.text(452, 164, t['less'], size=15)
-    s.text(650, 190, t['one'], size=15)
+    s.text(640, 190, t['one'], size=15)
     s.line(650, 174, 650, 140, GREY, 1.5)
     s.text(410, 236, '2 · 3 = 7 − 1', bold=True)
     s.text(610, 236, '5 · 3 = 2 · 7 + 1', bold=True)

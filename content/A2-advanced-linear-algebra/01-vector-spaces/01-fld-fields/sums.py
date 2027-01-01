@@ -45,6 +45,8 @@ if __name__ == '__main__':
         missed = sum(1 for k in range(9) for d in range(10) if d != BOOK[k] and sign(BOOK[:k] + (d,) + BOOK[k + 1:], hours) == sign(BOOK, hours))
         assert (missed > 0) == bool(blind)
     assert abs(1 / (1 + sqrt(2)) - (sqrt(2) - 1)) < 1e-12 and Fraction(2) * Fraction(1, 2) == 1
+    for hours, blind in ((11, 0), (10, 1)):      # an exchange changes the sum by the difference of the places times that of the digits
+        assert any(d * e % hours == 0 for d in range(1, 10) for e in range(1, 10)) == bool(blind)
     # the questions at the end
     assert 13 == 3 * 4 + 1 and 4 * 10 % 13 == 1 and [x for x in range(13) if 4 * x % 13 == 7] == [5]
     assert [a for a in range(1, 10) if inverse(10, a)] == [1, 3, 7, 9] and 3 * 7 % 10 == 1 and 9 * 9 % 10 == 1

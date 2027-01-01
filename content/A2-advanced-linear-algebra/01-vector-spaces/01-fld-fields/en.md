@@ -9,15 +9,15 @@ The lift to the Dark Works has one button, and the button says DOWN. A small not
 
 It was a long way. Somewhere above them the Valley of Engines went on hissing in the sunshine. Below it the First Surveyors had once cut halls into the rock, and there stand machines with so many dials that nobody can draw them. Professor Abel had promised to show one of these to Oliver and Alice. But nobody goes to such a machine with empty hands, he said. One goes to the store first and asks for numbers.
 
-![Figure 1. The passage in front of the store. A lamp shows about three steps. The doors on the left say how much is behind them, and the store and the cupboard have a clock and a crank each.](figs/01-en.svg)
+![Figure 1. The passage in front of the store. A lamp shows about three steps. The three doors on the left bear 3, 8 and the word "endless". The store and the cupboard have a clock and a crank each.](figs/01-en.svg)
 
-A lamp in the Dark Works shows about three steps. Then the dark begins, a warm dark that smells of machine grease and toast, in which people keep their voices low because they are listening. Nobody down here looks at a machine. One gives it a push, puts an ear to it, reads a dial and draws a conclusion. The doors bear no names either. On one stood a 3, on one an 8, and on one the word "endless", and under that one there was a draught. What was being counted, the doors did not say.
+A lamp in the Dark Works shows about three steps. Then the dark begins, a warm dark that smells of machine grease and toast, in which people keep their voices low because they are listening. Nobody down here ever sees a whole machine. One gives it a push, puts an ear to it, reads a dial and draws a conclusion. The doors bear no names either. On one stood a 3, on one an 8, and on one the word "endless", and under that one there was a draught. What was being counted, the doors did not say.
 
-At the end of the passage, on a stool, sat Forsolk the storekeeper, a broad man who does not move, so that one can find him again. His left hand reached the door of the store. His right hand reached the cupboard with his tea. Each had a lock with a clock and a crank, and each lock sprang open as soon as the hand of its clock stood at 1. One turn of either crank pushed the hand on by two hours.
+At the end of the passage, on a stool, sat Forsolk the storekeeper, a broad man who does not move, so that one can find him again. One hand reached the door of the store, the other the cupboard with his tea. Each had a lock with a clock and a crank, and each lock sprang open as soon as the hand of its clock stood at 1. Behind each crank sat a wheel that one could change. The wheel in use pushed the hand on by two hours at each turn, on both clocks.
 
 "The door I open every morning," said Forsolk. "The cupboard I have been turning for eleven years."
 
-The same crank, the same two hours, the same 1. Why did one lock open and the other not?
+Both cranks did the same, and both hands had to reach 1. Why did only one lock open?
 
 ## Two locks
 
@@ -32,7 +32,7 @@ Oliver needed no crank. A turn is worth two hours, he explained, so for one hour
 | Hand on the door, five hours | 2 | 4 | **1** | 3 | 0 | 2 |
 | Hand on the cupboard, six hours | 2 | 4 | 0 | 2 | 4 | 0 |
 
-Three turns of two hours make six hours, and on a clock with five hours six hours is one full round and 1 more. Full rounds do not count, so on this clock $2\cdot3=1$. The cupboard was back where it started after three turns. In the eleven years after that, Forsolk had met the same three numbers again and again.
+Three turns of two hours make six hours, and on a clock with five hours six hours is one full round and 1 more. Full rounds do not count, so on this clock $2\cdot3=1$. The cupboard was back where it started after three turns. In the eleven years after that, Forsolk had met only 2, 4 and 0, again and again.
 
 ::: {.verse}
 **The Storekeeper's Tea**
@@ -42,10 +42,10 @@ Three turns of two hours make six hours, and on a clock with five hours six hour
 | And one, the hour that frees the door,
 |     Is one it never shows.
 |
-| Eleven years he turned and turned
+| Eleven years he turned in vain
 |     And hoped the next would do.
-| On six you reach no odd hour, friend,
-|     By steps of only two.
+| On six, the evens come again
+|     When every step is two.
 :::
 
 ## How to undo a doubling
@@ -58,7 +58,7 @@ With five hours, each hour on the right has exactly one arrow. So one can walk a
 
 On the door clock nobody even needs the arrows. Since $3\cdot2=1$, a multiplication by 3 brings back what a multiplication by 2 has done. Half of 3 is $3\cdot3=9$, which is 4 once more. At home $\tfrac12$ does this. Here it is 3.
 
-Two hours whose product is 1 are called **inverses** of each other. A set of numbers in which this works for each number except 0 is called a **field**. No grass grows in it. It is a set of numbers where one can add, subtract, multiply and divide by everything but 0, with the rules that you know from school, and never has to leave the set. The field with five members is written $\mathbb F_5$. In it, one solves equations as at home. Take $2x+1=4$. Subtract 1, which leaves $2x=3$, and multiply by 3, which leaves $x=4$. The check: $2\cdot4+1=9$, and that is 4.
+Two hours whose product is 1 are called **inverses** of each other. A set of numbers in which this works for each number except 0 is called a **field**. In it one can add, subtract, multiply and divide by everything but 0, with the rules that you know from school, and never has to leave the set. A clock keeps these rules, for example $a(b+c)=ab+ac$, because one may calculate with usual whole numbers and throw out the full rounds at the end. The field with five members is written $\mathbb F_5$. In it, one solves equations as at home. Take $2x+1=4$. Subtract 1, which leaves $2x=3$, and multiply by 3, which leaves $x=4$. The check: $2\cdot4+1=9$, and that is 4.
 
 Why is 0 left out? Because 0 times anything is 0 and never 1, on this clock and in each field.
 
@@ -72,7 +72,7 @@ Why is 0 left out? Because 0 times anything is 0 and never 1, on this clock and 
 
 ## Which clocks are good?
 
-Five was good and six was bad, and Oliver already had the law: odd clocks are good and even ones are bad. Alice tested it on nine hours with a crank that moves the hand by three. The hand went to 3, to 6 and to 0, and 1 never came. Then she took the smallest even clock, with the hours 0 and 1. Its only number except 0 is 1, and $1\cdot1=1$. Even, and a field.
+Five was good and six was bad, and Oliver already had the law: odd clocks are good and even ones are bad. Alice tested it on nine hours with a crank that moves the hand by three. The hand went to 3, to 6 and to 0, and 1 never came. Then she took the smallest even clock, with the hours 0 and 1. Its only number except 0 is 1, and $1\cdot1=1$. So this clock is even, and its hours are a field.
 
 ![Figure 4. All products on five and on six hours. With five hours each row, except the row of 0, has a 1. With six hours the rows of 2, 3 and 4 have none, and they have a 0 in the wrong place.](figs/04-en.svg)
 
@@ -82,11 +82,11 @@ $$b=1\cdot b=(c\cdot a)\cdot b=c\cdot(a\cdot b)=c\cdot0=0,$$
 
 and $b$ is not 0. So $a$ has no inverse. This happens on each clock whose number of hours is a product of two smaller numbers.
 
-Now let the number of hours be a prime $p$, and let each turn move the hand by $a$ hours, where $a$ is not 0. Can the hand be at the same hour after $i$ turns and after $j$ turns, for two different counts below $p$? Then the turns between them make full rounds, so $p$ divides $a\cdot(j-i)$. But a prime that divides a product divides one of its factors (this is from the chapter on primes in volume F1), and both factors are smaller than $p$. So it cannot happen. The counts $0,1,\dots,p-1$ lead to $p$ different hours, and there are only $p$ hours. The hand visits each of them, and one of them is 1.
+Now let the number of hours be a prime $p$, and let each turn move the hand by $a$ hours, where $a$ is not 0. Can the hand be at the same hour after $i$ turns and after $j$ turns, for two counts $i<j$ below $p$? Then the turns between them make full rounds, so $p$ divides $a\cdot(j-i)$. But a prime that divides a product divides one of its factors (this is from the chapter on primes in volume F1), and here both factors are greater than 0 and smaller than $p$, so $p$ divides neither. So it cannot happen. The counts $0,1,\dots,p-1$ lead to $p$ different hours, and there are only $p$ hours. The hand visits each of them, and one of them is 1.
 
 So the hours of a clock are a field if and only if their number is a prime.
 
-![Figure 5. The clocks with 2 to 12 hours. Each bad one has two hours whose product is a full round or more.](figs/05-en.svg)
+![Figure 5. The clocks with 2 to 12 hours. Under each bad one stand two hours whose product is exactly one full round, and so 0.](figs/05-en.svg)
 
 ## Without a crank
 
@@ -94,7 +94,7 @@ On a clock with seven hours, who undoes a 3? One could crank. But $7=2\cdot3+1$ 
 
 ![Figure 6. On seven hours, two turns by 3 end one hour before 0. Five turns, which is 7 less 2, end at 1.](figs/06-en.svg)
 
-Each older book has such a clock on its back. The last sign of a ten-digit book number is worked out on eleven hours: 1 times the first digit, 2 times the second and so on up to 9 times the ninth, all added.
+Many books that were printed before 2007 have such a clock on their back. The last sign of a ten-digit book number is worked out on eleven hours: 1 times the first digit, 2 times the second and so on up to 9 times the ninth, all added.
 
 ![Figure 7. The number of a printed encyclopedia of mathematics, 0-8493-9640-9. The products add up to 207, which is 18 full rounds of eleven hours and 9 more.](figs/07-en.svg)
 
@@ -106,7 +106,7 @@ Start at 0 and add 1 again and again. How often, until you are back at 0? In $\m
 
 ![Figure 8. Adding 1 again and again: on five hours one is back at 0 after five steps, with fractions never.](figs/08-en.svg)
 
-It is always 0 or a prime. If six ones were the first to make 0, then two ones times three ones would be 0 with neither of them 0, and we have just seen that a field does not allow this. The same goes for each product of two smaller numbers. In characteristic 2, one plus one is 0. There each number is its own opposite, and "divide by 2" is a request to divide by 0.
+It is always 0 or a prime. If six ones were the first to make 0, then two ones times three ones would be 0 with neither of them 0, and we have just seen that a field does not allow this. The same goes for each product of two smaller numbers. In characteristic 2, one plus one is 0. There each number is its own opposite, since $x+x=(1+1)\cdot x=0$, and "divide by 2" is a request to divide by 0.
 
 The characteristic is not the number of members. There is a field with four members, and its characteristic is 2. It is not the clock with four hours, where $2\cdot2=0$. We shall meet it in tale 1.7.
 
@@ -124,8 +124,8 @@ That left the tea. A cupboard with six hours will never be a field, but Alice lo
 | Through all the hours on the face,
 |     And one of them is one.
 |
-| But are the hours two by three,
-|     Or three by three, or more?
+| But are there six, or eight, or nine,
+|     Or ten, or only four?
 | Then some wheel comes to nought too soon
 |     And never finds the door.
 :::
@@ -170,10 +170,10 @@ How to read the signs: "modulo $n$" says that one keeps only the remainder after
 
 ## History notes
 
-**The body of numbers.** In German a field is called a body. The word *Zahlenkörper*, body of numbers, comes from Richard Dedekind, who used it in his lectures as early as 1858. He meant a system of numbers in which the four operations never lead outside, except for the division by zero. The first definition that asks for the rules only, and not for numbers of a known kind, was given by Ernst Steinitz in 1910, in a paper with the title "Algebraic Theory of Fields".
+**The body of numbers.** In German a field is called a body. The word *Zahlenkörper*, body of numbers, comes from Richard Dedekind, who used it in his lectures as early as 1858. He meant a system of numbers in which the four operations never lead outside, except for the division by zero. Definitions that ask for the rules only, and not for numbers of a known kind, came in 1893 from Heinrich Weber and from Eliakim Hastings Moore, independently of each other. In 1910 Ernst Steinitz built a general theory on the rules, in a paper with the title "Algebraic Theory of Fields".
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (F)", MacTutor; J. J. O'Connor and E. F. Robertson, "Ernst Steinitz", MacTutor, University of St Andrews.*
 
-**An X on the back of a book.** On eleven hours the last sign of a book number can be 10, and there is room for one sign only. So one writes the Roman ten, X. This sign finds each single wrong digit, and also each exchange of two different digits. Since 1 January 2007 new book numbers have thirteen digits, and their last digit is worked out on ten hours. It still finds each single wrong digit, because its places count 1 and 3 in turn, and both have an inverse on ten hours. But it does not see each exchange.
+**An X on the back of a book.** On eleven hours the last sign of a book number can be 10, and there is room for one sign only. So one writes the Roman ten, X. This sign finds each single wrong digit. It also finds each exchange of two different digits, because the sum then changes by the difference of the places times the difference of the digits, and on eleven hours neither of these is 0. Since 1 January 2007 new book numbers have thirteen digits, and their last digit is worked out on ten hours. It still finds each single wrong digit, because its places count 1 and 3 in turn, and both have an inverse on ten hours. But it does not see each exchange.
 
 *Source: E. W. Weisstein, "ISBN", Wolfram MathWorld.*

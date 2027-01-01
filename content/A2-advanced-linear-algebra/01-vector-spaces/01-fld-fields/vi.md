@@ -1,7 +1,7 @@
 ---
 title: Chiếc đồng hồ năm giờ
 form: 2
-quote: "Đồng hồ của tôi chưa sai bao giờ. Trên mặt đồng hồ ít giờ hơn nhà khác, nên cũng ít dịp để sai."
+quote: "Đồng hồ của tôi chưa sai bao giờ. Đồng hồ này ít giờ hơn đồng hồ nhà khác, nên cũng ít dịp sai hơn."
 by: "Ông Forsolk, thủ kho Xưởng Tối"
 ---
 
@@ -9,15 +9,15 @@ Thang máy xuống Xưởng Tối chỉ có một nút, trên nút ghi XUỐNG. 
 
 Đường xuống dài lắm. Đâu đó phía trên, Thung lũng Động cơ vẫn phì phò dưới nắng. Còn dưới này, từ thuở xưa, Những người đo đạc đầu tiên đã đục vào đá những gian xưởng mênh mông, và trong đó có những cỗ máy nhiều mặt số đến nỗi không ai vẽ nổi. Giáo sư Abel đã hứa cho Oliver và cô bé Alice xem một cỗ như thế. Nhưng chẳng ai đến gặp cỗ máy ấy với hai bàn tay trắng, giáo sư bảo. Trước hết phải qua nhà kho, xin lấy những con số.
 
-![Hình 1. Lối đi trước nhà kho. Ngọn đèn soi được chừng ba bước chân. Ba cánh cửa bên trái ghi độ lớn của thứ nằm phía sau, còn cửa kho và chiếc tủ đều gắn đồng hồ và tay quay.](figs/01-vi.svg)
+![Hình 1. Lối đi trước nhà kho. Ngọn đèn soi được chừng ba bước chân. Ba cánh cửa bên trái ghi số 3, số 8 và chữ "vô tận". Cửa kho và chiếc tủ đều gắn đồng hồ và tay quay.](figs/01-vi.svg)
 
-Mỗi ngọn đèn ở Xưởng Tối soi được chừng ba bước chân. Quá ba bước là bóng tối, một thứ bóng tối ấm áp thoảng mùi dầu máy và mùi bánh mì nướng. Ai cũng nói khẽ, vì ai cũng đang lắng nghe. Ở đây không ai nhìn máy bao giờ. Người ta đẩy máy một cái, ghé tai nghe, đọc mặt số rồi suy ra. Cửa cũng không đề tên. Cửa này ghi số 3, cửa kia ghi số 8, có cửa lại ghi "vô tận", và gió cứ lùa ra từ khe dưới cánh cửa ấy. Còn những con số kia đếm cái gì thì không thấy cửa nào nói.
+Mỗi ngọn đèn ở Xưởng Tối soi được chừng ba bước chân. Quá ba bước là bóng tối, một thứ bóng tối ấm áp thoảng mùi dầu máy và mùi bánh mì nướng. Ai cũng nói khẽ, vì ai cũng đang lắng nghe. Ở đây chưa ai nhìn thấy trọn một cỗ máy. Người ta đẩy máy một cái, ghé tai nghe, đọc mặt số rồi suy ra. Cửa cũng không đề tên. Cửa này ghi số 3, cửa kia ghi số 8, có cửa lại ghi "vô tận", và gió cứ lùa ra từ khe dưới cánh cửa ấy. Còn những con số kia đếm cái gì thì không thấy cửa nào nói.
 
-Cuối lối đi, ông thủ kho Forsolk ngồi trên ghế đẩu. Ông to ngang, và không bao giờ rời chỗ, để ai cần thì tìm là thấy. Tay trái ông với tới cửa kho, tay phải với tới chiếc tủ đựng trà. Cả cửa lẫn tủ đều có ổ khóa gắn đồng hồ và tay quay, và khóa nào cũng bật mở ngay khi kim đồng hồ chỉ đúng số 1. Quay một lượt thì kim nhích thêm hai giờ, bên nào cũng vậy.
+Cuối lối đi, ông thủ kho Forsolk ngồi trên ghế đẩu. Ông to ngang, và không bao giờ rời chỗ, để ai cần thì tìm là thấy. Một tay ông với tới cửa kho, tay kia với tới chiếc tủ đựng trà. Cả cửa lẫn tủ đều có ổ khóa gắn đồng hồ và tay quay, và khóa nào cũng bật mở ngay khi kim đồng hồ chỉ đúng số 1. Sau mỗi tay quay có một bánh răng thay được. Với bánh răng đang lắp, quay một lượt thì kim nhích thêm hai giờ, bên nào cũng vậy.
 
 "Cửa kho thì sáng nào tôi cũng mở," ông Forsolk nói. "Còn cái tủ, tôi quay đã mười một năm."
 
-Cùng một kiểu tay quay, cùng nhích hai giờ, cùng chờ số 1. Tại sao khóa này mở mà khóa kia thì không?
+Hai tay quay làm y như nhau, và kim nào cũng phải tới số 1. Tại sao chỉ có một khóa mở?
 
 ## Hai ổ khóa
 
@@ -32,7 +32,7 @@ Oliver chẳng cần đụng đến tay quay. Cậu giảng rằng mỗi lượt
 | Kim ở cửa kho, năm giờ | 2 | 4 | **1** | 3 | 0 | 2 |
 | Kim ở tủ trà, sáu giờ | 2 | 4 | 0 | 2 | 4 | 0 |
 
-Ba lượt, mỗi lượt hai giờ, là sáu giờ. Trên đồng hồ năm giờ, sáu giờ tức là trọn một vòng và thêm 1. Vòng trọn thì không tính, cho nên trên đồng hồ này $2\cdot3=1$. Còn ở tủ trà, sau ba lượt kim đã về chỗ cũ. Mười một năm quay tiếp, ông Forsolk chỉ gặp đi gặp lại đúng ba con số ấy.
+Ba lượt, mỗi lượt hai giờ, là sáu giờ. Trên đồng hồ năm giờ, sáu giờ tức là trọn một vòng và thêm 1. Vòng trọn thì không tính, cho nên trên đồng hồ này $2\cdot3=1$. Còn ở tủ trà, sau ba lượt kim đã về chỗ cũ. Mười một năm quay tiếp, ông Forsolk chỉ gặp đi gặp lại ba con số 2, 4 và 0.
 
 ::: {.verse}
 **Tủ trà của ông thủ kho**
@@ -42,7 +42,7 @@ Ba lượt, mỗi lượt hai giờ, là sáu giờ. Trên đồng hồ năm gi�
 | Hai, bốn, về vạch cũ,
 | Cứ thế suốt đêm dài.
 |
-| Số 1 đứng lẻ loi,
+| Số một đứng lẻ loi,
 | Kim chẳng ghé bao giờ.
 | Mười một năm quay mãi,
 | Tách trà còn phải chờ.
@@ -56,9 +56,9 @@ Alice vẽ xem phép nhân đôi đưa mỗi giờ của hai chiếc đồng h�
 
 Với năm giờ, mỗi giờ bên phải nhận đúng một mũi tên. Phép nhân đôi ở đây là một song ánh, nên ta đi ngược được mọi mũi tên, và đi ngược chính là chia đôi. Một nửa của 3 là 4, vì $2\cdot4=8$, mà 8 là trọn một vòng và thêm 3. Với sáu giờ thì 1 và 4 nhân đôi lên lại ra cùng một số. Ai thấy số 2 ở đó cũng không tài nào biết được số ấy từ đâu mà ra, nên không có cách nào gỡ lại phép nhân đôi.
 
-Với đồng hồ ở cửa kho, thậm chí chẳng cần nhìn mũi tên. Vì $3\cdot2=1$, nên cứ nhân với 3 là hoàn lại được việc đã nhân với 2. Một nửa của 3 là $3\cdot3=9$, và lại ra 4. Ở nhà, số làm được việc ấy là $\tfrac12$. Ở đây, số ấy là 3.
+Với đồng hồ ở cửa kho, thậm chí chẳng cần nhìn mũi tên. Vì $3\cdot2=1$, nên cứ nhân với 3 là gỡ được phép nhân với 2. Một nửa của 3 là $3\cdot3=9$, và lại ra 4. Ở nhà, số làm được việc ấy là $\tfrac12$. Ở đây, số ấy là 3.
 
-Hai giờ có tích bằng 1 gọi là **nghịch đảo** của nhau. Một tập hợp số mà mọi số khác 0 đều có nghịch đảo gọi là một **trường**. Đây không phải ngôi trường có trống báo giờ ra chơi. Đây là một tập hợp số trong đó ta cộng, trừ, nhân, và chia cho mọi số khác 0, theo đúng những quy tắc đã học, mà không bao giờ phải bước ra ngoài tập hợp. Trường có năm phần tử ký hiệu là $\mathbb F_5$. Trong trường ấy, ta giải phương trình y như ở nhà. Lấy $2x+1=4$. Bớt 1, còn $2x=3$. Nhân với 3, ta được $x=4$. Thử lại: $2\cdot4+1=9$, tức là 4.
+Hai giờ có tích bằng 1 gọi là **nghịch đảo** của nhau. Một tập hợp số mà mọi số khác 0 đều có nghịch đảo gọi là một **trường**. Đây không phải ngôi trường có trống báo giờ ra chơi. Đây là một tập hợp số trong đó ta cộng, trừ, nhân, và chia cho mọi số khác 0, theo đúng những quy tắc đã học, mà không bao giờ phải bước ra ngoài tập hợp. Đồng hồ giữ được những quy tắc ấy, chẳng hạn $a(b+c)=ab+ac$, vì ta có thể tính như với số nguyên thường rồi đến cuối mới bỏ các vòng trọn. Trường có năm phần tử ký hiệu là $\mathbb F_5$. Trong trường ấy, ta giải phương trình y như ở nhà. Lấy $2x+1=4$. Bớt 1, còn $2x=3$. Nhân với 3, ta được $x=4$. Thử lại: $2\cdot4+1=9$, tức là 4.
 
 Vì sao phải trừ số 0 ra? Vì 0 nhân với số nào cũng bằng 0 chứ không bằng 1, trên đồng hồ này cũng như trong mọi trường.
 
@@ -82,11 +82,11 @@ $$b=1\cdot b=(c\cdot a)\cdot b=c\cdot(a\cdot b)=c\cdot0=0,$$
 
 trái với điều $b$ khác 0. Vậy $a$ không có nghịch đảo. Chuyện này xảy ra trên mọi đồng hồ mà số giờ là tích của hai số nhỏ hơn.
 
-Bây giờ cho số giờ là một số nguyên tố $p$, và mỗi lượt quay kim nhích $a$ giờ, với $a$ khác 0. Có thể nào sau $i$ lượt và sau $j$ lượt, với hai số lượt khác nhau và đều nhỏ hơn $p$, kim lại chỉ cùng một giờ? Nếu thế thì những lượt quay ở giữa làm thành các vòng trọn, tức là $p$ chia hết $a\cdot(j-i)$. Nhưng số nguyên tố đã chia hết một tích thì phải chia hết một trong các thừa số (điều này lấy từ chương về số nguyên tố ở tập F1), mà cả hai thừa số ở đây đều nhỏ hơn $p$. Vậy không thể có chuyện ấy. Các số lượt $0,1,\dots,p-1$ đưa kim tới $p$ giờ khác nhau, mà đồng hồ cũng chỉ có $p$ giờ. Kim ghé qua khắp lượt, và một trong những giờ ấy là 1.
+Bây giờ cho số giờ là một số nguyên tố $p$, và mỗi lượt quay kim nhích $a$ giờ, với $a$ khác 0. Có thể nào sau $i$ lượt và sau $j$ lượt, với hai số lượt $i<j$ và đều nhỏ hơn $p$, kim lại chỉ cùng một giờ? Nếu thế thì những lượt quay ở giữa làm thành các vòng trọn, tức là $p$ chia hết $a\cdot(j-i)$. Nhưng số nguyên tố đã chia hết một tích thì phải chia hết một trong các thừa số (điều này lấy từ chương về số nguyên tố ở tập F1), mà cả hai thừa số ở đây đều lớn hơn 0 và nhỏ hơn $p$, nên $p$ không chia hết thừa số nào. Vậy không thể có chuyện ấy. Các số lượt $0,1,\dots,p-1$ đưa kim tới $p$ giờ khác nhau, mà đồng hồ cũng chỉ có $p$ giờ. Kim ghé qua khắp lượt, và một trong những giờ ấy là 1.
 
 Tóm lại, các giờ của một chiếc đồng hồ làm thành một trường khi và chỉ khi số giờ là số nguyên tố.
 
-![Hình 5. Các đồng hồ từ 2 đến 12 giờ. Đồng hồ nào hỏng cũng có hai giờ khác 0 nhân với nhau thành vòng trọn.](figs/05-vi.svg)
+![Hình 5. Các đồng hồ từ 2 đến 12 giờ. Dưới mỗi đồng hồ hỏng là hai giờ có tích đúng bằng một vòng trọn, tức là bằng 0.](figs/05-vi.svg)
 
 ## Khỏi cần tay quay
 
@@ -94,11 +94,11 @@ Trên đồng hồ bảy giờ, số nào gỡ lại được phép nhân với 
 
 ![Hình 6. Trên đồng hồ bảy giờ, hai lượt nhích 3 dừng trước số 0 một giờ. Năm lượt, tức là 7 bớt 2, thì dừng ở 1.](figs/06-vi.svg)
 
-Cuốn sách nào in từ hồi trước cũng mang một chiếc đồng hồ như vậy ở bìa sau. Mã số sách loại mười ký tự có ký tự cuối cùng được tính trên đồng hồ mười một giờ: lấy 1 lần chữ số thứ nhất, 2 lần chữ số thứ hai, cứ thế tới 9 lần chữ số thứ chín, rồi cộng cả lại.
+Nhiều cuốn sách in trước năm 2007 có một chiếc đồng hồ như vậy ở bìa sau. Mã số sách loại mười ký tự có ký tự cuối cùng được tính trên đồng hồ mười một giờ: lấy 1 lần chữ số thứ nhất, 2 lần chữ số thứ hai, cứ thế tới 9 lần chữ số thứ chín, rồi cộng cả lại.
 
 ![Hình 7. Mã số của một cuốn bách khoa toán học, 0-8493-9640-9. Các tích cộng lại được 207, tức là 18 vòng mười một giờ và thêm 9.](figs/07-vi.svg)
 
-Nếu người bán sách chép sai một chữ số, tổng sẽ thay đổi một lượng bằng vị trí nhân với độ sai. Trên mặt đồng hồ, cả hai thừa số này đều khác 0, mà 11 là số nguyên tố, nên lượng thay đổi cũng khác 0 và ký tự cuối không còn khớp. Giả sử dùng đồng hồ mười giờ, chép sai 2 đơn vị ở vị trí thứ năm sẽ làm tổng thay đổi 10, và chẳng ai hay biết.
+Nếu người bán sách chép sai một chữ số, tổng sẽ thay đổi một lượng bằng vị trí nhân với độ sai. Trên mặt đồng hồ, cả hai thừa số này đều khác 0, mà 11 là số nguyên tố, nên lượng thay đổi cũng khác 0 và ký tự cuối không còn khớp. Nếu dùng đồng hồ mười giờ thì chép sai 2 đơn vị ở vị trí thứ năm làm tổng thay đổi 10, và chẳng ai hay biết.
 
 ## Bao lâu thì về lại số 0?
 
@@ -106,7 +106,7 @@ Bắt đầu từ 0, cứ cộng thêm 1 mãi. Cộng bao nhiêu lần thì về
 
 ![Hình 8. Cứ cộng thêm 1: trên đồng hồ năm giờ, sau năm bước ta về lại 0. Với số hữu tỉ thì không bao giờ.](figs/08-vi.svg)
 
-Đặc số luôn bằng 0 hoặc là một số nguyên tố. Giả sử phải đúng sáu số 1 cộng lại mới ra 0 lần đầu. Khi ấy tổng của hai số 1 nhân với tổng của ba số 1 sẽ bằng 0, trong khi cả hai đều khác 0, mà ta vừa thấy một trường không cho phép điều đó. Với tích nào của hai số nhỏ hơn cũng vậy. Khi đặc số bằng 2, một cộng một bằng 0. Ở đó mỗi số là số đối của chính mình, và ai bảo "chia cho 2" tức là bảo chia cho 0.
+Đặc số luôn bằng 0 hoặc là một số nguyên tố. Giả sử phải đúng sáu số 1 cộng lại mới ra 0 lần đầu. Khi ấy tổng của hai số 1 nhân với tổng của ba số 1 sẽ bằng 0, trong khi cả hai đều khác 0, mà ta vừa thấy một trường không cho phép điều đó. Số nào là tích của hai số nhỏ hơn cũng bị loại vì lẽ ấy. Khi đặc số bằng 2, một cộng một bằng 0. Ở đó mỗi số là số đối của chính mình, vì $x+x=(1+1)\cdot x=0$, và ai bảo "chia cho 2" tức là bảo chia cho 0.
 
 Đặc số không phải là số phần tử của trường. Có một trường gồm bốn phần tử mà đặc số bằng 2. Đó không phải là đồng hồ bốn giờ, vì trên đồng hồ ấy $2\cdot2=0$. Ta sẽ gặp trường này ở truyện 1.7.
 
@@ -121,13 +121,13 @@ Còn lại chuyện hộp trà. Đồng hồ sáu giờ không đời nào thàn
 
 | Số giờ là nguyên tố,
 | Kim ghé khắp một vòng,
-| Thế nào cũng gặp 1,
-| Gặp 1 là cửa thông.
+| Thế nào cũng gặp một,
+| Gặp một là cửa thông.
 |
-| Chín là ba nhân ba,
-| Nhảy ba, kim về mau,
-| Chỉ qua ba, qua sáu,
-| Chẳng tới 1 dù lâu.
+| Số giờ là hợp số,
+| Có bánh sớm về không,
+| Quay mãi chẳng gặp một,
+| Đứng ngoài cửa mà trông.
 :::
 
 Qua khung cửa mở, họ nhận ra ba dãy kệ. Kệ thứ nhất chất những bộ số, kệ thứ hai chất những công thức, còn từ kệ thứ ba có một sợi cáp chạy tuốt vào bóng tối, tới một cỗ máy có tám mặt số. Một bộ số, một công thức và một mặt số thì có điểm gì chung, mà người ta lại xếp cả vào sau cùng một cánh cửa?
@@ -170,10 +170,10 @@ Cách đọc các ký hiệu: "modulo $n$" nghĩa là chỉ giữ lại số dư
 
 ## Ghi chú lịch sử
 
-**Trường từng là một thân thể.** Trong tiếng Đức, trường được gọi là "thân thể". Từ *Zahlenkörper*, thân thể của những con số, là của Richard Dedekind, người đã dùng từ này trong bài giảng từ năm 1858. Ông muốn nói tới một hệ thống số mà trong đó bốn phép tính không bao giờ dẫn ra ngoài, chỉ trừ phép chia cho 0. Định nghĩa đầu tiên chỉ đòi hỏi các quy tắc, không cần biết đó là những số gì, là của Ernst Steinitz, năm 1910, trong một bài báo có nhan đề nghĩa là "Lý thuyết đại số về các trường".
+**Trường từng là một thân thể.** Trong tiếng Đức, trường được gọi là "thân thể". Từ *Zahlenkörper*, thân thể của những con số, là của Richard Dedekind, người đã dùng từ này trong bài giảng từ năm 1858. Ông muốn nói tới một hệ thống số mà trong đó bốn phép tính không bao giờ dẫn ra ngoài, chỉ trừ phép chia cho 0. Năm 1893, Heinrich Weber và Eliakim Hastings Moore, mỗi người một ngả, đưa ra những định nghĩa chỉ dựa vào các quy tắc, không cần biết đó là những số gì. Năm 1910, Ernst Steinitz dựng cả một lý thuyết tổng quát trên các quy tắc ấy. Nhan đề bài báo của ông có nghĩa là "Lý thuyết đại số về các trường".
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (F)", MacTutor; J. J. O'Connor và E. F. Robertson, "Ernst Steinitz", MacTutor, University of St Andrews.*
 
-**Chữ X ở bìa sau cuốn sách.** Trên đồng hồ mười một giờ, ký tự cuối của mã số sách có thể là 10, mà chỗ thì chỉ đủ cho một ký tự. Người ta bèn viết số mười La Mã, chữ X. Ký tự này phát hiện được mọi trường hợp chép sai một chữ số, và cả mọi trường hợp đổi chỗ hai chữ số khác nhau. Từ ngày 1 tháng 1 năm 2007, sách mới mang mã số mười ba chữ số, với chữ số cuối tính trên đồng hồ mười giờ. Mã này vẫn phát hiện được mọi trường hợp chép sai một chữ số, vì các vị trí lần lượt được nhân với 1 và 3, mà hai số này đều có nghịch đảo trên đồng hồ mười giờ. Nhưng không phải lần đổi chỗ nào mã này cũng nhận ra.
+**Chữ X ở bìa sau cuốn sách.** Trên đồng hồ mười một giờ, ký tự cuối của mã số sách có thể là 10, mà chỗ thì chỉ đủ cho một ký tự. Người ta bèn viết số mười La Mã, chữ X. Chép sai một chữ số là ký tự này nhận ra ngay. Đổi chỗ hai chữ số khác nhau cũng vậy, vì khi đó tổng thay đổi một lượng bằng hiệu của hai vị trí nhân với hiệu của hai chữ số, mà trên đồng hồ mười một giờ cả hai hiệu đều khác 0. Từ ngày 1 tháng 1 năm 2007, sách mới mang mã số mười ba chữ số, với chữ số cuối tính trên đồng hồ mười giờ. Mã này vẫn nhận ra mọi lỗi chép sai một chữ số, vì các vị trí lần lượt được nhân với 1 và 3, mà hai số này đều có nghịch đảo trên đồng hồ mười giờ. Nhưng không phải lần đổi chỗ nào mã này cũng nhận ra.
 
 *Nguồn: E. W. Weisstein, "ISBN", Wolfram MathWorld.*
