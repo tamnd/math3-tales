@@ -13,7 +13,7 @@ TEXT = {
                        'Six nails with all fifteen strings, seven red ones and eight blue ones',
                        'Left five guests as dots with five lines and the numbers 1, 3, 2, 3, 1. Right the same guests at two tables, A and E at one, B, C and D at the other',
                        'The thirteen clubs in a circle. Six arrows lead from the jack over queen, king, ace, 2, 3 to the 4. Next to it the cards jack, queen, 7 and 2 in a row',
-                       'Left six pins with seven ropes between them. Right the same six pins with one string around the outside that touches five of them. Hadrisk points at the sixth']),
+                       'Left six nails with seven ropes between them. Right the same six nails with one string around the outside that touches five of them. Hadrisk points at the sixth']),
     'vi': dict(turn='Đến lượt Đỏ.', red='đỏ', blue='xanh', one='một bàn', two='hai bàn', first='bàn thứ nhất: ngửa', second='bàn thứ hai: sấp',
                start='xuất phát', hidden='bị giấu', steps='6 bước', order='lớn, vừa, nhỏ', tells='hàng bài trên bàn', net='tấm lưới', wall='bức tường',
                titles=['Sáu điểm với bốn đoạn đỏ và bốn đoạn xanh nét đứt. Bên cạnh là một bút đỏ và một bút xanh',

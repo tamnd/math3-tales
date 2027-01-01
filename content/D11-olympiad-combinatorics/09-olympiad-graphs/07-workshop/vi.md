@@ -87,7 +87,7 @@ Hãy tập sáu thứ tự trong mười phút. Lúc đầu nên để ngửa c�
 ## Câu đố
 
 1. Bảy người khách bước vào, một số người bắt tay nhau, hai người bất kỳ bắt tay nhiều nhất một lần. Sáu người lần lượt nói mình đã bắt 1, 2, 3, 4, 5 và 6 bàn tay. Người thứ bảy bắt mấy bàn tay?
-2. Hãy xem lại bảng kết quả ở chuyện 9.2. Magnus thắng ba trận, bác làm bánh, bác làm vườn và bác thợ may mỗi người thắng hai, người thủy thủ thắng một. Có bao nhiêu nhóm ba người mà mỗi người thắng đúng một trận trong nhóm? (Ở các nhóm còn lại, có một người thắng cả hai người kia.)
+2. Hãy xem lại bảng kết quả ở chuyện 9.2. Magnus thắng ba trận, bác thợ bánh, bác làm vườn và ông thợ may mỗi người thắng hai, người thủy thủ thắng một. Có bao nhiêu nhóm ba người mà mỗi người thắng đúng một trận trong nhóm? (Ở các nhóm còn lại, có một người thắng cả hai người kia.)
 3. Giữa mười một hòn đảo có các tuyến phà, mỗi tuyến nối hai đảo và chạy cả hai chiều. Từ đảo nào cũng đi thẳng được tới ít nhất năm đảo khác. Hãy chứng tỏ rằng từ một đảo bất kỳ đến một đảo bất kỳ khác chỉ cần đổi phà nhiều nhất một lần. Thay năm bằng bốn thì còn đúng không?
 4. Vẽ sáu điểm và cả 15 đoạn nối chúng, không đoạn nào vẽ hai lần. Phải nhấc bút ít nhất mấy lần?
 5. Xáo một cỗ bài 52 lá và chia ngửa thành 13 chồng, mỗi chồng bốn lá. Có phải lúc nào cũng lấy được từ mỗi chồng một lá để trong tay có đủ át, 2, 3, cho đến K không? Hãy thử, sau đó tìm lý do trong chuyện 9.5.

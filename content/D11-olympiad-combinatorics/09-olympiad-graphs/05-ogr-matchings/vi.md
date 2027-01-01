@@ -107,7 +107,7 @@ Buổi tối, Oliver rút ba lá bài. Sau khăn quàng có người đang làm 
 
 ## Mười hai buổi tập trong ba giờ
 
-Ghép cặp không chỉ dùng để làm trò. Tuần sau có bốn người dạy và bốn người học ghi tên: Magnus, bác làm bánh, bác làm vườn và bác thợ may, mỗi người dạy ba buổi cho ba học trò khác nhau, và học trò nào cũng học với ba người khác nhau. Tất cả là mười hai buổi, mỗi buổi một giờ. Không ai có mặt ở hai buổi cùng một lúc. Nếu đủ chỗ cho mọi người thì ba giờ có xong không?
+Ghép cặp không chỉ dùng để làm trò. Tuần sau có bốn người dạy và bốn người học ghi tên: Magnus, bác thợ bánh, bác làm vườn và ông thợ may, mỗi người dạy ba buổi cho ba học trò khác nhau, và học trò nào cũng học với ba người khác nhau. Tất cả là mười hai buổi, mỗi buổi một giờ. Không ai có mặt ở hai buổi cùng một lúc. Nếu đủ chỗ cho mọi người thì ba giờ có xong không?
 
 Người dạy là cọc bên trái, người học là cọc bên phải, mỗi buổi tập là một sợi dây. Cọc nào cũng có ba sợi. Vậy, cũng như với các lá bài, mỗi người dạy đều có được một học trò riêng. Bốn buổi ấy là giờ thứ nhất. Bỏ bốn sợi dây đó đi, mỗi cọc còn hai sợi. Vẫn lý do ấy cho ta giờ thứ hai, và phần còn lại là giờ thứ ba.
 
@@ -119,7 +119,7 @@ Lần nào cũng làm được như vậy khi mọi cọc có số dây bằng n
 
 Ta nghĩ đến ghép cặp khi mỗi người ở một bên cần một người riêng ở bên kia, mà chỉ một số cặp là hợp nhau. Trước hết hãy đếm hai bên. Nếu thiếu bạn ghép thì không cách nào cứu được, như với chín lá bài. Sau đó đếm dây. Nếu cọc nào cũng có số dây bằng nhau thì làm được.
 
-Nếu số dây khác nhau thì phép đếm này không cho biết gì. Có thể đủ ba học trò và ba người dạy, thế mà hai học trò lại chỉ chịu học với bác thợ may. Khi ấy phải xem từng nhóm một. Định lý còn im lặng ở một chỗ nữa: nó hứa là có kế hoạch, còn tìm ra một quy tắc dễ nhớ thì là việc của bạn.
+Nếu số dây khác nhau thì phép đếm này không cho biết gì. Có thể đủ ba học trò và ba người dạy, thế mà hai học trò lại chỉ chịu học với ông thợ may. Khi ấy phải xem từng nhóm một. Định lý còn im lặng ở một chỗ nữa: nó hứa là có kế hoạch, còn tìm ra một quy tắc dễ nhớ thì là việc của bạn.
 
 ## Con đường đã đi
 

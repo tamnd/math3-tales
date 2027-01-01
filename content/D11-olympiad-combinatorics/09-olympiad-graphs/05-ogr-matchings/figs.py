@@ -19,7 +19,7 @@ TEXT = {
                        'Six steps: two orders, hands and pairs, six ropes each, a rule, place 2 or 5, nine cards']),
     'vi': dict(hands='bộ ba', pairs='cặp có thứ tự', ten='10 bộ ba', six='60 sợi dây', least='ít nhất 10 cặp', each='mỗi bộ 6 sợi', most='mỗi cặp nhiều nhất 6', rest='dư', place='chỗ',
                open='hai lá ngửa', row='sáu lá Alice không thấy', larger='lá lớn bên trái: chỗ đứng sau',
-               who=dict(M='Magnus', B='bác làm bánh', G='bác làm vườn', T='bác thợ may'), teach='người dạy và người học', hour='giờ',
+               who=dict(M='Magnus', B='bác thợ bánh', G='bác làm vườn', T='ông thợ may'), teach='người dạy và người học', hour='giờ',
                road=[('Hai thứ tự', 'cho sáu lá bài'), ('Bộ ba và cặp', 'mỗi bên 56'), ('Mỗi cọc sáu sợi', 'nên có kế hoạch'),
                      ('Một quy tắc', 'dùng số dư khi chia 3'), ('Chỗ 2 hay chỗ 5', 'thứ tự cho biết'), ('Chín lá bài', '84 bộ ba, 72 cặp')],
                titles=['Magnus ngồi sau bàn, khăn che kín mặt. Một lá bài úp, bên cạnh là lá 5 và lá 2. Alice chỉ vào lá úp',

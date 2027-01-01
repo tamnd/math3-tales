@@ -143,9 +143,9 @@ Six things had been shown, and so there were six ladles. The soup had gone cold 
 
 ## The next door
 
-There was a knock, and Hadrisk came in with a plate of his own. He is the keeper of the wall in the old shooting gallery, where nobody shoots any more. While his soup was getting cool, he looked at the cork board with its six pins and its many strings.
+There was a knock, and Hadrisk came in with a plate of his own. He is the keeper of the wall in the old shooting gallery, where nobody shoots any more. While his soup was getting cool, he looked at the cork board with its six nails and its many strings.
 
-Alice showed him how one can pull the pins out and put them anywhere, and the net stays the same. Hadrisk shook his head. On his wall, he said, no nail moves by a hair. He took one single string, laid it round all six pins and pulled it tight. Five pins held it. The sixth stood inside and was not touched at all.
+Alice showed him how one can pull the nails out and put them anywhere, and the net stays the same. Hadrisk shook his head. On his wall, he said, no nail moves by a hair. He took one single string, laid it round all six nails and pulled it tight. Five nails held it. The sixth stood inside and was not touched at all.
 
 ![Figure 5. Left the net: only the ropes count. Right the same six places with one string pulled tight around them.](figs/05-en.svg)
 

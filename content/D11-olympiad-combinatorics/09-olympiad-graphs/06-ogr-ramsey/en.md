@@ -35,7 +35,7 @@ So the argument gives one triangle somewhere, and not one for each nail. Oliver 
 
 ## Where two colours meet
 
-Magnus's board has three triangles of one colour: 1, 2, 3 and 1, 2, 4 in blue, and 3, 4, 5 in red. To be sure of that, one has to look at all $\frac{6\cdot5\cdot4}6=20$ triangles, and with a new board one starts again. Three friends of the same colour are hard to see. So Alice turned it round and asked about the others: what do the triangles look like that cost *nothing*?
+Magnus's board has three triangles of one colour: 1, 2, 3 and 1, 2, 4 in blue, and 3, 4, 5 in red. To be sure of that, one has to look at all $\frac{6\cdot5\cdot4}6=20$ triangles, and with a new board one starts again. Three strings of the same colour are hard to see among so many. So Alice turned it round and asked about the others: what do the triangles look like that cost *nothing*?
 
 They have two strings of one colour and one of the other. Look at the odd string. It has two ends, and at both of them it meets the other colour. At the third corner two strings of the same colour meet.
 
@@ -88,7 +88,7 @@ And two can be reached. Each nail must then have two strings of one colour and t
 
 ![Figure 5. Three against three: the two red triangles cost two pots. All 18 others are mixed.](figs/05-en.svg)
 
-So Oliver had the right number. Professor Abel gave him the number and kept the reason, and ruled that this makes one pot each. So each of them washed a pot, and the bandage had to be dried as well. Meanwhile Euclid had got hold of the red ball and had drawn it round three legs of the table. Nobody had asked for a seventh, an eighth and a ninth nail, and this triangle was washed by nobody.
+So Oliver had the right number. Professor Abel accepted the number, did not accept the reason, and ruled that this makes one pot each. So each of them washed a pot, and the bandage had to be dried as well. Meanwhile Euclid had got hold of the red ball and had drawn it round three legs of the table. Nobody had asked for a seventh, an eighth and a ninth nail, and this triangle was washed by nobody.
 
 ## Five nails and more
 
