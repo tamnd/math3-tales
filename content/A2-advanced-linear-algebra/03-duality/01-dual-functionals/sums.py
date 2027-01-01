@@ -1,44 +1,67 @@
-"""Check the numbers of tale 3.1: four hundred gauges, two tries for the pump, and the big gauge that has no label."""
-from itertools import product
+"""The numbers of A2 3.1: gauge 19 on the machine with two handles, its lines, and what is a gauge and what is not."""
+from fractions import Fraction as Q
 
-SET = list(product(range(10), repeat=2))
+GAUGE = (1, 2)                                   # number 19 shows x + 2y
+PUSHES = [(1, 0), (0, 1), (1, 1), (3, 0), (2, -1), (2, 2)]
+SHOWN = [1, 2, 3, 3, 0, 6]
+BASKET, PRICES, BILL = (2, 3), (4, 5), 23        # kilos of apples and of plums, crowns for a kilo
 
 
-def gauge(a, b):
-    return lambda x, y: a*x+b*y
+def read(gauge, push):
+    return sum(a * x for a, x in zip(gauge, push, strict=True))
 
 
-# the wall: ten rows of forty, and the machines
-assert 10*40 == 400 == 24+16+360 and 24+16 == 40 and 9*40 == 360
-# Oliver's plan: a hundred settings of the pump, and a hundred million of Number Eight, one in a minute
-assert len(SET) == 100 and 10**8/(60*24*365.25) > 190 and 10**8/(60*24*365.25) < 191
+def plus(u, v):
+    return tuple(a + b for a, b in zip(u, v, strict=True))
 
-seven = gauge(1, 2)
-assert [seven(0, y) for y in range(4)] == [0, 2, 4, 6] and [seven(1, y) for y in range(3)] == [1, 3, 5]
-assert (seven(1, 0), seven(0, 1), seven(3, 2)) == (1, 2, 7)
-# the settings where number 7 shows seven
-assert [p for p in SET if seven(*p) == 7] == [(1, 3), (3, 2), (5, 1), (7, 0)]
-# fair to sums, everywhere
-assert all(seven(p[0]+q[0], p[1]+q[1]) == seven(*p)+seven(*q) for p in SET for q in SET)
 
-# the big gauge shows the larger dial
-assert (max(1, 0), max(0, 1), max(3, 2), max(3, 0), max(0, 2), max(4, 4)) == (1, 1, 3, 3, 2, 4)
-assert max(3, 0)+max(0, 2) == 5 != max(3, 2)
-# no label at all: the two single tries force 1, 1, and this is wrong at 3 and 2
-assert [(a, b) for a in range(-9, 10) for b in range(-9, 10) if gauge(a, b)(1, 0) == 1 and gauge(a, b)(0, 1) == 1] == [(1, 1)]
-assert gauge(1, 1)(3, 2) == 5 and gauge(1, 0)(3, 2) == 3 and gauge(1, 0)(2, 3) == 2 != max(2, 3)
-# if it shows nought, then both dials stand on nought
-assert [p for p in SET if max(*p) == 0] == [(0, 0)]
-assert {p for p in SET if max(*p) == 3} == {(3, y) for y in range(4)} | {(x, 3) for x in range(4)}
+def times(c, v):
+    return tuple(c * a for a in v)
 
-# Number Eight: eight settings and one more
-assert 8*360 == 2880 and 9*360 == 3240 and 23+16+360 == 399
 
-# puzzles
-assert gauge(3, 5)(2, 1) == 11 and gauge(3, 5)(5, 0) == gauge(3, 5)(0, 3) == 15
-one = lambda x, y: x+y+1
-assert one(0, 0) == 1 and one(1, 0)+one(0, 1) == 4 != one(1, 1) == 3
-assert gauge(3, 2)(1, 1) == 5 and gauge(3, 2)(2, 1) == 8
-# the play
-assert [gauge(3, -1)(*p) for p in ((1, 0), (0, 1), (2, 3))] == [3, -1, 3]
-print('sums of 3.1: ok')
+def value(recipe, t):                            # recipe (a, b, c) is a + bt + ct^2
+    return sum(a * t ** k for k, a in enumerate(recipe))
+
+
+def area(recipe):                                # from 0 to 1
+    return sum(Q(a, k + 1) for k, a in enumerate(recipe))
+
+
+if __name__ == '__main__':
+    assert [read(GAUGE, v) for v in PUSHES] == SHOWN
+    small = range(-4, 5)
+    # fair to sums and multiples, for all small pushes; known by the two handles alone
+    for x in small:
+        for y in small:
+            assert read(GAUGE, (x, y)) == x * read(GAUGE, (1, 0)) + y * read(GAUGE, (0, 1))
+            for u in PUSHES:
+                assert read(GAUGE, plus(u, (x, y))) == read(GAUGE, u) + read(GAUGE, (x, y))
+    assert plus((1, 1), (2, -1)) == (3, 0) and read(GAUGE, (3, 0)) == 3 + 0
+    # the pushes with reading 0 are the multiples of (2, -1); two pushes on one line differ by such a push
+    assert all((read(GAUGE, (x, y)) == 0) == ((x, y) == times(-y, (2, -1))) for x in small for y in small)
+    # half notches on the right handle: the push (x, y) is written (x, 2y), and the gauge has the numbers (1, 1)
+    assert all(read((1, 1), (x, 2 * y)) == read(GAUGE, (x, y)) for x in small for y in small)
+    assert read((1, 1), (1, 2)) == 3 and read((1, 4), (1, 2)) == 9
+    # basket and prices, then in grams
+    assert read(PRICES, BASKET) == BILL and BILL == 8 + 15
+    grams, per_gram = times(1000, BASKET), times(Q(1, 1000), PRICES)
+    assert grams == (2000, 3000) and per_gram == (Q('0.004'), Q('0.005')) and read(per_gram, grams) == BILL
+    # adding and doubling gauges
+    left, right = (1, 0), (0, 1)
+    assert plus(left, times(2, right)) == GAUGE and read(plus(left, right), (1, 1)) == 2
+    assert all(read(plus(left, right), p) == 1 for p in ((0, 1), (1, 0), (2, -1)))
+    assert read(times(2, GAUGE), (1, 1)) == 6
+    # not gauges: x + 1 shows 1 for no push; xy grows four times
+    assert 0 + 1 == 1 and 1 * 1 == 1 and 2 * 2 == 4
+    # other spaces: 1 + 3t + 2t^2 and t
+    p, q = (1, 3, 2), (0, 1, 0)
+    assert value(p, 2) == 15 and value(q, 2) == 2 and value(plus(p, q), 2) == 17
+    assert area(p) == 1 + Q(3, 2) + Q(2, 3) and area(plus(p, q)) == area(p) + area(q)
+    assert value(times(2, p), 0) ** 2 == 4 and value(p, 0) ** 2 == 1
+    # the plate (1 2 / 3 4) and twice this plate: trace doubles, determinant grows four times
+    assert 1 + 4 == 5 and 2 + 8 == 10 and 1 * 4 - 2 * 3 == -2 and 2 * 8 - 4 * 6 == -8
+    # each reading c is reached, by c/3 times the push (1, 1)
+    assert all(read(GAUGE, times(Q(c, 3), (1, 1))) == c for c in range(-20, 21))
+    # x + 2y = 3 and x - y = 0 meet in one push
+    assert [(x, y) for x in small for y in small if x + 2 * y == 3 and x - y == 0] == [(1, 1)]
+    print('ok')

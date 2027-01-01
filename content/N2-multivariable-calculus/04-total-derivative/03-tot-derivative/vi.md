@@ -1,242 +1,165 @@
 ---
-title: Tấm ván khít sườn dốc
+title: Tấm ván trên tuyết
+form: 2
+quote: "Ai đứng lên tôi, tôi cũng chẳng ngại. Chỉ xin trước đó hãy kê tôi cho tử tế."
+by: "Một tấm ván, tấm thứ ba từ trái sang, sau căn nhà gỗ"
 ---
 
-::: sofar
-**Chuyện đã qua.** Hai sợi dây trên mô hình đều nằm ngang, thế mà giữa chúng lại có một vách đá. Vì thế Oliver đã thu nhỏ định luật của mình. Cộng đông với bắc, giờ cậu chỉ dám nói ở chỗ cọc đỏ, mà vì sao ở đó lại đúng thì cậu không biết. Cái vung nồi xúp đặt lên thạch cao kiểu gì cũng bập bênh. Trên vai núi thì chắc nó sẽ nằm yên. Đặt lên tuyết phải có thứ gì to hơn cái vung, và Barsev đã nghĩ tới cái cửa kho củi.
+Tuyết vừa êm vừa ướt, và vì tuyết ướt nên ông Edmund bán ván để ngồi.
+
+Ván dựng thành chồng sau cánh cửa. Tấm nào cũng có con dấu VỪA KHÍT, vì ông Edmund thử từng tấm một. Trên sườn dốc thoai thoải sau nhà có cắm một cái cọc. Ông kê tấm ván sát chân cọc rồi nhìn khe hở giữa gỗ và tuyết. Càng gần cọc khe càng hẹp, đến chân cọc thì khe bằng $0$. Thế là ông đóng dấu. Mỗi tấm ông thử hai lần, và chưa tấm nào bị trượt.
+
+Giáo sư Abel mua một tấm, ngồi xuống bên cọc và ngắm cảnh.
+
+"Cứ ghé mắt cho thật gần," ông nói, "thì sườn dốc trơn tru nào cũng trông như một tấm..." Câu nói đứt ngang ở đó, vì ông đã trôi mất, cả người lẫn ván. Mấy chữ còn lại vọng lên từ mãi phía dưới.
+
+Ông leo trở lại, tuyết đầy hai ống tay áo, và đổ lỗi cho tấm ván. Nhưng tấm ván có đóng dấu hẳn hoi. Thế nào mới gọi là một tấm ván vừa khít với sườn dốc?
+
+## Một sườn dốc tính được
+
+Ông Edmund đã đo khoảnh đất sau nhà. Sườn dốc này có bản đồ riêng, góc hàng rào là $(0;0)$. Mỗi đơn vị chiều ngang là mười mét, $x$ tính về đông, $y$ tính về bắc. Độ cao tính bằng mét thì đơn giản:
+
+$$\text{độ cao tại }(x;y)=x\,y$$
+
+Cọc cắm ở $(2;1)$, chỗ ấy cao $2$ mét. Từ cọc đi thêm $h$ đơn vị về đông và $k$ đơn vị về bắc, ta đến độ cao $(2+h)(1+k)$. Chẳng hạn với bước $(0{,}1;\ 0{,}1)$, độ cao là $2{,}1\cdot1{,}1=2{,}31$ mét.
+
+Muốn tả một tấm ván phẳng kê ở chân cọc, chỉ cần nói hai độ dốc của nó. Tấm ván của giáo sư có độ cao $2+h+k$: cứ thêm một đơn vị về đông thì lên một mét, thêm một đơn vị về bắc cũng lên một mét. Trong chồng còn một tấm khác, độ cao $2+h+2k$, cứ thêm một đơn vị về bắc thì lên hai mét. Hình 1 vẽ tấm thứ hai này.
+
+![Hình 1. Sườn dốc sau nhà với tấm ván thứ hai, 2 + h + 2k, kê ở cọc S, và bản đồ. Những đường mảnh trên bản đồ là đường mức của mặt tuyết, những đường thẳng màu xanh là đường mức của tấm ván. Góc đông bắc và góc tây nam của ván nằm dưới tuyết, nên hình bên trái chỉ vẽ bằng nét đứt.](figs/01-vi.svg)
+
+## Cách thử của ông Edmund và cách thử của Alice
+
+Ta đi về đông bắc, sang đông bao nhiêu thì lên bắc bấy nhiêu, và xem tấm ván của giáo sư. Khe hở là hiệu của hai độ cao.
+
+| Bước | Độ cao của tuyết | Độ cao của ván | Khe hở | Khe hở chia cho khoảng cách |
+|---|---:|---:|---:|---:|
+| (1; 1) | 6 | 4 | 2 | 1,414 |
+| (0,1; 0,1) | 2,31 | 2,2 | 0,11 | 0,778 |
+| (0,01; 0,01) | 2,0301 | 2,02 | 0,0101 | 0,714 |
+
+Xưa nay ông Edmund chỉ nhìn cột thứ tư. Các số ở đó tiến về $0$, và ông đóng dấu. Nhưng tấm ván nào chạm chân cọc thì cột ấy cũng tiến về $0$, kể cả tấm dựng đứng như cái thang. Khe hẹp lại là vì ta lại gần, tấm ván chẳng có công gì.
+
+Alice hỏi khác: so với khoảng cách đến cọc thì khe hở lớn bao nhiêu? Theo Pythagoras, bước $(0{,}1;\ 0{,}1)$ dài khoảng $0{,}1414$, và $0{,}11$ chia cho $0{,}1414$ được khoảng $0{,}778$. Đó là cột cuối, và cột này không tiến về $0$. Các số dừng lại gần $0{,}707$. Giữa gỗ và tuyết còn lại một khe hình cái nêm, lại gần mấy nó cũng không chịu khép. Ngồi trên một cái nêm thì phải trượt thôi.
+
+Giờ đến tấm ván kia:
+
+| Bước | Độ cao của tuyết | Độ cao của ván | Khe hở | Khe hở chia cho khoảng cách |
+|---|---:|---:|---:|---:|
+| (1; 1) | 6 | 5 | 1 | 0,707 |
+| (0,1; 0,1) | 2,31 | 2,30 | 0,01 | 0,0707 |
+| (0,01; 0,01) | 2,0301 | 2,03 | 0,0001 | 0,00707 |
+
+Khoảng cách còn một phần mười thì khe hở còn một phần trăm. Vì thế cột cuối tiến về $0$: cái nêm khép lại. Ở sườn dốc khác, khe hở không nhất thiết phải còn một phần trăm. Chỉ cần nó thu lại nhanh hơn khoảng cách, nhanh đến mức cột cuối tiến về $0$.
+
+![Hình 2. Nhát cắt về đông bắc qua chân cọc, nhìn bằng mắt thường, qua kính phóng to 10 lần và qua kính phóng to 100 lần. Đường đen là tuyết. Tấm ván sai thì qua kính nào cũng còn nguyên cái nêm. Tấm ván đúng và mặt tuyết nhập thành một đường.](figs/02-vi.svg)
+
+Vậy khe hở nhỏ thôi chưa đủ. Nó phải nhỏ **so với khoảng cách**. Ông Edmund viết câu ấy lên tường.
+
+::: {.verse}
+**Bí quyết chọn ván**
+
+| Chạm vào tuyết có gì hay?
+| Cái thang dựng đứng xưa nay chạm hoài.
+| Bước ra một bước cho dài,
+| Cúi nhìn khe hở, đo vài ba nơi.
+| Bước thu còn một phần mười,
+| Khe thu cũng vậy, xin mời cất kho.
+| Khe thu nhanh hẳn, khỏi lo:
+| Ván này vừa khít, ngồi cho tới chiều.
 :::
 
-Darsev gõ hai búa là cái cửa rời khỏi bản lề. Nó kẹt đã sáu năm, vậy mà nó rời ra như thể chỉ chờ có người hỏi.
+## Mọi lối đi cùng một lúc
 
-Đó là một cánh cửa tốt, cao hai mét và rộng cũng gần chừng ấy, vì xe trượt phải chui lọt. Mặt ngoài có hàng chữ trắng: NHỚ ĐÓNG CỬA. Cửa còn có một lỗ tròn cho mèo. Cửa do Barsev đóng. Bác đã đo từ trên xuống, từ dưới lên, rồi từ trái sang, từ phải sang, và đo cẩn thận đến mức cái lỗ rơi đúng vào chính giữa. Tức là cách mặt đất một mét. Chưa có con mèo nào dùng tới nó.
+Nhưng đó mới là một hướng. Con kiến trong 4.2 đã dạy mọi người cẩn thận. Chẳng lẽ phải thử cả hướng bắc, rồi mọi hướng khác, rồi mọi lối đi cong?
 
-"Cái lỗ ấy đẹp mà," Barsev nói.
+Chỉ một phép tính là đủ cho tất cả:
 
-Sáng thứ ba, sáu giờ, họ lên đường. Giáo sư và Oliver khiêng đằng trước, Alice và Sevlumma khiêng đằng sau. Euclid nằm trên. Nó đã phát hiện ra rằng cánh cửa đứng yên là thứ lúc nào mình cũng muốn sang phía bên kia, còn cánh cửa có người khiêng là cái ghế dài.
+$$(2+h)(1+k)=\underbrace{2+h+2k}_{\text{tấm ván}}+\underbrace{h\,k}_{\text{khe hở}}$$
 
-Đốm sáng lại ở trên vai núi.
+Độ cao của sườn dốc này chính là diện tích của một hình chữ nhật, và hình vẽ cho thấy từng phần là gì.
 
-"Nó gần hơn hôm qua," Alice nói.
+![Hình 3. Độ cao xem như diện tích. Hình chữ nhật có hai cạnh 2 và 1. Khi hai cạnh dài thêm h và k, có thêm hai dải h · 1 và 2 · k. Đó là phần của tấm ván. Góc nhỏ h · k là khe hở.](figs/03-vi.svg)
 
-"Mà không cao hơn," Sevlumma nói. Bà chỉ nói được thế, vì hai tay bà còn bận khiêng cửa.
+Vậy sau bước $(h;k)$ bất kỳ, khe hở đúng bằng $hk$. Gọi $d$ là khoảng cách $\sqrt{h^2+k^2}$ từ cọc đến chỗ ta đứng. Bỏ dấu đi thì cả $h$ lẫn $k$ đều không lớn hơn $d$. Vì thế khe hở không quá $d\cdot d$, và chia cho khoảng cách thì không quá $d$.
 
-"NÀY!" Oliver gọi to. "BỌN CHÁU CÓ CÁI CỬA!"
+Trong câu ấy không hề nhắc đến hướng. Trong vòng $0{,}01$ quanh cọc, cột cuối không bao giờ vượt quá $0{,}01$, dù là người đi về đông hay con kiến đi theo parabol. Tất cả có chung một chữ "gần", và đó là điều mà các mô hình trong 4.2 không làm được.
 
-Im lặng một lúc, như có ai đang ngẫm nghĩ.
+![Hình 4. Khe hở chia cho khoảng cách, theo 24 hướng. Với tấm ván đúng, ta chỉ thấy bốn đường xanh, vì nhiều hướng cho cùng một đường. Đường dốc nhất là hướng đông bắc, và tất cả cùng tiến về 0 trong vùng tô màu. Đường màu cam là tấm ván sai, cũng theo hướng đông bắc.](figs/04-vi.svg)
 
-"*Ở đây, lên là lối kia!*" cái giọng nọ gọi lại.
+Bây giờ có thể nói đạo hàm là gì trên một sườn dốc có nhiều hướng. **Tấm ván vừa khít tại một chỗ nếu khe hở, chia cho khoảng cách đến chỗ ấy, tiến về 0 khi khoảng cách tiến về 0, và điều này đúng cho mọi lối đi cùng một lúc. Quy tắc cho biết tấm ván lên bao nhiêu, ở đây là $h+2k$, gọi là đạo hàm toàn phần tại chỗ ấy.** Sách còn gọi là vi phân toàn phần, có nơi gọi là đạo hàm Fréchet. Còn tấm ván vừa khít, hình dung thành cả một mặt phẳng, chính là **mặt phẳng tiếp xúc**, hay tiếp diện, của sườn dốc tại chỗ ấy.
 
-## Ngăn kéo
+## Chỉ có một tấm
 
-Ý tưởng thì đơn giản. Nếu có một vật phẳng nằm trên tuyết y như tuyết nằm, thì có thể đo mọi thứ ngay trên vật phẳng ấy, và đo theo mọi hướng.
+Làm sao ông Edmund tìm ra hai độ dốc $1$ và $2$? Không cần thử hết tấm này đến tấm khác. Giả sử có một tấm vừa khít, và ta chỉ đi về đông. Khe hở trở nên rất nhỏ so với quãng đường. Vậy độ dốc của tuyết về đông và độ dốc của ván về đông không thể khác nhau, nếu không thì đã còn lại một cái nêm. Về bắc cũng thế.
 
-"Vậy trước hết phải đặt nó nằm ngang," Alice nói. "Hôm qua cái gậy cũng giữ ngang, cái vung cũng đặt ngang. Làm gì cũng bắt đầu từ nằm ngang."
+Cho nên hai độ dốc của tấm ván vừa khít chính là hai đạo hàm riêng. Giữ $y$ đứng yên, độ cao $xy$ có độ dốc $y$, tại cọc là $1$. Giữ $x$ đứng yên, độ dốc là $x$, tại cọc là $2$. Tại mỗi chỗ có nhiều nhất một tấm ván vừa khít. Hai độ dốc cho biết phải thử tấm nào, còn cột cuối quyết định tấm ấy có vừa hay không.
 
-Nhưng cánh cửa không chịu nằm ngang trên sườn dốc. Phía dưới thì có thể nâng lên, và giáo sư với Oliver đã đứng đó, tay đưa ra đỡ. Phía trên thì vướng quả núi. Sevlumma lấy cái muôi xúp khoét một khe vào tuyết. Họ nhấc cánh cửa qua cái cọc, cho gỗ đỏ chui lên qua lỗ mèo, đẩy cửa vào khe, rồi hạ xuống đến khi cái lỗ chạm tuyết. Thế là nó nằm. Một nửa ở trong núi, một nửa ở ngoài trời, như cái ngăn kéo ai đó quên đẩy vào.
+Giờ cũng rõ vì sao định luật của Oliver đúng. Trên một tấm ván phẳng, các độ dốc cộng được với nhau: sang đông $0{,}6$ và lên bắc $0{,}8$ thì lên được $0{,}6\cdot1+0{,}8\cdot2=2{,}2$. Theo hướng này giữa ván và tuyết cũng không còn cái nêm nào, nên tuyết có cùng độ dốc $2{,}2$. Thì ra con dấu *Hai độ dốc biết hết mọi thứ* đúng ở mọi nơi có tấm ván vừa khít.
 
-Euclid nằm lên ngay. Đi một giờ về hướng nào cũng không có chỗ nào bằng phẳng hơn.
+Có tấm ván như thế còn tính nhẩm được. $2{,}03\cdot1{,}02$ bằng bao nhiêu? Tấm ván trả lời: $2+0{,}03+2\cdot0{,}02=2{,}07$. Số đúng là $2{,}0706$.
 
-"Khít rồi," Alice nói.
+## Chỗ không có tấm ván nào
 
-"Cái gì rồi cơ?" giáo sư hỏi từ phía dưới. Tay ông bắt đầu run.
+Nếu có một tấm ván vừa khít thì tại chỗ ấy không có bước nhảy. Khi ta lại gần, ván tiến về độ cao của ván ở chân cọc, khe hở tiến về $0$, nên tuyết cũng tiến về đúng độ cao ấy. Hai mô hình trong 4.2 đều nhảy tại điểm giữa. Vậy ở đó không tấm ván nào vừa, có giấy chứng nhận cũng vô ích.
 
-"Khít với núi ở chỗ cọc ạ. Ông nhìn này." Em nằm sấp, tay cầm thước. "Về đông một mét thì dưới cửa có bốn mươi phân không khí. Cái đó hôm qua đã biết. Nhưng cháu cứ lại gần cọc dần. Cách mười phân thì còn bốn phân. Cách một phân thì còn bốn *li*. Đến cọc thì chẳng còn gì. Cái khe đi về không!"
+Chiều ngược lại thì không đúng. Chóp một túp lều không có bước nhảy nào. Cứ cho chóp lều tròn đều, và đi xa chóp một mét thì xuống một mét.
 
-![Hình 1. Lần thử đầu tiên. Ở chỗ cọc, cánh cửa chạm tuyết. Về đông thì dưới cửa có không khí, về tây thì trên cửa có tuyết.](figs/1-drawer.svg)
+![Hình 5. Chóp lều T, cắt từ tây sang đông. Bên dưới tấm ván nằm ngang, khe hở bằng đúng khoảng cách. Nghiêng ván về một bên thì bên kia tệ hơn.](figs/05-vi.svg)
 
-Em rất chắc chắn, mà em nói cũng đúng.
+Dưới tấm ván nằm ngang, khe hở bằng khoảng cách, nên thương bằng $1$, cách chóp một mét hay một milimét cũng vậy. Nếu nghiêng ván cho sát hơn ở phía đông thì cái nêm ở phía tây lại rộng ra. Nghiêng kiểu gì thì trên một trong hai lối ấy, thương cũng không dưới $1$, mà chỉ một lối hỏng là đủ để loại tấm ván. Chóp lều không có tấm ván nào vừa khít.
 
-Cánh cửa đã khít với sườn dốc chưa? Trước khi trả lời, bạn hãy tưởng tượng nghiêng nó đi một chút, sang bên này hay bên kia, nhưng vẫn để nó chạm ở chỗ cọc. Khi ấy cái khe ra sao? Nếu chỉ nhìn cái khe mà chưa đủ biết, thì bạn phải nhìn thêm cái gì?
+Ván còn cộng được với nhau. Giả sử một tấm vừa với mặt đất, một tấm khác vừa với bề dày lớp tuyết mới rơi. Khi ấy tổng của hai tấm vừa với mặt tuyết mới, vì khe hở của tổng không quá tổng hai khe hở. Còn nếu một chỗ mang nhiều con số, ví dụ độ cao và nhiệt độ, thì mỗi số có một tấm ván riêng.
 
-"Trông có khít đâu," Oliver nói. "Trông như cái giá sách."
+| Tại chỗ đang xét | Có tấm ván nào vừa không? |
+|---|---|
+| Hai độ dốc cho một tấm để thử, và khe hở chia cho khoảng cách tiến về 0 | có, và chỉ tấm ấy |
+| Khe hở tiến về 0, nhưng khe hở chia cho khoảng cách thì không | không phải tấm này |
+| Mặt đất nhảy bậc | không tấm nào |
+| Mặt đất không nhảy bậc | phải thử mới biết |
 
-"*Trông* thì không đo được," Alice nói.
+## Con đường đã đi
 
-Câu này vốn là của Oliver, nên cậu đành nuốt vào.
+![Hình 6. Hỏi tấm ván những gì, và hỏi theo thứ tự nào.](figs/06-vi.svg)
 
-## Một trăm thì bốn mươi
+Ông Edmund lôi cả chồng ván ra. Ông cạo con dấu cũ và đóng con dấu mới lên từng tấm: VỪA KHÍT TẠI, kèm một dòng trống để điền chỗ. Bởi ở cọc bên cạnh, tại $(3;1)$, vẫn tấm ván ấy mà lại hở ra một cái nêm.
 
-Cậu đỡ cánh cửa và không có việc gì làm. Những lúc không có việc gì làm là lúc cậu đếm giỏi nhất.
-
-"Một trăm phân thì hở bốn mươi," cậu nói. "Mười phân thì hở bốn. Một phân thì hở bốn li, tức là 0,4. Alice! Lúc nào cũng *như nhau*."
-
-"Nó nhỏ đi mà."
-
-"Là em lại gần! Em lại gần mười lần thì nó nhỏ đi mười lần. Nó nhỏ vì *em* tới gần, không phải vì nó khít. Tấm ván nào chẳng thế. Anh mà đóng tấm ván dựng đứng vào cọc thì nó cũng thế. Tường nhà nào cũng chạm mặt đường. Vậy tường nhà có *khít* với mặt đường không?"
-
-Alice nhìn cái thước một lúc. "Thế thì chạm chẳng là gì cả," em nói.
-
-"Chạm chỉ là tiền vé vào cửa. Muốn gọi là *khít* thì phải thắng được khoảng cách." Cậu thích câu này đến nỗi buông cánh cửa ra để lấy tay minh họa, và giáo sư thốt lên một câu tiếng Latin. "Khi anh lại gần mười lần, cái khe phải nhỏ đi nhiều hơn mười lần. Khe hở *trên mỗi mét* phải đi về không!"
-
-"Mười thì bốn," Alice chậm rãi nói, "tức là một trăm thì bốn mươi. Đến lúc em bé bằng con kiến thì vẫn là một trăm thì bốn mươi." Em bò lùi ra. "Thôi được. Đây là cái ngăn kéo. Lấy nó ra đi."
-
-## Cánh cửa nằm xuống
-
-Họ nhấc cửa ra, lấp cái khe lại, giẫm cho phẳng. Rồi họ lại lồng cửa qua cọc, và lần này thì cứ thế buông tay.
-
-Cánh cửa nằm xuống. Nó nghiêng về đông và nghiêng một chút về nam, đúng như tuyết nghiêng, kêu một tiếng *phịch*, và nằm im. Giáo sư Abel ấn thử góc thứ nhất, rồi góc thứ hai, thứ ba, thứ tư. Không góc nào bập bênh.
-
-"Nó tự làm lấy hết," ông nói, có vẻ hơi tủi thân. "Sao lúc nãy không làm luôn."
-
-Sevlumma đặt cây gậy lên mặt gỗ, đặt ống đồng lên cây gậy. Một mét về đông thì xuống bốn mươi phân. Một mét về bắc thì lên ba mươi.
-
-"Hai số của mình," Oliver nói. "Có ai bảo cho cánh cửa biết đâu."
-
-"Còn cái khe?"
-
-Cái này khó nói, vì dưới cửa đến một tờ giấy cũng không lách vào được. Sevlumma bèn nằm sấp, nheo một mắt ngắm dọc mặt gỗ về phía đông, ra quá mép cửa, như thể cánh cửa cứ thế dài mãi. Alice cầm dây đi xuống dốc. Cách mười mét, cánh cửa đi ngang qua đế ủng của em. Cách một trăm mét, nó đi qua trên mũ em, qua cả đầu cây gậy mà em giơ lên.
-
-"Cái cửa ở trên đầu cháu đấy!" Sevlumma gọi. "Hai mét rưỡi!"
-
-"*Ở đây, lên là lối kia!*" có tiếng gọi từ đâu đó sau đám tuyết.
-
-Oliver ghi tất cả thành hai cột.
-
-| Về phía đông của cọc | Ngăn kéo: khe hở | trên mỗi mét | Cánh cửa: khe hở | trên mỗi mét |
-|---|---|---|---|---|
-| 100 mét | 42,5 m | 0,425 | 2,5 m | 0,025 |
-| 10 mét | 4,025 m | 0,4025 | 2,5 cm | 0,0025 |
-| 1 mét | 40 cm | 0,4 | 0,25 mm | 0,00025 |
-
-"Bên trái thì đứng yên," Alice nói. "Bên phải thì mỗi hàng thêm một số không. Gần mười lần, nhỏ đi *một trăm* lần."
-
-![Hình 2. Vẫn một cái cọc, nhìn ba lần: 200, 20 rồi 2 mét về mỗi phía, dưới mỗi hình là khe hở trên mỗi mét. Cái ngăn kéo chẳng khít hơn chút nào. Còn với cánh cửa thì một lúc là không phân biệt nổi đâu là ván, đâu là tuyết.](figs/2-glass.svg)
-
-"Vậy là cánh cửa không nằm trên quả núi," giáo sư nói. "Nó nằm trên quả núi *ở đây*! Và càng lại gần thì càng khó phân biệt hai bên. Một quả núi mà cư xử được như cánh cửa, thật là lịch sự."
-
-"Liệu có cái thứ hai không ạ?" Alice hỏi. "Cũng khít, mà nằm kiểu khác?"
-
-Họ thử bằng hai trang của cuốn sổ nâu, do Oliver hé ra. Hai tấm ván cùng chạm một cái cọc mà nằm khác nhau thì mở ra như quyển sách. Và khe giữa hai trang sách lại là một cái ngăn kéo: gần mười lần thì nhỏ mười lần, không bao giờ hơn. Tấm này đã thắng khoảng cách thì tấm kia không thể thắng.
-
-"Mỗi chỗ một cánh cửa," Alice nói. "Và chỉ một thôi."
-
-## Vì sao được cộng
-
-Bây giờ thì thoải mái. Muốn biết độ dốc không ai phải bước ra tuyết nữa. Cả bọn ngồi trên cánh cửa và xoay cây gậy trên mặt gỗ. Về tây bắc: cộng 0,49. Về tây nam: cộng 0,07. Euclid nằm ở phía đông nam và không chịu nhích, nên hướng ấy phải suy ra từ hướng ngược lại.
-
-![Hình 3. Cánh cửa nằm trên tuyết, cái cọc thò lên qua lỗ mèo. Mọi hướng đều nằm trên một tấm ván.](figs/3-door.svg)
-
-"Anh muốn cái góc," Oliver nói. "Một bước đông, một bước bắc."
-
-"Trừ 0,1," Alice nói. "Anh biết rồi còn gì."
-
-"Nhưng giờ anh mới biết vì sao." Cậu mở cuốn sổ nâu trên đầu gối, đúng trang có định luật. "Trên núi, đi về đông rồi thì cái mét về bắc đã là mét khác. Nó nằm ở chỗ khác! Biết đâu ở đó có cái hố, hay cái khách sạn. Còn tấm ván thì chỗ nào cũng như nhau. Trên cánh cửa này, một mét về bắc giá cộng 0,3, bắt đầu từ đâu cũng thế. Trên *ván* thì được cộng. Mà tuyết thì làm y như ván, miễn là anh ở gần cọc."
-
-"Còn trên thạch cao?" Sevlumma hỏi.
-
-"Ở đó làm gì có tấm ván nào. Cái vung nó cứ bập bênh là để bảo mình thế."
-
-Giáo sư Abel giơ một ngón tay lên. Ông nhìn nó, thấy mọi điều đã được nói cả rồi, bèn dùng nó để gãi tai.
-
-"Hai con số," Oliver nói, "là biết *hết*. Nếu có cánh cửa."
-
-::: {.play #fitting-door}
-![](figs/play-still.svg)
-
-**Cánh cửa và cái kính lúp.** Bạn nghiêng cửa về đông, về bắc, rồi lại gần cọc hơn. Hình cho biết khe hở ở khoảng cách ấy theo hướng tệ nhất, và khe hở trên mỗi mét. Có ba việc, việc cuối cùng diễn ra trên khối thạch cao của Edmund.
-
-*Trên giấy: cách cọc một khoảng d, thẳng về bắc, cánh cửa đặt đúng có khe hở bằng d nhân d, chia cho 2.000. Cánh cửa chỉ lên 0,2 về phía bắc thì hở thêm hoặc bớt 0,1 nhân d. Bạn hãy tính cả hai với 100, 10 và 1 mét, lần nào cũng chia cho d. Cột nào đi về không?*
-:::
+Ông còn chưa đóng xong thì một bà khách bước vào hỏi về khăn trải bàn. Bàn của bà hình tròn, còn khăn thì bốn cạnh đều thẳng, và bà muốn biết từng sợi chỉ trên khăn sẽ nằm ở đâu trên bàn. Một tấm ván cho mỗi chỗ một độ cao. Nhưng nếu một chỗ lại biến thành một chỗ khác thì làm thế nào?
 
 ## Bí mật toán học
 
-Gọi $h=(a,b)$ là một bước đi từ cọc, $a$ mét về đông và $b$ mét về bắc, và $\lVert h\rVert$ là độ dài của nó. Một tấm ván đi qua cọc là một **ánh xạ tuyến tính** của bước đi: ở đây $L(h)=-0{,}4\,a+0{,}3\,b$. Hàm số $f$ **khả vi** tại chỗ $\mathbf p$ nếu có một ánh xạ tuyến tính $L$ sao cho
+> Cho $f$ gắn mỗi chỗ gần $\mathbf a=(a;b)$ với một số, và $\mathbf h=(h;k)$ là một bước có độ dài $\lVert\mathbf h\rVert=\sqrt{h^2+k^2}$.
+>
+> $f$ **khả vi** tại $\mathbf a$ nếu có hai số $p$ và $q$ sao cho
+>
+> $$\lim_{\mathbf h\to\mathbf 0}\frac{\bigl|f(\mathbf a+\mathbf h)-f(\mathbf a)-(ph+qk)\bigr|}{\lVert\mathbf h\rVert}=0$$
+>
+> Quy tắc tuyến tính $Df(\mathbf a)(h;k)=ph+qk$ là **đạo hàm toàn phần** của $f$ tại $\mathbf a$.
+>
+> **Nếu tồn tại thì đạo hàm toàn phần là duy nhất.** Khi đó $p=\frac{\partial f}{\partial x}(\mathbf a)$ và $q=\frac{\partial f}{\partial y}(\mathbf a)$, đạo hàm theo hướng của mỗi mũi tên $\mathbf u$ dài $1$ là $Df(\mathbf a)\mathbf u$, và $f$ liên tục tại $\mathbf a$.
 
-$$\frac{f(\mathbf p+h)-f(\mathbf p)-L(h)}{\lVert h\rVert}\longrightarrow0\qquad\text{khi }h\to0.$$
+Cách đọc các ký hiệu: $f(\mathbf a)+ph+qk$ là độ cao của tấm ván sau bước $\mathbf h$, và tử số là khe hở. $\mathbf h\to\mathbf 0$ nghĩa là bước ngắn dần theo bất kỳ kiểu nào, kể cả đi cong. $Df(\mathbf a)$ đọc là "đạo hàm của f tại a". "Khả vi" là tên gọi trong sách cho chỗ có tấm ván vừa khít. Nếu có nhiều hơn hai biến thì tấm ván có nhiều độ dốc hơn, mỗi biến một độ dốc. Có sách dùng chữ "đạo hàm toàn phần" cho đạo hàm dọc theo một con đường. Ở đây chữ ấy nói về cả tấm ván.
 
-Trên gạch ngang là khe hở, dưới gạch ngang là khoảng cách. Ánh xạ $L$ này gọi là **đạo hàm toàn phần** của $f$ tại $\mathbf p$, viết là $Df(\mathbf p)$. Mỗi chỗ có nhiều nhất một cái.
+## Sổ tay của Alice
 
-Trên vai núi, khe hở là $(a^2+2b^2)/4000$. Nó không vượt quá $2\lVert h\rVert^2/4000$, nên
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tấm ván vừa khít | Qua kính nào cái nêm cũng khép dần | Biết ở đó có đạo hàm hay không |
+| Khe hở chia cho khoảng cách | Đường còn một phần mười, khe còn ít hơn hẳn một phần mười | Phân biệt chạm với vừa khít |
+| Chỉ có một tấm | Hai độ dốc của tuyết cũng là của ván | Khỏi phải đi tìm |
+| Không có bước nhảy vẫn chưa đủ | Chóp túp lều | Biết một chỗ không có tấm ván nào |
 
-$$\frac{\text{khe hở}}{\lVert h\rVert}\le\frac{\lVert h\rVert}{2000}\longrightarrow0,$$
+## Thử nghĩ xem
 
-và điều này đúng cho mọi hướng cùng một lúc.
+1. Tìm tấm ván cho độ cao $xy$ tại chỗ $(3;1)$. Sau bước $(h;k)$, khe hở là bao nhiêu?
+2. Hãy chứng tỏ rằng với độ cao $x^2+y^2$ có một tấm ván vừa khít tại $(1;2)$. Hai độ dốc của ván là bao nhiêu, và khe hở là gì?
+3. Một tấm ván chạm sườn dốc ở chân cọc. Sau một bước dài $0{,}1$, khe hở là $0{,}05$, sau một bước dài $0{,}01$, khe hở là $0{,}005$, và cứ thế tiếp tục. Tấm ván ấy có vừa khít không?
 
-Giờ hãy đi một bước $t\mathbf u$ theo một hướng. Vì $L(t\mathbf u)=t\,L(\mathbf u)$, độ dốc theo hướng ấy chính là $L(\mathbf u)$:
-
-$$D_{\mathbf u}f(\mathbf p)=Df(\mathbf p)\,\mathbf u=u_1\frac{\partial f}{\partial x}(\mathbf p)+u_2\frac{\partial f}{\partial y}(\mathbf p).$$
-
-Đó là định luật của Oliver, kèm theo lý do. Và đã có tấm ván thì không có vách đá: hàm khả vi thì liên tục. **Khả vi nghĩa là ở gần một chỗ, có thể thay hàm số bằng một hàm tuyến tính, với sai số nhỏ ngay cả khi đem so với bước đi.**
-
-## Thử tại nhà: bưu thiếp trên quả bóng
-
-Bạn đặt tấm bưu thiếp lên quả bóng đá cho nó chạm ở một điểm, lấy ngón tay giữ, rồi nhìn từ bên cạnh. Cách ngón tay bốn xăng-ti-mét, khe hở chừng bảy mi-li-mét. Cách hai xăng-ti-mét thì chưa tới hai mi-li-mét. Gần gấp đôi thì khe còn một phần tư. Giờ hãy hé một quyển sách, dựng nó trên bàn như mái nhà, và đặt bưu thiếp nằm ngang trên nóc. Ở đây gần gấp đôi thì khe còn một nửa, lúc nào cũng thế, nhìn gần đến đâu cũng thế. Không tấm bưu thiếp nào khít với một cái nóc.
-
-## Câu đố
-
-1. Lấy $f(x,y)=xy$ và đứng tại $(2,3)$. Với bước $(h,k)$, tấm ván là $6+3h+2k$. Khi $h=k=0{,}1$ thì khe hở bao nhiêu, khi $h=k=0{,}01$ thì bao nhiêu? Lại gần mười lần thì nó nhỏ đi mấy lần?
-2. Có người đặt cửa xuống 0,4 về đông, thế là đúng, nhưng về bắc chỉ lên 0,2. Cách cọc một mét về bắc, khe hở bao nhiêu? Cách mười xăng-ti-mét thì bao nhiêu? Tính trên mỗi mét thì sao?
-3. Mái lều chụm lại thành một cái chóp. Xung quanh, độ cao bằng độ cao của chóp trừ đi khoảng cách tới cây cột. Có tấm ván nào khít ở đỉnh chóp không?
-
-::: answers
-**1.** $(2+h)(3+k)=6+3h+2k+hk$, nên khe hở là $hk$: lần đầu 0,01, lần sau 0,0001. Nhỏ đi một trăm lần. Khe hở thắng khoảng cách, và tấm ván khít. **2.** Cửa đặt đúng thì lên 0,3, nên cửa này cứ mỗi mét lại thấp mất 0,1: mười xăng-ti-mét, rồi một xăng-ti-mét. (Độ cong của tuyết chỉ thêm bớt nhiều nhất nửa mi-li-mét.) Tính trên mỗi mét thì cả hai lần là 0,1, và cứ thế mãi. **3.** Không. Tấm ván nằm ngang có khe hở $d$ ở khoảng cách $d$, tức là mỗi mét hở 1. Nghiêng nó đi thì bên này đỡ hơn mà bên kia tệ hơn.
+::: {.answers}
+**Lời giải.** 1. $(3+h)(1+k)=3+h+3k+hk$. Tấm ván là $3+h+3k$, khe hở vẫn là $hk$. 2. $(1+h)^2+(2+k)^2=5+2h+4k+h^2+k^2$. Hai độ dốc là $2$ và $4$, khe hở là $h^2+k^2$, tức bình phương của khoảng cách. Chia cho khoảng cách thì còn lại chính khoảng cách, và số này tiến về $0$. 3. Không. Lần nào khe hở chia cho khoảng cách cũng bằng $0{,}5$, nên cái nêm vẫn còn đó.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai đo được một phần tư mi-li-mét ở dưới một cánh cửa, và cánh cửa dài hai mét thì bản thân nó cũng không phẳng đến thế. Một hạt tuyết cũ còn to hơn. Những con số ở hàng cuối là lấy từ công thức của vai núi.
+**Một ý tưởng có nhiều chủ.** Năm 1912, Maurice Fréchet kể trong một bài báo rằng ông đã tìm được một định nghĩa tốt cho vi phân, trong đó mặt cong được so với mặt phẳng tiếp xúc của nó. Ông tưởng định nghĩa ấy là mới. Sau đó ông thấy nó trong một cuốn sách của Otto Stolz năm 1893 và một cuốn của James Pierpont năm 1905, và ông viết rằng năm 1910 W. H. Young là người đầu tiên chỉ ra hết những cái lợi của nó. Ông bảo bài báo của mình có thể bị coi là thừa, nhưng có định nghĩa ấy bằng tiếng Pháp thì vẫn có ích. Ngày nay, một trong những tên gọi của nó là "đạo hàm Fréchet".
 
-Và nếu cứ lại gần mãi thì đến một lúc tuyết thôi là cái vai trơn tru. Nó thành một đống hạt, chẳng tấm ván nào khít nổi. Toán học ở đây nói về cái vai trơn tru.
-
-## Trên bến tàu
-
-Chín giờ kém mười, Sevlumma bảo phải về thôi. Chỉ còn câu hỏi: làm gì với một cánh cửa đang nằm yên ổn.
-
-"Mình khiêng nó sang chỗ tiếp theo," Oliver nói. "Rồi sang chỗ tiếp theo nữa."
-
-"Thế có bao nhiêu chỗ?" giáo sư hỏi. Ông là người khiêng đằng trước.
-
-Bốn người cùng nhấc cửa lên khỏi cọc, rồi đặt tạm xuống tuyết một chút, để đổi tay cho chắc.
-
-Mà đây lại là một cánh cửa khít. Không mép nào cắm vào tuyết, không góc nào chổng lên, và trong lỗ của nó không còn cái cọc nữa. Euclid hiểu ra đầu tiên. Nó bước xuống, không vội vàng, như người ta xuống ở bến của mình. Rồi cánh cửa đi.
-
-Nó đi về phía đông nam, chếch sang đông một chút. Lúc đầu nó đi êm ru và rất lễ phép, mặt có chữ quay lên trên. Rồi nó đi nhanh hơn. Hồi lâu họ vẫn còn đọc được NHỚ ĐÓNG CỬA, rồi chỉ thấy là có chữ gì đó, rồi dưới ấy chỉ còn một màu xanh. Trong màu xanh ấy đã có sẵn một quả táo.
-
-"Nó khít ở *mọi chỗ*," mãi sau Alice mới nói.
-
-![Hình 4. Chín giờ kém mười.](figs/4-gone.svg)
-
-Trưa hôm ấy Barsev nhìn mãi cái khoảng trống trên kho củi. Con la đã dọn vào. Nó thò đầu ra ngoài, như người đang chờ khách.
-
-"Cửa thì ở trang bốn mươi," Edmund nói. Ông đã nán lại vì nồi xúp. Ông lật bảng giá, đọc con số lên, và không ai nói gì. Ông nhìn mặt mọi người rồi gấp bảng giá lại. "Mặt khác, hãng chúng tôi có mất một bánh pho mát trên ấy. Từ mùa thu. Nó nằm dưới tuyết, phía trên cái cọc của quý vị, và chúng tôi có bản đồ. Nếu có người chịu đào thì chuyện cái cửa cũng dễ nói."
-
-"Bản đồ thế nào?" Sevlumma hỏi.
-
-"Rất tốt," Edmund nói. "Nó có góc hẳn hoi."
-
-::: verse
-| Chạm nhau nào có khó chi,
-| gót giày chạm đất, bước đi lại rời.
-| Muốn xem khít thật hay chơi,
-| lại gần gấp chục, khe thời gấp trăm.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Người đến thứ tư**
-
-Maurice Fréchet, giáo sư ở Poitiers, đã tìm ra nên hiểu thế nào là vi phân của một hàm nhiều biến. Năm 1912 ông viết về chuyện ấy: "Thế là tôi đi tới một định nghĩa mà tôi tưởng là mới." Rồi ông nhận ra nó đã có trong một cuốn sách của Stolz, năm 1893, và trong một cuốn của Pierpont, năm 1905. Còn người đầu tiên chỉ ra nó có ích ở chỗ nào là William Henry Young. Sau những người ấy, Fréchet nói, bài của ông có thể bị coi là thừa. Ông vẫn cho in, vì nghĩ rằng có những điều này bằng tiếng Pháp thì cũng có ích. Ngày nay người ta hay gọi đạo hàm này bằng tên ông.
-
-*Nguồn: Maurice Fréchet, "Sur la notion de différentielle totale", Nouvelles annales de mathématiques, loạt 4, tập 12, 1912, trang 385 đến 403 (Numdam).*
-:::
-
-::: card
-**Đi mà xem · Tám mươi xăng-ti-mét**
-
-Trên vùng cao của Bolivia có một cái hồ muối cạn, tên là salar de Uyuni. Tháng 9 năm 2002 các nhà khoa học dùng máy thu tín hiệu vệ tinh đo một vùng của nó, dài 54 ki-lô-mét, rộng 45 ki-lô-mét. Chỗ cao nhất và chỗ thấp nhất chênh nhau 80 xăng-ti-mét. Mỗi khi mưa, nước hòa tan một ít muối rồi lại để muối lắng xuống, nên mặt đất dần bằng như mặt nước. Nhưng thế chưa phải là phẳng như cánh cửa. Bằng ở đây là bằng như mặt biển, nên mặt muối cong theo Trái Đất. Trên đó vẫn còn những gợn, cao năm xăng-ti-mét và dài khoảng năm ki-lô-mét.
-
-*Nguồn: Adrian Borsa, Bruce Bills và Jean-Bernard Minster, "Modeling the topography of the salar de Uyuni, Bolivia, as an equipotential surface of Earth's gravity field", Journal of Geophysical Research: Solid Earth, 2008.*
-:::
-
-::: links
-**Truyện sau:** 4.4, *Mỗi chỗ một cỗ máy*. Có người có tấm bản đồ có góc, và trên bản đồ có một bánh pho mát.
-
-**Quay lại:** N2 4.2, nơi cái vung bập bênh. Trên khối thạch cao thứ hai, tấm ván nào hợp với cả hai sợi dây thì phải nằm ngang, mà về đông bắc thì khe hở là 35 xăng-ti-mét cho mỗi mét, ở khoảng cách nào cũng thế. Và A1 6.1, nơi cánh cổng giữ hai điều, cộng trước hay cộng sau khi qua cổng đều được. Cánh cửa cũng là một cánh cổng như vậy.
-
-**Bưu thiếp từ ga N7** (Giải tích hàm): *"Oliver thân mến, chỗ chúng tôi có vô số hướng, vậy mà đôi nơi vẫn có tấm ván khít. Khe hở cũng phải thắng khoảng cách, y như chỗ cậu. Chúng tôi chỉ khổ vì mấy cái bản lề. Edmund & Sons, chi nhánh Phòng Rộng."*
-
-**Trong Math3 Handbook:** N2, mục 4.3, định nghĩa `def:total-derivative`, định lý `thm:total-derivative-unique`, và các mệnh đề `prop:tot-directional-linear`, `prop:differentiable-continuous-rn`.
-:::
+*Nguồn: Maurice Fréchet, "Sur la notion de différentielle totale", Nouvelles annales de mathématiques, loạt 4, tập 12 (1912), trang 385 đến 403, Numdam.*

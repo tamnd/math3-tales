@@ -1,236 +1,205 @@
 ---
-title: La đo đường kiểu gì
+title: Con la đo đường kiểu gì
+form: 2
+quote: "Tôi chưa bao giờ cãi nhau với con la. Tôi chỉ có mặt ở đó lúc nó đúng."
+by: "Bà Sevlumma, người vẽ bản đồ"
 ---
 
-::: sofar
-**Chuyện đã qua.** Mọi chuyến hàng đang nằm ở Lán Một và phải đi tiếp đến Lán Ba, nhưng chỉ đi được khi sương mù có lỗ. Mỗi lỗ mở ba tiếng. Mười bốn cây cọc đánh dấu đường đi. Con la chở đủ hàng thì đi được năm đoạn trăm mét, rồi nó đòi cỏ khô. "Vậy mình để cỏ cách đây năm đoạn," Oliver bảo. "Dễ ợt."
+Trên bàn của trạm hải quan có ba tờ tính tiền, và cả ba đều tính cho cùng một con đường.
+
+Tờ thứ nhất là của con quạ đưa thư. Nó bay từ giếng tới trạm và xin tiền công $5$ ô. Tờ thứ hai là của con la đã thồ hành. Con la đi giữa những bức tường đá, mà ở đó chỉ rẽ được sang đông, lên bắc, sang tây hoặc xuống nam. Nó đi $3$ ô sang đông, $4$ ô lên bắc, và xin tiền công $7$ ô. Tờ thứ ba là của hai anh xúc tuyết. Một anh dọn phần đường phía đông, anh kia dọn phần đường phía bắc. Dọn một ô mất một giờ. Họ bắt đầu cùng lúc, và sau $4$ giờ thì cả hai phần đều sạch. Họ xin tiền công $4$ ô.
+
+Viên hải quan có một cuốn sổ, trong đó mỗi con đường được đúng một ô trống để ghi độ dài, mà ông thì hễ thấy ô trống là phải điền. Ông cho mời bà Sevlumma, người vẽ bản đồ ở vùng này. Bà băng qua tuyết tới cùng Alice và Oliver, rồi vắt đôi găng ướt lên cây đèn. Trong ba tờ giấy, tờ nào sai?
+
+## Ba cái thước cho một chuyến đi
+
+Alice đứng về phía con quạ. Người ta đã căng dây dọc con đường ấy, và dây dài $5$ ô. Oliver đứng về phía con la. Cậu bảo con la đã đi bằng chân tới tận nơi, mà ném một sợi dây qua tường thì dễ hơn ném một bao hành.
+
+Hãy xem mỗi bên làm gì với chuyến đi $(3;4)$. Trước hết, số nào có dấu trừ thì bỏ dấu trừ đi. Sau đó
+
+- con la cộng lại: $3+4=7$,
+- con quạ bình phương, cộng, rồi lấy căn: $\sqrt{9+16}=5$,
+- hai anh xúc tuyết lấy số lớn hơn: $4$.
+
+![Hình 1. Cùng một con đường với con quạ, con la và hai anh xúc tuyết. Trước mặt ai cũng là chuyến đi (3; 4).](figs/01-vi.svg)
+
+Cả ba cách đều dùng được cho những bộ số dài hơn. Tổng ấy gọi là **chuẩn 1**, viết là $\lVert\mathbf x\rVert_1$. Số lớn nhất gọi là **chuẩn max**, viết là $\lVert\mathbf x\rVert_\infty$. Độ dài của con quạ là **chuẩn Euclid** trong truyện trước, $\lVert\mathbf x\rVert$. Hai dấu nhỏ $1$ và $\infty$ đến từ cả một họ thước. Mỗi số $p$ từ $1$ trở lên cho một cái thước: nâng từng số trong bộ lên lũy thừa $p$, cộng lại, rồi lấy căn bậc $p$. Với $p=1$ ta có con la, với $p=2$ ta có con quạ. Với $p=10$ con đường dài khoảng $4{,}02$, và $p$ càng lớn thì càng gần với hai anh xúc tuyết.
+
+Vậy có phải muốn đo sao cũng được không? Bà Sevlumma hỏi: cái thước phải làm được những gì thì ta mới được phép gọi câu trả lời của nó là độ dài? Viên hải quan vốn thích quy tắc, liền viết ra ba điều.
+
+1. Đứng yên tại chỗ thì thước báo $0$, còn mọi chuyến đi khác thì thước báo nhiều hơn $0$.
+2. Chuyến đi được nhân với số $c$ thì độ dài được nhân với $\lvert c\rvert$. Lượt về, với $c=-1$, dài bằng lượt đi.
+3. Đường vòng không ngắn hơn: độ dài của $\mathbf x+\mathbf y$ nhiều nhất bằng độ dài của $\mathbf x$ cộng độ dài của $\mathbf y$.
+
+Cái thước nào tuân theo cả ba điều thì được gọi là một **chuẩn**. Thước của con quạ tuân theo đủ ba điều, truyện trước đã chỉ ra như thế. Với con la, chỉ cần xem từng hướng một: $\lvert x+y\rvert$ nhiều nhất là $\lvert x\rvert+\lvert y\rvert$, và cộng mọi hướng lại thì vẫn thế. Với hai anh xúc tuyết, mỗi con số của cả chuyến đi nhiều nhất bằng số lớn nhất của chặng đầu cộng số lớn nhất của chặng sau. Vậy số lớn nhất trong chúng cũng thế.
+
+Vậy cả ba tờ tính tiền đều được đo bằng thước thật thà.
+
+## Hai cái thước nói dối
+
+Oliver thấy thước cũng có thể tự chế được, và trước bữa trưa cậu đã chế xong hai cái.
+
+Cái thứ nhất chỉ đếm số ô phía đông. Dùng rất nhanh. Nhưng từ $(4;2)$ đi thẳng lên bắc tới trạm hải quan thì thước báo $0$, và viên hải quan, người từng đi bộ đúng quãng ấy, nghĩ tới hai đầu gối của mình. Cái thước này phạm điều thứ nhất. Nó không phân biệt được hai nơi khác nhau.
+
+Cái thứ hai là thước của con quạ nhưng bỏ dấu căn. "Lấy căn là khâu khó nhất," Oliver nói, "mà đường dài hơn thì số vẫn lớn hơn." Đúng thế thật. Với cả con đường, thước báo $9+16=25$. Bây giờ ta nghỉ chân ở chính giữa, sau chuyến đi $(1{,}5;2)$. Với mỗi nửa đường, thước báo $2{,}25+4=6{,}25$, và cả hai nửa cộng lại là $12{,}5$.
+
+![Hình 2. Cái thước bỏ dấu căn. Chỉ cần nghỉ chân ở giữa, con đường ngắn đi một nửa, và điều thứ ba bị phạm.](figs/02-vi.svg)
+
+Theo cái thước này, con đường nào cũng ngắn lại nếu giữa đường ta dừng chân. Trong vùng có quán ăn trên ván trượt tên là Đường Tắt, và chủ quán đã mười một năm đi tìm một chỗ mà lối đi qua phòng ăn của ông ngắn hơn đường thẳng. Tình cờ ông đang ngồi ở bàn bên. Ông mua ngay cái thước, chẳng hỏi giá.
+
+Họ thước ban nãy cũng hỏng theo kiểu ấy nếu $p$ nhỏ hơn $1$. Với $p=\frac12$, ta cộng các căn rồi bình phương tổng. Khi đó hai chuyến đi $(1;0)$ và $(0;1)$ mỗi chuyến dài $1$. Ghép cả hai lại là chuyến đi $(1;1)$, mà với chuyến này thước báo $(1+1)^2=4$. Thế thì đi vòng qua góc chỉ tốn $1+1=2$, ngắn hơn cả đi thẳng. Vì vậy $p$ phải từ $1$ trở lên.
+
+## Cách đây không quá một ô
+
+Làm sao cho thấy cả một cái thước trên một tờ giấy? Hãy đứng ở $(0;0)$ và đánh dấu mọi nơi cách đây nhiều nhất là $1$.
+
+| Nơi | Con la | Con quạ | Hai anh xúc tuyết |
+|---|---:|---:|---:|
+| $(1;0)$ | $1$ | $1$ | $1$ |
+| $(0{,}6;0{,}8)$ | $1{,}4$ | $1$ | $0{,}8$ |
+| $(0{,}5;0{,}5)$ | $1$ | khoảng $0{,}71$ | $0{,}5$ |
+| $(1;1)$ | $2$ | khoảng $1{,}41$ | $1$ |
+
+Với con quạ, những nơi ấy lấp đầy một hình tròn. Với con la, chúng lấp đầy một hình vuông đứng trên một đỉnh. Chẳng hạn giữa đông và bắc, mép của nó gồm những nơi có $x+y=1$, và đó là đoạn thẳng từ $(1;0)$ tới $(0;1)$. Với hai anh xúc tuyết, cả hai số đều được phép lớn tới $1$, và hình vuông nằm ngay ngắn. Hình này được gọi là **hình cầu đơn vị** của chuẩn, dù nó có góc nhọn đi nữa.
+
+![Hình 3. Mọi nơi cách đây không quá một ô, theo con la, con quạ và hai anh xúc tuyết. Bốn nơi được đánh dấu là bốn nơi trong bảng; vòng rỗng là nơi quá xa.](figs/03-vi.svg)
+
+::: {.verse}
+**Ba tờ tính tiền**
+
+| Quạ bay, đếm được có năm,
+| La đi đếm bảy, chẳng nhầm bước chân.
+| Hai anh xúc tuyết phân trần:
+| "Bốn giờ là sạch tuyết gần tuyết xa."
+| Mỗi bên lấy bút vẽ ra
+| Chỗ nào trong một ô là tới nơi.
+| Quạ tròn, tròn quá đi thôi,
+| La vuông mà cứ đứng ngồi chông chênh.
+| Hai anh vẽ chiếc vuông xinh.
+| Viên quan mở sổ, một mình kẻ ô.
 :::
 
-Chín giờ sáng thứ Tư, khói đứng trên các mái nhà như một hàng bút chì.
+Trên hình có thể nhìn ra các quy tắc. Theo điều thứ hai, hình trông từ phía bên kia cũng y như vậy: có nơi $\mathbf x$ thì cũng có $-\mathbf x$. Theo điều thứ ba, hình không có chỗ lõm. Nếu hai nơi cách đây nhiều nhất là $1$, thì nơi chính giữa chúng cách đây nhiều nhất là $\frac12+\frac12=1$. Chia theo $\frac13$ và $\frac23$, hay theo phần nào khác, thì cũng vậy, nên cả đoạn thẳng nối hai nơi đều thuộc về hình. Một hình như thế gọi là **hình lồi**. Ngôi sao không phải hình lồi, và không cái thước thật thà nào có hình ngôi sao.
 
-"Có lỗ!" Sevlumma gọi, và khắp làng các cửa sập bật tung.
+Trong không gian có ba con số, và cũng ba cách tính ấy cho ta ba khối đặc.
 
-Cứ như có ai vừa lau sạch một ô cửa sổ. Có bầu trời. Có mặt trời, có núi, mà núi vẫn đứng đó suốt từ bao giờ, ngay sát bên, không nói một tiếng. Alice đếm được mười bốn cây cọc chạy xa dần trên tuyết, cây sau nhỏ hơn cây trước.
+![Hình 4. Những nơi cách đây không quá một trong không gian: khối tám mặt cho tổng, khối cầu cho con quạ, khối lập phương cho số lớn nhất.](figs/04-vi.svg)
 
-"Ba tiếng," Sevlumma nói. "Không ngắm cảnh. Ngắm cảnh tính tiền riêng."
+Vậy nên lấy thước nào? Hãy hỏi xem con số ấy dùng để làm gì.
 
-Mọi thứ đã chuẩn bị xong. Hai người dọn tuyết sẽ dọn đoạn đầu. Có Lẽ sẽ chở chuyến thứ nhất, một trăm ki-lô-gam bản đồ, đồ hộp và dây thừng. Mùa hè Barsev có bốn mươi con la, nhưng tháng Ba thì chỉ có mỗi nó. Những con kia ở dưới thung lũng, và cũng chẳng hỏi thăm nó câu nào.
+| Thước | Trả lời câu hỏi | Nên dùng khi |
+|---|---|---|
+| Tổng | Tất cả là bao nhiêu? | Phần nào cũng phải trả tiền, như hàng của bốn con la |
+| Euclid | Sợi dây dài bao nhiêu? | Không hướng nào đặc biệt hơn hướng nào |
+| Số lớn nhất | Chỗ tệ nhất tệ đến đâu? | Từng phần một phải nằm trong mức cho phép |
 
-Còn Oliver thì đã để sẵn cỏ khô.
+Giả sử bà Sevlumma kẻ lại các đường trên bản đồ, sao cho "phía đông" mới chạy dọc con đường. Khi đó chuyến đi $(3;4)$ có hai con số mới là $(5;0)$, và từ hai số này cả ba cái thước đều nói $5$. Con quạ trước đây cũng nói $5$. Còn con la trước đây nói $7$, và bây giờ nó vẫn phải đi $7$ ô, vì tường cũ còn nguyên chỗ cũ. Số $5$ chỉ đúng với nó nếu các bức tường chạy dọc theo những đường mới. Trong ba cái thước, chỉ thước của con quạ là cho cùng một số dù ta kẻ các đường ấy thế nào.
 
-Cậu làm việc đó từ sáng sớm, với cái xe trượt của Barsev và một sợi dây dài, và cậu rất hãnh diện. Cả cánh đồng trắng chỉ có một chỗ khô ráo, dưới một tảng đá lớn chìa ra như mái hiên. Tảng đá cách lán bốn đoạn về đông và ba đoạn về bắc. Bốn với ba thì Oliver còn chẳng cần đến sợi dây.
+## Cãi nhau được đến đâu?
 
-$$\sqrt{4^2+3^2}=5$$
+Ba cái thước nói ba con số khác nhau, nhưng ba số ấy không cách nhau quá xa. Viên hải quan viết ba con số thành một hàng, sau cùng thêm hai lần số nhỏ nhất:
 
-"Năm đoạn," cậu nói. "Không sai một mét."
+$$4\le5\le7\le2\cdot4.$$
 
-## Hai cái xẻng cùng một lúc
+Với mọi bộ $n$ số $\mathbf x$, ta đều có
 
-Con đường đến tảng đá do người xưa làm, mà người xưa thì hiểu tính la. Trước hết là một dải bậc thềm chạy về đông, phẳng như mặt bàn. Rồi một con dốc đi lên phía bắc. Ở đây chẳng ai chở hàng mà đi chéo qua sườn núi. Hàng sẽ thích đi xuống hơn.
+$$\lVert\mathbf x\rVert_\infty\le\lVert\mathbf x\rVert\le\lVert\mathbf x\rVert_1\le n\,\lVert\mathbf x\rVert_\infty.$$
 
-Người dọn tuyết thứ nhất nhận dải bậc thềm, vì ông chỉ dọn theo chiều ngang. Người thứ hai đi giày tuyết chạy trước đến con dốc, vì ông chỉ dọn theo chiều dọc. Mỗi người mất một khắc cho một đoạn.
+Thứ nhất, bình phương của số lớn nhất là một trong các bình phương nằm dưới dấu căn của con quạ. Thứ hai, đem tổng của con la bình phương lên thì được đủ các bình phương của con quạ, lại thêm những tích không nhỏ hơn $0$. Thứ ba, mỗi số trong $n$ số nhiều nhất bằng số lớn nhất.
 
-"Bậc thềm bốn đoạn, dốc ba đoạn, thế là bảy khắc," Oliver nói. Mặt cậu hơi tái. "Gần hai tiếng rồi còn gì!"
+![Hình 5. Hình vuông của con la nằm trong hình tròn của con quạ, hình tròn nằm trong hình vuông ngay ngắn, và hình này nằm trong hình vuông của con la ứng với những nơi cách đây không quá hai.](figs/05-vi.svg)
 
-Vậy mà mới *một* tiếng, cả hai đã ngồi trên cán xẻng.
+Ở đây hình này nằm gọn trong hình kia. Hai anh xúc tuyết nói con số nhỏ nhất, vậy mà hình vuông của họ lại to hơn hình tròn. Phải thế mới đúng: thước nào báo số nhỏ thì cho ta đi được xa hơn trước khi nó báo $1$. Đi thẳng về hướng đông bắc, hai anh xúc tuyết cho ta đi tới $(1;1)$. Con la thì mới tới $(0{,}5;0{,}5)$ đã báo $1$ rồi.
 
-"Ông ấy ba khắc là xong," người thứ nhất nói. "Rồi ông ấy đợi tôi."
+Bây giờ giả sử có người đi mỗi lúc một gần trạm hải quan hơn. Đây là những chuyến đi còn lại trước mặt người ấy:
 
-"Tôi lúc nào chẳng đợi ông ấy," người thứ hai nói. "Không thì ông ấy đợi tôi."
+| Còn phải đi | Hai anh xúc tuyết | Con quạ | Con la |
+|---|---:|---:|---:|
+| $(3;4)$ | $4$ | $5$ | $7$ |
+| $(1;1)$ | $1$ | khoảng $1{,}41$ | $2$ |
+| $(0{,}5;0)$ | $0{,}5$ | $0{,}5$ | $0{,}5$ |
+| $(0{,}1;0{,}1)$ | $0{,}1$ | khoảng $0{,}14$ | $0{,}2$ |
 
-"Hai bác làm cùng một lúc," Oliver nói. "Thế thì đâu có phải cộng. Chỉ cần xem ai nhiều hơn thôi." Cậu thích điều đó. Hôm nay mọi việc trôi chảy.
+Nếu một cột tiến về $0$ thì hai cột kia cũng phải tiến về $0$, vì số ở cột này nhiều nhất gấp đôi số ở cột khác. Vậy hỏi "còn bao xa" thì ba cái thước có thể trả lời khác nhau, nhưng thế nào là "mỗi lúc một gần" thì cả ba cùng thấy như nhau. Ai muốn chứng tỏ điều đó thì cứ lấy cái thước nào dễ tính nhất.
 
-Mười giờ, Có Lẽ lên đường. Barsev đi trước mặt nó và hát. Alice đi bên cạnh. Oliver đã chạy băng qua tuyết từ trước, thẳng đến tảng đá. Cậu ngồi trên bó cỏ và vẫy tay.
+Điều này không chỉ đúng cho ba cái thước. Với hai chuẩn bất kỳ trên $\mathbb R^n$, tức là trên các bộ $n$ số, có một số $C$ sao cho chuẩn này không bao giờ quá $C$ lần chuẩn kia, và ngược lại. Ta gọi hai chuẩn như thế là **tương đương**. Một nửa điều này ta tự thấy được. Gọi một chuẩn là $N$, và đi tới $\mathbf x$ từng hướng một. Theo điều thứ hai và thứ ba, $N(\mathbf x)$ nhiều nhất là $\lvert x_1\rvert N(\mathbf e_1)+\dots+\lvert x_n\rvert N(\mathbf e_n)$, trong đó $\mathbf e_1$ là chuyến đi có số $1$ ở vị trí đầu và số $0$ ở các vị trí khác, rồi cứ thế tiếp tục. Vậy không chuẩn nào lớn hơn một số lần cố định chuẩn của con la. Còn việc nó cũng không thể nhỏ tùy ý so với chuẩn của con la thì ở đây ta tạm tin. Phép chứng minh có trong cuốn sổ tay toán.
 
-![Hình 1. Ba kiểu đi đến tảng đá. Quạ bay 5, la đi 4 rồi 3, còn hai người dọn tuyết làm cả hai đoạn cùng một lúc.](figs/3-ways.svg)
+Số $C$ phụ thuộc vào $n$. Nếu một nghìn con la mỗi con chở thêm một bao, thì số lớn nhất là $1$, chuẩn Euclid khoảng $31{,}6$, còn tổng là $1000$.
 
-Có Lẽ đi hết bậc thềm rồi mới lên dốc, bước nào cũng như bước nào. Nó đi năm đoạn, và không thêm một mét. Cỏ nằm ở tảng đá, bốn về đông và ba về bắc. Nó dừng ở đâu? Bạn hãy nghĩ đã, rồi hẵng đi tiếp cùng nó.
+Nếu có vô số hướng thì sao? Hãy nghĩ tới lớp tuyết dọc theo một bức tường. Đo độ cao ở bốn chỗ thì được một bộ bốn số, đo ở một trăm chỗ thì được một bộ một trăm số. Muốn biết độ cao ở mọi chỗ thì bộ số ấy dài vô tận.
 
-## Cuộc tranh luận
+Giả sử tại điểm $x$, với $x$ từ $0$ đến $1$, tuyết cao $x^k$. Chỗ cao nhất luôn là $1$. Toàn bộ lượng tuyết, tức là diện tích dưới đường cong, là $\frac1{k+1}$: với $k=1$ là $\frac12$, với $k=4$ là $\frac15$, với $k=20$ là $\frac1{21}$. (Các diện tích này ở đây ta tạm tin.) Vậy cái thước "toàn bộ lượng tuyết" báo số mỗi lúc một nhỏ, muốn nhỏ bao nhiêu cũng được, còn cái thước "chỗ cao nhất" lần nào cũng báo $1$. Không số $C$ nào dùng được cho hai cái thước này.
 
-Alice đếm suốt dọc đường. Trên bậc thềm thì dễ, vì cứ hết một đoạn lại có một cái cọc của người dọn tuyết. Một. Hai. Ba. Bốn. Rồi đến chỗ rẽ, và con dốc. Năm.
+![Hình 6. Ba đụn tuyết cao bằng nhau. Lượng tuyết trong đó mỗi lúc một ít.](figs/06-vi.svg)
 
-Có Lẽ dừng lại.
+## Con đường đã đi
 
-Nó nhìn tuyết bên trái, rồi nhìn tuyết bên phải. Rồi nó ngồi xuống, như chó ngồi, lưng vẫn mang một trăm ki-lô-gam.
+![Hình 7. Từ ba tờ tính tiền tới một ý nghĩa chung của chữ gần. Câu hỏi "con số này để làm gì?" chọn ra cái thước.](figs/07-vi.svg)
 
-"Nó làm gì thế?" Oliver gọi từ trên xuống.
+Viên hải quan kẻ thêm hai ô trống vào sổ và trả tiền cho cả ba. Bên dưới tờ thứ ba, tờ giấy hơi ẩm, giáo sư Abel viết:
 
-"Nó ngồi!" Alice gọi lên.
+::: {.verse}
+**Cái thước thật thà**
 
-"Sao lại ngồi? Cỏ ở *đây* cơ mà! Có năm đoạn!" Cậu ôm một ôm cỏ giơ lên cho nó thấy. Có Lẽ nhìn, vẻ quan tâm. Rồi nó quay đi, như người ta quay đi khỏi một cửa hàng đã đóng cửa.
-
-Oliver chạy xuống dốc, hai trăm mét, vừa thở hổn hển vừa đúng. Cậu mang theo sợi dây. "Nhìn đây này," cậu nói với con la. Đúng là cậu nói với con la. "Từ lán đến đây là bốn ngang, một dọc. Tức là căn của mười bảy. Bốn phẩy một! Mày mới đi được *bốn phẩy một*. Mày còn gần một đoạn nữa!"
-
-Có Lẽ quay một bên tai.
-
-"Nó bảo năm," Barsev nói. "Nó đếm giỏi lắm."
-
-"Nó đếm *sai*! Bốn bình phương, một bình phương..." Cậu vẽ lên tuyết. Cậu vẽ cả góc vuông, cả hai hình vuông, vẽ rất ngay ngắn. Cậu căng dây đo lại lần nữa, từ lán đến con la, chéo thẳng qua sườn núi, chỗ tuyết sâu lút đầu ngựa. Rồi cậu giảng lại cho nó, to hơn. Barsev rút tẩu ra khỏi miệng rồi lại ngậm vào. Mặt trời vẫn đi trên trời, vì chẳng ai bảo nó đợi.
-
-![Hình 2. Có Lẽ đã đi năm đoạn và ngồi xuống. Cỏ còn cách hai đoạn nữa. Oliver giảng cho nó rằng mới có bốn phẩy một.](figs/3-sits.svg)
-
-"Anh Oliver," Alice nói. Cô gọi đến lần thứ ba rồi. "Bốn với một là *năm*."
-
-"Nhưng đường thẳng thì..."
-
-"Nó có *đi* đường thẳng đâu. Cả đời nó chưa đi đường thẳng bao giờ. Nó đi ngang, rồi nó đi lên, và mét nào của cả hai đoạn nó cũng phải đi. Với nó, tảng đá không ở năm. Tảng đá ở bảy."
-
-Oliver nhìn dải bậc thềm. Cậu nhìn con dốc. Cậu nhìn cái tam giác của mình trên tuyết, nó chẳng sai chỗ nào, chỉ có điều chưa con la nào đi trên đó.
-
-"Bảy," cậu nói. Rồi thật khẽ: "Mấy giờ rồi?"
-
-Mười một rưỡi.
-
-Họ chạy. Cả ba ôm cỏ chạy xuống, cỏ chui vào cổ áo, chui vào tai. Có Lẽ ăn. Nó ăn đàng hoàng, kỹ lưỡng, từng cọng một, như la vẫn ăn, và chẳng có bài hát nào làm cho nhanh hơn được. Alice thấy trước tiên. Ở phía bắc, cây cọc cuối cùng đã biến mất. Rồi đến cây áp cuối.
-
-"Quay về," Barsev nói. "Lúc còn nhìn thấy bậc thềm."
-
-Mười hai giờ, họ lại đứng ở Lán Một, với đúng một trăm ki-lô-gam ấy. Cửa sổ đã khép. Không có núi nào cả, và chưa từng có. Lán Ba vẫn chẳng có gì, đến một hộp cá cũng không.
-
-Không ai giận Oliver. Thế mới là tệ nhất.
-
-## Ba cái hình trên tuyết
-
-Buổi tối, cậu ngồi ở sân ga, trên bậc lên xuống của đầu máy. Có Lẽ đi ngang qua trên đường về chuồng, và nó dừng lại bên cậu. Nó thơm mùi cỏ khô.
-
-"Tao đo đúng mà," cậu bảo nó. "Thế mà vẫn sai."
-
-"Anh đo đúng cho quạ," Alice nói. Cô mang đến cây đèn và một cái que, và cô không tìm cách an ủi cậu, thế là tử tế. Cô đang bận. "Em muốn biết điều này. Tất cả những chỗ mà Có Lẽ đi đến được sau một bữa ăn. *Tất cả*, không riêng gì tảng đá. Chúng làm thành hình gì?"
-
-Cô chấm một chấm trên tuyết. Đó là cái lán. Đi về đông thì xa nhất là năm ô, về bắc năm ô, về tây và về nam cũng thế. "Còn ở giữa? Bốn với một. Ba với hai. Hai với ba." Mỗi chỗ cô ấn một cái lỗ. Chúng xếp thành một đường thẳng.
-
-"Không phải vòng tròn," Oliver nói, dù cậu không định nói gì.
-
-"Không. Là hình vuông đứng bằng góc." Cô vẽ nó ra. "Còn của anh là vòng tròn. Mọi chỗ mà quạ bảo là năm." Cô vẽ vòng tròn bao quanh, và nó chạm vào bốn cái góc. "Còn hai bác dọn tuyết?"
-
-Oliver cầm lấy cái que. Cậu không nhịn được. "Hai bác ấy thì chỉ tính đoạn nào dài hơn," cậu chậm rãi nói. "Vậy năm với năm vẫn là năm. Năm với hai cũng thế. Vậy chỗ này đi thẳng lên, chỗ kia đi thẳng ngang..." Đó là một hình vuông to, nằm ngay ngắn, và vòng tròn lọt vừa khít bên trong.
-
-Họ cùng nhìn. Một hình vuông đứng bằng góc, trong một vòng tròn, trong một hình vuông, tất cả chung một chấm ở giữa, và hình nào cũng là "cách lán năm đoạn".
-
-![Hình 3. Mọi chỗ cách lán năm đoạn: với con la là hình trong cùng, với con quạ là vòng tròn, với hai người dọn tuyết là hình vuông ngoài cùng.](figs/3-shapes.svg)
-
-"Hình nào mới đúng?" Oliver hỏi.
-
-"Tôi cũng muốn biết đây," giáo sư nói. Ông đi dép trong nhà ra đây và đang đứng một chân, vì chiếc dép kia còn nằm trong tuyết. "Ai hỏi thế?"
-
-"Cháu ạ."
-
-"Vậy thì là vòng tròn. Nếu con la hỏi thì là hình kia. *Năm đoạn* chưa phải là câu trả lời, chừng nào chưa biết ai đi."
-
-::: {.play #hay-bale}
-![](figs/play-still.svg)
-
-**Bó cỏ khô.** Cái lán ở chính giữa. Bạn đẩy bó cỏ qua các ô và đọc ba con số: của con la, của con quạ và của hai người dọn tuyết. Có bốn việc, và cứ xong một việc trong ba việc đầu thì bạn thấy hiện ra một hình. Nếu chơi trên giấy, bạn lấy giấy kẻ ô và ba cây bút màu, rồi đánh dấu mọi chỗ cách năm đoạn.
+| Đứng yên, thước báo số không,
+| Rời chân một bước, số trông khác liền.
+| Xa đôi thì trả đôi tiền,
+| Lượt về cũng vậy, chẳng phiền hỏi nhau.
+| Đường vòng có ngắn hơn đâu,
+| Nếu không, quán nọ từ lâu đã giàu.
+| Ba thầy cãi trước cãi sau,
+| Càng gần tới cửa, càng mau làm hòa.
 :::
 
-"Nhưng thế thì khổ quá," lát sau Oliver nói. "Vậy là chẳng ai nói được chữ 'gần' nữa. Gần với người này thì lại xa với người kia."
-
-"Có chắc không?" Alice hỏi. Cô vẽ thêm một hình vuông nhỏ, mỗi cạnh chỉ cách cái chấm hai đoạn rưỡi. Nó lọt vào trong hình của con la, góc chạm cạnh. "Anh xem. Nếu nhiều nhất là hai rưỡi ngang và nhiều nhất là hai rưỡi dọc, thì nó đến được. Đi kiểu gì cũng đến. Hai bác dọn tuyết nói hai rưỡi thì con la nói nhiều nhất là năm. Không bao giờ quá gấp đôi."
-
-"Mà cũng không bao giờ ít hơn hai bác ấy," Oliver nói. Cậu ngồi thẳng dậy. "Gần với hai bác ấy thì cũng gần với con la. Chỉ cần lại gần *gấp đôi* thôi! Còn con quạ thì lúc nào cũng ở giữa."
-
-![Hình 4. Hình vuông nhỏ nằm trong hình của con la, hình của con la nằm trong vòng tròn, vòng tròn nằm trong hình vuông to.](figs/3-nested.svg)
-
-Sevlumma đứng nghe từ nãy ở cửa sập. "Vậy là có một điều ta hỏi được mà không cần nói ai đếm," bà nói.
-
-"Điều gì ạ?"
-
-"Rằng có ai đang *về đến nơi* không."
-
-Đúng lúc ấy đồng hồ điểm năm giờ. Có Lẽ vểnh cả hai tai và đi về nhà. Người ta nhìn thấy nó rất lâu dưới những ngọn đèn, dọc theo sân ga rồi lên chuồng: còn ba với hai người dọn tuyết, gần bốn với con quạ, còn năm với chính nó. Rồi hai, rồi một. Và khi nó đến chuồng thì với ai nó cũng đã đến nơi.
+Có ai đó đã đặt đĩa súp lên bản đồ của bà Sevlumma, tấm bản đồ bằng vải, và bây giờ trên đó có một vết tròn. Bà đem về nhà giặt. Vải ướt phơi trên dây thì bị kéo lệch sang một bên, và mọi mũi tên trên đó cũng bị kéo theo. Một cú kéo như thế có thể làm một mũi tên dài thêm bao nhiêu?
 
 ## Bí mật toán học
 
-**Chuẩn** là một cách gán độ dài cho mỗi bước $x$ trong $\mathbb R^n$. Có rất nhiều chuẩn, và chuẩn nào cũng phải giữ ba luật:
+> **Chuẩn** trên $\mathbb R^n$: một quy tắc $N$ cho mỗi bộ số $\mathbf x$ một con số, sao cho với mọi $\mathbf x$, $\mathbf y$ và mọi số $c$
+>
+> 1. $N(\mathbf x)\ge0$, và $N(\mathbf x)=0$ chỉ khi $\mathbf x=\mathbf 0$;
+> 2. $N(c\,\mathbf x)=\lvert c\rvert\,N(\mathbf x)$;
+> 3. $N(\mathbf x+\mathbf y)\le N(\mathbf x)+N(\mathbf y)$ (bất đẳng thức tam giác).
+>
+> Khoảng cách giữa $\mathbf p$ và $\mathbf q$ theo chuẩn này là $N(\mathbf q-\mathbf p)$.
+>
+> **Chuẩn 1:** $\lVert\mathbf x\rVert_1=\lvert x_1\rvert+\dots+\lvert x_n\rvert$. **Chuẩn max:** $\lVert\mathbf x\rVert_\infty=\max(\lvert x_1\rvert,\dots,\lvert x_n\rvert)$.
+>
+> **Hình cầu đơn vị** của $N$: tập hợp mọi $\mathbf x$ có $N(\mathbf x)\le1$.
+>
+> **So sánh:** $\lVert\mathbf x\rVert_\infty\le\lVert\mathbf x\rVert\le\lVert\mathbf x\rVert_1\le n\,\lVert\mathbf x\rVert_\infty$.
+>
+> **Mọi chuẩn trên $\mathbb R^n$ đều tương đương:** với hai chuẩn $N$ và $M$ có các số $c>0$ và $C>0$ sao cho $c\,M(\mathbf x)\le N(\mathbf x)\le C\,M(\mathbf x)$ với mọi $\mathbf x$.
 
-1. Chỉ bước không đi đâu cả mới có độ dài bằng không. Mọi bước khác đều dài hơn không.
-2. Bước gấp đôi thì dài gấp đôi, và đường về dài bằng đường đi.
-3. Đường vòng không bao giờ ngắn hơn: $\lVert x+y\rVert\le\lVert x\rVert+\lVert y\rVert$.
+Hai vạch trong $\lvert c\rvert$ là giá trị tuyệt đối, tức là bỏ dấu trừ, còn $\max$ nghĩa là "số lớn nhất trong". Dấu $\infty$ đọc là "vô cực". Ở dòng cuối, hai số $c$ và $C$ không phụ thuộc vào $\mathbf x$, nhưng có thể phụ thuộc vào hai chuẩn và vào $n$.
 
-Hôm nay trên tuyết có ba chuẩn. Với bước $x=(x_1,\dots,x_n)$, chúng là
+## Sổ tay của Alice
 
-| ai | tên | luật | $(4,3)$ |
-|---|---|---|---|
-| con la | $\lVert x\rVert_1$ | $\lvert x_1\rvert+\dots+\lvert x_n\rvert$ | 7 |
-| con quạ | $\lVert x\rVert$ | $\sqrt{x_1^2+\dots+x_n^2}$ | 5 |
-| hai người dọn tuyết | $\lVert x\rVert_\infty$ | số lớn nhất trong các $\lvert x_i\rvert$ | 4 |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chuẩn | Ba tờ tính tiền cho một con đường | Đo bằng cái thước tuân theo ba quy tắc |
+| Cái thước nói dối | Chủ quán mua cái thước bỏ dấu căn | Hiểu mỗi quy tắc để làm gì |
+| Hình cầu đơn vị | Hình tròn, hình vuông đứng trên đỉnh, hình vuông ngay ngắn | Nhìn cả một chuẩn trong một lần |
+| So sánh các chuẩn | Hình này nằm trong hình kia | Biết rằng chữ "mỗi lúc một gần" có chung một nghĩa |
+| Chuẩn tương đương | Ba cột cùng tiến về $0$ | Chọn chuẩn nào làm cho việc ngắn lại |
+| Vô số hướng | Đụn tuyết mỏng dần mà vẫn cao | Biết định lý dừng ở đâu |
 
-Chúng luôn đứng theo cùng một thứ tự, và trong mặt phẳng thì số đầu nhiều nhất gấp đôi số cuối:
+## Thử nghĩ xem
 
-$$\lVert x\rVert_\infty\le\lVert x\rVert\le\lVert x\rVert_1\le2\,\lVert x\rVert_\infty$$
+1. Hãy đo $(2;-1;0;2)$ bằng ba cái thước và thử lại phép so sánh.
+2. Trên một sườn dốc, một bước sang đông tốn sức gấp đôi một bước lên bắc, và hai người chia việc như hai anh xúc tuyết. Vậy cái thước là số lớn hơn trong hai số $2\lvert x\rvert$ và $\lvert y\rvert$. Đó có phải một chuẩn không, và hình cầu đơn vị của nó trông thế nào?
+3. Có chuyến đi nào mà con la, con quạ và hai anh xúc tuyết cùng nói một con số không?
 
-Với $n$ con số thì số 2 đổi thành $n$. Hai chuẩn kìm giữ nhau bằng những hệ số cố định như vậy gọi là **tương đương**. Và đây là tin vui cho mọi kẻ đi đường: trên $\mathbb R^n$, *hai chuẩn bất kỳ* đều tương đương, kể cả những chuẩn chưa ai nghĩ ra. Vậy các con số có thể khác nhau. Nhưng nếu với một chuẩn, có thứ gì cứ lại gần mãi cho đến khi chẳng còn khoảng cách nào, thì với mọi chuẩn đều như thế.
-
-## Thử tại nhà: vua đi dạo
-
-Bạn đặt quân vua vào một góc bàn cờ vua. Nó được đi một ô theo hướng nào cũng được, cả đi chéo. Nó cần mấy nước để đến góc ngay bên cạnh? Và mấy nước để đến góc đối diện, chéo qua cả bàn cờ?
-
-Cả hai lần đều là bảy. Vua đo đường như hai người dọn tuyết: ngang và dọc làm cùng một lúc, chỉ tính đoạn dài hơn. Không có bàn cờ thì bạn dùng gạch lát sàn. Rồi thử với một người bạn không được bước chéo. Người ấy là con la và cần 14 bước.
-
-## Câu đố
-
-1. Bước đến giếng là hai về tây, một về nam, tức là $(-2,-1)$. Con la, con quạ và hai người dọn tuyết nói gì?
-2. Ở những chỗ nào thì cả ba nói cùng một số?
-3. Edmund bán một cái thước dây chỉ đo theo hướng đông tây. "Một con số, khỏi rắc rối," ông bảo. Nó phạm luật nào trong ba luật?
-
-::: answers
-**1.** Con la nói 3, con quạ nói $\sqrt5\approx2{,}24$, hai người dọn tuyết nói 2. **2.** Ở những chỗ nằm đúng hướng đông, bắc, tây hoặc nam, vì khi ấy một trong hai con số là không. **3.** Luật thứ nhất. Chuồng la nằm đúng hướng bắc, và thước nói là không. Theo cái thước ấy thì bạn đã về đến nơi, mà bạn vẫn rét.
+::: {.answers}
+**Lời giải.** 1. Số lớn nhất là $2$, chuẩn Euclid là $\sqrt{4+1+0+4}=3$, tổng là $5$. Đúng là $2\le3\le5\le4\cdot2$. 2. Phải. Đó là cái thước của hai anh xúc tuyết sau khi nhân đôi số thứ nhất, và việc nhân đôi không làm hỏng quy tắc nào. Hình cầu đơn vị là hình chữ nhật ngay ngắn, từ $-\frac12$ đến $\frac12$ theo hướng đông và từ $-1$ đến $1$ theo hướng bắc. 3. Có, mọi chuyến đi thẳng về đông, tây, nam hoặc bắc, chẳng hạn $(0;4)$. Hễ có hai số khác $0$ thì tổng đã lớn hơn số lớn nhất.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Con la thật mệt theo cách rắc rối hơn. Đi lên tốn sức hơn đi ngang, nên hình của nó sẽ dẹt hơn hình trên tuyết. Nếu một mét dốc lúc nào cũng tính như nhau, chẳng hạn gấp đôi, thì đó vẫn là một chuẩn. Nhưng nếu đi lên tốn hơn đi xuống, thì đường đi lại dài hơn đường về, và luật thứ hai bị phạm.
+**Khoảng cách là gì?** Trong luận án năm 1906 ở Paris, Maurice Fréchet tìm xem mọi ý niệm về khoảng cách có điểm gì chung. Ông muốn nói về điểm, về đường cong và về hàm số bằng cùng một lời, nên ông chỉ đòi khoảng cách tuân theo vài quy tắc. Tên "không gian metric" cho một tập hợp như thế không phải do ông đặt mà đến từ Felix Hausdorff sau này. Những điều viên hải quan viết vào sổ trong truyện cũng là một danh sách thuộc loại ấy.
 
-Lại có những thế giới mà chữ "gần" đúng là tùy ở người đo. Ở đó mỗi thứ không có hai con số mà có vô số, như cả một bài hát. Ở đó số 2 đổi thành $n$, và cái $n$ ấy không bao giờ dừng.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Maurice René Fréchet", MacTutor History of Mathematics.*
 
-## Trên bến tàu
+**Những hình không có chỗ lõm.** Từ khoảng năm 1890, Hermann Minkowski dùng hình để trả lời những câu hỏi về số nguyên, và ông gọi việc ấy là hình học của các số. Phần đầu cuốn sách của ông về đề tài này ra mắt năm 1896. Từ đó ông đi tới chỗ nghiên cứu những khối không có chỗ lõm vì chính chúng. Trong truyện này, đó là những khối gồm mọi nơi "cách đây không quá một ô".
 
-Barsev từ chuồng quay lại, ngồi xuống cạnh Oliver trên bậc đầu máy, thế là cái bậc thành ra chật. Ông không nói là không sao đâu. Ông hát, miệng vẫn ngậm tẩu. Đó là bài hát cho những ngày như hôm nay.
-
-::: verse
-| Quạ bay đến tảng đá kia là năm,
-| bốn chân đi mỏi thì bảy mới vừa.
-| Hai người hai xẻng, một dọc một ngang,
-| cùng xúc một lượt, bốn là đủ chưa.
-:::
-
-"Có một cái tời," rồi ông nói.
-
-"Tời gì ạ?"
-
-"Tời cũ. Dây thừng vắt qua bánh xe, từ đây lên Lán Ba. Sương mù nó vẫn chạy. Ban đêm nó vẫn chạy. Nó không ăn cỏ." Ông nhìn vào cái tẩu. "Từ hồi đứt dây đến giờ không ai dùng nữa."
-
-"Sao dây lại đứt ạ?" Oliver hỏi.
-
-"Tại có người đã tính toán," Barsev nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đó là ai? · Hermann Minkowski**
-
-Năm 1881, Viện Hàn lâm ở Paris treo giải cho một câu hỏi về tổng của năm số chính phương. Viện không biết rằng Henry Smith đã tìm ra câu trả lời từ trước. Một sinh viên mười tám tuổi gửi đến lời giải của riêng mình. Đó là Hermann Minkowski. Ngày 2 tháng 4 năm 1883, giải được chia cho cả hai, một người vừa bắt đầu sự nghiệp, một người đã ở cuối đường. Từ năm 1890, Minkowski dùng hình khối để tìm ra những điều về số nguyên. Ông gọi đó là hình học của các số. Từ đó nảy ra ngành nghiên cứu các vật lồi, tức là những hình không có chỗ lõm.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Hermann Minkowski", MacTutor.*
-:::
-
-::: card
-**Đến mà xem · Quân vua của Richard Réti**
-
-Bạn đặt bốn quân lên bàn cờ vua: vua trắng ở h8, một tốt trắng ở c6, vua đen ở a6, một tốt đen ở h5. Trắng đi trước. Tốt đen chạy mất, và vua trắng đến không kịp. Nếu chạy thẳng theo nó, vua trắng thua. Nhưng vua đi chéo, đến g7 rồi đến f6. Với quân vua thì đi thế cũng nhanh y như vậy, mà mỗi bước lại gần tốt của mình thêm một chút. Đen không chặn được cả hai việc. Ván cờ hòa. Réti đưa ra thế cờ này năm 1921.
-
-*Nguồn: "The Reti Manoeuvre: One King, Two Jobs", ChessEndings, 2026.*
-:::
-
-::: links
-**Truyện sau:** 1.4, *Kéo dài nhất là bao nhiêu*. Một cái tời cũ, ba sợi dây thừng, và một chuyến hàng cứ đung đưa.
-
-**Quay lại:** 1.2, *Cạnh thứ ba chẳng bao giờ dài hơn*. Ở đó đường thẳng là ngắn nhất. Điều ấy vẫn đúng. Có điều không phải ai cũng đi được đường thẳng.
-
-**Bưu thiếp từ ga N5** (Mặt Phẳng của Những Con Số Biết Quay): *"Oliver thân mến, ở đây chúng tôi cũng phải nói chữ 'gần' suốt ngày. Chúng tôi đã thử với hình tròn và với hình vuông. Cái gì lại gần theo hình này thì cũng lại gần theo hình kia. Giờ chúng tôi dùng hình nào vẽ rẻ hơn. Edmund & Sons, chi nhánh Một Phần Tư Vòng."*
-
-**Trong Math3 Handbook:** N2, mục 1.3, định nghĩa `def:rn-norm`, `def:max-norm` và `def:equivalent-norms`, mệnh đề `prop:rn-norm-inequalities`, định lý `thm:norms-equivalent`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Hermann Minkowski", MacTutor History of Mathematics.*

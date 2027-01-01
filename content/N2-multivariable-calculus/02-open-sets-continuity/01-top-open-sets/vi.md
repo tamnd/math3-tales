@@ -1,265 +1,189 @@
 ---
 title: Trong, ngoài hay ngay trên rào
+form: 2
+quote: "Tôi luôn đứng phía bên kia hàng rào. Bên nào là bên kia thì chúng tôi chưa thống nhất."
+by: "Một con cừu, khi được hỏi"
 ---
 
-::: riddle
-| Tôi không có chút bề ngang,
-| mà chia đồng cỏ, chia đàn làm hai.
-| Đứng trên tôi, nhích gót hài,
-| bên trong một bước, bên ngoài bước thôi.
+Mỗi tháng, làng thu của bác chăn cừu một xu cho mỗi con vật ở trong đồng cỏ của bác, và trong cả đàn chỉ có con dê là không mất xu nào. Được như vậy là nhờ chỗ nó thích ngồi.
 
-*Chương 2. Hàng rào trong sương*
+Người giữ sổ của làng hẹn trưa nay phải có danh sách. Tối qua bác chăn cừu đã viết xong: mười bảy con cừu, một con dê, con nào đứng chỗ nào đều ghi đủ. Đêm đến, con dê ăn mất tờ danh sách. Thế là cô bé Alice và cậu bạn Oliver, đang lên núi chơi một tuần, được phát mỗi người một cây bút chì để đi ghi lại từ đầu.
+
+Khổ nỗi sương mù phủ kín đồng cỏ, dày đến mức phải va vào con cừu rồi mới nhìn thấy nó. Hàng rào thì chẳng ai thấy cả. Mà làm sao biết một con vật có ở trong hay không, khi không nhìn thấy cái mà nó đang ở trong?
+
+Bác chăn cừu vốn điềm đạm, lại đã bị hỏi câu này nhiều lần, phần lớn là do cừu hỏi. Bác với tay lấy cuộn dây treo trên đinh.
+
+## Mỗi con cừu một sợi dây
+
+Đồng cỏ hình tròn. Chính giữa có một cây cọc, hàng rào chạy vòng quanh, cách cọc $100$ bước. Alice ghi mỗi chỗ bằng hai số: cách cọc giữa bao nhiêu bước về phía đông, bao nhiêu bước về phía bắc. Về phía tây và phía nam thì thêm dấu trừ. Khoảng cách đến cọc giữa tính theo Pythagoras như ở Chương 1: con cừu ở $(-30;\ 40)$ cách cọc $\sqrt{30^2+40^2}=50$ bước.
+
+Bác chăn cừu đưa cho Oliver một đầu dây, bảo cậu đứng cạnh con cừu ấy. Bác cầm đầu kia, kéo căng ra, rồi đi một vòng quanh cả người lẫn cừu. Đi hết vòng mà không đụng hàng rào. Riêng điều ấy mới chỉ cho biết hàng rào không ở gần, vì người đứng bên ngoài cũng có thể đi trọn một vòng mà chẳng đụng gì. Nhưng phía trong rào cỏ bị cừu gặm ngắn, còn phía ngoài cỏ cao đến đầu gối. Bác cúi nhìn đôi giày của mình: cỏ ngắn. Vậy là cả mảng cỏ tròn mà sợi dây vừa quét qua đều thuộc đồng cỏ, và con cừu muốn nhích sang phía nào một chút cũng vẫn còn ở nhà.
+
+"Thế là nó ở trong," bác nói, và Alice ghi vào sổ.
+
+Đến con cừu thứ ba, bác dùng sợi dây $10$ bước và đâm sầm vào hàng rào. Vậy là sợi dây dài quá. Đổi sang dây $4$ bước thì bác đi trọn một vòng, không vướng gì.
+
+| Con cừu | Chỗ đứng | Cách cọc giữa (bước) | Còn cách hàng rào (bước) | Sợi dây dùng được (bước) |
+|---|---|---:|---:|---:|
+| 1 | $(-30;\ 40)$ | 50 | 50 | 40 |
+| 2 | $(64;\ -48)$ | 80 | 20 | 15 |
+| 3 | $(-57;\ -76)$ | 95 | 5 | 4 |
+| 4 | $(79{,}2;\ 59{,}4)$ | 99 | 1 | 1/2 |
+
+![Hình 1. Tấm bản đồ mà bác chăn cừu thuộc nằm lòng. Mỗi vòng tròn là một sợi dây dùng được. Vòng của con cừu 4 nhỏ quá nên được vẽ lại ở bên phải, to gấp hai mươi lần.](figs/01-vi.svg)
+
+Oliver đang rét. Cậu đề nghị từ giờ cứ dùng dây nửa bước cho tất cả, vì dây ấy chắc chắn đủ ngắn. Không may cho cậu, con cừu kế tiếp đã rướn sang phía cỏ bên ngoài, đứng cách cọc giữa những $99{,}9$ bước, chỉ còn cách rào một phần mười bước. Không có sợi dây nào đủ ngắn cho mọi chỗ trong đồng cỏ. Nhưng chỗ nào cũng có sợi dây của riêng mình, và bác chăn cừu chỉ cần có thế.
+
+Gom một số chỗ bất kỳ lại, ta được một **tập hợp**. Trong toán học, mỗi chỗ gọi là một **điểm**. Đồng cỏ này, không kể đường hàng rào, là một tập hợp thuộc loại đặc biệt. Một tập hợp gọi là **tập mở** nếu quanh mỗi chỗ của nó đều có một vòng tròn mà cả hình tròn bên trong vòng ấy nằm trọn trong tập hợp. Vòng tròn nhỏ bao nhiêu cũng được, và mỗi chỗ có thể dùng một vòng khác nhau. Hình tròn tâm $a$, bán kính $r$, không kể đường viền, viết là $B(a,r)$ và gọi là **quả cầu mở**. Trên đồng cỏ phẳng thì đó chỉ là hình tròn, còn trong không gian, vẫn định nghĩa ấy cho ta một quả cầu thật.
+
+Chữ "mở" ở đây không dính dáng gì đến cửa. Từ mỗi điểm của một tập mở, ta nhích một chút về phía nào cũng vẫn còn ở trong tập hợp. Đến Chương 4 ta sẽ cần đúng điều này, khi so độ cao ở một chỗ với độ cao ở khắp xung quanh.
+
+## Vì sao lúc nào cũng có dây
+
+Bốn con cừu trong bảng cùng con vừa rồi chưa phải là cả đồng cỏ, mà cũng chẳng ai đi vòng quanh được vô số chỗ trước giờ trưa. Cần một lý do dùng được cho tất cả.
+
+Hãy xem con cừu 2. Nó cách cọc giữa $80$ bước, nên còn dư $20$ bước. Chọn một chỗ bất kỳ cách nó chưa đến $20$ bước. Đi từ cọc đến con cừu, rồi từ con cừu đến chỗ ấy, thì tổng cộng chưa đến $80+20=100$ bước. Mà đi thẳng từ cọc đến chỗ ấy thì không dài hơn, vì đường vòng không bao giờ ngắn hơn đường thẳng. Đó là **bất đẳng thức tam giác** của Chương 1. Vậy chỗ ấy cách cọc chưa đến $100$ bước, tức là nằm trong đồng cỏ.
+
+![Hình 2. Đi vòng qua con cừu còn chưa đến 100 bước, mà đi thẳng thì không dài hơn đi vòng.](figs/02-vi.svg)
+
+Lý do này không cần đến riêng số $80$. Nếu chỗ $a$ cách cọc một khoảng $\lVert a\rVert$ nhỏ hơn $100$, thì từ đó đến rào còn $r=100-\lVert a\rVert$. Mỗi chỗ $x$ trong hình tròn $B(a,r)$ đều có
+
+$$\lVert x\rVert\le\lVert a\rVert+\lVert x-a\rVert<\lVert a\rVert+r=100$$
+
+Vậy đồng cỏ tròn không kể hàng rào là tập mở. Sẽ không bao giờ có con cừu nào ở trong đó mà thiếu dây.
+
+## Con dê không có dây
+
+Con dê đang ngồi trên một cây cọc của hàng rào, ở $(60;\ 80)$. Nó cách cọc giữa $\sqrt{60^2+80^2}=100$ bước, không hơn không kém. Bác chăn cừu thử dây $10$ bước, rồi dây $1$ bước, rồi một mẩu dây dài bằng ngón tay.
+
+| Sợi dây | Một chỗ trong vòng, gần cọc giữa hơn | Cách cọc giữa | Một chỗ trong vòng, xa cọc giữa hơn | Cách cọc giữa |
+|---|---|---:|---|---:|
+| 10 | $(57;\ 76)$ | 95 | $(63;\ 84)$ | 105 |
+| 1 | $(59{,}7;\ 79{,}6)$ | 99,5 | $(60{,}3;\ 80{,}4)$ | 100,5 |
+| 1/10 | $(59{,}97;\ 79{,}96)$ | 99,95 | $(60{,}03;\ 80{,}04)$ | 100,05 |
+
+Dây ngắn đến đâu cũng vậy: đi nửa sợi dây về phía cọc giữa là vào đồng cỏ, đi nửa sợi dây về phía ngược lại là ra ngoài. Chỗ như thế gọi là nằm trên **biên** của tập hợp: mọi hình tròn quanh nó, lớn hay nhỏ, đều có chỗ thuộc tập hợp và có chỗ không thuộc. Biên của tập hợp $A$ viết là $\partial A$. (Ở Chương 4, chữ d cong này sẽ mang một nghĩa khác hẳn.)
+
+![Hình 3. Cây cọc của con dê nhìn qua ba chiếc kính lúp. Nhìn gần đến mấy thì hai bên hàng rào vẫn đều có cỏ. Chỉ có hàng rào là trông thẳng hơn.](figs/03-vi.svg)
+
+Bỗng có tiếng "be be" ở $(75;\ 100)$. Chỗ ấy cách cọc giữa $125$ bước, nên cũng theo lý lẽ đường vòng, sợi dây $20$ bước quanh con vật này không chạm vào đồng cỏ, cũng không chạm vào hàng rào. Đó là cừu nhà khác.
+
+Vậy mỗi chỗ trên đời thuộc đúng một trong ba loại. Có dây nằm trọn bên trong, hoặc có dây nằm trọn bên ngoài, hoặc sợi dây nào cũng dính cả hai bên. Làng chỉ thu tiền loại thứ nhất, còn loại thứ ba thì sổ của làng không có chữ nào để gọi.
+
+::: {.verse}
+**Dê ngồi trên rào**
+
+| Cừu trong rào bước thảnh thơi,
+| Nhích sang bốn phía vẫn nơi cỏ nhà.
+| Cừu ngoài cũng bước gần xa,
+| Vẫn trên đất lạ, chưa qua lối vào.
+| Quanh dê, dây ngắn thế nào
+| Cũng ôm cỏ nọ, cũng bao cỏ này.
+| Dê kêu: "Tôi đứng đâu đây?"
+| Bác chăn nhìn sổ trên tay, trả lời:
+| "Sổ không có chỗ dê ngồi,
+| Miễn cho tiền cỏ, miễn mời bữa trưa."
 :::
 
-::: sofar
-**Chuyện đã qua.** Giữa tấm bản đồ đẹp nhất vùng núi có một mảng trắng, nơi sếu làm tổ và không ai bước vào. Chung quanh có tám cột đá. Sevlumma, giáo sư, Alice, Oliver và con mèo Euclid đã tìm ra cột thứ nhất, và cột ấy đã nằm trong sổ. Rồi sương mù khép lại. Bốn giờ chiều thứ Bảy, họ đứng trong sương, tay đặt lên một sợi dây thép đang ngân, và Oliver hỏi mình đang ở phía nào của hàng rào.
-:::
+## Đường rào là của ai?
 
-Câu trả lời là: cả hai phía.
+Con dê có thuộc đồng cỏ không? Không sợi dây nào trả lời được. Dải cỏ ngay dưới chân rào thuộc đồng cỏ hay không là do tờ giấy thuê đất đã ký. Trên bản đồ của chúng ta, nét đứt nghĩa là "không kể rào", nét liền nghĩa là "kể cả rào". Hai trường hợp có chung một biên, vẫn là đường tròn ấy. Chỉ khác nhau một điều: biên là của ai.
 
-Họ đi men theo rào, một tay để trên dây. Rào chạy hai mươi bảy đoạn, mỗi đoạn trăm mét, lúc nào cũng hơi xuống dốc, và sau một tiếng rưỡi thì hết. Có một cây cọc cuối cùng, và sau cây cọc cuối cùng chẳng có gì. Oliver đi vòng qua nó. Thế là cậu sang phía bên kia mà chẳng phải trèo qua cái gì.
+Một tập hợp gọi là **tập đóng** nếu nó chứa toàn bộ biên của mình. Đứng từ phía bên kia mà nói thì cũng thế: tập hợp là đóng nếu tất cả những gì nằm ngoài nó là một tập mở. Thật vậy, nếu tập hợp đã giữ hết biên, thì một chỗ ở ngoài không nằm trên biên, nên có một sợi dây nằm trọn bên ngoài, như con cừu nhà khác. Còn nếu mọi chỗ ở ngoài đều có sợi dây như thế, thì không chỗ nào ở ngoài nằm trên biên được.
 
-"Hóa ra nó có phía nào đâu," cậu nói, hơi tự ái. "Nó chỉ làm ra vẻ thế."
+![Hình 4. Hai lần cùng một biên. Bên trái, biên không thuộc đồng cỏ. Bên phải, biên thuộc đồng cỏ. Ở cả hai hình, con cừu bên ngoài đều có dây.](figs/04-vi.svg)
 
-"Rào mà có đầu có cuối thì là tay vịn," Sevlumma nói.
+Khi hàng rào thuộc đồng cỏ, con dê ngồi trên đất nhà mà vẫn không mất tiền, vì nó thuộc tập hợp nhưng không ở phần bên trong. Nó không có dây, nên đồng cỏ kể cả rào không phải là tập mở. Đến đây dễ tưởng rằng tập hợp nào cũng hoặc đóng hoặc mở. Nhưng có tập hợp không đóng mà cũng không mở, lại có tập hợp vừa đóng vừa mở.
 
-Sau cây cọc cuối là khu lán dưới, cao 1.290 mét so với mặt biển, có ba mái nhà và một cái lò. Họ ngủ ở đó. Chủ nhật, sương mù dày đến mức giáo sư phải phết bơ lên bánh mì bằng tai. Buổi chiều, Barsev từ trong màn trắng đi ra, dắt con la Có Lẽ và hai kiện cỏ khô, và đi cùng ông là Edmund. Edmund bảo ở đây ông có việc làm ăn.
+| Tập hợp | Giữ phần nào của biên | Mở? | Đóng? |
+|---|---|---|---|
+| Đồng cỏ tròn không kể rào | không giữ gì | có | không |
+| Đồng cỏ tròn kể cả rào | giữ hết | không | có |
+| Dải đất dài vô tận giữa hai bờ giậu, chỉ giữ bờ bên phải | giữ một trong hai đường | không | không |
+| Xứ sở trải ra vô tận mọi phía | không có biên | có | có |
+| Một cây cọc, xem như một điểm | giữ hết: cọc là biên của chính nó | không | có |
 
-Rồi sáng thứ Hai, trời vừa hửng, lại có tiếng ngân.
+Viết bằng số, dải đất gồm mọi chỗ $(x;\ y)$ với $0<x\le10$. Con cừu ở $x=10$ thuộc dải đất mà không có dây. Con cừu ở $x=0$ không thuộc dải đất, và cũng không có dây.
 
-## Chiếc khăn quàng
+![Hình 5. Dải đất không mở mà cũng không đóng. Hai con cừu đứng trên hai bờ giậu đều không có dây.](figs/05-vi.svg)
 
-Lần này nó ngân trầm và đều. Tiếng ngân đến từ phía sau lán, và không ngớt, vì trên màn sương đang có gió ấm thổi. Ở đó có một hàng rào thứ hai. Oliver buộc chiếc khăn quàng vào cây cọc đầu tiên, đặt tay lên dây thép rồi đi. Alice đi sau và đếm.
+Tập hợp không có chỗ nào, viết là $\varnothing$ và gọi là tập rỗng, cũng không có biên, nên vừa mở vừa đóng.
 
-Họ đi nửa tiếng. Sợi dây cứ chạy mãi, lúc nào cũng hơi lượn về bên trái. Dưới ủng là cỏ, cỏ xanh, giữa tháng Ba. Barsev kể rằng ở đây nước ấm từ dưới đất thấm lên nên tuyết không nằm được lâu. Chẳng thấy cây cọc cuối cùng nào cả. Sau một nghìn tám trăm tám mươi lăm mét, Oliver đâm sầm mặt vào một thứ ướt sũng bằng len.
+## Phần trong lớn nhất, tấm bọc nhỏ nhất
 
-Đó là khăn của cậu.
+Tập hợp lôi thôi đến mấy cũng kèm theo hai tập hợp gọn gàng. Bỏ đi mọi chỗ nằm trên biên thì còn lại **phần trong** $\operatorname{int}A$, gồm tất cả những chỗ có dây trong $A$. Còn thêm vào toàn bộ biên thì được **bao đóng** $\overline A$.
 
-"Cái rào này không có đầu cuối," cậu nói.
+Phần trong là tập mở. Thật vậy, nếu một chỗ có dây trong $A$ thì mỗi chỗ trong hình tròn của sợi dây ấy lại có một sợi dây ngắn hơn nằm trong chính hình tròn đó, như ở đồng cỏ tròn, nên cả hình tròn thuộc phần trong. Bao đóng là tập đóng, vì những gì nằm ngoài nó chính là phần trong của phía bên ngoài $A$, mà phần trong thì mở.
 
-"Vậy thì nó có bên trong," Alice nói.
+Phần trong còn là tập mở lớn nhất nằm trong $A$, vì mỗi chỗ của một tập mở nằm trong $A$ đều có dây trong tập mở ấy, tức là có dây trong $A$. Áp dụng đúng lý lẽ ấy cho phía bên ngoài, ta thấy bao đóng là tập đóng nhỏ nhất chứa $A$. Tập hợp nào bằng phần trong của mình thì mở, tập hợp nào bằng bao đóng của mình thì đóng.
 
-Hai anh em nhìn vào màn sương ở phía này sợi dây. Rồi họ nhìn vào màn sương ở phía kia. Vẫn là màn sương ấy.
+![Hình 6. Một đồng cỏ chỉ giữ nửa phía nam của hàng rào, cùng với phần trong, bao đóng và biên của nó. Hàng dưới là một lối đi mảnh như một đường kẻ. Chấm trắng là đầu mút không thuộc lối đi.](figs/06-vi.svg)
 
-"Nó cứ lượn về bên trái," Alice nói chậm rãi. "Vậy bên trong là bên trái. Vậy mình ở ngoài."
+Oliver thích nhất lối đi ở hàng dưới. Lối đi mảnh như một đường kẻ và thiếu mất điểm cuối ở phía đông. Phần trong của lối đi là tập rỗng, vì hình tròn nào quanh một chỗ trên lối đi cũng lấn ra hai bên. Cứ tính mỗi con vật ở phần trong một xu thì ở đây chẳng bao giờ thu được xu nào, dù cả đàn có thể đứng nối đuôi nhau trên đó.
 
-Euclid không đi cùng họ. Nó ngồi trên cây cọc, phía trên chiếc khăn, ngay chính giữa đầu cọc. Đuôi nó thõng sang một phía, còn mặt nó nhìn sang phía kia.
+## Nhiều đồng cỏ
 
-"Thế còn mày?" Oliver hỏi. "Trong hay ngoài?"
+Bác chăn cừu mơ có thêm đồng cỏ. Ghép hai đồng cỏ mở, hay vô số đồng cỏ mở, thì được một tập hợp vẫn mở: mỗi chỗ thuộc ít nhất một đồng cỏ trong số đó, và ở đó nó đã có dây.
 
-Trước cánh cửa nào trong đời, người ta cũng hỏi nó câu ấy, và nó chưa trả lời bao giờ.
+Với phần chung của hai đồng cỏ thì phải để ý một chút. Nếu một chỗ có dây $3$ bước trong đồng cỏ này và dây $1$ bước trong đồng cỏ kia, thì sợi ngắn hơn dùng được cho cả hai. Hai đồng cỏ hay hai trăm đồng cỏ đều được, vì trong hữu hạn sợi dây luôn có sợi ngắn nhất. Trong vô số sợi dây thì có khi không có sợi ngắn nhất. Hãy lấy những hình tròn mở quanh cọc giữa với bán kính $1$, $\frac12$, $\frac13$, $\frac14$, ... Chỗ cách cọc $0{,}3$ bước bị loại ở hình tròn thứ tư, vì $\frac14<0{,}3$, và mọi chỗ khác cọc sớm muộn cũng bị loại như thế. Chỉ còn cây cọc là nằm trong tất cả, mà một cây cọc thì không phải là tập mở.
 
-"ĐỨNG LẠI!" có ai quát.
+![Hình 7. Mỗi hình tròn này đều mở, còn phần chung của tất cả chỉ là một điểm.](figs/07-vi.svg)
 
-Họ đứng lại.
+Với tập đóng, hãy nhìn phía bên ngoài, vì phía ấy là tập mở. Một chỗ nằm ngoài phần chung của các tập đóng nếu nó nằm ngoài ít nhất một tập trong số đó. Vậy là các phía bên ngoài được ghép lại, và kết quả là tập mở. Do đó phần chung của bao nhiêu tập đóng cũng đóng. Còn khi ghép hai tập đóng, một chỗ nằm ngoài tập ghép nếu nó nằm ngoài cả hai. Lần này ta lấy phần chung của các phía bên ngoài, và với hữu hạn tập thì phần chung ấy mở. Do đó ghép hữu hạn tập đóng thì được tập đóng. Ghép vô số tập đóng thì chưa chắc: các hình tròn kể cả viền, bán kính $\frac12$, $\frac23$, $\frac34$, ... ghép lại thành hình tròn mở bán kính $1$, và không hình nào trong số đó chạm tới viền của hình tròn này.
 
-"Đằng kia! Mấy chân?"
+Thế nếu sợi dây của bác quét ra hình vuông chứ không phải hình tròn thì sao? Trong mỗi hình tròn đều có một hình vuông nhỏ hơn, trong mỗi hình vuông đều có một hình tròn nhỏ hơn. Chỗ nào có hình vuông thì cũng có hình tròn, và ngược lại. Những chỗ ở trong vẫn ở trong, những chỗ trên biên vẫn trên biên.
 
-"Bốn ạ," Oliver gọi vào sương mù. "Với một con mèo."
+## Con đường đã đi
 
-"Của tôi thì *mỗi con* bốn chân," giọng nói đáp, nghe rõ là thất vọng.
+![Hình 8. Năm câu hỏi của buổi sáng và câu trả lời tìm được.](figs/08-vi.svg)
 
-Từ trong sương hiện ra một người phụ nữ cầm cây gậy dài, khoác chiếc áo hẳn đã từng là mấy con cừu. Đó là chị chăn cừu của khu lán dưới. Chị nói với người thì cụt lủn và to, như người khác nói với cừu. Còn một bước nữa đến rào thì chị dừng, ở phía trong.
+Đến trưa, danh sách mới đã xong: mười bảy con cừu ở trong, một con dê trên biên, một con cừu lạ ở ngoài. Suốt buổi sáng, chưa lần nào có ai thấy được cả hàng rào lẫn cọc giữa cùng một lúc. Muốn trả lời chỉ cần một chỗ đứng, một sợi dây và một lần nhìn xuống cỏ. Chẳng ai phải nhìn thấy gì xa hơn mũi giày của mình.
 
-"Bốn mươi!" chị nói. "Bốn mươi con trong ấy. Với một con dê. Từ thứ Bảy chưa thấy con nào!" Rồi chị cúi xuống một dấu chân cừu in trên cỏ, và giọng chị khác hẳn đi. "Nếu cô có đi ngang đây lần nữa," chị nói, "phiền cô nhắn các bạn giùm là tôi có hỏi thăm nhé."
-
-Chị đứng thẳng dậy. "Nghe thấy không?" Chị chỉ sợi dây. "Gió ấm. Thổi cả ngày. Rồi núi nhả nước, đến tối là nước trồi lên ở trên kia. Trước khi trời tối, con nào cũng phải ở trong chuồng. *Con nào cũng phải!* Ba mươi chín đâu phải là con số!"
-
-"Vậy chúng cháu sẽ giúp ạ," Alice nói.
-
-"Cháu biết cách rồi," Oliver nói. "Cừu bao giờ chẳng đứng sát rào. Nên mình đi thêm một vòng, gặp con nào đang tựa vào dây thì gom con ấy."
-
-![Hình 1. Thứ Hai, trời vừa hửng. Chị chăn cừu ở trong, hai anh em ở ngoài, còn Euclid thì không nói.](figs/1-wire.svg)
-
-## Ba không nhỏ hơn ba
-
-Họ chẳng đi được bao xa. Mới mười bước đã có người men theo rào đi ngược lại. Đó là Edmund, tay xách một cái bao. Khắp sợi dây thép vướng những túm lông cừu nhỏ do gió đem tới, và ông đang hái chúng như hái anh đào.
-
-"Của tôi!" chị chăn cừu quát.
-
-"Chào chị," Edmund nói. "Lông vướng trên dây, mà dây là của tôi. Ta có hợp đồng thuê đất đấy, thưa chị." Ông mang nó theo người. Lúc nào ông cũng mang nó theo người.
-
-*Đồng cỏ gồm mọi nơi cách cây cọc giữa đồng ít hơn ba đoạn. Không kể hàng rào. Edmund & Sons, chi nhánh Đỉnh Núi.*
-
-Ông kể rằng giữa đồng có một cây cọc. Hồi dựng rào, ông nội của ông buộc vào cọc một sợi thừng dài ba đoạn, rồi cầm đầu kia đi một vòng. Đầu thừng đến đâu, cụ căng dây thép đến đấy.
-
-"Vậy dây thép cách cọc đúng ba đoạn," Alice nói.
-
-"Mà ba thì không nhỏ hơn ba," Oliver nói. Cậu nói câu ấy chẳng vui vẻ gì.
-
-"Cậu đây biết đọc đấy," Edmund nói, và một túm lông nữa chui vào bao.
-
-Chị chăn cừu nhai câu đó một hồi. "Được," chị nói. "Thế đồng cỏ của tôi hết ở đâu? Tôi muốn cắm một cái cọc con ở đấy. Ngay ngọn cỏ cuối cùng của tôi! Cỏ mọc đến cọc là của tôi, cái gì vướng vào cỏ cũng là của tôi."
-
-"Xin mời," Edmund nói rất tử tế. "Cọc con bốn đồng một cái."
-
-## Ngọn cỏ cuối cùng
-
-Alice cầm lấy cái cọc con. Cô vốn thích mọi thứ phải chính xác. Cô chui qua dưới dây, quỳ xuống, giữ cọc cách dây một gang tay.
-
-"Ngọn cỏ phía sau nó cũng của tôi," chị chăn cừu nói.
-
-Vậy thì nửa gang.
-
-"Ngọn kia cũng thế."
-
-Một ngón tay. Nửa ngón tay. Alice giờ đã nằm sấp. Cô tìm được một ngọn cỏ sát dây đến nỗi nó cũng ngân theo.
-
-"Ngọn này ạ!"
-
-"Có chạm không?" chị chăn cừu hỏi.
-
-"Không ạ. Còn hở một sợi tóc."
-
-"Thế thì nửa sợi tóc là của tôi," chị chăn cừu nói. "Nửa sợi tóc tôi cũng không cho không."
-
-Đồng cỏ phải hết ở đâu đó chứ. Nếu là bạn, bạn cắm cọc vào đâu?
-
-![Hình 2. Cái cọc con của Alice dưới ba kính lúp. Giữa nó và sợi dây lúc nào cũng còn chỗ cho một ngọn cỏ nữa.](figs/1-peg.svg)
-
-Oliver đã ngồi xổm xuống bên cạnh. Cậu nhìn ngọn cỏ, rồi nhìn sợi dây, rồi lại nhìn ngọn cỏ.
-
-"Không có ngọn cuối cùng đâu," cậu nói. "Em chọn ngọn nào thì cũng có một chỗ ở chính giữa ngọn ấy và sợi dây. Chỗ đó vẫn nhỏ hơn ba. Em lại chọn chỗ đó, thì lại có một chỗ chính giữa nữa. Em nằm đây đến giữa hè cũng được."
-
-"Nhưng nó *có* hết mà!" Alice nói vào đám cỏ. "Qua bên kia dây thì nó đâu còn nữa!"
-
-"Nó có hết," Oliver nói. "Nhưng nó không hết bằng một cái gì của chính nó." Cậu lắng tai nghe lại câu mình vừa nói. Câu ấy kỳ quặc, mà đúng. "Nó hết ở một thứ không nằm trong nó."
-
-"Cháu nói lại lần nữa xem," giáo sư nói. Ông vừa men theo rào đi tới, mỗi tay một cốc trà, và giờ ông không biết lấy tay nào mà ghi.
-
-Nhưng Oliver đã lật ngược câu chuyện lại. Gặp ngăn kéo bị kẹt cậu cũng làm thế. "Mình đừng nhìn cái rìa nữa," cậu nói. "Mình nhìn con cừu ấy. Nếu một con đang đứng trong đồng cỏ thì quanh nó còn bao nhiêu chỗ?"
-
-Họ lập một bảng ở mặt sau tờ hợp đồng.
-
-| Cách cây cọc | Chỗ trống mọi phía |
-|---|---|
-| 2 đoạn | 100 mét |
-| 2,9 đoạn | 10 mét |
-| 2,99 đoạn | 1 mét |
-| 2,999 đoạn | 10 xăng-ti-mét |
-| 3 đoạn, ngay trên dây | không còn |
-
-"Chỗ cứ hẹp dần, hẹp dần," Oliver nói. "Nhưng hễ nó còn ở *trong* thì vẫn còn chỗ. Lúc nào nó cũng bước thêm được một bước, về hướng nào cũng được. Miễn là bước đủ nhỏ. Cả đồng cỏ không có nơi nào mà không bước được."
-
-"Thế còn ngoài này?" Alice hỏi. Cô đã chui trở ra và đang nhặt cỏ trên tóc. Rồi cô tự trả lời. "Ngoài này cũng vậy. Nếu em ở ngoài thì em ở ngoài một khoảng nào đó, nên em cũng có chỗ."
-
-Cả hai cùng ngước nhìn con mèo.
-
-Alice rút sợi dây trong túi ra và vòng nó quanh cây cọc con mèo đang ngồi. Một phần vòng tròn nằm trong đồng cỏ, một phần nằm ngoài này. Cô thu nhỏ lại. Một phần trong, một phần ngoài. Cô thu đến khi vòng chỉ còn bằng chiếc nhẫn.
-
-"Nó muốn nhỏ bao nhiêu cũng được," cô nói. "Không bao giờ nó chỉ ở trong, cũng không bao giờ nó chỉ ở ngoài."
-
-"Người ta gọi đó là *biên*," giáo sư nói. "Còn theo tôi, nó gọi đó là chỗ của nó."
-
-![Hình 3. Ba kiểu vòng tròn. Ai ở trong thì có chỗ, ai ở ngoài cũng có chỗ, còn trên biên thì vòng nhỏ nhất vẫn có hai phía.](figs/1-circles.svg)
-
-"Thế nếu sợi dây thuộc về đồng cỏ thì sao?" Alice hỏi. "*Nhiều nhất là* ba, chứ không phải *ít hơn* ba?"
-
-"Thì sẽ có ngọn cỏ cuối cùng," Oliver nói. "Hướng nào cũng có một ngọn. Cả đường biên nằm trong đó. Và ai đứng ở đấy thì không còn bước nào về phía ngoài nữa."
-
-"Hợp đồng kiểu ấy phải thêm tiền," Edmund nói.
-
-## Không con nào ở sát dây
-
-Họ nghĩ về chuyện đó trong lúc trà nguội dần. Rồi Alice đặt cốc xuống.
-
-"Anh Oliver này," cô nói. "Kế hoạch của anh sai rồi."
-
-"Kế hoạch nào?"
-
-"Đi một vòng và gom những con cừu đang tựa vào dây ấy. Chẳng con nào tựa cả. *Ở chỗ sợi dây* không phải là một nơi của đồng cỏ. Con nào đứng trong đồng cỏ thì giữa nó và sợi dây còn chỗ trống."
-
-"Chúng đâu có dám," chị chăn cừu nói. "Mùa thu nào tôi cũng đọc hợp đồng cho chúng nghe."
-
-Vậy là người ta có thể đi quanh đồng cỏ cả ngày, tay để trên dây, mà không chạm phải một con cừu nào. Oliver nhìn bàn tay mình. Nó vừa ướt vừa lạnh, và đã đi 1.885 mét công cốc.
-
-"Cả bốn mươi con ở đâu đó trong kia," cậu nói, "con nào cũng có chỗ trống quanh mình." Cậu nhìn vào sương. Trong đó là một vòng tròn rộng sáu đoạn, mà mắt chỉ nhìn được đến mũi ủng.
-
-"Thế làm sao tìm một thứ ở trong đó?" Alice hỏi.
-
-Chị chăn cừu đưa ngón tay to như củ cà rốt lên môi. Tất cả nín thở một lúc, và cả Edmund cũng buông thõng cái bao.
-
-Sợi dây ngân. Rồi, xa lắm và mảnh như một mũi kim, có tiếng chuông.
-
-::: {.play #how-much-room}
-![](figs/play-still.svg)
-
-**Còn bao nhiêu chỗ?** Edmund chỉ một nơi, còn bạn chọn sợi dây dài nhất để đi trọn một vòng quanh nơi ấy mà vẫn ở trong đồng cỏ. Có năm việc, và một lần thì dây nào cũng không được. Nếu chơi trên giấy, bạn vẽ một vòng tròn và chấm một điểm bên trong. Vẽ quanh điểm ấy vòng tròn to nhất còn nằm gọn bên trong. Rồi dời điểm lại gần mép hơn và vẽ lần nữa.
-:::
+Chiều xuống, con dê rời cây cọc đi dạo. Từ đâu đó trong sương vẳng lại tiếng chuông trên cổ nó, một lúc sau lại một tiếng nữa, gần hơn một chút. Làm sao nói được rằng một vật đang tiến đến một chỗ nào đó, nếu ta chẳng bao giờ thấy nó đến nơi? Đó là chuyện của truyện sau.
 
 ## Bí mật toán học
 
-Tất cả những nơi cách một nơi $a$ ít hơn $r$ hợp thành một **hình cầu mở** tâm $a$, viết là $B(a,r)$. Trong mặt phẳng, đó là một hình tròn không có viền. Đồng cỏ trong hợp đồng chính là $B(\text{cọc},3)$.
+> **Quả cầu mở:** $B(a,r)=\{x:\lVert x-a\rVert<r\}$ với $r>0$.
+>
+> **Tập mở:** $U$ là tập mở nếu với mỗi $a\in U$ có một số $r>0$ sao cho $B(a,r)\subseteq U$.
+>
+> **Tập đóng:** $A$ là tập đóng nếu phần bên ngoài $\mathbb R^n\setminus A$ là tập mở.
+>
+> **Biên:** $a\in\partial A$ nếu mỗi quả cầu $B(a,r)$ đều có điểm thuộc $A$ và có điểm không thuộc $A$.
+>
+> **Phần trong và bao đóng:** $\operatorname{int}A=A\setminus\partial A$ và $\overline A=A\cup\partial A$. Vậy $A$ mở khi và chỉ khi $A=\operatorname{int}A$, và đóng khi và chỉ khi $A=\overline A$.
+>
+> **Ghép lại, lấy phần chung:** hợp của bao nhiêu tập mở cũng là tập mở, và giao của hữu hạn tập mở là tập mở. Giao của bao nhiêu tập đóng cũng là tập đóng, và hợp của hữu hạn tập đóng là tập đóng.
 
-Một tập hợp là **mở** nếu quanh mỗi nơi của nó có một hình cầu nằm trọn trong tập hợp. Hình cầu ấy to bao nhiêu thì tùy từng nơi. Đồng cỏ là tập mở, và Oliver có chứng minh ở mặt sau tờ hợp đồng. Nếu một nơi cách cọc một khoảng $d<3$, hãy lấy hình cầu bán kính $3-d$. Nơi nào nằm trong đó cũng cách cọc ít hơn $d+(3-d)=3$, vì đi vòng qua một nơi khác không bao giờ ngắn hơn đi thẳng.
+Cách đọc các ký hiệu: $\mathbb R^n$ là tập hợp mọi điểm ghi bằng $n$ số, nên đồng cỏ nằm trong $\mathbb R^2$. Ký hiệu $\lVert x-a\rVert$ là khoảng cách từ $a$ đến $x$. Dấu ngoặc $\{x:\dots\}$ nghĩa là "tất cả các $x$ thỏa mãn điều này". Ký hiệu $\in$ đọc là "thuộc", $\subseteq$ là "nằm trọn trong". Ký hiệu $\cup$ ghép hai tập hợp lại, gọi là hợp. Phần chung của hai tập hợp gọi là giao. Còn $\setminus$ là lấy tập hợp đứng trước bỏ đi những chỗ thuộc tập hợp đứng sau.
 
-Một tập hợp là **đóng** nếu tất cả những gì nằm ngoài nó hợp thành một tập mở. Đồng cỏ *kể cả* sợi dây là tập đóng, vì ai thật sự ở ngoài thì có chỗ. **Biên** của một tập hợp gồm những nơi mà hình cầu nhỏ mấy cũng không đủ nhỏ: hình cầu nào cũng gặp tập hợp và cũng gặp cả phần không thuộc nó. Vậy sợi dây là biên của cả hai đồng cỏ, đồng cỏ có nó và đồng cỏ không có nó.
+## Sổ tay của Alice
 
-$$\text{mở: không chứa nơi nào của biên}\qquad\text{đóng: chứa cả biên}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tập mở | Con cừu nào cũng có sợi dây riêng | Biết rằng có thể nhích một chút về mọi phía |
+| Biên | Con dê trên cọc rào | Tìm những chỗ mà sợi dây nào cũng dính cả hai bên |
+| Tập đóng | Nét liền trên bản đồ | Biết rằng biên cũng thuộc tập hợp |
+| Phần trong, bao đóng | Bỏ biên đi, thêm biên vào | Từ tập hợp lôi thôi có được tập hợp gọn gàng |
+| Bất đẳng thức tam giác | Đường vòng qua con cừu 2 | Chứng minh một lần cho mọi chỗ |
+| Các hình tròn 1, 1/2, 1/3, ... | Chỉ còn lại cây cọc | Nhớ rằng vô số sợi dây có thể không có sợi ngắn nhất |
 
-Hai điều này không phải là trái ngược nhau. Đồng cỏ nào chỉ được một khúc dây thép thì không mở cũng không đóng. Còn cả mặt phẳng thì vừa mở vừa đóng, vì nó không có biên.
+## Thử nghĩ xem
 
-## Thử tại nhà: trả giá cao nhất
+1. Bác chăn cừu nhổ cọc giữa ra khỏi hình tròn mở bán kính $1$. Phần còn lại có mở không? Chỗ $(0{,}3;\ 0{,}4)$ dùng được sợi dây nào?
+2. Lấy mọi chỗ có hai tọa độ là số nguyên, tức là các góc ô trên một tờ giấy kẻ ô rộng vô tận. Tập hợp này mở hay đóng?
+3. Giữa hai số khác nhau bất kỳ luôn có một phân số, và cũng luôn có một số không phải là phân số. Biên của tập hợp mọi chỗ $(x;\ y)$ mà cả $x$ và $y$ đều là phân số là gì?
 
-Trò này cho hai người. Lần lượt mỗi người nói một số nhỏ hơn 3, số sau phải lớn hơn số trước. Với 2,9 rồi 2,95 rồi 2,951, trò chơi cứ thế kéo dài đến khi có người phải đi ngủ. Không ai thắng được.
-
-Bây giờ hãy đổi một điều. Cho phép nói cả số 3. Người đi trước nói "ba", và thế là hết trò. Vẫn cái rìa ấy, chỉ khác là lần này nó thuộc về cuộc chơi.
-
-## Câu đố
-
-1. Một con cừu đứng cách cọc hai đoạn về đông và 2,1 đoạn về bắc. Nó có ở trong đồng cỏ không, và còn bao nhiêu chỗ?
-2. Edmund rào một dải đất để trồng rau cho mình. Dải ấy gồm những nơi có số đông lớn hơn 0 và nhiều nhất là 1. Nó mở, đóng, hay là gì?
-3. Edmund bán những đồng cỏ quanh cây cọc, cái nào cũng mở: một cái ít hơn 2 đoạn, một cái ít hơn $1\tfrac12$, một cái ít hơn $1\tfrac13$, cứ thế, với $1+\tfrac1k$ cho mọi $k$. Chị chăn cừu chỉ muốn phần nằm trong *tất cả* các đồng cỏ ấy. Chị được gì?
-
-::: answers
-**1.** Khoảng cách là $\sqrt{4+4{,}41}=\sqrt{8{,}41}=2{,}9$. Nó ở trong, và còn 10 mét. **2.** Không mở cũng không đóng. Biên ở số 1 thuộc về dải, và ở đó thì không còn chỗ. Biên ở số 0 thì thiếu. **3.** Mọi nơi cách cọc *nhiều nhất là* 1. Nơi cách 1,01 thì chậm nhất đến $k=100$ cũng bị loại, còn nơi cách đúng 1 thì không bị ai loại. Vậy vô hạn đồng cỏ mở có thể có phần chung là một tập đóng. Với hữu hạn cái thì không thể xảy ra chuyện ấy.
+::: {.answers}
+**Lời giải.** 1. Có. Chỗ ấy cách tâm $0{,}5$ bước và cách viền $0{,}5$ bước, nên mọi sợi dây không dài quá $0{,}5$ bước đều tránh được cả hai. Nói chung, sợi dây là số nhỏ hơn trong hai khoảng cách ấy. 2. Đóng và không mở. Không hình tròn nào quanh một góc ô chỉ gồm toàn góc ô. Còn quanh mỗi chỗ khác đều có một hình tròn dừng lại trước góc ô gần nhất. 3. Cả mặt phẳng. Hình tròn nào, đặt ở đâu, cũng có chỗ thuộc tập hợp và có chỗ không thuộc. Phần trong là tập rỗng, còn bao đóng là cả mặt phẳng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Dây thép thật thì dày bằng que diêm, và cỏ thật thì làm bằng tế bào. Vậy là *có* một ngọn cỏ cuối cùng, và một ông tòa sẽ tìm ra nó. Đồng cỏ trong hợp đồng thì làm bằng những nơi không có kích thước, và giữa hai nơi lúc nào cũng còn một nơi nữa. Núi non không như thế. Các con số thì như thế.
+**Tập đóng và quả cầu mở.** Georg Cantor dùng cụm từ "ensemble fermé", nghĩa là tập đóng, trong một bài báo tiếng Pháp đề ngày 4 tháng 3 năm 1884. Từ dành cho loại kia đến muộn hơn. Năm 1899, René Baire phân biệt "sphère fermée" với "sphère ouverte", tức quả cầu đóng với quả cầu mở, và ông gọi một miền là mở nếu quanh mỗi điểm của miền có một quả cầu nằm trọn trong đó. Theo Dave L. Renfro, đây có lẽ là lần đầu tiên thuật ngữ này xuất hiện.
 
-Một hàng rào khép kín thì có bên trong, nghe cứ như chẳng có gì để nói. Với rào tròn, đứng ở cây cọc là thấy ngay. Nhưng với một hàng rào uốn éo điên rồ thế nào cũng được thì đó là một định lý, và chứng minh của nó dài lắm. Bạn sẽ gặp nó trong tô pô.
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", các mục về closed set và open set, MacTutor.*
 
-## Trên bến tàu
+**Trên vạch là trong vòng.** Trong bóng đá, câu hỏi của con dê cũng được giải quyết trên giấy. Luật số 1 nói về các vạch kẻ trên sân: vạch thuộc về khu vực mà nó bao quanh. Vì thế, phạm lỗi ngay trên vạch của vòng cấm được tính là phạm lỗi trong vòng cấm. Nói theo lời của truyện này, vòng cấm là một tập đóng.
 
-Edmund giữ được mớ lông cừu. Chị chăn cừu nhìn theo cho đến khi sương mù nuốt cả ông lẫn cái bao. "*Ít hơn*," chị nói với dấu chân trên cỏ. "Có hai chữ. Mà ông ta được nửa cái gối." Rồi chị gỡ cuộn thừng trên vai xuống và đi vào trong, và họ đi theo sau.
-
-Alice đặt khổ thơ dọc đường, theo nhịp bước chân. Cái cọc con cô giắt ở thắt lưng. Cô đã trả bốn đồng cho nó.
-
-::: verse
-| Ra gần rào nữa đi em,
-| vẫn còn ngọn cỏ đứng bên trong rào.
-| Ngọn cuối cùng ở nơi nào?
-| Nằm chờ đến tối lẽ nào thấy đâu.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Quả cầu không có vỏ**
-
-Năm 1899, nhà toán học Pháp René Baire cần hai loại hình cầu cho công trình của mình về các hàm số. Ông gọi một loại là *fermée*, nghĩa là "đóng", loại kia là *ouverte*, nghĩa là "mở". Theo ông, chúng khác nhau thế này: quanh bất kỳ điểm nào của hình cầu mở cũng có một hình cầu bán kính dương mà mọi điểm đều thuộc hình cầu mở ấy. Rồi ông đặt tên *domaine ouvert* cho mọi tập hợp có tính chất đó, trong bao nhiêu chiều cũng được. Dave Renfro, người tìm ra trang sách này, tin rằng đó là những tập mở đầu tiên được in ra. Trước đó, người ta chỉ nói đến phần bên trong của một tập hợp.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (O)", MacTutor.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Vạch là của ai?**
-
-Trong bóng đá, vạch trắng thuộc về khu vực mà nó đánh dấu. Vì thế phạm lỗi ngay trên vạch vòng cấm cũng là phạm lỗi trong vòng cấm, và bị phạt đền. Trong bóng rổ thì ngược lại. Luật của liên đoàn thế giới nói rằng đường biên không thuộc sân. Cầu thủ đang giữ bóng mà đặt một bàn chân lên đường ấy là ra ngoài. Sân bóng đá thì đóng, sân bóng rổ thì mở. Ở cả hai môn, luật đều phải nói rõ điều này, vì nhìn vạch thì không ai biết được.
-
-*Nguồn: IFAB, Laws of the Game, Law 1; FIBA, Official Basketball Rules 2024, Điều 2 và 23.*
-:::
-
-::: links
-**Truyện sau:** 2.2, *Tiếng chuông gần dần*. Có gì đang rung trong sương. Nó có đang đến đây không?
-
-**Quay lại:** N1 1.3, *Vạch đầu tiên không quá nhỏ*. Với những ngọn cỏ của Alice, sợi dây thép chính là một vạch như thế. Nó là vạch đầu tiên không quá nhỏ, và không ngọn cỏ nào với tới nó.
-
-**Bưu thiếp từ ga N6** (Độ đo): *"Alice thân mến, chúng tôi đã cân hàng rào của cháu. Riêng đường rào thì chẳng nặng gì. Đồng cỏ có nó và đồng cỏ không có nó rộng bằng nhau, đến từng mi-li-mét vuông. Vì vậy ở đây không ai cãi nhau về cái rìa. Chúng tôi đã tìm ra chuyện khác để cãi. Edmund & Sons, chi nhánh Bụi và Rìa."*
-
-**Trong Math3 Handbook:** N2, mục 2.1, định nghĩa `def:open-ball`, `def:open-set`, `def:closed-set` và `def:boundary`, mệnh đề `prop:top-balls-open` và `prop:top-unions-intersections`.
-:::
+*Nguồn: The International Football Association Board, "Laws of the Game", Luật 1.*

@@ -1,280 +1,191 @@
 ---
 title: Dãy phòng nối nhau
+form: 2
+quote: "Tôi trông coi một căn buồng trống. Tuần trước có kẻ lấy trộm cái ghế trong ấy. Từ đó căn buồng mới thật đâu vào đấy."
+by: "Người giữ buồng nhỏ bên trái, trong báo cáo cuối năm"
 ---
 
-::: sofar
-**Chuyện đã qua.** Suốt ba ngày, lệnh đi qua hơi nước của Xưởng Tối dưới dạng những cái bóng, đến tay một người ở phía bên kia. Bây giờ nồi hơi đã nguội và đang ngủ, sàn gian hầm đã khô. Dunmirra có một chiếc chìa khóa ngắn, đen kịt. Nó là chìa của cánh cửa sắt trên bức tường cuối hầm. Sau cánh cửa là thợ lò, một người khổng lồ, và một mùi súp.
+Bốn lần Oliver gửi một con số vào gian đầu, và cả bốn lần mặt số ở gian cuối vẫn đứng ở số 0.
+
+Hôm ấy là thứ bảy, và cậu đã đi qua cửa sau của gian kho. Sau cửa là một buồng nhỏ chẳng có gì bên trong, rồi đến ba gian lớn, rồi lại một buồng nhỏ chẳng có gì bên trong. Gian đầu có một mặt số, gian giữa có hai, gian cuối có một. Mặt số nào cũng có núm vặn, nên ai muốn đặt số bằng tay cũng được. Từ gian này sang gian kia có một đường ống, và trong mỗi ống có một cỗ máy nhận số rồi chuyển đi theo cách riêng của nó.
+
+Oliver vặn núm ở gian đầu tới số 3, chạy vụt qua gian giữa không kịp nhìn, rồi đọc mặt số ở gian cuối. Kim chỉ số 0. Cậu chạy về, thử số 4, rồi 10, rồi 99. Sau chuyến thứ tư, cậu ngồi bệt xuống sàn gian cuối và tuyên bố cả dãy phòng đã hỏng.
+
+![Hình 1. Ba gian lớn nằm giữa hai buồng nhỏ. Oliver đã đặt số 3 ở gian đầu, mà mặt số ở gian cuối vẫn chỉ số 0.](figs/01-vi.svg)
+
+Số 3 dừng lại ở chỗ nào? Và một cỗ máy không đưa ra được gì thì có phải là máy hỏng không?
+
+## Cái gửi đến và cái bị quên
+
+Cô bé Alice không chạy. Cô đứng ở gian giữa mà nhìn. Oliver đặt số 3 thì cả hai mặt số ở đây cùng chỉ 3. Cậu đặt số 4 thì cả hai cùng chỉ 4. Vậy máy thứ nhất là máy chép: $f(x)=(x,x)$. Rồi cô tự tay vặn hai cái núm và gọi sang gian cuối để hỏi số.
+
+| Hai số ở gian giữa | Ai đặt | Mặt số gian cuối |
+|---|---|---:|
+| $(3,3)$ | Oliver, từ gian đầu | 0 |
+| $(4,4)$ | Oliver, từ gian đầu | 0 |
+| $(5,2)$ | Alice, vặn bằng tay | 3 |
+| $(3,0)$ | Alice, vặn bằng tay | 3 |
+| $(0,-3)$ | Alice, vặn bằng tay | 3 |
+
+Máy thứ hai không hỏng. Nó lấy số thứ nhất trừ đi số thứ hai: $g(x,y)=x-y$. Gặp hai số bằng nhau thì nó cho ra 0, mà máy chép lại chỉ làm ra toàn những cặp có hai số bằng nhau. Ta gọi chúng là các cặp sinh đôi.
+
+Vậy ở gian giữa có hai tập hợp gặp nhau. Một là những gì máy thứ nhất gửi đến, tức ảnh $\operatorname{im}f$. Một là những gì máy thứ hai đưa về $0$, tức hạt nhân $\ker g$. Từ hôm thứ tư ta vẫn nói là $g$ quên các vector này. Ở đây cả hai tập hợp đều là đường thẳng gồm mọi cặp sinh đôi $(t,t)$.
+
+Con số 0 mà Oliver đọc được mới cho biết một nửa: thứ gì được gửi đến đều bị quên. Nửa kia là ngoài những thứ ấy ra, không có gì khác bị quên. Alice lần lượt lắp hai cỗ máy dự phòng vào ống thứ hai để so sánh.
+
+| Máy thứ hai | Nó quên gì | So với các cặp sinh đôi |
+|---|---|---|
+| $x-y$ | các cặp sinh đôi $(t,t)$ | bằng nhau |
+| luôn cho $0$ | mọi cặp, kể cả $(5,2)$ | nhiều hơn những gì được gửi |
+| $x$ | các cặp $(0,t)$ | một thứ khác hẳn: $(3,3)$ cho ra 3 |
+
+Với cỗ máy luôn cho $0$, Oliver gửi gì thì mặt số gian cuối cũng chỉ 0. Nhưng với $(5,2)$ nó vẫn chỉ 0, trong khi đứng ở gian đầu thì không ai gửi được cặp $(5,2)$. Dãy phòng gọi là **khớp** tại gian giữa nếu hai tập hợp bằng nhau:
+
+$$\operatorname{im}f=\ker g$$
+
+Ngoài đời, người ta nói khớp xương, hay hai bánh răng ăn khớp. Ở đây cũng có hai thứ phải vừa khít: máy sau quên đúng những gì máy trước gửi đến, không hơn, không kém.
+
+![Hình 2. Mặt phẳng của gian giữa, vẽ ba lần, x sang phải và y lên trên. Màu xanh là những gì máy thứ nhất gửi đến. Màu cam là những gì máy thứ hai quên. Ở hình đầu tiên hai thứ trùng nhau.](figs/02-vi.svg)
+
+::: {.verse}
+**Mặt số cuối cùng**
+
+| Vặn ba, vặn bốn, vặn mười,
+| Chạy sang gian cuối, kim lười chẳng lên.
+| Hai kim gian giữa kề bên
+| Chung nhau một số, máy quên tức thì.
 :::
 
-Gian hầm nồi hơi dài một trăm hai mươi bước. Tối nay lại đi được rồi. Cứ như đi dưới đáy một cái hồ vừa tháo cạn.
+## Hai buồng nhỏ để làm gì?
 
-Cả đoàn cùng đi. Gerdisk mang đèn và quyển bốn mươi mốt, còn Gilmirk chẳng mang gì. Lối cũ đến Số Tám bắt đầu ở giữa hầm, bên tay trái, nhưng từ thứ Bảy đã có một cái ống to bằng con ngựa con nằm chắn ngang. Lối kia bắt đầu từ sau cánh cửa sắt.
+Xây một căn buồng chẳng có gì bên trong để làm gì? Thật ra trong đó có một thứ. Đó là không gian $0$, gồm vector $0$ và không còn vector nào khác, mà với một vector thì cần gì đến mặt số. Một đường ống đi từ buồng nhỏ bên trái vào gian đầu, một đường ống khác đi từ gian cuối vào buồng nhỏ bên phải. Cả hai chỉ chở được số $0$. Bây giờ ở gian nào ta cũng hỏi được: cái bị quên có đúng là cái gửi đến không?
 
-"Gặp người khổng lồ thì nói gì ạ?" Oliver hỏi.
+| Tại gian | Cái gửi đến | Nếu dãy khớp ở đó |
+|---|---|---|
+| Đầu | chỉ có $0$ | $f$ chỉ quên $0$ |
+| Giữa | $\operatorname{im}f$ | $g$ quên những gì $f$ gửi đến |
+| Cuối | $\operatorname{im}g$ | $g$ đạt tới cả gian cuối |
 
-"Chào buổi tối," giáo sư nói.
+Hàng thứ nhất nói rằng không có hai số nào biến thành cùng một cặp, vì nếu có thì hiệu của chúng đã bị quên. Vậy $f$ là đơn ánh. Ở hàng cuối, đường ống dẫn vào buồng nhỏ quên hết mọi thứ trong gian cuối. Thành ra mọi thứ ấy phải do $g$ gửi đến, và $g$ là toàn ánh. Hai cỗ máy của chúng ta qua được cả ba phép thử: máy chép chỉ đưa số $0$ về $(0,0)$, và số $t$ nào ở gian cuối cũng đến được từ $(t,0)$.
 
-Chìa cắm vào được nhưng không xoay. Dunmirra nói chuyện với cái khóa một lúc. Thế là nó xoay.
+Ba không gian đứng giữa hai không gian $0$ như thế, nếu khớp tại cả ba chỗ, thì gọi là một **dãy khớp ngắn**. Người ta viết nó trên một dòng:
 
-## Súp
+$$0\to U\xrightarrow{\;f\;}V\xrightarrow{\;g\;}W\to0$$
 
-Sau cánh cửa là một căn phòng ấm, có cái bếp lò, cái bàn, và một bánh xe trên tường. Đó chính là cái van. Bên cạnh treo một tờ lịch, mép đã ẩm, và nó chỉ tháng Mười một. Đứng bên bếp là một người cầm cái muôi. Bà chừng tám mươi tuổi, nhỏ hơn cả Alice, và đội một cái mũ cao như ống khói.
+## Hai, năm, ba
 
-"Đến muộn thế," bà nói. "Tôi vẫy từ hôm thứ Bảy cơ mà."
+Bà Gessolk kể rằng tầng dưới có một dãy phòng nữa, lúc xây xong đã thử và thấy khớp. Gian đầu có hai mặt số, gian cuối có ba. Gian giữa thì nhiều năm nay không ai vào, vì cửa bị kẹt. Mặt số nào ở đó cũng đặt riêng được, nên có bao nhiêu mặt số thì số chiều là bấy nhiêu. Sau cánh cửa ấy có mấy mặt số?
 
-Không ai nói gì. Oliver nhìn ra sau lưng bà, tìm xem có ai to hơn không.
+Hai gian hai bên biết câu trả lời. Máy thứ nhất là đơn ánh, nên nó gửi vào gian giữa một không gian 2 chiều. Máy thứ hai quên đúng chừng ấy, và nó lấp đầy gian cuối, nơi có 3 chiều. Phần bị quên cộng với phần đạt tới thì bằng tất cả, như ta đã thấy hôm thứ tư. Vậy có $2+3=5$ mặt số. Bà Gessolk ghé vai đẩy cửa, và đúng là có năm, trước mặt số thứ tư còn nửa cái bánh mì kẹp.
 
-Từ bên này mới thấy bức tường cạnh cửa sắt không phải là tường. Đó là một cái cửa sổ. Từ thứ Bảy đến giờ nó ướt và xám đến nỗi ai cũng tưởng là gạch. Ở giữa bà đã lau một cái lỗ to bằng cái đĩa, và qua đó nhìn thấy sợi xích có số. Cây đèn của bà treo trên một cái móc.
+![Hình 3. Ba số chiều vẽ thành ba thanh. Thanh ở giữa ghép từ phần đến từ bên trái và phần đi tiếp sang bên phải.](figs/03-vi.svg)
 
-"Hôm thứ Bảy tôi lau hết cả tấm," bà nói. "Rồi tôi đứng đây vẫy các vị sang ăn tối. Chẳng ai sang. Không có ai thì lau cả cái cửa sổ làm gì."
+Đằng sau phép đếm ấy còn một điều mạnh hơn. Định lý hôm thứ tư nói $V/\ker g\cong\operatorname{im}g$. Ở đây $\ker g$ là $f(U)$, một bản sao của $U$, còn $\operatorname{im}g$ là cả $W$. Vậy gian cuối là một bản sao của không gian thương, $W\cong V/f(U)$. Chiều ngược lại cũng được. Với $U$ là một không gian con bất kỳ của $V$,
 
-Alice ra đứng giữa cây đèn và cửa sổ. Cây đèn ở sau lưng cô một bước. Từ cây đèn đến chỗ hơi nước hôm trước là bảy bước.
+$$0\to U\to V\to V/U\to0$$
 
-"Bảy lần," cô nói. "Hôm ấy bà to gấp bảy lần bà bây giờ."
+là một dãy khớp ngắn. Ánh xạ đầu để yên mọi vector, ánh xạ sau là ánh xạ thương của hôm thứ ba.
 
-"Chưa ai bảo tôi thế bao giờ," bác thợ lò nói, và trông bà có vẻ khá hài lòng.
+Ở trường bạn đã gặp một dãy như vậy. Đạo hàm của $a+bx+cx^2$ là $b+2cx$. Nó quên các hằng số $a$, ngoài ra không quên gì, và mọi $b+cx$ đều là đạo hàm, cụ thể là của $bx+\tfrac12cx^2$. Vậy các hằng số, các đa thức bậc không quá 2 và các đa thức bậc không quá 1 đứng thành một dãy khớp ngắn, với số chiều là 1, 3 và 2.
 
-![Hình 1. Tối thứ Bảy, nhìn từ bên cạnh. Cây đèn treo ngay sau lưng bác thợ lò, nên cái bóng trên hơi nước to gấp bảy lần.](figs/1-giant.svg)
+Còn ở đáy Xưởng Tối là Số Tám, một cỗ máy có tám mặt số. Mỗi nhịp của nó là một lần dùng một ánh xạ tuyến tính $A$ trên một không gian $V$ tám chiều. Hình 4 vẽ một nhịp của nó. Ở các mặt từ 5 đến 8, biết số mới thì tìm lại được số cũ. Thế là một nhịp chỉ quên những cách đặt mà ngoài mặt 1 và mặt 4, mặt nào cũng chỉ $0$. Chúng làm thành một không gian $K$ hai chiều, và ta có dãy
 
-Súp nấu bằng lúa mạch với hành. Súp được giữ nóng ba ngày liền, và đã thành thứ súp cắm thìa vào thì thìa đứng. Trên bàn có bảy cái đĩa. Bà đã đếm giọng nói.
+$$0\to K\to V\xrightarrow{\;A\;}\operatorname{im}A\to0.$$
 
-Gerdisk không ăn. Ông để quyển bốn mươi mốt trên đầu gối. Có một điều ông muốn hỏi từ bốn mươi năm nay.
+Dựng như vậy thì dãy này khớp. Vậy sau một nhịp, các giá trị hiện trên mặt số làm thành không gian $\operatorname{im}A$ có $8-2=6$ chiều.
 
-"Hàng đầu," mãi ông mới nói. "Tôi bao giờ cũng dùng lỗ ở hàng đầu. Cho gọn gàng. Hàng đầu không đủ thì tôi mới dùng hàng hai. Còn ông bạn tôi thì tay rơi vào đâu cắm vào đấy. Chắc bà có nhận ra."
+![Hình 4. Một nhịp của Số Tám. Số ở mặt 3 sang mặt 2, số ở mặt 2 sang mặt 1. Số ở mặt 1 và mặt 4 thì mất. Hai mũi tên ngược chiều nối hai mặt số chạy thành một đôi, và đôi ấy không mất gì.](figs/04-vi.svg)
 
-"Hàng nào?" bác thợ lò hỏi.
+## Dãy dài hơn
 
-"Hàng trên bàn ấy."
+Cũng tầng ấy còn có một dãy bốn gian, số chiều lần lượt là 1, 3, 4, 2, nằm giữa hai buồng nhỏ và khớp tại mọi chỗ. Ở mỗi gian, số chiều bằng phần được gửi đến cộng với phần đi tiếp.
 
-"Bàn nào?"
+| Gian | Số chiều | Từ bên trái đến | Đi tiếp sang phải |
+|---|---:|---:|---:|
+| Thứ nhất | 1 | 0 | 1 |
+| Thứ hai | 3 | 1 | 2 |
+| Thứ ba | 4 | 2 | 2 |
+| Thứ tư | 2 | 2 | 0 |
 
-Tất cả im lặng. Nghe được cả tiếng súp.
+Phần đi tiếp từ gian này chính là phần đến được gian sau, nên nó được đếm hai lần, ở hai gian liền nhau. Nếu cộng các số chiều, đan dấu cộng trừ, thì mỗi phần ấy một lần mang dấu cộng, một lần mang dấu trừ, và cuối cùng chẳng còn gì: $1-3+4-2=0$. Lý do này đúng cho mọi dãy khớp gồm hữu hạn không gian có số chiều hữu hạn, đặt giữa hai không gian $0$.
 
-"Tôi thấy một con số," bà nói. "Trên sợi xích. Tôi xoay bánh xe rồi tôi gõ." Bà với lên cái giá trên bếp, lấy xuống một quyển sổ mỏng. Mỗi dòng có một con số, ngoài ra không có gì, và bốn mươi năm nằm gọn giữa hai tấm bìa. "Còn gì nữa à?"
+![Hình 5. Bốn số chiều vẽ thành bốn thanh. Phần cùng một màu đi từ thanh này sang thanh kế tiếp. Vì thế thanh thứ nhất và thanh thứ ba cộng lại cao bằng thanh thứ hai và thanh thứ tư cộng lại.](figs/05-vi.svg)
 
-Gerdisk nhìn quyển sổ mỏng, rồi nhìn quyển của mình, quyển thứ bốn mươi mốt. Gilmirk há miệng ra. Rồi ông thấy mặt Gerdisk, và ông múc thêm súp.
+## Đường về là một lựa chọn
 
-"Có còn," Gerdisk nói. "Nhưng những cái ấy không cần phải sang đến đây." Rồi ông mở sổ, gạch mấy chữ *phía bên kia*. "Xin bà cho biết tên. Đáng lẽ tôi phải hỏi từ trước."
+Mặt số cuối của dãy gian đầu tiên chỉ số 3. Trước đó ở gian giữa là gì? Có thể là $(5,2)$, là $(3,0)$, là $(0,-3)$, hay bất cứ cặp nào khác trong lớp kề ấy. Nhưng ta có thể hẹn nhau một đường về. Oliver đề nghị $s(t)=(t,0)$, còn Alice đề nghị $r(t)=(0,-t)$. Cả hai đều tuyến tính, và sau đó dùng $g$ thì lại được $t$. Một ánh xạ tuyến tính như vậy gọi là một **lát cắt** của $g$.
 
-"Gessolk," bác thợ lò nói.
+Có đường về rồi thì cặp nào cũng tách ra được. Oliver xét $(5,2)$. Mặt số cuối chỉ 3, đường về của cậu dẫn tới $(3,0)$, và từ đó đến $(5,2)$ còn thiếu $(2,2)$, một cặp sinh đôi. Alice thì về tới $(0,-3)$ và còn thiếu $(5,5)$, cũng là một cặp sinh đôi:
 
-Ông viết tên bà vào và thấm mực cẩn thận.
+$$\begin{gathered}(5,2)=(2,2)+(3,0)\\(5,2)=(5,5)+(0,-3)\end{gathered}$$
 
-## Gió lùa
+![Hình 6. Cùng một cặp số, tách ra theo hai cách. Đường xanh là đường của các cặp sinh đôi. Hai đường cam là hai đường về.](figs/06-vi.svg)
 
-Đường đến Số Tám đi tiếp qua cánh cửa thứ hai, ở cuối phòng. Sau cửa có bốn phòng nhỏ, phòng nọ nối phòng kia thành một dãy. Phòng nào cũng trống. Trên cửa mỗi phòng có một con số sơn trắng, và nước sơn đã cũ.
+Cách ấy dùng được cho mọi $v$ ở giữa một dãy khớp ngắn bất kỳ, hễ có đường về $s$. Ánh xạ $g$ đưa hiệu $v-s(g(v))$ tới $g(v)-g(v)=0$. Vậy hiệu ấy bị quên, và vì dãy khớp nên nó đến từ $U$.
 
-"Để làm gì thế ạ?" Oliver hỏi.
+Với một cặp sinh đôi khác và một cặp khác trên đường về của mình, Oliver có tách $(5,2)$ theo cách thứ hai được không? Các cặp $(t,0)$ của cậu có số thứ hai bằng $0$. Vậy cả số 2 phải do cặp sinh đôi mang tới, và cặp ấy chỉ có thể là $(2,2)$. Chỉ có một cách.
 
-"Để chặn gió lùa," Gessolk nói. "Bên này là nồi hơi, mà nồi hơi thì sinh ra gió. Bên kia là cái máy đếm từng phần trăm. Nó không ưa gió. Thế là người ta đặt mấy phòng ở giữa." Bà gõ cái muôi vào cánh cửa đầu tiên. "Hai. Nghĩa là trong phòng này có được hai thứ gió. Phòng sau có năm, rồi đến bốn. Biết mỗi thứ có bao nhiêu là biết không khí trong phòng. Còn lại đều pha từ mấy thứ ấy mà ra."
+Với hai không gian con $A$ và $B$ của $V$ cũng thế, nếu chúng chỉ có chung vector $0$. Giả sử $a+b=a'+b'$. Khi đó $a-a'=b'-b$. Vector này thuộc cả $A$ lẫn $B$, nên nó là $0$, và $a=a'$, $b=b'$. Nếu thêm nữa, vector nào của $V$ cũng là một tổng như vậy, thì $V$ gọi là **tổng trực tiếp** của $A$ và $B$, viết là $V=A\oplus B$. Mỗi cái là một không gian con bù của cái kia, như ta đã gọi hôm thứ tư.
 
-"Hai chiều," Alice nói.
+Có lát cắt $s$ thì $V=f(U)\oplus s(W)$. Ta vừa thấy mọi $v$ đều là một tổng. Còn nếu $s(w)$ cũng thuộc $f(U)$ thì $g$ quên nó, nên $0=g(s(w))=w$ và $s(w)=0$. Người ta nói dãy khớp ấy **chẻ ra**.
 
-"Tôi gọi là gió. Có hai luật, và thợ xây ngày ấy nghiêm lắm." Bà giơ cái muôi lên. "Một. *Cái gì vào bằng cửa này thì không ra được bằng cửa sau.* Nó tắt ở đấy. Không gì lọt qua được hai cửa."
+Có phải dãy khớp ngắn nào của các không gian vector cũng có đường về? Có. Ta lấy một cơ sở của $W$, rồi với mỗi vector của cơ sở, chọn một vector mà $g$ đưa tới nó. Trên một cơ sở, ta được tùy ý quy định ánh xạ tuyến tính, phần còn lại tự theo. Khi số chiều vô hạn, ta tạm tin rằng $W$ có cơ sở, như ở Chương 1. Nhưng lát cắt ấy không có sẵn, phải có người chọn. Ở trường, sự lựa chọn ấy là hằng số tích phân. Ai đi ngược từ đạo hàm $2x$ về thì có thể lấy hàm bằng $0$ tại $0$, tức $x^2$, hoặc hàm bằng $0$ tại $1$, tức $x^2-1$. Không gian thương thì không cần ai chọn gì.
 
-"Có lý ạ," Oliver nói.
+## Chiếc đồng hồ không có đường về
 
-"Hai. *Ở cửa chỉ tắt đúng những gì vừa mới vào.* Phòng nào có gió của riêng mình thì gió ấy phải đi tiếp. Không thì trong góc sẽ có khí tù, rồi mốc lên."
+Oliver nghĩ rằng hễ cộng được thì có đường về. Alice lấy ra ba mặt đồng hồ, trên đó ta chỉ cộng giờ chứ không làm gì khác: một mặt có hai giờ, một mặt có bốn giờ, rồi lại một mặt có hai giờ. Máy thứ nhất nhân đôi số giờ. Máy thứ hai hỏi giờ ấy chẵn hay lẻ, rồi chỉ 0 hoặc 1. Những giờ được gửi đến đồng hồ lớn là 0 và 2. Những giờ bị quên ở đó cũng là 0 và 2. Dãy này khớp tại mọi chỗ.
 
-"Vậy những gì tắt ở một cái cửa," Alice nói chậm rãi, "chính là những gì đã vào bằng cửa trước. Không hơn mà cũng không kém."
+Bây giờ có người muốn một đường về giữ được phép cộng. Nó phải đưa 1 tới một giờ lẻ, là 1 hoặc 3. Trên đồng hồ nhỏ $1+1=0$. Trên đồng hồ lớn $1+1=2$, còn $3+3=6$, tức lại là 2. Thứ đáng lẽ phải về 0 thì lại về 2, nên không có đường về nào.
 
-"Thì tôi nói thế," Gessolk bảo. "Tôi nói mất hai câu."
+![Hình 7. Ba mặt đồng hồ. Các giờ màu xanh được gửi đến từ bên trái và bị quên khi sang bên phải. Không có giờ lẻ nào nhân đôi lên mà được 0.](figs/07-vi.svg)
 
-Họ đi qua các phòng, cây đèn đi trước. Phòng đầu bên trái là tường kín. Đến phòng thứ ba thì Euclid hắt hơi. Trước phòng thứ tư họ dừng lại.
+Chẳng phải ta đã chứng minh là lúc nào cũng có đường về sao? Ta chứng minh điều ấy cho không gian vector, mà các giờ trên đồng hồ lớn không làm thành không gian vector trên trường nào cả. Cứ giả sử chúng làm thành một không gian vector. Gọi $v$ là giờ 2. Nó khác $0$, mà $v+v=0$, tức là $(1+1)v=0$. Nếu số $1+1$ của trường khác $0$, ta chia được cho nó và có $v=0$. Vậy trong trường ấy $1+1=0$, và khi đó giờ nào cộng với chính nó cũng phải được $0$. Nhưng trên đồng hồ, giờ 1 cho $1+1=2$, mà giờ 2 không phải là giờ 0. Thế nên các giờ này không có cơ sở, và cách chứng minh của ta không dùng được. Những thứ chỉ cộng và trừ được như thế gọi là nhóm abel, và với chúng thì mỗi lần gặp một dãy khớp lại phải hỏi xem nó có chẻ ra không.
 
-Cửa phòng này có một cái khóa không có lỗ khóa. Trên khóa là một bánh xe ghi các số từ không đến chín. Phía trên, chỗ đáng lẽ có số phòng, chỉ còn gỉ sắt.
+## Con đường đã đi
 
-"Xoay bánh xe đến đúng số phòng," Dunmirra nói. "Thế là mở. Xoay sai thì nó khóa đến tối hôm sau. Người ta làm thế để phòng trộm."
+![Hình 8. Từ một mặt số chỉ 0 đến việc chọn một đường về.](figs/08-vi.svg)
 
-"Mà số bao nhiêu ạ?"
+Tối đến, bà Gessolk khóa van hơi. Chủ nhật là ngày lau lò, và suốt một ngày ấy trong gian lò nhìn rõ được mọi thứ, muốn thử gì cũng được: ngọn đèn, tấm mành, sàn nhà với chiếc đinh đồng. Bà để một tờ giấy kẻ ô lên ghế đẩu rồi đưa cho Oliver một viên phấn.
 
-Mọi người nhìn Gessolk.
-
-"Tôi trông cái van," bà nói. "Tôi đã sang chỗ máy bao giờ đâu."
-
-## Hai, năm, bốn
-
-"Hai, năm, bốn," Oliver nói. "Lên một cái, rồi cứ thế xuống từng số một. Vậy là ba."
-
-"Tầm tầm là được," Gilmirk nói.
-
-Oliver đã đặt tay lên bánh xe. Rồi cậu lại bỏ tay ra.
-
-"Không," cậu nói. "Đấy là *trông* thì thế thôi. Bà ấy kể người ta xây thế nào rồi mà." Cậu đi ngược các phòng về tận cửa đầu, và mọi người nghe cậu đi đi lại lại. Rồi cậu quay lại, chậm hơn, vừa đi vừa nói với mấy bức tường.
-
-"Trong này có hai. Bên trái là tường, nên chưa có gì vào. Vậy không gì được tắt. Cả hai đi tiếp." Cậu bước qua ngưỡng cửa. "Trong này có năm. Hai trong số đó vừa mới vào, đến cửa sau là tắt. Còn ba. Chúng không được ở lại, nên chúng đi tiếp." Cậu bước qua ngưỡng cửa sau. "Bốn. Ba thứ vừa vào. Chúng tắt. Còn một, và nó đi tiếp."
-
-Cậu đứng trước cái khóa.
-
-![Hình 2. Bốn phòng nhìn từ trên xuống. Hình vuông là thứ gió từ bên trái vào và tắt ở cửa sau. Hình tròn là thứ gió đi tiếp.](figs/2-halls.svg)
-
-Phải xoay bánh xe đến số mấy? Còn có một cách ngắn hơn cách đi bộ của Oliver, chỉ dùng cộng và trừ. Bạn tìm cả hai rồi hãy đọc tiếp.
-
-::: {.play #four-doors}
-![](figs/play-still.svg)
-
-**Dãy phòng của thợ xây.** Bạn nói xem qua mỗi cửa có mấy thứ gió. Một phòng là đúng nếu số vào và số đi tiếp cộng lại bằng số của phòng. Ở việc đầu thì mất số cuối, ở việc thứ hai thì mất một số ở giữa. Dãy thứ ba là do một ông thợ khác chào hàng. Làm trên giấy thì viết các số thành hàng rồi bắt đầu từ bên trái: chưa có gì vào, nên tất cả đi tiếp.
-:::
-
-"Có một thứ vào," Oliver nói. "Mà sau phòng cuối là cái máy, không gì được sang đấy. Vậy trong phòng thứ tư có gì thì phải tắt hết ở cửa cuối. Mà chỉ cái gì vừa vào mới được tắt. Thế là một, không có gì khác." Cậu xoay bánh xe đến số một.
-
-Không có gì xảy ra, trong một khoảng đủ lâu để người ta kịp hối hận. Rồi nó kêu *tách*.
-
-"Hai trừ năm cộng bốn trừ một," giáo sư nói. Ông đã viết lên cổ tay áo. "Bằng không. Các em thấy đấy, thứ gió nào cũng được đếm hai lần. Một lần ở phòng nó sinh ra và một lần ở phòng nó tắt. Một lần cộng, một lần trừ. Cuối cùng chẳng còn gì."
-
-"Vậy là em đi bộ công cốc à?" Oliver hỏi.
-
-"Em có đi thì tôi mới viết ra được," giáo sư nói.
-
-## Một nhịp
-
-Số Tám đứng trong bóng tối như hôm đầu tiên. Ngọn đèn soi được ba mặt số, và nếu mang đèn đi dọc theo thì lại thấy ba mặt khác.
-
-Bên cạnh mặt số cuối cùng có một vật vuông vắn treo dưới tấm vải dầu. Tấm vải xám bụi, và từ ngày kéo phanh đến giờ chưa ai giở nó ra. Dunmirra cầm một góc. Bà nhắm mắt. Rồi bà kéo.
-
-Đó là một tấm biển đồng có tám hàng, mỗi hàng tám số, và hóa đơn của ông thợ khắc đã ghi đúng. Số nào cũng là số nguyên.
-
-"Trên này ghi một nhịp làm gì," Dunmirra nói. "Mỗi mặt số một hàng. Lấy bao nhiêu phần mặt thứ nhất, bao nhiêu phần mặt thứ hai, cứ thế."
-
-"Cho nó đi một nhịp được không bác?" Oliver hỏi.
-
-Bà nghĩ lâu đến nỗi dầu trong đèn kêu lên một tiếng.
-
-"Một," bà nói. "Quay tay. Xong là phanh. Một nhịp thì tôi ghìm được. Hai nhịp thì tôi không dám hứa."
-
-"Khoan ạ," Alice nói. "Cho cháu mượn cái đèn trước đã. Cả bút chì nữa."
-
-Cô ngồi xuống trước tấm biển. Cô tìm một cách đặt các mặt số sao cho hàng nào cũng ra không, tức là có thứ đi vào mà chẳng có gì đi ra. Nửa giờ sau cô có một cách. Một giờ sau cô có cách thứ hai, không phải là bội của cách đầu. Rồi cô tìm được cách thứ ba, nhưng đó chỉ là hai cách đầu cộng lại. Sau đó thì không tìm được nữa, và cô nói được vì sao. Phần còn lại của tấm biển làm sáu việc khác nhau, và trong sáu việc ấy không việc nào ghép được từ những việc kia.
-
-Tôi cũng muốn in tấm biển ra đây. Nhưng Alice đã cất tờ giấy của cô vào túi cùng tấm thẻ, và nó nằm đấy đến tận Chương 4.
-
-"Giờ anh đặt mặt số đi," cô bảo Oliver. "Thích thế nào cũng được."
-
-Khi đang kéo phanh thì lấy một ngón tay cũng xoay được kim. Oliver đặt tùy thích, mỗi bà cô một con số. Alice chép cả tám số vào một mẩu giấy. Rồi Dunmirra nắm lấy bánh phanh, còn Oliver và Gilmirk nắm lấy tay quay. Tay quay dài bằng cả người Oliver.
-
-Nó quay đúng một vòng. Có cái gì rất lớn trở mình trong giấc ngủ. Sàn nhà rung ù ù, và ở căn phòng đằng sau dãy phòng, mấy cái đĩa trên bàn kêu lanh canh. Rồi phanh lại đóng, và các kim đứng yên ở chỗ mới. Alice chép chúng vào mẩu giấy thứ hai, đến từng phần trăm.
-
-"Bây giờ làm lại từ đầu," cô nói. "Nhưng không phải từ chỗ cũ."
-
-Cô đưa các kim về chỗ mấy bà cô của Oliver. Rồi cô xoay tiếp. Cô cộng thêm hai lần chiều thứ nhất của mình và một lần chiều thứ hai. Xong xuôi thì hầu như chẳng kim nào còn đứng chỗ Oliver đã đặt.
-
-"Khác hẳn rồi còn gì," Oliver nói.
-
-"Vâng," Alice nói. "Anh quay đi."
-
-Nó lại trở mình trong giấc ngủ. Phanh đóng. Dunmirra soi đèn vào ba mặt đầu, và Alice giơ mẩu giấy lên.
-
-Giống nhau. Ba mặt tiếp theo. Giống nhau. Hai mặt cuối.
-
-"Đến từng phần trăm," Gerdisk nói. Ông đã quên cả thở.
-
-![Hình 3. Hai chỗ xuất phát, mỗi chỗ một nhịp. Các kim bắt đầu khác nhau và kết thúc giống nhau. Vị trí kim trong hình không phải vị trí thật.](figs/3-two-starts.svg)
-
-Mọi người xem xong cả rồi, Euclid vẫn còn nhìn mặt số thứ nhất. Chẳng ai hỏi nó.
-
-"Vậy là nó không biết được," Oliver nói. "Bây giờ ai chỉ nhìn mặt số thì không thể nói là mấy bà cô của anh hay là số của em. Nó *quên* rồi." Cậu im một lát, và nhìn là biết cậu đang thấy đống bát, tất cả đống bát từ nay đến Giáng sinh. "Thế còn lại bao nhiêu?"
-
-"Cái đó thì anh tự nói được," Alice bảo. "Đây là một dãy phòng. Phòng đầu là những gì nó quên."
-
-"Hai," Oliver nói. "Rồi tám. Rồi đến cái đi ra." Cậu đếm trên ngón tay, tuy chẳng cần đến ngón tay. "Hai trừ tám cộng bao nhiêu thì bằng không. Sáu."
-
-![Hình 4. Số Tám là một dãy ba phòng. Quên đi hai chiều, vào tám chiều, còn lại sáu.](figs/4-eight.svg)
-
-Alice lấy tấm thẻ trong túi ra. Dưới dòng thứ nhất cô viết dòng thứ hai:
-
-"Một nhịp quên mất hai chiều. Còn lại sáu."
+Hai người đứng ở hai chỗ trên cùng một vệt sáng và làm theo cùng một quy tắc. Với những quy tắc nào, họ luôn dừng trên cùng một vệt?
 
 ## Bí mật toán học
 
-Một dãy không gian, từ mỗi không gian có một ánh xạ tuyến tính sang không gian kế tiếp,
+> **Định nghĩa.** Một dãy ánh xạ tuyến tính là khớp tại không gian $V$ nếu ảnh của ánh xạ đi vào $V$ bằng hạt nhân của ánh xạ đi ra khỏi $V$. Dãy khớp ngắn là dãy $0\to U\to V\to W\to0$, với các ánh xạ $f:U\to V$ và $g:V\to W$, khớp tại $U$, $V$ và $W$.
+>
+> **Ý nghĩa.** $f$ là đơn ánh, $\operatorname{im}f=\ker g$, và $g$ là toàn ánh. Khi đó $W\cong V/f(U)$. Nếu $V$ có số chiều hữu hạn thì $\dim V=\dim U+\dim W$.
+>
+> **Đường về.** Với mỗi dãy khớp ngắn của các không gian vector có một ánh xạ tuyến tính $s:W\to V$ sao cho $g(s(w))=w$ với mọi $w$, gọi là một lát cắt của $g$. Với mỗi lát cắt, $V=f(U)\oplus s(W)$.
+>
+> **Dãy dài hơn.** Nếu $0\to V_1\to V_2\to\dots\to V_n\to0$ khớp tại mọi chỗ và mọi số chiều đều hữu hạn, thì $\dim V_1-\dim V_2+\dim V_3-\dots=0$.
 
-$$0\to V_1\xrightarrow{f_1}V_2\xrightarrow{f_2}V_3\xrightarrow{f_3}V_4\to0,$$
+Mọi không gian ở đây đều là không gian vector trên cùng một trường $F$. Số $0$ ở hai đầu là không gian chỉ có vector $0$. Dấu $\oplus$ chỉ tổng trực tiếp: mỗi $v$ của $V$ viết được theo đúng một cách thành một vector của $f(U)$ cộng một vector của $s(W)$.
 
-gọi là **dãy khớp** nếu ở mỗi không gian, ảnh của ánh xạ đi vào đúng bằng hạt nhân của ánh xạ đi ra. Đó là luật của bà Gessolk nói gọn trong một câu. *Ảnh nằm trong hạt nhân* nghĩa là không gì lọt qua được hai cửa. *Hạt nhân nằm trong ảnh* nghĩa là chỉ những gì vừa vào mới tắt. Số không bên trái nói rằng $f_1$ không làm mất gì. Số không bên phải nói rằng $f_3$ đi đến được mọi chỗ.
+## Sổ tay của Alice
 
-Nếu các số chiều hữu hạn thì đem cộng trừ xen kẽ sẽ được không:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Khớp | Cặp sinh đôi được gửi đến, cặp sinh đôi bị quên | Biết ánh xạ sau quên gì |
+| $0$ bên trái, $0$ bên phải | Hai buồng nhỏ | Viết gọn "đơn ánh" và "toàn ánh" |
+| $0\to U\to V\to V/U\to0$ | Không gian con và không gian thương trên một dòng | Nhận ra một không gian thương |
+| $5=2+3$ | Cánh cửa bị kẹt | Đếm mà không cần nhìn vào trong |
+| $1-3+4-2=0$ | Những phần đi từ thanh này sang thanh kia | Tìm một số chiều còn thiếu |
+| Lát cắt | Hai đường về từ số 3 | Đi ngược lại $g$ theo một lựa chọn |
+| Tổng trực tiếp | $(5,2)=(2,2)+(3,0)$ | Tách mỗi vector theo đúng một cách |
+| Dãy không chẻ ra | Đồng hồ bốn giờ | Thấy cơ sở có ích ở chỗ nào |
 
-$$\dim V_1-\dim V_2+\dim V_3-\dim V_4=0$$
+## Thử nghĩ xem
 
-Dãy ngắn nhất cho ra chuyện có ba không gian, và cả chương này nằm trong đó. Với một không gian con $W$ của $V$ thì dãy ấy là
+1. Trong ống thứ nhất giờ là máy $f(x)=(x,2x)$. Máy thứ hai nào làm cho dãy phòng khớp, $2x-y$ hay $x-y$?
+2. Một dãy nằm giữa hai buồng nhỏ, khớp tại mọi chỗ, các gian có số chiều $2$, $5$, $n$ và $1$. Tìm $n$.
+3. Bà Gessolk muốn một đường về cho $g(x,y)=x-y$ dẫn từ 3 tới $(5,2)$. Đó là đường nào? Nó tách $(5,2)$ ra sao?
 
-$$0\to W\to V\to V/W\to0$$
-
-Đầu tiên là cái bạn quên, rồi đến tất cả, rồi đến cái còn lại. Với Số Tám thì ba con số là 2, 8 và 6.
-
-Với không gian vectơ thì còn đi ngược lại được. Ta có thể chọn trong $V$ một bản sao của $V/W$, và khi ấy $V$ ghép lại từ $W$ và bản sao này. Nhưng phải chọn, mà có rất nhiều cách chọn. Không gian thương là cách có được cái còn lại mà không phải chọn gì.
-
-## Câu đố
-
-1. Ba phòng liền nhau, bên trái là tường, bên phải cũng là tường. Phòng đầu ghi số 4, phòng thứ hai ghi số 9. Trên cửa thứ ba là số mấy?
-2. Trên kệ của bác Forsolk có một cỗ máy. Bỏ vào một công thức gồm các lọ 1, *x*, *x*² và *x*³ thì nó cho ra độ dốc, là một công thức gồm các lọ 1, *x* và *x*². Vậy ta có dãy ?, 4 và 3. Số đầu là mấy, và đó là lọ nào?
-3. Một ông thợ khác chào bán bốn phòng mang số 2, 1, 3 và 4. Giáo sư viết 2 − 1 + 3 − 4 lên cổ tay áo và được không. Có nên mua không?
-
-::: answers
-**1.** Số 5, vì $4-9+5=0$. **2.** Số 1. Đó là lọ 1, tức là mặt đất bằng. Cộng thêm vào công thức một số không đổi thì độ dốc chẳng hay biết gì. **3.** Không. Cả hai thứ gió của phòng đầu đều phải đi tiếp, mà phòng thứ hai chỉ có chỗ cho một. Dãy khớp nào cũng cho ra không, nhưng không phải cứ cho ra không thì là dãy khớp.
+::: {.answers}
+**Lời giải.** 1. Là máy $2x-y$. Nó quên các cặp có $y=2x$, và đó đúng là các cặp $(x,2x)$ được gửi đến. Nó cũng đạt tới mọi số $t$, chẳng hạn từ $(0,-t)$. Máy $x-y$ đưa $(1,2)$ tới $-1$, nên nó không quên những gì được gửi đến. 2. $2-5+n-1=0$, nên $n=4$. Thử lại: từ gian thứ nhất đi tiếp 2, từ gian thứ hai $5-2=3$, từ gian thứ ba $4-3=1$, từ gian thứ tư $1-1=0$. 3. Đường về phải tuyến tính, nên nó đưa 1 tới một phần ba của $(5,2)$: $r(t)=(\tfrac53t,\tfrac23t)$. Thử lại: $\tfrac53t-\tfrac23t=t$. Cặp $(5,2)$ nằm ngay trên đường về này, nên nó là $(0,0)+(5,2)$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Gió lùa thật thì không có từng thứ để mà đếm, và cũng chẳng giữ hai điều luật. Vì thế phòng thật mới có bụi trong góc. Các kim ở Hình 3 đứng đại đâu đó, vì ngoài Alice ra chưa ai biết các con số. Còn chuyện lúc nào cũng ghép lại được một không gian từ cái đã mất và cái còn lại, đó là không gian vectơ tử tế với ta. Với đồng hồ thì có khi hỏng. Một cái đồng hồ bốn giờ mất đi một cái đồng hồ hai giờ thì còn lại một cái đồng hồ hai giờ. Nhưng hai cái đồng hồ hai giờ không làm thành một cái bốn giờ: ở chúng, kim nào đi hai bước cũng về chỗ cũ.
+**Người đãng trí tìm ra dãy khớp.** Witold Hurewicz sinh năm 1904 ở Łódź, học ở Vienna, về sau làm trợ lý ở Amsterdam. Người ta nhớ đến ông nhiều nhất vì hai khám phá. Một là các nhóm đồng luân bậc cao, một công cụ để nghiên cứu hình dạng, vào các năm 1935 và 1936. Hai là các dãy khớp, năm 1941. Công trình của ông mở đường cho ngành đại số đồng điều. Một cuốn từ điển tiểu sử các nhà khoa học tả ông là người uyên bác, duyên dáng và đãng trí đến mức mẫu mực. Cũng theo cuốn ấy, có lẽ chính tật này đã khiến ông mất mạng. Năm 1956, trong một chuyến đi chơi của hội nghị ở Mexico, ông ngã từ một kim tự tháp cổ và mất hai ngày sau đó ở Mérida.
 
-## Trên bến tàu
-
-Có bảy cái đĩa súp, bảy cái thìa và một cái nồi. Oliver rửa và không nói gì mấy. Bà Gessolk ngồi ở bậc thang dưới cùng, mũ để trên đầu gối. Bốn mươi năm nay bà chưa sang bên này.
-
-"Đến Giáng sinh à?" bà hỏi.
-
-"Đến Giáng sinh ạ," Oliver nói.
-
-"Thế thì tôi mang cả nồi của tôi sang," bà nói.
-
-Gerdisk và Gilmirk ngồi cạnh nhau, giữa hai ông có một quyển sổ, quyển mỏng. Thỉnh thoảng một ông chỉ vào một con số, và ông kia gật đầu.
-
-Alice để tấm thẻ trên đầu gối. "Phải có một đoạn thơ," cô nói. "Cho bài hát dài. Để còn nhớ mình đã tìm ra thế nào."
-
-::: verse
-| Hai nơi khởi bước xa nhau,
-| chạy xong một nhịp, về sau một nhà.
-| Từ kia sang đấy bao xa,
-| đoạn đường ấy chính máy đà quên đi.
-:::
-
-Giáo sư để quên cái ô ở chỗ Số Tám, thế là họ quay lại một lần nữa, qua hai, năm, bốn và một. Dunmirra cầm đèn đi trước, vòng qua đầu máy, rồi dừng lại ở đó. Ánh sáng không rơi vào gạch. Nó rơi vào kính, một mặt kính tròn, và bên cạnh lại có một mặt nữa. Bà giơ đèn lên cao hơn. Đó là cả một bức tường đồng hồ đo, hàng nọ trên hàng kia, và trong mỗi cái có một chiếc kim mảnh đang run.
-
-"Bốn trăm cái," Dunmirra nói. "Mỗi cái chỉ một con số."
-
-"Số của cái gì ạ?" Alice hỏi.
-
-Dunmirra nhắm mắt lại lắng nghe.
-
-"Câu ấy," bà nói, "lần nào ông thanh tra cũng hỏi."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Định lý này của ai? · Người vẽ ra dãy mũi tên**
-
-Dãy khớp là phát hiện của Witold Hurewicz, năm 1941. Hurewicz sinh ở Łódź năm 1904, học ở Vienna, làm việc ở Amsterdam rồi sang Mỹ. Một phát hiện sớm hơn, từ năm 1935 đến 1936, cũng nổi tiếng không kém: các nhóm đồng luân bậc cao. Ý ấy không mới, nhưng trước đó chưa ai theo đuổi cho đến nơi đến chốn. Một người viết tiểu sử gọi Hurewicz là "a paragon of absentmindedness", mẫu mực của tính đãng trí, và cho rằng có lẽ chính tật ấy đã gây ra cái chết. Tháng 9 năm 1956, trong một chuyến đi chơi của hội nghị ở Mexico, Hurewicz ngã từ một kim tự tháp xuống và mất hai ngày sau ở Mérida. Dãy mũi tên nhỏ thì còn lại.
-
-*Nguồn: MacTutor History of Mathematics, Đại học St Andrews, "Witold Hurewicz".*
-:::
-
-::: card
-**Đọc thêm · Một quyển sách không mất tiền**
-
-Nếu bạn muốn biết một cỗ máy làm gì mà không phải viết ra tấm biển nào, hãy đọc *Linear Algebra Done Right* của Sheldon Axler. Bản in lần thứ tư là sách truy cập mở. Bạn có thể lấy trọn quyển từ trang của tác giả, dạng PDF, không phải trả tiền. Sách bắt đầu bằng không gian, cơ sở và ánh xạ tuyến tính, còn định thức thì để dành đến cuối sách. Tác giả từng viết một bài báo nhan đề "Down with Determinants!", nghĩa là "Đả đảo định thức!", nên bạn biết ngay mình đang gặp ai.
-
-*Nguồn: S. Axler, trang của sách "Linear Algebra Done Right", linear.axler.net.*
-:::
-
-::: links
-**Truyện sau:** 3.1, ở đó phải có người nói được bốn trăm cái đồng hồ kia đo cái gì.
-
-**Quay lại:** 2.3, *Cái còn lại là cái chưa quên*, ở đó Oliver đánh cược. Và 1.5, nơi tấm thẻ được viết dòng đầu.
-
-**Bưu thiếp từ ga G4** (Đa tạp): *"Oliver thân mến, chúng tôi bán viền. Viền của cái đĩa là một cái vòng, còn viền của cái vòng thì không có gì. Cái thứ hai chúng tôi đành phải trả lại tiền. Edmund & Sons, chi nhánh Viền."*
-
-**Trong Math3 Handbook:** A2, mục 2.6, định nghĩa `def:quo-exact-sequence`, ví dụ `ex:quo-ses-quotient`, mệnh đề `prop:quo-split`, hệ quả `cor:quo-alternating-sum`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Witold Hurewicz", MacTutor History of Mathematics Archive.*

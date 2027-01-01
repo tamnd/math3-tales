@@ -1,223 +1,167 @@
 ---
-title: Mỗi nhân tử chỉ một lần
+title: Đổi chỗ trên hai chiếc đồng hồ
+form: 2
+quote: "Cứ chuông reo là anh em tôi đổi mũ. Ở tầng trên thì người ta còn nhận ra."
+by: "Lời một trong hai người trực thang máy"
 ---
 
-::: sofar
-**Chuyện đã qua.** Lần đầu tiên Số Tám im, nhưng chỉ vì hai phòng không bao giờ nghỉ đã bị bỏ ra ngoài. Công thức ngắn nhất của cô ấy có bảy nhịp: *t* ba lần, *t*² + 1 và *t*² + *t* + 1. Trên cần phanh còn tám mươi bảy vạch. Alice đã hỏi sao *t* có đến ba lần, mà hai cái kia chỉ một lần.
+Trực thang máy ở Xưởng Tối là hai anh em, và cứ chuông reo là hai người đổi mũ cho nhau. Sáng hôm ấy bà họa viên lấy phấn viết lên mỗi mũ một con số, mũ bên trái số 5, mũ bên phải số 1. Chuông reo. Số 1 sang trái, số 5 sang phải.
+
+Đó là một cỗ máy có hai mặt số, và mỗi nhịp của máy là một phép **đổi chỗ**:
+
+$$S=\begin{pmatrix}0&1\\1&0\end{pmatrix}\qquad S\begin{pmatrix}5\\1\end{pmatrix}=\begin{pmatrix}1\\5\end{pmatrix}$$
+
+Hôm trước Alice hỏi làm sao chỉ nhìn công thức mà biết một cỗ máy có dễ chịu hay không. Dễ chịu nghĩa là trong mỗi phòng, một nhịp chỉ là nhân với một con số. Bà họa viên chẳng nói gì, chỉ mời cô bé ra thang máy.
+
+![Hình 1. Hai người trực thang máy. Chuông reo thì số bên trái sang phải, số bên phải sang trái.](figs/01-vi.svg)
+
+## Hai mũ cùng số và hai mũ đối nhau
+
+Chuông reo hai lần thì mũ ai lại về đầu nấy. Vậy $S^2=I$, và ta có công thức
+
+$$x^2-1=(x-1)(x+1)$$
+
+Hai nhân tử không có mảnh nào chung, vì $(x+1)-(x-1)=2$, và một nửa của số ấy là 1. Theo mục 5.5, cú đẩy nào cũng có hai phần: một nửa tổng của cú đẩy với nhịp kế tiếp, và một nửa hiệu. Với $(5,1)$ thì nhịp kế tiếp là $(1,5)$. Một nửa tổng là $(3,3)$, một nửa hiệu là $(2,-2)$.
+
+| Cú đẩy | Sau một nhịp | Phần của $x-1$ | Phần của $x+1$ |
+| --- | --- | --- | --- |
+| $(5,1)$ | $(1,5)$ | $(3,3)$ | $(2,-2)$ |
+| $(4,0)$ | $(0,4)$ | $(2,2)$ | $(2,-2)$ |
+| $(0,2)$ | $(2,0)$ | $(1,1)$ | $(-1,1)$ |
+
+Hai mũ cùng một số thì đổi cũng như không. Ở đây một nhịp là nhân với 1. Hai mũ là hai số đối nhau thì đổi xong, cả hai số cùng đổi dấu. Ở đây một nhịp là nhân với $-1$. Hai phòng là hai đường thẳng. Cú đẩy nào cũng tách được thành hai phần, mỗi phần nằm trên một đường thẳng, và ở đó máy chỉ nhân với một số.
+
+![Hình 2. Cú đẩy (5, 1) và cú đẩy sau một nhịp, (1, 5). Phần (3, 3) thì giữ nguyên, phần kia thì đổi dấu.](figs/02-vi.svg)
+
+::: {.verse}
+**Ở cửa thang máy**
+
+| Ba, ba đổi chỗ cho nhau,
+| Ba ba vẫn thế, khác đâu chút nào.
+| Hai, trừ hai lúc đổi trao,
+| Chỉ hai dấu đảo, số nào có thay.
 :::
 
-Sáng ngày hai mươi chín Oliver gỡ câu đố khỏi cửa. Cậu gỡ bằng tuốc nơ vít, dù nó chỉ treo trên một cái đinh.
+Chương 8 của A1 gọi cỗ máy như thế là **chéo hóa được**: máy có một cơ sở gồm toàn vector riêng. Viết theo cơ sở ấy, ma trận của máy chỉ có số trên đường chéo chính, ở đây là 1 và $-1$, còn lại toàn số 0.
 
-"*Ai xong cứ lấy tôi đong, chẳng thừa*," cậu đọc. "Thế mà cả tuần anh cứ tưởng nó nói về cái bánh."
+## Công thức phải có dáng thế nào
 
-"Mặt sau còn trắng," Dunmirra nói rồi lấy tờ giấy khỏi tay cậu. Ở Xưởng Tối không ai vứt giấy. Bà cắt nó làm đôi. Nửa này bà viết *TÁCH ĐƯỢC*, nửa kia bà viết *KHÔNG TÁCH ĐƯỢC*, rồi dán một nửa vào bên trái cái ngăn kéo to, một nửa vào bên phải. Sau đó bà dốc cả ngăn kéo ra bàn.
+"Vậy tớ biết phải nhìn vào đâu rồi," Alice nói. "Nhân tử nào cũng là $x$ trừ đi một số, và không nhân tử nào có mặt hai lần."
 
-Đó là ngăn đựng các tấm biển của cỗ máy tập. Có ba mươi mốt tấm. Bốn mươi năm nay ai dùng xong cũng cất vào mà không nhìn.
+Cô thử câu ấy theo cả hai chiều. Giả sử công thức ngắn nhất của một cỗ máy là $(x-c_1)\cdots(x-c_k)$, với $k$ số khác nhau. Hai nhân tử $x-c$ khác nhau thì không có mảnh nào chung, nên mỗi nhân tử có một phòng. Trong phòng của $x-c$, chỉ riêng nhân tử này đã đủ làm im, vậy ở đó một nhịp là nhân với $c$. Trong mỗi phòng chọn cơ sở nào cũng được. Gộp lại thì có một cơ sở gồm toàn vector riêng.
 
-"Ngày kia ca thợ về," bà nói. "Đến lúc ấy tôi muốn chúng phải đâu ra đấy. Tấm bên trái thì tôi cho mượn được, tấm bên phải thì không."
+Giờ đến chiều ngược lại. Giả sử một cỗ máy có cơ sở gồm toàn vector riêng, và $c_1,\dots,c_k$ là các trị riêng khác nhau của chúng. Lấy tích của mọi $x-c_i$, mỗi nhân tử một lần. Cú đẩy nào trong cơ sở cũng gặp nhân tử của mình và im. Vậy cả máy im, và công thức ngắn nhất là ước của tích này. Một tích không có nhân tử lặp thì ước của nó cũng không có.
 
-"Thế nào là tách được ạ?" Oliver hỏi.
+Thế là nhìn công thức mà biết được. Bà họa viên rút trong ngăn kéo ra năm tấm thẻ.
 
-## Hai cái ghế
+| Cỗ máy | Công thức ngắn nhất, tách thành nhân tử | Dễ chịu không? |
+| --- | --- | --- |
+| phép đổi chỗ | $(x-1)(x+1)$ | có |
+| $(a,b)$ thành $(a,0)$ | $x\,(x-1)$ | có, với 0 và 1 |
+| phép trượt $(a,b)$ thành $(a+b,b)$ | $(x-1)(x-1)$ | không, chỉ có một đường thẳng |
+| $D$ ở mục 5.3: 2, 2, 3 trên đường chéo chính | $(x-2)(x-3)$ | có |
+| $J$ ở mục 5.3: như $D$, thêm số 1 ở phía trên | $(x-2)(x-2)(x-3)$ | không |
 
-Bà lắp một tấm vào cỗ máy tập. Hôm nay nó có hai mặt số.
+Hai máy cuối có cùng đa thức đặc trưng, $(x-2)^2(x-3)$. Vậy đa thức đặc trưng không quyết định được. Một nhân tử đứng hai lần ở đó có khi vô hại, như với $D$. Đứng hai lần trong công thức ngắn nhất thì không.
 
-$$\begin{bmatrix}0&1\\1&0\end{bmatrix}$$
+![Hình 3. Ba cỗ máy trong bảng và phép quay một phần tư vòng, sẽ gặp ở phần sau. Trên trường số thực, mỗi máy giữ những đường thẳng này.](figs/03-vi.svg)
 
-"Tấm này tên là *hai cái ghế*," bà nói. "Mỗi nhịp hai con số đổi chỗ cho nhau. Đặt 5 và 2 thì nó chỉ 2 và 5, rồi lại 5 và 2. Bây giờ tôi muốn một chiều mà cỗ máy để yên. Kéo dài hay thu ngắn cũng được, lật ngược cũng được. Nhưng phải nằm lại trên đường thẳng của nó. Chúng tôi gọi thế là một chiều riêng."
+## Xuống tầng hầm
 
-Việc này Alice biết. Đó là cuộc săn những mũi tên đặc biệt, và xưa nay cô săn giỏi. Cô đặt 1 và 1. Hai con số đổi chỗ, mà chẳng ai thấy gì. Rồi cô đặt 1 và −1, máy cho ra −1 và 1.
+Nãy giờ Oliver cứ nhìn cái thang máy. Dưới tầng hầm có chiếc đồng hồ chỉ có hai giờ, 0 và 1, ai làm việc dưới ấy cũng phải đếm theo đồng hồ này. "Hai bác mà xuống đó," cậu nói, "thì mất một đường thẳng cho xem."
 
-"Có hai chiều ạ," cô nói. "Một chiều để nguyên, một chiều bị lật ngược."
+Giáo sư Abel cho rằng đi thang máy thì chẳng ai mất gì cả. Thế là mọi người cùng xuống xem. Trên đồng hồ hai giờ chỉ có ba cú đẩy khác vector 0.
 
-"Hai mặt số mà có hai chiều riêng. Vậy cái gì cũng là hỗn hợp của hai chiều ấy," Dunmirra nói. "Thế thì tôi cần gì tấm biển nữa. Tôi lấy hai mặt số cũ, chẳng dính dáng gì đến nhau. Một cái nhân với một, cái kia nhân với trừ một. Được việc y như thế, không tốn đồng nào, và cậu học việc nào cũng sửa được. *Thế* là tách được. Bên trái."
+| Cú đẩy | Sau một nhịp | Có ở lại đường thẳng của mình không? |
+| --- | --- | --- |
+| $(1,0)$ | $(0,1)$ | không |
+| $(0,1)$ | $(1,0)$ | không |
+| $(1,1)$ | $(1,1)$ | có, nhân với 1 |
 
-Alice lấy tấm tiếp theo, hai hàng 2 1 và 1 2. Vẫn hai chiều ấy. 1 và 1 thành 3 và 3, còn 1 và −1 thì đứng yên. Bên trái.
+Chỉ còn một đường thẳng. Trên đồng hồ hai giờ $1+1=0$, nên $-1$ cũng chính là 1. Ở đây hai mũ đối nhau cũng là hai mũ cùng số. Nhìn công thức cũng thấy thế. Trên đồng hồ hai giờ
 
-![Hình 1. Hai cái ghế. Mỗi nhịp hai bên đổi chỗ. Cân chung cả hai thì vẫn thế, còn phần bên này hơn bên kia thì đổi dấu.](figs/1-chairs.svg)
+$$x^2-1=(x+1)(x+1)$$
 
-Tấm thứ ba có hai hàng 1 1 và 0 1. Cô tìm ra 1 và 0 ngay, nó đứng yên. Rồi cô tìm chiều thứ hai. Cô thử 1 và 1, thử 1 và −1, 2 và 1, 1 và 2. Mặt số bên trái lần nào cũng chạy mất. Cô thử suốt một tiếng, cả với phân số.
+Một nhân tử đứng đó hai lần. Muốn tách cú đẩy như ban nãy cũng không được, vì phải chia cho 2, mà 2 là 0. Hai anh em vẫn cứ chuông reo là đổi mũ. Nhưng 5 là số lẻ, nên trên đồng hồ hai giờ nó là 1. Giờ mũ nào cũng số 1, và cả tầng hầm chẳng ai hay.
 
-"Cháu không tìm thấy," cô nói.
+Oliver đã đúng, và giáo sư ngả mũ của chính mình chào cậu. Nói một ma trận "chéo hóa được" thì chưa đủ. Phải nói cả trường đang dùng.
 
-"Là không có," Dunmirra hỏi, "hay là cháu không tìm thấy?"
+![Hình 4. Ba cú đẩy trên đồng hồ hai giờ. Hai cú đổi chỗ cho nhau, chỉ có (1, 1) ở lại.](figs/04-vi.svg)
 
-Câu ấy nghe hơi phũ, mà là câu hỏi hay. Trên bàn còn hai mươi tám tấm.
+::: {.verse}
+**Dưới tầng hầm**
 
-## Khỏi phải săn
-
-Từ nãy đến giờ Oliver rửa bát. Đó là một phần của món nợ cũ. Cậu ra, vai vắt cái khăn, và nhìn ba tấm biển.
-
-"Hai cái ghế thì quay hai vòng là mọi thứ như cũ," cậu nói. "Vậy là *t*² − 1. Cái này tách ra được." Từ hôm qua đến giờ gặp gì cậu cũng tách.
-
-$$t^2-1=(t-1)(t+1)$$
-
-"Vậy nó có hai phòng, một phòng cho *t* − 1 và một phòng cho *t* + 1," Alice nói. "Nhưng thế thì..." Cô ngừng lại.
-
-"Một phòng im nhờ *t* − 1, thế *nghĩa là* gì nhỉ?" Oliver hỏi. Cậu hỏi cái khăn thì đúng hơn là hỏi ai. "Một nhịp, bớt đi đứng yên, ra không. Vậy một nhịp *chính là* đứng yên. Cho mọi thứ trong phòng ấy! Còn ở phòng kia, một nhịp cộng đứng yên ra không. Vậy ở đó cái gì cũng chỉ bị lật ngược."
-
-"Cả phòng," Alice nói chậm rãi. "Trong đó em khỏi phải săn. Trong đó chiều *nào* cũng là chiều riêng."
-
-"Mà muốn vào phòng thì dùng mấy mảnh giấy. Mảnh số một cộng mảnh số không. Mảnh số một trừ mảnh số không. Tức là tổng và hiệu!" Cậu quăng cái khăn lên bàn. "Em thì tìm ra chúng, còn anh thì *đọc* được chúng. Nó nằm ngay trong công thức!"
-
-Bạn hãy dừng ở đây một chút. Tấm thứ ba có hai hàng 1 1 và 0 1. Phải thêm bớt gì vào hai nhịp để ra không, và công thức ấy tách thành những phần nào? Lấy riêng một phần thì có đủ không?
-
-::: {.play #which-drawer}
-![](figs/play-still.svg)
-
-**Trái hay phải?** Bạn lấy các nhân tử cho đến khi tấm biển của công thức chỉ còn số không, và lấy càng ít càng tốt. Rồi cất tấm biển vào một trong hai ngăn. Cái cuối cùng là một tấm bảng có hai cái đèn. Làm trên giấy thì tính tấm biển của một nhân tử trước, rồi mới nhân.
+| Dưới hầm chỉ có hai giờ,
+| Một và trừ một ai ngờ giống nhau.
+| Hai đường thẳng nhập, tìm lâu
+| Chỉ còn có một, trên lầu vẫn hai.
 :::
 
-"Hai nhịp, bớt hai lần một nhịp, cộng đứng yên," Alice tính. "Đó là *t* − 1, hai lần."
+Ngược lại, tính trên đồng hồ thì có khi nào một cỗ máy lại có thêm đường thẳng không? Phép quay một phần tư vòng biến $(a,b)$ thành $(-b,a)$, có công thức $x^2+1$. Trên trường số thực không tách ra được nhân tử nào, và không đường thẳng nào đứng yên. Trên đồng hồ năm giờ thì $2\cdot2=4=-1$, nên 2 là một nghiệm, nghiệm kia là 3. Alice thử cú $(1,3)$. Sau một nhịp là $(-3,1)$, ở đó cũng là $(2,1)$. Mà hai lần $(1,3)$ là $(2,6)$, cũng bằng $(2,1)$. Trong bảng dưới đây, $i$ là số phức có $i^2=-1$.
 
-$$\begin{aligned}(A-I)&=\begin{bmatrix}0&1\\0&0\end{bmatrix}\\(A-I)(A-I)&=\begin{bmatrix}0&0\\0&0\end{bmatrix}\end{aligned}$$
+| Trường | $x^2+1$ tách thành | Các đường thẳng mà phép quay giữ |
+| --- | --- | --- |
+| số thực | không tách được | không có |
+| số phức | $(x-i)(x+i)$ | của $(1,-i)$ với $i$, của $(1,i)$ với $-i$ |
+| đồng hồ 5 giờ | $(x-2)(x-3)$ | của $(1,3)$ với 2, của $(1,2)$ với 3 |
+| đồng hồ 2 giờ | $(x+1)(x+1)$ | của $(1,1)$ với 1 |
 
-"Một lần chưa đủ, vẫn còn một số một ở kia," Oliver nói. "Phải hai lần."
+Trên đồng hồ này, mỗi đường thẳng chỉ có năm điểm. Đường thẳng của $(1,3)$ gồm các bội $(0,0)$, $(1,3)$, $(2,1)$, $(3,4)$ và $(4,2)$, nên vẽ ra trông không giống một đường thẳng.
 
-"Mà nếu *có* hai chiều riêng thì một lần đã đủ," Alice nói. Cô nói lại lần nữa, vì câu ấy ngắn quá. "Cứ cho là cái gì cũng là hỗn hợp của các chiều riêng. Chiều nào cũng im nhờ phần của nó, *một* lần. Vậy em làm mỗi phần một lần, làm nối nhau, thế là im hết. Nhưng ở đây một lần chưa đủ. Vậy không có chiều thứ hai. *Không có* thật! Em thôi tìm được rồi!"
+![Hình 5. Hai mươi lăm cú đẩy trên đồng hồ năm giờ. Số trong chấm cho biết phép quay nhân cú đẩy ấy với mấy.](figs/05-vi.svg)
 
-"Giá mà biết từ một tiếng trước," cô nói thêm.
+## Có lặp hay không, khỏi cần tìm nghiệm
 
-Thế là cái luật viết vừa lên mảnh nhãn. Dunmirra ghi xuống dưới, chữ nhỏ: *mỗi nhân tử chỉ một lần*.
+Công thức của một cỗ máy lớn có thể rất dài, nghiệm có thể rất khó tìm. Nhưng nhân tử có lặp hay không thì chẳng cần nghiệm cũng biết. Ta lấy đạo hàm $m'$ của công thức $m$, theo quy tắc $x^k$ thành $k\,x^{k-1}$. Trên đồng hồ, đây chỉ là quy tắc cho các hệ số, không có độ dốc nào cả. Quy tắc đạo hàm của tích ở đó vẫn đúng, cứ thử với các tích $x^i\cdot x^j$ thì thấy.
 
-## Ba mươi mốt tấm biển
+Cho $x-c$ là một nhân tử, tức là $m=(x-c)\,h$. Theo quy tắc đạo hàm của tích, $m'=h+(x-c)\,h'$. Tại $c$, giá trị của $m'$ là $h(c)$. Vậy $x-c$ cũng là nhân tử của $m'$ khi và chỉ khi trong $h$ vẫn còn nhân tử này, nghĩa là $x-c$ có mặt hai lần trong $m$. Với một nhân tử $p$ dài hơn mà không tách được nữa, phép tính cũng như vậy: từ $m=p\,h$ suy ra $m'=p'h+p\,h'$. Nếu $p$ có mặt hai lần thì $p$ là ước của $h$, nên cũng là ước của $m'$. Nếu $p$ chỉ có mặt một lần thì $p$ không là ước của $h$, cũng không là ước của $p'$, vì $p'$ ngắn hơn và khác 0. (Trên mọi trường dùng trong chương này, $p'$ luôn khác 0.) Khi đó $p$ không là ước của $m'$. Vậy chỉ cần tìm mảnh chung của $m$ và $m'$, mà việc đó thì phép chia liên tiếp ở mục 5.1 làm được.
 
-Từ đó thì nhanh. Mỗi khởi đầu Oliver quay hai vòng, Alice tách công thức, Dunmirra đóng dấu. Có tấm biển mà cái gì qua nó một lần rồi thì từ đó đứng nguyên. *t*² − *t*, tức là *t* và *t* − 1, bên trái. Có tấm ghi 3 0 và 0 3, chỉ riêng *t* − 3 đã đủ. "Tấm lười nhất nhà," Dunmirra nói. Bên trái. Tấm 2 5 và 0 2 thì nhìn một cái là sang bên phải.
+Với $x^2-1$, đạo hàm là $2x$, không có mảnh nào chung. Dưới tầng hầm thì $2x$ bằng 0, mà công thức nào cũng là ước của 0. Vậy ở đó mảnh chung là cả $x^2-1$. Với phép trượt, $(x-1)^2$ có đạo hàm $2\,(x-1)$, mảnh chung là $x-1$. Phép thử này chỉ cho biết có nhân tử lặp hay không. Với phép quay trên trường số thực, chẳng tìm thấy gì lặp, mà vẫn không có đường thẳng nào, vì $x^2+1$ không tách được thành các nhân tử $x-c$.
 
-Rồi đến phép quay một phần tư vòng, hai hàng 0 −1 và 1 0. Công thức của nó là *t*² + 1, và cái này không tách ra được.
+## Con đường đã đi
 
-"Không tách được bằng những con số có trên mặt số," Alice nói. "Bằng số biết quay thì được ạ. *t* − *i* và *t* + *i*, mỗi cái một lần."
+![Hình 6. Hai câu hỏi dành cho công thức ngắn nhất. Câu nào cũng phải biết trường.](figs/06-vi.svg)
 
-"Tôi làm gì có mặt số nào chỉ số biết quay," Dunmirra nói. Bà nghĩ một lát. Rồi bà đặt tấm biển nằm vắt ngang hai nửa ngăn kéo.
+Cỗ máy dễ chịu là cỗ máy có công thức ngắn nhất tách được thành những nhân tử $x-c$ khác nhau, trên chính trường ta đang dùng để tính. Khi ấy trong mỗi phòng một nhịp là nhân với một số, và mười nhịp là nhân với lũy thừa bậc mười của số ấy.
 
-![Hình 2. Ngăn kéo. Bên trái là những tấm tách được thành các chiều riêng, bên phải là những tấm không tách được. Phép quay một phần tư vòng nằm vắt ngang, vì còn tùy được dùng những số nào.](figs/2-drawer.svg)
-
-Mười một giờ mười lăm, trên bàn chỉ còn một tấm bảng đen nhỏ có hai cái đèn và một cái nút. Đó là một bảng công tắc cũ trong thùng của Đội Đo Đạc Đầu Tiên.
-
-"Lại là hai cái ghế," Alice nói. "Bấm nút thì hai đèn đổi chỗ. Bấm hai lần là như cũ. *t*² − 1, tức là *t* − 1 và *t* + 1, mỗi cái một lần. Bên trái." Cô đã với tay lấy con dấu.
-
-Euclid ngồi xuống nửa bên phải của ngăn kéo.
-
-"Thử đi," Dunmirra nói.
-
-"Nhưng cháu *đọc* ra rồi mà."
-
-"Thế thì chắc là đúng, và thử chỉ mất hai lần bấm."
-
-Hai cái đèn thì chỉ có ba cách sáng. Alice bật cả hai rồi bấm. Cả hai vẫn sáng. Đó là tổng. Rồi cô muốn có hiệu. Một đèn bật, còn đèn kia *trừ* bật. Cô đứng đó, ngón tay đặt trên nút.
-
-"Làm gì có trừ," cô nói.
-
-"Bảng công tắc đếm bằng đồng hồ hai giờ," Oliver nói. "Trừ một là một."
-
-Cô bật riêng đèn trái, bấm, thì đèn phải sáng. Cô bật riêng đèn phải, bấm, thì đèn trái sáng. Không còn cách thứ tư. "Vậy là chỉ có *một* chiều," cô nói. "Ở đây tổng với hiệu là một. Mà *t* − 1 với *t* + 1..." Cô đặt con dấu xuống. "Không phải hai phần. Vẫn một phần ấy *hai lần*! Chỉ là viết ra thì trông khác."
-
-"Cùng một tấm biển," Dunmirra nói, "ở mặt số thì sang trái, ở đèn thì sang phải." Bà cầm tấm bảng đem sang bên phải. Muốn đặt xuống, bà phải nhấc con mèo lên.
-
-![Hình 3. Cùng một tấm biển, hai lần. Trên các mặt số, tổng và hiệu là hai chiều. Trên hai cái đèn, chúng là một.](figs/3-lamps.svg)
-
-Alice viết thêm mấy chữ nhỏ lên nhãn. Bây giờ trên đó ghi: *mỗi nhân tử chỉ một lần. Hỏi cái đồng hồ trước đã.*
-
-## Tấm biển lớn
-
-Cuối cùng bên trái có mười chín tấm, bên phải có mười một. Một tấm nằm vắt ngang.
-
-"Thế còn cô ấy?" Oliver hỏi. Cậu muốn nói gian máy bên kia. Qua bức tường chỉ nghe tiếng nước, ngoài ra không nghe gì.
-
-"Cô ấy không vừa ngăn kéo," Dunmirra nói.
-
-"Nhưng cứ cho là vừa đi ạ." Đến giờ cậu đã thuộc bảy nhịp như thuộc số nhà. "*t*² + 1 một lần. *t*² + *t* + 1 một lần. Bằng số biết quay thì đó là các chiều riêng, bốn chiều. Nhưng *t* thì có ba lần."
-
-"Vậy không phải bên trái," Alice nói. Đó là câu trả lời cho câu hỏi của chính cô, và bây giờ cô thấy câu hỏi ấy không còn hiền nữa. "Nếu trong phòng đầu chỉ có chiều riêng thì một nhịp là phòng ấy im. Đằng này phải ba. Vậy trong đó cái này dẫn sang cái kia. Rồi cái kia dẫn sang cái thứ ba." Cô nhìn bức tường. "Cái gì ở trong ấy *vậy*?"
-
-Không ai biết. Giáo sư khuấy súp, và khuấy hơi lâu quá.
-
-"Tính chất này có tên," rồi giáo sư nói. "Người ta bảo cỗ máy ấy **chéo hóa được**. Nếu nhìn từ các chiều riêng thì tấm biển của nó chỉ có số ở đường dốc."
-
-Oliver đã nghĩ sang chuyện khác. Cậu giơ tấm 1 1 và 0 1 lên trước đèn. "Bác Dunmirra ơi, ngộ nhỡ có người đến hỏi mượn một tấm bên phải thì sao ạ? Mình có lấy được cái chỗ *hỏng* ra khỏi nó không? Để có một tấm cho bên trái, và một chút còn thừa?"
-
-"Bốn mươi năm," Dunmirra nói, "mà chưa ai hỏi tôi câu ấy."
+Hai anh em lên lại tầng trên, và trên mũ lại là 1 và 5 như trước. Trên bàn còn hai tấm thẻ không đạt, phép trượt và $J$. Ở cả hai, chỉ vì một con số 1 nằm cạnh đường chéo chính mà hỏng hết. Oliver hỏi có cắt số 1 ấy đi được không. Mà cắt thì phải để ý điều gì?
 
 ## Bí mật toán học
 
-Cỗ máy $T$ gọi là **chéo hóa được** nếu có một cơ sở gồm toàn vectơ riêng. Định lý của truyện này nói khi nào thì có:
+> **Chéo hóa được.** Toán tử $T$ trên không gian hữu hạn chiều $V$ trên trường $F$ gọi là chéo hóa được nếu $V$ có một cơ sở gồm các vector riêng của $T$.
+>
+> **Định lý.** $T$ chéo hóa được trên $F$ khi và chỉ khi đa thức tối tiểu của $T$ là một tích
+>
+> $$m_T=(x-c_1)(x-c_2)\cdots(x-c_k)$$
+>
+> với các $c_i$ khác nhau trong $F$.
+>
+> **Cách thử nhân tử lặp.** Cho $c$ là một nghiệm của $m$ trong $F$. Khi đó $(x-c)^2$ là ước của $m$ khi và chỉ khi $m'(c)=0$.
 
-$$m_T=(t-\lambda_1)(t-\lambda_2)\cdots(t-\lambda_k)$$
+Các số $c_i$ là các trị riêng của $T$, mỗi số chỉ viết một lần, dù phòng của số ấy lớn đến đâu. Cả hai điều kiện đều cần: trên trường số thực, $x^2+1$ không có nhân tử lặp nhưng cũng không tách được.
 
-với các $\lambda_i$ đôi một khác nhau. Đa thức cực tiểu phải tách hết thành nhân tử bậc một, và mỗi nhân tử chỉ có mặt một lần.
+## Sổ tay của Alice
 
-Chiều thứ nhất là lý lẽ của Alice. Giả sử có một cơ sở gồm các vectơ riêng. Vectơ nào cũng im nhờ nhân tử $T-\lambda_j I$ của nó. Các nhân tử đổi chỗ được cho nhau. Vậy lấy tích, mỗi nhân tử một lần, thì cả cơ sở im, tức là mọi thứ im. Công thức ngắn nhất chia hết tích này.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+| --- | --- | --- |
+| Chéo hóa được | Hai mũ cùng số và hai mũ đối nhau | Trong mỗi phòng, một nhịp chỉ là nhân với một số |
+| Các nhân tử $x-c$ khác nhau | Năm tấm thẻ trong ngăn kéo | Quyết định mà không cần vector riêng |
+| Đa thức đặc trưng thì chưa đủ | $D$ và $J$ | Nhớ hỏi công thức ngắn nhất |
+| Trường cũng quyết định | Hai anh em dưới tầng hầm | Viết tên trường bên cạnh ma trận |
+| $m$ và $m'$ | $x^2-1$ và $2x$ | Tìm nhân tử lặp mà không cần nghiệm |
 
-Chiều ngược lại là lý lẽ của Oliver. Theo phân tích nguyên sơ ở truyện 5.5, không gian là tổng trực tiếp của các phòng $\ker(T-\lambda_iI)$. Mà trong một phòng như thế thì $Tv=\lambda_iv$ với mọi $v$. Ta lấy cho mỗi phòng một cơ sở rồi gộp lại.
+## Thử nghĩ xem
 
-Có ba điều suy ra ngay, chẳng tốn công:
+1. Ma trận $\begin{pmatrix}0&1\\4&0\end{pmatrix}$ có công thức $x^2-4$. Trên trường các phân số, máy giữ hai đường thẳng nào?
+2. Một cỗ máy chạy ba nhịp cũng như chạy một nhịp, tức là $T^3=T$. Máy có chéo hóa được trên trường số thực không? Còn trên đồng hồ hai giờ?
+3. Ba người ngồi quanh bàn tròn, cứ chuông reo là chuyền mũ sang cho người bên trái. Cỗ máy này có chéo hóa được trên trường số thực không? Trên trường số phức?
 
-- Nếu $P^2=P$ thì $m_P$ chia hết $t(t-1)$. Vậy phép chiếu nào cũng chéo hóa được.
-- Nếu $A^2=I$ thì $m_A$ chia hết $(t-1)(t+1)$. Vậy $A$ chéo hóa được, miễn là $1\ne-1$.
-- Nếu $T$ chéo hóa được và $U$ là một không gian con mà $T$ giữ nguyên thì trên $U$ cỗ máy $T$ cũng chéo hóa được. Vì ở đó công thức ngắn nhất là một ước của $m_T$.
-
-Tấm bảng hai đèn chính là ngoại lệ ở dòng thứ hai. Trong $\mathbb F_2$ ta có $t^2-1=(t-1)^2$, và ở đó tấm biển hai cái ghế chỉ có một vectơ riêng.
-
-Muốn biết có nhân tử nào lặp lại hay không thì không cần biết các nhân tử. Nếu $m=(t-\lambda)^2g$ thì $\lambda$ cũng là nghiệm của đạo hàm $m'$. Với hệ số hữu tỉ, $m$ có nghiệm bội trong $\mathbb C$ đúng khi $m$ và $m'$ có nhân tử chung, và phép chia ở truyện 5.1 tìm ra điều đó.
-
-## Câu đố
-
-1. Một tấm biển có ba hàng, ta chỉ biết là sau ba nhịp nó làm y như sau một nhịp: $A^3=A$. Bên trái hay bên phải?
-2. Tấm biển có hai hàng $1\;2$ và $3\;4$ có công thức $t^2-5t-2$. Các nhân tử của nó không đẹp. Hãy chỉ ra rằng không nhân tử nào lặp lại mà không cần tìm chúng.
-3. Tấm biển có hai hàng $1\;1$ và $0\;2$ cũng có số một nằm cạnh đường dốc, như tấm thứ ba trong truyện. Bên trái hay bên phải? Nếu là bên trái thì các chiều riêng là gì?
-
-::: answers
-**1.** Bên trái. $t^3-t=t(t-1)(t+1)$ làm nó im, mà công thức ngắn nhất chia hết cái này. Vậy trong công thức ngắn nhất, mỗi nhân tử cũng chỉ có một lần. **2.** Công thức có nhân tử lặp lại là $(t-a)^2=t^2-2at+a^2$. Từ $2a=5$ suy ra $a^2=\tfrac{25}{4}$, không phải $-2$. Vậy là bên trái, dù ta chẳng thấy các chiều ấy đâu. **3.** Bên trái. Công thức là $(t-1)(t-2)$. Chiều $(1,0)$ đứng yên, còn $(1,1)$ tăng gấp đôi.
+::: {.answers}
+**Lời giải.** 1. $x^2-4=(x-2)(x+2)$. Cú đẩy $(1,2)$ thành $(2,4)$, gấp đôi. Cú đẩy $(1,-2)$ thành $(-2,4)$, tức là nhân với $-2$. Đó là hai đường thẳng phải tìm. 2. Công thức ngắn nhất là ước của $x^3-x=x(x-1)(x+1)$. Trên trường số thực, đó là ba nhân tử khác nhau, nên có. Trên đồng hồ hai giờ thì không phải lúc nào cũng được. Ở đó $x^3-x$ là $x(x+1)^2$, và phép đổi chỗ là một cỗ máy có $S^3=S$ mà không chéo hóa được. 3. Ba nhịp thì mũ ai về đầu nấy, công thức là $x^3-1=(x-1)(x^2+x+1)$. Nhân tử thứ hai không có nghiệm thực, nên trên trường số thực thì không. Đạo hàm $3x^2$ không có mảnh nào chung với $x^3-1$, nên trên trường số phức có ba nhân tử khác nhau, và máy chéo hóa được.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Tấm biển cho học việc thì ghi số nguyên. Trong xưởng thật, các con số trên biển đã mòn đi đôi chút. Khi đó gần như không bao giờ có *t* − 1 đúng hai lần. Hai nhân tử tách nhau ra một sợi tóc, và theo luật thì tấm biển phải sang bên trái. Nhưng hai chiều riêng của nó khi ấy chỉ gần như về cùng một phía, nên dùng chúng rất khó. Vì vậy ai chỉ có những con số làm tròn thì hỏi câu khác: từ đây đến tấm bên phải gần nhất còn bao xa?
+**Chàng kỹ sư và trường hữu hạn.** Camille Jordan học để làm kỹ sư, rồi làm kỹ sư thật, và phần lớn công trình nghiên cứu của ông ra đời trong những năm ấy. Năm 1870 ông cho in *Traité des substitutions et des équations algébriques*, cuốn sách đầu tiên về lý thuyết nhóm. Trong đó ông đưa mỗi ma trận về một dạng đơn giản, nhìn vào là biết ma trận còn cách dạng đường chéo bao xa. Ngày nay người ta thường học dạng này trên trường số phức trước. Còn Jordan viết trên một trường hữu hạn. Trong các trường loại này, đơn giản nhất là những chiếc đồng hồ có số giờ là số nguyên tố. Có vẻ ông không biết Karl Weierstrass đã có kết quả tương tự.
 
-Và hai mặt số cũ chỉ thay được một tấm bên trái nếu trước đó có người dịch qua dịch lại giữa các chiều riêng và các mặt số. Việc ấy cũng cần một tấm biển.
-
-## Trên bến tàu
-
-Buổi tối có hai cái ghế đặt trước cửa thang máy. Oliver và Alice ngồi lên, mỗi nhịp lại đổi chỗ, cho đến khi Dunmirra hỏi hai đứa làm trò gì.
-
-::: verse
-| Hai người mỗi nhịp đổi ngôi,
-| chẳng ai chịu ở một nơi bao giờ.
-| Cân chung thì chẳng phải chờ,
-| hôm qua nặng mấy, bây giờ mấy cân.
-
-| Phần hơn thì cứ xoay vần,
-| lúc Thêm lúc Bớt, mỗi lần một bên.
-:::
-
-"Anh là Bớt," Oliver nói. Cậu vừa ở bên phải sang.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Hai hạt không ai phân biệt được**
-
-Hai electron giống nhau đến mức không ai nói được hạt nào là hạt nào. Nếu chúng đổi chỗ thì sao? Trong cơ học lượng tử, người ta mô tả cả cặp bằng một hàm sóng. Với hai hạt cùng loại thì chỉ có hai trường hợp, Wolfgang Pauli giải thích trong bài diễn từ Nobel năm 1946. Khi hai hạt đổi chỗ, hoặc hàm sóng giữ nguyên giá trị, hoặc nó đổi dấu. Với electron thì luôn là trường hợp thứ hai. Từ đó suy ra hai electron không bao giờ ở cùng một trạng thái, vì khi ấy hàm sóng phải bằng không. Quy tắc của electron thì Pauli đã tìm ra từ nhiều năm trước đó. Ông nói rằng ông chưa bao giờ đưa ra được một lý do logic cho nó.
-
-*Nguồn: Wolfgang Pauli, "Exclusion principle and quantum mechanics", diễn từ Nobel, 13 tháng 12 năm 1946, nobelprize.org.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Hai từ của năm 1870**
-
-Làm hai lần mà vẫn như làm một lần thì gọi là lũy đẳng. Làm đủ nhiều lần thì chẳng còn gì, thế gọi là lũy linh. Hai từ gốc, *idempotent* và *nilpotent*, do Benjamin Peirce ở Harvard đặt ra cho cuốn *Linear Associative Algebra*. Năm 1870 ông đọc một phần cuốn ấy trước Viện Hàn lâm Khoa học Quốc gia ở Washington. Không có tiền in. Vì thế một phụ nữ không học toán nhưng chữ rất đẹp đã chép cả cuốn lên đá in, mỗi lần mười hai trang. Người ta in một trăm bản. Tên người phụ nữ ấy thì nguồn của chúng tôi không ghi.
-
-*Nguồn: "Benjamin Peirce", MacTutor History of Mathematics Archive, Đại học St Andrews; Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)".*
-:::
-
-::: links
-**Truyện sau:** 5.7, *Một chạy mãi, một tắt dần*, nơi câu hỏi của Oliver có câu trả lời.
-
-**Quay lại:** 5.5, *Ba phần, ba phòng*, để nhớ các phòng, và A1 8.2, *Phương trình tìm những mũi tên đặc biệt*, để nhớ cuộc săn.
-
-**Bưu thiếp từ ga C5** (Phân tích dữ liệu): *"Oliver thân mến, tấm biển của chúng tôi đọc ngang hay đọc dọc cũng như nhau. Tấm nào cũng sang bên trái. Từ ngày dựng nhà chúng tôi chưa mở ngăn bên phải lần nào. Edmund & Sons, chi nhánh Đối Xứng."*
-
-**Trong Math3 Handbook:** A2, mục 5.6, định lý `thm:minp-diagonalizable`, ví dụ `ex:minp-diagonalizable`, cạm bẫy `pit:minp-char-two`, hệ quả `cor:minp-restriction` và mệnh đề `prop:minp-squarefree`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Marie Ennemond Camille Jordan", MacTutor History of Mathematics Archive.*
