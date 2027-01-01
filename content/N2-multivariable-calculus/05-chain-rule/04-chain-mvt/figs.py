@@ -11,10 +11,10 @@ TEXT = {
     'en': dict(
         sep=',', board=['1 km straight to the east', 'never steeper than', '300 m per km', 'So: at most', '300 m higher'],
         salt='salt', ground='ground', rope='rope', gap='gap', same='equally steep', km='km', m='m', hut='hut', summit='summit', way='pass',
-        east='east', north='north', west='west', south='south', wheel='one turn a minute', speed='speed to the {}: 0', cable='rope of the cable',
+        east='east', north='north', west='west', south='south', wheel='one turn a minute', speed='speed to the {}: 0',
         shadow='shadow', straight=f'straight: {2.83} m', rim=f'on the rim: {3.14} m', old='old place', now='Oliver', wall='wall', tower='tower', up='the ramp rises',
         rock='rock', space='seen from the north-east', map='the map',
-        road=[('The gap', 'largest: just the mean slope'), ('The promise', 'largest slope times length'), ('The wheel', 'no moment for both numbers'),
+        road=[('The gap', 'largest at the mean slope'), ('The promise', 'largest slope times length'), ('The wheel', 'no moment for both numbers'),
               ('One direction', 'the promise is saved'), ('The wall', 'the way must lie inside'), ('The meadow', 'slope 0: the same height')],
         titles=['A board on a post behind a hut. Oliver holds a packet of salt, Alice a map, and the keeper wears a hat',
                 'The height along the way from 1200 to 1400 metres and a straight rope below it. The gap is largest at 0.577 kilometres, 38.5 metres',
@@ -27,10 +27,10 @@ TEXT = {
     'vi': dict(
         sep=';', board=['Đi thẳng về đông 1 km', 'không chỗ nào dốc quá', '300 m trên 1 km', 'Vậy cao thêm', 'nhiều nhất 300 m'],
         salt='muối', ground='mặt đất', rope='sợi dây', gap='khoảng hở', same='dốc bằng nhau', km='km', m='m', hut='nhà gỗ', summit='đỉnh', way='đèo',
-        east='đông', north='bắc', west='tây', south='nam', wheel='mỗi phút một vòng', speed='tốc độ về phía {}: 0', cable='dây cáp',
-        shadow='cái bóng', straight='đường thẳng: 2,83 m', rim='trên vành: 3,14 m', old='chỗ cũ', now='Oliver', wall='tường', tower='tháp', up='con dốc đi lên',
+        east='đông', north='bắc', west='tây', south='nam', wheel='mỗi phút một vòng', speed='tốc độ về phía {}: 0',
+        shadow='cái bóng', straight='đoạn thẳng: 2,83 m', rim='trên vành: 3,14 m', old='chỗ cũ', now='Oliver', wall='tường', tower='tháp', up='con dốc đi lên',
         rock='khối đá', space='nhìn từ phía đông bắc', map='bản đồ',
-        road=[('Khoảng hở', 'lớn nhất: dốc trung bình'), ('Lời hứa', 'dốc nhất nhân độ dài'), ('Bánh xe', 'không có lúc chung'),
+        road=[('Khoảng hở', 'ở nơi dốc trung bình'), ('Lời hứa', 'dốc nhất nhân độ dài'), ('Bánh xe', 'hai số, hai lúc khác nhau'),
               ('Một hướng', 'lời hứa được cứu'), ('Bức tường', 'đường phải nằm bên trong'), ('Bãi cỏ', 'độ dốc 0: cao bằng nhau')],
         titles=['Tấm biển trên cọc sau căn nhà gỗ. Oliver cầm gói muối, Alice cầm bản đồ, bác giữ cáp đội mũ',
                 'Độ cao dọc đường từ 1200 đến 1400 mét và sợi dây thẳng ở dưới. Khoảng hở lớn nhất ở 0,577 kilômét, bằng 38,5 mét',
@@ -147,9 +147,6 @@ def ways(t, num):
 def wheel(t, num):
     s = Sheet(700, 400)
     x, y, r = 350, 200, 118
-    s.line(40, y - r, x, y - r, GREY, 4)
-    s.line(40, y + r, x, y + r, GREY, 4)
-    s.text(96, y + r - 12, t['cable'], size=14)
     s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{SAND}" stroke="{INK}" stroke-width="3"/>')
     for k in range(8):
         w = pi * k / 4
@@ -163,7 +160,7 @@ def wheel(t, num):
     s.poly([(x + 40 * cos(radians(320)) + 9, y + 40 * sin(radians(40)) + 2), (x + 40 * cos(radians(320)) - 8, y + 40 * sin(radians(40)) - 5),
             (x + 40 * cos(radians(320)) + 5, y + 40 * sin(radians(40)) - 13)], INK)
     s.text(x, y + 66, t['wheel'], size=14)
-    for a, b, words, at in ((x + r + 16, y + 24, t['east'], 'start'), (x, y - r - 14, t['north'], 'middle'), (x - r - 16, y - 12, t['west'], 'end'),
+    for a, b, words, at in ((x + r + 16, y + 6, t['east'], 'start'), (x, y - r - 14, t['north'], 'middle'), (x - r - 16, y - 12, t['west'], 'end'),
                             (x, y + r + 28, t['south'], 'middle')):
         s.text(a, b, words, at=at, bold=True)
     for k, (c, words) in enumerate(((BLUE, t['east']), (ORANGE, t['north']))):
@@ -247,6 +244,10 @@ def tower(t, num):
         s.text(place[0] + (14 if name == 'A' else -14), place[1] + 5, name, at='start' if name == 'A' else 'end', size=18, bold=True)
     s.text(cx, 376, t['space'], bold=True)
     s.text(ring(0, 0, 14)[0], ring(0, 0, 14)[1] + 6, t['tower'], size=15)
+    s.arrow(262, 322, 262 + 46 * cos(look), 322 + 46 * sin(look) * sin(tilt), GREY, 2)
+    s.text(310, 352, t['north'], size=14)
+    s.arrow(638, 330, 638, 286, GREY, 2)
+    s.text(638, 350, t['north'], size=14)
     # the map
     v, mx, my = 6, 468, 218
     for k in range(n):

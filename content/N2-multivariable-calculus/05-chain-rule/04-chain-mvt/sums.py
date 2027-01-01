@@ -77,5 +77,6 @@ if __name__ == '__main__':
     assert round(2 * pi * MIDDLE - 1) == 93 and round(.15 * 93) == 14
     # think about it
     assert (900 - 3 * 80, 900 + 3 * 80) == (660, 1140) and F(1, 2) * 100 + F(1, 2) * 300 == 200
+    assert round(TURN - .05 - .05, 2) == 9.32 and round(hypot(1.2, .8), 2) == 1.44 and round(hypot(.6, .8), 9) == 1
     assert round(2 * RADIUS * sin(pi / 3), 2) == 3.46 and round(RIM / 3, 2) == 4.19
     print('ok')

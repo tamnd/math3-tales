@@ -1,7 +1,7 @@
 ---
 title: No Farther than the Steepest
 form: 2
-quote: "I have never been up there, but I can tell you exactly how high it is not."
+quote: "I never measured the height of that place, but I can tell you what it cannot be."
 by: "The keeper of the cable, asked about her board"
 ---
 
@@ -33,7 +33,7 @@ Must there always be such a place? Alice drew the way from the side, and into th
 
 This works for each straight way, if the height has a slope at each place of it. If the ground lies below the rope, one takes the lowest gap, and if it lies on the rope all along, each place will do. It is the **mean value theorem** of N1 Chapter 8: somewhere on the way the slope is exactly the mean slope. A mountain has many directions, but on a straight way only one number counts, the distance walked. And by 5.1 the height has a slope along the way wherever it is differentiable, namely the dot product of the gradient and the direction.
 
-Now the board has its reason. Suppose somebody stands more than 300 metres higher after one kilometre. Then his mean slope is more than 300, and somewhere on the way it must be exactly so steep. But the keeper met no such place. In general: **on a straight way the height changes at most by the largest slope along the way times the length of the way.** This is called the **mean value inequality**.
+Now one can see why the board may promise. Suppose somebody stands more than 300 metres higher after one kilometre. Then his mean slope is more than 300, and somewhere on the way it must be exactly so steep. But the keeper met no such place. In general: **on a straight way the height changes at most by the largest slope along the way times the length of the way.** This is called the **mean value inequality**.
 
 Oliver tried three more straight ways. The slopes are again those along the way, in metres per kilometre.
 
@@ -44,7 +44,7 @@ Oliver tried three more straight ways. The slopes are again those along the way,
 | hut to the summit $(1,1)$ | 1.41 km | 424 | 600 m | 400 m |
 | hut to the pass $(1,-1)$ | 1.41 km | 0 | 0 m | 0 m |
 
-In the third row stand rounded numbers, exactly $\sqrt2$ km and $300\sqrt2$, and their product is 600. The truth may lie far below the promise, but never above it.
+In the third row stand rounded numbers, exactly $\sqrt2$ km and $300\sqrt2$, and their product is 600. In no row is the truth above the promise.
 
 ![Figure 3. The four straight ways on the map of the hut. The way to the pass runs along the line of 1200 metres.](figs/03-en.svg)
 
@@ -56,15 +56,15 @@ In the third row stand rounded numbers, exactly $\sqrt2$ km and $300\sqrt2$, and
 | Three hundred metres at the most
 | You rise along the way.
 |
-| I do not know the height up there,
-| I only know how steep.
+| I never took the height up there,
+| I only read how steep.
 | But if the way is straight and whole,
 | My promise I will keep.
 :::
 
-## The wheel that never rests
+## A wheel without a moment of rest
 
-At the upper station the rope of the cable runs round a great wheel. It lies flat like a table top, has a radius of 2 metres and turns round once a minute. Oliver sat down on its rim. After one turn he is where he was, so his change of place is 0, and his mean velocity is 0 too. By the theorem there must be a moment when his velocity is exactly the mean, he thought, and that is a moment of rest. At this moment he would step off. He held one foot ready and went round four times.
+Behind the upper station lies an old wheel, which once carried the rope of the cable. It lies flat like a table top and has a radius of 2 metres, and a small motor still turns it, once a minute. Oliver sat down on its rim. After one turn he is where he was, so his change of place is 0, and his mean velocity is 0 too. By the theorem there must be a moment when his velocity is exactly the mean, he thought, and that is a moment of rest. At this moment he would step off. He held one foot ready and went round four times.
 
 The moment did not come. The rim makes $2\pi\cdot2$, about $12.57$ metres in each minute, never less and never more. What had gone wrong? The place of Oliver is two numbers, how far east and how far north of the middle, and each of them has its own speed:
 
@@ -75,35 +75,47 @@ The moment did not come. The rim makes $2\pi\cdot2$, about $12.57$ metres in eac
 | in the west | 0 | $-12.57$ | 12.57 |
 | in the south | $12.57$ | 0 | 12.57 |
 
-For the number "east" there are moments with the speed 0, and for the number "north" as well. The theorem is right for each of them alone. But these are different moments, and nobody can use both at once. **For several values at the same time there need not be a place with the mean slope.**
+For the number "east" there are moments with the speed 0, and for the number "north" as well. The theorem is right for each of them alone. But these are different moments. **For several values at the same time there need not be a place with the mean slope.**
 
-![Figure 4. The wheel from above with the velocity at eight places. Blue: no speed to the east. Orange: no speed to the north. The arrows are all equally long.](figs/04-en.svg)
+![Figure 4. The wheel from above with the velocity at eight places. In the east and in the west (blue) Oliver moves only to the north or to the south, so his speed to the east is 0. In the north and in the south (orange) his speed to the north is 0. The arrows are all equally long.](figs/04-en.svg)
 
-The inequality survives this. Take the quarter turn from the east to the north. On the rim Oliver goes $12.57:4$, about $3.14$ metres. In a straight line he is $\sqrt{2^2+2^2}$, about $2.83$ metres from his old place, so less. To see why this must be so, we look in one direction only, in that of the straight line. How far has Oliver come in this direction? That is a single number. It begins at 0 and ends at $2.83$, in a quarter of a minute. For a single number the theorem holds, so at some moment its speed is exactly $2.83:\frac14$, about $11.3$ metres per minute. But this is only the part of the velocity in one direction, and a part is never longer than the whole arrow. So $11.3$ cannot be more than $12.57$, and the straight line cannot be longer than the greatest speed times the time. This holds for each motion, in the plane and in space.
+The inequality holds all the same. Take the quarter turn from the east to the north:
+
+| A quarter turn | On the rim | In a straight line |
+|---|---:|---:|
+| Way | $12.57:4$, about $3.14$ m | $\sqrt{2^2+2^2}$, about $2.83$ m |
+| Time | $\frac14$ minute | $\frac14$ minute |
+| Mean speed | $12.57$ m per minute | about $11.3$ m per minute |
+
+The straight line is shorter than $12.57\cdot\frac14$. Why must this be so? We look in one direction only, in that of the straight line, and ask how far Oliver has come in this direction. That is a single number, like the place of a shadow on the line. It begins at 0 and ends at $2.83$.
+
+For a single number the theorem holds. So at some moment the shadow has exactly the mean speed of $11.3$ metres per minute. But the speed of the shadow is only the part of Oliver's velocity in one direction, and a part is never longer than the whole arrow. So $11.3$ cannot be more than $12.57$.
+
+In the same way the straight line can never be longer than the greatest speed times the time. This holds for each motion, in the plane and in space.
 
 ![Figure 5. A quarter turn. The shadow of Oliver on the straight line goes from 0 to 2.83 metres. At each moment it is at most as fast as Oliver.](figs/05-en.svg)
 
-The keeper stopped the wheel with the brake. Oliver got off and said that he had meant this moment all along.
+The keeper stopped the wheel with the brake. Now Oliver could step off.
 
 ## One metre on the map
 
 The keeper's wood is kept on top of a round tower. A ramp leads up, once round the tower, between 10 and 20 metres from the middle. In the east a wall stands on the ramp, from the inner edge to the outer one. On one side of it the ramp begins, and on the other side it ends, $9.42$ metres higher. It rises evenly with the turn. One turn in the middle of the ramp, 15 metres from the centre, is $2\pi\cdot15$, about $94.2$ metres long, so there the slope is $9.42:94.2=0.1$ metres per metre. At the inner edge the turn is only $62.8$ metres long, and the slope is $0.15$. Nowhere is it more.
 
-Alice stood at the bottom, half a metre north of the wall. Oliver stood at the top, half a metre south of it. On the map there is 1 metre between them. So he was at most $0.15$ metres higher, and could shake hands with her?
+Alice and Oliver stood in the middle of the ramp, 15 metres from the centre. Alice was at the bottom, half a metre north of the wall, and Oliver at the top, half a metre south of it. On the map there is 1 metre between them. So he was at most $0.15$ metres higher, and could shake hands with her?
 
-He could not. His shoes were $9.3$ metres above hers: a whole turn, without the twice 5 centimetres that the ramp rises on half a metre.
+He could not. In the middle the ramp rises by 5 centimetres on half a metre. So Alice stood $0.05$ metres above the lower end, and Oliver $0.05$ metres below the upper one. His shoes were $9.42-0.05-0.05=9.32$ metres above hers.
 
 ![Figure 6. The ramp round the tower, and the same ramp on the map. The straight way from A to O is 1 metre long, but it goes through the wall. Inside the ramp the way is about 93 metres long.](figs/06-en.svg)
 
-The straight way on the map goes through the wall, where there is no ramp and so no slope that one could have read. This is the condition of the whole matter. **The entire straight way must lie in the region in which the slopes are known.** If one goes round on the ramp, all is well again. Alice needs about 93 metres for that, and $0.15\cdot93$ is about 14, more than $9.3$. On a bent way too the height hangs on one number, the metres walked, so the promise holds with the length of the bent way.
+The straight way on the map goes through the wall, where there is no ramp and so no slope that one could have read. So the promise has a condition. **The entire straight way must lie in the region in which the slopes are known.** If one goes round on the ramp, all is well again. Alice needs about 93 metres for that, and $0.15\cdot93$ is about 14, more than $9.32$. On a bent way too the height hangs on one number, the metres walked, so the promise holds with the length of the bent way.
 
 ## Where nothing is steep
 
 A meadow lies below the tower, bent like a horseshoe, and the slope there is 0 at each place and in each direction. Is it equally high everywhere? For two places with a straight way in the meadow the promise says: at most $0$ times the length, so 0. But from one end of the horseshoe to the other the straight way leaves the meadow.
 
-One goes round, then. Round each place of the meadow, if we do not count its edge, there is a small disc that lies wholly in the meadow. Within a disc each straight way stays inside, so the disc is level. Now suppose that somewhere on the way round the height changed for the first time. Round this place too lies a level disc, and in it lies a piece of the way before and a piece after. So the height does not change there, and thus nowhere.
+One goes round, then. Round each place of the meadow, if we do not count its edge, there is a small disc that lies wholly in the meadow. Within a disc each straight way stays inside, so the disc is level. Now walk round from one end to the other, and think of the longest piece of the way, counted from the start, on which the height stays as it was. Suppose that this piece ends before the way does. Round its last place too lies a level disc, and in it lies a little of the way that follows. So the height stays the same a little longer, and the piece was not the longest. It must reach to the other end.
 
-![Figure 7. Left, a bent meadow: level discs from end to end. Right, two meadows with a rock between them. Each has the slope 0 everywhere, and they lie at different heights.](figs/07-en.svg)
+![Figure 7. Left, a bent meadow: level discs from end to end. The straight way (dashed) leaves it. Right, two meadows with a rock between them. Each has the slope 0 everywhere, and they lie at different heights.](figs/07-en.svg)
 
 **If the slope is 0 everywhere in a region in which one can walk from each place to each other, the height is the same everywhere.** Without the walking it is false. Two meadows with a rock between them can both be quite flat, one at 1300 metres and the other at 1350.
 
@@ -111,7 +123,7 @@ One goes round, then. Round each place of the meadow, if we do not count its edg
 
 ![Figure 8. What the largest slope promises, and where the promise ends.](figs/08-en.svg)
 
-The keeper took a pencil and added to her board: "straight, and without a gap". Oliver put the salt on his egg. The slopes of a whole way, he had learned, tell how far a height can change at most. But could the slopes at one single place tell the height itself, if the mountain follows a simple rule?
+The keeper took a pencil and added to her board: "straight, and without a gap". The salt went on the boiled egg that Oliver had for lunch. The slopes of a whole way, he had learned, tell how far a height can change at most. But could the slopes at one single place tell the height itself, if the mountain follows a simple rule?
 
 ## The mathematical secret
 
@@ -123,7 +135,7 @@ The keeper took a pencil and added to her board: "straight, and without a gap". 
 >
 > **Slope 0.** If $J_{\mathbf f}=0$ everywhere on an open, path-connected region, then $\mathbf f$ is constant there.
 
-Bold letters are places or arrows, and the double bars measure the length of an arrow. In the theorem $f$ is the height. In the inequality the matrix $J_{\mathbf f}(\mathbf x)$ of slopes (5.2) turns a small step into the change of all values, and $M$ says how many times as long this change can be at most. For the height $M$ is the largest slope, and for Oliver on the wheel it is the greatest speed. "Open" means that the edge is not counted, and "path-connected" that one can walk from each place to each other inside.
+Bold letters are places or arrows, and the double bars measure the length of an arrow. In the theorem $f$ is the height. In the inequality the matrix $J_{\mathbf f}(\mathbf x)$ of slopes (5.2) turns a small step into the change of all values, and $M$ says how many times as long this change can be at most. Suppose the matrix has the rows $(2,0)$ and $(0,1)$. It turns the arrow $(1,0)$ into $(2,0)$, and $(0.6,0.8)$, also of length 1, into $(1.2,0.8)$, about $1.44$ long. No arrow becomes more than twice as long, so here $M=2$ will do. For the height $M$ is the largest slope, and for Oliver on the wheel it is the greatest speed. "Open" means that the edge is not counted, and "path-connected" that one can walk from each place to each other inside.
 
 ## Alice's notebook
 
@@ -148,6 +160,6 @@ Bold letters are places or arrows, and the double bars measure the length of an 
 
 ## History notes
 
-**A theorem by a doubter.** In 1691 Michel Rolle published the case in which the rope lies level: if a curve begins and ends at the same height, somewhere between it has the slope 0. Alice's gap is such a curve. Rolle himself did not trust the new calculus. In the Academy in Paris he disputed about it with Pierre Varignon from 1700 on, and he called it a collection of ingenious fallacies. In the end he admitted that he had been wrong. The theorem received his name only in 1846, from Giusto Bellavitis.
+**A theorem by a doubter.** In 1691 Michel Rolle published the case in which the rope lies level: if a curve without jumps begins and ends at the same height and has a slope everywhere between, then somewhere between the slope is 0. Alice's gap is such a curve. Rolle himself did not trust the new calculus. In the Academy in Paris he disputed about it with Pierre Varignon from 1700 on, and he called it a collection of ingenious fallacies. In the end he admitted that he had been wrong. The theorem received his name much later. The historian Florian Cajori found it first with Moritz Wilhelm Drobisch in 1834, and then with Giusto Bellavitis in 1846.
 
-*Source: J. J. O'Connor and E. F. Robertson, "Michel Rolle", MacTutor History of Mathematics Archive.*
+*Source: J. J. O'Connor and E. F. Robertson, "Michel Rolle", MacTutor History of Mathematics Archive; "Earliest Known Uses of Some of the Words of Mathematics (R)", the collection of Jeff Miller, there under "Rolle's theorem".*
