@@ -6,27 +6,29 @@ from sums import LEVEL, east, h, p
 BOX = (-2, 2, -2, 2)
 TEXT = {
     'en': dict(
-        hut='hut', x='km east', y='km north', up='Board rises to the east', down='Board sinks to the east', flat='Board lies level', stepe='one step east', stepw='one step west', higher='higher', none='no step shown',
-        e0='no slope to the east', n0='no slope to the north', s1='still 300 uphill', map='The map from above', space='The same ground from the south', summit='1600', low='800', mid='1200',
+        hut='hut', x='km east', y='km north', up='Board rises to the east', down='Board sinks to the east', flat='Board lies level', stepe='one step east', stepw='one step west', higher='higher', none='slope 0',
+        e0='no slope to the east', n0='no slope to the north', both='both slopes are 0', s1='still 300 uphill', map='The map from above', space='The same ground from the south', summit='1600', low='800', mid='1200',
         tent='The tip of a tent', edge='The edge of the map', pole='3 m', off='no paper', km='km north (on the line x = 1)', m='height (m)', tip='no board fits here', end='1600 m, board not level',
         road=[('Summit', 'no step leads up'), ('Level board', 'both slopes are 0'), ('Two equations', 'east 0, north 0'), ('Four places', 'the list is short'), ('Look around', 'one is a summit')],
+        also='Look here too:', more=[('The tip of a tent', 'no board at all'), ('The edge', 'a level board is not needed')],
         titles=['A map with the heights of 25 places. The hut in the middle has 1200 metres',
                 'Three slices through the ground: the board rises, sinks, or lies level',
                 'The map with two upright lines and two lines across. They cross at four places',
                 'Contour lines and a space picture of the ground around the hut, with the four level places',
                 'The tip of a tent, where no board fits, and the edge of the map, where the ground is high and the board is not level',
-                'Five steps: summit, level board, two equations, four places, look around']),
+                'Five steps: summit, level board, two equations, four places, look around. Two more boxes: the tip of a tent and the edge']),
     'vi': dict(
-        hut='nhà gỗ', x='km về đông', y='km về bắc', up='Ván lên về phía đông', down='Ván xuống về phía đông', flat='Ván nằm ngang', stepe='một bước về đông', stepw='một bước về tây', higher='cao hơn', none='chưa biết gì',
-        e0='không dốc về đông', n0='không dốc về bắc', s1='vẫn còn dốc 300', map='Bản đồ nhìn từ trên xuống', space='Chính vùng đất ấy nhìn từ phía nam', summit='1600', low='800', mid='1200',
-        tent='Chóp của một cái lều', edge='Mép của tấm bản đồ', pole='3 m', off='hết giấy', km='km về bắc (trên đường x = 1)', m='độ cao (m)', tip='không tấm ván nào vừa', end='1600 m, ván không ngang',
+        hut='nhà gỗ', x='km về đông', y='km về bắc', up='Dốc lên về phía đông', down='Dốc xuống về phía đông', flat='Ván nằm ngang', stepe='một bước về đông', stepw='một bước về tây', higher='cao hơn', none='độ dốc 0',
+        e0='không dốc về đông', n0='không dốc về bắc', both='cả hai độ dốc bằng 0', s1='vẫn còn dốc 300', map='Bản đồ nhìn từ trên xuống', space='Chính vùng đất ấy nhìn từ phía nam', summit='1600', low='800', mid='1200',
+        tent='Chóp của một cái lều', edge='Mép của tấm bản đồ', pole='3 m', off='hết giấy', km='km về bắc (trên đường x = 1)', m='độ cao (m)', tip='ở đây không đặt được ván', end='1600 m, ván không nằm ngang',
         road=[('Đỉnh', 'bước nào cũng không lên'), ('Ván nằm ngang', 'hai độ dốc bằng 0'), ('Hai phương trình', 'đông 0, bắc 0'), ('Bốn nơi', 'danh sách thật ngắn'), ('Nhìn quanh', 'một nơi là đỉnh')],
+        also='Còn phải xem:', more=[('Chóp lều', 'không đặt được ván'), ('Mép bản đồ', 'ván không cần nằm ngang')],
         titles=['Bản đồ ghi độ cao của 25 nơi. Nhà gỗ ở giữa cao 1200 mét',
                 'Ba lát cắt của mặt đất: tấm ván đi lên, đi xuống, hoặc nằm ngang',
                 'Bản đồ có hai đường dọc và hai đường ngang. Chúng cắt nhau ở bốn nơi',
                 'Đường mức và hình trong không gian của vùng đất quanh nhà gỗ, có bốn nơi ván nằm ngang',
                 'Chóp lều, nơi không tấm ván nào vừa, và mép bản đồ, nơi đất cao mà ván không nằm ngang',
-                'Năm bước: đỉnh, ván nằm ngang, hai phương trình, bốn nơi, nhìn quanh']),
+                'Năm bước: đỉnh, ván nằm ngang, hai phương trình, bốn nơi, nhìn quanh. Thêm hai ô: chóp lều và mép bản đồ']),
 }
 
 
@@ -82,7 +84,7 @@ def slices(t, num, lang):
             for side in (-1, 1):
                 s.text(cx + side * 62, cy - 34, '?', size=20)
                 s.text(cx + side * 62, cy + 46, '?', size=20)
-            s.text(cx, 216, '0', size=17)
+            s.text(cx, 216, t['none'], size=15)
     s.save('02', lang, t['titles'][1])
 
 
@@ -101,7 +103,7 @@ def cross(t, num, lang):
     s.line(440, 130, 480, 130, BLUE, 4, '10 7')
     s.text(490, 135, t['n0'], at='start')
     s.dot(460, 170, INK, 8)
-    s.text(490, 175, '0, 0', at='start')
+    s.text(490, 175, t['both'], at='start')
     assert (east(1, 0), h(1, 0)) == (0, 1400)
     s.arrow(*q(1, .06), *q(1, .62), INK, 3)
     s.dot(*q(1, 0), ORANGE, 6)
@@ -143,12 +145,12 @@ def gaps(t, num, lang):
     s = Sheet(700, 320)
     s.text(150, 30, t['tent'], bold=True)
     s.text(510, 30, t['edge'], bold=True)
-    s.poly([(50, 260), (150, 110), (250, 260)], '#f5f1e8', INK, 2.5)
-    s.line(150, 110, 150, 260, GREY, 1.5, '5 5')
-    s.text(158, 220, t['pole'], at='start', size=15)
+    s.poly([(30, 260), (150, 140), (270, 260)], '#f5f1e8', INK, 2.5)
+    s.line(150, 140, 150, 260, GREY, 1.5, '5 5')
+    s.text(158, 230, t['pole'], at='start', size=15)
     for slope in (-.5, 0, .5):
-        s.line(95, 110 - 55 * slope, 205, 110 + 55 * slope, ORANGE, 3, '8 6')
-    s.dot(150, 110, BLUE, 7)
+        s.line(95, 140 - 55 * slope, 205, 140 + 55 * slope, ORANGE, 3, '8 6')
+    s.dot(150, 140, BLUE, 7)
     s.text(150, 290, t['tip'], size=15)
     # the line x = 1 from y = -2 to y = 0, with the calculated heights
     def at(y, z):
@@ -177,8 +179,15 @@ def draw(lang, t, num):
     cross(t, num, lang)
     land(t, num, lang)
     gaps(t, num, lang)
-    s = Sheet(700, 210)
+    s = Sheet(700, 310)
     s.road(t['road'])
+    s.line(12, 216, 688, 216, GREY, 1.5, '6 5')
+    s.text(24, 268, t['also'], at='start', bold=True, size=15)
+    for k, (title, line) in enumerate(t['more']):
+        x = 180 + 260 * k
+        s.rect(x, 230, 240, 68, '#fff', ORANGE, r=9)
+        s.text(x + 120, 259, title, bold=True)
+        s.text(x + 120, 281, line, size=14)
     s.save('06', lang, t['titles'][5])
 
 

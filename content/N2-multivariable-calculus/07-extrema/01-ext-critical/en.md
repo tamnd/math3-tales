@@ -29,11 +29,11 @@ The hut is at $(0,0)$ and has $1200$ metres. At $(1,1)$ the height is $1200+100(
 
 The largest number, $1600$, stands there four times, and three of these places are on the edge of the paper. Worse, the mountain does not consist of 25 places. Between two numbers there may be a top that the table has missed, and nobody can write down the height of every place. What was needed was a rule that says where it is worth looking.
 
-Alice sat down on the doorstep to find one. Oliver already had one. He took the sign, a breadboard and a glass marble. "On a summit the ground goes up no more," he said. "So the board lies level and the marble stays where it is. I shall walk until it does." And the fog closed behind him like a curtain.
+Alice sat down on the doorstep to find one. Oliver already had one. He took the sign, a breadboard and a glass marble. "On a summit the ground goes up no more," he said. "So the board lies level there, and a marble on it does not roll. I shall walk until mine lies still." And the fog closed behind him like a curtain.
 
 ## Why the board must be level
 
-His rule is good, and it is worth seeing why. A board laid on the ground at one point is the picture of Chapter 4: it touches there and has the slope of the ground in each direction, so for small steps it is as good as the ground. Now let the point be a summit, which means that no place nearby is higher.
+His rule is good. It is called **Fermat's rule**, after Pierre de Fermat, a judge in Toulouse, who hunted for largest and smallest values in the 1630s. And it is easy to see why it is true. A board laid on the ground at one point is the picture of Chapter 4: it touches there and has the slope of the ground in each direction, so for small steps it is as good as the ground. Now let the point be a summit, which means that no place nearby is higher.
 
 ![Figure 2. Three boards, seen from the south, with east to the right. In which of the three pictures can the blue point be a top?](figs/02-en.svg)
 
@@ -49,21 +49,21 @@ Exactly, it goes like this. The slope of $3t$ is $3$ and the slope of $t^3$ is $
 
 $$\frac{\partial h}{\partial x}=300(1-x^2),\qquad\frac{\partial h}{\partial y}=300(1-y^2).$$
 
-At the hut both are $300$, and that is why nobody has ever put up a summit sign in the kitchen. The first is $0$ where $x=1$ or $x=-1$. The second is $0$ where $y=1$ or $y=-1$. Both must happen at the same place, so there are two choices for $x$ and two for $y$, and that makes four places.
+At the hut both are $300$, and so the hut stands on a slope, and not on a summit. The first is $0$ where $x=1$ or $x=-1$. The second is $0$ where $y=1$ or $y=-1$. Both must happen at the same place, so there are two choices for $x$ and two for $y$, and that makes four places.
 
 ![Figure 3. On the orange lines the slope to the east is 0, on the dashed blue lines the slope to the north. Only the four crossings lie on both.](figs/03-en.svg)
 
 One of the two zeros is not enough. At $(1,0)$ the slope to the east is $0$, but to the north the ground still rises by $300$ metres for each kilometre. Oliver's marble would roll off to the south.
 
-A place where all partial derivatives are $0$ is called a **critical point**. The gradient, the arrow made of the two slopes, is $(0,0)$ there and points nowhere. An endless search on a whole mountain had become a list with four lines.
+A place where all partial derivatives are $0$ is called a **critical point**. The gradient, the arrow made of the two slopes, is $(0,0)$ there: it has no length and shows no direction. If there is a summit away from the edge of this map, it stands on one of the four critical points.
 
 ::: {.verse}
 **Four Places**
 
-| No slope to east, no slope to north:
-|     The board lies still for you.
-| From all the map four spots step forth,
-|     And one of them will do.
+| The board lies level here and there,
+|     Four places, and no more.
+| The marble rests without a care
+|     On any of the four.
 :::
 
 ## What the marble did not say
@@ -77,7 +77,7 @@ Looking around was the next thing to do. Alice calculated the height at each of 
 | $(1,-1)$ | 1200 | 1196.9 | 1197.1 | 1202.9 | 1203.1 |
 | $(-1,1)$ | 1200 | 1202.9 | 1203.1 | 1196.9 | 1197.1 |
 
-The first row looks like a top and the second like the bottom of a hollow. In the third row the ground sinks to the east and to the west and rises to the north and to the south. Such a place is a pass: one walks over it from one hollow to the next, and a top stands on either side.
+The first row looks like a top and the second like the bottom of a hollow. In the third row the ground sinks to the east and to the west and rises to the north and to the south. Such a place is a **pass**. Where a road crosses a range of mountains, it looks for one: the ground rises to the left and to the right of the road, and it sinks before and behind.
 
 ![Figure 4. The four level places on the map and in space. Orange is high and blue is low. Look how the contour lines run around 1600 and 800, and how they run near 1200.](figs/04-en.svg)
 
@@ -97,11 +97,11 @@ About noon the fog went up, and the two on the doorstep saw Oliver. He had walke
 |     And not what I have seen."
 :::
 
-The rule of the board can be read in one direction only. At a top the board is level, but a level board does not make a top.
+So Fermat's rule can be read in one direction only. At a top the board is level, but a level board does not make a top.
 
 Now the words of the school can be said. A function has a **local maximum** at a point if no place in some small region around it has a larger value, and a **local minimum** if none there has a smaller one. If all others nearby are truly smaller, or truly larger, one adds the word *strict*. "Local" says that only the neighbours count: a molehill is a local maximum too. Both together are called **local extrema**. A pass is neither.
 
-But are four neighbours enough for the sign? It was Professor Abel who asked this, from behind the door, where he was looking after the cheese. In general they are not. On this map there is a better reason. The slope of $p$, which is $3-3t^2$, is positive between $-1$ and $1$ and negative outside. So on the way from $-2$ to $2$ the value $p$ falls from $2$ to $-2$, climbs to $2$ at $t=1$, and falls again. It is never more than $2$. So no height on the map is more than $1200+100(2+2)=1600$, and near $(1,1)$ every other place is lower. Oliver pulled out both nails, climbed $800$ metres with the sign on his back, and put it where it belonged.
+But are four neighbours enough for the sign? It was Professor Abel who asked this, from behind the door, where he was looking after the cheese. In general they are not, because a higher place could lie in a direction that nobody has tried. For this map, however, one can prove that $(1,1)$ is a summit. The slope of $p$, which is $3-3t^2$, is positive between $-1$ and $1$ and negative outside. So on the way from $-2$ to $2$ the value $p$ falls from $2$ to $-2$, climbs to $2$ at $t=1$, and falls again. It is never more than $2$. So no height on the map is more than $1200+100(2+2)=1600$, and near $(1,1)$ every other place is lower. Oliver pulled out both nails, climbed $800$ metres with the sign on his back, and put it where it belonged.
 
 ## A tent and the edge of the paper
 
@@ -117,9 +117,9 @@ So whoever looks for the highest place has three things to search: the points wi
 
 ## The road so far
 
-![Figure 6. How a whole mountain became four places, and where one still has to look.](figs/06-en.svg)
+![Figure 6. How the search for a summit became a short list. The boxes below show what the two equations do not find.](figs/06-en.svg)
 
-On this mountain east and north had settled everything, because the height is a sum of a part that knows only $x$ and a part that knows only $y$. Few things are so polite. In the evening the keeper served soup in a bowl that he had carved himself. Its rim was higher than its middle to the east, to the west, to the north and to the south. Oliver had checked each of them. Then where did the soup come from that was running into the keeper's slipper?
+On this mountain east and north had settled everything, because the height is a sum of a part that knows only $x$ and a part that knows only $y$. In the evening the keeper served soup in a bowl that he had carved himself. Its rim was higher than its middle to the east, to the west, to the north and to the south. Oliver had checked each of them. Then where did the soup come from that was running into the keeper's slipper?
 
 ## The mathematical secret
 
