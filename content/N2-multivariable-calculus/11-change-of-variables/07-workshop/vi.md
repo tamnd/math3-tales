@@ -41,9 +41,9 @@ Ba món bạn đã gặp ở 11.4 dưới những cái tên khác. Cái lon sẽ
 
 ## Câu đố
 
-1. Một khoảnh băng nghiêng có các vết nứt chạy qua. Trong khoảnh băng, $x+y$ đi từ 0 đến 2, còn $x-y$ đi từ 0 đến 4. Oliver trả tiền cho 8 mét vuông. Đúng ra cậu phải trả cho bao nhiêu?
+1. Trong một khoảnh băng nghiêng, $x+y$ đi từ 0 đến 2, còn $x-y$ đi từ 0 đến 4. Tuyết trên đó dày $\frac{x+y}{10}$ mét. Oliver tính trên giấy và được $0{,}8$ mét khối. Cậu quên mất điều gì, và thật ra có bao nhiêu tuyết?
 2. Có người quét một cái ao tròn bán kính 3 và cộng theo vòng, nhưng lại cho góc quay đi từ 0 đến $3\pi$. Trên hóa đơn của người ấy là con số nào, và phần nào của ao bị trả tiền hai lần?
-3. Một cái bánh tròn có bán kính 30 xentimét. Hãy cắt nó bằng một đường tròn sao cho phần tròn ở trong to bằng phần vành ở ngoài. Đường cắt có bán kính bao nhiêu?
+3. Một cái bánh tròn có bán kính 30 xentimét. Một người nhận miếng tròn ở giữa, bán kính 10. Mọi người khác nhận trọn từng vòng bao quanh nó, và miếng nào cũng phải to bằng nhau. Bánh đủ cho mấy người, và vòng ngoài cùng rộng bao nhiêu?
 4. Tuyết phủ trên một mặt sàn tròn bán kính 2, và độ dày của tuyết bằng khoảng cách tới điểm giữa. Có bao nhiêu tuyết? Nếu Oliver quên hệ số thì cậu sẽ được bao nhiêu?
 5. Một hình cầu và một hình tròn cùng có bán kính 1. Trung bình một mẩu cách tâm bao xa, trong hình tròn và trong hình cầu? Với $n$ hướng thì ra sao?
 6. Trong cái thùng ở 11.5, các mặt thùng cách tâm một khoảng bằng 1. Với bao nhiêu hướng thì góc thùng ở xa gấp ba lần? Cái thùng ấy có bao nhiêu góc?
@@ -73,9 +73,9 @@ Từ $4u^2+4v^2=10$ suy ra $u^2+v^2=2{,}5$. Vậy trên giấy, những chỗ �
 
 *Câu đố.*
 
-1. Trên giấy, đó là hình chữ nhật có diện tích $2\cdot4=8$. Bảng với hai hàng $(1;\ 1)$ và $(1;\ -1)$ có định thức $-2$, nên phần trên giấy rộng gấp đôi phần trên băng, và khoảnh băng có 4 mét vuông.
+1. Với $u=x+y$ và $v=x-y$, tổng trên giấy là $\int_0^4\!\int_0^2\frac u{10}\,du\,dv=4\cdot0{,}2=0{,}8$. Nhưng bảng với hai hàng $(1;\ 1)$ và $(1;\ -1)$ có định thức $-2$, nên phần trên giấy rộng gấp đôi phần trên băng. Cậu quên hệ số $\frac12$, và thật ra chỉ có $0{,}4$ mét khối.
 2. $3\pi\cdot\int_0^3r\,dr=3\pi\cdot\frac92=13{,}5\pi$. Cái ao có $9\pi$. Các góc quay từ $2\pi$ đến $3\pi$ chính là các góc từ 0 đến $\pi$ lặp lại, nên một nửa cái ao bị trả tiền hai lần.
-3. Diện tích tỉ lệ với bình phương bán kính. Một nửa diện tích ứng với bán kính $\frac{30}{\sqrt2}\approx21{,}2$ xentimét.
+3. Diện tích tỉ lệ với bình phương bán kính, và $\frac{30^2}{10^2}=9$, nên bánh đủ cho chín người. Tám miếng đầu gộp lại là hình tròn bán kính $10\sqrt8\approx28{,}3$. Vậy vòng cuối chỉ rộng khoảng $1{,}7$ xentimét, nhưng chạy quanh cả cái bánh.
 4. $2\pi\int_0^2r\cdot r\,dr=2\pi\cdot\frac83=\frac{16\pi}3\approx16{,}8$. Thiếu hệ số thì sẽ là $2\pi\int_0^2r\,dr=4\pi\approx12{,}6$.
 5. Trong hình tròn, mỗi khoảng cách $r$ được tính $r$ lần: $\int_0^1r^2\,dr$ chia cho $\int_0^1r\,dr$ là $\frac13:\frac12=\frac23$. Trong hình cầu, khoảng cách $s$ được tính $s^2$ lần, và trung bình là $\frac14:\frac13=\frac34$. Với $n$ hướng thì nó được tính $s^{n-1}$ lần, vì hình cầu bán kính $s$ có thể tích gấp $s^n$ lần, và độ dốc của $s^n$ là $n\,s^{n-1}$. Trung bình là $\frac n{n+1}$. Với mười hướng, trung bình một mẩu đã cách tâm $0{,}91$. Lại là lớp vỏ dày của quả cam.
 6. Góc cách tâm $\sqrt n$, nên $n=9$. Cái thùng có $2^9=512$ góc.

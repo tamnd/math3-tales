@@ -41,9 +41,9 @@ Three of them you know from 11.4 by other names. Where does the can come in? Thi
 
 ## Puzzles
 
-1. Cracks run over a leaning field. In the field $x+y$ goes from 0 to 2, and $x-y$ goes from 0 to 4. Oliver pays for 8 square metres. How many should he pay for?
+1. In a leaning field $x+y$ goes from 0 to 2, and $x-y$ goes from 0 to 4. The snow on it is $\frac{x+y}{10}$ metres deep. Oliver calculates on the paper and finds $0.8$ cubic metres. What has he forgotten, and how much snow is it?
 2. Somebody sweeps a round pond with the radius 3 and adds in rings, but he lets the turn go from 0 to $3\pi$. What number stands in his bill, and which part of the pond was paid for twice?
-3. A round cake has the radius 30 centimetres. Cut it with one circle so that the inner disc is as large as the ring outside. What is the radius of the cut?
+3. A round cake has the radius 30 centimetres. Somebody gets the disc in the middle, with the radius 10. All others get whole rings round it, and every piece must be equally large. For how many people is there cake, and how wide is the outermost ring?
 4. Snow lies on a disc with the radius 2, and its depth is equal to the distance from the middle. How much snow is it? How much would Oliver find if he forgot the factor?
 5. A globe and a disc have the radius 1. How far is a piece from the middle on average, in the disc and in the globe? What comes out with $n$ directions?
 6. In the crate of 11.5 the walls are at the distance 1 from the middle. For which number of directions is a corner three times as far away? How many corners has this crate?
@@ -73,9 +73,9 @@ From $4u^2+4v^2=10$ follows $u^2+v^2=2.5$. So on the paper the places lie on a q
 
 *Puzzles.*
 
-1. On the paper it is a rectangle with the area $2\cdot4=8$. The table with the rows $(1,1)$ and $(1,-1)$ has the determinant $-2$, so the paper is twice as large as the ice, and the field has 4 square metres.
+1. With $u=x+y$ and $v=x-y$ the sum on the paper is $\int_0^4\!\int_0^2\frac u{10}\,du\,dv=4\cdot0.2=0.8$. But the table with the rows $(1,1)$ and $(1,-1)$ has the determinant $-2$, so the paper is twice as large as the ice. He has forgotten the factor $\frac12$, and it is $0.4$ cubic metres.
 2. $3\pi\cdot\int_0^3r\,dr=3\pi\cdot\frac92=13.5\pi$. The pond has $9\pi$. The turns from $2\pi$ to $3\pi$ are the turns from 0 to $\pi$ again, so one half of the pond was paid for twice.
-3. Areas go with the square of the radius. Half the area belongs to the radius $\frac{30}{\sqrt2}\approx21.2$ centimetres.
+3. Areas go with the square of the radius, and $\frac{30^2}{10^2}=9$, so there is cake for nine people. The first eight pieces together are a disc with the radius $10\sqrt8\approx28.3$. So the last ring is only about $1.7$ centimetres wide, and it goes round the whole cake.
 4. $2\pi\int_0^2r\cdot r\,dr=2\pi\cdot\frac83=\frac{16\pi}3\approx16.8$. Without the factor it would be $2\pi\int_0^2r\,dr=4\pi\approx12.6$.
 5. In the disc each distance $r$ counts $r$ times: $\int_0^1r^2\,dr$ divided by $\int_0^1r\,dr$ is $\frac13:\frac12=\frac23$. In the globe the distance $s$ counts $s^2$ times, and the mean is $\frac14:\frac13=\frac34$. With $n$ directions it counts $s^{n-1}$ times, because the ball with the radius $s$ has $s^n$ times the room, and the slope of $s^n$ is $n\,s^{n-1}$. The mean is $\frac n{n+1}$. With ten directions a piece is on average already $0.91$ away. This is the thick peel once more.
 6. The corner is $\sqrt n$ away, so $n=9$. The crate has $2^9=512$ corners.

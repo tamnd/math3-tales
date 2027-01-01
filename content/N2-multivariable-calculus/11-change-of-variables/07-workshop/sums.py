@@ -42,9 +42,11 @@ if __name__ == '__main__':
     assert [round(pi / asin(1 / (2 * k)), 2) for k in range(1, 5)] == [6, 12.43, 18.76, 25.07] and coins(5) == 31 and round(10 * pi, 1) == 31.4
     assert sum(coins(k) for k in range(5)) == 62 and sum(coins(k) for k in range(4)) == 37
     # the puzzles
-    assert abs(1 * -1 - 1 * 1) == 2 and F(2 * 4, 2) == 4
+    w = .01
+    slow = w * w * sum((x + y) / 10 for x in (-1 + (i + .5) * w for i in range(500)) for y in (-3 + (j + .5) * w for j in range(500)) if 0 < x + y < 2 and 0 < x - y < 4)
+    assert abs(1 * -1 - 1 * 1) == 2 and F(1, 10) * F(2 ** 2, 2) * 4 == F(4, 5) and abs(slow - .4) < .01
     assert abs(middle(lambda r: r, 0, 3) * 3 * pi - 13.5 * pi) < 1e-6
-    assert round(30 / sqrt(2), 1) == 21.2
+    assert 30 ** 2 / 10 ** 2 == 9 and round(10 * sqrt(8), 1) == 28.3 and round(30 - 10 * sqrt(8), 1) == 1.7 and abs(pi * (900 - 800) - pi * 100) < 1e-9
     assert abs(2 * pi * middle(lambda r: r * r, 0, 2) - 16 * pi / 3) < 1e-6 and round(16 * pi / 3, 2) == 16.76 and round(4 * pi, 2) == 12.57
     assert round(4 / 3, 2) == 1.33
     for n in (1, 2, 3, 4, 10):
