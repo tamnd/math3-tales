@@ -151,7 +151,7 @@ There were no squares to count, so we measured areas. The chessboard was not giv
 |     To all the scissors' laughter.
 :::
 
-When the handcart had gone, a small wooden horse stood on the chessboard floor. It had fallen out of a game of chess, and it belonged to a stable at the other end of the pier. It did not want to lie on the floor or to cover it. It wanted to jump on each square once, and then to go home. Does a colour also help with somebody who does not stand still?
+When the handcart had gone, a small wooden horse stood on the chessboard floor. It had fallen out of a game of chess. It did not want to lie on the floor or to cover it. It wanted to jump on each square once, and then to be back in its stable. Does a colour also help with somebody who does not stand still?
 
 ## The mathematical secret
 

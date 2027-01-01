@@ -148,7 +148,7 @@ Không có ô nào để đếm, nên ta đo diện tích. Đề bài không cho
 | Trắng theo mới kịp, bạc đầu chưa xong.
 :::
 
-Khi xe đẩy đi khỏi, trên bàn cờ vẽ bằng phấn có một con ngựa gỗ nhỏ đứng đó. Nó rơi ra từ một bộ cờ, và chuồng của nó ở tận đầu kia cầu tàu. Con ngựa không muốn nằm lên sàn, cũng chẳng muốn lát sàn. Nó muốn nhảy vào mỗi ô đúng một lần rồi về nhà. Với một kẻ không chịu đứng yên thì màu sắc có giúp được gì không?
+Khi xe đẩy đi khỏi, trên bàn cờ vẽ bằng phấn có một con ngựa gỗ nhỏ đứng đó. Nó rơi ra từ một bộ cờ. Con ngựa không muốn nằm lên sàn, cũng chẳng muốn lát sàn. Nó muốn nhảy vào mỗi ô đúng một lần rồi về lại chuồng. Với một kẻ không chịu đứng yên thì màu sắc có giúp được gì không?
 
 ## Bí mật toán học
 
