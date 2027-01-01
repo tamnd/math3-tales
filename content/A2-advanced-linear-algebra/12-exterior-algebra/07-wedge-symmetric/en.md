@@ -129,7 +129,7 @@ So the count was finished. The porter wrote the last line into the book: *Rolls:
 | And "Various" is what it says on the tag.
 :::
 
-On Monday the parcel room was open to visitors. There was string on the table, and card, and a lamp, and a notice: *Please touch everything.* If somebody hands you two parcels and a handful of thread, can you tell the sign before you have counted?
+On Monday the parcel room was open to visitors. There was string on the table, and card, and a lamp, and a notice: *Please touch everything.* If somebody turns a whole row of edges round, so that the last becomes the first, can you tell the sign before you have counted the crossings?
 
 ## The mathematical secret
 

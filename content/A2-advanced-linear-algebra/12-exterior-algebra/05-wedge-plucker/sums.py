@@ -14,7 +14,7 @@ def label(u, v):
 
 
 def mix(c, u, v):
-    return tuple(c[0] * x + c[1] * y for x, y in zip(u, v))
+    return tuple(c[0] * x + c[1] * y for x, y in zip(u, v, strict=True))
 
 
 def products(p):
@@ -34,7 +34,7 @@ def back(p):
 
 
 def proportional(p, q):
-    return all(a * d == b * c for (a, b), (c, d) in combinations(list(zip(p, q)), 2))
+    return all(a * d == b * c for (a, b), (c, d) in combinations(list(zip(p, q, strict=True)), 2))
 
 
 if __name__ == '__main__':
@@ -74,13 +74,14 @@ if __name__ == '__main__':
     for p in product((-1, 0, 1), repeat=6):
         if not any(p):
             continue
-        full = {(i, j): x for (i, j), x in zip(pairs, p)} | {(j, i): -x for (i, j), x in zip(pairs, p)} | {(i, i): 0 for i in range(4)}
-        a, b = next(k for k, x in zip(pairs, p) if x)
+        up = dict(zip(pairs, p, strict=True))
+        full = up | {(j, i): -x for (i, j), x in up.items()} | {(i, i): 0 for i in range(4)}
+        a, b = next(k for k, x in zip(pairs, p, strict=True) if x)
         q = Fraction(full[a, b])
         u, v = tuple(full[a, j] / q for j in range(4)), tuple(full[b, j] for j in range(4))
         assert (label(u, v) == p or label(u, v) == tuple(-x for x in p)) == (test(p) == 0)
     # two hinged sheets make one
-    assert tuple(x + y for x, y in zip(label((1, 0, 0), (0, 1, 0)), label((1, 0, 0), (0, 0, 1)))) == label((1, 0, 0), (0, 1, 1))
+    assert tuple(x + y for x, y in zip(label((1, 0, 0), (0, 1, 0)), label((1, 0, 0), (0, 0, 1)), strict=True)) == label((1, 0, 0), (0, 1, 1))
     # questions
     one = label((1, 1, 0, 0), (0, 0, 1, 1))
     assert one == (0, 1, 1, 1, 1, 0) and products(one) == (0, -1, 1)

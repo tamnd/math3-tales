@@ -2,7 +2,7 @@
 from math import atan2, cos, degrees, radians, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
 from sums import ORDERS, U, V, W, add, area
 
 COPPER = '#d98a5b'
@@ -201,7 +201,7 @@ def orders(t, num):
     at = [(350 + 220 * sin(radians(60 * i)), 165 - 125 * cos(radians(60 * i))) for i in range(6)]
     for i in range(6):
         s.line(*at[i], *at[(i + 1) % 6], GREY, 2.5)
-    for o, (x, y) in zip(ring, at):
+    for o, (x, y) in zip(ring, at, strict=True):
         plus = sign[o] > 0
         s.rect(x - 66, y - 26, 132, 52, '#fff', r=9)
         s.rect(x - 66, y - 26, 132, 52, BLUE if plus else ORANGE, INK, 1.5, 9, .22)
@@ -217,7 +217,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (title, one) in enumerate(zip(t['titles'], (sheet, two, rug, pieces, pile, orders, road)), 1):
+    for n, (title, one) in enumerate(zip(t['titles'], (sheet, two, rug, pieces, pile, orders, road), strict=True), 1):
         one(t, num).save(f'{n:02d}', lang, title)
 
 

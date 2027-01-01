@@ -62,7 +62,7 @@ def lift(t, num):
 def graph(t, num):
     s = Sheet(700, 300)
     at = {1: (90, 60), 2: (330, 60), 3: (330, 240), 4: (90, 240)}
-    colours = dict(zip(combinations((1, 2, 3, 4), 2), (BLUE, GREEN, ORANGE, ORANGE, GREEN, BLUE)))
+    colours = dict(zip(combinations((1, 2, 3, 4), 2), (BLUE, GREEN, ORANGE, ORANGE, GREEN, BLUE), strict=True))
     for (a, b), c in colours.items():
         s.line(*at[a], *at[b], c, 4)
     for (a, b), (x, y) in {(1, 2): (210, 60), (2, 3): (330, 150), (3, 4): (210, 240), (1, 4): (90, 150), (1, 3): (150, 105), (2, 4): (270, 105)}.items():
@@ -106,7 +106,7 @@ def room(t, num):
     s.text(m[0] - 8, m[1] + 22, 'u', size=18, bold=True)
     m = p(0, .5, 1.5)
     s.text(m[0] - 14, m[1], 'v', size=18, bold=True)
-    for (pts, _, value), shift in zip(shadows, ((-44, 14), (0, 6), (14, -26))):
+    for (pts, _, value), shift in zip(shadows, ((-44, 14), (0, 6), (14, -26)), strict=True):
         q = [p(*k) for k in pts]
         x, y = sum(k[0] for k in q) / 4 + shift[0], sum(k[1] for k in q) / 4 + shift[1]
         s.text(x, y, num(value), size=24, bold=True)
@@ -143,7 +143,7 @@ def gauges(t, num):
 def five(t, num):
     s = Sheet(700, 240)
     x = 26
-    for (u, v), unit in zip(FIVE, (30,) * 5):
+    for (u, v), unit in zip(FIVE, (30,) * 5, strict=True):
         lo, hi = min(0, u[0], v[0]), max(u[0] + v[0], 3)
         top = 6
         p = Plane(x - lo * unit, 166, unit)
@@ -186,7 +186,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (title, one) in enumerate(zip(t['titles'], (lift, graph, room, gauges, five, rack, road)), 1):
+    for n, (title, one) in enumerate(zip(t['titles'], (lift, graph, room, gauges, five, rack, road), strict=True), 1):
         one(t, num).save(f'{n:02d}', lang, title)
 
 

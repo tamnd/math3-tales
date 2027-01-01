@@ -144,11 +144,11 @@ def places(t, num):
     w = 38
     for x0, wide, sizes, names, title in ((50, 3, parts(3, 2)[:2], (t['bags'], t['sheets']), t['two']),
                                           (300, 9, parts(3, 3), (t['bags'], t['box'], t['rest']), t['three'])):
-        colours = [c for n, c in zip(sizes, (ORANGE, BLUE, '#efe8d6')) for _ in range(n)]
+        colours = [c for n, c in zip(sizes, (ORANGE, BLUE, '#efe8d6'), strict=False) for _ in range(n)]
         s.text(x0 + w * wide / 2, 34, title, size=18, bold=True)
         for k, c in enumerate(colours):
             s.rect(x0 + w * (k // 3), 52 + w * (k % 3), w, w, c, INK, 1.4, 0, .75)
-        for j, (n, name) in enumerate(zip(sizes, names)):
+        for j, (n, name) in enumerate(zip(sizes, names, strict=True)):
             s.rect(x0, 184 + 27 * j, 16, 16, (ORANGE, BLUE, '#efe8d6')[j], INK, 1.2, 0, .75)
             s.text(x0 + 26, 198 + 27 * j, f'{n} {name}', size=16, at='start')
     return s
@@ -161,7 +161,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (title, one) in enumerate(zip(t['titles'], (breakfast, table, rows, bars, halves, places, road)), 1):
+    for n, (title, one) in enumerate(zip(t['titles'], (breakfast, table, rows, bars, halves, places, road), strict=True), 1):
         one(t, num).save(f'{n:02d}', lang, title)
 
 

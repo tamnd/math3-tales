@@ -5,7 +5,7 @@ U, V, W = (2, 1), (1, 3), (-1, -2)
 
 
 def add(*many):
-    return tuple(sum(c) for c in zip(*many))
+    return tuple(sum(c) for c in zip(*many, strict=True))
 
 
 def times(c, u):
@@ -19,7 +19,7 @@ def area(u, v):
 
 def shoelace(points):
     """Twice the area of a polygon, with its sign. The second way to an area."""
-    return sum(a[0] * b[1] - a[1] * b[0] for a, b in zip(points, points[1:] + points[:1]))
+    return sum(a[0] * b[1] - a[1] * b[0] for a, b in zip(points, points[1:] + points[:1], strict=True))
 
 
 def swaps(order):
@@ -69,7 +69,8 @@ if __name__ == '__main__':
     table = [[U[i] * V[j] for j in range(2)] for i in range(2)]
     assert table == [[2, 6], [1, 3]] and table[0][1] - table[1][0] == 5
     # three edges
-    assert [(o, n, s) for o, n, s in ORDERS] == [((1, 2, 3), 0, 1), ((1, 3, 2), 1, -1), ((2, 1, 3), 1, -1), ((2, 3, 1), 2, 1), ((3, 1, 2), 2, 1), ((3, 2, 1), 3, -1)]
+    assert [(o, n, s) for o, n, s in ORDERS] == [
+        ((1, 2, 3), 0, 1), ((1, 3, 2), 1, -1), ((2, 1, 3), 1, -1), ((2, 3, 1), 2, 1), ((3, 1, 2), 2, 1), ((3, 2, 1), 3, -1)]
     assert len(list(product(range(3), repeat=3))) == 27 and sum(len(set(p)) == 3 for p in product(range(3), repeat=3)) == 6
     e = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
     assert volume(*e) == 1 and volume(e[2], e[0], e[1]) == 1 and volume(e[1], e[0], e[2]) == -1

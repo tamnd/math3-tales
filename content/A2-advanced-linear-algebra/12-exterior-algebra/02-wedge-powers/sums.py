@@ -8,7 +8,7 @@ GAUGES = [(1, 0, 0), (2, 0, 1), (0, -1, 1)]
 
 
 def add(*many):
-    return tuple(sum(c) for c in zip(*many))
+    return tuple(sum(c) for c in zip(*many, strict=True))
 
 
 def label(*edges):
@@ -37,7 +37,7 @@ def by_hand(u, v):
 
 
 def read(gauge, lab):
-    return sum(a * b for a, b in zip(gauge, lab))
+    return sum(a * b for a, b in zip(gauge, lab, strict=True))
 
 
 def kinds(n, k):
@@ -61,7 +61,8 @@ if __name__ == '__main__':
     small = list(product((-1, 0, 2), repeat=3))
     for g in GAUGES:
         def f(a, b, g=g):
-            return sum(a[i] * b[j] * (g[{(0, 1): 0, (0, 2): 1, (1, 2): 2}[min(i, j), max(i, j)]] * (1 if i < j else -1) if i != j else 0) for i in range(3) for j in range(3))
+            place = {(0, 1): 0, (0, 2): 1, (1, 2): 2}
+            return sum(a[i] * b[j] * g[place[min(i, j), max(i, j)]] * (1 if i < j else -1) for i in range(3) for j in range(3) if i != j)
         assert all(f(a, b) == read(g, label(a, b)) and f(a, a) == 0 for a in small for b in small)
     # the kinds are independent: the minor of one pair is 1 on this pair and 0 on the others
     e = [tuple(int(i == j) for j in range(4)) for i in range(4)]

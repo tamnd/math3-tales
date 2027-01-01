@@ -48,7 +48,7 @@ def rank(rows):
         rows[r], rows[p] = rows[p], rows[r]
         for i in range(r + 1, len(rows)):
             q = rows[i][c] / rows[r][c]
-            rows[i] = [x - q * y for x, y in zip(rows[i], rows[r])]
+            rows[i] = [x - q * y for x, y in zip(rows[i], rows[r], strict=True)]
         r += 1
     return r
 
@@ -91,7 +91,7 @@ if __name__ == '__main__':
     # one test for independence
     first = wedge(edge(RODS[0]), edge(RODS[1]))
     assert first == {(1, 2): 1, (1, 3): 1, (2, 3): 1} and wedge(first, edge(RODS[2])) == {} and rank(RODS) == 2
-    assert tuple(x - y for x, y in zip(*RODS[:2])) == RODS[2]
+    assert tuple(x - y for x, y in zip(*RODS[:2], strict=True)) == RODS[2]
     small = list(product(range(-2, 3), repeat=3))
     label = wedge(edge(U), edge(V))
     assert label == {(1, 2): 1, (1, 3): 3, (2, 3): 6}

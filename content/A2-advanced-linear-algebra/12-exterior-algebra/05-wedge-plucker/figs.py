@@ -58,14 +58,14 @@ def search(t, num):
 def plane(t, num):
     """True shapes: a = (length of U, 0), and V by its scalar product with U."""
     s = Sheet(700, 340)
-    uu, uv, vv = (sum(x * y for x, y in zip(a, b)) for a, b in ((U3, U3), (U3, V3), (V3, V3)))
+    uu, uv, vv = (sum(x * y for x, y in zip(a, b, strict=True)) for a, b in ((U3, U3), (U3, V3), (V3, V3)))
     unit = 30
 
     def flat(c, x0, y0):
         x, y = c[0] * sqrt(uu) + c[1] * uv / sqrt(uu), c[1] * sqrt(vv - uv * uv / uu)
         return x0 + unit * x, y0 - unit * y
     shown = (CHANGES[0], CHANGES[1], CHANGES[3])
-    for k, ((c, d), x0, y0) in enumerate(zip(shown, (52, 240, 500), (220, 220, 146))):
+    for k, ((c, d), x0, y0) in enumerate(zip(shown, (52, 240, 500), (220, 220, 146), strict=True)):
         det = c[0] * d[1] - c[1] * d[0]
         assert label(mix(c, U3, V3), mix(d, U3, V3)) == tuple(det * x for x in (1, 3, 6))
         o, a, b = flat((0, 0), x0, y0), flat(c, x0, y0), flat(d, x0, y0)
@@ -75,7 +75,7 @@ def plane(t, num):
         s.arrow(*o, *b, BLUE, 4, head=14)
         names = (('u', 'v'), ('u + v', 'v'), ('u + v', 'u − v'))[k]
         pos = ((a[0] + 14, a[1] + 6), (b[0] - 6, b[1] - 10)) if k == 0 else ((a[0] + 34, a[1] + 14), (b[0] - 12, b[1] - 10)) if k == 1 else ((a[0] - 4, a[1] - 12), (b[0] + 6, b[1] + 26))
-        for (x, y), w in zip(pos, names):
+        for (x, y), w in zip(pos, names, strict=True):
             s.text(x, y, w, size=17, bold=True)
         mid = (110, 330, 560)[k]
         s.text(mid, 300, f"{t['factor']} {num(det)}", bold=True, size=17)
@@ -90,7 +90,7 @@ def sixth(t, num):
     for k, (p, last) in enumerate(((label(U4, V4), -5), (LONELY, 0))):
         x0 = 30 + 350 * k
         a, b, c, d = -p[3], -p[4], p[1], p[2]
-        for i, (v, w) in enumerate(zip(p, places)):
+        for i, (v, w) in enumerate(zip(p, places, strict=True)):
             s.text(x0 + 52 * i + 24, 26, w, GREY, size=14)
             s.cell(x0 + 52 * i, 34, 46, 40, num(v), colours.get(i, GREY if not i else BLUE), .35 if i else .15, bold=True)
         s.text(x0 + 153, 104, '↓', size=24, colour=GREY)
@@ -154,7 +154,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (title, one) in enumerate(zip(t['titles'], (search, plane, sixth, pairs, book, road)), 1):
+    for n, (title, one) in enumerate(zip(t['titles'], (search, plane, sixth, pairs, book, road), strict=True), 1):
         one(t, num).save(f'{n:02d}', lang, title)
 
 

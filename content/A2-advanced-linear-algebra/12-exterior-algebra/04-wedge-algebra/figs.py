@@ -1,6 +1,6 @@
 """The six pictures of A2 12.4, drawn from the crossings, the table and the rods in sums.py."""
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import OUTSIDE, U, V, crossings, edge, kinds, table, wedge
 
 COPPER, GREEN = '#d98a5b', '#398d76'
@@ -131,7 +131,7 @@ def rods(t, num):
             return x0 + 41 * (y - x), 216 + 13.7 * (x + y) - 54.7 * z  # a true view from the direction (2, 2, 1)
 
         def plus(*vs):
-            return tuple(sum(c) for c in zip(*vs))
+            return tuple(sum(c) for c in zip(*vs, strict=True))
         o = (0, 0, 0)
         if k:
             for a, b in ((U, V), (V, U)):
@@ -154,7 +154,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (title, one) in enumerate(zip(t['titles'], (slips, two, many, store, rods, road)), 1):
+    for n, (title, one) in enumerate(zip(t['titles'], (slips, two, many, store, rods, road), strict=True), 1):
         one(t, num).save(f'{n:02d}', lang, title)
 
 

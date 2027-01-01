@@ -1,7 +1,7 @@
 """The six pictures of A2 12.3, drawn from the plates and the sheets in sums.py."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
-from sums import BACK, M, OUT, S, SHEETS, T, act, area, compound, det, mul
+from sums import BACK, OUT, SHEETS, M, S, T, act, area, compound, det, mul
 
 GREEN = '#398d76'
 TEXT = {
@@ -72,7 +72,7 @@ def three(t, num):
         a, b = SHEETS[k]
         c, d = act(T, a), act(T, b)
         width = max(4, c[0] + d[0] + 1)
-        for (g, h), y0, top in (((a, b), 96, 3), ((c, d), 392, 10)):
+        for _, y0, top in (((a, b), 96, 3), ((c, d), 392, 10)):
             p = Plane(x, y0, u)
             w = 4 if y0 == 96 else width
             for i in range(w + 1):
@@ -160,7 +160,7 @@ def through(t, num):
     a, b = tuple(r[0] for r in OUT), tuple(r[1] for r in OUT)
     for v in ((2, 0, 0), (0, 3, 0), (0, 0, 2)):
         s.line(*q(0, 0, 0), *q(*v), GREY, 1.5)
-    s.poly([q(0, 0, 0), q(*a), q(*(x + y for x, y in zip(a, b))), q(*b)], BLUE, INK, 2, .5)
+    s.poly([q(0, 0, 0), q(*a), q(*(x + y for x, y in zip(a, b, strict=True))), q(*b)], BLUE, INK, 2, .5)
     c = mul(BACK, OUT)
     g, h = (c[0][0], c[1][0]), (c[0][1], c[1][1])
     p = Plane(548, 164, 13)
@@ -169,7 +169,7 @@ def through(t, num):
         s.text(214, y + 5, word, at='end', size=15, bold=True)
         for i, v in enumerate(vals):
             s.cell(238 + 84 * i, y - 20, 62, 38, num(v), (BLUE, GREEN, ORANGE)[i], .25, bold=True)
-    for i, (x, y) in enumerate(zip(row, col)):
+    for i, (x, y) in enumerate(zip(row, col, strict=True)):
         s.text(269 + 84 * i, 314, num(x * y), size=20, bold=True)
         if i < 2:
             s.text(311 + 84 * i, 314, '+', size=20)
@@ -185,7 +185,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (title, one) in enumerate(zip(t['titles'], (cats, three, chain, small, through, road)), 1):
+    for n, (title, one) in enumerate(zip(t['titles'], (cats, three, chain, small, through, road), strict=True), 1):
         one(t, num).save(f'{n:02d}', lang, title)
 
 

@@ -128,7 +128,7 @@ Thế là kiểm kê xong. Bác gác kho viết dòng cuối cùng vào sổ: *B
 | Để dành cho năm sau.
 :::
 
-Thứ Hai, phòng bưu kiện mở cửa đón khách. Trên bàn có dây, có bìa cứng, có một ngọn đèn, và một tờ giấy ghi: *Xin cứ sờ vào mọi thứ.* Nếu có người đưa cho bạn hai kiện và một nắm chỉ, liệu bạn có nói được ngay là dấu gì, trước cả khi đếm không?
+Thứ Hai, phòng bưu kiện mở cửa đón khách. Trên bàn có dây, có bìa cứng, có một ngọn đèn, và một tờ giấy ghi: *Xin cứ sờ vào mọi thứ.* Nếu có người xoay ngược cả một hàng cạnh, cho cạnh cuối lên đầu, thì bạn có nói được ngay là dấu gì, trước cả khi đếm số chỗ cắt không?
 
 ## Bí mật toán học
 

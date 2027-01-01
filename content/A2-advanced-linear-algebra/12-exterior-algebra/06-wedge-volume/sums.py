@@ -45,7 +45,7 @@ def label(u, v):
 
 
 def dot(u, v):
-    return sum(x * y for x, y in zip(u, v))
+    return sum(x * y for x, y in zip(u, v, strict=True))
 
 
 def gram(u, v):

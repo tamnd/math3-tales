@@ -2,8 +2,8 @@
 from math import cos, radians, sin, sqrt
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import U, V, WRONG, arrow, dot, gram, label, rest, sign
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import WRONG, U, V, arrow, dot, gram, label, rest, sign
 
 COPPER, GREEN, RED = '#d98a5b', '#398d76', '#b5482e'
 TEXT = {
@@ -80,7 +80,7 @@ def rods(t, num):
             far = -x * sin(turn) + y * cos(turn)
             return x0 + unit * (x * cos(turn) + y * sin(turn)), y0 - unit * (z * cos(tilt) + far * sin(tilt))
         o, a, b = p((0, 0, 0)), p(U), p(V)
-        s.poly([o, a, p(tuple(x + y for x, y in zip(U, V))), b], COPPER, INK, 2, .8)
+        s.poly([o, a, p(tuple(x + y for x, y in zip(U, V, strict=True))), b], COPPER, INK, 2, .8)
         colour = GREEN if k else RED
         s.arrow(*o, *p(rod), colour, 5, head=16)
         q = p(rod)
@@ -121,7 +121,7 @@ def squares(t, num):
     s = Sheet(700, 330)
     size = 24
     colours, x = (ORANGE, BLUE, GREEN), 60
-    for k, (n, c) in enumerate(zip(label(U, V), colours)):
+    for k, (n, c) in enumerate(zip(label(U, V), colours, strict=True)):
         for i in range(n):
             for j in range(n):
                 s.rect(x + size * i, 200 - size * (j + 1), size, size, c, '#fff', 1.5, 2, .75)
@@ -129,7 +129,7 @@ def squares(t, num):
         s.text(x + size * n / 2, 250, t['floor'] if not k else t['wall'], size=15)
         x += size * n + 118
     small, x, count = 12.6, 60, 0
-    for n, c in zip(label(U, V), colours):
+    for n, c in zip(label(U, V), colours, strict=True):
         for _ in range(n * n):
             s.rect(x + small * count, 274, small, 24, c, '#fff', 1, 1, .75)
             count += 1
@@ -160,7 +160,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (title, one) in enumerate(zip(t['titles'], (missing, rods, flat, squares, dots, road)), 1):
+    for n, (title, one) in enumerate(zip(t['titles'], (missing, rods, flat, squares, dots, road), strict=True), 1):
         one(t, num).save(f'{n:02d}', lang, title)
 
 

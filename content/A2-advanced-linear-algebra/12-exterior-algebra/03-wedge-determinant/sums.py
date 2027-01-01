@@ -9,11 +9,11 @@ SHEETS = [((1, 0), (0, 1)), ((2, 0), (0, 1)), ((3, 0), (1, 2)), ((0, 2), (1, 1))
 
 
 def mul(a, b):
-    return tuple(tuple(sum(x * y for x, y in zip(row, col)) for col in zip(*b)) for row in a)
+    return tuple(tuple(sum(x * y for x, y in zip(row, col, strict=True)) for col in zip(*b, strict=True)) for row in a)
 
 
 def act(a, x):
-    return tuple(sum(p * q for p, q in zip(row, x)) for row in a)
+    return tuple(sum(p * q for p, q in zip(row, x, strict=True)) for row in a)
 
 
 def area(u, v):
@@ -43,7 +43,7 @@ def by_rows(a):
         out *= a[c][c]
         for r in range(c + 1, n):
             q = a[r][c] / a[c][c]
-            a[r] = [x - q * y for x, y in zip(a[r], a[c])]
+            a[r] = [x - q * y for x, y in zip(a[r], a[c], strict=True)]
     return out
 
 
@@ -62,7 +62,7 @@ if __name__ == '__main__':
     # another tile: with 2 by 2 tiles both numbers are a quarter, and the factor stays. In the basis (1, 1), (0, 1) the matrix is new, the determinant is not
     p, q = ((1, 0), (1, 1)), ((1, 0), (-1, 1))
     assert mul(p, q) == ((1, 0), (0, 1)) and mul(q, mul(T, p)) == ((3, 1), (1, 2)) and det(((3, 1), (1, 2))) == 5
-    assert act(T, (1, 1)) == (3, 4) == tuple(3 * a + b for a, b in zip((1, 1), (0, 1)))
+    assert act(T, (1, 1)) == (3, 4) == tuple(3 * a + b for a, b in zip((1, 1), (0, 1), strict=True))
     # two plates in a row
     assert det(T) == 5 and det(S) == -2 and mul(S, T) == ((1, 3), (4, 2)) and det(mul(S, T)) == -10
     assert mul(T, S) == ((2, 2), (6, 1)) and det(mul(T, S)) == -10

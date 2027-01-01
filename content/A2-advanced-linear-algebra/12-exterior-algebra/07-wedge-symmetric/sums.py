@@ -61,7 +61,7 @@ def rank(rows):
         rows[r], rows[p] = rows[p], rows[r]
         for i in range(r + 1, len(rows)):
             f = rows[i][c] / rows[r][c]
-            rows[i] = [x - f * y for x, y in zip(rows[i], rows[r])]
+            rows[i] = [x - f * y for x, y in zip(rows[i], rows[r], strict=True)]
         r += 1
     return r
 
