@@ -13,13 +13,13 @@ He starts at the left, as he does when he reads. Blue is the column of the big b
 
 Four and three are seven. He writes a 7.
 
-![In which column does Oliver begin?](figs/01-en.svg)
+![Which column comes next? Which digits stand there?](figs/01-en.svg)
 
 Next comes the red column, with the bundles of ten. Six and five are eleven. Eleven! But ten bundles make a new big bundle. So his 7 must be an 8.
 
 Oliver rubs. Then he writes the 8, and a 1 beside it.
 
-Last come the loose rods. Eight and seven are fifteen, and ten of them make a new bundle. So his 1 must be a 2.
+Last come the loose rods. Eight and seven are fifteen. He writes a 5. But the other ten rods make a new bundle, so his 1 must be a 2.
 
 Oliver rubs again.
 
@@ -31,7 +31,7 @@ There is no 2. There is a hole in the page. And through the hole looks somebody 
 
 ![Who is behind the page?](figs/03-en.svg)
 
-"The last column keeps sending something back to you," says Alice. "Ask it first!"
+"Each column sends something to the one on its left," says Alice. "So ask the last one first!"
 
 They go to the counting table. All the rods from both carts lie there.
 
@@ -43,13 +43,15 @@ Eight and seven are fifteen. Ten rods get a red band. Five stay, so Oliver write
 
 And the new bundle? It waits on the edge of the red tray. On the page it waits too: as a small 1, over the red column.
 
-![Find the waiting bundle on the table. Where does it wait on the page?](figs/05-en.svg)
+![One bundle lies up on the edge of the red tray. Where does it wait on the page?](figs/05-en.svg)
 
-Six and five and the one that waits are twelve bundles. Ten of them get a blue band. Two stay, and a small 1 waits over the blue column.
+Six and five and the one that waits are twelve bundles. Ten of them get a blue band, and two stay.
 
-Four and three and the one that waits are eight.
+![Count the bundles in the blue band. Where do they wait on the page?](figs/06-en.svg)
 
-![What did Oliver rub out this time?](figs/06-en.svg)
+They wait on the edge of the blue tray, and as a small 1 over the blue column. Four and three and the one that waits are eight.
+
+![What did Oliver rub out this time?](figs/07-en.svg)
 
 Nothing at all. When he comes to a column, everything that belongs there is already waiting for him.
 
@@ -66,23 +68,28 @@ Nothing at all. When he comes to a column, everything that belongs there is alre
 
 "And now I would like my eraser," says Luka.
 
-Oliver opens his hand. In it lies a grey crumb, no bigger than a pea.
+Oliver opens his hand.
+
+![Can you find the eraser?](figs/08-en.svg)
+
+In it lies a grey crumb, no bigger than a pea.
 
 Luka puts it behind his ear.
 
 ## Now you
 
-You need squared paper, a second sheet and three coloured pencils. Write 276 and 148 under each other. On the second sheet draw three trays, and draw a stroke for each thing: blue for a big bundle, red for a bundle, black for a loose rod.
+You need squared paper, a second sheet and three coloured pencils. Write 235 and 147 under each other. On the second sheet draw three trays, and draw a stroke for each thing: blue for a big bundle, red for a bundle, black for a loose rod.
 
-![Where do you begin?](figs/07-en.svg)
+![Where do you begin?](figs/09-en.svg)
 
 1. Begin where the rods are loose. Ring ten black strokes. They are one bundle now, so draw one new red stroke at the top of the red tray.
 2. Write on the page what you have just done: the loose rods that stay, and the small 1 over the red column.
-3. Go on with the red tray, and then with the blue one.
+3. Count the red strokes, the new one too. Is a blue band needed? Write the digit. Then comes the blue tray.
+4. Now take a new sheet for 276 + 148. Begin as before. But this time the red tray gets too full as well. Ring ten red strokes, draw one new blue stroke at the top of the blue tray, and write a small 1 over the blue column.
 
 The grown-up points at each small 1 and asks: "Which ten are you?"
 
-At the end the page says 424. The sheet has four blue strokes, two red ones and four black ones without a ring.
+The first page says 382, with one band. The second says 424, with two. Its sheet has four blue strokes, two red ones and four black ones without a ring.
 
 ## The mathematical secret
 
@@ -97,7 +104,7 @@ This is **carrying**: 468 + 357 = 825. The small 1 over the tens is one bundle, 
 3. Oliver adds 432 and 256 from the left. He rubs nothing out, and the answer is right. How can that be?
 
 ::: {.answers}
-**Answers.** 1. Fifteen: write a 5, and one bundle waits as a small 1. 2. Both small digits. The bundle on the edge and the big bundle on the edge were not counted. Together they are 110, and 715 and 110 are 825. 3. Two and six are eight, three and five are eight, four and two are six. No column has ten, so nothing is tied and nothing comes back. The answer is 688. Without bands you may start at either end.
+**Answers.** 1. Fifteen: write a 5, and one bundle waits as a small 1. 2. Both small digits. The bundle on the edge and the big bundle on the edge were not counted. Together they are 110 rods, and 715 and 110 are 825. 3. Two and six are eight, three and five are eight, four and two are six. No column has ten, so nothing is tied and nothing comes back. The answer is 688. Without bands you may start at either end.
 :::
 
 ## For the grown-up
@@ -106,7 +113,9 @@ This is **carrying**: 468 + 357 = 825. The small 1 over the tens is one bundle, 
 
 **If it goes wrong.** Your child may write 715, or even put 15 into one square. Ask: "Where is the tenth rod now?" Then look on the edge of the tray. If the small 1 comes over the wrong column, let your child say what it is: one bundle, or one rod?
 
-**Tomorrow.** Add 574 and 426 together on paper. Ask before each column whether a band will be needed. The answer looks as if somebody had tidied up.
+**How much at once.** One band in a sum is enough for the first evening. Two bands in one sum are much harder, so keep 276 + 148 for another day if your child is tired.
+
+**Tomorrow.** Add 374 and 426 together on paper. Ask before each column whether a band will be needed. The answer is 800, and two of the trays are quite empty.
 
 ## History notes
 
