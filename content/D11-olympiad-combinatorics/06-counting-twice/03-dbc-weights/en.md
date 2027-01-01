@@ -17,7 +17,7 @@ These are the rules of the window:
 - Each of the others can be seen only if he is taller than all who stand in front of him.
 - On the next $24$ evenings the four will stand in every possible order, each order once.
 
-There are $4\cdot3\cdot2\cdot1=24$ orders, since four can stand in front, then three are left for the second place, then two. The cashier wanted to buy the peppermints for all evenings together. How many does she need? And how many heads is that on average for one evening? An egg cup, a cup, a glass and a bottle make a queue on your table, if you look along it from a few steps away. Take a guess first.
+There are $4\cdot3\cdot2\cdot1=24$ orders, since four can stand in front, then three are left for the second place, then two. The cashier wanted to buy the peppermints for all evenings together. How many does she need? And how many heads is that on average for one evening? An egg cup, a mug, a milk carton and a cereal box make a queue on your table, if you look along it from a few steps away. Take a guess first.
 
 ## The middle of it
 

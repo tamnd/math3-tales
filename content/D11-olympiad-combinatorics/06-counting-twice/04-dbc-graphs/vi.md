@@ -97,7 +97,7 @@ Với sáu sợi dây thì phép đếm nói gì? Sáu sợi có $12$ đầu dâ
 
 Mười nét gạch và mười cột: ở đây phép đếm không buộc điều gì phải xảy ra. Kết quả ấy không cho biết là có vòng, cũng không cho biết là không có. Phải nhìn vào chính cách mắc, và ở cách mắc này không có vòng, vì mỗi cột chỉ có một nét. Vậy sáu sợi là được, vì đã có người mắc được, còn bảy sợi là không thể, vì các nét gạch. Có cả hai điều ấy mới nói được rằng sáu là số lớn nhất.
 
-Phép đếm cũng có lúc rộng rãi quá. Sáu cọc có $15$ cặp. Ở đó tám sợi dây có $16$ đầu dây, chia thật đều thì được $14$ khuỷu, vẫn vừa trong $15$ cột. Vậy phép đếm không phản đối tám sợi. Thế mà không có cách mắc nào như vậy. Với sáu cọc thì bảy sợi là nhiều nhất, và điều này ta chỉ kể lại theo kết quả của một máy tính đã thử hết mọi cách.
+Phép đếm cũng có lúc rộng rãi quá. Sáu cọc có $15$ cặp. Ở đó tám sợi dây có $16$ đầu dây, chia thật đều thì được $14$ khuỷu, vẫn vừa trong $15$ cột. Vậy phép đếm không phản đối tám sợi. Thế mà không có cách mắc nào như vậy. Với sáu cọc thì bảy sợi là nhiều nhất, và điều này ta chỉ kể lại theo kết quả của một máy tính đã thử hết mọi cách. (Một lý do không cần máy tính nằm trong các câu đố của buổi thí nghiệm cuối chương.)
 
 Làm sao nhận ra một câu đố về khuỷu? Có một thứ bị cấm, và thứ bị cấm ấy nói rằng hai đối tượng có chung hai người bạn. Ở đây hai cọc không được có chung hai cọc láng giềng. Ở một câu đố khác, hai đứa trẻ không được cùng đi hai câu lạc bộ. Khi đó ta đếm mỗi người bạn cùng với từng cặp bạn của người ấy, rồi so với số tất cả các cặp.
 

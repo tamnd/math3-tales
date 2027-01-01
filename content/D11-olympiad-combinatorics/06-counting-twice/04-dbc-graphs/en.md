@@ -98,7 +98,7 @@ What does the count say about six ropes? They have $12$ ends. The two rings of t
 
 Ten strokes and ten columns: here the count forces nothing. It does not say that a ring exists. It does not say either that there is none. One has to look at the plan, and the plan has none, for each column has a single stroke. So six ropes are possible because somebody has hung them, and seven are impossible because of the strokes. Only both together say that six is the largest number.
 
-The count can also be too generous. Six posts have $15$ pairs. Eight ropes have $16$ ends there, and spread evenly they make $14$ elbows, which would fit into $15$ columns. So the count does not object to eight ropes. Yet there is no such plan. With six posts seven ropes are the most, and here we only report what a computer found when it tried all plans.
+The count can also be too generous. Six posts have $15$ pairs. Eight ropes have $16$ ends there, and spread evenly they make $14$ elbows, which would fit into $15$ columns. So the count does not object to eight ropes. Yet there is no such plan. With six posts seven ropes are the most, and here we only report what a computer found when it tried all plans. (A reason without a computer is among the puzzles of the workshop.)
 
 How does one recognize a puzzle for elbows? Something is forbidden, and the forbidden thing says that two have two common friends. Here two posts may not have two common neighbours. In another puzzle two children may not go to two clubs together. Then one counts each friend with every pair of his friends, and compares with the number of all pairs.
 

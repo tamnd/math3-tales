@@ -17,7 +17,7 @@ Trong hàng có bốn vị: Alice, Oliver, giáo sư Abel và cái giá treo áo
 - Mỗi vị phía sau chỉ thấy được nếu cao hơn tất cả các vị đứng trước mình.
 - Trong $24$ tối sắp tới, bốn vị sẽ đứng theo mọi thứ tự có thể có, mỗi thứ tự đúng một lần.
 
-Có $4\cdot3\cdot2\cdot1=24$ thứ tự, vì chỗ đầu có bốn cách chọn, chỗ thứ hai còn ba, chỗ thứ ba còn hai. Chị thu ngân muốn mua kẹo một lần cho cả $24$ tối. Chị cần bao nhiêu viên? Trung bình mỗi tối là mấy cái đầu? Một cái chén uống rượu, một cái tách, một cái cốc và một cái chai cũng xếp thành hàng được trên bàn nhà bạn, miễn là bạn lùi ra vài bước mà nhìn dọc theo hàng. Trước hết hãy đoán đã.
+Có $4\cdot3\cdot2\cdot1=24$ thứ tự, vì chỗ đầu có bốn cách chọn, chỗ thứ hai còn ba, chỗ thứ ba còn hai. Chị thu ngân muốn mua kẹo một lần cho cả $24$ tối. Chị cần bao nhiêu viên? Trung bình mỗi tối là mấy cái đầu? Một cái chén uống rượu, một cái ca, một hộp sữa và một hộp bánh cũng xếp thành hàng được trên bàn nhà bạn, miễn là bạn lùi ra vài bước mà nhìn dọc theo hàng. Trước hết hãy đoán đã.
 
 ## Số ở giữa
 
