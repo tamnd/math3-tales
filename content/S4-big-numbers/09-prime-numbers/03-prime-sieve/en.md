@@ -54,7 +54,7 @@ Alice reads aloud what is left. "Two, three, five, seven, eleven, thirteen." The
 
 Now Oliver sees it, too. Fifteen is a hole, because one gets there with five jumps of 3. So 15 patches also lie in five rows of three. But 13? No moth gets there with equal jumps.
 
-"Or unless somebody jumps only one patch each time," says Alice. She looks at the corner that is missing.
+"Unless somebody jumps only one patch each time," says Alice. She looks at the corner that is missing.
 
 Nell puts her hand into the pocket of her apron and takes out the patch with the 1.
 

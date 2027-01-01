@@ -5,14 +5,14 @@ Tales.start('moth-jumps', (box, lang) => {
     title: 'Tấm chăn có các số từ 2 đến 100', bets: 'Em cược số nào còn nguyên?', moths: 'Thả con nhậy số', pace: 'Nhảy', paces: ['từng bước một', 'chậm', 'nhanh'], jump: 'Nhảy một bước', again: 'Trải tấm chăn mới',
     start: 'Em chọn những số mà em tin là còn nguyên đến cuối. Rồi em thả một con nhậy.', on: m => `Con nhậy số ${m} nằm ở ô ${m}. Mỗi lần nó nhảy tới ${m} ô.`,
     fresh: n => `Ô ${n}: thêm một lỗ thủng mới.`, old: n => `Ô ${n}: chỗ này thủng từ trước rồi.`,
-    done: (m, a, b) => `Con nhậy số ${m} xong rồi: ${a} lỗ mới, ${b} chỗ đã thủng từ trước.`, left: n => `Trên chăn còn ${n} ô nguyên.`,
+    done: (m, a, b) => `Con nhậy số ${m} xong rồi: ${a} lỗ mới${b ? `, ${b} chỗ đã thủng từ trước` : ''}.`, left: n => `Trên chăn còn ${n} ô nguyên.`,
     mine: b => b.length ? `Em đã cược: ${b.join(', ')}.` : 'Em đã cược là cả bốn số đều thủng.', end: 'Số 53 và số 97 còn nguyên. Ô 51 thủng vì 51 = 3 × 17, ô 91 thủng vì 91 = 7 × 13.',
     label: (a, b) => `${W.title}. Còn nguyên ${a} ô.${b.length ? ` Đã bay: con nhậy số ${b.join(', ')}.` : ''}`,
   } : {
     title: 'The blanket with the numbers 2 to 100', bets: 'Which ones will stay whole?', moths: 'Send the moth of', pace: 'It jumps', paces: ['one by one', 'slowly', 'quickly'], jump: 'One jump', again: 'A new blanket',
     start: 'Choose the numbers that will still be whole at the end, as you think. Then send a moth.', on: m => `The moth of ${m} sits on patch ${m}. It jumps ${m} patches on each time.`,
     fresh: n => `Patch ${n}: a new hole.`, old: n => `Patch ${n}: there was a hole already.`,
-    done: (m, a, b) => `The moth of ${m} has finished: ${a} new holes, and ${b} ${b === 1 ? 'place was' : 'places were'} empty already.`, left: n => `There are ${n} whole patches on the blanket.`,
+    done: (m, a, b) => `The moth of ${m} has finished: ${a} new holes${b ? `, and ${b} places were empty already` : ''}.`, left: n => `There are ${n} whole patches on the blanket.`,
     mine: b => b.length ? `Your bet was: ${b.join(', ')}.` : 'Your bet was that all four get a hole.', end: '53 and 97 are whole. At 51 there is a hole, because 51 = 3 × 17, and at 91, because 91 = 7 × 13.',
     label: (a, b) => `${W.title}. ${a} patches are whole.${b.length ? ` These moths have been there: ${b.join(', ')}.` : ''}`,
   };
