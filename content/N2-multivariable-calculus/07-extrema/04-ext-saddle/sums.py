@@ -26,7 +26,8 @@ def stable(x, y):
 
 def bends(f, e=1e-3):
     """The three second derivatives at (0, 0) by small steps."""
-    return ((f(e, 0) - 2 * f(0, 0) + f(-e, 0)) / e ** 2, (f(e, e) - f(e, -e) - f(-e, e) + f(-e, -e)) / (4 * e ** 2), (f(0, e) - 2 * f(0, 0) + f(0, -e)) / e ** 2)
+    east, north = ((f(u, v) - 2 * f(0, 0) + f(-u, -v)) / e ** 2 for u, v in ((e, 0), (0, e)))
+    return (east, (f(e, e) - f(e, -e) - f(-e, e) + f(-e, -e)) / (4 * e ** 2), north)
 
 
 if __name__ == '__main__':

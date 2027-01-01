@@ -47,7 +47,8 @@ if __name__ == '__main__':
     assert misses(BEST) == {(x, y): x * y for x, y in SPOTS} and total(BEST) == 4
     assert all(misses((F(31, 10), 2, 1)).values()) and total((F(31, 10), 2, 1)) == F(409, 100)
     assert sum(POLES.values()) == 27 and sum(x * h for (x, y), h in POLES.items()) == 12 and sum(y * h for (x, y), h in POLES.items()) == 6
-    assert [sum(h for (x, y), h in POLES.items() if x == k) for k in (-1, 1)] == [3, 15] and [sum(h for (x, y), h in POLES.items() if y == k) for k in (-1, 1)] == [6, 12]
+    assert [sum(h for (x, y), h in POLES.items() if x == k) for k in (-1, 1)] == [3, 15]
+    assert [sum(h for (x, y), h in POLES.items() if y == k) for k in (-1, 1)] == [6, 12]
     assert solve(POLES) == BEST
     e = F(1, 1000)
     for b in (BEST, GREEDY, (1, F(1, 2), -2)):

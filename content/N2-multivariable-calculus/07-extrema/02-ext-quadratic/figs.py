@@ -96,14 +96,14 @@ def cuts(t, num, lang):
 def circle(t, num, lang):
     s = Sheet(700, 360)
     x0, y0, u, v = 90, 250, 1.3, 72
-    for j, z in enumerate((-.5, 0, .5, 1, 1.5, 2, 2.5)):
+    for z in (-.5, 0, .5, 1, 1.5, 2, 2.5):
         s.line(x0, y0 - v * z, x0 + 360 * u, y0 - v * z, GREY if z == 0 else PALE, 1.6 if z == 0 else 1)
         s.text(x0 - 10, y0 - v * z + 5, num(z), GREY, at='end', size=14)
     for i, name in enumerate(t['names']):
         x = x0 + 45 * i * u
         s.line(x, y0 - 2.5 * v, x, y0 + .5 * v, PALE, 1)
         s.text(x, y0 + .5 * v + 24, name, size=14)
-    for f, key, colour, width, dash in ((SOUP, 'first', ORANGE, 3, 0), (LEAK, 'second', BLUE, 3, 0), (GROOVE, 'third', GREY, 2.5, 1)):
+    for f, colour, width, dash in ((SOUP, ORANGE, 3, 0), (LEAK, BLUE, 3, 0), (GROOVE, GREY, 2.5, 1)):
         pts = [(x0 + 3 * i * u, y0 - v * f(cos(pi * i / 60), sin(pi * i / 60))) for i in range(121)]
         if dash:
             for a, b in zip(pts[::2], pts[1::2], strict=False):
