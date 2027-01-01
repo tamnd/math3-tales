@@ -71,7 +71,7 @@ def first(t, num):
         if k in (0, 3):
             s.line(*p(-.5 if k == 0 else .6, (-.5 if k == 0 else .6 - 3) / 2), *p(end, (end - k) / 2), BLUE, 3)
         flag(s, *p(end, (end - k) / 2), k, BLUE)
-    for c, name, dx, dy in zip(ICE, NAMES, (0, -24, 24, 0), (26, 24, 20, -18), strict=True):
+    for c, name, dx, dy in zip(ICE, NAMES, (0, -24, 30, 0), (26, 24, 14, -18), strict=True):
         x, y = p(*c)
         s.dot(x, y, INK, 5)
         s.text(x + dx, y + dy + 5, name, bold=True, size=18)
@@ -105,7 +105,7 @@ def upright(s, x0, y0, u, letters=True):
     for k in (1, 2):
         s.line(x0, y0 - k * u, x0 + u, y0 - k * u, BLUE, 1.5, '4 5')
     if letters:
-        for c, name, dx, dy in zip(PAPER, NAMES, (16, 16, 16, 16), (-6, 20, 20, -6), strict=True):
+        for c, name, dx, dy in zip(PAPER, NAMES, (16, 16, 16, 16), (-16, 20, 20, -6), strict=True):
             s.dot(x0 + u * c[0], y0 - u * c[1], INK, 4)
             s.text(x0 + u * c[0] + dx, y0 - u * c[1] + dy, name, bold=True)
 

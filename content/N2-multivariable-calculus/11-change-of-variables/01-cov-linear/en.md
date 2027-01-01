@@ -11,7 +11,7 @@ The measurer of the ice would not let the boxes in. Alice and Oliver had carried
 
 "One may, when one knows what a crooked box is worth," said the measurer. "Begin with a straight one that only leans." She lived in the wooden hut at the edge of the glacier and let ice to people who needed some, at one crown for one square metre. That morning she had a small field to let, just right for a butter dish and a family of milk jugs.
 
-No fence ran round this field. It lay between four long cracks in the ice, and each crack carried a flag with a number. "From orange 0 to orange 1," Oliver read, "and from blue 0 to blue 3. One times three is three." He paid three crowns, like a man who knows his tables. Alice looked at the field, and it did not look like three to her. How large was it?
+No fence ran round this field. It lay between four long cracks in the ice, and each crack carried a flag with a number. "From orange 0 to orange 1," Oliver read, "and from blue 0 to blue 3. One times three is three." He paid three crowns. Alice looked at the field, and it did not look like three to her. How large was it?
 
 ## Two new numbers for each place
 
@@ -34,7 +34,7 @@ Alice took a clean sheet, counted $u$ to the right and $v$ upwards, and put the 
 
 ![Figure 2. The same four corners on the paper. Every place of the field has its point in this rectangle.](figs/02-en.svg)
 
-So Oliver had calculated correctly and measured the wrong thing. He had paid for the paper.
+Oliver had paid for the paper.
 
 To measure the ice itself, Alice used a piece of string. The side from A to B goes $1$ metre east and $1$ metre south, so by Pythagoras it is $\sqrt2$ metres long. The shortest way across, from orange 0 to orange 1, goes half a metre east and half a metre north, which is $\sqrt{\frac14+\frac14}=\sqrt{\frac12}$ metres. Saw off the corner that leans over at one end, push it to the other end, and the field is a rectangle with these two sides:
 
@@ -42,7 +42,7 @@ To measure the ice itself, Alice used a piece of string. The side from A to B go
 
 $$\sqrt2\cdot\sqrt{\tfrac12}=\sqrt1=1$$
 
-The field had one square metre. The measurer gave two crowns back, politely, as one returns a pair of gloves. The paper was three times as large as the ice. But was that an accident of this one field?
+The field had one square metre. The measurer gave two crowns back. The paper was three times as large as the ice. But was that an accident of this one field?
 
 ## The stack that leaned
 
@@ -76,13 +76,13 @@ Now take a square of ice with side $1$ and carry out the rule of the flags slowl
 
 ![Figure 5. The square of ice in three steps, all at the same scale. Two pushes and one stretch: the area goes from 1 to 3.](figs/05-en.svg)
 
-In the last line stand $u$ and $v$. Nobody asked where the square lay or how large it was, because the strips are pushed and stretched in the same way everywhere. So each square of ice, large or small, here or there, covers three times its own area on the paper. We shall call this number the **factor**.
+In the last line stand $u$ and $v$. Now take another square, smaller and far away on the glacier. Steps 1 and 3 are pushes along strips, and a push keeps every area. In step 2 every upright strip becomes three times as long, wherever it lies and however short it is, so every area becomes three times as large. None of the steps asks for the place or the size. So each square of ice covers three times its own area on the paper. We shall call this number the **factor**.
 
 One can read the factor from the rule at once. Write the numbers of the rule in a table, one line for $u$ and one for $v$. Chapter 7 of A1 had a number for such a table, the determinant, which tells how much the table enlarges an area:
 
 $$\det\begin{pmatrix}1&1\\1&-2\end{pmatrix}=1\cdot(-2)-1\cdot1=-3$$
 
-The minus sign says that the sheet was turned over in step 2. For an area only the size counts, and it is written with two bars: $\lvert-3\rvert=3$. Other rules of this kind go the same way. If the determinant is not $0$, the rule is a row of pushes, of stretches along one direction, and of exchanges of the two numbers, which change no area. That each such table can be taken apart in this way was shown in Chapter 3 of A1, and here we take it from there. It holds in three directions too, with volumes in place of areas.
+The minus sign says that the sheet was turned over in step 2. For an area only the size counts, and it is written with two bars: $\lvert-3\rvert=3$. Other rules of this kind go the same way. If the determinant is not $0$, the rule is a chain of pushes, of stretches along one direction, and of exchanges of the two numbers, which change no area. That each such table can be taken apart in this way was shown in Chapter 3 of A1, and here we take it from there. It holds in three directions too, with volumes in place of areas.
 
 ## Every shape, also a round one
 
@@ -90,14 +90,14 @@ But not everything on a glacier is a square. Behind the hut lay a pond, $3$ metr
 
 Put small squares under the disc. Some lie completely inside. Others lie partly inside, at the edge. The disc is larger than all the inner squares together and smaller than all squares that have a part in it. Now stretch everything. Each square becomes six times as large, and the pond still lies between the two sums.
 
-![Figure 6. The disc of radius 1 and the pond. The dark squares lie inside, the light ones only partly. Each of them is stretched with the disc, by the factor 6.](figs/06-en.svg)
+![Figure 6. The disc of radius 1 and the pond. The dark squares lie inside, the light ones only partly. Each of them is stretched with the disc, by the factor 6. On the disc the squares have the side 1/5.](figs/06-en.svg)
 
 | Side of the squares | Squares inside | With those at the edge | Inside, times 6 | With the edge, times 6 |
 |---|---:|---:|---:|---:|
 | 1/10 | 2.76 | 3.44 | 16.56 | 20.64 |
 | 1/100 | 3.10 | 3.18 | 18.61 | 19.08 |
 
-The gap closes, because the squares at the edge have together as little area as one wants when they are small enough. That was the edge that weighs nothing, in Chapter 10. Between the two sums of the disc there is in the end only its area $\pi$, and between the two sums of the pond only $6\pi$, which is about $18.85$ square metres. In the same way, an ellipse that reaches $a$ metres to the east and $b$ metres to the north has the area $\pi ab$. Every shape whose edge weighs nothing may be measured like this.
+The gap closes, because the squares at the edge have together as little area as one wants when they are small enough. In Chapter 10 such an edge weighed nothing: squares that cover it can be had with an area as small as one wants. Between the two sums of the disc there is in the end only its area $\pi$, and between the two sums of the pond only $6\pi$, which is about $18.85$ square metres. In the same way, an ellipse that reaches $a$ metres to the east and $b$ metres to the north has the area $\pi ab$. Every shape whose edge weighs nothing may be measured like this.
 
 ## There and back
 
@@ -127,17 +127,17 @@ Oliver had two crowns left. Higher up, where the glacier goes round the rocks, t
 
 ## The mathematical secret
 
-> **Linear change of variables.** Let $A$ be a square table of numbers with $\det A\ne0$. Let $D$ be a bounded region whose edge has area $0$, and let $A(D)$ be the region that $A$ makes of it. Then
+> **Linear change of variables.** Let $A$ be a square table of numbers with $\det A\ne0$ that leads from the new variables to the old ones. In the tale this is the table of the way back, with the determinant $-\frac13$, and not the rule of the flags. Let $D$ be a bounded region whose edge has area $0$, and let $A(D)$ be the region that $A$ makes of it. Then
 >
 > $$\operatorname{area}(A(D))=\lvert\det A\rvert\cdot\operatorname{area}(D)$$
 >
-> and for a function $f$ that is continuous and bounded on $A(D)$
+> and for a function $f$ that is continuous and bounded on $A(D)$, where $f\circ A$ means "first $A$, then $f$",
 >
 > $$\int_{A(D)}f=\lvert\det A\rvert\int_Df\circ A$$
 >
 > The same holds with volume in three directions, and in $\mathbb R^n$.
 >
-> **Direction:** here $A$ leads from the new variables to the old ones. If the rule is given the other way, $(u,v)=B(x,y)$, the factor is $\dfrac1{\lvert\det B\rvert}$.
+> **The other direction:** if the rule leads from the old variables to the new ones, $(u,v)=B(x,y)$, like the rule of the flags with the determinant $-3$, the factor is $\dfrac1{\lvert\det B\rvert}$.
 >
 > **Ellipse:** with the half axes $a$ and $b$ it has the area $\pi ab$.
 
