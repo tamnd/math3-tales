@@ -29,12 +29,12 @@ assert [worth(n) for n in (START, FULL, HUNDRED, FIRST, NEARLY, LAST)] == [97, 9
 
 
 def rod_basket(x, y, k=1.0):
-    """The tall basket with the hole: 84 k wide and 170 k high, its lower middle at (x, y). The hole is at its left side, 120 k above the ground."""
+    """The tall basket with the hole: 84 k wide and 170 k high, its lower middle at (x, y). The hole is at its left side, 46 k above the ground."""
     g = f'<g transform="translate({x} {y}) scale({k})" stroke-linejoin="round" stroke-linecap="round">'
     g += ''.join(f'<path d="M{a} -150 L{a * 1.14:.0f} {-196 - h}" stroke="{DARK}" stroke-width="10"/><path d="M{a} -150 L{a * 1.14:.0f} {-196 - h}" stroke="#a9b665" stroke-width="6.5"/>' for a, h in ((-32, 4), (-21, 12), (-10, 3), (1, 9), (12, 2), (23, 11), (33, 5)))
     g += f'<path d="M-42 -168 H42 L36 0 H-36 Z" fill="#c99a5b" stroke="{DARK}" stroke-width="3"/>'
     g += ''.join(f'<path d="M{-41 + i * .9:.1f} {-150 + 21 * i} Q0 {-140 + 21 * i} {41 - i * .9:.1f} {-150 + 21 * i}" fill="none" stroke="#8a6238" stroke-width="3"/>' for i in range(7))
-    g += f'<path d="M-46 -168 H46" stroke="{DARK}" stroke-width="11"/><path d="M-45 -168 H45" stroke="#dcb477" stroke-width="6"/><ellipse cx="-31" cy="-120" rx="13" ry="17" fill="{INK}"/></g>'
+    g += f'<path d="M-46 -168 H46" stroke="{DARK}" stroke-width="11"/><path d="M-45 -168 H45" stroke="#dcb477" stroke-width="6"/><ellipse cx="-26" cy="-46" rx="13" ry="17" fill="{INK}"/></g>'
     return g
 
 
@@ -47,8 +47,8 @@ def on_the_cart(s, number, falling=True, cat_in_tray=False):
     s.add(rod_basket(366, bed, .98))
     gx, gy = trays.groove('plain', 2)
     if falling:
-        s.add(f'<path d="M334 {bed - 120} Q300 {bed - 168} {gx + 12} {gy - 72}" fill="none" stroke="{RUST}" stroke-width="3.4" stroke-dasharray="1 7" stroke-linecap="round"/>')
-        s.add(rod(310, bed - 128, .34, 62))
+        s.add(f'<path d="M326 {bed - 52} Q300 {bed - 158} {gx + 14} {gy - 44}" fill="none" stroke="{RUST}" stroke-width="3.4" stroke-dasharray="1 7" stroke-linecap="round"/>')
+        s.add(rod(312, bed - 92, .34, 30))
     return trays, bed
 
 
@@ -84,7 +84,7 @@ def draw(lang, t, num):
     s = Sheet(700, 440)
     lane(s, 130)
     on_the_cart(s, START)
-    s.add(kit.cat(366, 98, .78, '#26241f', 1))
+    s.add(euclid_asleep(366, 112, .92))
     s.add(kit.person('oliver', 92, 430, .94, 1, 24), kit.person('alice', 438, 430, .94, -1, 12))
     s.save('01', lang, t['scene'])
 
@@ -140,7 +140,7 @@ def draw(lang, t, num):
     boards(s, 20, 340)
     trays = table(s, 37, 36, .9, *LAST, top=False)
     x, y = trays.groove('plain', 1)
-    s.add(euclid_asleep(x + 62, y + 44, 1.75), rod(x, y, .53 * .9))
+    s.add(rod(x, y, .53 * .9), euclid_asleep(x + 54, y + 24, 1.75))
     s.save('07', lang, t['cat'])
 
     # 8: steps at home

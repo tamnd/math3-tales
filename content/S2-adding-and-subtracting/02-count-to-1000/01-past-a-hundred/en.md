@@ -7,11 +7,11 @@ by: "The plain tray"
 
 Hanno pulls the cart along the lane. He is a donkey, and he looks at each stone before he steps over it.
 
-With each step the cart gives a little jump. On it stands a tall basket full of willow rods, and the basket has a hole. So with each step one rod slips out and falls into the plain tray.
+With each step the cart gives a little jump. On it stand three trays and a tall basket full of willow rods, and the basket has a hole. So with each step one rod slips out and falls into the plain tray.
 
 ![Hanno takes a step. Where does the rod land?](figs/01-en.svg)
 
-Oliver walks beside the cart and calls the numbers. He has called a lot of them already.
+Oliver and Alice walk beside the cart. Oliver calls the numbers. He has called a lot of them already.
 
 Step. "Ninety-eight!" Step. "Ninety-nine!"
 
@@ -43,15 +43,19 @@ They both bend over the trays.
 
 So they say both, and they begin with the big one: a hundred and one.
 
-*The blue one stays. Begin with one.*
+*The hundred stays. The small ones start again.*
 
 Step. A hundred and two. Step. A hundred and three.
 
-![What is the same three times? What is new each time?](figs/05-en.svg)
+![What is the same on all three cards? What lies on the next card?](figs/05-en.svg)
 
-Oliver knows all these words. He has used them before, and they still work. A hundred and ten. A hundred and eleven. A hundred and twelve.
+Step. A hundred and four. Oliver knows all these words. He has used them before, and they still work.
 
-*The blue one stays. Begin with one.*
+"A hundred and twenty-nine!" Step. And now? What came after twenty-nine, back there at the pond?
+
+"A hundred and thirty!"
+
+*The hundred stays. The small ones start again.*
 
 At the last house of the lane both trays are full again. That is a hundred and ninety-nine.
 
@@ -67,13 +71,13 @@ Two hundred.
 
 Hanno takes one more step. The last rod slips out of the basket. Euclid the cat, who was asleep on top, comes down after it.
 
+![How many rods lie in the trays now?](figs/07-en.svg)
+
 "One," says Oliver.
 
 "Two hundred and one," says Alice.
 
 They mean the same rod. Euclid is lying on it.
-
-![How many rods lie in the trays?](figs/07-en.svg)
 
 *After a hundred the small numbers come back, and the hundred stays beside them.*
 
@@ -82,15 +86,15 @@ They mean the same rod. Euclid is lying on it.
 
 | Ten tens are tied. The band is blue.
 | Now one comes back, and so does two.
-| The blue one stays. It does not go,
-| and all the rest are words you know.
+| You say the hundred first, then go
+| through all the little words you know.
 :::
 
 ## Now you
 
-You need a sheet of paper, a pencil and a floor with some room.
+You need a sheet of paper, a pencil, a blue crayon and a floor with some room.
 
-Draw a big bundle on the sheet: ten lines side by side and a broad band across them. That is a hundred. A grown-up holds the sheet.
+Draw ten small bundles side by side on the sheet. Each of them is a ten. Now draw one broad blue band across all ten. That is a hundred. A grown-up holds the sheet.
 
 ![At a hundred you get the sheet. What do you say at the next step?](figs/08-en.svg)
 
@@ -100,7 +104,7 @@ Draw a big bundle on the sheet: ten lines side by side and a broad band across t
 
 Look for two things. Which word do you say at each step while you carry the sheet? And which words come after it?
 
-(In part 3 you need it at the fifth step. That is two hundred.)
+("A hundred" comes first at each step. After it come the words that you know: one, two, three. In part 3 you need the second sheet at the fifth step. That is two hundred.)
 
 ## The mathematical secret
 
@@ -115,7 +119,7 @@ In **101** the 1 on the left is one hundred, and the 1 on the right is one.
 3. Hanno walks backwards, and with each step one rod jumps back into the basket. The trays hold two hundred. He takes one step back. Which number is it now?
 
 ::: {.answers}
-**Answers.** 1. Two hundred and four. 2. He is right. Nine loose rods and one more make ten. The red band comes round them, and ten is the word for one red bundle. 3. A hundred and ninety-nine. The blue band opens, and then a red band opens, because one loose rod has to go.
+**Answers.** 1. Two hundred and four. 2. He is right. Nine loose rods and one more make ten. The red band comes round them, and the big bundle is still there. That is a hundred and ten. 3. A hundred and ninety-nine. The blue band opens, and then a red band opens, because one loose rod has to go.
 :::
 
 ## For the grown-up
@@ -128,6 +132,6 @@ In **101** the 1 on the left is one hundred, and the 1 on the right is one.
 
 ## History notes
 
-**When a hundred was a hundred and twenty.** In old Scotland a hundred herrings were 120 herrings. People there counted most goods with a hundred of six twenties. It is called the long hundred. Money went with the short hundred, the one that you know. So a buyer got 100 coins in one hundred, and 120 fish in another. The long hundred went out of use when people began to reckon on paper with our ten digits.
+**When a hundred was a hundred and twenty.** In old Scotland a hundred herrings were 120 herrings. People there counted most goods with a hundred of six twenties. It is called the long hundred. Money went with the short hundred, the one that you know. So a hundred coins were 100 coins, but a hundred herrings were 120 fish. The long hundred went out of use when people began to reckon on paper with our ten digits.
 
 *Source: Julian Goodare, "The long hundred in medieval and early modern Scotland", Proceedings of the Society of Antiquaries of Scotland 123 (1993), journals.socantscot.org, opened on 1 January 2027.*
