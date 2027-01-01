@@ -19,10 +19,11 @@ assert [n for n, t in SIGNS.items() if int(t.split(':')[1]) > 59] == ['B', 'D']
 assert minutes(10, 10) - minutes(9, 25) == 45 == 35 + 10                          # puzzle 3
 assert minutes(8, 20) - 25 == minutes(7, 55)                                      # puzzle 5
 assert [d for d in range(1, 32) if (d - 1) % 7 == 0] == [1, 8, 15, 22, 29] and (31 - 1) % 7 == 2   # puzzle 6: five Mondays, and the 31st is a Wednesday
+assert minutes(10, 25) - minutes(9, 40) == 45 == 20 + 25                          # Rosamund on the tower
 assert minutes(3, 33) - minutes(2, 22) == 71                                      # puzzle 7
 HOURS = (7, 8, 9, 10, 11, 12, 1, 2, 3)
 assert len(HOURS) == 8 + 1                                                        # three folds make eight parts
-LETTERS = dict(en='MTWTFSS', vi=('T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'))
+LETTERS = dict(en=('Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'), vi=('T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'))
 
 
 def spot(cx, cy, r, turn):
@@ -38,17 +39,26 @@ def loaf(x, y, k=1.0):
     return f'<g transform="translate({x} {y}) scale({k})" stroke="{DARK}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M-46 16 Q-58 -24 -18 -28 H18 Q58 -24 46 16 Z" fill="#cf8a3c"/><path d="M-22 -24 L-10 -6 M-2 -26 L10 -8 M18 -24 L30 -8" fill="none" stroke="#f3cf95" stroke-width="5"/></g>'
 
 
+def broad_hands(x, y, r, hour, minute):
+    """Both hands once more over a clock. The short one is so broad that the long one cannot hide it at a quarter to nine."""
+    g = ''
+    for turn, far, width, colour in (((hour % 12 + minute / 60) / 12, .36, .17, RUST), (minute / 60, .57, .045, INK)):
+        a, b = spot(x, y, r * far, turn)
+        g += f'<path d="M{x} {y} L{a:.1f} {b:.1f}" stroke="{colour}" stroke-width="{r * width:.1f}" stroke-linecap="round"/>'
+    return g + f'<circle cx="{x}" cy="{y}" r="{r * .1:.1f}" fill="{INK}"/>'
+
+
 def wood(s, colour='#cba06b'):
     s.rect(0, 0, s.w, s.h, colour)
 
 
 TEXT = {
-    'en': dict(bread='The clock of the tower shows twenty to nine. Beside it are a loaf of bread, a sign 8:40 and an empty sign with a question mark', game='A paper clock that shows twenty to two, and six slips of paper. Five lie face down, and one shows the number 35',
-               strip='A strip of paper with seven folds. At its marks stand 7, 8, 9, 10, 11, 12, 1, 2, 3. A cup stands between 7 and 8, a book between 9 and 10, a bowl of soup between 12 and 1, and a paper clip sits at 10', four='Four clocks A, B, C and D. A shows 9:45, B shows 8:45, C shows 9:15 and D shows 8:15',
+    'en': dict(need='35 minutes', bread='The clock of the tower shows twenty to nine. Beside it are a loaf of bread, a sign 8:40 and an empty sign with a question mark', game='A paper clock that shows twenty to two, and six slips of paper. Five lie face down, and one shows the number 35',
+               strip='A strip of paper with seven folds. Under it stand 7, 8, 9, 10, 11, 12, and then three empty squares. A cup stands between 7 and 8, a book between 9 and 10, a bowl of soup between 12 and the first empty square, and a paper clip sits at 10', four='Four clocks A, B, C and D. A shows 9:45, B shows 8:45, C shows 9:15 and D shows 8:15',
                signs='Four signs: A 5:07, B 3:72, C 11:11, D 10:60', month='The page of a month with seven columns. Only the first row is written: 1 to 7. In the other rows the squares are empty, and the last row has three squares',
                notes='Five small pictures: a clock on stones, a plate with three yellow quarters, a poster 9:05, a line with two hops, and a ring of seven hooks', door='Ida stands with a piece of chalk beside a green door. There is an empty white square on the door'),
-    'vi': dict(bread='Đồng hồ trên tháp chỉ 8 giờ 40 phút. Bên cạnh có ổ bánh mì, tấm biển ghi 8:40 và một tấm biển ghi dấu hỏi', game='Một chiếc đồng hồ giấy chỉ 1 giờ 40 phút và sáu mẩu giấy. Năm mẩu úp xuống, một mẩu ghi số 35',
-               strip='Một dải giấy có bảy nếp gập. Ở các vạch ghi 7, 8, 9, 10, 11, 12, 1, 2, 3. Giữa 7 và 8 có cái cốc, giữa 9 và 10 có quyển sách, giữa 12 và 1 có bát canh, chiếc kẹp giấy ở số 10', four='Bốn chiếc đồng hồ A, B, C, D. Đồng hồ A chỉ 9:45, B chỉ 8:45, C chỉ 9:15, D chỉ 8:15',
+    'vi': dict(need='35 phút', bread='Đồng hồ trên tháp chỉ 8 giờ 40 phút. Bên cạnh có ổ bánh mì, tấm biển ghi 8:40 và một tấm biển ghi dấu hỏi', game='Một chiếc đồng hồ giấy chỉ 1 giờ 40 phút và sáu mẩu giấy. Năm mẩu úp xuống, một mẩu ghi số 35',
+               strip='Một dải giấy có bảy nếp gập. Ở dưới ghi 7, 8, 9, 10, 11, 12, rồi tới ba ô trống. Giữa 7 và 8 có cái cốc, giữa 9 và 10 có quyển sách, giữa 12 và ô trống đầu tiên có bát canh, chiếc kẹp giấy ở số 10', four='Bốn chiếc đồng hồ A, B, C, D. Đồng hồ A chỉ 9:45, B chỉ 8:45, C chỉ 9:15, D chỉ 8:15',
                signs='Bốn tấm biển: A 5:07, B 3:72, C 11:11, D 10:60', month='Tờ lịch tháng có bảy cột. Chỉ hàng đầu có số, từ 1 tới 7. Các hàng sau để trống, hàng cuối có ba ô',
                notes='Năm hình nhỏ: đồng hồ trên nền đá, chiếc đĩa có ba phần màu vàng, áp phích 9:05, vạch dài có hai bước nhảy, và vòng bảy cái móc', door='Cô Ida cầm phấn đứng cạnh cánh cửa màu xanh. Trên cửa có một ô vuông trắng còn trống'),
 }
@@ -61,7 +71,7 @@ def draw(lang, t, num):
     s.add(town_clock(205, 195, 170, *THINGS[1][0]), loaf(540, 70, 1.25))
     label(s, 540, 160, '8:40')
     s.arrow(540, 212, 540, 262, INK, 5, head=17)
-    s.text(612, 246, '35', size=36, bold=True)
+    s.text(624, 247, t['need'], size=27, bold=True)
     label(s, 540, 314, '?')
     s.save('01', lang, t['bread'])
 
@@ -87,7 +97,10 @@ def draw(lang, t, num):
     for i, hour in enumerate(HOURS):
         if 0 < i < 8:
             s.line(x0 + i * w, 50, x0 + i * w, 180, '#a79c86', 3, '8 6')
-        s.text(x0 + i * w, 222, str(hour), size=32, bold=True)
+        if i <= 5:
+            s.text(x0 + i * w, 222, str(hour), size=32, bold=True)
+        else:                                                                    # the child finds these three
+            s.rect(x0 + i * w - 20, 194, 40, 38, CREAM, INK, 2, r=5)
     at = lambda part: x0 + part * w                                               # noqa: E731
     s.add(f'<g transform="translate({at(.5)} 120)" stroke="{INK}" stroke-width="2.4"><path d="M16 -12 q18 0 14 14 q-4 10 -17 8" fill="none"/><path d="M-20 -20 H18 L14 20 H-16 Z" fill="{RED}"/></g>',
           f'<g transform="translate({at(2.5)} 118)" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"><path d="M0 -18 Q-14 -28 -30 -20 V18 Q-14 10 0 20 Q14 10 30 18 V-20 Q14 -28 0 -18 Z" fill="#fff"/><path d="M0 -18 V20 M-22 -10 h13 M-22 0 h13 M9 -10 h13 M9 0 h13" fill="none" stroke-width="1.8"/></g>',
@@ -99,7 +112,7 @@ def draw(lang, t, num):
     s = Sheet(700, 230)
     wood(s, '#e8d6b4')
     for i, (name, time) in enumerate(CLOCKS.items()):
-        s.add(town_clock(92 + 172 * i, 92, 78, *time))
+        s.add(town_clock(92 + 172 * i, 92, 78, *time), broad_hands(92 + 172 * i, 92, 78, *time))
         s.text(92 + 172 * i, 216, name, size=32, bold=True)
     s.save('04', lang, t['four'])
 

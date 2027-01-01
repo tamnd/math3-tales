@@ -5,7 +5,7 @@ Tales.start('ready-when', (box, lang) => {
     { from: 70, need: 25, en: 'The soup', vi: 'Nồi canh', say: ['The soup goes on the fire', 'Nồi canh được bắc lên bếp'] },
     { from: 520, need: 35, en: 'The bread', vi: 'Ổ bánh mì', say: ['The bread goes into the oven', 'Ổ bánh mì vào lò'] },
     { from: 405, need: 20, en: 'The bath', vi: 'Tắm', say: ['Alice gets into the bath', 'Alice bắt đầu tắm'] },
-    { from: 680, need: 50, en: 'The washing', vi: 'Quần áo', say: ['The washing goes on the line', 'Quần áo được phơi lên dây'] },
+    { from: 680, need: 50, en: 'The washing', vi: 'Giặt đồ', say: ['The washing goes into the tub', 'Quần áo được cho vào chậu giặt'] },
     { from: 295, need: 45, en: 'The donkey', vi: 'Chú lừa', say: ['Hanno the donkey begins to eat', 'Chú lừa Hanno bắt đầu ăn cỏ'] }];
   let turn = 0, now = 0, end = 0, timer = 0, told = false;
   const wrap = m => (m % 720 + 720) % 720, hour = m => Math.floor(wrap(m) / 60) || 12;
@@ -41,7 +41,7 @@ Tales.start('ready-when', (box, lang) => {
     else if (gone < need) s = vi ? `Chưa xong. Em đã đẩy được ${gone} phút, mà cần ${need} phút.` : `Not ready yet. You have pushed on by ${gone} minutes, and ${need} are needed.`;
     else if (gone > need) s = vi ? `Quá mất rồi. Em đã đẩy ${gone} phút, mà chỉ cần ${need} phút.` : `That is too late. You have pushed on by ${gone} minutes, and only ${need} are needed.`;
     else if (need > full) s = vi ? `Đúng ${aloud(end)} thì xong. Nhảy ${full} phút tới ${aloud(from + full)}, rồi nhảy tiếp ${need - full} phút: ${full} + ${need - full} = ${need}.` : `It is ready at ${aloud(end)}. Hop ${full} minutes to ${aloud(from + full)}, and then ${need - full} more: ${full} + ${need - full} = ${need}.`;
-    else s = vi ? `Đúng ${aloud(end)} thì xong. Ở giữa không có giờ đúng nào, nên nhảy một bước là đủ.` : `It is ready at ${aloud(end)}. No full hour lies between, so one hop is enough.`;
+    else s = vi ? `Đúng ${aloud(end)} thì xong. Ở giữa không có giờ đúng nào, nên nhảy một bước là đủ.` : `It is ready at ${aloud(end)}. There is no o'clock between, so one hop is enough.`;
     say.textContent = s;
   }
   const stop = () => { clearInterval(timer); timer = 0; now = end; draw(); tell(); };
@@ -58,7 +58,7 @@ Tales.start('ready-when', (box, lang) => {
     el('div', { class: 'row' },
       button(vi ? 'Lùi 5 phút' : '5 minutes back', vi ? 'Đẩy kim dài lùi 5 phút' : 'Push the long hand back by 5 minutes', () => go(end - 5)),
       button(vi ? 'Tới 5 phút' : '5 minutes on', vi ? 'Đẩy kim dài tới 5 phút' : 'Push the long hand on by 5 minutes', () => go(end + 5)),
-      button(vi ? 'Tới giờ đúng' : 'To the full hour', vi ? 'Đẩy kim dài tới giờ đúng tiếp theo' : 'Push the long hand on to the next full hour', () => go((Math.floor(end / 60) + 1) * 60))),
+      button(vi ? 'Tới giờ đúng' : "To the o'clock", vi ? 'Đẩy kim dài tới giờ đúng tiếp theo' : "Push the long hand on to the next o'clock", () => go((Math.floor(end / 60) + 1) * 60))),
     el('div', { class: 'row' },
       button(vi ? 'Xong chưa?' : 'Is it ready?', vi ? 'Hỏi xem đã xong chưa' : 'Ask if it is ready', () => { told = true; stop(); }),
       button(vi ? 'Việc khác' : 'Something else', vi ? 'Chuyển sang việc khác' : 'Go on to the next thing', () => begin((turn + 1) % THINGS.length))));
