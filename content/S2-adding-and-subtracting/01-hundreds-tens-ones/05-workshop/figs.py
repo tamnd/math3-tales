@@ -1,12 +1,13 @@
 """The pictures of the workshop of S2 Chapter 1: the table of the play, the nine sliding cards, the plates of the game, and the puzzles.
 
-The numbers of the puzzles are data. The chances of the game are counted here over all draws of the slips.
+The numbers of the puzzles are data. The chances of the game are counted here over all draws from the ten slips.
 """
 import sys
 from functools import cache
 from pathlib import Path
 
-from lane import CREAM, INK, TRAY, euclid_asleep, heap, heap_width, table, table_width
+from lane import CREAM, GOLD, INK, TRAY, cart, euclid_asleep, heap, heap_width, rod, table, table_width
+from lane import lane as street
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
@@ -42,21 +43,48 @@ def chances(free, clever):
     return out
 
 
-first, second = chances((100, 10, 1), True), chances((100, 10, 1), False)
-CLEVER = sum(a * b for n, a in first.items() for m, b in second.items() if n > m)
+def place(d, free):
+    """Where a player who thinks puts the digit d."""
+    return max((p for p in free if d or p != 100), key=lambda p: d * p + sum(n * w for n, w in chances(tuple(q for q in free if q != p), True).items()))
+
+
+def game(clever_first):
+    """How often the player who thinks has the greater number, and how often both are the same: ten slips, one each in turn, and no slip goes back before the end."""
+    states = {(tuple(range(10)), ((100, 10, 1), 0), ((100, 10, 1), 0)): 1.0}        # the slips in the bowl; free plates and number of the one who thinks, and of the other
+    for turn in range(6):
+        after = {}
+        for (bowl, *players), w in states.items():
+            who = turn % 2 if clever_first else 1 - turn % 2
+            free, number = players[who]
+            slips = [d for d in bowl if d] if free == (100,) else bowl              # there a 0 is folded up again
+            for d in slips:
+                spots = [place(d, free)] if who == 0 else [p for p in free if d or p != 100]
+                for p in spots:
+                    new = list(players)
+                    new[who] = (tuple(q for q in free if q != p), number + d * p)
+                    key = (tuple(q for q in bowl if q != d), *new)
+                    after[key] = after.get(key, 0) + w / len(slips) / len(spots)
+        states = after
+    return tuple(sum(w for (_, a, b), w in states.items() if test(a[1], b[1])) for test in (lambda m, n: m > n, lambda m, n: m == n))
+
+
 BEST = [max((p for p in (100, 10, 1) if d or p != 100), key=lambda p: d * p + sum(n * w for n, w in chances(tuple(q for q in (100, 10, 1) if q != p), True).items())) for d in range(10)]       # noqa: B023
 assert BEST == [1] * 4 + [10] * 3 + [100] * 3              # the rule for the first slip
-assert .66 < CLEVER < .69                                 # two rounds of three
+for start in (True, False):
+    won, same = game(start)
+    assert .68 < won < .72 and same == 0                   # seven rounds of ten, and never a draw
 
 TEXT = {
     'en': dict(play='The counting table with two big bundles, four bundles and nine rods. A tenth rod lies in front of the full plain tray, and three slips say 240, 250 and 2410', cards='Nine paper cards: 100, 200 and 300 are long, 10, 20 and 30 are shorter, and 1, 2 and 3 are short',
                game='Two rows of three plates. In the upper row only the middle plate has a digit, a 4. In the lower row there is a 6 on the left and a 1 on the right. The slip 8 has just come out of the bowl', tables='Three tables a, b and c with different things in the trays',
                heap='Two big bundles and four loose rods, and under them three slips: 24, 204 and 240', untied='One big bundle, two red bundles and many loose rods', four='a is the slip 320. b is the cards 300 and 20. c is three big bundles and two bundles. d is three big bundles and two loose rods',
-               taken='The cards 600 and 7 lie over each other. The card 20 lies beside them, and the cat sleeps on its edge'),
+               taken='The cards 600 and 7 lie over each other. Another card with two fields lies beside them. Its first digit is 2, and the cat sleeps on the other half',
+               cart='Evening. On the counting table each groove is full. Beside it stands a grey donkey with an empty cart'),
     'vi': dict(play='Bàn đếm que có hai bó to, bốn bó và chín que lẻ. Que thứ mười nằm trước khay gỗ đã đầy, bên dưới có ba tờ giấy ghi 240, 250 và 2410', cards='Chín tấm thẻ giấy: 100, 200, 300 thì dài, 10, 20, 30 ngắn hơn, còn 1, 2, 3 ngắn nhất',
                game='Hai dãy, mỗi dãy ba cái đĩa. Dãy trên chỉ đĩa giữa có số 4. Dãy dưới có số 6 ở đĩa trái và số 1 ở đĩa phải. Tờ giấy số 8 vừa được bốc ra khỏi bát', tables='Ba cái bàn a, b, c, mỗi bàn đựng que một kiểu',
                heap='Hai bó to và bốn que lẻ, bên dưới là ba tờ giấy: 24, 204 và 240', untied='Một bó to, hai bó đỏ và nhiều que lẻ', four='a là tờ giấy ghi 320. b là hai thẻ 300 và 20. c là ba bó to với hai bó đỏ. d là ba bó to với hai que lẻ',
-               taken='Thẻ 600 và thẻ 7 nằm chồng lên nhau. Thẻ 20 nằm bên cạnh, mèo Euclid ngủ đè lên mép thẻ'),
+               taken='Thẻ 600 và thẻ 7 nằm chồng lên nhau. Bên cạnh có một thẻ hai ô, chữ số đầu là 2, mèo Euclid ngủ đè lên nửa còn lại',
+               cart='Trời chập tối. Trên bàn đếm que, rãnh nào cũng đầy. Bên cạnh là con lừa xám với chiếc xe trống'),
 }
 
 
@@ -70,7 +98,9 @@ def draw(lang, t, num):
     # 1: the play
     s = Sheet(700, 570)
     yard(s)
-    table(s, 22, 32, .94, *PLAY, front=(0, 0, 1))
+    top = table(s, 22, 32, .94, *PLAY)
+    x, y = top.edge('plain')
+    s.add(f'<ellipse cx="{x:.0f}" cy="{top.bottom - 52:.0f}" rx="74" ry="27" fill="#fff6df" stroke="{GOLD}" stroke-width="5"/>', rod(x - 56, top.bottom - 52, .94, 90))
     for x, n in zip((150, 350, 550), CHOICE, strict=True):
         s.add(slip(x, 520, str(n), .96, 0, 150))
     s.save('01', lang, t['play'])
@@ -95,12 +125,12 @@ def draw(lang, t, num):
     s.save('03', lang, t['game'])
 
     # 4: three tables
-    s = Sheet(700, 690)
+    s = Sheet(700, 800)
     yard(s)
-    for y, (name, things) in zip((20, 244, 468), TABLES.items(), strict=True):
-        s.text(80, y + 104, name, size=36, bold=True)
-        table(s, 150, y, .56, *things, legs=16)
-        assert 150 + table_width(k=.56) < 690
+    for y, (name, things) in zip((16, 278, 540), TABLES.items(), strict=True):
+        s.text(66, y + 120, name, size=36, bold=True)
+        table(s, 124, y, .7, *things, legs=12)
+        assert 124 + table_width(k=.7) < 690
     s.save('04', lang, t['tables'])
 
     # 5: which slip?
@@ -136,8 +166,15 @@ def draw(lang, t, num):
     # 8: the cat has taken a card
     s = Sheet(700, 290)
     yard(s)
-    s.add(label(330, 236, TAKEN[0] + TAKEN[2], 1.45), card(590, 226, TAKEN[1], 1.2, 9), euclid_asleep(628, 158, 1.3))
+    s.add(label(330, 236, TAKEN[0] + TAKEN[2], 1.45), card(600, 236, TAKEN[1], 1.45), euclid_asleep(560, 168, 1.72))
     s.save('08', lang, t['taken'])
+
+    # 9: who is at the corner?
+    s = Sheet(700, 340)
+    street(s, 120)
+    table(s, 14, 128, .42, 9, 9, 9, legs=20)
+    s.add(cart(440, 306, .6), '<rect width="700" height="340" fill="#27365c" fill-opacity=".28"/>')
+    s.save('09', lang, t['cart'])
 
 
 both(draw, TEXT)

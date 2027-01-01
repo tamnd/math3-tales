@@ -34,6 +34,7 @@ Tales.start('full-tray', (box, lang) => {
     const g = el('g', { transform: `translate(${x} ${y}) scale(${k})`, 'stroke-linejoin': 'round' });
     const wide = [40, 22, 6][kind], stalks = [10, 4, 1][kind];
     for (let i = 0; i < stalks; i++) g.append(el('rect', { x: -wide / 2 + i * wide / stalks, y: -44, width: wide / stalks, height: 44, rx: 1.5, fill: WILLOW, stroke: EDGE, 'stroke-width': 1 }));
+    if (kind < 2) for (let i = 0; i < stalks; i++) g.append(el('ellipse', { cx: -wide / 2 + (i + .5) * wide / stalks, cy: -44, rx: wide / stalks / 2, ry: 2.6, fill: '#f4f0cf', stroke: EDGE, 'stroke-width': 1 }));
     if (kind < 2) g.append(el('rect', { x: -wide / 2 - 1.5, y: kind ? -25 : -37, width: wide + 3, height: kind ? 7 : 5, rx: 2, fill: RED, stroke: '#8f2d22', 'stroke-width': 1 }));
     if (kind === 0) g.append(el('rect', { x: -wide / 2 - 2.5, y: -24, width: wide + 5, height: 11, rx: 2.5, fill: BLUE, stroke: '#1d4178', 'stroke-width': 1.2 }));
     return g;
