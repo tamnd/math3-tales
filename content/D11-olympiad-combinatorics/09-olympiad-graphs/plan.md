@@ -12,7 +12,7 @@ Each tale shows the translation in one picture, the story on the left and the ne
 | --- | --- | --- | --- |
 | 9.1 Model it as a graph | Choose the posts and say when two are joined. Keep only this relation | The form of the board is a part of the problem | Nine squares, strings between squares that are a jump apart |
 | 9.1 | The net can be drawn in another form and stays the same net | A tangle in the drawing is a tangle in the problem | The strings are lifted and pulled open into a loop of eight |
-| 9.1 | On a loop nobody passes, so the order of the knights stays. Each has to go to the opposite corner, and that is 4 jumps | Each knight needs 2 jumps, so 8 are enough | Two knights want the same square |
+| 9.1 | On a loop nobody passes, so the order of the knights stays. Each has to go to the opposite corner, and that is 4 jumps | A knight that is at home may stay there | The white knight on 7, and the black one that comes to a lower corner again and again |
 | 9.1 | A bound (16 jumps) and an example (four rounds) | A list of failed trials proves the bound | The notes on the wall |
 | 9.1 | Each rope has two ends, so the sum of the numbers at the posts is even | Nine people can know exactly three others | Nine people, 27 ends |
 | 9.1 | The people can be the ropes | The people are always the posts | Five crews, each two share one man |
@@ -26,7 +26,7 @@ Each tale shows the translation in one picture, the story on the left and the ne
 | 9.3 | The two ends of a rope have no common friend if there is no triangle. So their friends fit into six places | One must look at all three posts at the same time | The two ends of one rope |
 | 9.3 | Take away two posts at a time: 5 + 3 + 1 = 9. In general a quarter of the square | Nine was found by luck | Three steps |
 | 9.3 | The tenth rope makes at least three triangles, in each net | It makes one | Count at the ends of each rope and add |
-| 9.3 | With nine ropes the count is silent | Nine ropes and no triangle go together | Two nets with nine ropes, 0 and 2 triangles |
+| 9.3 | With nine ropes the count says nothing | Nine ropes and no triangle go together | Two nets with nine ropes, 0 and 2 triangles |
 | 9.4 Walks and parity | Two numbers that follow each other share no divisor but 1 | One must try divisors | 6 and 7 |
 | 9.4 | A walk that comes in on one rope and goes out on the next gives each post such a pair | One must repair each post | Magnus walks with the tags |
 | 9.4 | The first post is safe because it has the 1. A new walk starts at a post that has a number already | The rule is the same for all posts | The table of the six posts |

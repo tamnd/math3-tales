@@ -108,6 +108,9 @@ if __name__ == '__main__':
     side = tables({v: set(w) for v, w in GUESTS.items()}, steps)
     print('tables', side, steps)
     assert even(GUESTS, side)
+    assert steps[0] == ('B', dict(A='CD', C='A', D='AE', E='D')) and side == dict(A=0, E=0, B=1, C=1, D=1)
+    assert [sum(side[v] == side[w] for w in steps[0][1][v]) for v in 'ACDE'] == [0, 0, 0, 0]
+    assert [sum(side[v] == side[w] for w in GUESTS[v]) for v in 'ABCDE'] == [0, 2, 2, 2, 0]
     for bits in product((0, 1), repeat=15):
         net = {v: set() for v in range(1, 7)}
         for (a, b), x in zip(pairs, bits, strict=True):

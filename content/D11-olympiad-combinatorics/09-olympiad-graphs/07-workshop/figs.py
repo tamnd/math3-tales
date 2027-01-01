@@ -1,4 +1,4 @@
-"""The five pictures of the workshop of D11 Chapter 9, drawn from sums.py."""
+"""The six pictures of the workshop of D11 Chapter 9, drawn from sums.py."""
 from math import cos, hypot, radians, sin
 
 import kit
@@ -7,20 +7,22 @@ from sums import BOARD, GAME, GUESTS, card, tables
 
 CRIMSON, WOOD = '#c0392b', '#c9a574'
 TEXT = {
-    'en': dict(turn="It is Red's turn.", red='red', blue='blue', one='one table', two='two tables', first='first table: heads', second='second table: tails',
+    'en': dict(turn="It is Red's turn.", red='red', blue='blue', one='one table', two='two tables', first='first table: heads', second='second table: tails', out='B is outside', back='B is back',
                start='start', hidden='hidden', steps='6 steps', order='high, middle, low', tells='the row on the table', net='the net', wall='the wall',
                titles=['Six dots with four red and four dashed blue lines. Next to it a red and a blue pen',
                        'Six nails with all fifteen strings, seven red ones and eight blue ones',
                        'Left five guests as dots with five lines and the numbers 1, 3, 2, 3, 1. Right the same guests at two tables, A and E at one, B, C and D at the other',
+                       'Twice the two tables with a number at each guest. Left B is missing and all numbers are 0. Right B sits with C and D, and these three have a 2',
                        'The thirteen clubs in a circle. Six arrows lead from the jack over queen, king, ace, 2, 3 to the 4. Next to it the cards jack, queen, 7 and 2 in a row',
-                       'Left six nails with seven ropes between them. Right the same six nails with one string around the outside that touches five of them. Hadrisk points at the sixth']),
-    'vi': dict(turn='Đến lượt Đỏ.', red='đỏ', blue='xanh', one='một bàn', two='hai bàn', first='bàn thứ nhất: ngửa', second='bàn thứ hai: sấp',
+                       'Left six nails with seven red strings between them, nail 6 in the middle. Right the same six nails with one string around the outside that touches five of them. Hadrisk points at the sixth']),
+    'vi': dict(turn='Đến lượt Đỏ.', red='đỏ', blue='xanh', one='một bàn', two='hai bàn', first='bàn thứ nhất: ngửa', second='bàn thứ hai: sấp', out='B còn ở ngoài', back='B đã trở vào',
                start='xuất phát', hidden='bị giấu', steps='6 bước', order='lớn, vừa, nhỏ', tells='hàng bài trên bàn', net='tấm lưới', wall='bức tường',
                titles=['Sáu điểm với bốn đoạn đỏ và bốn đoạn xanh nét đứt. Bên cạnh là một bút đỏ và một bút xanh',
                        'Sáu cái đinh với đủ mười lăm sợi dây, bảy sợi đỏ và tám sợi xanh',
                        'Bên trái là năm người khách vẽ thành điểm, có năm đoạn nối và các số 1, 3, 2, 3, 1. Bên phải là năm người ấy ở hai bàn, A và E một bàn, B, C, D một bàn',
+                       'Hai lần vẽ hai bàn, có con số ở mỗi người. Bên trái thiếu B, mọi số đều là 0. Bên phải B ngồi với C và D, ba người này có số 2',
                        'Mười ba lá nhép xếp thành vòng. Sáu mũi tên đi từ J qua Q, K, át, 2, 3 đến 4. Bên cạnh là các lá J, Q, 7, 2 xếp thành hàng',
-                       'Bên trái là sáu cái đinh với bảy sợi dây. Bên phải là sáu cái đinh ấy với một sợi dây vòng quanh, chạm vào năm cái. Hadrisk chỉ vào cái thứ sáu']),
+                       'Bên trái là sáu cái đinh với bảy sợi dây đỏ, đinh 6 ở giữa. Bên phải là sáu cái đinh ấy với một sợi dây vòng quanh, chạm vào năm cái. Hadrisk chỉ vào cái thứ sáu']),
 }
 
 
@@ -93,6 +95,36 @@ def guests(t, num):
     return s
 
 
+def back(t, num):
+    """B comes back: the line between C and D, and his own lines."""
+    s = Sheet(700, 300)
+    steps = []
+    side = tables({v: set(w) for v, w in GUESTS.items()}, steps)
+    away, without = steps[0]
+    assert away == 'B'
+    for x, net, name in ((0, without, 'out'), (350, GUESTS, 'back')):
+        at = {'A': (x + 80, 96), 'E': (x + 80, 216), 'B': (x + 190, 188), 'D': (x + 274, 96), 'C': (x + 274, 216)}
+        s.ring(x + 80, 156, 44, 104, ORANGE, 2)
+        s.ring(x + 243, 156, 76, 104, BLUE, 2)
+        for a in sorted(net):
+            for b in net[a]:
+                if a < b:
+                    same, new = side[a] == side[b], b not in without.get(a, '')
+                    s.line(*at[a], *at[b], ORANGE if same and new else INK if same else '#c9c5bd', 5 if same and new else 3 if same else 1.8)
+        for v in sorted(net):
+            p = at[v]
+            s.dot(*p, BLUE if side[v] else ORANGE, 15, v)
+            s.text(p[0] + 12 * (v == 'B'), p[1] + (-22 if v in 'AD' else 34), sum(side[v] == side[w] for w in net[v]), INK, size=18, bold=True)
+        if name == 'out':
+            s.ring(*at['B'], 15, 15, GREY, 1.5)
+            s.text(at['B'][0], at['B'][1] + 6, '?', GREY, size=16)
+        s.text(x + 180, 28, t[name], size=16, bold=True)
+    s.line(350, 40, 350, 272, '#e4e0d8', 2)
+    s.text(180, 288, t['first'].split(':')[0], ORANGE, 'end', 15)
+    s.text(190, 288, t['second'].split(':')[0], BLUE, 'start', 15)
+    return s
+
+
 def trim(a, b, r):
     d = hypot(b[0] - a[0], b[1] - a[1])
     u, v = (b[0] - a[0]) / d * r, (b[1] - a[1]) / d * r
@@ -137,8 +169,8 @@ def wall(t, num):
     at = {1: (60, 110), 2: (160, 56), 3: (262, 120), 4: (234, 226), 5: (96, 236), 6: (168, 146)}
     s.rect(24, 36, 272, 232, '#f4ead8', GREY, 1.5, 4)
     s.rect(344, 36, 272, 232, '#d8d3c8', '#8a8478', 3, 2)
-    for a, b in ((1, 2), (2, 6), (1, 5), (5, 6), (3, 6), (4, 6), (3, 4)):
-        s.line(*at[a], *at[b], '#a8763e', 3)
+    for a, b in sorted(BOARD):
+        string(s, at[a], at[b], True)
     there = {n: (x + 320, y) for n, (x, y) in at.items()}
     s.poly([there[n] for n in (1, 2, 3, 4, 5)], SAND, '#a8763e', 4, .9)
     for n in at:
@@ -151,7 +183,7 @@ def wall(t, num):
 
 
 def draw(lang, t, num):
-    for i, f in enumerate((game, full, guests, clock, wall)):
+    for i, f in enumerate((game, full, guests, back, clock, wall)):
         f(t, num).save(f'0{i + 1}', lang, t['titles'][i])
 
 
