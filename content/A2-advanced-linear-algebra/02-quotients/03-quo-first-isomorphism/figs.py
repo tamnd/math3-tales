@@ -1,97 +1,178 @@
-"""The pictures of A2 2.3: the box with three levers, the wall with thirty-seven strokes, and one bundle on a string."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, arrow, cat, line, person, save, text
+"""The pictures of A2 2.3: the plane of loads, the machine in two steps, two copies of the quotient, seven lamps."""
+from math import cos, radians, sin
 
-DARK, FLOOR, BRICK = '#3f454d', '#2f343b', '#5a4740'
-GERDISK = ('officer', dict(h=146, coat='#3d4f6b', hair='#77736c'))
-GILMIRK = ('magnus', dict(h=126, coat='#8a7345', hair='#6b4a2f'))
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sums import LOADS, WORD, WRONG, check, dial, digits, flip
 
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-def dial(x, y, r, v, n=6):
-    """A dial from 0 to n with the hand on v."""
-    from math import cos, pi, sin
-    turn = lambda q: pi*(1.25-1.5*q/n)
-    b = [dot(x, y, r, '#fffdf7', f'stroke="{INK}" stroke-width="3"')]
-    for q in range(n+1):
-        a = turn(q)
-        b += [line(x+cos(a)*r*.9, y-sin(a)*r*.9, x+cos(a)*r*.78, y-sin(a)*r*.78, INK, 1.6), text(x+cos(a)*r*.58, y-sin(a)*r*.58+4.5, str(q), 13, RED if q == v else INK, 'middle', 'font-weight="700"' if q == v else '')]
-    a = turn(v)
-    return b+[line(x, y, x+cos(a)*r*.42, y-sin(a)*r*.42, RED, 4), dot(x, y, 4, INK)]
-
-
-def lever(x, y, v, c, s=1.0):
-    """A lever with four notches from 0 (below) to 3 (above)."""
-    b = [rect(x-6*s, y-90*s, 12*s, 96*s, '#23272c', f'rx="{5*s}"')]
-    b += [text(x+24*s, y-28*s*q+4*s, str(q), 13*s, PAPER) for q in range(4)]
-    return b+[rect(x-13*s, y-28*s*v-7*s, 26*s, 14*s, c, f'rx="{5*s}" stroke="{PAPER}" stroke-width="1.8"')]
+GLOW, STOKER = '#f2c14e', ('clara', dict(coat='#8a3b2a', hair='#5b5b5b'))
+TEXT = {
+    'en': dict(hard='hard coal x', soft='soft coal y', dial='dial', names=('Gessolk', 'Oliver', 'Alice'), load='load', line='line', number='number',
+               v='V', quot='V/K', image='im T', machine='the whole machine T', step1='forget K', step2='new name',
+               sent='sent', seen='seen', lamp='lamp', digits='digits', sum='sum', wrong='lamp 5',
+               road=[('Three loads', 'one reading'), ('Kernel', 'changes nobody notices'), ('Lines', 'one line, one number'),
+                     ('V/ker T ≅ im T', 'forget, then rename'), ('Test', 'zero on W?'), ('Seven lamps', 'keep the mistake only')],
+               titles=['Three loads of three shovels each, and three dials that all show 3',
+                       'The plane of loads with the lines x + y = c. The loads (3, 0), (2, 1) and (0, 3) lie on the line with the number 3',
+                       'A square of three stations: the load, its line and its number, with T, q and T bar',
+                       'The lines x + y = c, each with one point on the axis of hard coal and one on the axis of soft coal',
+                       'Seven lamps as sent and as seen, with the digits of their numbers. The sum of what is seen is 101',
+                       'Six steps from three loads to the seven lamps']),
+    'vi': dict(hard='than cứng x', soft='than mềm y', dial='mặt số', names=('bà Gessolk', 'Oliver', 'Alice'), load='mẻ than', line='đường thẳng', number='con số',
+               v='V', quot='V/K', image='im T', machine='cả cỗ máy T', step1='quên K', step2='tên mới',
+               sent='gửi đi', seen='nhìn thấy', lamp='đèn', digits='chữ số', sum='tổng', wrong='đèn 5',
+               road=[('Ba mẻ than', 'một con số'), ('Hạt nhân', 'thay đổi chẳng ai hay'), ('Đường thẳng', 'mỗi đường một số'),
+                     ('V/ker T ≅ im T', 'quên đi, rồi đổi tên'), ('Phép thử', 'bằng 0 trên W?'), ('Bảy ngọn đèn', 'chỉ giữ chỗ nhầm')],
+               titles=['Ba mẻ than, mẻ nào cũng ba xẻng, và ba mặt số đều chỉ số 3',
+                       'Mặt phẳng các mẻ than với những đường x + y = c. Các mẻ (3, 0), (2, 1) và (0, 3) nằm trên đường mang số 3',
+                       'Ba trạm: mẻ than, đường thẳng của nó và con số, cùng với T, q và T gạch ngang',
+                       'Các đường x + y = c, mỗi đường có một điểm trên trục than cứng và một điểm trên trục than mềm',
+                       'Bảy ngọn đèn khi gửi đi và khi nhìn thấy, cùng chữ số của chúng. Tổng của cái nhìn thấy là 101',
+                       'Sáu bước từ ba mẻ than đến bảy ngọn đèn']),
+}
 
 
-if __name__ == '__main__':
-    # ---- 1: the box with levers, ropes and dials
-    W, H = 760, 410
-    b = [rect(0, 0, W, H, DARK), rect(0, 352, W, 58, FLOOR), rect(196, 20, 368, 322, '#8b6a3c', f'rx="8" stroke="{INK}" stroke-width="3"')]
-    xs = (260, 380, 500)
-    for x, d, c in ((260, 310, BLUE), (380, 322, GOLD), (380, 438, GOLD), (500, 450, GREEN)):
-        b += [f'<path d="M{x} 226 C{x} 190 {d} 200 {d} 146" fill="none" stroke="{PAPER}" stroke-width="7"/>', f'<path d="M{x} 226 C{x} 190 {d} 200 {d} 146" fill="none" stroke="{c}" stroke-width="4"/>']
-    b += dial(316, 92, 54, 1)+dial(444, 92, 54, 3)
-    for x, v, c in zip(xs, (0, 1, 2), (BLUE, GOLD, GREEN), strict=True):
-        b += lever(x, 326, v, c)
-    b += [person('oliver', 130, 400, 1.35, 1, 30), person('alice', 640, 402, 1.35, -1, 10), cat(66, 400, 1.0, INK, 1)]
-    save('1-box.svg', W, H, b, 'A wooden box with three levers, which stand on 0, 1 and 2, and with two dials, which show 1 and 3. A rope goes from the first lever to the left dial, a rope from the third lever to the right dial, and two ropes from the middle lever to both dials')
+def grid(s, p, xs, ys):
+    for x in range(xs[0], xs[1] + 1):
+        s.line(*p(x, ys[0]), *p(x, ys[1]), PALE, 1)
+    for y in range(ys[0], ys[1] + 1):
+        s.line(*p(xs[0], y), *p(xs[1], y), PALE, 1)
 
-    # ---- 2: the wall of Gilmirk: the cells of the two dials with their settings
-    W, H, C = 760, 430, 46
-    b = [rect(0, 0, W, H, BRICK), rect(0, 398, W, 32, FLOOR)]
-    b += [line(0, y, W, y, '#4d3c36', 2) for y in range(24, 398, 28)]
-    X0, Y0 = 226, 344
-    b += [rect(X0-44, 12, 7*C+58, 376, '#463732', 'rx="6"')]
-    n = 0
-    for p in range(7):
-        for q in range(7):
-            k = sum(0 <= p-m <= 3 and 0 <= q-m <= 3 for m in range(4))
-            x, y = X0+C*p, Y0-C*q
-            if not k:
-                continue
-            n += 1
-            hot = (p, q) == (4, 3)
-            b += [rect(x+2, y-C+2, C-4, C-4, '#ffe08a' if hot else '#f3ead6', f'rx="4" stroke="{RED if hot else INK}" stroke-width="{3.4 if hot else 1}"')]
-            b += [dot(x+C/2+(i-(k-1)/2)*9.5, y-C/2, 3.8, INK) for i in range(k)]
-    assert n == 37
-    b += [text(X0+C*p+C/2, Y0+24, str(p), 16, PAPER) for p in range(7)]+[text(X0-20, Y0-C*q-C/2+6, str(q), 16, PAPER) for q in range(7)]
-    b += [text(660, 92, '37', 50, PAPER, 'middle', 'font-weight="700"')]
-    b += [person(GERDISK, 90, 416, 1.4, 1, 20), person(GILMIRK, 658, 416, 1.4, -1)]
-    save('2-wall.svg', W, H, b, 'A field of seven by seven cells for the two dials, on a wall of bricks. Thirty-seven cells form a slanting band and hold one, two, three or four dots. The cell for 4 and 3 is marked and holds three dots. The other cells are missing')
 
-    # ---- 3: one bundle on a string
-    W, H = 760, 350
-    b = [rect(0, 0, W, H, '#f6f1e3'), rect(0, 312, W, 38, '#d9d0ba')]
-    b += [f'<path d="M40 74 C200 104 420 44 560 78" fill="none" stroke="{GREEN}" stroke-width="5"/>', arrow(560, 78, 606, 88, GREEN, 5, 14)]
-    for i, s in enumerate(((3, 1, 2), (2, 2, 1), (1, 3, 0))):
-        x = 34+182*i
-        b += [rect(x, 92, 160, 196, '#5a636c', f'rx="6" stroke="{INK}" stroke-width="2"'), line(x+80, 70, x+80, 94, GREEN, 4)]
-        for m, (v, c) in enumerate(zip(s, (BLUE, GOLD, GREEN), strict=True)):
-            b += lever(x+26+48*m, 212, v, c)+[text(x+26+48*m, 260, str(v), 24, PAPER, 'middle', 'font-weight="700"')]
-    b += dial(662, 92, 46, 4)+dial(662, 206, 46, 3)
-    b += [text(210-5, 306, '−1 +1 −1', 15), text(392-5, 306, '−1 +1 −1', 15)]
-    save('3-bundle.svg', W, H, b, 'Three slips on one green string with the settings 3 1 2, then 2 2 1, then 1 3 0. From slip to slip the first lever goes down, the second one up and the third one down. The string leads to two dials, which show 4 and 3 for all of them')
+def level(c, xs, ys):
+    """The part of the line x + y = c inside a window, from the upper left to the lower right."""
+    a, b = max(xs[0], c - ys[1]), min(xs[1], c - ys[0])
+    return (a, c - a), (b, c - b)
 
-    # ---- the play
-    W, H = 460, 240
-    b = [rect(0, 0, W, H, DARK), rect(20, 12, 200, 216, '#8b6a3c', f'rx="8" stroke="{INK}" stroke-width="2.4"')]
-    for x, v, c in zip((60, 116, 172), (1, 0, 0), (BLUE, GOLD, GREEN), strict=True):
-        b += lever(x, 176, v, c, 1.3)
-    b += [text(60, 214, '1!', 20, PAPER)]+dial(290, 90, 52, 4)+dial(402, 90, 52, 3)+[text(346, 200, '1 + ? = 4', 24, PAPER)]
-    save('play-still.svg', W, H, b, 'The box with three levers. The first one is stuck on 1. The two dials must show 4 and 3. How must the other two levers stand?')
+
+def axes(s, p, t, xs, ys):
+    s.arrow(*p(xs[0], 0), *p(xs[1] + .35, 0), GREY, 1.6, head=9)
+    s.arrow(*p(0, ys[0]), *p(0, ys[1] + .35), GREY, 1.6, head=9)
+    s.text(p(xs[1], 0)[0] + 30, p(0, 0)[1] + 6, t['hard'], at='start', size=15)
+    s.text(p(0, 0)[0], p(0, ys[1])[1] - 28, t['soft'], size=15)
+
+
+def hatch(t, num):
+    s = Sheet(700, 330)
+    for k, ((x, y), who) in enumerate(zip(LOADS, t['names'], strict=True)):
+        cx = 125 + 225 * k
+        s.text(cx, 28, who, size=17, bold=True)
+        for j in range(x + y):
+            if j < x:
+                s.rect(cx - 63 + 46 * j, 46, 34, 34, INK, r=4)
+            else:
+                s.dot(cx - 46 + 46 * j, 63, '#c9a27a', 18)
+        s.arrow(cx, 92, cx, 128, GREY, 3)
+        s.rect(cx - 82, 136, 164, 132, SAND, INK, 2, r=10)
+        for v in range(7):
+            a = radians(180 - 30 * v)
+            s.line(cx + 50 * cos(a), 236 - 50 * sin(a), cx + 58 * cos(a), 236 - 58 * sin(a), INK, 2)
+            s.text(cx + 71 * cos(a), 241 - 71 * sin(a), v, size=18 if v == dial((x, y)) else 14, bold=v == dial((x, y)))
+        a = radians(180 - 30 * dial((x, y)))
+        s.arrow(cx, 236, cx + 46 * cos(a), 236 - 46 * sin(a), ORANGE, 3.5)
+        s.dot(cx, 236, INK, 5)
+        s.text(cx, 300, f"{t['dial']}: {x} + {y} = {x + y}", size=16, bold=True)
+    return s
+
+
+def plane(t, num):
+    xs, ys = (-2, 4), (-2, 4)
+    s, p = Sheet(700, 480), Plane(200, 320, 62)
+    grid(s, p, xs, ys)
+    axes(s, p, t, xs, ys)
+    for c in range(-3, 8):
+        a, b = level(c, xs, ys)
+        s.line(*p(*a), *p(*b), INK if c == 0 else ORANGE if c == 3 else '#e9b98a', 4 if c in (0, 3) else 1.6)
+    for c in (-3, 0, 3, 5, 7):   # some lines carry their equation at the lower end
+        a, b = level(c, xs, ys)
+        side = b[0] == xs[1]
+        s.text(p(*b)[0] + (10 if side else 0), p(*b)[1] + (6 if side else 24), f'x + y = {num(c)}', at='start' if side else 'middle', size=16, bold=c in (0, 3))
+    s.text(p(-2, 2)[0] - 10, p(-2, 2)[1] + 5, 'K', at='end', size=18, bold=True)
+    s.arrow(*p(0, 0), *p(1, -1), BLUE, 4)
+    s.rect(p(1, -1)[0] - 62, p(1, -1)[1] - 1, 52, 21, '#fff')
+    s.text(p(1, -1)[0] - 12, p(1, -1)[1] + 14, '(1, \u22121)', BLUE, 'end', 16, bold=True)
+    for v, who in zip(LOADS, t['names'], strict=True):
+        assert dial(v) == 3
+        s.dot(*p(*v), INK, 7)
+        s.rect(p(*v)[0] + 11, p(*v)[1] - 31, 10 + 7.9 * len(who), 21, '#fff')
+        s.text(p(*v)[0] + 14, p(*v)[1] - 15, who, at='start', size=15, bold=True)
+    return s
+
+
+def steps(t, num):
+    s = Sheet(700, 330)
+    for x, y, head, small, fill in ((40, 40, t['v'], t['load'], SAND), (270, 210, t['quot'], t['line'], '#e8eff8'), (500, 40, t['image'], t['number'], '#fbeadb')):
+        s.rect(x, y, 160, 84, fill, INK, 1.8, r=8)
+        s.text(x + 80, y + 36, head, size=20, bold=True)
+        s.text(x + 80, y + 62, small, size=16)
+    s.arrow(204, 82, 494, 82, INK, 3)
+    s.text(349, 68, t['machine'], size=16, bold=True)
+    s.text(349, 108, '(2, 1) \u21a6 3', size=16)
+    s.arrow(130, 128, 266, 240, BLUE, 3)
+    s.text(176, 212, 'q', BLUE, 'end', 20, bold=True, italic=True)
+    s.text(176, 236, t['step1'], at='end', size=15)
+    s.arrow(434, 240, 570, 128, ORANGE, 3)
+    x, y = 524, 212
+    s.text(x, y, 'T', ORANGE, 'start', 20, bold=True, italic=True)
+    s.line(x + 1, y - 18, x + 15, y - 18, ORANGE, 2)
+    s.text(x, y + 24, t['step2'], at='start', size=15)
+    s.text(350, 192, '(2, 1) + K', size=16)
+    return s
+
+
+def copies(t, num):
+    xs, ys = (-1, 4), (-1, 4)
+    s, p = Sheet(700, 430), Plane(200, 320, 68)
+    grid(s, p, xs, ys)
+    axes(s, p, t, xs, ys)
+    for c in range(-1, 5):
+        a, b = level(c, xs, ys)
+        s.line(*p(*a), *p(*b), INK if c == 0 else '#e0a672', 3 if c == 0 else 1.8)
+        s.dot(*p(c, 0), BLUE, 8)
+        if c:
+            s.rect(p(0, c)[0] - 7, p(0, c)[1] - 7, 14, 14, ORANGE)
+            s.text(p(c, 0)[0] + 8, p(c, 0)[1] + 24, num(c), BLUE, 'start', 15, bold=True)
+            s.text(p(0, c)[0] - 14, p(0, c)[1] + 6, num(c), ORANGE, 'end', 15, bold=True)
+    s.add(person('oliver', 610, 250, .72, -1), person('alice', 360, 118, .72, -1))
+    s.text(610, 274, f"{t['names'][1]}: (c, 0)", BLUE, size=16, bold=True)
+    s.text(390, 84, f"{t['names'][2]}: (0, c)", ORANGE, 'start', size=16, bold=True)
+    return s
+
+
+def lamps(t, num):
+    s = Sheet(700, 330)
+    x0, u, seen = 190, 62, flip(WORD, WRONG)
+    for k in range(7):
+        s.text(x0 + u * k, 34, k + 1, size=17, bold=True)
+        s.text(x0 + u * k, 62, ''.join(map(str, digits(k + 1))), size=16)
+    s.text(120, 34, t['lamp'], at='end', size=16)
+    s.text(120, 62, t['digits'], at='end', size=16)
+    for y, row, word in ((112, WORD, t['sent']), (186, seen, t['seen'])):
+        s.text(120, y + 6, word, at='end', size=16, bold=True)
+        for k, a in enumerate(row):
+            s.dot(x0 + u * k, y, '#d2d2d2', 22)
+            s.dot(x0 + u * k, y, GLOW if a else '#4a4a4a', 20)
+            s.text(x0 + u * k, y + 6, a, INK if a else '#fff', size=17, bold=True)
+        total = ''.join(map(str, check(row)))
+        s.text(655, y + 6, total, size=20, bold=True)
+    s.text(655, 34, t['sum'], size=16)
+    s.ring(x0 + u * (WRONG - 1), 186, 28, colour=ORANGE, width=3, dash='')
+    s.path(f'M655 198 C655 262 {x0 + 4 * u} 296 {x0 + 4 * u} 226', stroke=ORANGE, width=2.5)
+    s.poly([(x0 + 4 * u, 217), (x0 + 4 * u - 6, 230), (x0 + 4 * u + 6, 230)], ORANGE)
+    s.text(530, 290, f"101 = {t['wrong']}", size=17, bold=True)
+    s.add(person(STOKER, 60, 318, .78))
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((hatch, plane, steps, copies, lamps, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

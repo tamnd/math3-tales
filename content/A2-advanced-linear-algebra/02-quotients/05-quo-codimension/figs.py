@@ -1,91 +1,181 @@
-"""The pictures of A2 2.5: the valve with three wheels, the heaps of recipes, a difference, and the knocks of the last morning."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, arrow, cat, line, person, save, text
+"""The pictures of A2 2.5: the endless store, three keys, missing directions, the chain, two curves, x as a quarter turn."""
+from math import cos, radians, sin
 
-DARK, FLOOR, SHADE = '#3f454d', '#2f343b', '#7b828a'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-GERDISK = ('officer', dict(h=146, coat='#3d4f6b', hair='#77736c'))
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sums import CUBE, KEYS, TWIN, I, at, divide, readings
+
+WOOD, IRON = '#e2c79f', '#c9c4ba'
+TEXT = {
+    'en': dict(store='the store V', locks=('p(1) = 0', 'p(2) = 0', 'p(3) = 0'), keys=('first key', 'second key', 'third key'),
+               subs=('plane', 'line', 'point 0'), codim='codimension', dim='dimension', all='all of V', lock='lock', less='takes away 1',
+               passed=('first lock passed', 'two locks passed', 'three locks passed'), times='times x', square='2x, from (1 + x)²',
+               road=[('Shelves', 'endless less endless'), ('Three locks', 'codimension 3'), ('Independent', 'lock 4 turns by itself'),
+                     ('One by one', '1 + 1 + 1 = 3'), ('Remainder', 'a name for the coset'), ('x² and −1', 'one shadow')],
+               titles=['A long row of shelves with the recipes 1, x, x², x³ and so on, and a door with three locks',
+                       'Three curves of degree 2. Each has the value 1 at one of the places 1, 2, 3 and the value 0 at the two others',
+                       'A plane, a line and the point 0 in space, with one, two and three missing directions',
+                       'Four boxes, one inside the other: V, then what passes one lock, two locks, three locks',
+                       'The curves of x³ and 6x² − 11x + 6 with common points at 1, 2 and 3',
+                       'The plane of the remainders a + bx with the points 1, x, −1 and −x, and the points 1 + x and 2x',
+                       'Six steps from the shelves to a number with the square −1']),
+    'vi': dict(store='gian kho V', locks=('p(1) = 0', 'p(2) = 0', 'p(3) = 0'), keys=('chìa thứ nhất', 'chìa thứ hai', 'chìa thứ ba'),
+               subs=('mặt phẳng', 'đường thẳng', 'điểm 0'), codim='đối chiều', dim='số chiều', all='cả V', lock='ổ khóa', less='lấy mất 1',
+               passed=('qua ổ thứ nhất', 'qua hai ổ', 'qua cả ba ổ'), times='nhân x', square='2x, từ (1 + x)²',
+               road=[('Dãy kệ', 'vô tận trừ vô tận'), ('Ba ổ khóa', 'đối chiều 3'), ('Độc lập', 'ổ thứ tư tự quay'),
+                     ('Từng ổ một', '1 + 1 + 1 = 3'), ('Phần dư', 'tên của lớp kề'), ('x² và −1', 'chung một bóng')],
+               titles=['Một dãy kệ dài với các công thức 1, x, x², x³ và cứ thế, cùng một cánh cửa có ba ổ khóa',
+                       'Ba đường cong bậc 2. Mỗi đường có giá trị 1 tại một trong ba chỗ 1, 2, 3 và giá trị 0 tại hai chỗ kia',
+                       'Một mặt phẳng, một đường thẳng và điểm 0 trong không gian, với một, hai và ba hướng còn thiếu',
+                       'Bốn hộp lồng nhau: V, rồi phần qua được một ổ khóa, hai ổ khóa, ba ổ khóa',
+                       'Đường cong của x³ và của 6x² − 11x + 6 với các điểm chung tại 1, 2 và 3',
+                       'Mặt phẳng các phần dư a + bx với các điểm 1, x, −1 và −x, cùng các điểm 1 + x và 2x',
+                       'Sáu bước từ dãy kệ đến một số có bình phương bằng −1']),
+}
 
 
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
+def curve(s, p, poly, a, b, colour, width=3):
+    s.curve([p(a + (b - a) * k / 60, float(at(poly, a + (b - a) * k / 60))) for k in range(61)], colour, width)
 
 
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
+def store(t, num):
+    s = Sheet(700, 330)
+    s.rect(20, 40, 190, 260, WOOD, INK, 2.4, r=4)
+    for k, word in enumerate(t['locks']):
+        y = 88 + 78 * k
+        s.rect(34, y - 24, 162, 50, IRON, INK, 1.6, r=8)
+        s.dot(58, y - 4, INK, 6)
+        s.poly([(55, y - 2), (61, y - 2), (64, y + 13), (52, y + 13)], INK)
+        s.text(134, y + 7, word, size=17, bold=True)
+    s.text(460, 28, t['store'], size=17, bold=True)
+    x, w, h = 236, 88, 190
+    for name in ('1', 'x', 'x²', 'x³', 'x⁴', 'x⁵', 'x⁶', 'x⁷', 'x⁸', 'x⁹'):
+        s.rect(x, 170 - h / 2, w, h, SAND, INK, 1.6)
+        s.line(x, 170 - h * .1, x + w, 170 - h * .1, INK, 1.4)
+        if w > 26:
+            s.text(x + w / 2, 170 - h * .24, name, size=max(14, w * .28), bold=True)
+        x, w, h = x + w + 4, w * .8, h * .8
+    s.dot(x + 8, 170, INK, 2.5)
+    s.dot(x + 18, 170, INK, 2)
+    s.dot(x + 27, 170, INK, 1.5)
+    s.add(person('oliver', 560, 322, .8, -1))
+    return s
 
 
-def graph(x0, y0, w, h, lo, hi):
-    """The frame of a small drawing from nine to noon, and the function that finds a place in it."""
-    at = lambda x, y: (x0+w*x/3, y0+h*(hi-y)/(hi-lo))
-    b = [rect(x0-14, y0-12, w+28, h+24, '#fffdf7', f'stroke="{INK}" stroke-width="1.6"'), line(x0-8, at(0, 0)[1], x0+w+8, at(0, 0)[1], INK, 1.6)]
-    return b, at
+def keys(t, num):
+    s = Sheet(700, 290)
+    for k, (key, word) in enumerate(zip(KEYS, t['keys'], strict=True)):
+        p = Plane(12 + 232 * k, 180, 54, 64)
+        s.line(*p(.3, 0), *p(3.8, 0), GREY, 1.6)
+        for y in (1, 2):
+            s.line(*p(.3, y), *p(3.8, y), PALE, 1.2)
+        lo, hi = (.65, 3.55)
+        while float(at(key, lo)) > 2.1 or float(at(key, lo)) < -.8:
+            lo += .01
+        while float(at(key, hi)) > 2.1 or float(at(key, hi)) < -.8:
+            hi -= .01
+        curve(s, p, key, lo, hi, BLUE)
+        for x, y in zip((1, 2, 3), readings(key), strict=True):
+            s.dot(*p(x, int(y)), ORANGE if y else INK, 7)
+            s.text(p(x, 0)[0], 258, x, size=16)
+            dx = 10 * (2 - x) if k == 1 else 0
+            s.text(p(x, int(y))[0] + dx, p(x, int(y))[1] + (-14 if y else 25), int(y), size=16, bold=True)
+        s.text(p(2, 0)[0], 24, word, size=17, bold=True)
+    return s
 
 
-def curve(at, r, c, w=3, extra=''):
-    pts = [at(k/20, r[0]+r[1]*k/20+r[2]*(k/20)**2) for k in range(61)]
-    return '<path d="M'+' L'.join(f'{u:.1f} {v:.1f}' for u, v in pts)+f'" fill="none" stroke="{c}" stroke-width="{w}" {extra}/>'
+def subs(t, num):
+    s = Sheet(700, 330)
+    for k, word in enumerate(t['subs']):
+        ox, oy, u = 118 + 232 * k, 180, 34
+
+        def q(x, y, z, ox=ox, oy=oy, u=u):
+            return ox + u * (x + .45 * y), oy - u * (z + .4 * y)
+
+        ends = ((2.4, 0, 0), (0, 2.8, 0), (0, 0, 2.6))
+        for a, b, c in ends:
+            s.line(*q(-a, -b, -c), *q(a, b, c), '#c9c9c9', 1.4)
+        if k == 0:
+            s.poly([q(-2, -2, 0), q(2, -2, 0), q(2, 2, 0), q(-2, 2, 0)], '#bcd3ea', BLUE, 2, .85)
+        if k == 1:
+            s.line(*q(-2.4, 0, 0), *q(2.4, 0, 0), BLUE, 5)
+        for e in ends[2 - k:]:
+            f = tuple(c * .72 for c in e)
+            s.arrow(*q(0, 0, 0), *q(*f), ORANGE, 4)
+        s.dot(*q(0, 0, 0), BLUE if k == 2 else INK, 8 if k == 2 else 5)
+        s.text(ox, 28, word, size=18, bold=True)
+        s.text(ox, 292, f"{t['dim']} {2 - k}", size=16)
+        s.text(ox, 316, f"{t['codim']} {k + 1}", size=16, bold=True)
+    return s
 
 
-def wheel(x, y, r, s, c='#dfb95a'):
-    return [f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" stroke="{PAPER}" stroke-width="3" stroke-dasharray="8 5"/>', text(x, y+r*.32, s, r*.95, INK, 'middle', 'font-weight="700"')]
+def chain(t, num):
+    s = Sheet(700, 370)
+    fills, names = ('#f5f1e8', '#e8eff8', '#cfdff1', '#b1cbe6'), ('V', 'W\u2081', 'W\u2082', 'W\u2083 = W')
+    words = (t['all'], *t['passed'])
+    for k in range(4):
+        x, y = 20 + 34 * k, 16 + 76 * k
+        s.rect(x, y, 660 - 68 * k, 342 - 80 * k - (4 * k if k else 0), fills[k], INK, 1.8, r=8)
+        s.text(x + 18, y + 46, names[k], at='start', size=20, bold=True)
+        s.text(x + 132, y + 46, words[k], at='start', size=16)
+        if k < 3:
+            s.text(x + 640 - 68 * k, y + 46, f"{t['lock']} {k + 1}: {t['less']}", ORANGE, 'end', 16, bold=True)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the valve as a chalk drawing on the bricks
-    W, H, FL = 760, 400, 330
-    b = [rect(0, 0, W, H, '#5b463e'), rect(0, FL, W, H-FL, FLOOR)]
-    b += [line(0, y, W, y, '#4c3a33', 2) for y in range(24, FL, 24)]
-    chalk = 'fill="none" stroke="#f3eee2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"'
-    b += [f'<path d="M206 206 L334 206 M206 250 L334 250 M334 188 L334 268 L390 228 L446 188 L446 268 L390 228 L334 188 M390 228 L390 150 M346 150 L434 150 M446 206 L570 206 M446 250 L570 250" {chalk}/>']
-    b += [rect(330, 42, 120, 56, '#d9b65c', f'rx="4" stroke="{INK}" stroke-width="2.4"')]+[dot(x, y, 3, INK) for x in (339, 441) for y in (51, 89)]+[text(390, 80, '12 : 0', 28, INK, 'middle', 'font-weight="700"')]
-    for x, s, n in ((270, '6', '1'), (390, '1', 'x'), (510, '?', 'x²')):
-        b += wheel(x, 292, 27, s, '#dfb95a' if s != '?' else '#c9ced3')+[text(x+44, 312, n, 22, PAPER)]
-    b += [person(DUNMIRRA, 92, 390, 1.25, 1, 40), person('oliver', 634, 392, 1.2, -1, 40), person('alice', 712, 392, 1.2, -1)]
-    save('1-wheels.svg', W, H, b, 'A chalk drawing of a valve on a brick wall. Below it are three wheels. The one with the name 1 shows a 6, the one with the name x shows a 1, and the one with the name x squared shows a question mark. Above the valve hangs a small plate with 12 and 0. The tall woman and the children stand beside it')
+def curves(t, num):
+    s, p = Sheet(700, 470), Plane(110, 410, 108, 5.8)
+    for y in range(0, 61, 10):
+        s.line(*p(0, y), *p(4.1, y), PALE, 1)
+        s.text(p(0, y)[0] - 12, p(0, y)[1] + 5, y, at='end', size=15)
+    for x in range(5):
+        s.text(p(x, 0)[0], p(0, 0)[1] + 32, x, size=16)
+    s.line(*p(0, 0), *p(4.1, 0), GREY, 1.6)
+    curve(s, p, CUBE, 0, 4, BLUE, 3)
+    curve(s, p, TWIN, 0, 4, ORANGE, 3)
+    for x, y, dx, dy, side in ((1, 1, 0, -16, 'middle'), (2, 8, -14, -8, 'end'), (3, 27, -14, -8, 'end')):
+        assert at(CUBE, x) == at(TWIN, x) == y
+        s.dot(*p(x, y), INK, 7)
+        s.text(p(x, y)[0] + dx, p(x, y)[1] + dy, y, at=side, size=17, bold=True)
+    s.text(p(4, 64)[0] + 12, p(0, 64)[1] + 2, 'x³', BLUE, 'start', 18, bold=True)
+    s.text(p(4, 58)[0] + 12, p(0, 58)[1] + 10, '6x² − 11x + 6', ORANGE, 'start', 17, bold=True)
+    return s
 
-    # ---- 2: three heaps
-    W, H = 760, 330
-    b = [rect(0, 0, W, H, '#e8e0cc')]
-    tones = ((BLUE, ''), (RED, 'stroke-dasharray="10 5"'), (GREEN, 'stroke-dasharray="3 5"'), (INK, ''))
-    for x0, n, heap in ((44, 0, ((6, 1, -1), (3, -1, 0), (0, -3, 1), (0, 0, 0))), (288, 2, ((5, -1, 0), (-1, 1, 0), (2, 3, -1), (2, 0, 0))), (532, 4, ((7, -1, 0), (1, 1, 0), (4, -3, 1), (4, 0, 0)))):
-        g, at = graph(x0, 62, 180, 200, -2.6, 7.4)
-        b += g+[curve(at, r, c, 3, e) for r, (c, e) in zip(heap, tones, strict=True)]
-        u, v = at(3, n)
-        b += [dot(u, v, 8, GOLD, f'stroke="{INK}" stroke-width="2.4"'), text(x0+90, 36, str(n), 30, INK, 'middle', 'font-weight="700"')]
-        b += [text(at(x, 0)[0], 300, str(9+x), 16) for x in range(4)]
-    save('2-heaps.svg', W, H, b, 'Three drawings with the numbers 0, 2 and 4. In each of them four lines run from nine to noon. They begin in different places, and at noon they all meet in one point, at the height 0, 2 or 4')
 
-    # ---- 3: the difference of two recipes from the heap with the two
-    W, H = 760, 330
-    b = [rect(0, 0, W, H, '#e8e0cc')]
-    g, at = graph(54, 44, 270, 220, -2, 7)
-    b += g+[curve(at, (5, -1, 0), BLUE, 4), curve(at, (-1, 1, 0), RED, 4, 'stroke-dasharray="11 6"')]
-    b += [line(at(x, 5-x)[0], at(x, 5-x)[1]+5, at(x, x-1)[0], at(x, x-1)[1]-5, SHADE, 2.4, 'stroke-dasharray="3 5"') for x in (0, 1, 2)]
-    b += [text(at(x, 0)[0]+14, at(x, 2)[1]+6, str(6-2*x), 18) for x in (0, 1, 2)]+[dot(*at(3, 2), 8, GOLD, f'stroke="{INK}" stroke-width="2.4"')]
-    b += [text(at(x, 0)[0], 300, str(9+x), 16) for x in range(4)]+[arrow(356, 154, 402, 154, INK, 4, 14)]
-    g, at = graph(442, 44, 270, 220, -2, 7)
-    b += g+[curve(at, (6, -2, 0), GREEN, 5)]+[dot(*at(x, 6-2*x), 5, INK) for x in (0, 1, 2)]+[text(at(x, 0)[0]+16, at(x, 6-2*x)[1]-8, str(6-2*x), 18) for x in (0, 1, 2)]
-    b += [dot(*at(3, 0), 8, GOLD, f'stroke="{INK}" stroke-width="2.4"')]+[text(at(x, 0)[0], 300, str(9+x), 16) for x in range(4)]
-    save('3-difference.svg', W, H, b, 'On the left a falling and a rising line meet at noon at the height 2. The distances between them are 6, 4 and 2 at nine, ten and eleven. On the right these distances are drawn as a line of their own, and it is nought at noon')
+def turn(t, num):
+    s, p = Sheet(700, 430), Plane(300, 250, 88)
+    for k in range(-2, 3):
+        s.line(*p(k, -1.6), *p(k, 2.3), PALE, 1)
+        s.line(*p(-2.2, k), *p(2.2, k), PALE, 1) if k > -2 else None
+    s.arrow(*p(-2.2, 0), *p(2.4, 0), GREY, 1.6)
+    s.arrow(*p(0, -1.6), *p(0, 2.55), GREY, 1.6)
+    s.text(p(2.4, 0)[0] + 10, p(0, 0)[1] + 6, 'a', at='start', size=17, italic=True)
+    s.text(p(0, 0)[0], p(0, 2.55)[1] - 10, 'b', size=17, italic=True)
+    spots, words = [(divide([0] * n + [1], I)[1] + [0])[:2] for n in range(4)], ('1', 'x', '\u22121', '\u2212x')
+    for k, start in enumerate((8, 98, 188, 278)):
+        s.arc(*p(0, 0), 88, start, start + 66, BLUE, 2.6)
+        a, b = radians(start + 66), radians(start + 76)
+        s.arrow(300 + 88 * cos(a), 250 - 88 * sin(a), 300 + 88 * cos(b), 250 - 88 * sin(b), BLUE, 2.6)
+        (x, y), (dx, dy) = spots[k], ((22, -14), (24, -10), (-24, -14), (28, 22))[k]
+        s.dot(*p(x, y), INK, 8)
+        s.text(p(x, y)[0] + dx, p(x, y)[1] + dy, words[k], size=19, bold=True)
+    s.text(p(-1, 1)[0] - 4, p(-1, 1)[1] + 6, t['times'], BLUE, 'end', 16, bold=True)
+    for (x, y), word in (((1, 1), '1 + x'), ((0, 2), t['square'])):
+        s.dot(*p(x, y), ORANGE, 8)
+        s.text(p(x, y)[0] + 16, p(x, y)[1] - 10, word, at='start', size=18, bold=True)
+    s.add(person('alice', 620, 400, .85, -1))
+    return s
 
-    # ---- 4: the knocks of the morning
-    W, H, FL = 760, 360, 296
-    b = [rect(0, 0, W, H, DARK), rect(0, FL, W, H-FL, FLOOR)]
-    for x, n in enumerate((6, 6, 4, 0)):
-        u = 250+130*x
-        b += [rect(u-30, FL-34*(k+1), 60, 30, '#e8c45a', f'rx="4" stroke="{INK}" stroke-width="1.6"') for k in range(n)]
-        b += [text(u, 328, str(9+x), 20, PAPER)]
-    b += [rect(350, FL-34*7, 60, 30, 'none', f'rx="4" stroke="{RED}" stroke-width="3" stroke-dasharray="7 5"'), text(436, FL-34*6-8, '7 ?', 22, PAPER), text(640, FL-14, '0', 34, PAPER, 'middle', 'font-weight="700"')]
-    b += [rect(596, FL-4, 88, 4, PAPER), person(GERDISK, 60, 346, 1.2, 1, 20), person('oliver', 136, 348, 1.2, 1, 60), cat(708, 340, 1.0)]
-    save('4-morning.svg', W, H, b, 'Four posts of yellow blocks, one for each hour: six at nine, six at ten, four at eleven and none at noon. Above the post of ten o clock a seventh block is only dashed, with a question mark')
 
-    # ---- the play
-    W, H = 460, 250
-    b = [rect(0, 0, W, H, FLOOR)]
-    g, at = graph(40, 32, 250, 160, -2, 9)
-    b += g+[curve(at, (6, 1, 0), BLUE, 3)]+[dot(*at(x, 6+x), 5.5, INK) for x in range(4)]
-    u, v = at(3, 0)
-    b += [rect(u-9, v-9, 18, 18, 'none', f'stroke="{RED}" stroke-width="3"')]+[text(at(x, 0)[0], 230, str(9+x), 17, PAPER) for x in range(4)]
-    for k, (s, n) in enumerate((('6', '1'), ('1', 'x'), ('?', 'x²'))):
-        b += wheel(360, 50+66*k, 24, s, '#c9ced3' if s != '?' else '#dfb95a')+[text(410, 57+66*k, n, 20, PAPER)]
-    save('play-still.svg', W, H, b, 'A line rises from 6 to 9 between nine o clock and noon, but a red square at noon says that it ought to be nought. Beside it are three wheels with 6, 1 and a question mark')
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((store, keys, subs, chain, curves, turn, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
