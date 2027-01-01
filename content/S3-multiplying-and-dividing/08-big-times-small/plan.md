@@ -44,10 +44,11 @@ The tales have different shapes. In 8.1 and 8.3 Oliver is wrong, in 8.5 Alice is
 - Question: can one see that a number is wrong without the right one?
 - Sentence: "More than this, less than that." / "Hơn chừng này, kém chừng kia."
 - Numbers: $3\times28=84$, between 60 and 90; at home $4\times37$.
-- Pictures: three crates, the donkey, the slate, the line from 60 to 90, 24 loose eggs, the written sum, a game with cards.
+- Pictures: three crates, the donkey, the slate, the line from 60 to 90, 24 loose eggs, the written sum, four crates at home.
 
 ## Workshop
 
-- The play cuts a tray of 17, 24 or 47 columns into tens and ones, and puts new racks on the roof.
-- The game "Who Is Nearer to a Hundred?" needs cards from 2 to 6.
+- First sight: the cook sends 3 sacks with 14 carrots each, and writes 312. The donkey does not sit down.
+- The play takes trays with 13, 17, 24 or 36 columns apart behind the full tens, and puts new racks on the roof.
+- The game "Who Is Nearer to a Hundred?" needs three dice.
 - The thing to make is a set of cardboard racks.

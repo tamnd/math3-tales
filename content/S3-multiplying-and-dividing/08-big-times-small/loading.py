@@ -1,4 +1,4 @@
-"""The things of the loading place that the tales of S3 chapter 8 share: crates, the ship and its cook, the slate, a long tray from the side.
+"""The things of the loading place that the tales of S3 chapter 8 share: crates, the cook and the crew of the ship, the slate, a long tray from the side.
 
 A figs.py of the chapter takes them with runpy, because the folder is no package.
 A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet.
@@ -6,7 +6,7 @@ One rack is ten eggs in each picture, and a loose egg lies on straw.
 """
 # ruff: noqa: E501  (the lines are long for the same reason as in market.py: they hold SVG)
 import kit
-from market import CREAM, DARK, GOLD, INK, LIGHT, WOOD, egg, rack_side
+from market import DARK, GOLD, INK, LIGHT, WOOD, egg, rack_side
 
 STRAW, SLATE, CHALK = '#e6c56c', '#3f4c50', '#fffdf7'
 CRATE = 336                                                   # the width of an open crate with k = 1
@@ -56,18 +56,6 @@ def sailor(x, y, k=1.0, number=0):
     cap = ('#26365e', '#fff')[number % 2]
     return (f'<g transform="translate({x} {y}) scale({k})"><path d="M-19 26 Q-18 8 0 8 Q18 8 19 26 Z" fill="#fff" stroke="{INK}" stroke-width="1.6"/><path d="M-16 17 H16" stroke="#3c6a94" stroke-width="3"/>'
             f'<circle r="13" fill="{skin}" stroke="{INK}" stroke-width="1.2"/><path d="M-14 -4 Q-14 -17 0 -17 Q14 -17 14 -4 Z" fill="{cap}" stroke="{INK}" stroke-width="1.6"/><circle cx="-4" cy="2" r="1.6" fill="{INK}"/><circle cx="5" cy="2" r="1.6" fill="{INK}"/><path d="M-3 8 h7" stroke="{INK}" stroke-width="1.5"/></g>')
-
-
-def ship(s, x, y, k=1.0, flag=True):
-    """The ship at the landing from the side: (x, y) is the middle of its water line. It is 560 wide and 300 high with k = 1."""
-    g = f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">'
-    for a, top in ((-130, -262), (40, -292), (190, -246)):
-        g += f'<path d="M{a} -80 V{top}" stroke="{DARK}" stroke-width="7"/><path d="M{a - 64} {top + 30} Q{a} {top + 44} {a + 64} {top + 30} L{a + 56} {top + 108} Q{a} {top + 128} {a - 56} {top + 108} Z" fill="{CREAM}"/><path d="M{a - 70} {top + 28} H{a + 70}" stroke="{DARK}" stroke-width="5"/>'
-        if flag:
-            g += f'<path d="M{a} {top} q16 -10 32 0 v16 q-16 -10 -32 0 Z" fill="#c9503f"/>'
-    g += '<path d="M-262 -92 H220 L286 -112 Q276 -30 214 4 H-214 Q-256 -30 -262 -92 Z" fill="#8f5b35"/><path d="M-258 -64 H262 M-246 -36 H246" stroke="#5d3a20" stroke-width="2"/><path d="M-262 -92 H220 L286 -112" fill="none" stroke="#f2c230" stroke-width="7"/>'
-    g += ''.join(f'<circle cx="{a}" cy="-50" r="11" fill="#cfe7ee"/>' for a in range(-190, 191, 76))
-    s.add(g + '</g>')
 
 
 def slate(s, x, y, words, w=150, h=74, size=34):

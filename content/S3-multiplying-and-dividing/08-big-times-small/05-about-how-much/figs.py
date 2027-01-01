@@ -6,7 +6,7 @@ import runpy
 from pathlib import Path
 
 import kit
-from market import BED, INK, RUST, cart, chalk_line, cloth, donkey, guest, nest, rack_side, yard
+from market import BED, INK, RUST, cart, chalk_line, cloth, donkey, nest, rack_side, yard
 from sheet import Sheet, both
 
 F = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'loading.py'))
