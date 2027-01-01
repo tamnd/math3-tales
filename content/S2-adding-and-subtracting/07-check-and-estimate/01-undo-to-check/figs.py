@@ -29,8 +29,8 @@ assert SQUARES - PIECE == 19
 UNIT = .8
 
 TEXT = {
-    'en': dict(way='en', new='new: 604'),
-    'vi': dict(way='vi', new='mới: 604'),
+    'en': dict(way='en', new='new: 604', wide=138),
+    'vi': dict(way='vi', new='lúc đầu: 604', wide=184),
 }
 
 
@@ -41,12 +41,12 @@ def ribbon(s, d, wide=26):
     s.path(d, stroke=TICKET_EDGE, width=wide - 6, opacity=0, extra='stroke-dasharray="1.8 22"')
 
 
-def rows(s, left, y, sure):
+def rows(s, left, y):
     """The new roll above, and under it the rest and the torn piece with their teeth at each other, from the same start."""
     x = 40
     piece(s, x, x + NEW * UNIT, y, 54, label=NEW)
-    piece(s, x, x + left * UNIT, y + 92, 54, ('right',), label=left, colour=TICKET if sure else '#f6e6b4')
-    piece(s, x + left * UNIT, x + (left + TORN) * UNIT, y + 92, 54, ('left',), colour='#f9dfa0')
+    piece(s, x, x + left * UNIT, y + 92, 54, ('right',), label=left)
+    piece(s, x + left * UNIT, x + (left + TORN) * UNIT, y + 92, 54, ('left',))
     s.line(x + NEW * UNIT, y - 14, x + NEW * UNIT, y + 164, INK, 2.5, '7 6')
     s.text(x + (left + 90) * UNIT, y + 128, TORN, size=24, bold=True)
 
@@ -55,15 +55,17 @@ def draw(lang, t, num):
     s = Sheet(700, 420)
     lane(s, 150, houses=False)
     stall(s, 260, 350, 1.05)
-    s.add(roll(235, 245, .82), tag(175, 226, t['new'], .8, 138))
+    s.add(roll(235, 245, .82), tag(175, 226, t['new'], .8, t['wide']))
     s.add(kip(360, 91, .9, -1))
     ribbon(s, 'M420 392 H520 Q590 392 590 372 Q590 352 520 352 H480 Q440 352 440 334 Q440 316 490 316 H540')
+    piece(s, 392, 428, 377, 30, ('left',))
+    s.rect(420, 380, 12, 24, TICKET)
     s.add(kit.cat(505, 322, 1.25, look=-1), kit.person('alice', 640, 372, 1.5, -1, -20), kit.person('oliver', 58, 388, 1.5, 1, 15))
     s.save('01', lang, 'The ticket stall with a roll whose end is torn, a long loose strip on the ground, and a black cat on it')
 
     s = Sheet(700, 300)
     room(s, 110)
-    s.add(roll(130, 250, 1.35), tag(130, 48, t['new'], 1, 138))
+    s.add(roll(130, 250, 1.35), tag(130, 48, t['new'], 1, t['wide']))
     piece(s, 330, 660, 170, 62, ('left',), step=33)
     s.add(tag(495, 135, TORN))
     s.save('02', lang, 'The roll with a torn end, and the strip with one torn end and one straight end')
@@ -77,14 +79,14 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 360, '#dff0f4')
     s.rect(0, 250, 700, 110, '#ecdcb4')
     s.add(kit.person('oliver', 84, 330, 2, 1, -4), kit.person('alice', 608, 330, 2, -1, 0))
-    piece(s, 210, 400, 176, 62, ('right',), label='', colour='#f9dfa0')
+    piece(s, 210, 400, 176, 62, ('right',), label='')
     s.text(325, 218, WRONG, size=30, bold=True)
     s.add(f'<g stroke="{TICKET_EDGE}" stroke-width="2.6"><circle cx="210" cy="246" r="70" fill="{TICKET}"/>' + ''.join(f'<circle cx="210" cy="246" r="{r}" fill="none" stroke-width="1.5"/>' for r in (61, 52, 43, 34)) + f'<circle cx="210" cy="246" r="22" fill="{CREAM}"/></g>')
     piece(s, 400, 560, 176, 62, ('left',), label=TORN, size=30)
     s.save('04', lang, 'Oliver holds the rest with 474 on it, and Alice brings the torn piece with 278 to its torn edge')
 
     s = Sheet(700, 230)
-    rows(s, WRONG, 40, False)
+    rows(s, WRONG, 40)
     s.save('05', lang, 'Above the roll when it was new, below the two pieces together, which are longer')
 
     s = Sheet(700, 270)
@@ -92,7 +94,7 @@ def draw(lang, t, num):
     s.save('06', lang, 'The work once more, and now with opened bundles')
 
     s = Sheet(700, 230)
-    rows(s, REST, 40, True)
+    rows(s, REST, 40)
     s.save('07', lang, 'Above the roll when it was new, below the two pieces together')
 
     s = Sheet(700, 250)
