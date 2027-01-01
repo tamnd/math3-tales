@@ -387,6 +387,34 @@ def scene_s4(colour):
     return b
 
 
+def scene_s5(colour):
+    """The long counter with its brass nails: a cake with a gap between nail 0 and nail 1, a whole one behind it, and the eight wire frames on the wall."""
+    b = [f'<rect y="540" width="{W}" height="1260" fill="#fbe7dc"/>', f'<path d="M0 540 h{W} v70 ' + ' '.join('a60 46 0 0 1 -120 0' for _ in range(10)) + f' Z" fill="{colour}" stroke="{INK}" stroke-width="4"/>']
+    b += [f'<path d="M{x} 540 h120 v70 a60 46 0 0 1 -120 0 Z" fill="#fff" stroke="{INK}" stroke-width="4"/>' for x in range(120, W, 240)]
+    for k, n in enumerate((2, 3, 4, 5, 6, 8, 10, 12)):  # the frames, each with its wires
+        x, y, a = 72 + 276 * (k % 4), 700 + 262 * (k // 4), 228
+        b += [f'<rect x="{x}" y="{y}" width="{a}" height="{a - 24}" fill="#fff8ee" stroke="{WOOD}" stroke-width="14"/>', f'<rect x="{x - 7}" y="{y - 7}" width="{a + 14}" height="{a - 10}" fill="none" stroke="{INK}" stroke-width="3"/>']
+        b += [line(round(x + 7 + (a - 14) * i / n, 1), y + 7, round(x + 7 + (a - 14) * i / n, 1), y + a - 31, INK, 2.5) for i in range(1, n)]
+    top, left, unit = 1440, 90, 480  # the counter; one tray is 480 wide
+    b += [person('alice', 300, 1565, 3.0, 1, 40), person('oliver', 900, 1570, 3.05, -1, 40)]
+    b += [f'<rect y="{top}" width="{W}" height="46" fill="#c98f4e" stroke="{INK}" stroke-width="5"/>', f'<rect x="-5" y="{top + 46}" width="{W + 10}" height="224" fill="{WOOD}" stroke="{INK}" stroke-width="5"/>']
+    b += [line(x, top + 52, x, top + 266, '#8a5a2b', 3) for x in range(60, W, 120)]
+
+    def slice_(x, w):
+        return [f'<rect x="{x}" y="{top - 62}" width="{w}" height="60" fill="#f2c879" stroke="{INK}" stroke-width="4"/>', f'<rect x="{x}" y="{top - 36}" width="{w}" height="10" fill="{RED}"/>', f'<path d="M{x} {top - 62} h{w} v14 q-{w / 8} 16 -{w / 4} 0 t-{w / 4} 0 t-{w / 4} 0 t-{w / 4} 0 Z" fill="#fff" stroke="{INK}" stroke-width="3"/>', f'<circle cx="{x + w / 2}" cy="{top - 72}" r="11" fill="{RED}" stroke="{INK}" stroke-width="3"/>']
+    for k in (0, 1, 2):  # three of four quarters; the gap is the last one
+        b += slice_(left + unit * k // 4, unit // 4)
+    b += [f'<rect x="{left + unit * 3 // 4 + 2}" y="{top - 10}" width="{unit // 4 - 4}" height="8" fill="#fff" stroke="{INK}" stroke-width="2"/>']
+    for k in range(5):
+        b += slice_(left + unit + unit * k // 5, unit // 5)
+    for k in range(3):
+        x = left + unit * k
+        b += [f'<circle cx="{x}" cy="{top + 23}" r="15" fill="{GOLD}" stroke="{INK}" stroke-width="4"/>', f'<text x="{x}" y="{top + 120}" text-anchor="middle" font-size="62" font-weight="bold" fill="#fff8ee">{k}</text>']
+    b += [f'<rect y="1710" width="{W}" height="90" fill="#efe6d0"/>', line(0, 1710, W, 1710, INK, 4)]
+    b += [cat(960, 1765, 2.3, INK, -1)]
+    return b
+
+
 def scene_s6(colour):
     """One hump of the Penny Bridge: a hundred planks, a lamp after each ten, and the square board with 45 pennies on it."""
     def deck(t):  # the top of the deck; t = 0 and t = 1 are the two stone piers
@@ -422,7 +450,7 @@ def scene_s6(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S2': scene_s2, 'S3': scene_s3, 'S4': scene_s4, 'S6': scene_s6, 'T1': scene_t1}
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S2': scene_s2, 'S3': scene_s3, 'S4': scene_s4, 'S5': scene_s5, 'S6': scene_s6, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
