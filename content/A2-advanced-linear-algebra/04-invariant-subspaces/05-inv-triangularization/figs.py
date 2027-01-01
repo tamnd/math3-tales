@@ -9,25 +9,27 @@ TEXT = {
     'en': dict(
         sep=', ', plan='as Oliver had planned', left='as the carrier left them', first='find a line', second='close it, find the next', third='the last rod',
         point='the point 0', line='V1, the line', plane='V2, the plane', space='V3, the whole space', start='at the start', beat='beat',
-        road=[('A root', 'an eigenvalue'), ('A line', 'one good rod'), ('Close it', 'a smaller machine is left'), ('Go on', 'cupboard in cupboard'),
-              ('Triangle', 'eigenvalues on the diagonal'), ('No root', 'a cupboard for two rods')],
+        road=[('A real root?', 'of the polynomial'), ('A line', 'a cupboard for one rod'), ('A plane', 'a cupboard for two rods'), ('Close it', 'it counts no more'),
+              ('All stored', 'only yes: triangle')],
+        yes='yes', no='no', again='go on with the smaller machine',
         titles=['A plane with the falling line of v1 = (1, −1), which goes to 2v1, and v2 = (1, 0), which goes to 2v2 + v1 = (3, −1)',
                 'On the left two cupboards side by side with one rod each, and Oliver; on the right a small cupboard V1 inside a large one V2',
                 'Three plates: in the first the corner 2 for the first rod is marked, in the second the remaining two by two plate with 2, 1, 0, 2, in the third the whole triangle 2 0 1, 0 2 −1, 0 0 2',
                 'A flag in space: a point, a vertical line through it, a pale plane that contains the line, and a frame for the space',
                 'A plane with a rod that stands at right angles to its old place after every beat, back at the start after four',
-                'Six boxes: a root, a line, close it, go on, triangle, no root']),
+                'The question whether there is a real root, with two exits: yes leads to a line, no to a plane; both lead to the box close it, from there one arrow goes back to the question and one to the end, all rods stored']),
     'vi': dict(
         sep='; ', plan='dự định của Oliver', left='cách người chở hàng để lại', first='tìm một đường', second='đóng lại, tìm đường tiếp', third='thanh cuối cùng',
         point='điểm 0', line='V1, đường thẳng', plane='V2, mặt phẳng', space='V3, cả không gian', start='lúc đầu', beat='nhịp',
-        road=[('Một nghiệm', 'một trị riêng'), ('Một đường thẳng', 'một thanh tốt'), ('Đóng lại', 'còn cỗ máy nhỏ hơn'), ('Làm tiếp', 'tủ trong tủ'),
-              ('Tam giác', 'trị riêng trên đường chéo'), ('Không có nghiệm', 'tủ cho hai thanh')],
+        road=[('Có nghiệm thực?', 'của đa thức'), ('Một đường thẳng', 'tủ cho một thanh'), ('Một mặt phẳng', 'tủ cho hai thanh'), ('Đóng lại', 'không tính nữa'),
+              ('Cất xong', 'toàn có: tam giác')],
+        yes='có', no='không', again='làm tiếp với cỗ máy nhỏ hơn',
         titles=['Mặt phẳng với đường thẳng đi xuống của v1 = (1; −1), thanh này sang 2v1, và v2 = (1; 0) sang 2v2 + v1 = (3; −1)',
                 'Bên trái là hai chiếc tủ cạnh nhau, mỗi tủ một thanh, và Oliver; bên phải là tủ nhỏ V1 nằm trong tủ lớn V2',
                 'Ba tấm biển: tấm đầu đánh dấu số 2 ở góc cho thanh thứ nhất, tấm thứ hai là phần còn lại hai nhân hai với 2, 1, 0, 2, tấm thứ ba là cả tam giác 2 0 1, 0 2 −1, 0 0 2',
                 'Một lá cờ trong không gian: một điểm, một đường thẳng đứng đi qua điểm, một mặt phẳng nhạt màu chứa đường thẳng, và khung của không gian',
                 'Mặt phẳng với một thanh, sau mỗi nhịp lại vuông góc với vị trí cũ, sau bốn nhịp thì về chỗ ban đầu',
-                'Sáu ô: một nghiệm, một đường thẳng, đóng lại, làm tiếp, tam giác, không có nghiệm']),
+                'Câu hỏi có nghiệm thực hay không, với hai lối ra: có thì sang một đường thẳng, không thì sang một mặt phẳng; cả hai dẫn tới ô đóng lại, từ đó một mũi tên trở về câu hỏi và một mũi tên tới đích, cất xong mọi thanh']),
 }
 
 
@@ -108,13 +110,13 @@ def steps(t, num):
 
 
 def flag(t, num):
-    s = Sheet(700, 385)
+    s = Sheet(700, 412)
     x0, y0, u = 265, 316, 74
 
     def p(x, y, z):
         """Oblique view: x to the right, y up to the right, z upwards."""
         return x0 + u * (x + .55 * y), y0 - u * (z + .32 * y)
-    a, b = (-1.4, -1, -.5), (2.4, 2, 3.4)
+    a, b = (-3.2, -.3, -1), (2.4, 2, 3.4)  # wide enough that no dashed line of the box runs through a label
     c = [[(a[0], b[0])[i], (a[1], b[1])[j], (a[2], b[2])[k]] for i in (0, 1) for j in (0, 1) for k in (0, 1)]
     for m in range(8):
         for n in range(m + 1, 8):
@@ -130,7 +132,7 @@ def flag(t, num):
     s.dot(*p(0, 0, 0), INK, 7)
     s.text(p(0, 0, 0)[0] - 14, p(0, 0, 0)[1] - 4, t['point'], at='end')
     s.text(p(0, 0, 2.4)[0] - 14, p(0, 0, 2.4)[1], t['line'], at='end', bold=True)
-    s.text(p(1, 1, 2.3)[0], p(1, 1, 2)[1], t['plane'], bold=True)
+    s.text(p(1, 1, 2.3)[0] - 26, p(1, 1, 2)[1], t['plane'], bold=True)
     s.text(p(2.4, 2, 0)[0] + 12, p(2.4, 2, 1.6)[1], t['space'], at='start', size=15)
     return s
 
@@ -151,8 +153,21 @@ def quarter(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'])
+    s = Sheet(700, 250)
+    mid = 145
+    for (x, y, w), (title, line) in zip(((8, mid, 138), (194, mid - 48, 168), (194, mid + 48, 168), (396, mid, 126), (566, mid, 126)), t['road'], strict=True):
+        s.rect(x, y - 33, w, 66, SAND, INK, r=9)
+        s.text(x + w / 2, y - 5, title, bold=True)
+        s.text(x + w / 2, y + 17, line, size=14)
+    for g, word, colour in ((-1, t['yes'], BLUE), (1, t['no'], ORANGE)):
+        s.arrow(150, mid + 12 * g, 190, mid + 40 * g, colour, 2.5)
+        s.text(166, mid + 26 * g + (-10 if g < 0 else 22), word, colour, at='end', bold=True, size=15)
+        s.arrow(366, mid + 40 * g, 392, mid + 14 * g, INK, 2)
+    s.arrow(526, mid, 562, mid, INK, 2)
+    s.line(459, mid - 37, 459, 34, INK, 2)
+    s.line(459, 34, 77, 34, INK, 2)
+    s.arrow(77, 34, 77, mid - 37, INK, 2)
+    s.text(268, 24, t['again'], size=15)
     return s
 
 
