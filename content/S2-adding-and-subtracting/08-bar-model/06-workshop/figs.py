@@ -6,8 +6,7 @@ import sys
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).parents[1]))
-import kit
-from floor import hand, hammer, paper_sheet, pencil, studio, table_top
+from floor import hammer, hand, paper_sheet, pencil, studio, table_top
 from lane import CREAM, INK, RED, WOOD, euclid_asleep, strips
 from sheet import both
 

@@ -1,3 +1,4 @@
+# ruff: noqa: E501  (the drawings are long lines of SVG, as in the figs.py of each tale)
 """The sailmaker's room of S2 chapter 8: the floor with its paper, hands, buttons, thread, spoons and a story cloud.
 
 A strip itself comes from lane.strips, so a number has one picture in the whole volume. Here are only the things that lie or stand beside it.
