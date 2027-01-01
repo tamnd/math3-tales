@@ -110,7 +110,7 @@ Còn đúng một cái bát thì em dừng lại. Em nhìn một mẩu giấy c�
 
 ## Bí mật toán học
 
-> Nhìn rồi mà chẳng có cái nào, thì đó là số không. Chưa ai nhìn thì chưa có số nào cả.
+> Nhìn rồi mà chẳng có cái nào, thì đó là số 0. Chưa ai nhìn thì chưa có số nào cả.
 
 Số không viết là **0**. Số 0 cũng là một số, như số 1 và số 2. Số nào cũng trả lời cùng một câu hỏi: có mấy?
 
