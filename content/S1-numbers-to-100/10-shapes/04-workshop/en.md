@@ -15,12 +15,6 @@ Alice and Oliver have begun already. There is enough here for you too.
 
 ## The laboratory
 
-### For the grown-up
-
-There is more on these pages than one evening can hold. Choose one thing: a game, the sail, or two of the puzzles. The rest will wait. You are the one who cuts with the scissors.
-
-Your child may think of the whole thing and not of the part that touches the sand. Then ask: "What is right at the bottom?" In the puzzles, let a finger walk round the shape before anybody looks at the answer.
-
 ### Who leaves what?
 
 The crate, the can, the ball and the paper cone are back. Choose one of them. Shall it stand up, lie down or roll? Point at the print that you think it will leave.
@@ -102,6 +96,12 @@ Which way do the stripes run each time? And what has stayed the same?
 
 **The puzzles.** 1. Three: the blue one, the yellow one, and the whole sail. 2. Four. One corner is gone, but the cut has made two new ones. Fold over one corner of a paper triangle and walk round it with your finger. 3. Yes, he would. It has four sides and four square corners. But two sides are longer now, so it is a rectangle and no square. 4. A rectangle, and perhaps a square. It can also be a triangle with one square corner. Cut a sheet of paper from corner to corner, and you have two of these. 5. The can. It stood, then it lay down and rolled, and then it stood up again. 6. The cone. Nothing can stand on its point. The crate and the can may change places below it. 7. Six squares: one below, one on top, and four round about.
 :::
+
+## For the grown-up
+
+There is more on these pages than one evening can hold. Choose one thing: a game, the sail, or two of the puzzles. The rest will wait. You are the one who cuts with the scissors.
+
+Your child may think of the whole thing and not of the part that touches the sand. Then ask: "What is right at the bottom?" In the puzzles, let a finger walk round the shape before anybody looks at the answer.
 
 ## The notebook of the chapter
 

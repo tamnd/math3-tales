@@ -15,12 +15,6 @@ Alice và Oliver đã bắt tay vào việc. Vẫn còn nhiều việc lắm, em
 
 ## Phòng thí nghiệm
 
-### Dành cho người lớn
-
-Mấy trang này nhiều trò hơn một buổi tối. Mỗi lần chỉ chọn một thứ thôi: một trò chơi, cánh buồm giấy, hoặc hai câu đố. Phần còn lại để hôm khác. Việc cắt kéo là của người lớn.
-
-Bé có thể nghĩ đến cả đồ vật mà quên mất chỗ chạm xuống cát. Lúc ấy hãy hỏi: "Chỗ nào ở dưới cùng?" Khi giải câu đố, để bé cho ngón tay đi một vòng quanh hình đã, rồi hãy xem lời giải.
-
 ### Ai để lại dấu gì?
 
 Cái thùng, cái lon, quả bóng và cái nón giấy lại có mặt đây. Em chọn một thứ. Cho đứng lên, nằm xuống hay lăn đi? Em chỉ vào cái dấu mà em đoán.
@@ -102,6 +96,12 @@ Mỗi lần treo, các sọc chạy theo chiều nào? Còn cái gì vẫn y ngu
 
 **Câu đố.** 1. Ba hình: hình xanh dương, hình vàng, và cả cánh buồm. 2. Bốn cái. Mất một góc, nhưng chỗ cắt lại có thêm hai góc mới. Em lấy một tờ giấy cũ hình tam giác, gấp một góc vào rồi đưa ngón tay đi một vòng là thấy. 3. Cho vào, vì mảnh lớn có bốn cạnh và bốn góc vuông. Nhưng giờ có hai cạnh dài hơn, nên đó là hình chữ nhật mà không phải hình vuông. 4. Có thể là hình chữ nhật, có thể là hình vuông. Cũng có thể là hình tam giác có một góc vuông. Cắt một tờ giấy từ góc này sang góc kia là em có hai hình như thế. 5. Cái lon. Lon đứng, rồi nằm xuống lăn đi, rồi lại đứng lên. 6. Cái nón. Chẳng thứ gì đứng được trên đầu nhọn. Còn cái thùng và cái lon ở dưới thì đổi chỗ cho nhau được. 7. Sáu hình vuông: một ở dưới, một ở trên, bốn ở xung quanh.
 :::
+
+## Dành cho người lớn
+
+Mấy trang này nhiều trò hơn một buổi tối. Mỗi lần chỉ chọn một thứ thôi: một trò chơi, cánh buồm giấy, hoặc hai câu đố. Phần còn lại để hôm khác. Việc cắt kéo là của người lớn.
+
+Bé có thể nghĩ đến cả đồ vật mà quên mất chỗ chạm xuống cát. Lúc ấy hãy hỏi: "Chỗ nào ở dưới cùng?" Khi giải câu đố, để bé cho ngón tay đi một vòng quanh hình đã, rồi hãy xem lời giải.
 
 ## Sổ tay của cả chương
 
