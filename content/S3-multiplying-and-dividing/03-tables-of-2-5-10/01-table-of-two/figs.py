@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 import kit
-from market import CREAM, DARK, INK, cloth, egg, guest, hand, label, table
+from market import CREAM, DARK, cloth, egg, guest, hand, label, table
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))

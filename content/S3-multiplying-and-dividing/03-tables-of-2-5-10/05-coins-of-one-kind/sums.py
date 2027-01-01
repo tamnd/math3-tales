@@ -20,5 +20,5 @@ if __name__ == '__main__':
     assert {v: 30 // v for v in KINDS if 30 % v == 0} == {2: 15, 5: 6, 10: 3}
     assert {v: 35 // v for v in KINDS if 35 % v == 0} == {5: 7}
     # to give back 2 shells there is one way with these coins
-    assert [c for c in product(range(3), repeat=3) if sum(a * b for a, b in zip(c, KINDS)) == 2] == [(1, 0, 0)]
+    assert [c for c in product(range(3), repeat=3) if sum(a * b for a, b in zip(c, KINDS, strict=True)) == 2] == [(1, 0, 0)]
     print('3.5 holds')

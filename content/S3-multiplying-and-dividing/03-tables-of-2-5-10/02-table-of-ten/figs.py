@@ -11,7 +11,7 @@ from market import CREAM, DARK, INK, RUST, cloth, guest, hand, hundred, label, r
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from store import bowl, bowl_top, plank, store  # noqa: E402
+from store import bowl, bowl_top, store  # noqa: E402
 
 TENS, ORDER = 6, 60
 WRONG = TENS + 10                                                  # six and ten, as Oliver hears it

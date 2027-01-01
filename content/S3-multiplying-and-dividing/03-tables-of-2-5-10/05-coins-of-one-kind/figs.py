@@ -7,7 +7,7 @@ from math import hypot
 from pathlib import Path
 
 import kit
-from market import CREAM, INK, cloth, guest, label, table
+from market import cloth, guest, label, table
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))

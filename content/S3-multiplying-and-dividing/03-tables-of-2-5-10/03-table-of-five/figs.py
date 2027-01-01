@@ -5,7 +5,6 @@ PRINTS holds the place of each print in the sand. Two prints with the same lette
 import sys
 from pathlib import Path
 
-import kit
 from landing import rope_ring
 from market import INK, guest, hand, hen, yard
 from sheet import Sheet, both

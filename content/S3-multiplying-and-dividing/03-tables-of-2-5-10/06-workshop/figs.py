@@ -12,7 +12,7 @@ from market import CREAM, DARK, GOLD, INK, LIGHT, RUST, chalk_line, cloth, guest
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from store import bowl, coin, plank, store  # noqa: E402
+from store import bowl, coin, store  # noqa: E402
 
 CARD = (10, 5, 40, 15, 8, 30, 2, 60, 20)                                    # the game: one card and one throw
 DICE, STEP = (3, 4), {1: 2, 2: 2, 3: 5, 4: 5, 5: 10, 6: 10}
