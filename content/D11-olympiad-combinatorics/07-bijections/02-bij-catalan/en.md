@@ -19,11 +19,11 @@ This can be tried without a mirror. Take five coins, let heads be up and tails b
 
 ## A fifth of them, or so it seemed
 
-Alice wrote down all the rows. Two of the five places belong to the arrows down, and two places out of five can be chosen in $5\cdot4:2=10$ ways, just like the two cuts among the five marks of tale 7.1. She climbed through each row with her finger.
+Alice wrote down all the rows. Two of the five places belong to the arrows down, and two places out of five can be chosen in $5\cdot4\div2=10$ ways, just like the two cuts among the five marks of tale 7.1. She climbed through each row with her finger.
 
 ![Figure 2. The ten rows of three up and two down, each drawn as a climb. The blue line is the wet floor. Only two climbs stay above it after each arrow.](figs/02-en.svg)
 
-Two rows are good. They are up, up, up, down, down and up, up, down, up, down. In all others the socks get wet at some point.
+Two rows are good. They are "up, up, up, down, down" and "up, up, down, up, down". In all others the socks get wet at some point.
 
 ::: {.verse}
 **Wet Socks**
@@ -39,7 +39,7 @@ Two rows are good. They are up, up, up, down, down and up, up, down, up, down. I
 |     And that's how socks get wet.
 :::
 
-"Two of ten is a fifth," said Oliver, and since he liked to be done with things, he turned to the small letters at once. With four up and three down there are seven places, and three of them go down. That makes $7\cdot6\cdot5:6=35$ rows, for one divides by 6 because three places can be named in six orders. A fifth of 35 is 7. He wrote a 7 on the glass.
+"Two of ten is a fifth," said Oliver, and since he liked to be done with things, he turned to the small letters at once. With four up and three down there are seven places, and three of them go down. That makes $7\cdot6\cdot5\div6=35$ rows, for one divides by 6 because three places can be named in six orders. A fifth of 35 is 7. He wrote a 7 on the glass.
 
 Alice needed a quarter of an hour and a good deal of mist for the 35 climbs. She found 5 good rows. She looked for two more until the glass had dried, and there were none.
 
@@ -71,11 +71,11 @@ Exactly one of the five starts was good. The other wheel, with three arrows up s
 
 Let him climb round the wheel from place 1, and when he has finished the round, let him simply go on and climb it a second time.
 
-![Figure 4. The climb over two rounds of the same wheel. The second round is the first one, lifted by one rung. The ring marks the last moment at the lowest height.](figs/04-en.svg)
+![Figure 4. The climb over two rounds of the same wheel. The second round is the first one, lifted by one rung. The ring marks the last moment at the lowest height, and the dashed ring marks the same moment one round later, one rung higher.](figs/04-en.svg)
 
 After a full round he stands one rung higher, because there is one arrow more up than down. So the second round looks just like the first, only everything happens one rung higher. This is all that we need.
 
-Each start brings its own floor with it, namely the height at which one starts. A start is good if the next five arrows never bring him back to that height or below it. Now look for the lowest height of the first round. In Figure 4 it is −1, and he is there twice. Take the **last** of these moments. It stands just before place 4. All the starts of the round are of three kinds.
+Each start brings its own floor with it, namely the height at which one starts. A start is good if the next five arrows never bring him back to that height or below it. Now look for the lowest height of the first round. The round has five moments, one just before each arrow, and the very beginning is one of them. On the other wheel, "up, up, up, down, down", he is at the lowest height 0 only at the beginning, and so place 1 is the good start. In Figure 4 the lowest height is −1, and he is there twice. Take the **last** of these moments. It comes just before the arrow at place 4. All the starts of the round are of three kinds.
 
 | The start | What happens in the next five arrows | Good? |
 |---|---|---|
@@ -89,11 +89,11 @@ Look at the table once more and search it for the number five. It occurs only as
 
 Now the count is short. Take all ten rows and put together those that come from the same wheel. Does each wheel really give five different rows, or could two starts give the same row? If they did, the wheel would look the same after some turn. Then this turn would carry the good start to another good start, and we know that there is only one. So the five rows are different, each wheel takes five rows out of the ten, and one of the five is good:
 
-$$10:5=2$$
+$$10\div5=2$$
 
 ![Figure 5. The ten rows on their two wheels. Each wheel has one good start, marked by a ring, and below it stands the good row.](figs/05-en.svg)
 
-This is a pairing too, though not one to one as the planks of tale 7.1 were with their answers. Here five rows belong to one good row, and always exactly five, and that is why one may divide. Oliver went back to the small letters. Seven arrows make a wheel with seven places, each wheel has one good start, and so $35:7=5$.
+This is a pairing too, though not one to one as the planks of tale 7.1 were with their answers. Here five rows belong to one good row, and always exactly five, and that is why one may divide. Oliver went back to the small letters. Seven arrows make a wheel with seven places, each wheel has one good start, and so $35\div7=5$.
 
 | Arrows up | Arrows down | All rows | Places on the wheel | Good rows |
 |---:|---:|---:|---:|---:|
@@ -102,11 +102,11 @@ This is a pairing too, though not one to one as the planks of tale 7.1 were with
 | 4 | 3 | 35 | 7 | 5 |
 | 5 | 4 | 126 | 9 | 14 |
 
-Whoever has read D1 7.4 will know these numbers. The 1, 2, 5, 14 are the **Catalan numbers**, which count there, among other things, in how many ways one can cut a polygon into triangles. There they came out of a rule that leads from one number to the next. Here each comes out of one division.
+Whoever has read "Shirts within Shirts", tale 7.4 of volume D1, will know these numbers. The 1, 2, 5, 14 are the **Catalan numbers**, which count there, among other things, in how many ways one can cut a polygon into triangles. There they came out of a rule that leads from one number to the next. Here each comes out of one division.
 
 ## Where the wheel helps, and where it does not
 
-You recognise the trick by a condition that depends on where one begins. Then it is worth while to close the row to a ring and to ask how many starts are good. Somebody draws votes from a box, three for the cat and two for the dog, one by one. How often is the cat in front after every single vote? That is the little man again, so it happens in one of five orders.
+You recognise the trick by a condition that depends on where one begins. Then it is worth while to close the row to a ring and to ask how many starts are good. Somebody draws votes from a box, three for the cat and two for the dog, one by one. How often is the cat in front after every single vote? That is the little man again, so it happens in one fifth of all orders.
 
 But the one arrow too many is really needed. Give him two up and two down.
 
@@ -128,8 +128,8 @@ After the last arrow he is on the floor again, whatever he does, so none of the 
 |
 | The last of them is where to start,
 |     For after that you rise,
-| And any other start you try
-|     Has wet feet as its prize.
+| Start elsewhere, and the floor comes back
+|     To catch you by surprise.
 :::
 
 The mirror cleaner polished the glass for the fifth time and looked at it with satisfaction until somebody sneezed. At the far end of the hall a band was tuning up, and on a chair beside it lay two heaps of coins, one from the teams that had to pay and one for the teams that would be paid. So far each of our pairings has kept everybody. What is it good for if each pair, as soon as it has found itself, disappears?
@@ -144,7 +144,11 @@ The mirror cleaner polished the glass for the fifth time and looked at it with s
 
 How to read the signs: $\binom{2n+1}{n}$ is the number of ways to choose the $n$ places for the arrows down among all $2n+1$ places. The fraction in front divides by the number of places on the wheel. For $n=2$ this is $\frac15\cdot10=2$.
 
-If there are $k$ arrows more up than down, a round ends $k$ rungs higher, and then exactly $k$ of the starts are good. They are the last moments at the lowest height, at the next one above it, and so on for $k$ heights, if one lets the climb go on round after round. Such a wheel can look the same after a part of a turn, so one counts pairs of a row and a start instead of wheels. The result is that the good rows are the part $\frac{a-b}{a+b}$ of all rows. It matters that an arrow never goes up by more than one rung. With one step of three up and one step of one down, a round ends two rungs higher, but only one start is good.
+Now let there be $k$ arrows more up than down. Then a round ends $k$ rungs higher, and exactly $k$ of the starts are good. To see this, let the man climb on and on, round after round. He comes to each height for a last time, and the good starts are these last moments, because after them he is always higher. Each round ends $k$ rungs higher, so there are $k$ new last moments in each round.
+
+![Figure 8. Four up and two down, so $k=2$. The man is at height 0 for the last time before place 3, and at height 1 for the last time before place 4. These are the two good starts. The next round has the same two places, two rungs higher.](figs/08-en.svg)
+
+Such a wheel can look the same after a part of a turn, so here one does not count wheels. One counts pairs of a row and a good start. For four up and two down there are 15 rows with 2 good starts each, which makes 30 pairs. Each good row comes out of 6 pairs, one for each place where the start can be. So there are $30\div6=5$ good rows. In the same way the good rows are always the part $\frac{a-b}{a+b}$ of all rows. It matters that an arrow never goes up by more than one rung. With one step of three up and one step of one down, a round ends two rungs higher, but only one start is good.
 
 ## Alice's notebook
 
@@ -159,11 +163,11 @@ If there are $k$ arrows more up than down, a round ends $k$ rungs higher, and th
 ## Think about it
 
 1. Read this row round a wheel: up, down, down, up, up, down, up. At which place is the good start?
-2. The little man climbs four up and two down. How many good rows are there? The last part of the secret helps.
+2. The little man climbs five up and two down. How many good rows are there? The last part of the secret helps.
 3. Why does the good row never begin with up, down?
 
 ::: {.answers}
-**Answers.** 1. At place 4. The heights are 0, then 1, 0, −1, 0, 1, 0, 1. The lowest height −1 comes only once, after the third arrow. The row from there is up, up, down, up, up, down, down. 2. There are $6\cdot5:2=15$ rows, and two of six starts are good, so there are $15\cdot2:6=5$ good rows. 3. After up, down he is on the floor again, with the second arrow already.
+**Answers.** 1. At place 4. The heights are 0, then 1, 0, −1, 0, 1, 0, 1. The lowest height −1 comes only once, after the third arrow. The row from there is up, up, down, up, up, down, down. 2. There are $7\cdot6\div2=21$ rows, and three of seven starts are good, so there are $21\cdot3\div7=9$ good rows. 3. After up, down he is on the floor again, with the second arrow already.
 :::
 
 ## History notes
@@ -172,6 +176,6 @@ If there are $k$ arrows more up than down, a round ends $k$ rungs higher, and th
 
 *Source: I. Pak, "History of Catalan Numbers", arXiv:1408.5711, 2014.*
 
-**A slip of the pen in 1758.** Johann Andreas von Segner counted in how many ways a polygon can be cut into triangles. He found a rule that leads from each number to the next, and worked out a table with it. But in one line, where 742,900 should stand, he made a mistake in the sum, and after that all larger numbers were wrong too. Leonhard Euler had Segner's paper printed, with a summary of his own in front, in which he praised it, corrected the table and carried it further.
+**One wrong line in 1758.** Johann Andreas von Segner counted in how many ways a polygon can be cut into triangles. He found a rule that leads from each number to the next, and worked out a table with it. But in one line, where 742,900 should stand, he made a mistake in the sum, and after that all larger numbers were wrong too. Leonhard Euler had Segner's paper printed, with a summary of his own in front, in which he praised it, corrected the table and carried it further.
 
 *Source: I. Pak, "History of Catalan Numbers", arXiv:1408.5711, 2014.*

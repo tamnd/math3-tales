@@ -3,6 +3,7 @@ from itertools import accumulate, permutations
 from math import comb
 
 WHEEL = (-1, 1, -1, 1, 1)  # the wheel of the tale, read from place 1
+TWO_MORE = (1, -1, 1, 1, 1, -1)  # four up and two down, for the secret: two good starts
 
 
 def rows(up, down):
@@ -63,6 +64,8 @@ if __name__ == '__main__':
             assert all(len(good_starts(r)) == up - down for r in rows(up, down))
             assert sum(map(good, rows(up, down))) * (up + down) == (up - down) * comb(up + down, up)
     assert (len(rows(4, 2)), sum(map(good, rows(4, 2)))) == (15, 5)
+    assert good_starts(TWO_MORE) == [2, 3] and heights(TWO_MORE) == [0, 1, 0, 1, 2, 3, 2]
+    assert (len(rows(5, 2)), sum(map(good, rows(5, 2)))) == (21, 9)
     assert good_starts((3, -1)) == [0]  # one step of three up: the sum is 2, and there is still only one good start
     c = [comb(2 * n + 1, n) // (2 * n + 1) for n in range(14)]
     assert c[:6] == [1, 1, 2, 5, 14, 42] and c[13] == 742900
