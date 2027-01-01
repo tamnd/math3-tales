@@ -38,7 +38,7 @@ The question of the chapter: what can one say with numbers about a way that is n
 | 3.5 | Torsion 0 means flat, if there is a bend everywhere | | The third stick rests |
 | 3.5 | Two numbers for each metre determine the path | | Up with closed eyes, the second time |
 | 3.6 | A string inside is too short and a rope outside is too long | One can lay a rope round and measure it | The hut, one carrying pole wide |
-| 3.6 | $n\sin\frac\pi n<\pi<n\tan\frac\pi n$ | $\pi$ comes out of a book | 6, 12, 24, 48 and 96 nails and posts |
+| 3.6 | $n\sin\frac\pi n<\pi<n\tan\frac\pi n$ | $\pi$ comes out of a book | 6, 12, 24, 48 and 96 nails and posts, and the rule goes on to 1536 |
 | 3.6 | Close is not enough: the rope in steps stays 4 | Who is close to the wall has its length | The square whose corners are pushed in |
 | 3.6 | With speed 1 once round takes $2\pi$ | | Once round on foot |
 | 3.6 | An angle is a length on the circle of radius 1 | Radians are another kind of degree | The angle of two arrows |
@@ -52,7 +52,7 @@ The question of the chapter: what can one say with numbers about a way that is n
 | --- | --- | --- | --- |
 | 3.1 | Oats have to be punctual | Perhaps eats half of Oliver's hat | How long is a path without a straight piece, when every ruler is straight? |
 | 3.2 | A nail in a wheel writes on the stable wall | Oliver goes back to the shop again and again | Can one put milestones on a path that has no hours on it? |
-| 3.3 | Two people quarrel about an hour and a quarter of an hour | The alarm clock rings, and the mule sits down | If an arrow can only turn, can one read from it how sharp a bend is? |
+| 3.3 | Two people quarrel about an hour and four minutes | The alarm clock rings, and the mule sits down | If an arrow can only turn, can one read from it how sharp a bend is? |
 | 3.4 | A sign that Oliver has painted | A man with a ladder is stuck in the bend | What has one forgotten to tell the man who climbs with closed eyes? |
 | 3.5 | Oliver ties a scarf over his eyes | He praises the view from the top, on the meadow | How does one measure the way round a wall without a corner? |
 | 3.6 | A hut without a corner for the broom | The rope in steps comes close and stays 4 | Can one see from the pieces of a road whether it leads home? |

@@ -6,14 +6,14 @@ from sums import MEADOW, arch, walked
 
 TEXT = {
     'en': dict(ruler='along the ruler: 31.4 cm', arch='over the arch: 40 cm', strings=['blue strings:', '39.1 cm'], lid='lid of 10 cm', high='18.8 cm', once='once round: 25.1 cm', long='31.4 cm', one='one way round', other='the other way round',
-               cut='cut away: 72°', hole='6.25 cm', left='288° are left', pulled='pulled up', start='start', bend='bend number', metres='metres', here='here',
+               cut='cut away: 72°', hole='6.25 cm', left='288° are left', pulled='pulled up', start='start', bend='bend number', metres='metres', level='level',
                pieces=['L, bend number 1', 'S, bend number 0', 'R, bend number −1'], winds=['E', 'NE', 'N', 'NW', 'W', 'SW', 'S', 'SE'],
                titles=['A lid rolls along a ruler, and the dot on its rim draws an arch', 'A paper triangle wound round a bottle makes stairs', 'A flat ring, cut open and pulled up, becomes stairs of cardboard',
                        'The road L, S, L, R and its bend numbers', 'The three pieces from which the road is made', 'Eight directions from one place on a meadow']),
-    'vi': dict(ruler='dọc theo thước: 31,4 cm', arch='theo mái vòm: 40 cm', strings=['dây màu lam:', '39,1 cm'], lid='nắp rộng 10 cm', high='18,8 cm', once='một vòng quanh chai: 25,1 cm', long='31,4 cm', one='quấn chiều này', other='quấn chiều kia',
-               cut='cắt bỏ 72°', hole='6,25 cm', left='còn lại 288°', pulled='kéo lên', start='xuất phát', bend='số cong', metres='mét', here='chỗ này',
+    'vi': dict(ruler='dọc theo thước: 31,4 cm', arch='theo hình vòm: 40 cm', strings=['dây màu lam:', '39,1 cm'], lid='nắp rộng 10 cm', high='18,8 cm', once='một vòng quanh chai: 25,1 cm', long='31,4 cm', one='quấn chiều này', other='quấn chiều kia',
+               cut='cắt bỏ 72°', hole='6,25 cm', left='còn lại 288°', pulled='kéo lên', start='xuất phát', bend='số cong', metres='mét', level='không dốc',
                pieces=['L, số cong 1', 'S, số cong 0', 'R, số cong −1'], winds=['Đ', 'ĐB', 'B', 'TB', 'T', 'TN', 'N', 'ĐN'],
-               titles=['Cái nắp lăn dọc theo thước, và cái chấm trên vành vẽ ra mái vòm', 'Tam giác giấy quấn quanh chai thành cầu thang', 'Cái vành phẳng, cắt đứt rồi kéo lên, thành cầu thang bằng bìa',
+               titles=['Cái nắp lăn dọc theo thước, và cái chấm trên vành vẽ ra hình vòm', 'Tam giác giấy quấn quanh chai thành cầu thang', 'Cái vành phẳng, cắt đứt rồi kéo lên, thành cầu thang bằng bìa',
                        'Con đường L, S, L, R và các số cong của nó', 'Ba mẩu làm nên con đường', 'Tám hướng đi từ một chỗ trên bãi cỏ']),
 }
 R, C, TILT = 4, 3, .3
@@ -105,6 +105,10 @@ def ring(t, num):
     strip = lambda lo, hi: [q(k * pi / 40 - pi / 2, R, C * k * pi / 40) for k in range(lo, hi + 1)] + [q(k * pi / 40 - pi / 2, R + 1, C * k * pi / 40) for k in range(hi, lo - 1, -1)]
     s.poly(strip(20, 60), PALE, GREY, 1.3, closed=True)
     bottle(s, x0, y0, v, high, tilt=tilt)
+    for far in (R, R + 1):  # the part behind the bottle
+        hidden = [a for a in (q(k * pi / 160 - pi / 2, far, C * k * pi / 160) for k in range(80, 241)) if abs(a[0] - x0) <= half]
+        for j in range(0, len(hidden) - 4, 8):
+            s.curve(hidden[j:j + 5], ORANGE if far == R else GREY, 2 if far == R else 1.3)
     for lo, hi in ((0, 20), (60, 80)):
         s.poly(strip(lo, hi), PALE, GREY, 1.3, closed=True)
         s.curve([q(k * pi / 40 - pi / 2, R, C * k * pi / 40) for k in range(lo, hi + 1)], ORANGE, 4)
@@ -169,6 +173,9 @@ def pieces(t, num):
         dx, dy = {'L': (0, -32), 'S': (32, 0), 'R': (0, 32)}[name]
         s.arrow(x, y, x + dx, y + dy, colour, 2.6)
         s.text(x + (18 if name != 'S' else 42), y + 5, words, colour, 'start', bold=True)
+    s.line(*p(1, -.07), *p(1, .07), INK, 2)
+    for v, digits in ((1, 0), (pi / 2, 2)):
+        s.text(p(v, 0)[0], p(0, 0)[1] + 27, num(v, digits), size=15)
     s.arrow(*p(-.42, 0), *p(0, 0), INK, 3)
     s.dot(*p(0, 0), INK, 8)
     s.text(p(-.5, 0)[0], p(0, 0)[1] + 32, t['start'], size=15)
@@ -183,7 +190,9 @@ def meadow(t, num):
         # the lines of equal height stand square to the steepest direction
         mx, my = x0 + 44 * k * MEADOW[0] / size, y0 - 44 * k * MEADOW[1] / size
         dx, dy = MEADOW[1] / size, MEADOW[0] / size
-        s.line(mx - 150 * dx, my - 150 * dy, mx + 150 * dx, my + 150 * dy, SAND, 6)
+        s.line(mx - 150 * dx, my - 150 * dy, mx + 150 * dx, my + 150 * dy, '#d8c6a3', 5)
+        if k == 3:
+            s.text(mx + 150 * dx + 12, my + 150 * dy + 10, t['level'], '#7a6232', 'start', 15, True)
     for k, name in enumerate(t['winds']):
         a = k * pi / 4
         gain = round(MEADOW[0] * cos(a) + MEADOW[1] * sin(a))
@@ -191,7 +200,9 @@ def meadow(t, num):
         s.arrow(x0 + 12 * cos(a), y0 - 12 * sin(a), x0 + far * cos(a), y0 - far * sin(a), colour, 3, '' if gain > 0 else '8 5')
         words = f'{name}: ' + ('+' if gain > 0 else '') + num(gain, 0)
         side = 'middle' if k in (2, 6) else 'start' if k in (0, 1, 7) else 'end'
-        s.text(x0 + (far + 14) * cos(a), y0 - (far + (20 if k in (2, 6) else 14)) * sin(a) + 5, words, colour, side, 17, True)
+        x, y = x0 + (far + 14) * cos(a), y0 - (far + (20 if k in (2, 6) else 14)) * sin(a) + 5
+        s.rect(x - {'start': 4, 'middle': 32, 'end': 66}[side], y - 17, 70 if side != 'middle' else 64, 23, '#ffffff', 'none', 0)
+        s.text(x, y, words, colour, side, 17, True)
     s.dot(x0, y0, INK, 8)
     return s
 

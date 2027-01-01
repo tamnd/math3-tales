@@ -99,7 +99,7 @@ Còn trên đường tròn bán kính $r$? Ở đó ai cũng đi nhanh gấp $r$
 
 ![Hình 6. Hai sợi dây kẹp lấy bức tường, tốc độ cho biết độ dài chính xác, rồi góc cũng hóa thành độ dài.](figs/06-vi.svg)
 
-Bác Barsev treo cuộn dây lên yên và vác đòn gánh lên vai. "Tường tròn hay ở chỗ đó," bác nói. "Cứ rẽ mãi, rẽ đủ một vòng là về tới nhà." Oliver ngẫm nghĩ. Cậu đã đi nhiều con đường phải rẽ rất nhiều mà chẳng về đến nhà. Giả sử có người đưa cho bạn một con đường đã cắt thành từng đoạn, đoạn thì thẳng, đoạn thì cong. Nhìn các đoạn ấy, bạn có biết được con đường có dẫn về nhà không?
+Bác Barsev treo cuộn dây lên yên và vác đòn gánh lên vai. "Tường tròn hay ở chỗ đó," bác nói. "Cứ rẽ mãi, rẽ đủ một vòng là về tới nhà." Oliver ngẫm nghĩ. Cậu đã đi nhiều con đường phải rẽ rất nhiều mà chẳng về đến nhà. Giả sử có người đưa cho bạn một con đường đã cắt thành từng mẩu, mẩu thì thẳng, mẩu thì cong. Nhìn các mẩu ấy, bạn có biết được con đường có dẫn về nhà không?
 
 ## Bí mật toán học
 
