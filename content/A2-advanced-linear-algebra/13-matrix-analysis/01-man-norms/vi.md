@@ -13,7 +13,7 @@ Bà kể rằng có ba người cùng đo một cỗ máy, người nào cũng �
 
 ## Tấm biển trên tường
 
-Cỗ máy là một tấm biển đồng khắc bốn con số. Ở Xưởng Tối, một **cú đẩy** là một cặp số, mỗi số dành cho một mặt số, nên cú đẩy chính là một vector. Tấm biển nhận một cú đẩy và trả lại một cú đẩy khác. Tấm biển là một ma trận, và mỗi lần dùng tấm biển gọi là một nhịp.
+Cỗ máy là một tấm biển đồng khắc bốn con số. Bên cạnh là hai mặt tròn có kim quay, giống mặt đồng hồ, gọi là hai mặt số. Ở Xưởng Tối, một **cú đẩy** là một cặp số, mỗi mặt số chỉ một số, nên cú đẩy chính là một vector. Tấm biển nhận một cú đẩy và trả lại một cú đẩy khác. Tấm biển là một ma trận, và mỗi lần dùng tấm biển gọi là một nhịp.
 
 $$A=\begin{pmatrix}3&0\\4&5\end{pmatrix},\qquad A\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}3x\\4x+5y\end{pmatrix}$$
 
@@ -25,7 +25,7 @@ $$A=\begin{pmatrix}3&0\\4&5\end{pmatrix},\qquad A\begin{pmatrix}x\\y\end{pmatrix
 
 ## Ba cây thước
 
-Câu trả lời $(3;4)$ lớn cỡ nào? Người thứ nhất cộng hai số lại, được $7$. Người thứ hai nhìn số lớn nhất và nói $4$. Người thứ ba vẽ mũi tên ra, nhờ Pythagoras tính hộ, được $\sqrt{3^2+4^2}=5$. Trong những tập trước, nói đến cỡ của một vector thường là nói độ dài này. Ở đây độ dài chỉ là một trong ba cây thước.
+Câu trả lời $(3;4)$ lớn cỡ nào? Người thứ nhất cộng hai số lại, được $7$. Người thứ hai nhìn số lớn nhất và nói $4$. Người thứ ba vẽ mũi tên ra, nhờ Pythagoras tính hộ, được $\sqrt{3^2+4^2}=5$. Trong các tập khác, nói đến cỡ của một vector thường là nói độ dài này. Ở đây độ dài chỉ là một trong ba cây thước.
 
 | Cây thước | Đo $(x;y)$ thế nào | Ký hiệu | Cỡ của $(3;4)$ | Của tờ nào |
 |---|---|---|---:|---|
@@ -51,7 +51,7 @@ Số lớn nhất trên tấm biển chỉ cho biết một mặt số tác đ�
 
 $$\lVert A\rVert=\text{giá trị lớn nhất của }\lVert A\mathbf x\rVert\text{ khi }\lVert\mathbf x\rVert=1$$
 
-Mỗi cây thước có cú đẩy tệ nhất riêng. Ta đến thăm từng cú một.
+Mỗi cây thước có cú đẩy tệ nhất riêng.
 
 ## Cú đẩy tệ nhất của từng cây thước
 
@@ -79,45 +79,47 @@ và tờ thông báo thứ ba cũng đúng, đúng đến hàng phần trăm.
 | Độ dài | khoảng $(0{,}71;\ 0{,}71)$ | khoảng $(2{,}12;\ 6{,}36)$ | khoảng 6,71 |
 | Số lớn nhất | $(1;1)$ | $(3;9)$ | 9 |
 
-Hóa ra ba người chưa hề cãi nhau về cỗ máy. Họ đẩy những cú khác nhau rồi đặt những cây thước khác nhau lên câu trả lời. Bà Dunmirra mở một mắt, lấy bút chì, viết dưới mỗi tờ thông báo tên cây thước đã dùng. Sáu chữ, và một cuộc tranh cãi dài mười một năm chấm dứt.
+Hóa ra ba người chưa hề cãi nhau về cỗ máy. Họ đẩy những cú khác nhau rồi đặt những cây thước khác nhau lên câu trả lời. Bà Dunmirra mở một mắt, lấy bút chì, viết dưới mỗi tờ thông báo tên cây thước đã dùng.
 
-Hai công thức đầu đúng cho mọi tấm biển, bao nhiêu mặt số cũng được, với cùng lý do như trên. Công thức thứ ba có cái tên dài hơn. Bình phương độ dài của $A\mathbf x$ là $\mathbf x^{\mathsf T}A^{\mathsf T}A\,\mathbf x$, và giá trị lớn nhất của số này trên đường tròn là trị riêng lớn nhất của ma trận đối xứng $A^{\mathsf T}A$. Truyện 13.5 sẽ chỉ ra vì sao. Ở đây ma trận ấy có hai hàng $25$, $20$ và $20$, $25$, và có hai trị riêng $45$ và $5$. Căn của trị riêng lớn nhất là giá trị kỳ dị lớn nhất $\sigma_1$ của tấm biển, cũng là bán trục dài nhất của hình elip trong Hình 4.
+Hai công thức đầu đúng cho mọi tấm biển, bao nhiêu mặt số cũng được, với cùng lý do như trên. Công thức thứ ba có cái tên dài hơn. Bình phương độ dài của $A\mathbf x$ là $\mathbf x^{\mathsf T}A^{\mathsf T}A\,\mathbf x$, và giá trị lớn nhất của số này trên đường tròn là trị riêng lớn nhất của ma trận đối xứng $A^{\mathsf T}A$. Truyện 13.5 sẽ chỉ ra vì sao. Ở đây ma trận ấy có hai hàng $25$, $20$ và $20$, $25$, và có hai trị riêng $45$ và $5$. Căn bậc hai của trị riêng lớn nhất là giá trị kỳ dị lớn nhất $\sigma_1$ của tấm biển. Ở phần giữa của Hình 4, các câu trả lời lấp đầy một hình elip, và $\sigma_1$ là bán trục dài nhất của nó.
 
 ![Hình 5. Đọc hai cỡ đầu tiên ngay trên tấm biển: cộng dọc theo cột, hoặc cộng ngang theo hàng, bỏ hết dấu trừ, rồi lấy tổng lớn nhất.](figs/05-vi.svg)
 
 ## Biết cú đẩy tệ nhất để làm gì
 
-Ai lại muốn biết điều tệ nhất? Vì đó là lời hứa về tất cả những điều còn lại. Mọi cú đẩy đều là một cú đẩy cỡ $1$ được kéo dài ra hay thu ngắn lại, mà đẩy mạnh gấp ba thì tấm biển trả lời to gấp ba. Vậy khi đã chọn thước, với mọi cú đẩy ta có
+Biết điều tệ nhất thì được gì? Được một lời hứa cho mọi điều còn lại. Trừ cú đẩy chẳng đẩy gì, có câu trả lời cỡ $0$, cú đẩy nào cũng là một cú đẩy cỡ $1$ được kéo dài ra hay thu ngắn lại. Mà đẩy mạnh gấp ba thì tấm biển trả lời to gấp ba. Vậy khi đã chọn thước, với mọi cú đẩy ta có
 
 $$\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert$$
 
-Đo bằng số lớn nhất, cú đẩy $(2;-1)$ có cỡ $2$, nên chẳng cần thử cũng biết câu trả lời có cỡ không quá $9\cdot2=18$. Thật ra câu trả lời là $(6;3)$, cỡ $6$. Ít khi lời hứa sát như ở cú đẩy tệ nhất. Đây là cái trần nhà, đừng đọc như một lời dự báo.
+Đo bằng số lớn nhất, cú đẩy $(2;-1)$ có cỡ $2$, nên chẳng cần thử cũng biết câu trả lời có cỡ không quá $9\cdot2=18$. Thật ra câu trả lời là $(6;3)$, cỡ $6$. Vậy cái trần có thể cách xa sự thật, nhưng không bao giờ thấp hơn sự thật.
 
-Hai tấm biển nối nhau cũng có trần. Tấm thứ nhất làm cú đẩy lớn lên nhiều nhất $\lVert B\rVert$ lần, tấm thứ hai làm phần vừa ra lớn lên nhiều nhất $\lVert A\rVert$ lần. Vậy
+Hai tấm biển nối nhau cũng có trần. Trong tích $AB$, tấm $B$ tác động trước và làm cú đẩy lớn lên nhiều nhất $\lVert B\rVert$ lần. Sau đó tấm $A$ làm phần vừa ra lớn lên nhiều nhất $\lVert A\rVert$ lần. Vậy
 
 $$\lVert AB\rVert\le\lVert A\rVert\,\lVert B\rVert$$
 
-Cho cú đẩy đi qua tấm biển của chúng ta hai lượt, đo bằng tổng, thì trần là $7\cdot7=49$. Tấm biển của cả hai nhịp có hai hàng $9$, $0$ và $32$, $25$, tổng cột lớn nhất là $41$. Cú đẩy tệ nhất của nhịp đầu khi đi ra lại không nằm đúng hướng tệ nhất của nhịp sau, nên dưới trần vẫn còn khoảng trống.
+Cho cú đẩy đi qua tấm biển của ta hai lượt, đo bằng tổng, thì trần là $7\cdot7=49$. Tấm biển của cả hai nhịp có hai hàng $9$, $0$ và $32$, $25$, tổng cột lớn nhất là $41$. Cú đẩy tệ nhất của nhịp đầu cho câu trả lời $(3;4)$, mà $(3;4)$ không phải là cú đẩy tệ nhất cho nhịp sau. Vì thế dưới trần vẫn còn khoảng trống.
 
 Người kỹ sư đọc con số này như sau: một cái rung nhẹ ở lối vào thì đến lối ra, trong trường hợp xấu nhất, lớn bằng chừng nào. Nếu mỗi mặt số có thể sai $0{,}01$ thì sau tấm biển này sai nhiều nhất $0{,}09$.
 
 ## Một cỡ không thuộc cây thước nào
 
-Cũng có thể đo tấm biển mà không cần đẩy. Bình phương mọi con số, cộng lại rồi lấy căn, coi cả tấm biển như một mũi tên dài. Ta được $\sqrt{9+0+16+25}=\sqrt{50}\approx7{,}07$. Số này gọi là **chuẩn Frobenius**, tính rất nhanh và có đủ ba nết tốt. Khi hai tấm biển nối nhau, chuẩn này cũng giữ đúng quy tắc nhân ở trên.
+Cũng có thể đo tấm biển mà không cần đẩy. Bình phương mọi con số, cộng lại rồi lấy căn, coi cả tấm biển như một mũi tên dài. Ta được $\sqrt{9+0+16+25}=\sqrt{50}\approx7{,}07$. Số này gọi là **chuẩn Frobenius**, tính rất nhanh và có đủ ba nết tốt.
 
-Nhưng sau lưng con số ấy chẳng có cây thước nào cho cú đẩy, và có một cách để nhận ra. Tấm biển chẳng làm gì cả, với hai hàng $1$, $0$ và $0$, $1$, trả lại nguyên vẹn mọi cú đẩy. Vậy câu trả lời lớn nhất cho một cú đẩy cỡ $1$ phải là $1$, dù đo bằng thước nào. Chuẩn Frobenius lại nói $\sqrt2$. Với độ dài thì đây là một cái trần an toàn: căn của $50$ nhỉnh hơn căn của $45$ một chút, và không bao giờ thấp hơn.
+Nhưng sau lưng con số ấy chẳng có cây thước nào cho cú đẩy, và có một cách để nhận ra. Tấm biển chẳng làm gì cả, với hai hàng $1$, $0$ và $0$, $1$, trả lại nguyên vẹn mọi cú đẩy. Vậy câu trả lời lớn nhất cho một cú đẩy cỡ $1$ phải là $1$, dù đo bằng thước nào. Chuẩn Frobenius lại nói $\sqrt2$.
+
+Với độ dài thì đây là một cái trần an toàn. Mỗi số của câu trả lời là tích vô hướng của một hàng với cú đẩy. Khi cú đẩy dài $1$, tích ấy không vượt quá độ dài của hàng. Vậy bình phương độ dài của câu trả lời nhiều nhất là $9+41=50$, tức là tổng bình phương của mọi số trên tấm biển. Dùng lý lẽ ấy cho từng cột của một tấm biển thứ hai, ta thấy chuẩn Frobenius cũng giữ đúng quy tắc cho hai tấm biển nối nhau.
 
 Còn số lớn nhất trên tấm biển, con số Oliver đã đem mũ ra cược? Cách đo ấy cũng đủ ba nết. Đến khi hai tấm biển nối nhau thì hỏng: tấm biển gồm bốn số $1$ có số lớn nhất là $1$, dùng hai lượt lại ra số $2$, lớn hơn $1\cdot1$.
 
 ## Ba cây thước có bao giờ trái nhau?
 
-Chúng cho những con số khác nhau. Nhưng hãy nhìn lại Hình 2: hình thoi nằm trong đường tròn, đường tròn nằm trong hình vuông, và một hình thoi to gấp đôi thì chứa trọn hình vuông. Vậy tổng của hai số ít nhất bằng số lớn nhất, và nhiều nhất bằng hai lần số lớn nhất. Có $n$ mặt số thì nhiều nhất là $n$ lần.
+Chúng cho những con số khác nhau. Nhưng hãy nhìn lại Hình 2: hình thoi nằm trong đường tròn, đường tròn nằm trong hình vuông, và một hình thoi to gấp đôi thì chứa trọn hình vuông. Vậy khi bỏ hết dấu trừ, tổng của hai số ít nhất bằng số lớn nhất, và nhiều nhất bằng hai lần số lớn nhất. Có $n$ mặt số thì nhiều nhất là $n$ lần.
 
 $$\lVert\mathbf x\rVert_\infty\le\lVert\mathbf x\rVert_2\le\lVert\mathbf x\rVert_1\le n\,\lVert\mathbf x\rVert_\infty$$
 
-Thế nên nếu một dãy cú đẩy tắt dần theo một cây thước thì cũng tắt dần theo cả ba, nghĩa là từng con số một đều tiến về $0$. Với hai chuẩn bất kỳ cũng vậy, miễn là số mặt số hữu hạn. (Chứng minh cho mọi chuẩn cần một chút giải tích, bạn sẽ gặp trong Chương 1 của tập N2.) Khi có vô hạn mặt số thì điều này không còn đúng. Cú đẩy đặt $n$ mặt số ở mức $\frac1n$ luôn có tổng bằng $1$, vậy mà số lớn nhất của nó cứ tụt dần về $0$.
+Thế nên nếu một dãy cú đẩy tắt dần theo một cây thước thì cũng tắt dần theo cả ba, nghĩa là từng con số một đều tiến về $0$. Với hai chuẩn bất kỳ cũng vậy, miễn là chỉ có hữu hạn mặt số. Điều này ta tạm tin. Chứng minh cần một chút giải tích và nằm trong Math 3.0, bộ giáo trình làm nền cho các truyện này, ở mục 1.3 của tập về giải tích nhiều biến. Khi có vô hạn mặt số thì ba cây thước không còn đồng ý với nhau nữa. Cú đẩy đặt $n$ mặt số ở mức $\frac1n$ luôn có tổng bằng $1$, vậy mà số lớn nhất của nó cứ tụt dần về $0$.
 
-Vậy cứ chọn cây thước nào làm cho việc tính dễ nhất. Chỉ có một điều không được phép, và đó là điều cả ba tờ thông báo đã phạm: viết con số ra mà giấu tên cây thước.
+Vậy cứ chọn cây thước nào làm cho việc tính dễ nhất, nhưng phải ghi tên cây thước bên cạnh con số. Cả ba tờ thông báo đều quên việc ấy.
 
 ## Con đường đã đi
 
@@ -127,16 +129,16 @@ Vậy cứ chọn cây thước nào làm cho việc tính dễ nhất. Chỉ c�
 **Ba tờ thông báo**
 
 | Người đầu cộng hết, ghi ngay:
-|     "Ồn không quá bảy, tôi này đã đo."
+|     "Ồn không quá bảy, phòng này đã đo."
 | Người hai tìm số thật to,
 |     Dán ngay số chín, dặn dò người ta.
 | Người ba đo độ dài ra
 |     Được hơn sáu rưỡi, thế là cãi nhau.
 |
 | Ba con số ấy, trước sau,
-|     Số nào cũng đúng, chỉ đau một điều:
-| Tên cây thước giấu đã nhiều
-|     Năm nay, đến bữa cuối chiều mới khai.
+|     Số nào cũng đúng, vì đâu cãi hoài?
+| Chẳng ai hỏi thước của ai,
+|     Giấu tên cây thước, cãi dài bao năm.
 :::
 
 Trước khi mọi người rời cửa, bà Dunmirra đẩy tấm biển thêm một cái rồi nhắm mắt lại. Căn phòng này dội tiếng. Câu trả lời bay đến bức tường cuối phòng, bật về, và lại đi vào tấm biển như một cú đẩy mới. Alice nhìn số $7$, số $9$ và số $6{,}71$. Con số nào cũng bảo rằng cú đẩy có thể lớn lên. Vậy nhịp nào cú đẩy cũng lớn lên sao?
@@ -179,6 +181,6 @@ Giá trị lớn nhất trong định nghĩa luôn đạt được. Khi số chi
 
 ## Ghi chú lịch sử
 
-**Một lý thuyết từ quán cà phê.** Không gian vector có chuẩn là nhân vật chính của cuốn "Théorie des opérations linéaires" do Stefan Banach viết, in năm 1932. Một không gian như thế mà không có lỗ hổng, tức là đầy đủ, ngày nay mang tên ông. Banach thích làm việc trong các quán cà phê ở Lwów, vì tiếng ồn và âm nhạc không làm ông rối trí. Stanisław Ulam nhớ lại những buổi ngồi ở quán Scotland: họ bàn những bài toán vừa có người nêu ra, và nhiều khi mấy tiếng sau vẫn chưa thấy lời giải. Hôm sau Banach thường hiện ra với vài tờ giấy nhỏ, trên đó là dàn ý của một chứng minh.
+**Một lý thuyết từ quán cà phê.** Không gian định chuẩn, tức là không gian vector có một chuẩn, là nhân vật chính của cuốn "Théorie des opérations linéaires" do Stefan Banach viết, in năm 1932. Một không gian như thế mà không có lỗ hổng, tức là đầy đủ, ngày nay mang tên ông. Banach thích làm việc trong các quán cà phê ở Lwów, vì tiếng ồn và âm nhạc không làm ông rối trí. Stanisław Ulam nhớ lại những buổi ngồi ở quán Scotland: họ bàn những bài toán vừa có người nêu ra, và nhiều khi mấy tiếng sau vẫn chưa thấy lời giải. Hôm sau Banach thường hiện ra với vài tờ giấy nhỏ, trên đó là dàn ý của một chứng minh.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Stefan Banach", MacTutor History of Mathematics, Đại học St Andrews.*

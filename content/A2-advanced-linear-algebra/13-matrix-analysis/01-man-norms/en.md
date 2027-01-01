@@ -51,7 +51,7 @@ The largest number on the plate is only the largest thing one dial can do to one
 
 $$\lVert A\rVert=\text{the largest }\lVert A\mathbf x\rVert\text{ among all }\mathbf x\text{ with }\lVert\mathbf x\rVert=1$$
 
-Each ruler has its own worst push. We visit them one by one.
+Each ruler has its own worst push.
 
 ## The worst push for each ruler
 
@@ -79,45 +79,47 @@ and the third notice was right too, to the hundredth.
 | Length | about $(0.71,\ 0.71)$ | about $(2.12,\ 6.36)$ | about 6.71 |
 | Largest entry | $(1,1)$ | $(3,9)$ | 9 |
 
-So the three had not quarrelled about the machine at all. They had pushed different pushes and laid different rulers on the answers. Dunmirra opened one eye, took a pencil, and wrote under each notice the name of its ruler. It took her four words and ended an argument of eleven years.
+So the three had not quarrelled about the machine at all. They had pushed different pushes and laid different rulers on the answers. Dunmirra opened one eye, took a pencil, and wrote under each notice the name of its ruler.
 
-The first two recipes work for every plate, with any number of dials, and for the same reasons. The third has a longer name. The square of the length of $A\mathbf x$ is $\mathbf x^{\mathsf T}A^{\mathsf T}A\,\mathbf x$, and its largest value on the circle is the largest eigenvalue of the symmetric matrix $A^{\mathsf T}A$, which tale 13.5 will show. Here that matrix has the rows $25$, $20$ and $20$, $25$, and the eigenvalues $45$ and $5$. The root of the largest one is the largest singular value $\sigma_1$ of the plate, the longest half axis of the ellipse in Figure 4.
+The first two recipes work for every plate, with any number of dials, and for the same reasons. The third has a longer name. The square of the length of $A\mathbf x$ is $\mathbf x^{\mathsf T}A^{\mathsf T}A\,\mathbf x$, and its largest value on the circle is the largest eigenvalue of the symmetric matrix $A^{\mathsf T}A$, which tale 13.5 will show. Here that matrix has the rows $25$, $20$ and $20$, $25$, and the eigenvalues $45$ and $5$. The root of the largest one is the largest singular value $\sigma_1$ of the plate. In the middle part of Figure 4 the answers fill an ellipse, and $\sigma_1$ is its longest half axis.
 
 ![Figure 5. How to read the first two sizes from the plate: add down the columns, or add along the rows, without minus signs, and take the largest.](figs/05-en.svg)
 
 ## What the worst push is good for
 
-Why would anybody want to know the worst? Because it is a promise about all the others. Any push is a push of size $1$ made longer or shorter, and a plate that gets a push three times as strong answers three times as loudly. So for every push, once the ruler is chosen,
+Why would anybody want to know the worst? Because it is a promise about all the others. Any push is a push of size $1$ made longer or shorter, except the push that does nothing, whose answer has the size $0$. And a plate that gets a push three times as strong answers three times as loudly. So for every push, once the ruler is chosen,
 
 $$\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert$$
 
-With the largest entry, the push $(2,-1)$ has size $2$, so nobody needs to try it to know that the answer has at most the size $9\cdot2=18$. In truth it is $(6,3)$, with size $6$. The promise is seldom so tight as at the worst push. It is a ceiling and not a forecast.
+With the largest entry, the push $(2,-1)$ has size $2$, so nobody needs to try it to know that the answer has at most the size $9\cdot2=18$. In truth it is $(6,3)$, with size $6$. So the promise can be far from the truth, but never below it.
 
-It also works for two plates in a row. The first enlarges a push at most $\lVert B\rVert$ times, and the second enlarges what comes out at most $\lVert A\rVert$ times. So
+It also works for two plates in a row. In the product $AB$ the plate $B$ works first and enlarges a push at most $\lVert B\rVert$ times. Then $A$ enlarges what comes out at most $\lVert A\rVert$ times. So
 
 $$\lVert AB\rVert\le\lVert A\rVert\,\lVert B\rVert$$
 
-Send the push through our plate two times, and the promise for the sum is $7\cdot7=49$. The plate of both beats together has the rows $9$, $0$ and $32$, $25$, and its largest column sum is $41$. The worst push of the first beat does not come out in the worst direction for the second, so there is room under the ceiling.
+Send the push through our plate two times, and the promise for the sum is $7\cdot7=49$. The plate of both beats together has the rows $9$, $0$ and $32$, $25$, and its largest column sum is $41$. The worst push of the first beat comes out as $(3,4)$, and this is not the worst push for the second beat. So there is room under the ceiling.
 
 This is what an engineer reads from the number: how much a small tremble at the entrance can be at the exit, in the worst case. If $0.01$ may be wrong in each dial, then after this plate at most $0.09$ is wrong.
 
 ## A size that belongs to no ruler
 
-One can also measure a plate without pushing it. Square all its entries, add, and take the root, as if the plate were one long arrow. This gives $\sqrt{9+0+16+25}=\sqrt{50}\approx7.07$. It is called the **Frobenius norm**, it is quick to calculate, and it has the three habits. It even obeys the rule for two plates in a row.
+One can also measure a plate without pushing it. Square all its entries, add, and take the root, as if the plate were one long arrow. This gives $\sqrt{9+0+16+25}=\sqrt{50}\approx7.07$. It is called the **Frobenius norm**, it is quick to calculate, and it has the three habits.
 
-But no ruler for pushes stands behind it, and here is how one can tell. The plate that does nothing, with the rows $1$, $0$ and $0$, $1$, gives back each push as it is. A largest answer to a push of size $1$ must then be $1$, whatever the ruler. The Frobenius norm says $\sqrt2$. For the length it is a safe upper bound: the root of $50$ is a little more than the root of $45$, and it is never less.
+But no ruler for pushes stands behind it, and here is how one can tell. The plate that does nothing, with the rows $1$, $0$ and $0$, $1$, gives back each push as it is. A largest answer to a push of size $1$ must then be $1$, whatever the ruler. The Frobenius norm says $\sqrt2$.
+
+For the length it is a safe upper bound. Each entry of the answer is the dot product of a row with the push. If the push has length $1$, this is at most the length of the row. So the square of the length of the answer is at most $9+41=50$, the squares of all entries added. The same argument, used for each column of a second plate, shows that the Frobenius norm obeys the rule for two plates in a row.
 
 And the largest entry of the plate, on which Oliver had put his hat? It has the three habits as well. It fails at two plates in a row: the plate with four ones has the largest entry $1$, and used two times it has the entry $2$, which is more than $1\cdot1$.
 
 ## Do the three rulers ever quarrel?
 
-They give different numbers. But look at Figure 2 again: the diamond lies in the circle, the circle lies in the square, and a diamond twice as large would hold the whole square. So the sum of two entries is at least the largest entry and at most two times the largest entry. With $n$ dials it is at most $n$ times.
+They give different numbers. But look at Figure 2 again: the diamond lies in the circle, the circle lies in the square, and a diamond twice as large would hold the whole square. So the sizes of the two entries, added, give at least the largest size and at most two times the largest size. With $n$ dials it is at most $n$ times.
 
 $$\lVert\mathbf x\rVert_\infty\le\lVert\mathbf x\rVert_2\le\lVert\mathbf x\rVert_1\le n\,\lVert\mathbf x\rVert_\infty$$
 
-So if a row of pushes dies away for one ruler, it dies away for all three, and that means that each single entry goes to $0$. This is true for any two norms, as long as the number of dials is finite. (The proof for all norms needs a little analysis, and N2 has it in Chapter 1.) With endlessly many dials it is no longer true. A push that sets $n$ dials to $\frac1n$ has the sum $1$ for each $n$, and its largest entry sinks to $0$.
+So if a row of pushes dies away for one ruler, it dies away for all three, and that means that each single entry goes to $0$. Any two norms agree in this way about what dies away, as long as the number of dials is finite. We take this on trust. The proof needs a little analysis, and it stands in the Math 3.0 handbook, the textbook behind these tales, in section 1.3 of the volume on multivariable calculus. With endlessly many dials the three rulers no longer agree. A push that sets $n$ dials to $\frac1n$ has the sum $1$ for each $n$, and its largest entry sinks to $0$.
 
-So one may choose the ruler that makes the work easy. Only one thing is forbidden, and it is the thing that the three notices did: to write down a number and keep quiet about the ruler.
+So one may choose the ruler that makes the work easy, but one must write its name beside the number. The three notices had not done that.
 
 ## The road so far
 
@@ -126,9 +128,9 @@ So one may choose the ruler that makes the work easy. Only one thing is forbidde
 ::: {.verse}
 **Three Notices**
 
-| The first man added, line by line,
+| One added down each column's line
 |     And wrote a seven on the door.
-| The second, for the largest, nine,
+| The next took rows and came to nine
 |     And would not hear of less or more.
 |
 | The third man took the length instead
@@ -136,7 +138,7 @@ So one may choose the ruler that makes the work easy. Only one thing is forbidde
 | "They cannot all be right," they said.
 |     They could. But no one thought to show
 |
-| Which ruler he had in his hand,
+| Which ruler each held in his hand,
 |     Which chalky shape he walked around.
 | So name it. Then we understand
 |     The curious number that you found.

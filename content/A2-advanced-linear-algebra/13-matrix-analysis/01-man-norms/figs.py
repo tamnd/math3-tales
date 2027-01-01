@@ -14,7 +14,7 @@ TEXT = {
               ('Add and look', 'columns or rows'), ('A ceiling', 'for every push'), ('Two in a row', 'the ceilings multiply')],
         titles=['Two planes. The push (1, 0) goes to (3, 4), and the push (0, 1) goes to (0, 5)',
                 'A diamond in a circle in a square. All three go through (1, 0) and (0, 1)',
-                'A wave between 2.24 and 6.71. It is highest at 45 and 225 degrees',
+                'A wave under the ceiling 6.71. It touches the ceiling at 45 and 225 degrees',
                 'Three shapes made by the plate from the diamond, the circle and the square. An orange arrow goes to (3, 4), to (2.12, 6.36) and to (3, 9)',
                 'The plate two times. The columns add up to 7 and 5, the rows to 3 and 9',
                 'Six steps: ruler, pushes of size 1, worst push, columns or rows, ceiling, two in a row']),
@@ -24,10 +24,10 @@ TEXT = {
         ceiling='trần', length='độ dài câu trả lời', angle='hướng của cú đẩy, tính bằng độ',
         down=['cộng dọc theo cột', 'cộng ngang theo hàng'], largest='lớn nhất:',
         road=[('Một cây thước', 'có đủ ba nết tốt'), ('Cú đẩy cỡ 1', 'thoi, tròn, vuông'), ('Cú đẩy tệ nhất', 'câu trả lời to nhất'),
-              ('Cộng rồi nhìn', 'theo cột hoặc hàng'), ('Cái trần', 'cho mọi cú đẩy'), ('Hai tấm nối nhau', 'nhân hai cái trần')],
+              ('Cộng, lấy số to nhất', 'theo cột hoặc hàng'), ('Cái trần', 'cho mọi cú đẩy'), ('Hai tấm nối nhau', 'nhân hai cái trần')],
         titles=['Hai mặt phẳng. Cú đẩy (1; 0) cho (3; 4), cú đẩy (0; 1) cho (0; 5)',
                 'Hình thoi nằm trong đường tròn, đường tròn nằm trong hình vuông. Cả ba đi qua (1; 0) và (0; 1)',
-                'Một đường sóng giữa 2,24 và 6,71, cao nhất ở 45 độ và 225 độ',
+                'Một đường sóng dưới cái trần 6,71, chạm trần ở 45 độ và 225 độ',
                 'Ba hình mà tấm biển tạo ra từ hình thoi, đường tròn và hình vuông. Mũi tên cam chỉ tới (3; 4), (2,12; 6,36) và (3; 9)',
                 'Tấm biển vẽ hai lần. Hai cột có tổng 7 và 5, hai hàng có tổng 3 và 9',
                 'Sáu bước: cây thước, cú đẩy cỡ 1, cú đẩy tệ nhất, cột hoặc hàng, cái trần, hai tấm nối nhau']),
@@ -97,7 +97,7 @@ def wave(t, num):
     for a in (45, 225):
         s.dot(x0 + a * u, y0 - g(a) * v, ORANGE, 7)
     s.text(x0 + 135 * u, y0 - top * v - 10, f"{t['ceiling']} {num(top, 2)}", size=16, bold=True)
-    s.text(x0 + 135 * u, y0 - g(135) * v + 22, num(g(135), 2), size=15)
+
     s.text(x0 - 46, 22, t['length'], at='start', size=15)
     s.text(x0 + 180 * u, y0 + 48, t['angle'], size=15)
     return s
