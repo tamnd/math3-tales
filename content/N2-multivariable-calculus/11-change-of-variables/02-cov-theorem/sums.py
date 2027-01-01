@@ -69,6 +69,13 @@ if __name__ == '__main__':
         assert TRUE - boards(n) == F(2, 3) * s ** 2
     assert [round(float(TRUE - boards(n)), 3) for n in (1, 2, 4, 10)] == [.667, .167, .042, .007]
     assert round(float(boards(10)), 2) == 10.66 and round(float(TRUE), 2) == 10.67
+    # the strips of the bent field, and the four sickles between a mesh and its corners: the four-sided figure has the area of the box
+    assert 3 * 2 + F(3, 16) * moment(0, 2, 2) == F(13, 2) and 5 * 2 - F(5, 16) * moment(2, 4, 2) == F(25, 6) and F(13, 2) + F(25, 6) == TRUE
+    for a, b, s in ((F(1), F(0), F(1, 4)), (F(7, 4), F(3, 4), F(1, 4)), (F(5, 4), F(1, 4), F(1, 2))):
+        q = [place(a, b), place(a + s, b), place(a + s, b + s), place(a, b + s)]
+        four = sum(q[i][0] * q[(i + 1) % 4][1] - q[(i + 1) % 4][0] * q[i][1] for i in range(4)) / 2
+        assert four == factor(a + s / 2, b + s / 2) * s ** 2
+        assert mesh(a, b, s) - four == ((a + s) - a + (b + s) - b) * s ** 3 / 3 == F(2, 3) * s ** 4
     # snow of depth y/10: on the paper 8 (u^3 v + u v^3), and in slices on the ice
     snow = 8 * (moment(1, 2, 3) * moment(0, 1, 1) + moment(1, 2, 1) * moment(0, 1, 3)) / 10
     ice = ((4 * moment(0, 4, 1) - moment(0, 4, 3) / 16) - (moment(0, 2, 1) - moment(0, 2, 3) / 4) - (moment(2, 4, 3) / 4 - moment(2, 4, 1))) / 10

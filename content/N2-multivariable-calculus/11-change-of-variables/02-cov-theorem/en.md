@@ -26,9 +26,11 @@ The field goes from $u=1$ to $u=2$ and from $v=0$ to $v=1$. On the paper it is a
 | C | 2 | 1 | 3 | 4 |
 | D | 1 | 1 | 0 | 2 |
 
-![Figure 1. Sixteen small squares on the paper and the sixteen meshes that they become on the ice. All squares are equal, and the meshes are not.](figs/01-en.svg)
+The flags on the edges were not enough to see what happens inside. So Alice also drew the lines between them. A piece between two neighbouring lines of each kind is called a **mesh**, as in a fishing net.
 
-Yesterday each square of the paper had the same factor, whether it lay here or there. Today the mesh at B was large and the mesh at A was small, and Alice's one determinant was of no use. "Then we take the factor in the middle," Oliver proposed, "and hope that the others are fair to it." But what is the factor in the middle, if each mesh is crooked?
+![Figure 1. Sixteen equal small squares on the paper and the sixteen meshes that they become on the ice. The largest mesh, at C, is coloured.](figs/01-en.svg)
+
+Yesterday each square of the paper had the same factor, whether it lay here or there. Today the mesh at C was large and the mesh at A was small, and Alice's one determinant was of no use. "Then we take the factor in the middle," Oliver proposed, "and hope that the rest evens out." But what is the factor in the middle, if each mesh is crooked?
 
 ## Almost a leaning box
 
@@ -64,21 +66,25 @@ Oliver's proposal can now be tested. The factor in the middle is $10$, the squar
 | 16 | 10.625 | 10.667 | 0.042 |
 | 100 | 10.66 | 10.667 | 0.007 |
 
-Where does the true area come from? It can be found without any net, with the knife of Chapter 10: cut the bent field into thin strips from west to east and add their lengths. This gives $\frac{32}3$, about $10.667$.
+Where does the true area come from? It can be found without any net, with the knife of Chapter 10: cut the bent field into thin strips from west to east. In the east the strip at the height $y$ ends at $4-\frac{y^2}{16}$, on the side with $u=2$. In the west it begins at $1-\frac{y^2}4$ as far up as D, and at $\frac{y^2}4-1$ above it. So the strips have the lengths $3+\frac{3y^2}{16}$ and $5-\frac{5y^2}{16}$, and
 
-But why does the gap close? It is not enough that each mistake is small, because there are more and more of them. One has to compare the mistake with the mesh. In this net a mesh over a square with side $s$ is larger than its leaning box by exactly $\frac23s^4$, wherever it lies. There are $\frac1{s^2}$ squares, so all mistakes together are
+$$\int_0^2\Bigl(3+\frac{3y^2}{16}\Bigr)dy+\int_2^4\Bigl(5-\frac{5y^2}{16}\Bigr)dy=\frac{13}2+\frac{25}6$$
+
+which is $\frac{32}3$, about $10.667$.
+
+But why does the gap close? It is not enough that each mistake is small, because there are more and more of them. One has to compare the mistake with the mesh. Join the four corners of a mesh by straight lines. This four-sided figure has exactly the area of the leaning box. The mesh differs from it only by four thin sickles, one at each bent side. The sickle at a side with the number $u$ has the area $\frac13us^3$. On the outer side it is added, and on the inner side, where $u$ is smaller by $s$, it is taken away. What stays is $\frac13s^4$. The two sides with $v$ leave the same. So each mesh is larger than its box by $\frac23s^4$, wherever it lies. There are $\frac1{s^2}$ squares, so all mistakes together are
 
 $$\frac1{s^2}\cdot\frac23s^4=\frac23s^2$$
 
-With $s=\frac12$ this is $\frac23\cdot\frac14\approx0.167$, as in the table. If the side is halved, there are four times as many mistakes, but each of them is sixteen times smaller. That is why the sum goes away.
+With $s=\frac12$ this is $\frac23\cdot\frac14\approx0.167$, as in the table. If the side is halved, there are four times as many mistakes, but each of them is sixteen times smaller. That is why the sum of the mistakes goes to $0$.
 
-For other nets the mistake has no formula as neat as this one. But if the four slopes of the net change without jumps, then near each spot the net looks like its leaning box, and the mistake is only a small share of the mesh, a share that shrinks to $0$ for all meshes at the same time. Small shares of all meshes together are a small share of the whole field. The careful proof of this is in Section 11.2 of the handbook, and we take it on trust here.
+For other nets the mistake has no formula as neat as this one. But if the four slopes of the net change without jumps, then near each spot the net looks like its leaning box, and the mistake is only a small share of the mesh, a share that shrinks to $0$ for all meshes at the same time. Small shares of all meshes together are a small share of the whole field. The careful proof of this is in the handbook that belongs to this volume, in Section 11.2, and we take it on trust here.
 
 What remains is an integral. The sum of all factors, each times its little piece of paper, is the area on the ice. If something lies on the ice, for example snow, multiply by its depth at the place where the piece of paper lands. On the bent field the snow was $\frac y{10}$ metres deep, so nothing in the south and $40$ centimetres at C. With $y=2uv$ Alice got
 
 $$\int_0^1\!\int_1^2\frac{2uv}{10}\cdot(4u^2+4v^2)\,du\,dv=1.8$$
 
-that is $1.8$ cubic metres of snow. (Multiplied out, it is $\frac45$ of the integral of $u^3v+uv^3$, and this is $\frac{15}4\cdot\frac12+\frac32\cdot\frac14=\frac94$.) The four bent sides did not trouble her at all. On the paper all limits are straight. This is the **change of variables theorem**, the rule of the book: go to the paper, take each depth at its place, and multiply by the size of the Jacobian determinant there.
+that is $1.8$ cubic metres of snow. She had multiplied out first. This gives $\frac45$ of $u^3v+uv^3$. The integral of $u^3v$ is $\frac{15}4\cdot\frac12$, that of $uv^3$ is $\frac32\cdot\frac14$, together they are $\frac94$, and $\frac45$ of this is $1.8$. The bent sides gave her no trouble, because on the paper all limits are straight. This is the **change of variables theorem**, the rule of the book: go to the paper, take each depth at its place, and multiply by the size of the Jacobian determinant there.
 
 ## The bill
 
@@ -104,13 +110,13 @@ as it must be. But Oliver had gone round twice with his broom, and being an hone
 |
 | He wrote both rounds upon the bill,
 |     Each round with equal pride.
-| The ice had one pond, round and still,
-|     And one pond's room inside.
+| But just one pond, all round and still,
+|     Lay on the ice outside.
 :::
 
 ![Figure 6. On the paper the second round is a second rectangle. On the ice it falls on the same pond.](figs/06-en.svg)
 
-On the paper the two rounds lie side by side, and each of them is honest paper. On the ice they lie on top of each other. The sum over the paper counts a place as often as the net meets it. And nothing in the determinant gives a warning: it is $r$, and it is larger than $0$ at each place outside the middle, on the first round as on the second. A determinant that is not $0$ promises that the net does not fold near this spot. It does not promise that the net never comes back. So the rule needs one more word, and there it was in the book, with a coffee stain on it: *once*. Each place inside the field must belong to exactly one pair of numbers.
+On the paper the two rounds lie side by side. On the ice they lie on top of each other. The sum over the paper counts a place as often as the net meets it. And nothing in the determinant gives a warning: it is $r$, and it is larger than $0$ at each place outside the middle, on the first round as on the second. A determinant that is not $0$ promises that the net does not fold near this spot. It does not promise that the net never comes back. So the rule needs one more word, and there it was in the book, with a coffee stain on it: *once*. Each place inside the field must belong to exactly one pair of numbers.
 
 Only inside? If one is strict, the single round is at fault too. The turn $0$ and the turn $2\pi$ are the same ray, so each place on this ray is met twice. And at the distance $0$ all turns fall on the one place in the middle, where the factor is $0$.
 
@@ -144,7 +150,7 @@ How to read the signs: $\Phi$, the Greek letter Phi, is the net. It takes a poin
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Factor at a spot | The large mesh at B and the small one at A | Know how much ice a piece of paper stands for |
+| Factor at a spot | The large mesh at C and the small one at A | Know how much ice a piece of paper stands for |
 | Jacobian determinant | The leaning box under the crooked mesh | Calculate the factor from four slopes |
 | Sum of the mistakes | Four times as many, sixteen times smaller | See why boxes are enough |
 | Once | Oliver's second round | Do not count a place twice |
@@ -154,11 +160,11 @@ How to read the signs: $\Phi$, the Greek letter Phi, is the net. It takes a poin
 ## Think about it
 
 1. In one direction, take the rule $x=u^2$ for $u$ from $-1$ to $1$. The factor is the size of the slope, $\lvert2u\rvert$. What does the sum over the paper give, how long is the piece of ice, and what went wrong?
-2. In the net $x=u^2-v^2$, $y=2uv$, what does the factor $4u^2+4v^2$ do at $u=v=0$? Name two points on the paper that land on the same place of the ice. Why did this do no harm in our field?
+2. In the net $x=u^2-v^2$, $y=2uv$, what does the factor $4u^2+4v^2$ do at $u=v=0$? Which points on the paper land on the same place of the ice? Why did this do no harm in our field?
 3. Oliver sweeps the pond once, but only the part that is more than $5$ metres from the middle. What is the fair bill?
 
 ::: {.answers}
-**Answers.** 1. The sum is $\int_{-1}^1\lvert2u\rvert\,du=2$, but $x$ only goes from $0$ to $1$, so the length is $1$. The places between $0$ and $1$ are met twice, by $u$ and by $-u$. 2. It is $0$ there. The points $(u,v)$ and $(-u,-v)$ always land on the same place, for example $(1,0)$ and $(-1,0)$ on $(1,0)$. Our field had only $u$ from $1$ to $2$, so of each such pair it holds at most one. 3. The distance goes from $5$ to $10$, so the integral is $2\pi\cdot\frac{100-25}2=75\pi$, about $236$ square metres. One can also take the small pond from the large one: $100\pi-25\pi$.
+**Answers.** 1. The sum is $\int_{-1}^1\lvert2u\rvert\,du=2$, but $x$ only goes from $0$ to $1$, so the length is $1$. The places between $0$ and $1$ are met twice, by $u$ and by $-u$. 2. It is $0$ there. The points $(u,v)$ and $(-u,-v)$ land on the same place, for example $(1,0)$ and $(-1,0)$ on $(1,0)$. No other points do: one can check that $u^2+v^2=\sqrt{x^2+y^2}$, so the place tells us $u^2$ and $v^2$, and only the signs are open. Since $uv=\frac y2$ is known too, either both signs change or none. Our field had only $u$ from $1$ to $2$, so of each such pair it holds at most one. 3. The distance goes from $5$ to $10$, so the integral is $2\pi\cdot\frac{100-25}2=75\pi$, about $236$ square metres. One can also take the small pond from the large one: $100\pi-25\pi$.
 :::
 
 ## History notes

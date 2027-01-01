@@ -9,7 +9,7 @@ TEXT = {
     'en': dict(
         paper='on the paper', ice='on the ice', metre='metres', mesh='the mesh', box='the leaning box',
         boxes=['1 box', '4 boxes', '16 boxes'], sums=['sum 10', 'sum 10.5', 'sum 10.625'],
-        step='step 1 m', turn='turn 1/4', way='way 8 · 1/4 = 2 m', far='r = 8 m', middle='middle',
+        step='step 1 m', turn='turn 1/4', way='way 8 · 1/4 = 2 m', far='r = 8 m', middle='middle', pond='the pond',
         rounds=['first round', 'second round'], twice='twice the same pond', r='r', t='t',
         ray='this ray is met twice', centre='the middle', sides=['t = 0', 't = 2π', 'r = 0'],
         road=[('A bent net', 'the meshes are unequal'), ('Four slopes', 'at one place'), ('A leaning box', 'determinant = factor'),
@@ -19,23 +19,23 @@ TEXT = {
                 'Sixteen squares with the numbers from 5.125 to 17.125, which grow to the upper right corner',
                 'Three pictures of the same bent field, covered with one leaning box, with four, and with sixteen',
                 'Two rings and two rays from the middle of the pond cut out a mesh with a step of one metre outwards and two metres along the ring',
-                'On the left two rectangles side by side, the first and the second round. Two arrows lead from them to one and the same pond on the right',
+                'On the left two rectangles side by side, the first and the second round. Two arrows lead from them to two equal discs, which lie one above the other over the same pond',
                 'On the left a rectangle with three marked sides. On the right a pond with one marked ray and a marked middle',
                 'Six steps: a bent net, four slopes, a leaning box, add the boxes, watch that each place is met once, watch the edge']),
     'vi': dict(
         paper='trên giấy', ice='trên mặt băng', metre='mét', mesh='mắt lưới', box='cái hộp nghiêng',
         boxes=['1 hộp', '4 hộp', '16 hộp'], sums=['tổng 10', 'tổng 10,5', 'tổng 10,625'],
-        step='bước 1 m', turn='góc quay 1/4', way='dài 8 · 1/4 = 2 m', far='r = 8 m', middle='giữa ao',
+        step='bước 1 m', turn='góc quay 1/4', way='dài 8 · 1/4 = 2 m', far='r = 8 m', middle='giữa ao', pond='cái ao',
         rounds=['vòng đầu', 'vòng thứ hai'], twice='hai lần cùng một cái ao', r='r', t='t',
-        ray='tia này bị gặp hai lần', centre='điểm giữa ao', sides=['t = 0', 't = 2π', 'r = 0'],
+        ray='tia này được tính hai lần', centre='điểm giữa ao', sides=['t = 0', 't = 2π', 'r = 0'],
         road=[('Tấm lưới cong', 'mắt to, mắt nhỏ'), ('Bốn độ dốc', 'tại một chỗ'), ('Cái hộp nghiêng', 'định thức là hệ số'),
-              ('Cộng các hộp', 'chỗ sai mất dần'), ('Canh chừng: một lần', 'không đi vòng thứ hai'), ('Canh chừng: mép', 'được gặp lại chỗ cũ')],
+              ('Cộng các hộp', 'chỗ sai mất dần'), ('Canh chừng: một lần', 'không đi vòng thứ hai'), ('Canh chừng: mép', 'mép trùng nhau không sao')],
         titles=['Bên trái là một ô vuông trên giấy chia thành mười sáu ô bằng nhau. Bên phải là khoảnh băng cạnh cong chia thành mười sáu mắt lưới cong, càng sang phải càng to',
                 'Một mắt lưới cong quanh chỗ (2; 3/2), đè lên đó là cái hộp nghiêng có hai cạnh là hai mũi tên, một mũi tên chếch lên bên phải, một mũi tên chếch lên bên trái',
                 'Mười sáu ô vuông mang các số từ 5,125 đến 17,125, lớn dần về góc trên bên phải',
                 'Ba hình vẽ cùng một khoảnh băng cong, phủ bằng một hộp nghiêng, bốn hộp và mười sáu hộp',
                 'Hai vòng tròn và hai tia từ giữa ao cắt ra một mắt lưới, bước ra ngoài một mét, dọc theo vòng tròn hai mét',
-                'Bên trái là hai hình chữ nhật cạnh nhau, vòng đầu và vòng thứ hai. Hai mũi tên dẫn từ đó tới cùng một cái ao ở bên phải',
+                'Bên trái là hai hình chữ nhật cạnh nhau, vòng đầu và vòng thứ hai. Hai mũi tên dẫn từ đó tới hai hình tròn bằng nhau, chồng lên nhau phía trên cùng một cái ao',
                 'Bên trái là hình chữ nhật có ba cạnh được tô đậm. Bên phải là cái ao có một tia được tô đậm và điểm giữa được đánh dấu',
                 'Sáu bước: tấm lưới cong, bốn độ dốc, cái hộp nghiêng, cộng các hộp, canh chừng mỗi chỗ chỉ một lần, canh chừng cái mép']),
 }
@@ -64,13 +64,13 @@ def first(t, num):
     for i in range(4):
         for j in range(4):
             x, y = pp(1 + i / 4, (j + 1) / 4)
-            s.rect(x, y, 27.5, 27.5, ORANGE if (i, j) == (3, 0) else SAND, INK, 1.2, 0, .5 if (i, j) == (3, 0) else 1)
+            s.rect(x, y, 27.5, 27.5, ORANGE if (i, j) == (3, 3) else SAND, INK, 1.2, 0, .5 if (i, j) == (3, 3) else 1)
     for (u, v), name, dx, dy in zip(CORNERS, 'ABCD', (-12, 14, 14, -12), (-6, -6, -4, -4), strict=True):
         s.text(pp(u, v)[0] + dx, pp(u, v)[1] + dy, name, bold=True)
     s.text(pp(1.5, 0)[0], 386, t['paper'], bold=True)
     pi_ = s.plane(380, 330, 66, (0, 4), (0, 4), names=('x', 'y'))
     s.poly([pi_(*q) for q in edge(1, 0, 1)], MELT)
-    s.poly([pi_(*q) for q in edge(1.75, 0, .25)], ORANGE, opacity=.6)
+    s.poly([pi_(*q) for q in edge(1.75, .75, .25)], ORANGE, opacity=.6)
     for k in range(5):
         s.curve([pi_(*q) for q in walk(1 + k / 4, 0, 1 + k / 4, 1)], INK, 2.4 if k in (0, 4) else 1.2)
         s.curve([pi_(*q) for q in walk(1, k / 4, 2, k / 4)], INK, 2.4 if k in (0, 4) else 1.2)
@@ -173,19 +173,19 @@ def two_rounds(t, num):
     s.text(50 + 2 * wide + 22, 232, 't', size=16)
     s.text(40, 76, num(POND), GREY, at='end', size=15)
     s.text(40, 52, 'r', at='end', size=16)
-    cx, cy, r = 560, 160, 105
-    s.dot(cx, cy, MELT, r)
-    s.ring(cx, cy, r, r, INK, 2, '')
-    s.dot(cx, cy, INK, 4)
-    s.ring(cx, cy, r * .62, r * .62, BLUE, 3, '')
-    s.ring(cx, cy, r * .8, r * .8, ORANGE, 3, '')
-    s.path('M120 62C160 6 420 6 486 66', stroke=BLUE, width=3)
-    s.poly([(494, 74), (479, 69), (488, 59)], BLUE)
-    s.path('M260 244C300 300 420 300 484 254', stroke=ORANGE, width=3)
-    s.poly([(493, 247), (487, 262), (477, 252)], ORANGE)
+    cx, rx, ry = 570, 105, 32
+    for x in (cx - rx, cx + rx):
+        s.line(x, 66, x, 232, GREY, 1.5, '5 5')
+    for y, fill, opacity in ((232, MELT, 1), (149, BLUE, .4), (66, ORANGE, .4)):
+        s.add(f'<ellipse cx="{cx}" cy="{y}" rx="{rx}" ry="{ry}" fill="{fill}" fill-opacity="{opacity}" stroke="{INK}" stroke-width="2"/>')
+    for y, name in ((66, t['rounds'][1]), (149, t['rounds'][0]), (232, t['pond'])):
+        s.text(cx, y + 6, name, bold=True, size=16)
+    s.arrow(330, 100, 456, 76, ORANGE, 3)
+    s.path('M120 242C150 292 370 292 448 166', stroke=BLUE, width=3)
+    s.poly([(456, 153), (456, 171), (441, 163)], BLUE)
     s.text(190, 312, t['paper'], bold=True)
-    s.text(cx, 296, t['ice'], bold=True)
-    s.text(cx, 318, t['twice'], size=15)
+    s.text(cx, 290, t['ice'], bold=True)
+    s.text(cx, 312, t['twice'], size=15)
     return s
 
 
