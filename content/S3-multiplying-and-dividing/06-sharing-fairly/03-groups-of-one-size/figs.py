@@ -149,7 +149,7 @@ def draw(lang, t, num):
         s.add(f'<circle cx="{84 + 92 * i}" cy="250" r="38" fill="#f6f1e4" stroke="{INK}" stroke-width="2.4"/><circle cx="{84 + 92 * i}" cy="250" r="30" fill="#cdbfa4" stroke="{DARK}" stroke-width="1.6"/>')
     for i, (a, b) in enumerate(left[:EGGS - THREE]):
         s.add(bean(a + 340, b, (i * 53) % 90 - 45))
-    s.add(f'<ellipse cx="430" cy="248" rx="58" ry="38" fill="#fff" fill-opacity=".6"/>', bean(402, 250, 20), bean(432, 236, -30), bean(458, 256, 10))
+    s.add('<ellipse cx="430" cy="248" rx="58" ry="38" fill="#fff" fill-opacity=".6"/>', bean(402, 250, 20), bean(432, 236, -30), bean(458, 256, 10))
     s.save('07', lang, t['home'])
 
 

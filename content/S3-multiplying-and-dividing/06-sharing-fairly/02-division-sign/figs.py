@@ -3,7 +3,7 @@
 The sign is in TEXT, because English writes ÷ and Vietnamese writes a colon.
 """
 import kit
-from landing import CREAM, DARK, INK, RUST, WOOD, bucket
+from landing import CREAM, DARK, INK, RUST, bucket
 from market import RIBBONS, STRAW, basket, cloth, egg, hall, hooks, market_goose, table
 from sheet import Sheet, both
 

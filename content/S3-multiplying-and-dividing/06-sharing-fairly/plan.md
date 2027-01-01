@@ -28,7 +28,7 @@ Each tale has its own machine: two attempts and then the rounds (6.1), a note th
 
 - 6.1: the heap; handfuls of 7, 6, 4, 3; after the move 4, 6, 4, 6; the middle of a round; three rounds; five rounds as rows; breakfast; home.
 - 6.2: the heap and the hooks; the note 6 ÷ 18; eighteen things in a row; the note above the real things; the note 18 ÷ 6 above the same things; three in each; six threes back in the straw; home.
-- 6.3: two tables with 15 eggs; Alice's three baskets; Oliver's five baskets; the goose at both tables; one block of 15 cut in rows and in columns; the baker; home.
+- 6.3: two tables with 15 eggs; Alice's three baskets; Oliver's five baskets; the goose at both tables; one block of 15 cut in rows and in columns; Rufus calls once more; home.
 - 6.4: the goose on the tray; one column and the label; five fives; the tray without the goose; the goose across the tray; the card with three numbers; the egg in the nest; home.
 - 6.5: one basket; eight bags; no egg; the empty hooks; the empty bags; home.
 

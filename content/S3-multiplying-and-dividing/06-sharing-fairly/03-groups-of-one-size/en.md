@@ -1,7 +1,7 @@
 ---
 title: Alice Has Three, Oliver Has Five
 form: 2
-quote: "I called it out loud and clear. Then I laid an egg, and I think that was the more important news."
+quote: "He called his order out loud and clear. But I had just laid an egg, and that was the more important news."
 by: "A white hen"
 ---
 
