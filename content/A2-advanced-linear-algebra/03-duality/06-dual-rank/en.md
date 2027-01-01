@@ -11,7 +11,7 @@ by: "Evening report of the Dark Works"
 
 He nodded. There is always an echo in the deep halls. He called "one" again to be on the safe side, and it came back again, in a much deeper voice. Only when he asked whether there was somebody there did the echo answer that it was working and would like to be left in peace.
 
-The plate of a machine hangs in a hole in the wall, so that both sides can be seen. In front of it stood Oliver, who counts what the handles can do. Behind it stood the meter reader, who counts what the gauges bring home. Neither knew about the other. Both had to say how much there is in the same six numbers, and both had found one.
+The plate of a machine hangs in a hole in the wall, so that both sides can be seen. In front of it stood Oliver, who counts what the handles can do. Behind it stood the meter reader, who counts what the gauges bring home. Neither knew about the other. Both had to say how many independent things the same six numbers tell, and both had found one.
 
 Was that luck?
 
@@ -25,7 +25,7 @@ Oliver reads columns. The column of a handle says where the pointers go when thi
 
 The meter reader reads rows. In the last tale we saw that each row is a gauge that has come home from its pointer. The first pointer comes home as $x+2y+z$, the second as $2x+4y+2z$, and that is only twice the first. So he has one gauge that says something new. The number of independent rows is the **row rank**, and here it is 1 too.
 
-![Figure 1. One plate, two ways to count. In front, Oliver sees three columns. Behind, the meter reader sees two rows.](figs/01-en.svg)
+![Figure 1. One plate, drawn twice, as each of them counts it. In front, Oliver sees three columns. Behind, the meter reader sees two rows.](figs/01-en.svg)
 
 ## It should not agree
 
@@ -35,7 +35,7 @@ It sounds sensible. Columns and rows are different things. They have different l
 
 $$A_2=\begin{pmatrix}1&1&0\\0&1&1\end{pmatrix},\qquad A_3=\begin{pmatrix}1&0&2\\0&1&3\\1&1&5\end{pmatrix}$$
 
-In $A_2$ the middle column is the sum of the two others, and that leaves 2. The two rows have nothing to do with each other, and that is also 2. In $A_3$ the last column is twice the first plus three times the second. The last row is simply the sum of the two others. The reasons are quite different, but one column falls away on the one side and one row on the other.
+In $A_2$ the middle column is the sum of the two others, and that leaves 2. The two rows have nothing to do with each other, and that is also 2. In $A_3$ the last column is twice the first plus three times the second. The last row is simply the sum of the two others. So in $A_3$ one column falls away in front and one row behind, for quite different reasons.
 
 | Plate | In front, columns | Behind, rows |
 |---|---|---|
@@ -53,7 +53,11 @@ Let the machine $T$ have $m$ pointers, and let Oliver have counted $r$ independe
 
 Now the gauges at the exit start on their way home. They form the dual space $W^{*}$, which has dimension $m$. Some of them come home as nothing. We know which ones: those that show 0 at all places which can be reached, that is, the annihilator of the image. By the rule of the room and its list, their dimension is $m$ less the size of the room, so $m-r$. This is the first subtraction.
 
-The second one is the rule that holds for every linear map, and so for $T'$ too: what arrives has the dimension of what set out, less the dimension of what was lost on the way. So
+For the second one we need a rule that holds for every linear map. What set out is as large as what was lost and what arrived together:
+
+$$\dim W^{*}=\dim\ker T'+\dim\operatorname{im}T'$$
+
+On the left stands $m$, and the lost part is $m-r$. So for the part that arrived there remains
 
 $$\operatorname{rank}T'=m-(m-r)=r$$
 
@@ -68,8 +72,8 @@ In $A$ the gauge $2p-q$ is lost, for $2(x+2y+z)-(2x+4y+2z)=0$. In $A_3$, with a 
 
 | You count the columns, I the rows,
 | A wall is in between,
-| And neither of us ever knows
-| What the other one has seen.
+| And one side of it never shows
+| What other eyes have seen.
 |
 | But when the evening comes, we call
 | Our numbers through the stone,
@@ -85,7 +89,7 @@ $$\begin{pmatrix}1&1&0\\0&1&1\\1&0&1\end{pmatrix}$$
 
 With ordinary numbers it has rank 3. But on the clock with two hours, where $1+1=0$, the first two rows add up to $(1\ \ 0\ \ 1)$, the third row. There the rank is 2. The columns do the same: with $1+1=0$ the first two add up to the third. Whoever changes the clock changes both counts together.
 
-Only one thing must be finite, the number of dimensions. On the endless shelf the rule for lost gauges still holds, but a subtraction of endless numbers says nothing. One can prove that there even the machine that changes nothing has more independent gauges behind the wall than independent directions in front.
+Only one thing must be finite, the number of dimensions. On the endless shelf the rule for lost gauges still holds, but a subtraction of endless numbers says nothing. Take the machine that changes nothing. In front its independent directions are the rods, and one can number them: 1, 2, 3 and so on. Behind the wall wait the gauges of the shelf, and so many of them are independent that no such numbering reaches them all. That is known, but we take it on trust here.
 
 ## Can it still be read afterwards?
 
@@ -103,7 +107,7 @@ So there is a test. A gauge can be read at the exit exactly when it shows 0 at a
 
 $$\operatorname{im}T'=(\ker T)^0$$
 
-That each row and each mixture of rows is on this list, we have just seen. That nothing else is on it, we get by counting. With $n$ handles the kernel has dimension $n-r$, and its list has dimension $n-(n-r)=r$. The mixtures of the rows have dimension $r$ too. A space that lies inside another one of the same finite dimension fills it.
+We have just seen that each row and each mixture of rows is on this list. Is there anything else on it? No, and counting is enough to see it. With $n$ handles the kernel has dimension $n-r$, and its list has dimension $n-(n-r)=r$. The mixtures of the rows have dimension $r$ too. A space that lies inside another one of the same finite dimension fills it.
 
 ## Number Eight from both sides
 
@@ -111,19 +115,19 @@ Number Eight is a machine with eight dials, and one beat of it makes from the ei
 
 ![Figure 3. The plate of Number Eight. The empty cells hold 0. Columns 1 and 4 are empty, and so are rows 3 and 4.](figs/03-en.svg)
 
-Oliver, in front, finds the columns 1 and 4 empty. What dials 1 and 4 showed before is forgotten after one beat. The six other columns are independent, for no two of them have a number in the same place, except 7 and 8, and these two are not multiples of each other. So he calls six.
+Oliver, in front, finds the columns 1 and 4 empty. What dials 1 and 4 showed before is forgotten after one beat. The six other columns are independent, for no two of them have a number in the same row, except 7 and 8, and these two are not multiples of each other. So he calls six.
 
-Behind the wall the meter reader waits for the gauges. The new dial 1 comes home as the old dial 2, the new dial 2 as the old dial 3. The new dials 3 and 4 come home as nothing, because after a beat both of them show 0 whatever has been before. Dials 5 and 6 come home as $-d_6$ and $d_5$, dials 7 and 8 as $-d_8$ and $d_7-d_8$. That is six as well. Two are lost on each side, but not the same two: 1 and 4 in front, 3 and 4 behind.
+Behind the wall the meter reader waits for the gauges. Let $d_5$ stand for the number that the old dial 5 showed, and so on. The new dials 1 and 2 come home as $d_2$ and $d_3$. The new dials 3 and 4 come home as nothing, because after a beat both of them show 0 whatever has been before. Dials 5 and 6 come home as $-d_6$ and $d_5$, dials 7 and 8 as $-d_8$ and $d_7-d_8$. That is six as well.
 
-They stayed there for four beats and called after each one. Both said 6, 5, 4, 4.
+They stayed there for four beats and called after each one. Both said 6, 5, 4, 4. After the second beat dial 2 shows 0 too, because it took over the 0 of dial 3, and after the third beat dial 1 as well. Dials 5 to 8 forget nothing, because one can always calculate their old numbers from the new ones, and so four remain for ever.
 
 ![Figure 4. The rank after 0, 1, 2, 3 and 4 beats, called from the front and from behind. After the third beat it stays at 4.](figs/04-en.svg)
 
 ## Forty gauges, two handles
 
-The machine with the two handles from the first evening has forty gauges on the wall. If one writes them below each other, they make a plate with 40 rows and 2 columns. From two columns one can't get more than rank 2. So among the forty rows at most two are independent. Two good gauges say everything, and the 38 others only repeat it in other words.
+The machine with the two handles from the first evening has forty gauges on the wall. If one writes them below each other, they make a plate with 40 rows and 2 columns. From two columns one can't get more than rank 2. So among the forty rows at most two are independent. Two well-chosen gauges say everything, and the 38 others are mixtures of them.
 
-They don't hang there for nothing. If gauge 7 one day shows something else than the mixture that it must be, then it is broken, and one knows it without opening it.
+They don't hang there for nothing. Gauge 7, say, must always show a certain mixture of the two chosen ones. If one day it doesn't, then one of the three is broken. Which one? One asks the other gauges. If all of them still fit the two chosen ones, then it is gauge 7.
 
 The same fact helps to store large tables. A plate of rank 1 is one column times one row. Our first plate is $(1,2)$, written upright, times $(1\ \ 2\ \ 1)$. A table for 1,000 shops and 365 days has 365,000 numbers. If its rank is 1, then a column of 1,000 numbers and a row of 365 are enough, together 1,365. Real tables are only nearly of this kind. But often a few such pairs come close to them, and many programs use this to guess what is missing in a table.
 
@@ -152,11 +156,11 @@ On the way to the stairs the light went out, and they felt their way along a hig
 >
 > **Image of the dual map.** For the same $T$, $\operatorname{im}T'=(\ker T)^0$. The equation is also true without the condition on the dimension.
 >
-> **Row rank and column rank.** For each matrix $A$ over a field $F$, the space of all mixtures of the rows and the space of all mixtures of the columns have the same dimension. It is the rank of $A$.
+> **Row rank and column rank.** For each matrix $A$ over a field $F$, the row space (all mixtures of the rows) and the column space (all mixtures of the columns) have the same dimension. It is the rank of $A$.
 >
 > **Test.** A row $a$ is a mixture of the rows of $A$ exactly when $ax=0$ for each column $x$ with $Ax=0$.
 
-$\operatorname{rank}T$ is read "rank of T". For the matrix $A$ of $T$, the columns of $A$ describe the image of $T$, and the rows describe the image of $T'$. That is why the two counts are one theorem.
+$\operatorname{rank}T$ is read "rank of T". For the matrix $A$ of $T$, the columns of $A$ describe the image of $T$, and the rows describe the image of $T'$. So the statement about rows and columns is the first statement, said about a table.
 
 ## Alice's notebook
 
@@ -181,6 +185,6 @@ $\operatorname{rank}T$ is read "rank of T". For the matrix $A$ of $T$, the colum
 
 ## History notes
 
-**A rank without rows or columns.** The word is due to Georg Frobenius. In 1879 he used the German word *Rang* in a paper on differential equations. He had no belts and no gauges. He looked at the small determinants which one can cut out of a table, and the rank is the size of the largest one that is not 0. In our first plate each determinant of two rows is 0, for example $1\cdot4-2\cdot2$, so its rank is 1. The definition does not have to choose a side, because a determinant stays the same when its table is tipped over. In English the word is found in a book by Bromwich of 1906, perhaps also a few years earlier.
+**A rank that takes no side.** The word is due to Georg Frobenius. In 1879 he used the German word *Rang* in a paper on differential equations. He had no belts and no gauges. He looked at the small determinants which one can cut out of a table, and the rank is the size of the largest one that is not 0. In our first plate each determinant of two rows is 0, for example $1\cdot4-2\cdot2$, so its rank is 1. The definition does not have to choose a side, because a determinant stays the same when its table is tipped over. In English the word is found in a book by Bromwich of 1906, perhaps also a few years earlier.
 
 *Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter R.*

@@ -9,34 +9,36 @@ TEXT = {
         front='in front: columns', behind='behind: rows', same='(1, 2), (2, 4), (1, 2): one direction', twice='the second is twice the first',
         lost='lost', home='come home', gauges='independent gauges at the exit, m', plates=['plate A', 'plate A₂', 'plate A₃'],
         old='old dials 1 to 8', new='new dials', beats='beats', rank='rank', row='row', column='column',
-        road=[('Two counts', 'columns and rows'), ('Reasons differ', 'the numbers agree'), ('Two subtractions', 'm − (m − r) = r'),
-              ('Each field', 'both change together'), ('Forgotten push', 'a test for gauges'), ('Number Eight', '6 in front, 6 behind')],
+        road=[('Two counts', '(1, 2) and (1, 2, 1): 1 = 1'), ('Reasons differ', 'plate A₃: 2 and 2'), ('Two subtractions', 'm − (m − r) = r'),
+              ('Each field', '1 + 1 = 0: rank 2, not 3'), ('Forgotten push', 'x − z shows 0, x − y 2'), ('Number Eight', 'both sides: 6, 5, 4, 4')],
         titles=['A wall between two copies of the plate 1 2 1, 2 4 2. In front Oliver with coloured columns, behind it the meter reader with coloured rows',
                 'Three bars: of 2 gauges 1 is lost and 1 comes home, of 2 none is lost, of 3 one is lost and 2 come home',
                 'The plate of Number Eight with eight rows and columns. Ones and minus ones in seven cells, columns 1 and 4 and rows 3 and 4 empty',
                 'Pairs of bars of the heights 8, 6, 5, 4 and 4 for the beats 0 to 4',
                 'The column 1, 2 on the left and the row 1, 2, 1 on top make the plate 1 2 1, 2 4 2',
-                'Six steps: two counts, reasons differ, two subtractions, each field, forgotten push, Number Eight']),
+                'Six steps with an example each: two counts, reasons differ, two subtractions, each field, forgotten push, Number Eight']),
     'vi': dict(
         front='phía trước: cột', behind='phía sau: hàng', same='(1; 2), (2; 4), (1; 2): một hướng', twice='hàng hai gấp đôi hàng một',
         lost='mất', home='về nhà', gauges='số đồng hồ độc lập ở lối ra, m', plates=['biển A', 'biển A₂', 'biển A₃'],
         old='mặt số cũ 1 đến 8', new='mặt số mới', beats='số nhịp', rank='hạng', row='hàng', column='cột',
-        road=[('Hai lần đếm', 'cột và hàng'), ('Lý do khác nhau', 'con số như nhau'), ('Hai phép trừ', 'm − (m − r) = r'),
-              ('Trường nào cũng thế', 'đổi cùng lúc'), ('Cú đẩy bị quên', 'phép thử đồng hồ'), ('Số Tám', 'trước 6, sau 6')],
+        road=[('Hai lần đếm', '(1; 2) và (1; 2; 1): 1 = 1'), ('Lý do khác nhau', 'biển A₃: 2 và 2'), ('Hai phép trừ', 'm − (m − r) = r'),
+              ('Trường nào cũng thế', '1 + 1 = 0: hạng 3 còn 2'), ('Cú đẩy bị quên', 'x − z chỉ 0, x − y chỉ 2'), ('Số Tám', 'hai phía: 6, 5, 4, 4')],
         titles=['Bức tường nằm giữa hai bản của tấm biển 1 2 1, 2 4 2. Phía trước là Oliver với các cột tô màu, phía sau là bác ghi số với các hàng tô màu',
                 'Ba thanh: trong 2 đồng hồ mất 1 và về 1, trong 2 không mất chiếc nào, trong 3 mất 1 và về 2',
                 'Tấm biển của Số Tám có tám hàng tám cột. Bảy ô ghi số 1 hoặc trừ 1, cột 1, cột 4 và hàng 3, hàng 4 trống',
                 'Các cặp cột cao 8, 6, 5, 4 và 4 cho các nhịp 0 đến 4',
                 'Cột 1, 2 bên trái và hàng 1, 2, 1 phía trên làm ra tấm biển 1 2 1, 2 4 2',
-                'Sáu bước: hai lần đếm, lý do khác nhau, hai phép trừ, trường nào cũng thế, cú đẩy bị quên, Số Tám']),
+                'Sáu bước, mỗi bước một ví dụ: hai lần đếm, lý do khác nhau, hai phép trừ, trường nào cũng thế, cú đẩy bị quên, Số Tám']),
 }
 
 
 def wall(t, num):
     s = Sheet(700, 340)
     s.line(20, 322, 680, 322, GREY, 2)
-    for k in range(10):
-        s.rect(340, 20 + 30.2 * k, 20, 30.2, SAND, INK, 1.2)
+    for k in range(15):                                  # bricks, each row moved by half a brick
+        y, h = 22 + 20 * k, 20
+        for x, w in ((332, 36),) if k % 2 else ((332, 18), (350, 18)):
+            s.rect(x, y, w, h, SAND, GREY, 1.2)
     for x, title, line, fill in ((75, 'front', 'same', lambda i, j: (ORANGE, .28)), (445, 'behind', 'twice', lambda i, j: (BLUE, .22))):
         s.text(x + 89, 34, t[title], bold=True)
         rows = [[num(a) for a in row] for row in ONE]

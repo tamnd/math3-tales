@@ -12,27 +12,27 @@ TEXT = {
     'en': dict(
         x='place', h='height', promise='degree 2 at most', who=['Alice', 'Oliver', 'the professor'], area='area',
         stretched=['1 · l₀', '2 · l₁', '5 · l₂'], total='sum', hill='hill', pit='pit', lamp='lamp number', amount='amount',
-        road=[('The promise', 'degree 2 at most'), ('Three lamps', 'dimension 3, 2, 1, 0'), ('Own curves', '1 here, 0 there'),
-              ('Area', 'it is a gauge too'), ('One, four, one', "Simpson's rule"), ('Long walls', 'many short pieces')],
+        road=[('The promise', 'p(x) = ax² + bx + c'), ('Three lamps', 'dimension 3, 2, 1, 0'), ('Own curves', 'x(2 − x) shows 0, 1, 0'),
+              ('Area', 'under x(2 − x): 4/3'), ('One, four, one', '(1 + 4 · 2 + 5) / 3 = 14/3'), ('Long walls', '2 pieces: error 1/16')],
         titles=['A dark wall with three lit strips of the heights 1, 2 and 5. Alice, Oliver and the professor stand at the strips',
                 'Three curves through the points (0, 1), (1, 2) and (2, 5). One is drawn thick, the two others go up and down between the points',
                 "Three panels with the lookouts' curves. Each is 1 at one of the places 0, 1, 2 and 0 at the two others. The areas are 1/3, 4/3 and 1/3",
                 'The three stretched curves between 0 and 2 and their sum, which has the heights 1, 2 and 5',
                 'A curve which is 0 at 0, 1 and 2, with a hill between 0 and 1 and an equal pit between 1 and 2',
                 'Nine bars. The bars 3, 5 and 7 point down, the others up. The largest have the amount 0.74',
-                'Six steps: the promise, three lamps, own curves, area, one four one, long walls']),
+                'Six steps with an example each: the promise, three lamps, own curves, area, one four one, long walls']),
     'vi': dict(
-        x='chỗ', h='chiều cao', promise='bậc không quá 2', who=['Alice', 'Oliver', 'giáo sư'], area='diện tích',
+        x='vị trí', h='chiều cao', promise='bậc không quá 2', who=['Alice', 'Oliver', 'giáo sư'], area='diện tích',
         stretched=['1 · l₀', '2 · l₁', '5 · l₂'], total='tổng', hill='gò', pit='hố', lamp='đèn thứ', amount='phần',
-        road=[('Lời hứa', 'bậc không quá 2'), ('Ba ngọn đèn', 'số chiều 3, 2, 1, 0'), ('Đường cong riêng', 'ở đây 1, ở kia 0'),
-              ('Diện tích', 'cũng là một đồng hồ'), ('Một, bốn, một', 'quy tắc Simpson'), ('Tường dài', 'nhiều đoạn ngắn')],
+        road=[('Lời hứa', 'p(x) = ax² + bx + c'), ('Ba ngọn đèn', 'số chiều 3, 2, 1, 0'), ('Đường cong riêng', 'x(2 − x) cho 0, 1, 0'),
+              ('Diện tích', 'dưới x(2 − x): 4/3'), ('Một, bốn, một', '(1 + 4 · 2 + 5) / 3 = 14/3'), ('Tường dài', '2 đoạn: sai số còn 1/16')],
         titles=['Bức tường tối với ba dải sáng cao 1, 2 và 5. Alice, Oliver và giáo sư đứng cạnh ba dải sáng',
                 'Ba đường cong qua các điểm (0; 1), (1; 2) và (2; 5). Một đường vẽ đậm, hai đường kia lên xuống giữa các điểm',
                 'Ba ô với đường cong của ba người gác. Mỗi đường bằng 1 ở một trong các chỗ 0, 1, 2 và bằng 0 ở hai chỗ kia. Diện tích là 1/3, 4/3 và 1/3',
-                'Ba đường cong đã kéo giãn từ 0 đến 2 và tổng của chúng, cao 1, 2 và 5',
+                'Ba đường cong đã nhân lên từ 0 đến 2 và tổng của chúng, cao 1, 2 và 5',
                 'Một đường cong bằng 0 tại 0, 1 và 2, có gò giữa 0 và 1 và hố lớn bằng thế giữa 1 và 2',
                 'Chín cột. Các cột 3, 5 và 7 chúc xuống, các cột khác hướng lên. Cột lớn nhất là 0,74',
-                'Sáu bước: lời hứa, ba ngọn đèn, đường cong riêng, diện tích, một bốn một, tường dài']),
+                'Sáu bước, mỗi bước một ví dụ: lời hứa, ba ngọn đèn, đường cong riêng, diện tích, một bốn một, tường dài']),
 }
 
 
@@ -87,7 +87,11 @@ def three(t, num):
 
 def added(t, num):
     s = Sheet(700, 410)
-    p = s.plane(130, 340, 200, (0, 2), (0, 5), unit_y=58, names=(t['x'], t['h']), num=num)
+    p = s.plane(130, 340, 200, (0, 2), (0, 5), unit_y=58, names=(t['x'], t['h']), num=num, numbers=False)
+    for k in range(1, 6):
+        s.text(p(0, k)[0] - 12, p(0, k)[1] + 5, num(k), GREY, at='end', size=14)
+    for x, step in zip(LAMPS, (-10, 14, 0), strict=True):   # the green curve goes down left of 1
+        s.text(p(x, 0)[0] + step, 360, num(x), GREY, size=14)
     for c, h, colour, name, place in zip(OWN, HEIGHTS, COLOURS, t['stretched'], ((.52, .6), (.62, 2.0), (1.85, 2.6)), strict=True):
         s.curve(points(p, lambda x, c=c, h=h: h * value(c, x)), colour, 2.5)
         s.text(*p(*place), name, colour, bold=True)
@@ -110,7 +114,7 @@ def flat(t, num):
     s.curve(points(p, lambda x: value(FLAT, x)), INK, 3)
     for x in LAMPS:
         s.dot(*p(x, 0), INK, 6)
-        s.text(p(x, 0)[0] + (0 if x != 1 else -12), 156, num(x), GREY, size=15)
+        s.text(p(x, 0)[0] + (0, -12, 14)[x], 156, num(x), GREY, size=15)
     return s
 
 

@@ -1,19 +1,19 @@
 ---
 title: Three Lookouts
 form: 2
-quote: "Paint for the whole wall, please. I have seen it in three places and I feel I know it."
+quote: "Paint for the long wall, please. I have seen it in three places and I feel I know it."
 by: "Order slip, paint store"
 ---
 
 "Five," called Professor Abel in the dark, "and a bat."
 
-He was standing under the third lamp. Alice stood under the first one, Oliver under the second. The upper edge of the long wall is curved, and the boilerman wants the wall painted from one end to the other. But the lights were out. Only three lamps burned, and each of them lit a strip as wide as a hand. So each of the three called out how many ladders high the wall is at his own lamp. The meter reader wrote *1, 2, 5, bat*.
+He was standing under the third lamp. Alice stood under the first one, Oliver under the second. The upper edge of the long wall is curved, and the boilerman wants the wall painted from the first lamp to the third. But most of the lamps in the hall were out. Only these three burned, and each of them lit a strip as wide as a hand. So each of the three called out how many ladders high the wall is at his own lamp. The meter reader wrote *1, 2, 5, bat*.
 
 Then he filled in the order slip for the paint. He did not ask for a fourth lamp, and he did not wait for the light. How can he know how much wall there is in the dark?
 
 ## What the builder promised
 
-We count along the wall in pieces of ten steps. The lamps hang at $x=0$, $x=1$ and $x=2$, and the wall ends at the third lamp. The height $p(x)$ we count in ladders. So we know $p(0)=1$, $p(1)=2$, $p(2)=5$.
+We count along the wall in pieces of ten steps. The lamps hang at $x=0$, $x=1$ and $x=2$. Behind the third lamp the wall goes on, but there the coal store begins, and nobody paints a wall there. The height $p(x)$ we count in ladders. So we know $p(0)=1$, $p(1)=2$, $p(2)=5$.
 
 ![Figure 1. Three lamps, three lit strips, three heights. Everything else is dark.](figs/01-en.svg)
 
@@ -34,7 +34,7 @@ A lamp is a gauge. It takes a curve and shows one number, the height at its plac
 | $x=0$ and $x=1$ | $a\,x(x-1)$ | 1 |
 | all three | only $0$ | 0 |
 
-Each lamp takes one dimension away. A gauge that is not nailed can take no more than that, because it shows only one number. In the third row, $x(x-1)$ has the height 2 at the third lamp, so there $a$ must be 0, and nothing is left.
+Each lamp takes one dimension away. A gauge that is not nailed can take no more than that, because it shows only one number. So the curves for which one such gauge shows 0 always form a subspace with one dimension less than the whole space. It is called a **hyperplane**. For the lamp at $x=0$ it is the second row, $ax^2+bx$. A gauge that shows twice as much has the same hyperplane. In the third row, $x(x-1)$ has the height 2 at the third lamp, so there $a$ must be 0, and nothing is left.
 
 Now let two curves of the promised kind have the same three heights. Their difference shows 0 at all three lamps, so it is 0. So there is at most one such curve. But is there one? And how does one find it without trying?
 
@@ -46,39 +46,43 @@ $$l_0=\frac{(x-1)(x-2)}{2},\qquad l_1=x(2-x),\qquad l_2=\frac{x(x-1)}{2}$$
 
 ![Figure 3. Each lookout has a curve of his own. It is 1 at his lamp and 0 at the two others.](figs/03-en.svg)
 
-These three are a basis of the curves of degree 2 at most, and the lamps are its dual basis. One calls it the **Lagrange basis**. With it the wall needs no trying any more. Each lookout stretches his curve by the height that he sees, and the three curves are added:
+None of the three is a mixture of the two others, for it is 1 at its own lamp, and there the two others are 0. So they are three independent curves in a space of dimension 3, and that makes a basis. The lamps are its dual basis. One calls it the **Lagrange basis**. With it the wall needs no trying any more. Each lookout stretches his curve by the height that he sees, and the three curves are added:
 
 $$p=1\cdot l_0+2\cdot l_1+5\cdot l_2=x^2+1$$
 
-At Alice's lamp only Alice's curve counts, because the two others are 0 there, and so on. That is why the sum has the right heights. If one multiplies it out, the terms with $x$ cancel, and $x^2+1$ remains. At 0, 1, 2 it has the heights 1, 2, 5.
+At Alice's lamp only Alice's curve counts, because the two others are 0 there. At the other lamps it is the same, so the sum has the right heights. If one multiplies it out, the terms with $x$ cancel, and $x^2+1$ remains. At 0, 1, 2 it has the heights 1, 2, 5.
 
 ![Figure 4. The three stretched curves and, thick, their sum: the edge of the wall.](figs/04-en.svg)
 
 It works with any number of lamps. Through $n+1$ heights at different places passes exactly one curve of degree $n$ at most, over every field.
 
-The professor had found a fourth lamp at $x=3$ and wanted to read it as well. He didn't need to. The height there can be calculated from the three others: $p(3)=p(0)-3p(1)+3p(2)=1-6+15=10$. Under the promise, the fourth gauge is a mixture of the first three. It takes no dimension away, because none is left.
+The professor had found a fourth lamp at $x=3$, in the coal store, and wanted to light it and read the height there as well. He didn't need to, for the plan goes on to there, and the edge is the same curve. What do the three curves of the lookouts show at 3? One puts in the number: $l_0(3)=1$, $l_1(3)=-3$, $l_2(3)=3$. So for each promised curve
+
+$$p(3)=1\cdot p(0)-3\cdot p(1)+3\cdot p(2),$$
+
+and for the wall this is $1-6+15=10$. The fourth lamp is a mixture of the first three. It takes no dimension away, because none is left.
 
 ::: {.verse}
 **The Lookouts**
 
-| I call the height above my head,
-| And mine is all I know.
-| What stands between us, no one said,
-| And yet we have it, row by row.
+| I call the height beneath my light,
+| The only one I see.
+| The rest of it is in the night,
+| And yet it's known to three.
 |
-| For each of us has got a curve
-| That bows at his own light
-| And lies down flat, to save its nerve,
-| Where others keep the night.
+| For each one keeps a curve in store:
+| It's one where he must stand,
+| And at the others' lamps, the floor
+| Is where it comes to land.
 :::
 
 ## How much paint?
 
-The area of the wall is a number for each curve, and areas add up. So the area is a gauge too. In the space of the promised curves the three lamps are a basis of all gauges. So the area *must* be a mixture of the three heights, with fixed amounts that do for every wall of this kind.
+The area of the wall is a number for each curve, and areas add up. So the area is a gauge too. In the space of the promised curves the three lamps are a basis of all gauges. So the area *must* be a mixture of the three heights, with fixed amounts that do for every wall of this kind. Such amounts are also called **weights**.
 
 Which amounts? "Fair shares," said Oliver. The wall is 2 pieces long and there are three lookouts, so each gets $\frac23$. That makes $\frac23(1+2+5)=\frac{16}{3}$.
 
-But we know better how to find the amounts of a mixture. One reads the gauge on the rods. Here this means that the amount of a lookout is the area under his own curve. Oliver's curve stands like a hill over the whole wall. The two others go below the floor for half of the way, and this part counts with a minus sign. The areas are $\frac13$, $\frac43$ and $\frac13$:
+But we know better how to find the amounts of a mixture. One reads the gauge on the rods. Here this means that the amount of a lookout is the area under his own curve. Oliver's curve stands like a hill over the whole length. The two others go below the floor for half of the way, and this part counts with a minus sign. The areas are $\frac13$, $\frac43$ and $\frac13$:
 
 $$\int_0^2p(x)\,dx=\frac{p(0)+4\,p(1)+p(2)}{3}$$
 
@@ -93,7 +97,7 @@ The area of $x^2+1$ from 0 to 2 is $\frac83+2=\frac{14}{3}$. So fair shares woul
 
 ## A present, and its end
 
-Three numbers know everything about curves of degree 2. For degree 3 they know too little. The curve $c(x)=x(x-1)(x-2)$ is 0 under each lamp, and so the lookouts never see it. But look at its area. From 0 to 1 it forms a hill of $\frac14$, and from 1 to 2 a pit of $\frac14$. Together this is 0, and that is exactly what the rule says. So the rule is right for degree 2, it is right for $c$, and by sums and multiples it is right for each curve of degree 3 at most. The lookouts do not know the curve any more, but they know its area.
+Three heights at different places fix a curve of degree 2. For degree 3 they are too few. The curve $c(x)=x(x-1)(x-2)$ is 0 under each lamp, and so the lookouts never see it. But look at its area. From 0 to 1 it forms a hill of $\frac14$, and from 1 to 2 a pit of $\frac14$. Together this is 0, and that is exactly what the rule says. Each curve of degree 3 is a multiple of $c$ plus a curve of degree 2 at most. The rule is right for both parts, and so it is right for the sum. The three heights no longer fix the curve, but they still give its area.
 
 ![Figure 5. The curve x(x − 1)(x − 2) is 0 under each lamp. Its hill and its pit are equally large.](figs/05-en.svg)
 
@@ -101,13 +105,12 @@ With degree 4 this is over. For $x^4$ the rule gives $\frac{0+4+16}{3}=\frac{20}
 
 ## More lamps?
 
-Then take more lamps, and the amounts for curves of a higher degree. With 4 to 8 lamps at equal distances that goes well. With 9 lamps something odd happens: some amounts are negative. If a lookout at the third lamp sees more wall, less paint is ordered.
+Then take more lamps on the same stretch from 0 to 2. The amounts are made as before: each lamp gets its own curve, now of a higher degree, and the area under it is the amount. With 4 to 8 lamps at equal distances that goes well. With 9 lamps some amounts are negative. These curves swing up and down between the lamps, and for the third lamp the parts below the floor are larger than those above it. If the lookout there sees a higher wall, less paint is ordered.
 
-![Figure 6. Nine lamps at equal distances, and the amount of each one. Three of them count with a minus sign.](figs/06-en.svg)
+![Figure 6. Nine lamps at equal distances from 0 to 2, and the amount of each one. Three of them count with a minus sign.](figs/06-en.svg)
 
-The formula is still exact for curves of degree 8 at most. But with 21 lamps one lookout already counts about 166 times and another one $-180$ times. If such a lookout is wrong by the breadth of a finger, the error on the slip is that of a whole house wall. So for long walls one takes the small rule and uses it piece by piece. For $x^4$, two pieces of half the length give $\frac{77}{12}$, and the error is only a sixteenth of what it was.
+The formula is still exact for curves of degree 8 at most. But with 21 lamps the height of one lookout is already multiplied by about 166 and that of another one by about $-180$, where a fair share would be less than 0.1. If such a lookout is wrong by the breadth of a finger, the error on the slip is that of a whole house wall. So for long walls one takes the small rule and uses it piece by piece. For $x^4$, two pieces of half the length give $\frac{77}{12}$, and the error is only a sixteenth of what it was.
 
-The area of a ship's hull at the water line has long been calculated in this way. One measures the breadth of the hull at places with equal distances, and Simpson's rule is used from piece to piece.
 
 ## The road so far
 
@@ -130,7 +133,7 @@ Now the chapter has all its gauges together, and there is a workshop where one c
 
 > **Hyperplanes.** A subspace $H$ of $V$ has codimension 1 exactly when it is the kernel of a functional $\varphi\ne0$. Two functionals, both not 0, have the same kernel exactly when one is a multiple of the other.
 >
-> **Conditions.** If $\dim V=n$ and $r$ of the functionals $\varphi_1,\dots,\varphi_m$ are independent, but never more than $r$, then the $v$ with $\varphi_1(v)=\dots=\varphi_m(v)=0$ form a subspace of dimension $n-r$.
+> **Conditions.** Let $\dim V=n$, and let $r$ be the largest number of independent functionals that one can choose from $\varphi_1,\dots,\varphi_m$. Then the $v$ with $\varphi_1(v)=\dots=\varphi_m(v)=0$ form a subspace of dimension $n-r$.
 >
 > **Interpolation.** Let $t_0,\dots,t_n$ be different elements of the field $F$. In the space of the polynomials of degree at most $n$, $l_i(x)=\prod_{k\ne i}\frac{x-t_k}{t_i-t_k}$ form a basis, and the values at $t_0,\dots,t_n$ are its dual basis. So $p=\sum_i p(t_i)\,l_i$ for each such $p$.
 >
@@ -165,6 +168,6 @@ The sign $\prod$ is for products what $\sum$ is for sums. Here one multiplies a 
 
 *Source: MacTutor History of Mathematics, "Thomas Simpson".*
 
-**A wedding with barrels.** In 1613 Johannes Kepler married for the second time. At the feast he saw how the wine merchant found the contents of a barrel: he pushed a rod through the bung-hole, aslant to the far edge, and read one single number. Kepler began to wonder how this could work, since barrels have different shapes. Two years later his book on the volumes of wine barrels was printed in Linz. He thought of the barrels as cut into very thin slices. This way of calculating was developed further by others, and it is one of the sources of the calculus of areas and volumes.
+**A wedding with barrels.** In 1613 Johannes Kepler married for the second time. At the feast he saw how the wine merchant found the contents of a barrel: he pushed a rod through the bung-hole, aslant to the far edge, and read one single number. Kepler began to wonder how this could work, since barrels have different shapes. Two years later his book on the volumes of wine barrels was printed in Linz. He thought of the barrels as cut into very thin slices. This way of calculating was developed further by others, and it is one of the sources of the calculus of areas and volumes. The rule of this tale needs only three cuts, at the two ends and in the middle. In the workshop it measures a bead in this way.
 
 *Source: MacTutor History of Mathematics, "Johannes Kepler".*

@@ -67,7 +67,7 @@ if __name__ == '__main__':
     # the paint
     assert WEIGHTS == [Q(1, 3), Q(4, 3), Q(1, 3)]
     assert sum(w * h for w, h in zip(WEIGHTS, HEIGHTS, strict=True)) == Q(14, 3) == area(WALL)
-    assert sum(Q(2, 3) * h for h in HEIGHTS) == Q(16, 3)
+    assert sum(Q(2, 3) * h for h in HEIGHTS) == Q(16, 3) and Q(2, 21) < Q(1, 10)
     # the curve that is 0 under each lamp
     assert times(times((0, 1), (-1, 1)), (-2, 1)) == FLAT and [value(FLAT, t) for t in LAMPS] == [0, 0, 0] and area(FLAT) == 0
     assert area(FLAT, 0, 1) == Q(1, 4) == -area(FLAT, 1, 2)
