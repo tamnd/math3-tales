@@ -41,35 +41,35 @@ With a whole cat for him, the graph would say fourteen. Without a cat it would s
 
 "A whole cat is for two," says Alice slowly. She looks at the boy. Then she looks at Ida's large scissors.
 
-![Ida has cut through one square. Which part is for the boy?](figs/05-en.svg)
+![Does the boy get the whole cat or half of it?](figs/05-en.svg)
 
 Half a picture is for one child. The boy takes the half on the left. It has one ear and one eye.
 
 "It can still see me," he says.
 
-Now all the rows fit on the sheet. After school a mother comes with her basket, and she counts the donkeys.
+Now all the rows fit on the sheet, and Ida writes a title above them. After school a mother comes with her basket, and she counts the donkeys.
 
 ![What will she say about the donkey?](figs/06-en.svg)
 
 "Only five children for the donkey?" she asks.
 
-Her daughter is one of the ten. But how can the mother know that? It is not written anywhere on the paper.
+There were ten. But how can the mother know that each donkey is for two? It is not written anywhere on the paper.
 
-So Ida writes a line under the graph.
+So Ida writes a sentence under the graph.
 
-![What does the line under the graph say?](figs/07-en.svg)
+![What does the sentence under the graph say?](figs/07-en.svg)
 
 *One picture, two children.* The mother puts two fingers on each donkey and counts again: two, four, six, eight, ten.
 
 ::: {.verse}
 **Two to a Donkey**
 
-| Two to a donkey, two and two,
+| Two to a donkey, two and two:
 | five are enough for all of you.
-| Two to a cat, and six cats go,
-| one child is left at the end of the row.
-| Cut through a picture, from ear to chin:
-| half is for one, and now all are in.
+| Two to a cat, and hand in hand,
+| only one boy is left to stand.
+| Snip goes the paper, straight and neat:
+| half of a cat, and the row's complete.
 :::
 
 Euclid, the cat of the school, sits down in front of the graph. He looks at the last cat for a long time.
@@ -95,7 +95,7 @@ In the picture there are seven spoons and four forks. The spoons need three piec
 
 > If one picture stands for two children, then half a picture stands for one child.
 
-The line that says what one picture stands for is called the **key** of the graph.
+The sentence that says what one picture stands for is called the **key** of the graph.
 
 ## Think about it
 

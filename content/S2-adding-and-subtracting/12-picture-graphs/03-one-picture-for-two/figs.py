@@ -8,8 +8,8 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
 from landing import CREAM, DARK, INK, WOOD
-from lane import guest, room
-from school import VOTES, animal, cat, graph, half_cat, key, sheet_of_paper, squares, voter
+from lane import room
+from school import SCISSORS, TITLE, VOTES, animal, cat, graph, half_cat, ida, key, pair, sheet_of_paper, squares, voter
 from sheet import Sheet, both
 
 ROOM = 7
@@ -19,14 +19,14 @@ assert VOTES['cat'] > ROOM and sum(PICTURES['cat']) == ROOM                     
 SPOONS, FORKS = 7, 4
 
 TEXT = {
-    'en': dict(full='A sheet with four rows of seven squares. The row of the cat is full. Six more cats in squares lie on the table', donkeys='Ten children stand in a row, and below them are five squares with donkeys', pairs='The ten children stand in pairs. Below each pair is one square with a donkey',
-               alone='Thirteen children who chose the cat. Six pairs have a square with a cat below them. The last child has an empty square', cut='Ida has cut a square with a cat down the middle. One half lies at the left and the other half at the right',
-               graph='The graph of the school: six cats and half a cat, five donkeys, three parrots, one snail. A woman with a basket counts the donkeys', key='The graph of the school, and under it a line: one picture is two children', key_short='The end of the row of cats, seen from near by. The cat Euclid sits in front of it and looks at the half cat',
-               home='Seven spoons and four forks, and beside them a sheet with two empty rows. Two round pieces of paper lie next to it'),
-    'vi': dict(full='Tờ giấy có bốn dãy, mỗi dãy bảy ô vuông. Dãy mèo đã đầy. Sáu ô vẽ mèo nữa còn nằm trên bàn', donkeys='Mười bạn đứng thành hàng, bên dưới có năm ô vuông vẽ lừa', pairs='Mười bạn đứng thành từng đôi. Dưới mỗi đôi có một ô vuông vẽ lừa',
-               alone='Mười ba bạn chọn mèo. Sáu đôi đã có ô vẽ mèo ở bên dưới. Bạn cuối cùng có một ô còn trống', cut='Cô Ida đã cắt đôi một ô vẽ mèo. Nửa bên trái và nửa bên phải nằm rời nhau',
-               graph='Biểu đồ của trường: sáu con mèo rưỡi, năm con lừa, ba con vẹt, một con ốc sên. Một bác xách làn đang đếm lừa', key='Biểu đồ của trường, bên dưới có một dòng: một hình là hai bạn', key_short='Đoạn cuối dãy mèo, nhìn thật gần. Mèo Euclid ngồi nhìn nửa con mèo trên giấy',
-               home='Bảy chiếc thìa và bốn chiếc nĩa, bên cạnh là tờ giấy có hai dãy trống. Hai mảnh giấy tròn nằm gần đó'),
+    'en': dict(full='A sheet with four rows of seven squares. The row of the cat is full. Six more cats in squares lie on the table', donkeys='Ten children stand in a row, and below them are five squares with donkeys', pairs='The ten children stand in pairs, hand in hand. Below each pair is one square with a donkey',
+               alone='Thirteen children who chose the cat. Six pairs hold hands and have a square with a cat below them. The last child has an empty square', cut='Ida has scissors in her hand and has cut a square with a cat down the middle. One half lies at the left and the other half at the right',
+               graph='The graph of the school with the title Which animal for the door? It has six cats and half a cat, five donkeys, three parrots, one snail. A woman with a basket counts the donkeys', key='The graph of the school, and under it a sentence: one picture is 2 children', key_short='The end of the row of cats, seen from near by. The cat Euclid sits in front of it and looks at the half cat',
+               home='Seven spoons and four forks, and beside them a sheet with two empty rows. Six small squares of paper of one size lie below it'),
+    'vi': dict(full='Tờ giấy có bốn dãy, mỗi dãy bảy ô vuông. Dãy mèo đã đầy. Sáu ô vẽ mèo nữa còn nằm trên bàn', donkeys='Mười bạn đứng thành hàng, bên dưới có năm ô vuông vẽ lừa', pairs='Mười bạn nắm tay nhau thành từng đôi. Dưới mỗi đôi có một ô vuông vẽ lừa',
+               alone='Mười ba bạn chọn mèo. Sáu đôi nắm tay nhau, đã có ô vẽ mèo ở bên dưới. Bạn cuối cùng có một ô còn trống', cut='Cô Ida cầm kéo, đã cắt đôi một ô vẽ mèo. Nửa bên trái và nửa bên phải nằm rời nhau',
+               graph='Biểu đồ của trường có tên là Vẽ con gì lên cửa? Trên đó có sáu con mèo rưỡi, năm con lừa, ba con vẹt, một con ốc sên. Một bác xách làn đang đếm lừa', key='Biểu đồ của trường, bên dưới có một câu: một hình là 2 bạn', key_short='Đoạn cuối dãy mèo, nhìn thật gần. Mèo Euclid ngồi nhìn nửa con mèo trên giấy',
+               home='Bảy chiếc thìa và bốn chiếc nĩa, bên cạnh là tờ giấy có hai dãy trống. Sáu mảnh giấy vuông nhỏ bằng nhau nằm bên dưới'),
 }
 
 
@@ -62,9 +62,11 @@ def draw(lang, t, num):
         s = Sheet(700, 300)
         s.rect(0, 0, 700, 300, CREAM)
         n = VOTES['donkey']
-        for j in range(n):
-            x = 62 + 64 * j if not paired else 70 + 140 * (j // 2) + (-29 if j % 2 == 0 else 29)
-            s.add(voter('donkey', j, x, 142, 1.3))
+        for j in range(0, n, 2):
+            if paired:
+                s.add(pair('donkey', j, 70 + 70 * j, 142, 29, 1.3))
+            else:
+                s.add(voter('donkey', j, 62 + 64 * j, 142, 1.3), voter('donkey', j + 1, 126 + 64 * j, 142, 1.3))
         for j in range(n // 2):
             x = (190 + 80 * j) if not paired else 70 + 140 * j
             s.rect(x - 36, 196, 72, 72, '#fffdf7', INK, 2.5)
@@ -79,9 +81,9 @@ def draw(lang, t, num):
     # 4: six pairs and one child
     s = Sheet(700, 270)
     s.rect(0, 0, 700, 270, CREAM)
-    for j in range(VOTES['cat']):
-        x = 56 + 98 * (j // 2) + ((-20 if j % 2 == 0 else 20) if j < 12 else 0)
-        s.add(voter('cat', j, x, 120, 1.05))
+    for j in range(6):
+        s.add(pair('cat', 2 * j, 56 + 98 * j, 120, 20, 1.05))
+    s.add(voter('cat', 12, 56 + 98 * 6, 120, 1.05))
     for j in range(ROOM):
         x = 56 + 98 * j
         s.rect(x - 34, 172, 68, 68, '#fffdf7', INK, 2.5, r=0)
@@ -94,7 +96,7 @@ def draw(lang, t, num):
     # 5: the cut
     s = Sheet(700, 330)
     room(s, 232)
-    s.add(guest('ida', 90, 318, 1.5, 1, 10))
+    s.add(ida(90, 318, 1.5, 1, 10, SCISSORS))
     for side, x in (('left', 300), ('right', 420)):
         a = x - 84 if side == 'left' else x
         s.rect(a, 40, 84, 168, '#fffdf7', INK, 3)
@@ -103,22 +105,24 @@ def draw(lang, t, num):
     s.add(voter('cat', 12, 600, 318, 1.7))
     s.save('05', lang, t['cut'])
 
-    # 6 and 7: the graph without its line, and with it
+    # 6 and 7: the graph without its key, and with it
     def paper(s, x, high):
         sheet_of_paper(s, x, 14, 500, high)
-        graph(s, x + 112, 34, 52, lang)
+        s.text(x + 250, 46, TITLE[lang], size=23)
+        graph(s, x + 112, 64, 52, lang)
 
     s = Sheet(700, 400)
-    room(s, 300)
-    paper(s, 20, 240)
+    room(s, 308)
+    paper(s, 20, 276)
     s.add(mother(600, 384, 1.5), '<g stroke="#8a6238" stroke-width="2.5"><path d="M618 322 Q640 274 662 322" fill="none" stroke-width="4"/><path d="M610 322 H670 L662 362 H618 Z" fill="#b98f5e"/></g>', voter('donkey', 4, 470, 388, 1.35))
     s.save('06', lang, t['graph'])
 
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#f3e4c8')
-    sheet_of_paper(s, 60, 14, 580, 330)
-    graph(s, 186, 36, 56, lang)
-    key(s, 200, 304, lang)
+    sheet_of_paper(s, 60, 12, 580, 338)
+    s.text(350, 46, TITLE[lang], size=25)
+    graph(s, 186, 64, 52, lang)
+    key(s, 350, 312, lang)
     s.save('07', lang, t['key'])
 
     # 8: the end of the row, and a cat who looks at it
@@ -141,8 +145,8 @@ def draw(lang, t, num):
     s.line(408, 44, 408, 224, '#c2410c', 5)
     s.line(360, 134, 656, 134, '#bfb59c', 2)
     s.add(f'<g transform="translate(374 90) scale(.8)">{spoon(0, 0)}</g>', f'<g transform="translate(374 184) scale(.8)">{spoon(0, 0, True)}</g>')
-    for x in (440, 510):
-        s.add(f'<circle cx="{x}" cy="288" r="24" fill="#8fc0d8" stroke="{INK}" stroke-width="2.5"/>')
+    for j in range(6):
+        s.rect(352 + 54 * j, 266, 42, 42, '#fffdf7', INK, 2)
     s.save('09', lang, t['home'])
 
 
