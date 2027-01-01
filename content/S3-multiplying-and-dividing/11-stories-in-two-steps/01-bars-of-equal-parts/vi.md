@@ -1,11 +1,11 @@
 ---
 title: Thừa ra một khúc
 form: 2
-quote: "Biết thế này, tôi thà được gấp còn hơn."
+quote: "Biết thế này, tôi thà được gập còn hơn."
 by: "Một dải giấy"
 ---
 
-Bốn người khách đứng trước quầy đặt hàng của chợ trứng, mà cả bốn chỉ có chung một tờ đơn. Đó là một dải giấy dài, trên ghi: *32 quả trứng. Xin chia thành các phần bằng nhau, mỗi người một phần.*
+Cứ đến thứ Sáu, chợ trứng lại mở thêm một quầy để nhận đơn đặt hàng. Hai bạn nhỏ Alice và Oliver phụ việc ở đó. Thứ Sáu này có bốn người khách đứng trước quầy, mà cả bốn chỉ có chung một tờ đơn. Đó là một dải giấy dài, trên ghi: *32 quả trứng. Xin chia thành các phần bằng nhau, mỗi người một phần.*
 
 Chú Rufus là người khuân vác ở chợ. Chú đội mũ đỏ, thấy nhãn nào cũng đọc to lên, rồi nhãn bảo gì chú làm đúng như thế. "Các phần bằng nhau," chú đọc, rồi ngó quanh tìm cái kéo.
 
@@ -29,27 +29,27 @@ Khúc ấy ở đâu ra? Hai bạn lấy một dải giấy mới và làm lại
 
 Lúc Alice chưa cắt nhát nào, trên quầy đã có sẵn một khúc rồi: cả dải giấy. Từ đó, cứ thêm một nhát là thêm một khúc.
 
-Vậy bốn người khách thì phải cắt mấy nhát mới đúng? Oliver thì muốn khoan cắt đã. Cậu lấy một dải giấy khác dài đúng như thế, đặt đầu này chồng lên đầu kia. Cậu gấp như vậy một lần nữa, rồi mở dải giấy ra.
+Vậy bốn người khách thì phải cắt mấy nhát mới đúng? Oliver cất kéo đi. Cậu lấy một dải giấy khác dài đúng như thế, đặt đầu này chồng lên đầu kia rồi miết cho phẳng. Cậu gập đôi như vậy một lần nữa, rồi mở dải giấy ra.
 
 ![Có mấy nếp gấp? Có mấy phần? Mỗi phần là bao nhiêu quả trứng?](figs/05-vi.svg)
 
 *Đếm khúc, đừng đếm nhát cắt.* Ba nếp gấp, nhưng có bốn phần, mà phần nào cũng dài bằng nhau, chẳng cần đo.
 
-Còn trứng thì sao? Cả dải là ba mươi hai. Gấp đôi lại thì còn mười sáu. Gấp đôi lần nữa thì còn tám.
+Còn trứng thì sao? Cả dải là ba mươi hai. Gập đôi lại, mỗi nửa là mười sáu. Gập đôi lần nữa, mỗi phần là tám.
 
 ![Em đếm trứng trong từng giỏ xem. Cộng lại có đủ 32 quả không?](figs/06-vi.svg)
 
-Ba mươi hai chia đều cho bốn được tám. Mà tám lấy bốn lần thì lại được ba mươi hai. Cô áo tím vẫn đếm lại từng quả.
+Ba mươi hai chia đều cho bốn được tám. Mà tám lấy bốn lần thì lại được ba mươi hai. Cô áo tím tin lắm, nhưng vẫn đếm lại từng quả trong giỏ mình.
 
 ::: {.verse}
 **Dặn người cầm kéo**
 
-| Để nguyên: một khúc đây rồi,
-| Cắt đi một nhát, thành đôi khúc liền.
-| Nhát hai: ba khúc nằm yên,
-| Nhát ba: bốn khúc xếp bên nhau rồi.
-| Bốn người thì cắt ba thôi,
-| Phần ai nấy nhận, chẳng dôi khúc nào.
+| Để nguyên: một khúc đây thôi,
+| Cắt đi một nhát, tách đôi ra rồi.
+| Nhát hai: ba khúc nằm rời,
+| Nhát ba: bốn khúc, bốn người vừa xinh.
+| Khúc đầu có sẵn một mình,
+| Cứ thêm một nhát, lại sinh thêm phần.
 :::
 
 Sau quầy có một cái móc để treo đồ ai đánh rơi. Trên móc có một cái ô và một chiếc găng tay. Từ hôm thứ Sáu ấy, ở đó treo thêm một khúc giấy ngắn. Chú Rufus viết cho nó một cái nhãn: *Chẳng của ai. Của ai thì đến nhận.*
@@ -58,17 +58,17 @@ Sau quầy có một cái móc để treo đồ ai đánh rơi. Trên móc có m
 
 Em cần ba dải giấy dài bằng nhau và một cái kéo. Có người lớn ngồi bên cạnh.
 
-![Đoán trước, rồi mới cắt. Sau đó thì gấp.](figs/07-vi.svg)
+![Một dải để cắt, một dải để gập, rồi lại một dải để cắt. Nhưng phải đoán trước đã!](figs/07-vi.svg)
 
 1. Dải thứ nhất em sẽ cắt hai nhát. Sẽ được mấy khúc? Em nói trước đã, rồi hãy cắt.
-2. Dải thứ hai là đơn hàng 20 quả trứng, chia đều cho bốn người. Em viết số 20 lên đó. Gấp đôi, gấp đôi lần nữa, rồi mở ra. Có mấy nếp gấp, mấy phần? Mỗi phần là mấy quả trứng? Em viết số ấy vào từng phần.
+2. Dải thứ hai là đơn hàng 20 quả trứng, chia đều cho bốn người. Em viết số 20 lên đó. Gập đôi, gập đôi lần nữa, rồi mở ra. Có mấy nếp gấp, mấy phần? Mỗi phần là mấy quả trứng? Em viết số ấy vào từng phần.
 3. Dải thứ ba em phải cắt thành 6 khúc, không cần dài bằng nhau. Em cắt mấy nhát? Cắt đi rồi đếm.
 
 ## Bí mật toán học
 
 > Cắt ngang một dải giấy, hết nhát này đến nhát khác, thì số khúc nhiều hơn số nhát cắt là 1. Còn nếu các phần bằng nhau, thì lấy một phần nhân với số phần sẽ được cả dải.
 
-Ở trường, hình vẽ dải giấy như thế gọi là **sơ đồ đoạn thẳng**, trên đó có **các phần bằng nhau**. Ở đây cả dải là 32, có 4 phần: 32 : 4 = 8, và tính ngược lại 8 × 4 = 32.
+Ở trường, người ta vẽ đoạn thẳng thay cho dải giấy, và gọi hình ấy là **sơ đồ đoạn thẳng**. Trên đó cũng có **các phần bằng nhau**. Ở đây cả dải là 32, có 4 phần: 32 : 4 = 8, và tính ngược lại 8 × 4 = 32.
 
 ## Thử nghĩ xem
 
@@ -77,16 +77,16 @@ Em cần ba dải giấy dài bằng nhau và một cái kéo. Có người lớ
 3. Em dán hai đầu dải giấy lại với nhau cho thành một cái vòng. Bây giờ cắt vòng ấy 4 nhát. Lần này được mấy khúc?
 
 ::: {.answers}
-**Trả lời.** Ở quầy, cắt 3 nhát thì được 4 khúc. Ở nhà: cắt 2 nhát được 3 khúc. Dải giấy gấp có 3 nếp gấp và 4 phần, mỗi phần là 5 quả trứng, vì 5 × 4 = 20. Muốn có 6 khúc thì em cắt 5 nhát. 1. 8 khúc. 2. Không nhát nào. Chưa cắt thì dải giấy đã là một khúc rồi. 3. Chỉ 4 khúc thôi. Nhát đầu tiên không làm ra khúc mới, chỉ mở cái vòng ra. Lúc ấy em có một dải dài, cắt thêm ba nhát nữa thì được bốn khúc.
+**Trả lời.** Ở quầy, cắt 3 nhát thì được 4 khúc. Ở nhà: cắt 2 nhát được 3 khúc. Dải giấy đem gập có 3 nếp gấp và 4 phần, mỗi phần là 5 quả trứng, vì 5 × 4 = 20. Muốn có 6 khúc thì em cắt 5 nhát. 1. 8 khúc. 2. Không nhát nào. Chưa cắt thì dải giấy đã là một khúc rồi. 3. Chỉ 4 khúc thôi. Nhát đầu tiên không làm ra khúc mới, chỉ mở cái vòng ra. Lúc ấy em có một dải dài, cắt thêm ba nhát nữa thì được bốn khúc.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Trong chương này, một dải giấy thay cho một số trong câu chuyện. Khi dải giấy có các phần bằng nhau, bé nhìn thấy cả hai phép tính: cả dải chia cho số phần thì được một phần, một phần nhân với số phần thì được cả dải. Cứ gấp đôi mãi thì được 2, 4 hoặc 8 phần. Muốn có ba hay năm phần bằng nhau thì phải đo, hoặc thử dần.
+**Ý chính.** Trong chương này, một dải giấy thay cho một số trong câu chuyện. Khi dải giấy có các phần bằng nhau, bé nhìn thấy cả hai phép tính: cả dải chia cho số phần thì được một phần, một phần nhân với số phần thì được cả dải. Cứ gập đôi mãi thì được 2, 4 hoặc 8 phần. Muốn có ba hay năm phần bằng nhau thì phải đo, hoặc thử dần.
 
-**Khi bé nhầm.** Bé muốn có ba nếp gấp nên có thể gấp đôi ba lần. Hãy cùng bé mở ra đếm: 7 nếp gấp và 8 phần. Mỗi lần gấp, lớp giấy nào cũng bị chia đôi. Cũng có khi bé bảo "bốn phần thì cắt bốn nhát". Đừng giảng, cứ đưa kéo cho bé, rồi hỏi trước nhát đầu tiên: "Bây giờ đang có mấy khúc?"
+**Khi bé nhầm.** Bé muốn có ba nếp gấp nên có thể gập đôi ba lần. Hãy cùng bé mở ra đếm: 7 nếp gấp và 8 phần. Mỗi lần gập, lớp giấy nào cũng có thêm một nếp, mà số lớp thì cứ tăng lên. Cũng có khi bé bảo "bốn phần thì cắt bốn nhát". Đừng giảng, cứ đưa kéo cho bé, rồi hỏi trước nhát đầu tiên: "Bây giờ đang có mấy khúc?"
 
-**Ngày mai.** Hỏi bé phải cắt quả dưa chuột mấy nhát để được năm khúc. Rồi cắt thật, và đếm cả nhát lẫn khúc: 4 nhát, 5 khúc.
+**Ngày mai.** Hỏi bé phải cắt quả dưa chuột mấy nhát để được năm khúc. Rồi cắt thật: người lớn cầm dao, bé đếm cả nhát lẫn khúc: 4 nhát, 5 khúc.
 
 ## Ghi chú lịch sử
 

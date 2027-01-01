@@ -27,7 +27,7 @@ TEXT = {
                t5='Lại năm hộp trứng ấy. Cả 6 quả trong hộp cuối cùng và 1 quả trong hộp liền trước bị vỡ. Trên dải giấy bên dưới, một khúc dài 7 sẫm màu.',
                t6='Bà đầu bếp đứng trong bếp, cầm một tờ giấy rất dài, trên đó một dòng chữ lặp đi lặp lại. Mưa rơi lên cái ô che nồi súp.',
                t7='Một lá thư có các số 8, 3, 4 và 5',
-               letter=('Gửi chợ trứng,', 'Tôi năm nay 61 tuổi, mưa thì cứ rơi', 'vào nồi súp. Thứ Sáu tuần trước tôi lấy', '5 hộp trứng, mỗi hộp 6 quả.', 'Dọc đường bị vỡ mất 7 quả.', 'Tôi còn dùng được mấy quả?'),
+               letter=('Gửi chợ trứng,', 'Tôi năm nay 61 tuổi, mưa thì cứ rơi', 'vào nồi súp. Thứ Sáu tuần trước tôi lấy', '5 hộp trứng, mỗi hộp 6 quả.', 'Dọc đường bị vỡ mất 7 quả.', 'Tôi còn dùng được bao nhiêu quả?'),
                home=('Tớ 8 tuổi.', 'Tớ có 3 túi hạt dẻ, mỗi túi 4 hạt.', 'Tớ ăn mất 5 hạt rồi.', 'Tớ còn mấy hạt?'), wish='Chúc mừng sinh nhật!'),
 }
 

@@ -9,15 +9,15 @@ Mái ngói đỏ của chợ trứng có một lỗ thủng, bé bằng hạt đ
 
 ![Em còn đọc được những chữ nào? Dưới vết nước có thể là chữ gì?](figs/01-vi.svg)
 
-Chú Rufus là người khuân vác, đội mũ đỏ. Có thư là chú đọc to lên, rồi thư bảo gì chú làm đúng như thế. Nhưng lần này chú đọc đến dòng cuối thì tắc. Phải biết ba gì thì chú mới khuân được chứ.
+Chú Rufus là người khuân vác, đội mũ đỏ. Có thư là chú đọc to lên, rồi thư bảo gì chú làm đúng như thế. "Xin gửi cho trường số trứng của bác chủ lò bánh," chú đọc, rồi đến vết nước thì chú tắc. Sau vết nước chỉ còn mỗi chữ "ba". Ba thì ba cái gì, hay ba làm sao? Không biết thì chú khuân thế nào được.
 
-Bác chủ lò bánh đã ghé chợ từ sớm. Bác lấy 6 quả trứng.
+Bác chủ lò bánh đã ghé chợ từ sớm. Bác lấy 6 quả trứng, vì cứ sáu quả thì làm được một cái bánh.
 
 Oliver đặt ngón tay lên vết nước. Chỗ ấy vừa một chữ ngắn, mà "thêm" thì ngắn. Vậy là trường muốn số trứng của bác chủ lò bánh, thêm ba quả nữa. Sáu thêm ba là chín.
 
 ![Ai được mấy quả trứng? Em đếm xem.](figs/02-vi.svg)
 
-Chưa đến trưa, bác đầu bếp của trường đã đứng trước quầy, bột mì dính lên tận khuỷu tay. Bác nướng bánh theo đúng công thức của lò bánh, và chín quả trứng đã hết sạch. Trong phòng ăn có ba lớp đang chờ ba cái bánh.
+Chưa đến trưa, bác đầu bếp của trường đã đứng trước quầy, bột mì dính cả lên mũi. Bác nướng bánh theo đúng công thức của lò bánh, và chín quả trứng đã hết sạch. Trong phòng ăn có ba lớp đang chờ ba cái bánh.
 
 ![Chín quả trứng nướng được mấy cái bánh? Có đủ không?](figs/03-vi.svg)
 
@@ -25,11 +25,13 @@ Trên bàn của lớp thứ ba chỉ có những cái khuỷu tay.
 
 Bây giờ Alice cũng đặt ngón tay lên vết nước. Chữ "thêm" thì vừa. Nhưng chữ "gấp" cũng vừa, còn ngắn hơn một chút nữa. Gấp ba số trứng của bác chủ lò bánh! Thế thì phải là một số khác hẳn.
 
-Hai bạn bèn lấy dải giấy xếp thử cả hai cách. Dải của bác chủ lò bánh dài bằng sáu quả trứng. Thêm ba: nối vào sau đó một khúc ngắn bằng ba quả. Gấp ba: cả dải ấy đặt một lần, hai lần, rồi lần thứ ba.
+Hai bạn bèn lấy dải giấy xếp thử cả hai cách. Dải của bác chủ lò bánh dài bằng sáu quả trứng. Bên dưới, hai bạn xếp một dải cho "thêm ba", và một dải cho "gấp ba".
 
 ![Dải trên cùng là của bác chủ lò bánh. Dải nào là thêm ba, dải nào là gấp ba? Mỗi dải là bao nhiêu quả trứng?](figs/04-vi.svg)
 
 *Cả dải nữa, hay chỉ ba thôi?* Giọt mưa đã xoá mất đúng câu ấy.
+
+"Thêm ba" thì nối vào sau dải của bác chủ lò bánh một khúc ngắn bằng ba quả. "Gấp ba" thì xếp cả dải của bác ba lần.
 
 Sáu với ba là chín. Đó là số trứng Oliver đã gửi. Còn sáu, sáu và sáu nữa là mười tám. Cứ một dải là một cái bánh, mà trường thì cần ba cái.
 
@@ -42,15 +44,15 @@ Chín quả đã ở bên trường rồi. Chú Rufus còn phải mang sang mấ
 
 | Thêm ba thì nối ba thôi,
 | Sáu thêm ba nữa, được rồi: chín đây.
-| Gấp ba: cả dải đặt ngay
-| Ba lần, mười tám trứng này bày ra.
+| Gấp ba: sáu, sáu, sáu này,
+| Thành mười tám quả, xếp đầy quầy ta.
 | Mưa rơi một giọt thôi mà,
 | Nhoè đi một chữ, thế là chạy thêm.
 :::
 
-Buổi chiều, trường gửi thư cảm ơn. "Mời mọi người sang ăn bánh," thư viết. "Phần bánh có hai miếng", rồi đến một cục kem to tướng, và dưới cục kem có một chữ nữa.
+Buổi chiều, trường gửi thư cảm ơn. "Mời mọi người sang ăn bánh," thư viết. Dòng dưới ghi: "Bánh để dành cho các bạn", rồi đến một cục kem to tướng, rồi đến "hai miếng". Mà dưới cục kem còn có chữ nữa.
 
-Hai miếng to? Hai miếng mỗi người? Lần này chẳng ai đặt ngón tay lên đoán. Cả ba đi thẳng sang trường mà hỏi.
+Thêm hai miếng? Mỗi người hai miếng? Lần này chẳng ai đặt ngón tay lên đoán. Cả ba đi thẳng sang trường mà hỏi.
 
 ## Đến lượt em
 
@@ -58,7 +60,7 @@ Em cần khoảng 25 hạt đậu và một cái bàn đủ chỗ cho một hàn
 
 ![Bác chủ lò bánh được 4 hạt đậu. Hai hàng kia em xếp thế nào?](figs/06-vi.svg)
 
-1. Xếp 4 hạt đậu thành một hàng. Đó là phần của bác chủ lò bánh.
+1. Xếp 4 hạt đậu thành một hàng. Đó là phần của bác chủ lò bánh. Cả ba hàng đều bắt đầu từ cùng một mép.
 2. Hàng bên dưới nhiều hơn hàng ấy 3 hạt. Em xếp rồi đếm.
 3. Hàng dưới cùng gấp 3 lần hàng của bác: xếp cả hàng của bác, ba lần. Em đếm xem.
 4. Dọn hết đi. Hôm nay bác chủ lò bánh chỉ được 1 hạt thôi. Bây giờ hàng nào dài hơn, "thêm ba" hay "gấp ba"? Đoán trước, rồi mới xếp.
@@ -83,12 +85,12 @@ Em cần khoảng 25 hạt đậu và một cái bàn đủ chỗ cho một hàn
 
 **Ý chính.** "Thêm 3" là nối vào một khúc cố định. "Gấp 3 lần" là lặp lại cả số ấy, dù nó lớn hay bé. Nhìn hai dải giấy thì thấy khác ngay, còn nghe hai câu thì gần như nhau. Khi đọc đề cho bé, hãy đọc chậm những chữ này. Còn nếu một chữ bị mất thì dải giấy không nói được đó là chữ gì. Lúc ấy phải hỏi lại người viết.
 
-**Khi bé nhầm.** Bé có thể đặt dải giấy xuống, rồi đặt thêm ba dải nữa, thành ra bốn dải. Hãy nói: "Gấp ba lần dải này. Thế gấp một lần thì là bao nhiêu?" Gấp một lần chính là dải ấy. Gấp hai lần thì thêm một dải, đến dải thứ ba là đủ.
+**Khi bé nhầm.** Bé có thể đặt dải giấy xuống, rồi đặt thêm ba dải nữa, thành ra bốn dải. Hãy làm lại từ một dải và nói: "Đây là một lần. Muốn có hai lần thì đặt thêm mấy dải nữa?" Thêm một dải. Muốn có ba lần thì lại thêm một dải, tất cả là ba dải.
 
-**Ngày mai.** Trong bữa ăn, lấy 2 hạt lạc và nói: "Cho bố mẹ gấp ba chỗ này." Lần sau thì nói "thêm ba". Bé lấy lạc, người lớn đếm to lên. Gấp ba là 6 hạt, thêm ba là 5 hạt.
+**Ngày mai.** Trong bữa ăn, đặt 2 hạt lạc trước mặt mình và nói: "Mẹ muốn có gấp ba chỗ này." Bé lấy thêm lạc cho đến khi đúng. Cuối cùng phải có 6 hạt, tức là bé lấy thêm 4 hạt. Hôm khác thì nói: "Mẹ muốn có thêm ba hạt nữa." Lần này cuối cùng có 5 hạt.
 
 ## Ghi chú lịch sử
 
-**Gấp bảy, rồi lại gấp bảy.** Một cuộn giấy cói Ai Cập hơn 3600 năm tuổi có bài toán về 7 ngôi nhà. Mỗi nhà có 7 con mèo, mỗi con mèo ứng với 7 con chuột, mỗi con chuột ứng với 7 bông lúa mì, mỗi bông lúa ứng với 7 đấu thóc. Vậy số mèo gấp 7 lần số nhà, tức là 49. Số chuột gấp 7 lần số mèo, tức là 343. Cuối cùng người ta cộng hết lại, nhà với chuột với thóc, được 19607. Ngày nay chẳng ai biết cộng như thế để làm gì, nhưng cộng thì đúng.
+**Gấp bảy, rồi lại gấp bảy.** Một cuộn giấy cói Ai Cập hơn 3500 năm tuổi có bài toán về 7 ngôi nhà. Mỗi nhà có 7 con mèo, mỗi con mèo ứng với 7 con chuột, mỗi con chuột ứng với 7 bông lúa mì, mỗi bông lúa ứng với 7 đấu hạt. Vậy số mèo gấp 7 lần số nhà, tức là 49. Số chuột gấp 7 lần số mèo, tức là 343. Cuối cùng người ta cộng hết lại, nhà với mèo, chuột với lúa, được 19607. Gộp nhà với chuột vào một đống thì hơi lạ, nhưng cộng thì đúng.
 
 *Nguồn: E W Weisstein, "St. Ives Problem", Wolfram MathWorld, mathworld.wolfram.com, mở ngày 1 tháng 1 năm 2027.*

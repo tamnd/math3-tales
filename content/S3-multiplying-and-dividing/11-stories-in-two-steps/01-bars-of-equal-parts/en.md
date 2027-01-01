@@ -5,7 +5,7 @@ quote: "I would rather have been folded."
 by: "A strip of paper"
 ---
 
-Four customers are standing at the counter of the egg market, and they have only one order between them. It is a long strip of paper, and on it they have written: *32 eggs. In equal parts, please, one part for each of us.*
+On Fridays the egg market has one more counter, and it is there for the orders. Two children, Alice and Oliver, help at it. This Friday four customers are standing there, and they have only one order between them. It is a long strip of paper, and on it they have written: *32 eggs. In equal parts, please, one part for each of us.*
 
 Rufus is the porter here. He wears a red cap, and he reads each label aloud and then does just what it says. "In equal parts," he reads, and he looks round for the scissors.
 
@@ -29,27 +29,27 @@ Where did it come from? They take a new strip and go very slowly.
 
 Before Alice made her first snip, one piece was lying there already: the whole strip. After that, each snip makes one more.
 
-How many snips would have been right for four customers? Oliver would like to cut nothing at all for the moment. He takes another strip of the same length and lays one end on the other. Then he does it once more, and then he opens the strip again.
+How many snips would have been right for four customers? Oliver puts the scissors away. He takes another strip of the same length, lays one end on the other and presses it flat. He does it once more, and then he opens the strip again.
 
 ![How many creases are there? How many parts? And how many eggs belong to each part?](figs/05-en.svg)
 
 *Count the parts, not the cuts.* Three creases, but four parts, and they are equally long without any measuring.
 
-And the eggs? The whole strip is thirty-two. Folded in the middle it is sixteen, and folded once more it is eight.
+And the eggs? The whole strip is thirty-two. Fold it in the middle, and each half is sixteen. Fold it once more, and each part is eight.
 
 ![Count the eggs in each basket. Are there 32 together?](figs/06-en.svg)
 
-Thirty-two, shared equally by four, is eight. And four times eight is thirty-two again. The lady in purple counts all the same.
+Thirty-two, shared equally by four, is eight. And four times eight is thirty-two again. The lady in purple believes it, but she counts her eggs.
 
 ::: {.verse}
 **For People with Scissors**
 
 | One strip, no cut: one piece, that's all.
 | One cut, and now two pieces fall.
-| Two cuts make three, three cuts make four,
-| for every snip makes one piece more.
-| So count the pieces, not the snips,
-| when you cut four from paper strips.
+| Cut two, and three are lying there.
+| Cut three, and four of us can share.
+| Each snip will give you one piece more,
+| and one was lying there before.
 :::
 
 Behind the counter there is a hook for things that somebody has lost. An umbrella hangs there, and one glove. Since that Friday a short piece of paper hangs there too. Rufus has written a label for it: *Belongs to nobody. Please collect.*
@@ -58,7 +58,7 @@ Behind the counter there is a hook for things that somebody has lost. An umbrell
 
 You need three strips of paper, equally long, and scissors. A grown-up sits beside you.
 
-![First guess, then cut. Then fold.](figs/07-en.svg)
+![One strip to cut, one to fold, and one more to cut. But guess first!](figs/07-en.svg)
 
 1. You will cut the first strip two times. How many pieces will there be? Say it first, and then cut.
 2. The second strip is an order for 20 eggs, and four people share it equally. Write 20 on it. Fold it in the middle, and once more in the middle, and open it. How many creases are there, and how many parts? How many eggs belong to each part? Write the number on each part.
@@ -84,9 +84,9 @@ Such a strip of paper is called a **bar**, and its parts are **equal parts**. He
 
 **The idea.** In this chapter a strip of paper stands for a number in a story. If it has equal parts, the child can see both sums in it: the whole shared by the number of parts is one part, and the number of parts times one part is the whole. Folding in the middle again and again gives 2, 4 or 8 parts. For three or five equal parts you have to measure or try.
 
-**If it goes wrong.** Your child may want three creases and fold the strip three times. Then open it together and count: 7 creases and 8 parts. Each fold cuts all the layers in two. Or your child may say "four parts, so four cuts". Do not explain, but hand over the scissors and ask before the first snip: "How many pieces are there now?"
+**If it goes wrong.** Your child may want three creases and fold the strip three times. Then open it together and count: 7 creases and 8 parts. Each fold puts a crease into every layer, and there are more layers each time. Or your child may say "four parts, so four cuts". Do not explain, but hand over the scissors and ask before the first snip: "How many pieces are there now?"
 
-**Tomorrow.** Let your child say how often you have to cut a cucumber, so that there are five pieces. Then cut it, and count both: 4 cuts, 5 pieces.
+**Tomorrow.** Ask how often one has to cut a cucumber, so that there are five pieces. Then you hold the knife, and your child counts both: 4 cuts, 5 pieces.
 
 ## History notes
 

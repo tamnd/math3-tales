@@ -100,13 +100,14 @@ def parcel(x, y, k=1.0, strings=('red', 'blue'), colour='#d9b382'):
 def cake(x, y, k=1.0, half=False, colour='#f3c9b0'):
     """A cake on its plate, 130 wide and about 74 high times k; (x, y) is the middle of the plate's base.
 
-    half: only its left half is there, and the cut shows the dough."""
+    half: only its left half is there, and a dashed line shows where the other half was."""
     g = f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="2.200" stroke-linejoin="round">'
     g += '<ellipse cy="-5" rx="65" ry="8" fill="#eef3f4"/>'
     if half:
-        g += (f'<path d="M-50 -52 V-10 Q-28 -4 0 -4 V-44 Z" fill="#c98d55"/><path d="M0 -44 L8 -56 V-16 L0 -4 Z" fill="#e7bd82"/><path d="M-50 -52'
-              f' Q-44 -64 8 -64 L8 -56 L0 -42 Q-36 -42 -50 -52 Z" fill="{colour}"/>')
-        g += ''.join(f'<circle cx="{a}" cy="{-62 + b}" r="5" fill="{RED}" stroke-width="1.600"/>' for a, b in ((-30, 3), (-8, 1)))
+        g += (f'<path d="M0 -3 Q28 -3 50 -10 V-52 A50 12 0 0 0 0 -64" fill="none" stroke-width="1.800" stroke-dasharray="4 5"/>'
+              f'<path d="M-50 -52 V-10 Q-28 -3 0 -3 V-52 Z" fill="#c98d55"/><path d="M-50 -52 V-38 q8 9 14 0 q7 11 15 2 q7 10 15 1 L0 -36 V-52 Z"'
+              f' fill="{colour}"/><path d="M0 -64 A50 12 0 0 0 0 -40 Z" fill="{colour}"/>')
+        g += ''.join(f'<circle cx="{a}" cy="{-56 + b}" r="5" fill="{RED}" stroke-width="1.600"/>' for a, b in ((-30, 3), (-10, -2)))
     else:
         g += (f'<path d="M-50 -52 V-10 Q-28 -3 0 -3 Q28 -3 50 -10 V-52 Z" fill="#c98d55"/><path d="M-50 -52 V-38 q8 9 14 0 q7 11 15 2 q7 10 15 1 q7'
               f' 10 15 0 q8 10 15 -1 q8 8 14 -2 q6 6 12 0 V-52 Z" fill="{colour}"/><ellipse cy="-52" rx="50" ry="12" fill="{colour}"/>')

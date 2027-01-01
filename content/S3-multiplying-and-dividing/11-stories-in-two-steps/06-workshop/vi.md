@@ -115,7 +115,7 @@ Câu 1 và câu 2 dễ nhất. Câu 8 khó nhất.
 |---|---|---|
 | Thừa ra một khúc | dải giấy có ba nếp gấp | Đếm khúc, đừng đếm nhát cắt. 32 : 4 = 8 |
 | Thêm ba hay gấp ba? | giọt nước rơi trúng một chữ | Cả dải nữa, hay chỉ ba thôi? 6 × 3 = 18 |
-| Lá thư lắm lời | năm hộp trứng | Phải biết điều gì trước đã? 6 × 5 = 30, 30 − 7 = 23 |
+| Lá thư lắm lời | năm hộp trứng | Phải biết điều gì trước? 6 × 5 = 30, 30 − 7 = 23 |
 | Bốn chiếc giỏ đựng thư | một dải dài, một dải ngắn | Vẽ trước đã, rồi hãy chọn. 12 − 5 = 7 |
 | Gói hàng buộc hai lần dây | dây xanh dương vắt trên dây đỏ | Dây buộc sau cùng thì tháo trước tiên. 20 − 6 = 14, 14 : 2 = 7 |
 

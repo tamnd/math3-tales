@@ -16,7 +16,7 @@ Facts of the chapter: a strip of paper stands for a number in a story. A box hol
 
 ## 11.3 A Letter That Says Too Much / Lá thư lắm lời
 - Numbers: 61 years, 5 boxes of 6, 7 broken. 5 × 6 = 30, 30 − 7 = 23. Home: 3 bags of 4, 5 eaten, 8 not needed. Mistake: Rufus adds all four numbers, 79.
-- Hand: beans on a letter. Sentence: What must I know first? / Phải biết điều gì trước đã? Idea: look for the hidden number first. / Tìm con số còn thiếu trước.
+- Hand: beans on a letter. Sentence: What must I know first? / Phải biết điều gì trước? Idea: look for the hidden number first. / Tìm con số còn thiếu trước.
 - Pictures: 1 the letter, 2 boxes and 79 eggs, 3 the strip with a dark end, 4 full boxes, 5 broken eggs at the end, 6 the birthday letter, 7 the letter at home.
 
 ## 11.4 Four Baskets for the Post / Bốn chiếc giỏ đựng thư
