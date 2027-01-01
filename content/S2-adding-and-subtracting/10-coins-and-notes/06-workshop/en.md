@@ -31,7 +31,7 @@ Look at the lamp and the bucket too. Which one costs more? And which one needs m
 
 ### Many pieces, please!
 
-This is a game for two. One of you is the shopkeeper and has the paper money. The other one is the customer and has a pencil. The note of 50 lies between you.
+This is a game for two. One of you is the shopkeeper and has the paper money. The other one is the customer and has a pencil. Write the eight prices of the picture on a sheet of paper. The sheet and the note of 50 lie between you.
 
 ![Eight prices. Which one brings many pieces of change?](figs/02-en.svg)
 

@@ -74,7 +74,7 @@ The finger turns round and lands on the silver coin.
 
 Oliver pays for the top with his small gold coin. It is just enough.
 
-And the big brown coin? Euclid, the cat, gives it a push, and it rolls away down the lane. Edmund runs after it. It is only one shell. But it is his.
+And the big brown coin? Euclid, the cat, gives it a push, and it rolls away down the lane. Edmund runs after it. It is only one shell. But a shell is a shell.
 
 ## Now you
 

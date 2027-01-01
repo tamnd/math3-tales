@@ -31,7 +31,7 @@ Em thử cả cái đèn và cái xô nữa nhé. Món nào đắt hơn? Còn m�
 
 ### Cho tôi thật nhiều mảnh!
 
-Trò này chơi hai người. Một người làm chủ tiệm, giữ tiền giấy. Người kia làm khách, cầm bút chì. Tờ 50 đặt ở giữa.
+Trò này chơi hai người. Một người làm chủ tiệm, giữ tiền giấy. Người kia làm khách, cầm bút chì. Hai bạn chép tám giá trong hình ra một tờ giấy, rồi đặt tờ giấy ấy và tờ 50 ở giữa.
 
 ![Có tám giá. Chọn giá nào thì được trả lại nhiều mảnh tiền?](figs/02-vi.svg)
 

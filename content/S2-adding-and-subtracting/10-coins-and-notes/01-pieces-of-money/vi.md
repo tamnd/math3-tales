@@ -76,7 +76,7 @@ Ngón tay quay đầu, đậu xuống đồng xu bạc.
 
 Oliver trả đồng xu vàng bé tí, lấy con quay. Vừa đủ.
 
-Còn đồng xu nâu? Mèo Euclid khều một cái, thế là đồng xu lăn tuột xuống ngõ. Ông Edmund vội chạy theo. Có một vỏ sò thôi, nhưng là vỏ sò của ông.
+Còn đồng xu nâu? Mèo Euclid khều một cái, thế là đồng xu lăn tuột xuống ngõ. Ông Edmund vội chạy theo. Có một vỏ sò thôi, nhưng một vỏ sò cũng là tiền.
 
 ## Đến lượt em
 

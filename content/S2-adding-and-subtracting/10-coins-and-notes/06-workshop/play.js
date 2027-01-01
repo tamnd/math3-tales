@@ -66,12 +66,12 @@ Tales.start('fewer-pieces', (box, lang) => {
     const n = PRICES[thing], m = sum(), k = heap.length, least = fewest(n), it = NAMES[thing];
     if (full) return vi ? 'Quầy chật kín rồi. Em lấy lại mấy mảnh, rồi thử những mảnh ghi số lớn hơn.' : 'The counter is full. Take some pieces back, and try pieces with bigger numbers.';
     if (!k) return vi ? `${capital(it)} giá ${n} vỏ sò. Em đặt mảnh tiền nào xuống quầy?` : `${capital(it)} costs ${n} shells. Which piece of money do you lay down?`;
-    const here = vi ? `Trên quầy có ${k} mảnh tiền, tất cả là ${m} vỏ sò. ` : k === 1 ? `One piece lies on the counter: ${m} ${m === 1 ? 'shell' : 'shells'}. ` : `${k} pieces lie on the counter, together ${m} shells. `;
+    const here = vi ? (k === 1 ? `Trên quầy có một mảnh tiền: ${m} vỏ sò. ` : `Trên quầy có ${k} mảnh tiền, tất cả là ${m} vỏ sò. `) : k === 1 ? `One piece lies on the counter: ${m} ${m === 1 ? 'shell' : 'shells'}. ` : `${k} pieces lie on the counter, together ${m} shells. `;
     if (m < n) return here + (vi ? 'Chưa đủ.' : 'That is not enough yet.');
     if (m > n) return here + (vi ? 'Thế là quá giá rồi. Em lấy lại bớt đi.' : 'That is more than the price. Take something back.');
     if (k === 1) return here + (vi ? 'Đúng giá rồi! Một mảnh thôi, không thể ít hơn được nữa. Còn trả bằng nhiều mảnh hơn thì sao?' : 'That is exactly the price, with a single piece. Nobody can do it with fewer. And with more?');
     if (guess === null) return here + (vi ? 'Đúng giá rồi!' : 'That is exactly the price!');
-    if (k > least) return here + (guess ? (vi ? 'Đúng thế, có cách ít mảnh hơn. Mấy mảnh nào đổi được lấy một mảnh số lớn hơn? Em lấy lại rồi thử xem.' : 'You are right, there is a way with fewer. Which pieces can make room for a bigger number? Take some back and try.')
+    if (k > least) return here + (guess ? (vi ? 'Đúng thế, có cách ít mảnh hơn. Em lấy lại mấy mảnh, rồi thử một mảnh ghi số lớn hơn xem.' : 'You are right, there is a way with fewer. Which pieces can make room for a bigger number? Take some back and try.')
       : (vi ? 'Em xem lại nhé. Vẫn còn cách ít mảnh hơn.' : 'Look once more. There is a way with fewer.'));
     return here + (guess ? (vi ? `Em cứ thử xem. Nhưng giá này thì không ai trả được bằng ít hơn ${k} mảnh.` : `You may try. But nobody can pay this price with fewer than ${k} pieces.`)
       : (vi ? `Đúng thế. Không ai trả được giá này bằng ít hơn ${k} mảnh.` : `You are right. Nobody can pay this price with fewer than ${k} pieces.`));
