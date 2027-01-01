@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
 from landing import INK, guest
-from loft import BLUE, GREEN, RED, WHITE, YELLOW, cloth, corner_angles, oliver, page, room, sand, side_lengths, steps, turned
+from loft import BLUE, GREEN, RED, SHOW, WHITE, YELLOW, checks, cloth, corner_angles, oliver, page, room, sand, side_lengths, turned
 from sheet import Sheet, both
 
 
@@ -34,21 +34,30 @@ SCRAPS = {                                                                      
 assert [n for n, (p, *_) in SCRAPS.items() if may_come_in([(round(a, 6), round(b, 6)) for a, b in p])] == ['A', 'C', 'E']
 
 TEXT = {
-    'en': dict(label=('rectangles', 'only'), queue='A red, a blue, a yellow, a green and a white piece of cloth lie in a queue in the sand before a wooden box. Oliver stands beside the box with one arm out',
-               fits='The corner of a page lies exactly in one corner of the blue cloth, which is five steps long and three steps wide', leans='The corner of a page lies in two corners of the leaning yellow cloth. In one it sticks out, in the other it leaves a gap',
-               stop='Oliver holds his hand up before the small green cloth, and Alice points at the label of the box', yes='The corner of a page lies exactly in a corner of the green cloth, which is three steps long and three steps wide',
-               corner='The white cloth stands on one corner, and the corner of a page lies exactly in its top corner', home='A book, a plate, a napkin that lies askew, a long bookmark, a leaf and a hanger lie beside a towel, with a torn page',
+    'en': dict(label=('rectangles', 'only'), queue='A red, a blue, a yellow, a green and a white piece of cloth lie in a queue in the sand before a wooden box. On its label are four lines and four square corners. Oliver stands beside the box with one arm out',
+               fits='The corner of a page lies exactly in one corner of the blue cloth, which is five squares long and three squares wide', leans='The corner of a page is tried in two corners of the leaning yellow cloth. In one it sticks out, in the other some yellow is left over beside it',
+               stop='Oliver holds his hand up before the small green cloth, and Alice points at the label of the box', yes='The corner of a page lies exactly in a corner of the green cloth, which is three squares long and three squares wide',
+               corner='The white cloth stands on one corner, and the corner of a page lies exactly in its top corner', home='A book, a plate, a napkin that lies askew, a long bookmark, a leaf and a hanger lie beside a towel, with the torn corner of a page',
                scraps='Seven shapes with the letters A to G: a long thin one, one with a slanting side, one that lies askew, a diamond that leans, a tall one, one with a round corner, and one with three sides'),
-    'vi': dict(label=('chỉ hình', 'chữ nhật'), queue='Mảnh vải đỏ, xanh dương, vàng, xanh lá và trắng xếp hàng trên cát trước một cái thùng gỗ. Oliver đứng cạnh thùng, dang một tay',
-               fits='Góc trang giấy đặt khít vào một góc của mảnh vải xanh dương dài năm bước, rộng ba bước', leans='Góc trang giấy đặt vào hai góc của mảnh vải vàng bị xiêu. Một góc thì giấy thò ra, góc kia thì hở một khoảng',
-               stop='Oliver giơ tay chặn mảnh vải nhỏ màu xanh lá, Alice chỉ vào tấm nhãn trên thùng', yes='Góc trang giấy đặt khít vào một góc của mảnh vải xanh lá, dài ba bước, rộng cũng ba bước',
-               corner='Mảnh vải trắng đứng trên một góc, góc trang giấy đặt khít vào góc trên cùng', home='Quyển sách, cái đĩa, chiếc khăn ăn đặt xiêu, dải đánh dấu sách, chiếc lá và cái mắc áo nằm cạnh chiếc khăn tắm, bên cạnh có một mảnh giấy xé',
-               scraps='Bảy hình mang chữ A đến G: hình dài và mỏng, hình có một cạnh xiên, hình đặt xiêu, hình có bốn cạnh nghiêng, hình cao, hình có một góc tròn, hình có ba cạnh'),
+    'vi': dict(label=('chỉ hình', 'chữ nhật'), queue='Mảnh vải đỏ, xanh dương, vàng, xanh lá và trắng xếp hàng trên cát trước một cái thùng gỗ. Nhãn thùng vẽ bốn vạch và bốn góc vuông. Oliver đứng cạnh thùng, dang một tay',
+               fits='Góc trang giấy đặt khít vào một góc của mảnh vải xanh dương dài năm ô, rộng ba ô', leans='Góc trang giấy đặt vào hai góc của mảnh vải vàng bị xiêu. Một góc thì giấy thò ra, góc kia thì bên cạnh giấy còn thừa một khoảng vàng',
+               stop='Oliver giơ tay chặn mảnh vải nhỏ màu xanh lá, Alice chỉ vào tấm nhãn trên thùng', yes='Góc trang giấy đặt khít vào một góc của mảnh vải xanh lá, dài ba ô, rộng cũng ba ô',
+               corner='Mảnh vải trắng đứng trên một góc, góc trang giấy đặt khít vào góc trên cùng', home='Quyển sách, cái đĩa, chiếc khăn ăn đặt xiêu, cái đánh dấu sách, chiếc lá và cái mắc áo nằm cạnh chiếc khăn tắm, bên cạnh có một mảnh giấy xé',
+               scraps='Bảy hình mang chữ A đến G: hình dài và hẹp, hình có một cạnh xiên, hình đặt xiêu, hình có bốn cạnh nghiêng, hình cao, hình có một góc tròn, hình có ba cạnh'),
 }
 
 
 def at(name, x, y, k):
     return [(x + k * a, y + k * b) for a, b in QUEUE[name]]
+
+
+def patch(s, name, pts):
+    """One piece of the queue. The cloths with square corners have squares that one can count."""
+    if may_come_in(QUEUE[name]):
+        m, n = (round(a) for a in side_lengths(QUEUE[name])[:2])
+        checks(s, pts, m, n, COLOUR[name])
+    else:
+        cloth(s, pts, COLOUR[name])
 
 
 def box(s, x, y, words, k=1.0):
@@ -60,8 +69,11 @@ def box(s, x, y, words, k=1.0):
     for i in (1, 2, 3):
         s.line(x - w / 2, y - h + i * h / 4, x + w / 2, y - h + i * h / 4, '#8a6238', 1.6)
     s.rect(x - w / 2 + 22 * k, y - h + 11 * k, w - 44 * k, h - 24 * k, '#fffdf6', INK, 1.8, 3)
-    s.rect(x - 34 * k, y - h + 24 * k, 34 * k, 16 * k, 'none', INK, 2.2)
-    s.rect(x + 14 * k, y - h + 19 * k, 13 * k, 24 * k, 'none', INK, 2.2)
+    top = y - h + 20 * k
+    for i in range(4):                                                              # the two questions as signs: four sides and four square corners
+        s.line(x + (-58 + 10 * i) * k, top, x + (-58 + 10 * i) * k, top + 20 * k, SHOW, 3)
+        a = x + (-8 + 18 * i) * k
+        s.poly([(a, top + 2 * k), (a, top + 16 * k), (a + 14 * k, top + 16 * k)], stroke=SHOW, width=3, closed=False)
     for i, line in enumerate(words):
         s.text(x, y - h + (65 + 22 * i) * k, line, INK, size=round(19 * k), bold=True)
 
@@ -78,7 +90,7 @@ def draw(lang, t, num):
         x -= min(wide)
         pts = at(name, x, 322, k)
         s.poly([(a + 5, b + 6) for a, b in pts], '#cdb37a')
-        cloth(s, pts, COLOUR[name])
+        patch(s, name, pts)
         x += max(wide) + (19 if name != 'white' else 0)
     assert x < 690
     s.save('01', lang, t['queue'])
@@ -87,7 +99,7 @@ def draw(lang, t, num):
     s = Sheet(700, 330)
     sand(s, 0, lines=False)
     s.rect(192, 62, 340, 204, '#cdb37a')
-    steps(s, 180, 50, 5, 3, 68, BLUE)
+    patch(s, 'blue', at('blue', 350, 152, 68))
     page(s, 180, 50, 0, 1.25)
     s.save('02', lang, t['fits'])
 
@@ -108,7 +120,7 @@ def draw(lang, t, num):
     s.add(oliver(384, 350, 1.16, 1, 22), kit.person('alice', 46, 368, 1.16, 1, 28))
     pts = at('green', 536, 306, 32)
     s.poly([(a + 6, b + 7) for a, b in pts], '#cdb37a')
-    cloth(s, pts, GREEN)
+    patch(s, 'green', pts)
     s.add(kit.cat(648, 372, .9, '#26241f', -1))
     s.save('04', lang, t['stop'])
 
@@ -116,7 +128,7 @@ def draw(lang, t, num):
     s = Sheet(700, 330)
     sand(s, 0, lines=False)
     s.rect(256, 64, 216, 216, '#cdb37a')
-    steps(s, 244, 52, 3, 3, 72, GREEN)
+    patch(s, 'green', at('green', 352, 160, 72))
     page(s, 244, 52, 0, 1.25)
     s.save('05', lang, t['yes'])
 
@@ -125,7 +137,7 @@ def draw(lang, t, num):
     sand(s, 0, lines=False)
     pts = at('white', 350, 184, 72)
     s.poly([(a + 8, b + 9) for a, b in pts], '#cdb37a')
-    cloth(s, pts, WHITE)
+    patch(s, 'white', pts)
     top = min(pts, key=lambda p: p[1])
     page(s, *top, 45, 1.25)
     s.save('06', lang, t['corner'])
@@ -133,7 +145,7 @@ def draw(lang, t, num):
     # 7: a towel at home
     s = Sheet(700, 400)
     s.rect(0, 0, 700, 400, '#fbf3e2')
-    s.rect(380, 40, 284, 320, '#9cc7bd', INK, 2.4, 4)
+    s.rect(380, 40, 284, 320, '#9cc7bd', INK, 2.4)
     for y in (62, 72, 328, 338):
         s.line(382, y, 662, y, '#fff', 4)
     page(s, 486, 166, 0, 1.3)

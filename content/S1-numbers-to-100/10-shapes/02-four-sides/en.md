@@ -15,6 +15,8 @@ Alma gives him the torn corner of an old page.
 
 "A rectangle has four sides," she says, "and four corners like this one."
 
+A corner like this is called a square corner. Four lines and four square corners are drawn on the label of the box.
+
 So the doorman has two questions.
 
 *Four sides? Four square corners?*
@@ -23,15 +25,15 @@ The red cloth comes first. It has only three sides. Oliver is sorry, but it must
 
 Now the blue cloth. Four sides? Yes. Oliver lays the page into a corner.
 
-![Take the corner of a page yourself. Does it fit into the other corners too?](figs/02-en.svg)
+![Here the page fits. Take the corner of a page yourself and test the other three corners.](figs/02-en.svg)
 
-It fits into each one. Nothing sticks out, and there is no gap. The blue cloth is five steps long and three steps wide. In it goes.
+It fits into each one. Nothing sticks out, and nothing is left over. The blue cloth is five squares long and three squares wide. In it goes.
 
 The yellow cloth is next. Four sides? Yes. But the yellow cloth leans, as if there were a strong wind.
 
-![Look at the page in both corners. What is wrong?](figs/03-en.svg)
+![Oliver tries one corner and then another. What is wrong?](figs/03-en.svg)
 
-Here the page sticks out. There it leaves a gap. The yellow cloth must stay outside, and it leans a little more.
+Here the page sticks out. There some yellow is left over beside it. The yellow cloth must stay outside, and it leans a little more.
 
 Now it is the turn of the green cloth. Oliver puts up his hand.
 
@@ -43,17 +45,17 @@ The green cloth stands before the box and does not know where to look.
 
 "Rectangles are long," says Oliver. "This one is as long as it is wide."
 
-Alice reads the label on the box once more. Then she gives Oliver the corner of the page.
+Alice looks at the label on the box once more. Then she points at the corner of the page.
 
 "Ask it," she says.
 
 *Four sides? Four square corners?*
 
-![What does the green cloth answer?](figs/05-en.svg)
+![What does the green cloth answer? Test its other corners with your own page.](figs/05-en.svg)
 
 Yes. And yes.
 
-Oliver turns the page over. There is no third question on the back. Nobody has ever asked for "long".
+Oliver goes up to the label until his nose touches it. Four lines. Four square corners. Nobody has ever asked for "long".
 
 So the green cloth goes into the box. It lies down on the blue one. It is still a square in there, with four equal sides.
 
@@ -98,7 +100,7 @@ Now look at the things on the towel. Are they all long? What is the same in all 
 
 > Four straight sides and four square corners make a rectangle. A square has them too. So a square is a rectangle with four equal sides.
 
-The blue cloth and the green cloth are both **rectangles**. In each of them the sides that face each other are equal. Only the green one is a **square** as well.
+The blue cloth and the green cloth are both **rectangles**. Only the green one is a **square** as well.
 
 ## Think about it
 
@@ -106,22 +108,22 @@ The blue cloth and the green cloth are both **rectangles**. In each of them the 
 
 1. Be the doorman. Which shapes may go in, and which must stay outside?
 2. Oliver has thought about it. "Then each rectangle is a square," he says. Is that right? How do you know?
-3. There is one more cloth behind the door. You cannot see it, but it has said yes two times. What do you know about it now? What do you not know?
+3. There is one more cloth in a closed bag. You cannot see it, but it has said yes two times. What do you know about it now? What do you not know?
 
 ::: {.answers}
-**Answers.** 1. A, C and E may go in. B, D and G have corners into which the page does not fit, and G has only three sides. F has a round corner. 2. No. The blue cloth is a rectangle, but it is five steps long and only three steps wide. A square has four equal sides. 3. You know that it is a rectangle. You do not know how long it is, if it is a square, or if it has spots.
+**Answers.** 1. A, C and E may go in. B, D and G have corners into which the page does not fit, and G has only three sides. F has a round corner. 2. No. The blue cloth is a rectangle, but it is five squares long and only three squares wide. A square has four equal sides. 3. You know that it is a rectangle. You do not know how long it is, if it is a square, or if it has spots.
 :::
 
 ## For the grown-up
 
-**The idea.** A name in mathematics is like a question at a door. Who can say yes to all the questions may come in, also if he looks different from the others. Much later this saves your child a lot of work: what is true for each rectangle is true for each square.
+**The idea.** A name in mathematics is like a question at a door. Whoever can say yes to all the questions may come in, even if he looks different from the others. Much later this saves your child a lot of work: what is true for each rectangle is true for each square.
 
-**If it goes wrong.** Nearly every child says "a square is not a rectangle", and many adults say it too. In daily life we use the word "rectangle" for the long ones only. Do not argue about the name. Ask the two questions of the tale, and let the corner of the page answer. If a square on its corner becomes "a diamond", turn the corner of the page with it and test again.
+**If it goes wrong.** Your child may say "a square is not a rectangle", and perhaps you would say it too. In daily life we often use the word "rectangle" for the long ones only. A teacher or a book may also treat the two as different kinds. Do not argue about the name. Ask the two questions of the tale, and let the corner of the page answer. If a square on its corner becomes "a diamond", turn the corner of the page with it and test again.
 
 **Tomorrow.** Put the corner of a page into your pocket. On the way test a door, a sign, a paving stone and a window. Ask before each test: "What do you think, will it fit?"
 
 ## History notes
 
-**Two boxes.** More than two thousand years ago a man wrote a large book about shapes. His name was Euclid, and the cat in our tales has his name. In front there is a list of words. A square, says the list, has four equal sides and four square corners. Then comes another word, "oblong". An oblong has four square corners too, but its sides are not all equal. So no square could go into the box of the oblongs. Our box is larger: both may come into the box of the rectangles. Nobody was wrong. People agree what a word is to mean, and then they keep to it.
+**Two boxes.** More than two thousand years ago a man wrote a large book about shapes. His name was Euclid, and the black cat in our tales is called after him. In front there is a list of words. A square, says the list, has four equal sides and four square corners. Then comes another word, "oblong". An oblong has four square corners too, but its sides are not all equal. So no square could go into the box of the oblongs. Our box is larger: both may come into the box of the rectangles. Nobody was wrong. People agree what a word is to mean, and sometimes they agree on something new.
 
 *Source: David E. Joyce, Clark University, "Euclid's Elements, Book I, Definition 22", aleph0.clarku.edu/~djoyce/elements/bookI/defI22.html, opened on 1 January 2027.*
