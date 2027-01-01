@@ -13,13 +13,13 @@ $$A=\begin{pmatrix}2&i\\-i&2\end{pmatrix},$$
 
 and Oliver read it as he had read every plate of this chapter. Left number times entry times right number, four products, and add. With $(1,1)$ under both feet he got $2+i-i+2=4$. A plus! The floor layer dipped her pen. Then he turned round to tell Alice, and all his pointers turned with him. Now $(i,i)$ was under both feet, and the meter showed $-4$.
 
-The floor layer crossed out the plus. Oliver turned on, and it was a plus again. Before he was back where he had started, there was a hole in the page.
+The floor layer crossed out the plus. Oliver turned on by another quarter, and it was a plus again. Before he was back where he had started, there was a hole in the page.
 
-![Figure 1. Oliver turns, and the old rule turns the reading with him, twice as fast. After an eighth of a turn it shows 4i, after a quarter −4.](figs/01-en.svg)
+![Figure 1. Oliver turns, and the old rule turns the reading with him, twice as fast. After an eighth of a turn it shows 4i, after a quarter −4. One disc is drawn for all four under his soles, because they point the same way.](figs/01-en.svg)
 
 It was even worse on the way. After an eighth of a turn the meter showed $4i$, and for that the book has no column at all.
 
-Nothing is wrong with the floor. A bilinear meter that gets the factor $c$ under both feet takes it out twice, $B(c\mathbf v,c\mathbf v)=c^2\,B(\mathbf v,\mathbf v)$. For a real number $c$ this did no harm, for $c^2$ is never negative, and in the fourth tale all the counting of pluses rested on that. But $i^2=-1$. Over the complex numbers one can turn each plus into a minus, and the old rule is of no use for measuring.
+Nothing is wrong with the floor. A bilinear meter that gets the factor $c$ under both feet takes it out twice, $B(c\mathbf v,c\mathbf v)=c^2\,B(\mathbf v,\mathbf v)$. For a real number $c$ this did no harm, for $c^2$ is never negative, and in the fourth tale all the counting of pluses rested on that. But $i^2=-1$. Over the complex numbers one can turn each plus into a minus, and the old rule is of no use for lengths and signs.
 
 ## A mirror for the left foot
 
@@ -37,9 +37,9 @@ $$1\cdot2\cdot1+1\cdot i\cdot i+(-i)(-i)\cdot1+(-i)\cdot2\cdot i=2-1-1+2=2.$$
 | (1, i) | 0 | 2 |
 | (1, -i) | 0 | 6 |
 
-If both arrows now get the factor $c$, the reading gets $\overline c\,c=|c|^2$. Oliver turned like a top, and the hand stayed at $4$. He got dizzy, and it still stayed at $4$.
+If both arrows now get the factor $c$, the reading gets $\overline c\,c=|c|^2$. Oliver turned like a top, and the hand stayed at $4$.
 
-![Figure 2. Both feet turn by the same angle. In the mirror the left one turns the other way, and the two turns cancel in the product.](figs/02-en.svg)
+![Figure 2. Both feet have turned by 35°. In the mirror the left one has turned by 35° the other way, and in the product the two turns cancel. All arrows have the length 1.](figs/02-en.svg)
 
 ::: {.verse}
 **The Mirror on the Left**
@@ -52,7 +52,7 @@ If both arrows now get the factor $c$, the reading gets $\overline c\,c=|c|^2$. 
 | But mirror what the left foot shows:
 | It turns back as the right foot goes.
 | The two turns meet, and both are gone,
-| And four stays four from that day on.
+| And four stays four as I turn on.
 :::
 
 ## Where the i goes
@@ -71,11 +71,11 @@ Two things follow at once. If both arrows are the same, the reading is its own m
 
 And the question on the delivery note? One enters an $i$ in neither column. In the book stand only readings of an arrow with itself. An $i$ can appear only between two different arrows: here $(1,0)$ on the left and $(0,1)$ on the right give $i$, and if they change feet, they give $-i$.
 
-Yet the $i$ is not lost to somebody who knows only the book. Put $(1,1)$, $(i,1)$, $(-1,1)$ and $(-i,1)$ under both feet. The readings are $4$, $6$, $4$ and $2$, all real. Count them with the factors $1$, $i$, $-1$ and $-i$ and take a quarter:
+Yet the $i$ is not lost to somebody who knows only the book. Put $(1,1)$, $(i,1)$, $(-1,1)$ and $(-i,1)$ under both feet. The readings are $4$, $6$, $4$ and $2$, all real. Multiply them by $1$, $i$, $-1$ and $-i$, add, and take a quarter:
 
 $$\tfrac14\,(4+6i-4-2i)=i.$$
 
-There is the entry of the plate. For any two arrows $\mathbf u$ and $\mathbf v$ the same four readings, of $\mathbf u+\mathbf v$, $i\mathbf u+\mathbf v$, $-\mathbf u+\mathbf v$ and $-i\mathbf u+\mathbf v$, give back $H(\mathbf u,\mathbf v)$.
+There is the entry of the plate. Why does it work? Put $c\mathbf u+\mathbf v$ under both feet, where $c$ is one of the four factors, and write $h$ for $H(\mathbf u,\mathbf v)$. The reading is $H(\mathbf u,\mathbf u)+H(\mathbf v,\mathbf v)+\overline c\,h+c\,\overline h$. Times $c$, the part with $h$ becomes $h$ itself, and all the others get the factor $c$ or $c^2$. The four values of $c$ add up to $0$, and so do their squares. Only $4h$ remains. So for any two arrows $\mathbf u$ and $\mathbf v$ the same four readings, of $\mathbf u+\mathbf v$, $i\mathbf u+\mathbf v$, $-\mathbf u+\mathbf v$ and $-i\mathbf u+\mathbf v$, give back $H(\mathbf u,\mathbf v)$.
 
 ## The floor layer counts again
 
@@ -91,11 +91,11 @@ Try it with the rods $(1,i)$ and $(1,-i)$. They read $2$ and $6$ with themselves
 
 $$P=\begin{pmatrix}1&1\\i&-i\end{pmatrix},\qquad P^*AP=\begin{pmatrix}2&0\\0&6\end{pmatrix}.$$
 
-Two pluses. The floor layer had cleared the floor in the meantime by completing squares, as she always does, only that her squares are now squares of sizes:
+Two pluses. The floor layer had cleared the floor in the meantime by completing squares, only that her squares are now squares of sizes. Under both feet lay $(x,y)$. The plate gives $2|x|^2+2|y|^2$, the product $\overline x\cdot i\cdot y$ and its mirror image. Half of $i$ makes this product: in $2\,|x+\frac i2\,y|^2$ there is $2\cdot\overline x\cdot\frac i2\,y=\overline x\cdot i\cdot y$, with its mirror image, and besides $2|x|^2$ also $2\cdot\frac14|y|^2=\frac12|y|^2$. Of the $2|y|^2$ there remain $\frac32|y|^2$, and the whole reading is
 
 $$2\,\bigl|x+\tfrac i2\,y\bigr|^2+\tfrac32\,|y|^2.$$
 
-Here the rod $(1,0)$ reads $2$, and the rod $(-\tfrac i2,1)$, for which the first square is zero, reads $\frac32$. The numbers differ from $2$ and $6$, but again there are two pluses. That the numbers of plus, minus and zero are the same with all rods, **Sylvester's law of inertia**, holds here again, and for the old reasons. Stretching or turning a rod multiplies its reading by $|c|^2$, and no minus turns into a plus in this way. And if one person found more pluses than another, then some arrow would lie at the same time in a space in which each arrow except $\mathbf 0$ reads more than $0$ and in a space in which none does. One can say this only because all these readings are real.
+Here the rod $(1,0)$ reads $2$, and the rod $(-\tfrac i2,1)$, for which the first square is zero, reads $\frac32$. The numbers differ from $2$ and $6$, but again there are two pluses. That the numbers of plus, minus and zero are the same with all rods, **Sylvester's law of inertia**, holds here again, and for the old reasons. Stretching or turning a rod multiplies its reading by $|c|^2$, and no minus turns into a plus in this way. And suppose that one person found more pluses than another. Then the space of her plus rods and the space of the other's minus and zero rods would be too big to meet only in $\mathbf 0$. They would share another arrow. In the first space it reads more than $0$, and in the second it does not. That cannot be. One can compare like this only because all these readings are real.
 
 ![Figure 4. One form with three pairs of rods. The plates differ, but the two cleared ones both have two pluses.](figs/04-en.svg)
 
@@ -113,13 +113,13 @@ Now forget the discs and take the two pointers as arrows in the plane, $(3,1)$ a
 
 ![Figure 6. One complex reading, two real ones. Left, the dot product 4. Right, the area 2. The dashed arrow is u after a quarter turn, and its dot product with v is 2.](figs/06-en.svg)
 
-It had to be like this. If the two arrows change places, the reading is mirrored: the real part does not notice, and the part with $i$ changes its sign. So for each Hermitian form the real part is a symmetric form and the imaginary part is an alternating one. The two even know each other. Turn $u$ by a quarter: $iu=-1+3i$. The dot product of this arrow with $v$ is $-1+3=2$, the area. The alternating meter is the symmetric one with the left foot turned by a quarter.
+It had to be like this. If the two arrows change places, the reading is mirrored: the real part does not notice, and the part with $i$ changes its sign. For an arrow with itself this part is $0$, because the reading is real. So for each Hermitian form the real part is a symmetric form and the imaginary part is an alternating one. The two even know each other. Turn $u$ by a quarter: $iu=-1+3i$. The dot product of this arrow with $v$ is $-1+3=2$, the area. The alternating meter is the symmetric one with the left foot turned by a quarter.
 
-What is all this for? In the physics of atoms the state of a thing is a list of complex numbers with the length $1$. Each quantity that one can measure, such as the energy, has a Hermitian plate, and $H(\mathbf v,\mathbf v)$ is the mean of many measurements in the state $\mathbf v$. It must be a real number, for nobody reads $4i$ from an instrument. Take our plate $A$. A single measurement then gives one of its eigenvalues, $1$ or $3$, and in the state $(1,0)$ both come equally often, so the mean is $2$, just as the plate says. That nature calculates in this way is something we believe the physicists, who have measured it.
+What is all this for? In the physics of atoms each quantity that one can measure, such as the energy, has a Hermitian plate. The state of a thing is a complex vector $\mathbf v$ of length $1$, and $H(\mathbf v,\mathbf v)$ is the mean of many measurements in this state. Such a mean must be a real number, for nobody reads $4i$ from an instrument. That nature follows this rule is a result of measurements, and we take it from the physicists.
 
 ## The road so far
 
-![Figure 7. From a plus that turned over to two meters in one box.](figs/07-en.svg)
+![Figure 7. The mirror makes the readings real, so the floor layer can count, and each Hermitian form holds two real ones.](figs/07-en.svg)
 
 The floor layer pasted a new sheet over the hole. She wrote "two pluses" on it, and under it "one plus, one minus", and let Oliver turn round three times before she trusted the ink. Then she packed her rods, the chalk and the level.
 

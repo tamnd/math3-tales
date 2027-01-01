@@ -15,11 +15,11 @@ và Oliver đọc nó như đã đọc mọi tấm biển trong chương này: s
 
 Bà thợ gạch dấu cộng đi. Oliver xoay thêm một phần tư vòng, lại ra cộng. Chưa đủ một vòng mà trang giấy đã thủng một lỗ.
 
-![Hình 1. Oliver xoay người, và theo quy tắc cũ thì số chỉ cũng quay, nhanh gấp đôi. Sau một phần tám vòng máy chỉ 4i, sau một phần tư vòng máy chỉ −4.](figs/01-vi.svg)
+![Hình 1. Oliver xoay người, và theo quy tắc cũ thì số chỉ cũng quay, nhanh gấp đôi. Sau một phần tám vòng máy chỉ 4i, sau một phần tư vòng máy chỉ −4. Chỉ vẽ một đĩa thay cho cả bốn đĩa dưới hai đế, vì chúng chỉ cùng một hướng.](figs/01-vi.svg)
 
 Ở giữa chừng còn rắc rối hơn. Xoay được một phần tám vòng thì máy chỉ $4i$, mà sổ của bà thì làm gì có cột nào cho số ấy.
 
-Cái nền chẳng có lỗi gì. Với máy đo song tuyến tính, nếu cả hai chân cùng được nhân với $c$ thì thừa số ấy được đưa ra ngoài hai lần: $B(c\mathbf v,c\mathbf v)=c^2\,B(\mathbf v,\mathbf v)$. Khi $c$ là số thực thì không sao, vì $c^2$ không bao giờ âm, và cả việc đếm dấu cộng ở chuyện thứ tư đều dựa vào điều đó. Nhưng $i^2=-1$. Trên trường số phức, dấu cộng nào cũng xoay thành dấu trừ được, và quy tắc cũ không còn dùng để đo được nữa.
+Cái nền chẳng có lỗi gì. Với máy đo song tuyến tính, nếu cả hai chân cùng được nhân với $c$ thì thừa số ấy được đưa ra ngoài hai lần: $B(c\mathbf v,c\mathbf v)=c^2\,B(\mathbf v,\mathbf v)$. Khi $c$ là số thực thì không sao, vì $c^2$ không bao giờ âm, và cả việc đếm dấu cộng ở chuyện thứ tư đều dựa vào điều đó. Nhưng $i^2=-1$. Trên trường số phức, dấu cộng nào cũng xoay thành dấu trừ được, và quy tắc cũ không còn dùng để đo độ dài hay đếm dấu được nữa.
 
 ## Tấm gương cho chân trái
 
@@ -37,9 +37,9 @@ $$1\cdot2\cdot1+1\cdot i\cdot i+(-i)(-i)\cdot1+(-i)\cdot2\cdot i=2-1-1+2=2.$$
 | (1; i) | 0 | 2 |
 | (1; -i) | 0 | 6 |
 
-Bây giờ nếu cả hai mũi tên cùng nhân với $c$ thì số chỉ được nhân với $\overline c\,c=|c|^2$. Oliver quay tít như con vụ, kim vẫn ở số $4$. Cậu chóng cả mặt, kim vẫn ở số $4$.
+Bây giờ nếu cả hai mũi tên cùng nhân với $c$ thì số chỉ được nhân với $\overline c\,c=|c|^2$. Oliver quay tít như con vụ, kim vẫn ở số $4$.
 
-![Hình 2. Hai chân quay cùng một góc. Trong gương, chân trái quay về phía ngược lại, nên trong tích hai góc quay triệt tiêu nhau.](figs/02-vi.svg)
+![Hình 2. Hai chân cùng quay 35°. Trong gương, chân trái quay 35° về phía ngược lại, nên trong tích hai góc quay triệt tiêu nhau. Mũi tên nào cũng dài 1.](figs/02-vi.svg)
 
 ::: {.verse}
 **Chân trái soi gương**
@@ -47,7 +47,7 @@ Bây giờ nếu cả hai mũi tên cùng nhân với $c$ thì số chỉ đư�
 | Xoay người một góc phần tư,
 | Đang là số bốn, thành trừ bốn ngay.
 | Nền nhà nằm đó, không lay,
-| Mà trang sổ mới đổi thay khác thường.
+| Mà con số cũ đổi thay lạ thường.
 |
 | Đem chân bên trái soi gương:
 | Hai chân hai hướng, hai đường ngược nhau.
@@ -57,7 +57,7 @@ Bây giờ nếu cả hai mũi tên cùng nhân với $c$ thì số chỉ đư�
 
 ## Chữ i đi đâu mất
 
-Cột cuối của bảng không có chữ $i$ nào, trong khi trên tấm biển có tới hai. Chúng đi đâu? Hãy đặt $(2;\ 1+i)$ dưới cả hai chân. Đường chéo chính cho $2\cdot4+2\cdot2=12$, vì $|1+i|^2=2$. Hai tích còn lại là
+Cột cuối của bảng không có chữ $i$ nào, trong khi trên tấm biển có tới hai. Chúng đi đâu? Hãy đặt $(2;\ 1+i)$ dưới cả hai chân. Đường chéo chính góp $2\cdot4+2\cdot2=12$, vì $|1+i|^2=2$. Hai tích còn lại là
 
 $$2\cdot i\cdot(1+i)=-2+2i,\qquad(1-i)\cdot(-i)\cdot2=-2-2i.$$
 
@@ -67,15 +67,15 @@ Tích này là ảnh trong gương của tích kia. Tổng của chúng là $-4$
 
 Giờ thì có thể nói rõ ta đang có gì. Một **dạng Hermite** $H$ nhận hai mũi tên và cho một số phức. Nó tuyến tính ở chỗ bên phải, và khi hai mũi tên đổi chỗ thì số chỉ bị soi gương: $H(\mathbf v,\mathbf u)=\overline{H(\mathbf u,\mathbf v)}$. Tên gọi này lấy từ tên nhà toán học Charles Hermite.
 
-Từ đó suy ra ngay hai điều. Khi hai mũi tên trùng nhau, số chỉ là ảnh trong gương của chính nó, nên $H(\mathbf v,\mathbf v)$ là số thực với mọi $\mathbf v$. Còn một thừa số ở bên trái thì khi đưa ra ngoài sẽ bị soi gương: $H(c\,\mathbf u,\mathbf v)=\overline c\,H(\mathbf u,\mathbf v)$. Vậy ở chỗ bên trái, dạng này không còn tuyến tính nữa mà là **tuyến tính liên hợp**. Các tích vô hướng ở Chương 8 chính là những dạng Hermite cho số dương với mọi mũi tên khác $\mathbf 0$.
+Từ đó suy ra ngay hai điều. Khi hai mũi tên trùng nhau, số chỉ là ảnh trong gương của chính nó, nên $H(\mathbf v,\mathbf v)$ là số thực với mọi $\mathbf v$. Còn một thừa số ở bên trái thì khi đưa ra ngoài sẽ bị soi gương: $H(c\,\mathbf u,\mathbf v)=\overline c\,H(\mathbf u,\mathbf v)$. Vậy ở chỗ bên trái, dạng này không còn tuyến tính nữa mà là **tuyến tính liên hợp**, nhiều sách gọi là nửa tuyến tính. Các tích vô hướng ở Chương 8 chính là những dạng Hermite cho số dương với mọi mũi tên khác $\mathbf 0$.
 
-Thế còn câu hỏi trên phiếu giao hàng? Chữ $i$ không phải ghi vào cột nào cả. Trong sổ chỉ có số chỉ của một mũi tên đo với chính nó. Chữ $i$ chỉ có thể hiện ra khi đo hai mũi tên khác nhau: ở đây $(1;\ 0)$ bên trái và $(0;\ 1)$ bên phải cho $i$, đổi chân thì cho $-i$.
+Thế còn câu hỏi trên phiếu giao hàng? Chữ $i$ không phải ghi vào cột nào cả. Trong sổ chỉ có số chỉ của một mũi tên đo với chính nó. Chữ $i$ chỉ có thể hiện ra khi đo hai mũi tên khác nhau: ở đây $(1;\ 0)$ bên trái đo với $(0;\ 1)$ bên phải được $i$, đổi chân thì được $-i$.
 
 Mà người nào chỉ có cuốn sổ trong tay cũng vẫn tìm lại được chữ $i$. Lần lượt đặt $(1;\ 1)$, $(i;\ 1)$, $(-1;\ 1)$ và $(-i;\ 1)$ dưới cả hai chân. Máy chỉ $4$, $6$, $4$ và $2$, toàn số thực. Nhân chúng với $1$, $i$, $-1$ và $-i$, cộng lại rồi lấy một phần tư:
 
 $$\tfrac14\,(4+6i-4-2i)=i.$$
 
-Đúng là số trên tấm biển. Với hai mũi tên $\mathbf u$ và $\mathbf v$ bất kỳ cũng vậy: bốn số chỉ của $\mathbf u+\mathbf v$, $i\mathbf u+\mathbf v$, $-\mathbf u+\mathbf v$ và $-i\mathbf u+\mathbf v$ cho ta tìm lại $H(\mathbf u,\mathbf v)$.
+Đúng là số trên tấm biển. Vì sao được như thế? Hãy đặt $c\mathbf u+\mathbf v$ dưới cả hai chân, với $c$ là một trong bốn thừa số ấy, và viết $h$ thay cho $H(\mathbf u,\mathbf v)$. Số chỉ là $H(\mathbf u,\mathbf u)+H(\mathbf v,\mathbf v)+\overline c\,h+c\,\overline h$. Nhân với $c$ thì phần có $h$ thành đúng $h$, các phần khác đều mang thừa số $c$ hoặc $c^2$. Bốn giá trị của $c$ cộng lại bằng $0$, bốn bình phương của chúng cũng vậy. Chỉ còn lại $4h$. Vậy với hai mũi tên $\mathbf u$ và $\mathbf v$ bất kỳ, bốn số chỉ của $\mathbf u+\mathbf v$, $i\mathbf u+\mathbf v$, $-\mathbf u+\mathbf v$ và $-i\mathbf u+\mathbf v$ cho ta tìm lại $H(\mathbf u,\mathbf v)$.
 
 ## Bà thợ đếm lại từ đầu
 
@@ -91,15 +91,15 @@ Thử với hai cây thước $(1;\ i)$ và $(1;\ -i)$. Theo bảng đầu tiên
 
 $$P=\begin{pmatrix}1&1\\i&-i\end{pmatrix},\qquad P^*AP=\begin{pmatrix}2&0\\0&6\end{pmatrix}.$$
 
-Hai dấu cộng. Trong lúc đó bà thợ cũng đã dọn xong nền theo lối quen của bà là ghép thành bình phương, chỉ khác là lần này các bình phương là bình phương của độ lớn:
+Hai dấu cộng. Trong lúc đó bà thợ cũng đã dọn xong nền bằng cách ghép thành bình phương, chỉ khác là lần này các bình phương là bình phương của độ lớn. Dưới cả hai chân là $(x;\ y)$. Tấm biển cho $2|x|^2+2|y|^2$, tích $\overline x\cdot i\cdot y$ và ảnh trong gương của tích ấy. Muốn có tích này thì lấy một nửa của $i$: trong $2\,|x+\frac i2\,y|^2$ có $2\cdot\overline x\cdot\frac i2\,y=\overline x\cdot i\cdot y$ cùng với ảnh trong gương của nó, và ngoài $2|x|^2$ còn có $2\cdot\frac14|y|^2=\frac12|y|^2$. Trong $2|y|^2$ còn lại $\frac32|y|^2$, vậy số chỉ là
 
 $$2\,\bigl|x+\tfrac i2\,y\bigr|^2+\tfrac32\,|y|^2.$$
 
-Ở đây cây thước $(1;\ 0)$ cho $2$, còn cây thước $(-\tfrac i2;\ 1)$, cây làm cho bình phương thứ nhất bằng $0$, thì cho $\frac32$. Khác với $2$ và $6$, nhưng vẫn là hai dấu cộng. Dùng bộ thước nào thì số dấu cộng, số dấu trừ và số các số $0$ cũng như nhau: **luật quán tính Sylvester** ở đây lại đúng, và vẫn vì những lý do cũ. Kéo dài hay xoay một cây thước chỉ làm số chỉ của nó được nhân với $|c|^2$, nên không dấu trừ nào hóa thành dấu cộng. Và nếu có người đếm được nhiều dấu cộng hơn người khác thì ắt có một mũi tên khác $\mathbf 0$ nằm cùng lúc trong hai không gian: ở không gian thứ nhất mọi mũi tên khác $\mathbf 0$ đều cho số lớn hơn $0$, ở không gian thứ hai thì không mũi tên nào như thế. So được lớn bé như vậy là nhờ mọi số chỉ ấy đều là số thực.
+Ở đây cây thước $(1;\ 0)$ đo với chính nó được $2$. Cây thước $(-\tfrac i2;\ 1)$ làm cho bình phương thứ nhất bằng $0$, và đo với chính nó được $\frac32$. Khác với $2$ và $6$, nhưng vẫn là hai dấu cộng. Dùng bộ thước nào thì số dấu cộng, số dấu trừ và số các số $0$ cũng như nhau: **luật quán tính Sylvester** ở đây lại đúng, và vẫn vì những lý do cũ. Kéo dài hay xoay một cây thước chỉ làm số chỉ của nó được nhân với $|c|^2$, nên không dấu trừ nào hóa thành dấu cộng. Còn giả sử có người đếm được nhiều dấu cộng hơn người khác. Khi ấy không gian của những cây thước mang dấu cộng của người này và không gian của những cây mang dấu trừ hay số $0$ của người kia quá lớn, không thể chỉ gặp nhau ở $\mathbf 0$. Chúng phải có chung một mũi tên khác. Theo không gian thứ nhất, số chỉ của nó lớn hơn $0$. Theo không gian thứ hai thì không thể như thế. Ta so lớn bé được vì các số chỉ ấy đều là số thực.
 
 ![Hình 4. Một dạng, ba bộ thước. Các tấm biển khác nhau, nhưng hai tấm đã dọn xong đều có hai dấu cộng.](figs/04-vi.svg)
 
-Có cái nền nào mang dấu trừ không? Hãy lấy tấm biển $\begin{pmatrix}0&i\\-i&0\end{pmatrix}$. Cả hai cây thước đều cho $0$, nên chẳng có bình phương nào để bắt đầu. Ở chuyện thứ hai, ta đã lấy tổng hai cây thước để gỡ thế bí, nhưng ở đây $(1;\ 1)$ cho $i-i=0$. Alice bèn xoay cây thước thứ hai một phần tư vòng rồi mới cộng. Lúc ấy $(1;\ i)$ cho $-2$, $(1;\ -i)$ cho $2$, và đo với nhau thì chúng cho $0$. Một dấu cộng, một dấu trừ.
+Có cái nền nào mang dấu trừ không? Hãy lấy tấm biển $\begin{pmatrix}0&i\\-i&0\end{pmatrix}$. Cả hai cây thước đo với chính mình đều được $0$, nên chẳng có bình phương nào để bắt đầu. Ở chuyện thứ hai, ta đã lấy tổng hai cây thước để gỡ thế bí, nhưng ở đây $(1;\ 1)$ chỉ được $i-i=0$. Alice bèn xoay cây thước thứ hai một phần tư vòng rồi mới cộng. Lúc ấy $(1;\ i)$ đo với chính nó được $-2$, $(1;\ -i)$ được $2$, còn đo với nhau thì được $0$. Một dấu cộng, một dấu trừ.
 
 ![Hình 5. Số chỉ của (1; c) khi cái que c quay hết một vòng. Ở nền thứ nhất, nó luôn nằm giữa 2 và 6. Ở nền thứ hai, nó đi qua 0 và mang cả hai dấu.](figs/05-vi.svg)
 
@@ -113,17 +113,17 @@ Bây giờ hãy quên mấy cái đĩa đi và coi hai cái que là hai mũi tê
 
 ![Hình 6. Một số phức gồm hai số thực. Bên trái là tích vô hướng 4, bên phải là diện tích 2. Mũi tên nét đứt là u sau khi quay một phần tư vòng, tích vô hướng của nó với v bằng 2.](figs/06-vi.svg)
 
-Mà cũng phải thế thôi. Khi hai mũi tên đổi chỗ, số chỉ bị soi gương: phần thực không hay biết gì, còn phần ảo thì đổi dấu. Vậy với mọi dạng Hermite, phần thực là một dạng đối xứng và phần ảo là một dạng thay phiên. Hai dạng ấy còn quen biết nhau nữa. Xoay $u$ một phần tư vòng được $iu=-1+3i$. Tích vô hướng của mũi tên này với $v$ là $-1+3=2$, đúng bằng diện tích. Máy đo thay phiên chính là máy đo đối xứng khi chân trái xoay thêm một phần tư vòng.
+Mà cũng phải thế. Khi hai mũi tên đổi chỗ, số chỉ bị soi gương: phần thực không hay biết gì, còn phần ảo thì đổi dấu. Một mũi tên đo với chính nó thì phần ảo bằng $0$, vì số chỉ là số thực. Vậy với mọi dạng Hermite, phần thực là một dạng đối xứng và phần ảo là một dạng thay phiên. Hai dạng ấy còn liên hệ với nhau. Xoay $u$ một phần tư vòng được $iu=-1+3i$. Tích vô hướng của mũi tên này với $v$ là $-1+3=2$, đúng bằng diện tích. Máy đo thay phiên chính là máy đo đối xứng khi chân trái xoay thêm một phần tư vòng.
 
-Tất cả những thứ này để làm gì? Trong vật lý nguyên tử, trạng thái của một vật là một dãy số phức có độ dài $1$. Mỗi đại lượng đo được, chẳng hạn năng lượng, có một tấm biển Hermite, và $H(\mathbf v,\mathbf v)$ là trung bình của nhiều lần đo khi vật ở trạng thái $\mathbf v$. Nó phải là số thực, vì chẳng ai đọc được $4i$ trên một dụng cụ đo. Lấy tấm biển $A$ của ta: mỗi lần đo cho một trong hai trị riêng của nó, $1$ hoặc $3$. Ở trạng thái $(1;\ 0)$, hai số ấy xuất hiện nhiều như nhau, nên trung bình là $2$, đúng như tấm biển nói. Còn chuyện thiên nhiên tính toán theo cách ấy thì ta tin lời các nhà vật lý, những người đã đo.
+Tất cả những thứ này để làm gì? Trong vật lý nguyên tử, mỗi đại lượng đo được, chẳng hạn năng lượng, có một tấm biển Hermite. Trạng thái của một vật là một vector phức $\mathbf v$ có độ dài bằng $1$, và $H(\mathbf v,\mathbf v)$ là trung bình của nhiều lần đo ở trạng thái ấy. Số trung bình này phải là số thực, vì chẳng ai đọc được $4i$ trên một dụng cụ đo. Thiên nhiên có theo quy tắc ấy thật không? Các nhà vật lý đã đo và bảo là có. Ta tin họ.
 
 ## Con đường đã đi
 
-![Hình 7. Từ một dấu cộng bị lật đến hai máy đo trong một hộp.](figs/07-vi.svg)
+![Hình 7. Nhờ tấm gương mà số chỉ là số thực, nên bà thợ đếm được dấu, và mỗi dạng Hermite chứa hai dạng thực.](figs/07-vi.svg)
 
-Bà thợ dán một tờ giấy mới che cái lỗ thủng. Bà ghi "hai dấu cộng", xuống dòng ghi "một cộng, một trừ", rồi bắt Oliver xoay đủ ba vòng mới chịu tin nét mực của mình. Xong đâu đấy bà thu dọn thước, phấn và ống thủy.
+Bà thợ dán một tờ giấy mới che cái lỗ thủng. Bà ghi "hai dấu cộng", xuống dòng ghi "một cộng, một trừ", rồi bắt Oliver xoay đủ ba vòng mới chịu tin nét mực của mình. Xong đâu đấy bà thu dọn thước, phấn và thước thủy.
 
-Trên bàn ở phòng thí nghiệm, bà để lại một cái nền để tập: $x^2+4xy+y^2$. Theo sổ của bà thì nền này có một dấu cộng và một dấu trừ. Oliver không dám chê cách đếm của bà, nhưng cậu có hai bàn tay và cả một buổi chiều. Liệu cậu có tìm ra hai cây thước trực giao đối với cái nền này mà cây nào cũng cho dấu cộng không?
+Trên bàn ở phòng thí nghiệm, bà để lại một cái nền để tập: $x^2+4xy+y^2$. Theo sổ của bà thì nền này có một dấu cộng và một dấu trừ. Oliver không dám chê cách đếm của bà, nhưng cậu có hai bàn tay và cả một buổi chiều. Liệu cậu có tìm ra hai cây thước trực giao đối với cái nền này mà cây nào đo với chính nó cũng ra dấu cộng không?
 
 ## Bí mật toán học
 

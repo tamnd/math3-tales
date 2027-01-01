@@ -106,8 +106,6 @@ if __name__ == '__main__':
         h, t = times(mirror(a), b), times(J, a)
         assert h == c(a[0] * b[0] + a[1] * b[1], a[0] * b[1] - a[1] * b[0])
         assert h[1] == t[0] * b[0] + t[1] * b[1]
-    # A state and the mean of two measured values, 1 and 3, each in half of the cases.
-    assert new(A, (I, O), (I, O)) == c(2) and F(1, 2) * 1 + F(1, 2) * 3 == 2
     # The questions.
     q = ((c(1), c(0, 2)), (c(0, -2), c(1)))
     assert new(q, ONES, ONES) == c(2) and new(q, V1, V1) == c(-2) and new(q, V2, V2) == c(6)

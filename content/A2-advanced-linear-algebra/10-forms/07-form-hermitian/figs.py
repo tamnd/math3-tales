@@ -6,10 +6,10 @@ from sums import FOUR, ONE, SWAP, TWO, A, new
 
 TEXT = {
     'en': dict(
-        turns=['no turn', 'an eighth', 'a quarter'], foot='both feet', dial='reading', left='left foot', right='right foot', mirror='in the mirror', prod='product',
-        same='the same as before the turn', real='real numbers', total='sum −4', im='part with i',
+        turns=['no turn', 'an eighth', 'a quarter'], foot='both feet', dial='reading', left='left foot', right='right foot', mirror='in the mirror: −35°', prod='product',
+        same='0°, as before the turn', real='real numbers', total='sum −4', im='part with i',
         rods=['(1, 0), (0, 1)', '(1, i), (1, −i)', '(1, 0), (−i/2, 1)'], clear=['not cleared', 'two pluses', 'two pluses'],
-        c='c =', floors=['2, i over −i, 2', '0, i over −i, 0'], show='reading of (1, c)', dot='dot product 4', area='area 2', part='4 + 2i',
+        c='c =', show='reading of (1, c)', dot='dot product 4', area='area 2', part='4 + 2i',
         u='u = (3, 1)', v='v = (1, 1)', iu='iu = (−1, 3)',
         road=[('Old rule', 'a turn flips the plus'), ('Mirror', 'left foot conjugated'), ('Real readings', 'the i cancels'),
               ('New rods', 'mirror and transpose'), ('Inertia', 'plus and minus stay'), ('Two meters', 'dot product and area')],
@@ -21,10 +21,10 @@ TEXT = {
                 'Two arrows with their dot product and with their area, and one arrow after a quarter turn',
                 'Six steps from a plus that turns over to a symmetric and an alternating part']),
     'vi': dict(
-        turns=['chưa quay', 'một phần tám vòng', 'một phần tư vòng'], foot='hai chân', dial='số chỉ', left='chân trái', right='chân phải', mirror='trong gương', prod='tích',
-        same='y như trước khi quay', real='số thực', total='tổng −4', im='phần có i',
+        turns=['chưa quay', 'một phần tám vòng', 'một phần tư vòng'], foot='hai chân', dial='số chỉ', left='chân trái', right='chân phải', mirror='trong gương: −35°', prod='tích',
+        same='0°, như trước khi quay', real='số thực', total='tổng −4', im='phần có i',
         rods=['(1; 0), (0; 1)', '(1; i), (1; −i)', '(1; 0), (−i/2; 1)'], clear=['chưa dọn', 'hai dấu cộng', 'hai dấu cộng'],
-        c='c =', floors=['2, i trên −i, 2', '0, i trên −i, 0'], show='số chỉ của (1; c)', dot='tích vô hướng 4', area='diện tích 2', part='4 + 2i',
+        c='c =', show='số chỉ của (1; c)', dot='tích vô hướng 4', area='diện tích 2', part='4 + 2i',
         u='u = (3; 1)', v='v = (1; 1)', iu='iu = (−1; 3)',
         road=[('Quy tắc cũ', 'quay là mất dấu cộng'), ('Tấm gương', 'chân trái lấy liên hợp'), ('Số chỉ thực', 'phần có i triệt tiêu'),
               ('Bộ thước mới', 'chuyển vị và liên hợp'), ('Quán tính', 'dấu cộng, trừ giữ nguyên'), ('Hai máy đo', 'tích vô hướng, diện tích')],
@@ -69,6 +69,7 @@ def mirrored(t, num):
     s.text(218, 118, '·', size=34, bold=True)
     disc(s, 325, 110, 60, a, INK)
     s.text(325, 200, t['right'], bold=True)
+    s.text(325, 222, '35°')
     s.text(433, 118, '=', size=28, bold=True)
     disc(s, 540, 110, 60, 0, ORANGE)
     s.text(540, 200, t['prod'], bold=True)
@@ -126,7 +127,7 @@ def readings(t, num):
         s.text(x, 334, words, bold=True)
     s.text(x0 - 12, 334, t['c'], at='end')
     s.text(x0 - 30, 18, t['show'], at='start')
-    for plate, colour, y, words in ((A, BLUE, 4, t['floors'][0]), (SWAP, ORANGE, 0, t['floors'][1])):
+    for plate, colour, y, entry in ((A, BLUE, 4, '2'), (SWAP, ORANGE, 0, '0')):
         points = []
         for k in range(97):
             a = 2 * pi * k / 96
@@ -137,7 +138,7 @@ def readings(t, num):
             value = new(plate, ((1, 0), c), ((1, 0), c))
             assert value[1] == 0 and abs(float(value[0]) - (y - 2 * sin(pi * k / 2))) < 1e-9
             s.dot(*q(pi * k / 2, float(value[0])), colour, 6)
-        s.text(x0 + wide + 18, q(0, y)[1] + 6, words, at='start', bold=True)
+        s.matrix(x0 + wide + 40, q(0, y)[1] - 38, [[entry, 'i'], ['−i', entry]], w=44, h=34, fill=lambda i, j, colour=colour: (colour, .2))
     assert len(FOUR) == 4
     return s
 
