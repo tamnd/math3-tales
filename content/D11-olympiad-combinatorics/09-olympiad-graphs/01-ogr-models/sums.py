@@ -77,6 +77,9 @@ if __name__ == '__main__':
     assert good == [2]
     assert fewest(({3, 7}, {1, 9}), (1, 9), (3, 7))[0] == 8  # the questions: the colours alternate
     assert fewest(({7, 9}, {1, 3}), closed=6)[0] is None  # the cat on square 6
+    # Oliver's first five jumps: no jam, and still a way of 16; but A cannot stay on 7
+    assert fewest(({7, 9}, {1, 3}), (7, 3), (2, 9))[0] == 13 and 9 in NEXT[2] and 4 in NEXT[9]
+    assert fewest(({9}, {1, 3}), (3,), (2, 9), closed=7)[0] is None
     assert all((i - j) % 9 in (1, 2, 7, 8) for i in range(9) for j in TABLE[i]) and {len(v) for v in TABLE.values()} == {4}
     assert 2 * 7 * 6 * 2 == 168
     assert 9 * 3 == 27 and 9 * 4 == 36 and comb(5, 2) == 10 == 5 * 4 // 2

@@ -1,15 +1,15 @@
 ---
 title: Four Knights in a Small Box
 form: 2
-quote: "I do not mind where I stand. I only mind who is standing there already."
+quote: "Every square that I want has somebody on it. I find this rude."
 by: "A white knight, upper left corner"
 ---
 
-The box was no larger than a slice of bread, and the man who bent over it was one of the two strongest men of Red Roof Village. Magnus had come to the arcade for the season, to wrestle in the ring. Nobody wrestles in the morning. So he sat down between the ropes and tried to help four wooden knights.
+The box was no larger than a slice of bread, and the man who bent over it was one of the two strongest men of Red Roof Village. Magnus had come to the arcade for the season, to wrestle in the ring. Nobody wrestles in the morning. So he sat in the ring and tried to help four wooden knights.
 
-The arcade stands on a wooden pier at the last island of the Archipelago. It has twelve halls full of problems, and anybody may try any of them for nothing. A try that goes wrong is pinned to the wall, with a note that says where it broke. This box had a wall of its own. On its lid one could read: *Four knights live in a small box. The white ones want to move down, and the black ones want to move up.*
+The arcade stands on a pier at the last island of the Archipelago. It has twelve halls full of problems, and anybody may try them for nothing. Each try is pinned to the wall, also the bad ones. This box had a wall of its own. On its lid one could read: *Four knights live in a small box. The white ones want to move down, and the black ones want to move up.*
 
-When Magnus took hold of one knight, he always had two of them in his hand. So he drew the nine squares with chalk on the floor of the ring, each as wide as a tea tray, and fetched four large knights from the garden chess on the pier. These are the rules:
+When Magnus took hold of one knight, he always had two of them in his hand. So he drew the nine squares with chalk on the floor of the ring, and fetched four large knights from the garden chess. These are the rules:
 
 - Two white knights stand in the upper corners and two black ones in the lower corners.
 - A knight jumps as in chess: two squares straight on and then one to the side. He flies over everything that stands between.
@@ -20,23 +20,23 @@ How many jumps does one need at least?
 
 ![Figure 1. The start and the goal. The numbers are the names of the squares. The arrows show the two jumps from square 1.](figs/01-en.svg)
 
-Here one can put the tale away for ten minutes. Nine squares on a sheet of paper, two light coins and two dark coins are enough. Count every jump.
+Here one can put the tale away for ten minutes and try it with two light coins and two dark ones. Count every jump.
 
 ## Eight jumps and a crowd
 
-Oliver looked at a single knight first, and he saw something true. From square 1 a knight comes to square 7, the corner below, in two jumps: 1, 6, 7. One jump does not do it. There are four knights, and four times two is eight. So he bet the washing-up on eight.
+Two children had come to watch. Oliver, who bets on everything, looked at a single knight first, and he saw something true. From square 1 a knight comes to square 7, the corner below, in two jumps: 1, 6, 7. One jump does not do it. There are four knights, and four times two is eight. So he bet the washing-up on eight.
 
 The white knight jumped from 1 to 6. The black one on 7 wanted to go up to 1, and the short way for him leads over 6 as well. But 6 was taken. So he stepped aside to 2, and the white knight went on to 7. That made three jumps, and one knight was at home.
 
-Now the black one sat on 2. From there a knight can go to 7 or to 9 and nowhere else. On 7 stood the white knight who had just arrived, and on 9 stood the other black one, who could not leave before somebody made room for him. Whoever moved was soon in the way of the next. When at last all four stood where they should, Alice had counted 24 jumps.
+Now the black one sat on 2. From there a knight can go to 7 or to 9 and nowhere else. On 7 stood the white knight, and he was not to move again, as he was at home. So the black one from 9 went on to 4, and the one from 2 came to 9. After five jumps he stood in a lower corner again. Oliver tried many things, but as long as the white knight kept his corner, the others never came right. In the end he had to leave it. When all four stood where they should, Alice, the other child, had counted 24 jumps.
 
-On the wall hung the notes of the others: 20, 18, 16, 22, 16, 18. No number was smaller than 16. Under one of the sixteens somebody had written: *14 must be possible. I was only tired.* This is the trouble with such a wall. A thousand tries that failed say nothing about the next one. If fewer than 16 jumps are not enough, then there must be a reason that holds for every way to jump, also for the ways that nobody has thought of.
+On the wall hung the numbers of the others: 20, 18, 16, 22, 16, 18. Under one of the sixteens somebody had written: *14 must be possible. I was only tired.* A wall cannot answer him. A thousand tries that failed say nothing about the next one. To be sure of 16 one needs a reason that holds for every way to jump, also for the ways that nobody has thought of.
 
 ## Nine cards and eight strings
 
-What does a knight on square 1 have to know? He can go to 6 and to 8. That 6 lies in the right column, and that a jump has a corner in it, makes no difference to him once he has landed.
+What does a knight on square 1 have to know? He can go to 6 and to 8. Where these squares lie makes no difference to him.
 
-Alice put a card with its number on each square. Magnus had string in his pocket, as ropes are always coming loose in a ring. Wherever a knight can jump from one square to another, they tied a string from card to card.
+Alice put a card with its number on each square. Magnus had string in his pocket. Wherever a knight can jump from one square to another, they tied a string from card to card.
 
 | Card | Strings go to | Card | Strings go to |
 |:-:|:-:|:-:|:-:|
@@ -45,15 +45,15 @@ Alice put a card with its number on each square. Magnus had string in his pocket
 | 3 | 4 and 8 | 8 | 1 and 3 |
 | 4 | 3 and 9 | 9 | 2 and 4 |
 
-The table names sixteen ends, and each string has two ends, so there are eight strings. Card 5 has none, because no jump leads into the middle. Euclid, the black cat, had already lain down on it, and nobody had to ask him to move.
+These are sixteen ends, so there are eight strings. Card 5 has none, because no jump leads into the middle. The cat of the arcade, a black one named Euclid, had already lain down on it, and nobody had to ask him to move.
 
-On the floor the strings lay crosswise like a star. Then Alice and Magnus lifted the cards, with the strings still tied to them, and pulled. The star came open, and they held one single loop: 1, 6, 7, 2, 9, 4, 3, 8 and back to 1.
+On the floor the strings lay crosswise like a star. Then Alice and Magnus lifted the cards and pulled. The star came open, and they held one single loop: 1, 6, 7, 2, 9, 4, 3, 8 and back to 1.
 
 ![Figure 2. Left the floor with the strings, right the same eight strings pulled open. Each string joins the same two cards as before.](figs/02-en.svg)
 
-They had thrown away the rows and the columns, the corners and the middle, and the form of a jump. They had kept one thing: from which square one can jump to which. The puzzle asks for nothing else. Two cards that are joined by a string are called **neighbours** here, also if they lay far apart on the floor.
+They had thrown away the rows, the columns and the form of a jump. They had kept one thing: from which square one can jump to which. The puzzle asks for nothing else. Two cards that are joined by a string are called **neighbours** here, also if they lay far apart on the floor.
 
-A drawing of this kind is called a **graph**. It has points, and some pairs of points are joined. In the hall of the ring people say posts and ropes. The number of ropes at a post is its **degree**. Here eight cards have the degree 2, and card 5 has the degree 0. Where one draws a post does not count, and it does not count either if two ropes cross. So one may pull the drawing into any form that is good to look at.
+A drawing of this kind is called a **graph**. It has points, and some pairs of points are joined. Beside a wrestling ring one calls the points **posts** and the lines **ropes**, and this chapter does so too. So a card is a post here, and a string is a rope. The number of ropes at a post is its **degree**. Eight cards have the degree 2, and card 5 has the degree 0. Where one draws a post does not count, and two ropes may cross. So one may pull the drawing into any form that is good to look at.
 
 ::: {.verse}
 **What the String Keeps**
@@ -71,9 +71,9 @@ A drawing of this kind is called a **graph**. It has points, and some pairs of p
 
 ## Nobody overtakes
 
-On the loop a jump is a step to one of the two neighbours. Only one knight moves at a time, and only to an empty card. To get past the next knight, he would have to land on that knight's card, and this is forbidden. So nobody ever overtakes anybody. The order of the four knights round the loop stays the same, however long they jump.
+On the loop a jump is a step to one of the two neighbours. Only one knight moves at a time, and only to an empty card. To get past the next knight, he would have to land on that knight's card, and this is forbidden. So nobody overtakes, and the order of the four knights round the loop stays the same, however long they jump.
 
-Call the knights A, B, C and D in the order of the loop. A is white and starts on 1. B is black, on 7. C is black, on 9. D is white, on 3. At the end the four stand in the four corners again, and in the same order. So as soon as we know the corner of A, we know all of them. Only four cases are possible:
+Call the knights A, B, C and D in the order of the loop. A is white and starts on 1. B is black, on 7. C is black, on 9. D is white, on 3. At the end the four stand in the four corners again, and in the same order. So the corner of A tells us all of them, and only four cases are possible:
 
 | A (white) | B (black) | C (black) | D (white) | What is wrong |
 |:-:|:-:|:-:|:-:|---|
@@ -84,9 +84,9 @@ Call the knights A, B, C and D in the order of the loop. A is white and starts o
 
 ![Figure 3. The four knights on the loop at the start. From each corner it is four strings to the opposite corner, in both directions.](figs/03-en.svg)
 
-The second row is Oliver's plan. His knight does reach 7 in two jumps, but then the order pushes the others to the wrong places. Only the third row is good. There each knight stands in the corner opposite to his own. On the loop this is four strings away, whichever way round he goes. So each knight needs at least 4 jumps, and together they need at least $4\cdot4=16$. We have used only the rules, and so this holds for every way to jump.
+The second row is Oliver's plan: A is at home on 7, and so B and D are in the wrong corners. Only the third row is good. There each knight stands in the corner opposite to his own. On the loop this is four strings away, whichever way round he goes. So each knight needs at least 4 jumps, and together they need at least $4\cdot4=16$. We have used only the rules, and so this holds for every way to jump.
 
-That is half of the answer. It says that nobody can do better than 16. The other half must show that 16 is possible, and for this one shows the jumps. Let all four go round in the same direction. In one round A, B, C and D jump one after the other, each to the next card of the loop.
+That is half of the answer: nobody can do better than 16. The other half must show 16 jumps that work. Let all four go round in the same direction. In one round A, B, C and D jump one after the other, each to the next card of the loop.
 
 | | A | B | C | D | Jumps so far |
 |---|:-:|:-:|:-:|:-:|:-:|
@@ -104,21 +104,21 @@ Oliver wrote *16, and nobody was tired* on a note, pinned it over the others, an
 
 ## Who is a post, and who is a rope?
 
-Magnus now looked at his own list of worries with other eyes. For a summer show he had promised nine wrestlers that each of them would fight against exactly three of the others. He had been making plans for a week.
+Magnus had a worry of his own. For a summer show he had promised nine wrestlers that each of them would fight against exactly three of the others. He had been making plans for a week.
 
-Let the wrestlers be posts, and a fight a rope between two of them. Each rope has two ends. If one asks every post for its number of ropes and adds the answers, one counts each rope twice. So the sum of all degrees is twice the number of ropes, and this is an even number. Nine wrestlers with three fights each give 27. That is odd, so there is no such plan, and Magnus could stop looking for it.
+Let the wrestlers be posts, and a fight a rope between two of them. If one adds the degrees of all posts, one counts each rope twice, once at each end. So this sum is twice the number of ropes, and it is even. Nine wrestlers with three fights each give 27. That is odd, so there is no such plan, and Magnus could stop looking for it.
 
-With four fights each the sum is 36, which allows 18 fights. That the sum is even does not yet show that a plan exists. But one can see a plan: all nine stand in a circle, and each fights the two on his left and the two on his right.
+With four fights each the sum is 36. An even sum does not yet show that a plan exists, but Figure 5 shows one.
 
-The posts need not be people. The arcade has five crews: for the lamps, the soup, the ropes, the tickets and the bell. Any two crews have exactly one person in common, and each person is in exactly two crews. How many people are they? Oliver drew a point for each person, and did not know how many points to draw. Alice took the crews as posts. Two crews share one person, so let this person be the rope between them. Each of five posts has a rope to the four others. This makes $\frac{5\cdot4}2=10$ ropes, so there are ten people, and four in each crew.
+People can also be the ropes. The arcade has five crews: for the lamps, the soup, the ropes, the tickets and the bell. Any two crews have exactly one person in common, and each person is in exactly two crews. How many people are they? Alice took the crews as posts. The one person whom two crews share is the rope between them. A person is in two crews only, so he is one rope only, and two different ropes are two different people. Each of the five posts has a rope to the four others. This makes $\frac{5\cdot4}2=10$ ropes, so there are ten people.
 
-![Figure 5. Left: nine in a circle with four fights each. Right: five crews as posts. Each of the ten ropes is a person.](figs/05-en.svg)
+![Figure 5. Left: nine in a circle, and each fights the two on his left and the two on his right. Right: five crews as posts. Each of the ten ropes is a person.](figs/05-en.svg)
 
 ## When to take the string out
 
-A problem asks for posts and ropes if it says again and again "from here one can go there" or "these two know each other", and if nothing else about them matters. Then one decides what a post is and when two posts are joined. One may throw away only what the question does not ask for. If the lid of the box had asked how many centimetres the knights fly, the loop could not have told it.
+If a problem says again and again "from here one can go there" or "these two know each other", think of posts and ropes. Decide what a post is and when two posts are joined. Throw away only what the question does not ask for. If the lid had asked how many centimetres the knights fly, the loop could not have told it.
 
-And sometimes the string does not help. A whole chessboard has 64 squares. A jump fits into a block of two by three squares. There are $7\cdot6=42$ such blocks that lie and as many that stand, and each block holds two jumps. That makes $84\cdot2=168$ strings, and at some squares eight of them meet. One can tie them all, and the net is correct. But it does not fall open into a loop. It is as tangled as the board was, and one has to look for another idea.
+And sometimes the string does not help. A whole chessboard gives a net with 168 strings, and at some squares eight of them meet. One can tie them all, but this net does not fall open into a loop, and a question about it is as hard as before.
 
 ## The road so far
 
@@ -138,9 +138,9 @@ And sometimes the string does not help. A whole chessboard has 64 squares. A jum
 |     Whichever knight you blame.
 :::
 
-Towards evening the chalk was wiped off, because people wanted to wrestle on that floor. Only the middle square stayed, with the cat on it.
+Towards evening the chalk was wiped off for the wrestlers. Only the middle square stayed, with the cat on it.
 
-Then the results went up on a large board beside the ring. Between each two wrestlers there had been one fight, so there is a rope from each name to each other name. But such a rope is not the same from both ends: at one end is the winner, and at the other the loser. What can one read from ropes that have a direction? And who is the best, if everybody has lost at least once?
+Then the results went up on a large board. Any two wrestlers had fought once, so there is a rope between any two names. But at one end of it is the winner, and at the other the loser. What can one read from ropes that have a direction? And who is the best, if everybody has lost at least once?
 
 ## The mathematical secret
 

@@ -19,7 +19,7 @@ TEXT = {
                        'Left nine points in a circle with 18 ropes. Right five points, each two joined, 10 ropes',
                        'Six steps: the box, posts and ropes, pull it open, nobody overtakes, at least 16, 16 is enough']),
     'vi': dict(start='lúc đầu', goal='lúc cuối', rules='hai nước nhảy từ ô 1', floor='trên sàn', pulled='kéo ra', four='4 sợi dây', after='sau lượt', begin='lúc đầu',
-               circle='chín đô vật, mỗi người 4 trận', crews='năm đội, 10 người', names=['đèn', 'nấu súp', 'dây', 'bán vé', 'chuông'],
+               circle='chín đô vật, mỗi người 4 trận', crews='năm đội, 10 người', names=['đèn', 'súp', 'dây', 'bán vé', 'chuông'],
                road=[('Chiếc hộp', 'chín ô, bốn con mã'), ('Cọc và dây', 'từ đâu nhảy được tới đâu'), ('Kéo ra', 'một vòng tám thẻ'),
                      ('Không ai vượt ai', 'thứ tự giữ nguyên'), ('Ít nhất 16', 'mỗi con bốn bước'), ('16 là đủ', 'bốn lượt')],
                titles=['Hai bàn chín ô. Lúc đầu mã trắng ở ô 1 và 3, mã đen ở ô 7 và 9. Lúc cuối chúng đã đổi chỗ',
