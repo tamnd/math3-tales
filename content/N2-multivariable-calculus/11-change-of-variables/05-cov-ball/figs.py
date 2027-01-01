@@ -10,10 +10,10 @@ TEXT = {
     'en': dict(
         ways=['1 direction', '2 directions', '3 directions'], share='share', rod='rod', r='r', h='h', one='1', floor='the floor from above',
         cutt='cut through the middle', spot='spot', four=['r = 0', 'r = 0.5', 'r = 0.8', 'r = 0.95'], radius='radius', big='first two numbers a, b',
-        small='last two numbers c, d', dirs='directions', room='room', wall='wall', corner='corner', middle='middle', away='away',
+        small='last two numbers c, d', dirs='directions', axis='number of directions', room='room', wall='wall', corner='corner', middle='middle', away='away',
         skinn='skin', core='all the rest',
         road=[('The crate', 'globe 4.19 of 8'), ('A list', 'squares together at most 1'), ('Over a disc', 'from n − 2 to n'),
-              ('Factor 2π/n', 'up to 5, then down'), ('The corners', '√n away'), ('The skin', 'nearly all of it')],
+              ('Factor 2π/n', 'up to 5, then down'), ('The corners', '√n away'), ('The skin', 'n large: nearly all')],
         titles=['A rod that fills its crate, a disc in a square, and a globe in a box with empty corners',
                 'A globe cut through the middle with upright rods, one of them coloured at the distance r, and its round floor with one coloured ring',
                 'A large disc with four spots at growing distances from the middle, and beside each spot a smaller and smaller disc',
@@ -23,19 +23,19 @@ TEXT = {
                 'Five bars for 2, 3, 10, 50 and 100 directions. The coloured part, the skin, grows from 10 to 99.4 per cent',
                 'Six steps: the crate, a list, over a disc, the factor, the corners, the skin']),
     'vi': dict(
-        ways=['1 hướng', '2 hướng', '3 hướng'], share='tỉ lệ', rod='que', r='r', h='h', one='1', floor='sàn nhìn từ trên',
+        ways=['1 chiều', '2 chiều', '3 chiều'], share='tỉ lệ', rod='que', r='r', h='h', one='1', floor='sàn nhìn từ trên',
         cutt='bổ qua tâm', spot='chỗ', four=['r = 0', 'r = 0,5', 'r = 0,8', 'r = 0,95'], radius='bán kính', big='hai số đầu a, b',
-        small='hai số cuối c, d', dirs='hướng', room='chỗ', wall='vách', corner='góc', middle='tâm', away='cách',
+        small='hai số cuối c, d', dirs='chiều', axis='số chiều', room='chỗ', wall='vách', corner='góc', middle='tâm', away='cách',
         skinn='vỏ', core='phần còn lại',
         road=[('Cái thùng', 'quả cầu 4,19 trong 8'), ('Một danh sách', 'tổng bình phương ≤ 1'), ('Trên hình tròn', 'từ n − 2 lên n'),
-              ('Hệ số 2π/n', 'lên tới 5 rồi xuống'), ('Những cái góc', 'cách tâm √n'), ('Lớp vỏ', 'gần như tất cả')],
+              ('Hệ số 2π/n', 'lên tới 5 rồi xuống'), ('Những cái góc', 'cách tâm √n'), ('Lớp vỏ', 'n lớn: gần như tất cả')],
         titles=['Cái que lấp kín thùng, hình tròn trong hình vuông, và quả cầu trong cái hộp có các góc trống',
                 'Quả cầu bổ qua tâm với các que dựng đứng, một que được tô màu ở khoảng cách r, và sàn tròn của nó có một vòng được tô màu',
                 'Một hình tròn lớn có bốn chỗ càng lúc càng xa tâm, bên cạnh mỗi chỗ là một hình tròn càng lúc càng nhỏ',
                 'Mười hai cột. Chúng cao dần tới cột thứ năm, 5,26, rồi thấp dần xuống 1,34',
                 'Mười cột cho phần của thùng được lấp. Chúng giảm từ 100 phần trăm xuống một phần tư của một phần trăm',
                 'Bốn đường: vách luôn ở khoảng cách 1, còn góc ở 1,41, 1,73, 3,16 và 10',
-                'Năm thanh cho 2, 3, 10, 50 và 100 hướng. Phần được tô màu, lớp vỏ, tăng từ 10 lên 99,4 phần trăm',
+                'Năm thanh cho 2, 3, 10, 50 và 100 chiều. Phần được tô màu, lớp vỏ, tăng từ 10 lên 99,4 phần trăm',
                 'Sáu bước: cái thùng, một danh sách, trên hình tròn, hệ số, những cái góc, lớp vỏ']),
 }
 
@@ -109,7 +109,7 @@ def fibres(t, num):
     s.ring(cx, cy, u, u, INK, 2, '')
     s.text(cx, 376, t['big'], bold=True)
     s.text(560, 376, t['small'], bold=True)
-    for (q, turn), y, name in zip(((0, 0), (.5, 1.0), (.8, -.1), (.95, -.95)), (62, 158, 240, 312), t['four'], strict=True):
+    for (q, turn), y, name in zip(((0, 0), (.5, -.2), (.8, -.5), (.95, -1)), (62, 172, 260, 324), t['four'], strict=True):
         x0, y0 = cx + u * q * cos(turn), cy - u * q * sin(turn)
         small = u / 3 * sqrt(1 - q * q)
         tx = 470
@@ -130,7 +130,7 @@ def bars(values, labels, t, num, high, top=5):
         s.text(x + (w - 12) / 2, base - high * v - 9, label, size=15, bold=i + 1 == top)
         s.text(x + (w - 12) / 2, base + 22, num(i + 1), size=16)
     s.line(x0 - 8, base, x0 + 628, base, INK, 2)
-    s.text(350, base + 48, t['dirs'], bold=True)
+    s.text(350, base + 48, t['axis'], bold=True)
     return s
 
 

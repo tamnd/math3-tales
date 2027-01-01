@@ -38,6 +38,8 @@ if __name__ == '__main__':
     assert abs(inside / k ** 4 * 16 - ball(4)) < .05
     # the largest one, and that the chain falls from there
     assert max(range(1, 200), key=ball) == 5 and all(ball(n) < ball(n - 2) for n in range(7, 200)) and 6 < 2 * pi < 7
+    # with boxes of half the radius the ball with six directions counts more than the one with five
+    assert [round(ball(n) * 2 ** n) for n in (5, 6)] == [168, 331]
     assert [round(100 * crate(n), 1) for n in (1, 2, 3, 4, 5, 10)] == [100, 78.5, 52.4, 30.8, 16.4, .2] and round(100 * crate(10), 2) == .25
     assert round(1 / crate(10)) == 402 and 2 ** 10 == 1024 and round(1e-6 / crate(20)) == 41 and round(ball(20), 3) == .026
     assert all(crate(n) < crate(n - 1) for n in range(2, 60))

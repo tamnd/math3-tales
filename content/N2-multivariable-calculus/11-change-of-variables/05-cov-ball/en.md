@@ -5,11 +5,11 @@ quote: "Contents: one globe, much straw, no cat. I have looked twice."
 by: "The measurer of the ice, on the lid of the crate"
 ---
 
-The winner of the race was going to travel. The measurer had a sister down in the valley, tomorrow was the sister's birthday, and she had asked for a globe since she was six. So that evening a crate stood on the table, and straw lay everywhere else.
+The winner of the race was going to travel. The measurer had a sister down in the valley, the sister's birthday was near, and she had asked for a globe since she was six. So that evening a crate stood on the table, and straw lay everywhere else.
 
 The post from the glacier asks a price for room and not for weight. It takes the radius of the globe as the unit and charges one crown for each box with the sides $1$, $1$ and $1$. The globe is $2$ wide, so the crate was $2$ wide, $2$ deep and $2$ high, and the sticker said $8$ crowns. But the globe itself has the room $\frac43\pi$, which is $4.19$. "I send a globe for four crowns," said the measurer, "and corners for nearly four more."
 
-Euclid had been sitting in one of the corners for some time. Alice looked at him, and she thought of her question from the afternoon. A disc is a globe with two directions. What is a globe with four, and what would the post ask for it?
+Euclid had been sitting in one of the corners for some time. Alice looked at him, and she thought of her question after the race. A disc is a globe with two directions. What is a globe with four, and what would the post ask for it?
 
 ## A list instead of a picture
 
@@ -37,7 +37,7 @@ Alice looked for a way to the globe that does not need three directions at once.
 
 ![Figure 2. Left: the globe cut through the middle, with the rods over its floor. Right: the floor from above. All spots of one ring carry rods of the same length.](figs/02-en.svg)
 
-The rod is itself a ball with one direction. Its radius is not $1$ but $\sqrt{1-r^2}$, whatever the spot has left over. This is the whole trick, and it does not mind how many directions there are. Hold $a$ and $b$ fast, with $a^2+b^2=r^2$. Then the other two numbers of the list must satisfy
+The rod is itself a ball with one direction. Its radius is not $1$ but $\sqrt{1-r^2}$, because the spot has already used up $r^2$ of the $1$ that is allowed. The same works with more directions. Hold $a$ and $b$ fast, with $a^2+b^2=r^2$. Then the other two numbers of the list must satisfy
 
 $$c^2+d^2\le1-r^2$$
 
@@ -55,11 +55,11 @@ With five directions a globe stands on each spot. It has the radius $q=\sqrt{1-r
 
 $$B_n=B_{n-2}\cdot2\pi\int_0^1(1-r^2)^{\frac{n-2}2}\,r\,dr$$
 
-The sum on the right is easy because of the small $r$ from the rings. Without it one would be stuck. With it, one knows something that has this slope, namely $-\frac1n(1-r^2)^{\frac n2}$. At $r=1$ this is $0$ and at $r=0$ it is $-\frac1n$, so the sum is $\frac1n$:
+The sum on the right is easy because of the small $r$ from the rings. Without it the sum would be much harder. With it, one knows a function that has this slope, namely $-\frac1n(1-r^2)^{\frac n2}$. At $r=1$ this is $0$ and at $r=0$ it is $-\frac1n$, so the sum is $\frac1n$:
 
 $$B_n=\frac{2\pi}n\cdot B_{n-2}$$
 
-One goes two steps at a time. Try it with $n=3$: $\frac{2\pi}3\cdot2=\frac43\pi$, as it was this morning with tilt and turn. For five directions it is $\frac{2\pi}5\cdot\frac43\pi=\frac{8\pi^2}{15}\approx5.26$.
+One goes two steps at a time. Try it with $n=3$: $\frac{2\pi}3\cdot2=\frac43\pi$, as it came out with tilt and turn. For five directions it is $\frac{2\pi}5\cdot\frac43\pi=\frac{8\pi^2}{15}\approx5.26$.
 
 ## The long list
 
@@ -79,15 +79,15 @@ Oliver checked the sixth line twice. He had expected eleven for ten directions, 
 
 ![Figure 4. The room of the ball with radius 1, for 1 to 12 directions. It is largest with five.](figs/04-en.svg)
 
-The reason stands in the second column. As long as $n$ is at most $6$, the number $\frac{2\pi}n$ is larger than $1$, because $2\pi$ is about $6.28$. From $n=7$ on it is smaller, so each ball has less room than the one two places before it. And from $n=13$ on it is smaller than one half. Then each two new directions take away more than half of what is left, and the numbers go to $0$.
+The reason stands in the second column. As long as $n$ is at most $6$, the number $\frac{2\pi}n$ is larger than $1$, because $2\pi$ is about $6.28$. From $n=7$ on it is smaller than $1$. So up to six each ball has more room than the one two places before it, and from seven on it has less. This leaves only five and six for the largest place, and the table decides for five: $5.26$ against $5.17$. From $n=13$ on the number in the second column is even smaller than one half. Then each two new directions take away more than half of what is left, and the numbers go to $0$.
 
-One should not admire the five too much. It belongs to boxes whose side is the radius. Whoever counts in crates instead sees only the last column, and that falls from the beginning.
+But this five depends on the unit. It belongs to boxes whose side is the radius. Take boxes whose side is half the radius. Then the ball with $n$ directions counts $2^n$ times as many boxes, which makes $168$ for five directions and already $331$ for six. If one counts in crates instead, one gets the last column, and that falls from the beginning.
 
 ![Figure 5. The share of the crate that the ball fills, for 1 to 10 directions.](figs/05-en.svg)
 
 ## Where the cat moved in
 
-But why should a ball fill its crate so badly? It touches each wall. With $n$ directions the crate has $2n$ walls, all at the distance $1$ from the middle. The corners are something else. In a corner each of the numbers is $1$ or $-1$, so there are $2^n$ corners, and the squared distance from the middle is $1+1+\dots+1=n$. The corner lies $\sqrt n$ away. In the crate on the table that is $1.73$, and $8$ corners are soon full of straw. With ten directions there are $1024$ of them, each $3.16$ away from the middle, and the ball still reaches only as far as $1$.
+The second column proves that the share falls. Where is the empty room? The ball touches each wall. With $n$ directions the crate has $2n$ walls, all at the distance $1$ from the middle. The corners are something else. In a corner each of the numbers is $1$ or $-1$, so there are $2^n$ corners, and the squared distance from the middle is $1+1+\dots+1=n$. The corner lies $\sqrt n$ away. In the crate on the table that is $1.73$, and $8$ corners are soon full of straw. With ten directions there are $1024$ of them, each $3.16$ away from the middle, and the ball still reaches only as far as $1$. This is a help for the eye and not a proof.
 
 ![Figure 6. The distance from the middle to a wall and to a corner. The wall stays where it is, and the corner moves away.](figs/06-en.svg)
 
@@ -118,9 +118,9 @@ Professor Abel was asked who needs such a fruit. He pointed to the book of the m
 
 ## The road so far
 
-![Figure 8. From the rod in its crate to the ball that is nearly all skin.](figs/08-en.svg)
+![Figure 8. From the rod in its crate to the ball with many directions, which is nearly all skin.](figs/08-en.svg)
 
-The measurer lifted Euclid out of his corner, filled it with straw and nailed the lid on. Then she counted eight crowns into an envelope. Alice looked out at the heap of snow beside the door. A ball is easy to send in one respect: it ends at its skin. The heap did not seem to end anywhere. It was high in the middle, became lower on all sides, and at some place one simply stopped calling it a heap. How much is in a thing that gets thinner and thinner and has no edge at all?
+The measurer lifted Euclid out of his corner, filled it with straw and nailed the lid on. Then she counted eight crowns into an envelope. Alice looked out at the heap of snow beside the door. A ball can be sent because it ends at its skin. The heap did not seem to end anywhere. It was high in the middle, became lower on all sides, and at some place one simply stopped calling it a heap. How much is in a thing that gets thinner and thinner and has no edge at all?
 
 ## The mathematical secret
 
@@ -134,17 +134,17 @@ The measurer lifted Euclid out of his corner, filled it with straw and nailed th
 >
 > **The box.** The box with side $2$ round the ball with radius $1$ has the volume $2^n$, and its corners have the distance $\sqrt n$ from the middle.
 
-How to read the signs: $n$ is the number of directions, and $x_1$ to $x_n$ are the numbers of the list, called $a,b,c,d$ in the tale. The Greek letter $\omega$ is read omega, and $\omega_n$ is the number that was called $B_n$. The letter $e$ is here the thickness of the skin as a part of the radius. In the tale it was $\frac1{20}$.
+How to read the signs: $n$ is the number of directions, which other books call the dimension, and $x_1$ to $x_n$ are the numbers of the list, called $a,b,c,d$ in the tale. The Greek letter $\omega$ is read omega, and $\omega_n$ is the number that was called $B_n$. The letter $e$ is here the thickness of the skin as a part of the radius. In the tale it was $\frac1{20}$.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| A ball is a rule for lists | The sticker with $a,b,c,d$ | To calculate where nobody can draw |
+| A ball is a rule for lists | The list $(a,b,c,d)$ | To calculate where nobody can draw |
 | Stand things on a disc | Rods on the floor of the globe | From $n-2$ directions to $n$ |
 | The factor $2\pi/n$ | The row that rises and falls | Larger than 1 up to $n=6$ |
 | Corners | Euclid in the straw | The crate is mostly empty |
-| The peel | An orange of skin | Nearly all lists of a ball are near its edge |
+| The peel | An orange of skin | With many directions, nearly all lists of a ball are near its edge |
 
 ## Think about it
 
