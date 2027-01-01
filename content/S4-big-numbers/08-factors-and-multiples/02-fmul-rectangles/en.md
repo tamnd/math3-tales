@@ -5,7 +5,7 @@ quote: "I stand at the far end. I see everybody last, and everybody sees me last
 by: "One of the small mirrors"
 ---
 
-Clara has washed her mirrors, and now they stand on the floor of her room and dry. There are 24 of them, all square and all of one size. Clara is the lamp maker of the lighthouse, and she has plenty of mirrors, but only small ones. For the long wall behind her table she wants a large one.
+Clara has washed her mirrors, and now they stand along the wall of her room and dry. There are 24 of them, all square and all of one size. Clara is the lamp maker of the lighthouse, and she has plenty of mirrors, but only small ones. For the long wall of her room she wants a large one.
 
 "I put the small ones together," she says, "and then a frame goes round them."
 
@@ -31,17 +31,19 @@ Oliver tries six. Six, twelve, eighteen, twenty-four: four full rows, and his ha
 
 ![How many mirrors are in each row now?](figs/04-en.svg)
 
-With rows of four he gets six rows. Clara puts her head on one side and looks at it. It is the same frame, only it has lain down. So rows of three and rows of two bring nothing new either.
+With rows of four he gets six rows. Clara puts her head on one side and looks at it. It is the same frame, only it has been turned.
 
-Seven leaves three papers over. Nine leaves six, ten leaves four, eleven leaves two.
+![Turn the page on its side. What becomes of the left frame?](figs/05-en.svg)
+
+Are there any more? Each frame has a short side and a long side. Oliver counts the short ones on his fingers: a two, a three, a four. And a five? Then the long side has at least five too, and five rows of five are 25 papers. They have only 24.
 
 ::: {.verse}
 **What the Frame Says**
 
-| A row of six will need three more.
-| A row of twelve will need just one.
-| If one small mirror's on the floor,
-| I cannot close. It is not done.
+| Six in a row? I want four rows.
+| Eight in a row? Then three will do.
+| With one left over, I can't close:
+| I stand and gape, and wait for you.
 :::
 
 "Three frames, and there are no more," says Alice. She sweeps the papers into a heap.
@@ -50,17 +52,17 @@ Clara holds her arms apart and looks along the wall. It is a very long wall, and
 
 Meanwhile Euclid the cat is going for a walk. He goes slowly, because somebody is going along beside him, just as black as he is and just as handsome. When Euclid stops, the other one stops. When he goes on, there is the other one again, all the way to the end of the room.
 
-![What has the cat found?](figs/05-en.svg)
+![What has the cat found?](figs/06-en.svg)
 
 Alice looks at the cat. Then she looks at the mirrors. They have stood there the whole time.
 
 How many rows are there? And how many mirrors are left over?
 
-One row. It is as full as a row can be, and not one mirror is left over. The fourth frame has dried on the floor while they looked for it.
+One row. It is as full as a row can be, and not one mirror is left over. Oliver began his count at two, and nobody asked about the one. So the fourth frame has stood by the wall and dried while they looked for it.
 
 Clara builds it that evening, one mirror high and 24 mirrors long.
 
-![Who can see himself from the first mirror to the last?](figs/06-en.svg)
+![Who can see himself from the first mirror to the last?](figs/07-en.svg)
 
 If you want to see your whole face in it, you must kneel down. Euclid thinks that it hangs just right.
 
@@ -68,7 +70,7 @@ If you want to see your whole face in it, you must kneel down. Euclid thinks tha
 
 Cut 18 squares of paper, all of the same size. Or cut a sheet of squared paper into squares with sides of four boxes.
 
-![How many frames are in this heap?](figs/07-en.svg)
+![How many frames are in this heap?](figs/08-en.svg)
 
 1. Lay all 18 in full rows, with nothing left over. Draw a frame round them in the air, and write down both numbers.
 2. Find all the frames. A frame that only lies on its side does not count as a new one.
@@ -87,13 +89,13 @@ These numbers are the **factors** of 24: they are 1, 2, 3, 4, 6, 8, 12 and 24, b
 3. Somebody brings one more mirror, and now there are 25. Which of the four frames can Clara still build? And who is pleased about it?
 
 ::: {.answers}
-**Answers.** Now you: there are three frames, 1 × 18, 2 × 9 and 3 × 6. Rows of 4 leave 2 over, rows of 5 leave 3, rows of 7 leave 4 and rows of 8 leave 2. With more than 9 in a row there is no second full row, so all 18 must lie in one. People forget that long row, because it does not look like a frame.
+**Answers.** Now you: there are three frames, 1 × 18, 2 × 9 and 3 × 6. How do you know that none is missing? Look at the short side. It can be 1, 2 or 3. Rows of 4 leave 2 over. And a short side of 5 needs at least five rows of 5, which is 25, and that is too many. People forget the long row, because it does not look like a frame.
 
 1. One row of 10, and two rows of 5.
 
 2. The frame with one row. You put one mirror beside the other until you have no more. Nothing can be left over, for you take them all.
 
-3. Only the long one, with 25 in the row now. In rows of 2, of 3 and of 4, one mirror stays over each time. Two numbers in a frame must both go into 25. But Oliver is pleased, because now his rows of five come out: five rows of five.
+3. Only the long one, with 25 in the row now. The other three frames had rows of 12, of 8 and of 6, and with 25 mirrors one stays over each time. If you turn them, they have rows of 2, of 3 and of 4, and there one stays over too. But Oliver is pleased, because now his rows of five come out: five rows of five.
 :::
 
 ## For the grown-up
@@ -106,6 +108,6 @@ These numbers are the **factors** of 24: they are 1, 2, 3, 4, 6, 8, 12 and 24, b
 
 ## History notes
 
-**A wall of 357 mirrors.** In the palace of Versailles in France there is a long hall with windows on one side. On the other side, opposite the windows, there are 17 arches, and they are filled with mirrors, 357 in all. Mirrors were a great luxury at that time, and the best makers sat in Venice. The king wanted to show that France could make them too. Suppose that each arch got the same number of mirrors. Would it come out? It would: 17 × 21 = 357, and nothing is left over.
+**A wall of 357 mirrors.** In the palace of Versailles in France there is a long hall with windows on one side. On the other side, opposite the windows, there are 17 arches, and they are filled with mirrors, 357 in all. Mirrors were a great luxury at that time, and the best makers worked in Venice. The king wanted to show that France could make them too. Suppose that each arch got the same number of mirrors. Would it come out? It would: 17 × 21 = 357, and nothing is left over.
 
 *Source: Palace of Versailles, The Hall of Mirrors, en.chateauversailles.fr/discover/estate/palace/hall-mirrors, opened on 1 January 2027.*

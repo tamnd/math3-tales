@@ -5,7 +5,7 @@ quote: "Tôi đứng ở tận cuối. Ai đi qua cũng soi tôi sau cùng, lúc
 by: "Một trong những tấm gương nhỏ"
 ---
 
-Bà Clara vừa rửa gương xong, và gương đang đứng trên sàn nhà cho ráo nước. Có 24 tấm, tấm nào cũng vuông và cũng to bằng nhau. Bà Clara là thợ làm đèn của ngọn hải đăng. Bà có nhiều gương lắm, mà toàn gương nhỏ. Bức tường dài sau bàn làm việc thì bà lại muốn treo một tấm thật to.
+Bà Clara vừa rửa gương xong, và gương đang đứng dưới sàn, dọc bức tường phòng bà, cho ráo nước. Có 24 tấm, tấm nào cũng vuông và cũng to bằng nhau. Bà Clara là thợ làm đèn của ngọn hải đăng. Bà có nhiều gương lắm, mà toàn gương nhỏ. Nhưng trên bức tường dài trong phòng, bà muốn treo một tấm thật to.
 
 "Tôi ghép gương nhỏ lại, rồi đóng khung chung quanh là được," bà nói.
 
@@ -23,44 +23,46 @@ Cậu đẩy bốn tờ giấy sang trái một chút. Cậu lại đẩy sang p
 
 Là em thì em xếp thế nào? Em chọn số tờ cho một hàng trước, rồi xem có vừa hết không.
 
-Alice xếp mỗi hàng mười hai tờ, và giấy vừa đủ cho hai hàng. Rồi cô xếp mỗi hàng tám tờ, được ba hàng.
+Alice xếp mỗi hàng mười hai tờ, và giấy vừa đủ cho hai hàng. Rồi cô bé xếp mỗi hàng tám tờ, được ba hàng.
 
 ![Hai khung đã khép kín. Em muốn thử mỗi hàng mấy tờ nữa?](figs/03-vi.svg)
 
-Oliver thử mỗi hàng sáu tờ. Sáu, mười hai, mười tám, hai mươi tư: bốn hàng đầy đặn, và tay cậu hết giấy.
+Oliver thử mỗi hàng sáu tờ. Sáu, mười hai, mười tám, hai mươi tư: bốn hàng đầy đặn, và trong tay cậu không còn tờ nào.
 
 ![Bây giờ mỗi hàng có mấy tấm?](figs/04-vi.svg)
 
-Xếp mỗi hàng bốn tờ thì được sáu hàng. Bà Clara nghiêng đầu sang một bên mà nhìn. Vẫn là cái khung lúc nãy, có điều đang nằm nghiêng. Thế nên xếp mỗi hàng ba tờ hay hai tờ cũng chẳng ra khung mới.
+Xếp mỗi hàng bốn tờ thì được sáu hàng. Bà Clara nghiêng đầu sang một bên mà nhìn. Vẫn là cái khung lúc nãy, có điều đã xoay đi.
 
-Mỗi hàng bảy tờ thì thừa ba. Mỗi hàng chín tờ thì thừa sáu, mười tờ thừa bốn, mười một tờ thừa hai.
+![Em xoay ngang trang sách mà xem. Khung bên trái biến thành khung nào?](figs/05-vi.svg)
+
+Còn khung nào nữa không? Khung nào cũng có một cạnh ngắn và một cạnh dài. Oliver đếm các cạnh ngắn trên đầu ngón tay: cạnh hai, cạnh ba, cạnh bốn. Còn cạnh năm? Khi ấy cạnh dài ít nhất cũng phải năm, mà năm hàng, mỗi hàng năm tờ là 25 tờ. Hai bạn chỉ có 24.
 
 ::: {.verse}
 **Khung gương bảo**
 
-| Hàng sáu thì bốn hàng,
-| Hàng tám thì ba thôi.
-| Còn gương nằm dưới đất,
-| Tôi há miệng ra ngồi.
+| Xếp sáu thì bốn hàng,
+| Xếp tám, ba hàng ngay.
+| Còn một tấm dưới đất,
+| Tôi chưa khép được tay.
 :::
 
-"Có ba khung, hết rồi ạ," Alice nói. Cô vun giấy lại thành một đống.
+"Có ba khung, hết rồi ạ," Alice nói. Cô bé vun giấy lại thành một đống.
 
 Bà Clara dang hai tay, ngắm dọc bức tường. Tường rất dài, mà chỗ treo lại thấp, vì ở trên đã có một cái giá. Khung nào trong ba khung ấy treo vào cũng không hợp.
 
 Trong lúc đó mèo Euclid đi dạo. Mèo ta đi rất thong thả, vì có ai đó cùng đi bên cạnh, cũng đen như thế, cũng đẹp mã như thế. Euclid đứng lại thì bạn kia đứng lại. Euclid đi tiếp thì lại thấy bạn kia, cho đến tận cuối phòng.
 
-![Mèo ta đã tìm thấy gì?](figs/05-vi.svg)
+![Mèo ta đã tìm thấy gì?](figs/06-vi.svg)
 
-Alice nhìn con mèo. Rồi cô nhìn mấy tấm gương. Gương đứng ở đó từ đầu đến giờ.
+Alice nhìn con mèo. Rồi cô bé nhìn mấy tấm gương. Gương đứng ở đó từ đầu đến giờ.
 
 Có mấy hàng? Và thừa mấy tấm?
 
-Một hàng. Không hàng nào đầy hơn được nữa, và chẳng thừa một tấm nào. Hai bạn đi tìm khung thứ tư, còn khung thứ tư thì đứng dưới sàn đợi khô.
+Một hàng. Hàng ấy đầy hết mức rồi, và chẳng thừa một tấm nào. Oliver đếm từ hai, chẳng ai hỏi đến một. Hai bạn đi tìm khung thứ tư, còn khung thứ tư thì đứng bên tường đợi khô.
 
 Ngay tối hôm ấy bà Clara đóng khung, cao một tấm gương, dài 24 tấm.
 
-![Ai soi được mình từ tấm gương đầu đến tấm gương cuối?](figs/06-vi.svg)
+![Ai soi được mình từ tấm gương đầu đến tấm gương cuối?](figs/07-vi.svg)
 
 Ai muốn soi mặt thì phải quỳ xuống. Riêng Euclid thấy treo thế là vừa.
 
@@ -68,15 +70,15 @@ Ai muốn soi mặt thì phải quỳ xuống. Riêng Euclid thấy treo thế l
 
 Em cắt 18 tờ giấy vuông to bằng nhau. Hoặc lấy giấy kẻ ô, cắt thành những hình vuông cạnh bốn ô.
 
-![Trong đống giấy này có mấy chiếc khung?](figs/07-vi.svg)
+![Trong đống giấy này có mấy chiếc khung?](figs/08-vi.svg)
 
 1. Xếp hết 18 tờ thành những hàng bằng nhau, không thừa tờ nào. Đưa ngón tay vẽ một chiếc khung chung quanh, rồi ghi lại hai số.
-2. Tìm cho hết các khung. Khung chỉ nằm nghiêng đi thì không tính là khung mới.
+2. Tìm cho hết các khung. Khung cũ chỉ xoay đi thì không tính là khung mới.
 3. Khung nào người ta hay quên nhất?
 
 ## Bí mật toán học
 
-> Khi 24 tấm gương xếp thành những hàng bằng nhau mà không thừa tấm nào, thì 24 chia hết cho số tấm trong một hàng, và cũng chia hết cho số hàng. Vậy mỗi khung cho ta hai số mà 24 chia hết cho.
+> Khi 24 tấm gương xếp thành những hàng bằng nhau mà không thừa tấm nào, thì 24 chia hết cho số tấm trong một hàng, và cũng chia hết cho số hàng. Vậy mỗi khung cho ta hai số, và 24 chia hết cho cả hai số ấy.
 
 Những số ấy gọi là **ước** của 24. Đó là 1, 2, 3, 4, 6, 8, 12 và 24, vì 24 × 1, 12 × 2, 8 × 3 và 6 × 4 đều bằng 24.
 
@@ -87,13 +89,13 @@ Những số ấy gọi là **ước** của 24. Đó là 1, 2, 3, 4, 6, 8, 12 v
 3. Có người mang đến thêm một tấm gương, thành 25 tấm. Trong bốn khung, khung nào vẫn còn đóng được? Và ai mừng nhất?
 
 ::: {.answers}
-**Trả lời.** Đến lượt em: có ba khung, là 18 × 1, 9 × 2 và 6 × 3. Xếp mỗi hàng 4 tờ thì thừa 2, mỗi hàng 5 tờ thì thừa 3, mỗi hàng 7 tờ thì thừa 4, mỗi hàng 8 tờ thì thừa 2. Xếp mỗi hàng nhiều hơn 9 tờ thì không đủ cho hàng thứ hai, nên cả 18 tờ phải nằm chung một hàng. Khung dài ấy hay bị quên, vì trông chẳng giống cái khung.
+**Trả lời.** Đến lượt em: có ba khung, là 18 × 1, 9 × 2 và 6 × 3. Sao em biết là không sót khung nào? Em nhìn cạnh ngắn. Cạnh ngắn có thể là 1, 2 hay 3. Xếp mỗi hàng 4 tờ thì thừa 2. Còn cạnh ngắn là 5 thì ít nhất phải có năm hàng, mỗi hàng 5 tờ, tức là 25 tờ, nhiều quá rồi. Khung một hàng hay bị quên, vì trông chẳng giống cái khung.
 
 1. Khung một hàng 10 tấm, và khung hai hàng, mỗi hàng 5 tấm.
 
 2. Khung chỉ có một hàng. Cứ đặt tấm nọ cạnh tấm kia cho đến khi hết gương. Không thể thừa được, vì em đã lấy hết rồi.
 
-3. Chỉ còn khung dài, bây giờ hàng ấy có 25 tấm. Xếp mỗi hàng 2 tấm, 3 tấm hay 4 tấm thì lần nào cũng thừa một tấm. Nhưng Oliver mừng lắm, vì mỗi hàng năm tấm của cậu giờ lại vừa khéo: năm hàng, mỗi hàng năm tấm.
+3. Chỉ còn khung dài, bây giờ hàng ấy có 25 tấm. Ba khung kia có mỗi hàng 12 tấm, 8 tấm, 6 tấm, và với 25 tấm gương thì lần nào cũng thừa một. Xoay khung đi thành mỗi hàng 2 tấm, 3 tấm, 4 tấm thì cũng vẫn thừa một. Nhưng Oliver mừng lắm, vì mỗi hàng năm tấm của cậu giờ lại vừa khéo: năm hàng, mỗi hàng năm tấm.
 :::
 
 ## Dành cho người lớn
