@@ -124,6 +124,17 @@ def kid(x, y, k=1.0, i=0, hand=False, hat=False, face=True):
     return g + '</g>'
 
 
+# who chose what: the number i of kid for each child of the school, and HAT is the place of the girl with the red hat among the donkey's children
+LOOKS = dict(cat=range(40, 53), donkey=range(20, 30), parrot=range(5, 11), snail=(16, 19))
+HAT = 1
+assert all(len(LOOKS[a]) == VOTES[a] for a in VOTES)
+
+
+def voter(kind, j, x, y, k=1.0, **more):
+    """The child j, from 0 on, of those who chose this animal."""
+    return kid(x, y, k, LOOKS[kind][j], hat=kind == 'donkey' and j == HAT, **more)
+
+
 # ---- the school
 def board(s, x, y, w, h):
     """The blackboard in its wooden frame, with a ledge for the chalk."""

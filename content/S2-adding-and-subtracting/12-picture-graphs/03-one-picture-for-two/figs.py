@@ -9,15 +9,13 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 import kit
 from landing import CREAM, DARK, INK, WOOD
 from lane import guest, room
-from school import VOTES, animal, cat, graph, half_cat, key, kid, sheet_of_paper, squares
+from school import VOTES, animal, cat, graph, half_cat, key, sheet_of_paper, squares, voter
 from sheet import Sheet, both
 
 ROOM = 7
 PICTURES = {kind: divmod(n, 2) for kind, n in VOTES.items()}
 assert PICTURES == dict(cat=(6, 1), donkey=(5, 0), parrot=(3, 0), snail=(1, 0))
 assert VOTES['cat'] > ROOM and sum(PICTURES['cat']) == ROOM                       # thirteen squares do not fit, six pictures and a half one do
-CATS = list(range(40, 53))                                                       # the looks of the thirteen children who chose the cat
-assert len(CATS) == VOTES['cat']
 SPOONS, FORKS = 7, 4
 
 TEXT = {
@@ -66,7 +64,7 @@ def draw(lang, t, num):
         n = VOTES['donkey']
         for j in range(n):
             x = 62 + 64 * j if not paired else 70 + 140 * (j // 2) + (-29 if j % 2 == 0 else 29)
-            s.add(kid(x, 136, 1.3, 20 + j))
+            s.add(voter('donkey', j, x, 142, 1.3))
         for j in range(n // 2):
             x = (190 + 80 * j) if not paired else 70 + 140 * j
             s.rect(x - 36, 196, 72, 72, '#fffdf7', INK, 2.5)
@@ -81,9 +79,9 @@ def draw(lang, t, num):
     # 4: six pairs and one child
     s = Sheet(700, 270)
     s.rect(0, 0, 700, 270, CREAM)
-    for j, i in enumerate(CATS):
+    for j in range(VOTES['cat']):
         x = 56 + 98 * (j // 2) + ((-20 if j % 2 == 0 else 20) if j < 12 else 0)
-        s.add(kid(x, 120, 1.05, i))
+        s.add(voter('cat', j, x, 120, 1.05))
     for j in range(ROOM):
         x = 56 + 98 * j
         s.rect(x - 34, 172, 68, 68, '#fffdf7', INK, 2.5, r=0)
@@ -102,7 +100,7 @@ def draw(lang, t, num):
         s.rect(a, 40, 84, 168, '#fffdf7', INK, 3)
         s.add(half_cat(x, 124, 2.7, side))
     s.path('M366 26 V226', stroke='#8d867a', width=2.5, extra='stroke-dasharray="7 7"')
-    s.add(kid(600, 318, 1.7, CATS[-1]))
+    s.add(voter('cat', 12, 600, 318, 1.7))
     s.save('05', lang, t['cut'])
 
     # 6 and 7: the graph without its line, and with it
@@ -113,7 +111,7 @@ def draw(lang, t, num):
     s = Sheet(700, 400)
     room(s, 300)
     paper(s, 20, 240)
-    s.add(mother(600, 384, 1.5), '<g stroke="#8a6238" stroke-width="2.5"><path d="M618 322 Q640 274 662 322" fill="none" stroke-width="4"/><path d="M610 322 H670 L662 362 H618 Z" fill="#b98f5e"/></g>', kid(470, 388, 1.35, 24))
+    s.add(mother(600, 384, 1.5), '<g stroke="#8a6238" stroke-width="2.5"><path d="M618 322 Q640 274 662 322" fill="none" stroke-width="4"/><path d="M610 322 H670 L662 362 H618 Z" fill="#b98f5e"/></g>', voter('donkey', 4, 470, 388, 1.35))
     s.save('06', lang, t['graph'])
 
     s = Sheet(700, 360)
