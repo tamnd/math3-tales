@@ -11,7 +11,7 @@ Today Carla has two ferries, one behind the other on a rope.
 
 ![Which seats are free in the first ferry?](figs/01-en.svg)
 
-The people are ready. The soup is ready. Carla stands at the back with her long oar, and she does not row.
+The people are ready. The soup is ready. Carla stands at the round end with her long oar, and she does not row.
 
 Somebody coughs. Somebody's stomach growls. Carla looks up at a cloud.
 
@@ -25,7 +25,9 @@ Somebody has noticed this before all the others.
 
 So the seats are still empty. How many people have to get up in the second ferry, before Carla will row?
 
-Two people get up. One has a star on the hat, and one has a flower on the hat. They walk over the plank.
+It is quiet. Even the stomach waits.
+
+Two people get up. Carla lays a plank from ferry to ferry. One has a star on the hat, and one has a flower on the hat. They walk across.
 
 ![Where will they sit down? And how many stay behind?](figs/03-en.svg)
 
@@ -45,9 +47,11 @@ Did anybody come? No. Did anybody go? No. Two people are sitting on other seats,
 
 Oliver looks at the ferries again. *Fill up the first, then look at the rest.* The first is full, and that is ten. In the next one sit four.
 
-![Cover the board with your hand. What must be on it?](figs/05-en.svg)
+![The board is still empty. What must be on it?](figs/05-en.svg)
 
 Eight and six are as many as ten and four. But ten and four you can read at once.
+
+"Fourteen!" says Oliver, and he writes it down.
 
 *Nobody came and nobody went: ten and four.*
 
@@ -56,10 +60,10 @@ And now Carla rows.
 ::: {.verse}
 **Off They All Go**
 
-| Eight in the first one and six in the next,
-| nobody leaves, and the cat looks perplexed.
+| Eight in the first one and six in the rear,
+| nobody leaves, and the soup is so near!
 | Two change their places, and Carla will row:
-| ten here, four there, and away they all go.
+| ten, and then four more, and off they all go.
 :::
 
 Later it is very quiet on the other side. Fourteen people lie in the grass and do not want to move.
@@ -74,7 +78,7 @@ Draw two paper ferries: on each sheet of paper two rows of five large squares. T
 
 ![How many red pegs must change over?](figs/07-en.svg)
 
-1. Put the eight things on the first ferry and the six on the second. Fill the front row first.
+1. Put the eight things on the first ferry and the six on the second. Fill the near row first, and then the far row.
 2. Push things over, one at a time, until the first ferry is full.
 3. Look at the two ferries. Say how many there are in all, and do not count from one.
 
@@ -82,7 +86,7 @@ Now try it with nine and four, and with seven and five. Before you push, say how
 
 ## The mathematical secret
 
-> If you add two numbers, fill up the ten first. Then see how many are left. You have moved some things, but you still have all of them.
+> If a sum goes past ten, fill up the ten first. Then see how many are left. You have moved some things, but you still have all of them.
 
 8 + 6 = 10 + 4 = 14. This is called **making ten**.
 
@@ -94,18 +98,20 @@ Now try it with nine and four, and with seven and five. Before you push, say how
 
 ::: {.answers}
 **Answers.** 1. One. Then there are ten and five, and that is fifteen. 2. Four must change over, and then there are ten and four again. Yes, still fourteen. Nobody came and nobody went. 3. No. Now nine sit in the first ferry, and one seat is still empty. Perhaps somebody will come running.
+
+At the table two red pegs change over. With nine and four it is one peg, and with seven and five it is three.
 :::
 
 ## For the grown-up
 
 **The idea.** A sum that goes past ten is easier to see when a ten is filled first. For this your child needs two things: to know how many are missing to ten, and to split the other number. Later the same step helps with 38 + 6, and with sums on paper.
 
-**If it goes wrong.** Some children count the things that they have moved once more, as Oliver did. Ask: "Did a new one come?" Some children count all of them from one. Let them do it, and after that ask: "How many are on the full ferry? Did you have to count those?"
+**If it goes wrong.** Your child may count the things that have moved once more, as Oliver did. Ask: "Did a new one come?" Or your child counts all of them from one. Let them do it, and after that ask: "How many are on the full ferry? Did you have to count those?"
 
 **Tomorrow.** When you lay the table or put the shopping away, put things in a box with ten places, such as an egg box for ten. Ask: "How many more, until it is full? And what is left outside?"
 
 ## History notes
 
-**The bead that has to go next door.** For hundreds of years merchants in China did their sums on an abacus. That is a frame with wires, and beads slide on the wires. A bead in the upper part counts five, and a bead in the lower part counts one. On each wire there are enough beads for fifteen. So in the middle of a sum, a wire may hold more than nine for a little while. It cannot stay like that. In the end ten have to leave it, and one bead on the next wire to the left stands there for all ten.
+**The bead that has to go next door.** For hundreds of years merchants in China did their sums on an abacus. That is a frame with wires, and beads slide on the wires. A bead in the upper part counts five, and a bead in the lower part counts one. On each wire there are enough beads for fifteen. So in the middle of a sum, a wire may hold more than nine for a little while. It cannot stay like that. In the end beads worth ten have to go, for example two upper beads. One bead on the next wire to the left stands there for all ten.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Chinese numerals", MacTutor, University of St Andrews, opened on 1 January 2027.*

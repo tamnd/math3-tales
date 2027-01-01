@@ -23,9 +23,11 @@ Có kẻ hiểu ra chuyện ấy trước tất cả mọi người.
 
 "Mèo thì không phải là khách," bác Carla nói. Bác nhấc Euclid lên, đặt xuống cạnh chân mình, bên mái chèo. Mèo đi đò thì đứng ở đấy.
 
-Thế là ghế vẫn trống. Ở đò sau, mấy người phải đứng dậy thì bác Carla mới chịu chèo? Em thử nghĩ xem.
+Thế là ghế vẫn trống. Mấy người ở đò sau phải đứng dậy, để đò trước đầy?
 
-Hai người đứng dậy. Một người đội mũ ngôi sao, một người đội mũ bông hoa. Hai người bước qua tấm ván.
+Im lặng. Cả cái bụng cũng ngừng sôi để nghe.
+
+Hai người đứng dậy. Bác Carla bắc một tấm ván nối hai đò. Một người đội mũ ngôi sao, một người đội mũ bông hoa. Họ bước qua tấm ván.
 
 ![Hai người sẽ ngồi vào đâu? Đò sau còn lại mấy người?](figs/03-vi.svg)
 
@@ -41,23 +43,25 @@ Alice nhắm mắt lại. Cô bé thấy ngay cái bàn dài bày mười sáu b
 
 Mũ ngôi sao phải ăn hai bát. Mũ bông hoa cũng phải ăn hai bát.
 
-Có ai mới tới không? Không. Có ai bỏ về không? Không. Chỉ có hai người ngồi sang ghế khác, thế thôi.
+Có ai mới tới không? Không. Có ai bỏ về không? Không. Chỉ có hai người đổi ghế thôi.
 
 Oliver nhìn lại hai con đò. *Cho đầy đò trước, rồi nhìn đò sau.* Đò trước đầy, vậy là mười. Đò sau còn bốn.
 
-![Em lấy tay che tấm bảng đi. Trên bảng phải là số mấy?](figs/05-vi.svg)
+![Tấm bảng còn trống. Trên bảng phải là số mấy?](figs/05-vi.svg)
 
 Tám với sáu cũng nhiều bằng mười với bốn. Nhưng mười với bốn thì nhìn một cái là đọc được ngay.
 
-*Không ai thêm, không ai bớt: mười với bốn.*
+"Mười bốn!" Oliver reo, rồi viết lên bảng.
+
+*Chẳng thêm ai, chẳng bớt ai: mười với bốn.*
 
 Bác Carla khua mái chèo. Đò đi.
 
 ::: {.verse}
 **Mười đây, bốn đó**
 
-| Đò đầu còn trống hai nơi,
-| Bác Carla vẫn thảnh thơi vuốt mèo.
+| Kìa, đò trước trống hai nơi,
+| Bác Carla vẫn thảnh thơi cùng mèo.
 | Đò sau, hai khách sang theo.
 | Mười đây, bốn đó, mái chèo khua nhanh.
 :::
@@ -82,9 +86,9 @@ Em thử lại với chín và bốn, rồi bảy và năm. Trước khi đẩy,
 
 ## Bí mật toán học
 
-> Muốn cộng hai số, hãy làm cho đầy mười trước, rồi xem còn lại mấy. Các thứ chỉ đổi chỗ, không mất đi cái nào.
+> Khi tổng vượt quá mười, hãy làm cho đầy mười trước, rồi xem còn lại mấy. Mọi thứ chỉ đổi chỗ, chẳng mất cái nào.
 
-8 + 6 = 10 + 4 = 14. Cách này gọi là **tách để tròn 10**.
+8 + 6 = 10 + 4 = 14. Cách này gọi là **tách để tròn 10**. Tròn 10 nghĩa là đầy một đò.
 
 ## Thử nghĩ xem
 
@@ -93,19 +97,21 @@ Em thử lại với chín và bốn, rồi bảy và năm. Trước khi đẩy,
 3. Đò trước có tám người, đò sau chỉ có một người. Người ấy bước sang đò trước. Bác Carla đã chịu chèo chưa?
 
 ::: {.answers}
-**Trả lời.** 1. Một người. Khi đó có mười với năm, là mười lăm người. 2. Bốn người phải đổi chỗ, rồi lại thành mười với bốn. Vẫn là mười bốn người, vì không ai thêm, không ai bớt. 3. Chưa. Đò trước mới có chín người, còn một ghế trống. Biết đâu lát nữa có người chạy tới.
+**Trả lời.** 1. Một người. Khi đó có mười với năm, là mười lăm người. 2. Bốn người phải đổi chỗ, rồi lại thành mười với bốn. Vẫn là mười bốn người, vì chẳng thêm ai, chẳng bớt ai. 3. Chưa. Đò trước mới có chín người, còn một ghế trống. Biết đâu lát nữa có người chạy tới.
+
+Ở trên bàn, hai cái kẹp đỏ phải đổi chỗ. Với chín và bốn thì một cái, với bảy và năm thì ba cái.
 :::
 
 ## Dành cho người lớn
 
 **Ý chính.** Khi một phép cộng vượt quá mười, làm đầy mười trước thì dễ nhìn hơn. Muốn vậy bé cần hai điều: biết còn thiếu mấy thì đủ mười, và biết tách số kia ra. Sau này, khi tính 38 + 6 hay khi đặt tính trên giấy, bé lại dùng đúng bước ấy.
 
-**Khi bé nhầm.** Có bé đếm thêm một lần nữa những thứ đã đổi chỗ, như Oliver. Hãy hỏi: "Có cái nào mới tới không?" Có bé đếm lại tất cả từ một. Cứ để bé đếm, xong hãy hỏi: "Đò đầy có mấy cái? Chỗ ấy có cần đếm không?"
+**Khi bé nhầm.** Có thể bé đếm thêm một lần nữa những thứ đã đổi chỗ, như Oliver. Hãy hỏi: "Có cái nào mới tới không?" Cũng có thể bé đếm lại tất cả từ một. Cứ để bé đếm, xong hãy hỏi: "Đò đầy có mấy cái? Chỗ ấy có cần đếm không?"
 
 **Ngày mai.** Lúc dọn mâm hay cất đồ đi chợ về, cùng bé xếp vào một cái hộp có mười chỗ, ví dụ vỉ trứng mười quả. Hỏi bé: "Còn thiếu mấy thì đầy? Bên ngoài còn lại mấy?"
 
 ## Ghi chú lịch sử
 
-**Hạt bàn tính phải sang nhà bên.** Mấy trăm năm liền, người buôn bán ở Trung Quốc tính tiền bằng bàn tính. Đó là một cái khung có nhiều thanh, trên thanh có những hạt trượt lên trượt xuống. Hạt ở phần trên tính là năm, hạt ở phần dưới tính là một. Mỗi thanh có đủ hạt để xếp tới mười lăm. Vì thế đang tính dở, một thanh có thể chứa nhiều hơn chín. Nhưng để thế mãi thì không được. Cuối cùng mười đơn vị phải rời đi, và một hạt ở thanh bên trái thế chỗ cho cả mười.
+**Hạt bàn tính phải sang nhà bên.** Mấy trăm năm liền, người buôn bán ở Trung Quốc tính tiền bằng bàn tính. Đó là một cái khung có nhiều thanh, trên thanh có những hạt trượt lên trượt xuống. Hạt ở phần trên tính là năm, hạt ở phần dưới tính là một. Mỗi thanh có đủ hạt để xếp tới mười lăm. Vì thế, lúc đang tính dở, một thanh có thể chứa nhiều hơn chín. Nhưng để thế mãi thì không được. Cuối cùng phải gạt đi những hạt đáng giá mười, ví dụ hai hạt ở phần trên. Một hạt ở thanh bên trái thế chỗ cho cả mười.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Chinese numerals", MacTutor, Đại học St Andrews, mở ngày 1 tháng 1 năm 2027.*
