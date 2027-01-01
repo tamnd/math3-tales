@@ -5,9 +5,9 @@ quote: "Xin đừng đánh thức dụng cụ đo."
 by: "Một tấm bìa nhỏ, dựng cạnh một con mèo"
 ---
 
-Chẳng ai hỏi ý kiến con mèo. Euclid lông đen, không thuộc bộ phận nào của Xưởng Tối, và nó vào căn phòng dội tiếng chỉ vì ở đó có một cái trống cũ, rộng bằng cái bàn con và ấm hơi đèn.
+Chẳng ai hỏi ý kiến con mèo. Euclid lông đen, không thuộc bộ phận nào của Xưởng Tối, và nó vào căn phòng có tiếng vọng chỉ vì ở đó có một cái trống cũ, rộng bằng cái bàn con và ấm hơi đèn.
 
-Trống đã mất mặt da, chỉ còn cái vành. Vành trống lại nhấp nhô như vành mũ vừa bị ai ngồi lên. Giáo sư Abel già bảo người ta cố ý làm như vậy. Tính từ tâm trống, ở mỗi hướng cái vành cao đúng bằng con số mà một tấm biển quy định. Cô bé Alice, gặp gì cũng hỏi tại sao, xin xem tấm biển. Oliver, việc gì cũng muốn mình là người đầu tiên, xin mượn cái thước dây.
+Trống đã mất mặt da, chỉ còn cái vành. Vành trống lại nhấp nhô như vành mũ vừa bị ai ngồi lên. Giáo sư Abel già bảo người ta cố ý làm như vậy. Tính từ tâm trống, ở mỗi hướng cái vành cao đúng bằng con số mà một tấm biển quy định. Cô bé Alice muốn biết vì sao lại là những độ cao ấy, nên xin xem tấm biển. Oliver thì muốn đo xong trước, nên xin mượn cái thước dây có chia theo gang tay.
 
 ## Mỗi hướng một độ cao
 
@@ -21,7 +21,7 @@ $$\mathbf x^{\mathsf T}A\,\mathbf x=2x^2+2xy+2y^2$$
 
 Oliver đo ở bốn chỗ mà thợ mộc nào cũng sẽ chọn: bên phải, phía sau, bên trái, phía trước. Ở $(1;0)$ cậu đọc được $2$, ở $(0;1)$ cũng $2$, hai chỗ đối diện lại $2$ và $2$. Cậu tuyên bố vành trống phẳng, và độ cao chính là số trên đường chéo chính. Cậu ghi câu ấy vào một tấm bìa.
 
-Đúng lúc đó Euclid nhảy lên vành và đi một vòng. Từ chỗ đo thứ nhất đến chỗ đo thứ hai, nó phải leo lên. Từ chỗ thứ hai đến chỗ thứ ba, nó đi xuống, xuống thấp hơn cả lúc đầu. Ở chính giữa bên phải và phía sau, nó xoay mình ba vòng, nằm xuống rồi ngủ.
+Đúng lúc đó Euclid nhảy lên vành và đi một vòng. Giữa chỗ đo thứ nhất và chỗ đo thứ hai, nó phải leo lên rồi lại xuống. Giữa chỗ thứ hai và chỗ thứ ba, nó xuống thấp hơn mọi chỗ đo rồi lại lên. Đi hết một vòng, nó quay lại chỗ nằm chính giữa bên phải và phía sau, xoay mình ba lượt, nằm xuống rồi ngủ.
 
 ![Hình 1. Vành trống nhìn từ bên cạnh. Ở bốn chỗ đo nó cao 2. Con mèo nằm ở độ cao 3.](figs/01-vi.svg)
 
@@ -39,21 +39,21 @@ Hình vẽ có hai điều cần giải thích. Vì sao chỗ cao nhất lại �
 
 ## Độ cao là một trung bình
 
-Có hai cú đẩy mà tấm biển không làm đổi phương. Nó biến $(1;1)$ thành $(3;3)$ và để $(1;-1)$ nguyên là $(1;-1)$. Vậy đó là hai vector riêng, với trị riêng $3$ và $1$. Hai vector ấy vuông góc với nhau, và không phải do tình cờ. Tấm biển này đối xứng, nghĩa là hàng thứ $i$ và cột thứ $i$ gồm cùng những số như nhau. Với mọi tấm biển đối xứng gồm các số thực, luôn có đủ vector riêng vuông góc với nhau để làm trục tọa độ. Đó là định lý phổ ở Chương 9.
+Có hai cú đẩy mà tấm biển không làm đổi phương. Nó biến $(1;1)$ thành $(3;3)$ và để $(1;-1)$ nguyên là $(1;-1)$. Vậy đó là hai vector riêng, với trị riêng $3$ và $1$. Hai vector ấy vuông góc với nhau, và không phải do tình cờ. Tấm biển này đối xứng, nghĩa là đọc hàng thứ $i$ từ trái sang hay đọc cột thứ $i$ từ trên xuống thì cũng ra đúng một dãy số. Với mọi tấm biển đối xứng gồm các số thực, luôn có đủ vector riêng vuông góc với nhau để làm trục tọa độ. Đó là định lý phổ ở Chương 9.
 
 Vậy ta hãy đo mỗi cú đẩy theo hai trục ấy. Cú đẩy dài $1$ có phần $a$ dọc theo trục thứ nhất, phần $b$ dọc theo trục thứ hai, và $a^2+b^2=1$ theo định lý Pythagoras. Tấm biển làm phần thứ nhất lớn gấp $3$ và giữ nguyên phần thứ hai. Hai trục vuông góc nên trong tích vô hướng, hai phần không lẫn vào nhau. Độ cao là
 
 $$3a^2+1b^2\qquad\text{với}\quad a^2+b^2=1$$
 
-Đây là trung bình của hai trị riêng, trong đó $3$ có trọng số $a^2$ và $1$ có trọng số $b^2$. Với $(0{,}6;\ 0{,}8)$, hai trọng số là $0{,}98$ và $0{,}02$, và $3\cdot0{,}98+1\cdot0{,}02=2{,}96$, khớp với thước dây.
+Đây là trung bình của hai trị riêng, trong đó $3$ có trọng số $a^2$ và $1$ có trọng số $b^2$. Hãy lấy $(0{,}6;\ 0{,}8)$. Phần của nó dọc theo trục thứ nhất là tích vô hướng với mũi tên dài $1$ trên trục ấy, tức là $(1;1)$ chia cho $\sqrt2$. Ta được $a=\frac{0{,}6+0{,}8}{\sqrt2}$ và $a^2=\frac{1{,}96}2=0{,}98$. Vậy $b^2=0{,}02$, và $3\cdot0{,}98+1\cdot0{,}02=2{,}96$, khớp với thước dây.
 
 ![Hình 3. Cái trống nhìn từ trên xuống. Hai trục mới đi qua những chỗ cao nhất và thấp nhất, và cú đẩy (0,6; 0,8) được chia thành hai phần dọc theo chúng.](figs/03-vi.svg)
 
 Trung bình thì không bao giờ vượt quá số lớn nhất và không bao giờ kém số nhỏ nhất. Nó chỉ chạm tới $3$ khi toàn bộ trọng số dồn vào đó, tức là chỉ ở vector riêng. Độ cao tại một cú đẩy gọi là **thương Rayleigh**. Nếu cú đẩy không dài $1$ thì lấy $\mathbf x^{\mathsf T}A\mathbf x$ chia cho $\mathbf x^{\mathsf T}\mathbf x$. Với mọi tấm biển đối xứng, giá trị lớn nhất của nó là trị riêng lớn nhất, giá trị nhỏ nhất của nó là trị riêng nhỏ nhất. Con mèo đã đo được một trị riêng, rồi ngủ luôn trên đó.
 
-Điều này dùng được ngay. Mỗi cú đẩy cho ta một con số mà trị riêng lớn nhất không thể nhỏ hơn. Nhờ $(0{,}6;\ 0{,}8)$, ta biết $2{,}96\le\lambda_1$ mà chẳng cần phương trình nào. Với tấm biển một triệu hàng, người ta leo dần như thế, từ một cú đẩy đến một cú đẩy cao hơn, và không viết ra đa thức nào cả.
+Điều này dùng được ngay. Mỗi cú đẩy cho ta một con số mà trị riêng lớn nhất không thể nhỏ hơn. Nhờ $(0{,}6;\ 0{,}8)$, ta biết $2{,}96\le\lambda_1$ mà chẳng cần phương trình nào. Ta còn leo lên được nữa: lấy câu trả lời của tấm biển làm cú đẩy tiếp theo. Từ $(1;0)$ cao $2$, ta đến $(2;1)$, cao $\frac{2\cdot4+2\cdot2+2\cdot1}{5}=2{,}8$. Cú đẩy tiếp theo là $(5;4)$, cao $\frac{122}{41}$, chừng $2{,}98$. Mỗi bước làm phần dọc theo trục thứ nhất lớn gấp $3$ và để nguyên phần kia. Với tấm biển một triệu hàng, người ta leo dần như thế mà không viết ra đa thức nào cả.
 
-Không có tính đối xứng thì mọi chuyện đổ vỡ. Tấm biển có hai hàng $0$, $1$ và $0$, $0$ cho độ cao $xy$, ở góc $45$ độ thì bằng $\frac12$. Thế mà trị riêng duy nhất của nó là $0$. Nó không có hai trục vuông góc, nên cũng chẳng có trung bình nào.
+Tấm biển không đối xứng thì hỏng cả. Tấm biển có hai hàng $0$, $1$ và $0$, $0$ cho độ cao $xy$, ở góc $45$ độ thì bằng $\frac12$. Thế mà trị riêng duy nhất của nó là $0$. Mọi vector riêng của nó nằm trên một đường thẳng, nên không có đủ trục để mà lấy trung bình.
 
 ## Trị riêng ở giữa
 
@@ -69,14 +69,16 @@ Muốn thấy nó thì phải chơi một trò chơi. Hãy cắt mặt cầu b�
 |---|---:|---:|
 | Chỉ dùng mặt số thứ nhất và thứ hai | 1 | 3 |
 | Chỉ dùng mặt số thứ nhất và thứ ba | 2 | 2 |
-| Chứa các vector riêng của $3{,}41$ và $2$ | 2 | 3,41 |
-| Chứa các vector riêng của $2$ và $0{,}59$ | 0,59 | 2 |
+| Chứa các vector riêng ứng với $3{,}41$ và $2$ | 2 | 3,41 |
+| Chứa các vector riêng ứng với $2$ và $0{,}59$ | 0,59 | 2 |
 
 Nhiều nhất là $2$. Hai dòng trong bảng đạt được số ấy, và không mặt phẳng nào cho hơn. Hãy nhìn mặt phẳng ở dòng cuối. Trên đường tròn của nó, độ cao là trung bình của $2$ và $0{,}59$, nên không chỗ nào vượt quá $2$. Mà hai mặt phẳng cùng đi qua tâm một quả cầu thì luôn gặp nhau, ít nhất là theo một đường thẳng. Vậy mặt phẳng của bạn, dù là mặt phẳng nào, cũng có một điểm trên đường tròn ấy, và ở đó độ cao nhiều nhất là $2$.
 
 ![Hình 4. Hai mặt phẳng đi qua tâm cắt mặt cầu theo hai đường tròn. Hai đường tròn luôn gặp nhau, ở đây là tại hai chấm.](figs/04-vi.svg)
 
-Đổi vai cho nhau thì cũng vậy. Nếu bạn được chọn điểm cao nhất, còn đối thủ chọn mặt phẳng, thì đối thủ không ép được nó xuống dưới $2$. Vậy trị riêng ở giữa là cái tốt nhất trong mọi cái xấu nhất, và cũng là cái xấu nhất trong mọi cái tốt nhất. Đó là **định lý Courant và Fischer**, đúng với tấm biển đối xứng cỡ nào cũng được. Để có trị riêng thứ $k$ tính từ trên xuống, ta xét các không gian con có số chiều $k$. Không gian con nào như thế cũng gặp không gian con sinh bởi các vector riêng từ thứ $k$ đến thứ $n$, vì $k+(n-k+1)$ lớn hơn $n$ một đơn vị.
+Đổi vai cho nhau thì cũng vậy. Nếu bạn được chọn điểm cao nhất, còn đối thủ chọn mặt phẳng, thì đối thủ không ép được nó xuống dưới $2$. Vậy trị riêng ở giữa là số lớn nhất trong các độ cao thấp nhất, và cũng là số nhỏ nhất trong các độ cao cao nhất. Đó là **định lý Courant và Fischer**, đúng với tấm biển đối xứng cỡ nào cũng được.
+
+Với bốn mặt số và trị riêng thứ hai, bạn cũng chọn một mặt phẳng. Các vector riêng thứ $2$, $3$ và $4$ sinh ra một không gian $3$ chiều, và trong đó không độ cao nào vượt quá $\lambda_2$. Trong không gian $4$ chiều, mặt phẳng của bạn và không gian ấy có chung một đường thẳng, vì $2+3$ lớn hơn $4$. Với trị riêng thứ $k$ trong $n$ trị riêng, ta chọn một không gian con $k$ chiều. Nó gặp không gian con sinh bởi các vector riêng từ thứ $k$ đến thứ $n$, vì $k+(n-k+1)$ lớn hơn $n$.
 
 ![Hình 5. Độ cao trên bốn đường tròn, từ thấp nhất đến cao nhất. Thanh nào cũng chạm tới vạch số 2, từ trên xuống hoặc từ dưới lên.](figs/05-vi.svg)
 
@@ -84,19 +86,19 @@ Nhiều nhất là $2$. Hai dòng trong bảng đạt được số ấy, và kh
 
 Định lý ấy để làm gì? Nó không nhắc gì đến vector riêng. Nó chỉ nói về độ cao, mà độ cao thì dễ so sánh.
 
-Oliver đã lấy lại được giọng nói. Ở truyện 13.4, một hạt bụi nặng một phần nghìn rơi lên cầu thang và xô các trị riêng của nó đi một phần mười. Khi ấy cậu bảo chút bụi thì nhằm nhò gì. Bây giờ cậu nói lại câu đó, nhưng là về một tấm biển đối xứng, khi đám bụi cũng đối xứng. Lần này cậu đúng, và lý do như sau.
+Oliver lại dám lên tiếng. Ở truyện 13.4, một hạt bụi nặng một phần nghìn rơi lên cầu thang và xô các trị riêng của nó đi một phần mười. Khi ấy cậu bảo chút bụi thì nhằm nhò gì. Bây giờ cậu nói lại câu đó, nhưng là về một tấm biển đối xứng, khi đám bụi cũng đối xứng. Lần này cậu đúng, và lý do như sau.
 
-Đem đám bụi $E$ cộng vào tấm biển $A$ thì các độ cao cũng cộng lại: vành mới bằng vành cũ cộng với độ cao của $E$. Độ cao của $E$ là trung bình của các trị riêng của chính nó. Nếu không trị riêng nào của $E$ có cỡ vượt quá $e$ thì không điểm nào trên vành xê dịch quá $e$. Khi ấy điểm thấp nhất của đường tròn nào cũng không xê dịch quá $e$, và cái tốt nhất trong số đó cũng thế. Vậy không trị riêng nào đi xa hơn $e$. Đó là **bất đẳng thức Weyl**.
+Đem đám bụi $E$ cộng vào tấm biển $A$ thì các độ cao cũng cộng lại: vành mới bằng vành cũ cộng với độ cao của $E$. Độ cao của $E$ là trung bình của các trị riêng của chính nó. Nếu không trị riêng nào của $E$ có cỡ vượt quá $e$ thì không điểm nào trên vành xê dịch quá $e$. Khi ấy điểm thấp nhất của đường tròn nào cũng không xê dịch quá $e$, và điểm cao nhất trong số đó cũng thế. Vậy không trị riêng nào đi xa hơn $e$. Đó là **bất đẳng thức Weyl**.
 
 Thử đặt $0{,}1$ vào cả hai góc. Đám bụi có trị riêng $0{,}1$ và $-0{,}1$, còn tấm biển thành $2$, $1{,}1$ và $1{,}1$, $2$. Các trị riêng của nó là $3{,}1$ và $0{,}9$. Chúng đi đúng một phần mười, và được phép đi đúng chừng ấy. Nhưng phải đo cỡ của đám bụi như đo một tấm biển. Nếu $0{,}1$ rơi vào cả bốn chỗ thì đám bụi có trị riêng $0{,}2$, và số $3$ thành $3{,}2$.
 
 ## Khi một mặt số bị che
 
-Đến đây, một so sánh khác không tốn thêm công nào. Hãy che mặt số thứ ba của $B$: số của nó luôn là $0$, và câu trả lời của nó không ai đọc. Còn lại chính là tấm biển $A$ của cái trống, với trị riêng $3$ và $1$. Che thêm một mặt số nữa thì còn tấm biển chỉ có một số $2$.
+Giờ ta được thêm một phép so sánh nữa, chẳng tốn công gì. Hãy che mặt số thứ ba của $B$: số của nó luôn là $0$, và câu trả lời của nó không ai đọc. Còn lại chính là tấm biển $A$ của cái trống, với trị riêng $3$ và $1$. Che thêm một mặt số nữa thì còn tấm biển chỉ có một số $2$.
 
 ![Hình 6. Các trị riêng khi có ba, hai và một mặt số. Hàng dưới đứng vào các khoảng trống của hàng trên.](figs/06-vi.svg)
 
-Các số ở mỗi hàng nằm giữa các số của hàng trên: $3{,}41\ge3\ge2\ge1\ge0{,}59$. Các cú đẩy có số thứ ba bằng $0$ tạo thành một trong các đường tròn trên mặt cầu, chính là dòng đầu của bảng. Điểm cao nhất của nó không thể cao hơn điểm cao nhất của mặt cầu, cũng không thấp hơn $2$, vì đường tròn nào cũng có điểm cao nhất từ $2$ trở lên. Tương tự, điểm thấp nhất của nó nằm giữa $0{,}59$ và $2$. Đó là **tính xen kẽ của Cauchy**, đúng với mọi tấm biển đối xứng khi ta bỏ đi một hàng cùng với cột mang cùng số thứ tự. Nhờ vậy, chỉ xem một mảnh của tấm biển lớn cũng đã biết được phần nào về cả tấm.
+Các số ở mỗi hàng nằm giữa các số của hàng trên: $3{,}41\ge3\ge2\ge1\ge0{,}59$. Các cú đẩy có số thứ ba bằng $0$ tạo thành một trong các đường tròn trên mặt cầu, chính là dòng đầu của bảng. Điểm cao nhất của nó không thể cao hơn điểm cao nhất của mặt cầu, cũng không thấp hơn $2$, vì đường tròn nào cũng có điểm cao nhất từ $2$ trở lên. Tương tự, điểm thấp nhất của nó nằm giữa $0{,}59$ và $2$. Đó là **tính xen kẽ của Cauchy**, đúng với mọi tấm biển đối xứng khi ta bỏ đi một hàng cùng với cột mang cùng số thứ tự.
 
 ## Con đường đã đi
 
@@ -125,10 +127,10 @@ Oliver gạch câu đã viết trên tấm bìa và viết lại một câu lễ
 >
 > **Weyl.** Nếu $E$ cũng đối xứng thì $\lvert\lambda_k(A+E)-\lambda_k(A)\rvert\le\lVert E\rVert_2$ với mỗi $k$.
 >
-> **Tính xen kẽ của Cauchy.** Nếu $B$ là $A$ bỏ đi hàng $i$ và cột $i$ thì
-> $$\lambda_1(A)\ge\lambda_1(B)\ge\lambda_2(A)\ge\cdots\ge\lambda_{n-1}(B)\ge\lambda_n(A)$$
+> **Tính xen kẽ của Cauchy.** Cho $B$ là ma trận thực đối xứng cỡ $n\times n$, và $A$ là $B$ bỏ đi hàng $i$ và cột $i$. Khi đó
+> $$\lambda_1(B)\ge\lambda_1(A)\ge\lambda_2(B)\ge\cdots\ge\lambda_{n-1}(A)\ge\lambda_n(B)$$
 
-Cách đọc các ký hiệu: $\lambda_k(A)$ là trị riêng thứ $k$ của $A$ tính từ trên xuống, các trị riêng bằng nhau vẫn đếm riêng từng số. "Max" theo $S$ rồi "min" theo $\mathbf x$ nghĩa là: với mỗi $S$ tìm giá trị nhỏ nhất, rồi lấy số lớn nhất trong các giá trị ấy. $\lVert E\rVert_2$ là chuẩn đi với độ dài. Khi $E$ đối xứng, đó là cỡ lớn nhất của một trị riêng.
+Cách đọc các ký hiệu: $\lambda_k(A)$ là trị riêng thứ $k$ của $A$ tính từ trên xuống, các trị riêng bằng nhau vẫn đếm riêng từng số. "Max" theo $S$ rồi "min" theo $\mathbf x$ nghĩa là: với mỗi $S$ tìm giá trị nhỏ nhất, rồi lấy số lớn nhất trong các giá trị ấy. $\lVert E\rVert_2$ là chuẩn ứng với độ dài. Khi $E$ đối xứng, đó là cỡ lớn nhất của một trị riêng.
 
 Trên các số phức, mọi điều trên đúng với ma trận Hermite, tức là ma trận không đổi khi ta đổi hàng thành cột rồi lấy số phức liên hợp. Còn với một ma trận thực $M$ bất kỳ, bình phương độ dài của $M\mathbf x$ là độ cao $\mathbf x^{\mathsf T}M^{\mathsf T}M\mathbf x$. Vì thế câu trả lời dài nhất cho một cú đẩy dài $1$ bằng căn bậc hai của trị riêng lớn nhất của $M^{\mathsf T}M$, như truyện 13.1 đã nói.
 
@@ -138,7 +140,7 @@ Trên các số phức, mọi điều trên đúng với ma trận Hermite, tứ
 |---|---|---|
 | Thương Rayleigh | Độ cao của vành ở mỗi hướng | Hỏi tấm biển lấy một con số |
 | Trung bình có trọng số | Con mèo ở chỗ cao nhất | Tìm trị riêng lớn nhất và nhỏ nhất |
-| Courant và Fischer | Mặt phẳng tốt nhất trước một đối thủ xấu bụng | Với tới các trị riêng ở giữa |
+| Courant và Fischer | Bạn chọn mặt phẳng, đối thủ chọn điểm thấp nhất | Với tới các trị riêng ở giữa |
 | Weyl | Lớp bụi nâng mỗi điểm lên một chút | Biết trị riêng của tấm biển đối xứng đứng vững |
 | Tính xen kẽ | Hàng dưới đứng vào chỗ trống của hàng trên | Biết về cả tấm nhờ một mảnh |
 | Không đối xứng | Độ cao $\frac12$, trị riêng 0 | Biết các định lý này dừng ở đâu |

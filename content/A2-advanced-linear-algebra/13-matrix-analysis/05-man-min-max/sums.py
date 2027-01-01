@@ -65,6 +65,10 @@ if __name__ == '__main__':
     aa, bb = F(7, 5) ** 2 / 2, F(-1, 5) ** 2 / 2
     assert (aa, bb) == (F(98, 100), F(2, 100)) and 3 * aa + bb == F(296, 100)
     assert near(angle(45), 3) and near(angle(135), 1) and near(angle(225), 3) and max(angle(t) for t in range(360)) <= 3 + 1e-12
+    # the climb: each answer is the next push
+    for v, w, h in (((1, 0), (2, 1), F(14, 5)), ((2, 1), (5, 4), F(122, 41))):
+        assert push(A, v) == w and F(height(A, w), dot(w, w)) == h
+    assert round(122 / 41, 2) == 2.98
     # length of an answer: the plate 3 0 over 4 5 of tale 13.1 and the height of its transpose times itself
     M, MM = ((3, 0), (4, 5)), ((25, 20), (20, 25))
     for x in range(-4, 5):

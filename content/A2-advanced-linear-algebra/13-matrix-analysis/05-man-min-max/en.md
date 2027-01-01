@@ -21,7 +21,7 @@ $$\mathbf x^{\mathsf T}A\,\mathbf x=2x^2+2xy+2y^2$$
 
 Oliver measured at the four marks that a carpenter would choose: right, back, left and front. At $(1,0)$ he read $2$, at $(0,1)$ he read $2$, and on the other side $2$ and $2$ again. The rim is level, he said, and the height is the number on the diagonal. He wrote it on a card.
 
-Then Euclid jumped up and walked round. Between the first mark and the second he had to climb. Between the second and the third he went down, and lower than before. Exactly half way between right and back he turned round three times, lay down and slept.
+Then Euclid jumped up and walked round. Between the first mark and the second he had to climb, and then to come down again. Between the second and the third he went down lower than any mark, and up again. When he had been all the way round, he went back to the place exactly half way between right and back. There he turned round three times, lay down and slept.
 
 ![Figure 1. The rim of the drum, seen from the side. At the four marks it has the height 2. The cat lies at the height 3.](figs/01-en.svg)
 
@@ -39,21 +39,21 @@ Two things in the picture want a reason. Why is the highest point at $45$ degree
 
 ## The rim is an average
 
-The plate has two pushes that it does not turn. It makes $(3,3)$ of $(1,1)$ and $(1,-1)$ of $(1,-1)$. So these are eigenvectors, with the eigenvalues $3$ and $1$. And they stand at a right angle. That is no accident: the plate is symmetric, which means that row $i$ and column $i$ hold the same numbers, and for each symmetric plate with real numbers there are eigenvectors at right angles that serve as axes. This is the spectral theorem of Chapter 9.
+The plate has two pushes that it does not turn. It makes $(3,3)$ of $(1,1)$ and $(1,-1)$ of $(1,-1)$. So these are eigenvectors, with the eigenvalues $3$ and $1$. And they stand at a right angle. That is no accident. The plate is symmetric, which means that row $i$ and column $i$ hold the same numbers in the same order. For each symmetric plate with real numbers there are eigenvectors at right angles that serve as axes. This is the spectral theorem of Chapter 9.
 
 So let us measure each push along these two axes. A push of length $1$ has a part $a$ along the first and a part $b$ along the second, and $a^2+b^2=1$ by Pythagoras. The plate makes the first part $3$ times as large and leaves the second as it is. The axes are at right angles, so nothing mixes in the dot product, and the height is
 
 $$3a^2+1b^2\qquad\text{with}\quad a^2+b^2=1$$
 
-This is an average of the two eigenvalues, in which $3$ has the weight $a^2$ and $1$ has the weight $b^2$. For $(0.6,\,0.8)$ the weights are $0.98$ and $0.02$, and $3\cdot0.98+1\cdot0.02=2.96$, as on the tape.
+This is an average of the two eigenvalues, in which $3$ has the weight $a^2$ and $1$ has the weight $b^2$. Take $(0.6,\,0.8)$. Its part along the first axis is the dot product with the arrow of length $1$ on this axis, $(1,1)$ divided by $\sqrt2$. This gives $a=\frac{0.6+0.8}{\sqrt2}$ and $a^2=\frac{1.96}2=0.98$. So $b^2=0.02$, and $3\cdot0.98+1\cdot0.02=2.96$, as on the tape.
 
 ![Figure 3. The drum from above. The new axes go through the highest and the lowest points, and the push (0.6, 0.8) has its parts along them.](figs/03-en.svg)
 
-An average is never above the largest number in it and never below the least. It reaches the $3$ only if all the weight lies there, so only at the eigenvector. The height at a push is called the **Rayleigh quotient**, and for a push that does not have the length $1$ one divides $\mathbf x^{\mathsf T}A\mathbf x$ by $\mathbf x^{\mathsf T}\mathbf x$. For each symmetric plate its largest value is the largest eigenvalue, and its least value is the least one. The cat had measured an eigenvalue and gone to sleep on it.
+An average is never above the largest number in it and never below the least. It reaches the $3$ only if all the weight lies there, so only at the eigenvector. The height at a push is called the **Rayleigh quotient**. For a push of another length one divides $\mathbf x^{\mathsf T}A\mathbf x$ by $\mathbf x^{\mathsf T}\mathbf x$. For each symmetric plate its largest value is the largest eigenvalue, and its least value is the least one. The cat had measured an eigenvalue and gone to sleep on it.
 
-This is useful at once. Each single push gives a number that the largest eigenvalue cannot be below. With $(0.6,\,0.8)$ one knows $2.96\le\lambda_1$ without any equation. For a plate with a million rows one climbs in this way, from a push to a higher one, and does not write down a polynomial.
+This is useful at once. Each single push gives a number that the largest eigenvalue cannot be below. With $(0.6,\,0.8)$ one knows $2.96\le\lambda_1$ without any equation. And one can climb: take the answer of the plate as the next push. From $(1,0)$ with the height $2$ one comes to $(2,1)$, and its height is $\frac{2\cdot4+2\cdot2+2\cdot1}{5}=2.8$. The next push is $(5,4)$, with the height $\frac{122}{41}$, about $2.98$. Each step makes the part along the first axis $3$ times as large and leaves the other. For a plate with a million rows one climbs in such a way and does not write down a polynomial.
 
-Without symmetry all this falls down. The plate with the rows $0$, $1$ and $0$, $0$ has the height $xy$, which is $\frac12$ at $45$ degrees. Yet its only eigenvalue is $0$. It has no two axes at right angles, so there is no average.
+Without symmetry all this fails. The plate with the rows $0$, $1$ and $0$, $0$ has the height $xy$, which is $\frac12$ at $45$ degrees. Yet its only eigenvalue is $0$. All its eigenvectors lie on one line, so there are no axes to take an average along.
 
 ## The one in the middle
 
@@ -76,17 +76,19 @@ The best that you can reach is $2$. In two of the rows you have it, and no plane
 
 ![Figure 4. Two planes through the middle cut a sphere in two circles. The circles always meet, here at the two dots.](figs/04-en.svg)
 
-The other way round it is the same. If you pick the highest point and your opponent the plane, he cannot press it below $2$. So the middle eigenvalue is the best of all worst cases, and also the least of all best ones. This is the **theorem of Courant and Fischer**, and it holds for each size of a symmetric plate. For the $k$-th eigenvalue from above one takes subspaces of dimension $k$. Each of them meets the subspace of the eigenvectors number $k$ to $n$, because $k+(n-k+1)$ is one more than $n$.
+The other way round it is the same. If you pick the highest point and your opponent the plane, he cannot press it below $2$. So the middle eigenvalue is the largest of all lowest heights, and it is also the smallest of all highest heights. This is the **theorem of Courant and Fischer**, and it holds for each size of a symmetric plate.
+
+With four dials, for the second eigenvalue, you again choose a plane. The eigenvectors number $2$, $3$ and $4$ span a space of dimension $3$, and there no height is above $\lambda_2$. In a space of dimension $4$ a plane and this space have a common line, because $2+3$ is more than $4$. For the $k$-th eigenvalue of $n$ one chooses a subspace of dimension $k$. It meets the space of the eigenvectors number $k$ to $n$, because $k+(n-k+1)$ is more than $n$.
 
 ![Figure 5. The heights on four circles, from the lowest to the highest. Each bar reaches the line at 2 from above or from below, and none misses it.](figs/05-en.svg)
 
 ## Oliver is right
 
-What is this good for? The sentence of Courant and Fischer does not mention the eigenvectors. It speaks of heights only, and heights are easy to compare.
+What is this good for? The theorem does not mention the eigenvectors. It speaks of heights only, and heights are easy to compare.
 
 Oliver had found his voice again. In tale 13.4 a grain of a thousandth fell on a stair and moved its eigenvalues by a tenth. He had said that a little dust does no harm. Now he said it again, about a symmetric plate, if the dust is symmetric too. This time he is right, and here is the reason.
 
-Add the dust $E$ to the plate $A$. Then the heights add up: the new rim is the old rim plus the heights of $E$. The heights of $E$ are averages of its own eigenvalues. If none of these is larger in size than $e$, no point of the rim moves by more than $e$. Then no lowest point of a circle moves further than $e$, nor the best of these lowest points. So no eigenvalue does. This is **Weyl's inequality**.
+Add the dust $E$ to the plate $A$. Then the heights add up: the new rim is the old rim plus the heights of $E$. The heights of $E$ are averages of its own eigenvalues. If none of these is larger in size than $e$, no point of the rim moves by more than $e$. Then no lowest point of a circle moves by more than $e$, nor does the highest of these lowest points. So no eigenvalue does. This is **Weyl's inequality**.
 
 Try $0.1$ in both corners. The dust has the eigenvalues $0.1$ and $-0.1$, and the plate becomes $2$, $1.1$ and $1.1$, $2$. Its eigenvalues are $3.1$ and $0.9$. They moved by exactly a tenth, and a tenth was allowed. One must take the size of the dust as a plate, though. If $0.1$ falls on all four places, the dust has the eigenvalue $0.2$, and the $3$ becomes $3.2$.
 
@@ -96,7 +98,7 @@ Another comparison costs nothing now. Cover the third dial of $B$: its number is
 
 ![Figure 6. The eigenvalues with three, two and one dial. Each row stands in the gaps of the row above.](figs/06-en.svg)
 
-The numbers of each row lie between those of the row above: $3.41\ge3\ge2\ge1\ge0.59$. The circle of the pushes with the third number $0$ is one of the circles on the sphere, the first row of the table. Its highest point cannot be above the highest of the sphere, and it is not below $2$, because no highest point of a circle is. In the same way its lowest point lies between $0.59$ and $2$. This is **Cauchy interlacing**, and it holds for each symmetric plate if one deletes a row and the column with the same number. So a small piece of a large plate already tells something about the whole.
+The numbers of each row lie between those of the row above: $3.41\ge3\ge2\ge1\ge0.59$. The circle of the pushes with the third number $0$ is one of the circles on the sphere, the first row of the table. Its highest point cannot be above the highest of the sphere, and it is not below $2$, because no highest point of a circle is. In the same way its lowest point lies between $0.59$ and $2$. This is **Cauchy interlacing**, and it holds for each symmetric plate if one deletes a row and the column with the same number.
 
 ## The road so far
 
@@ -105,10 +107,10 @@ The numbers of each row lie between those of the row above: $3.41\ge3\ge2\ge1\ge
 ::: {.verse}
 **The Measurement**
 
-| They held the tape at places four,
-|     And four times it said two.
-| The cat went round a little more,
-|     As cats are known to do.
+| "It's two," they read, and three times more
+|     The tape said it was two.
+| The cat, who did not trust the score,
+|     Went round, as cats will do.
 |
 | He found a place that suited him
 |     And turned three times around,
@@ -127,8 +129,8 @@ Oliver crossed out what he had written on the card and wrote something politer. 
 >
 > **Weyl.** If $E$ is symmetric too, then $\lvert\lambda_k(A+E)-\lambda_k(A)\rvert\le\lVert E\rVert_2$ for each $k$.
 >
-> **Cauchy interlacing.** If $B$ is $A$ without row $i$ and column $i$, then
-> $$\lambda_1(A)\ge\lambda_1(B)\ge\lambda_2(A)\ge\cdots\ge\lambda_{n-1}(B)\ge\lambda_n(A)$$
+> **Cauchy interlacing.** Let $B$ be real, symmetric and of size $n\times n$, and let $A$ be $B$ without row $i$ and column $i$. Then
+> $$\lambda_1(B)\ge\lambda_1(A)\ge\lambda_2(B)\ge\cdots\ge\lambda_{n-1}(A)\ge\lambda_n(B)$$
 
 How to read the signs: $\lambda_k(A)$ is the $k$-th eigenvalue of $A$ from above, and equal ones are counted one by one. "Max" over $S$ and "min" over $\mathbf x$ means: for each $S$ find the least value, then take the largest of these. $\lVert E\rVert_2$ is the norm that belongs to the length. For a symmetric $E$ it is the largest size of an eigenvalue.
 
@@ -140,7 +142,7 @@ Over the complex numbers all this holds for Hermitian matrices, those that stay 
 |---|---|---|
 | Rayleigh quotient | The height of a rim in each direction | Ask a plate for a number |
 | Weighted average | The cat on the highest point | Find the largest and the least eigenvalue |
-| Courant and Fischer | The best plane against a bad opponent | Reach the eigenvalues in the middle |
+| Courant and Fischer | You choose the plane, your opponent the lowest point | Reach the eigenvalues in the middle |
 | Weyl | Dust that lifts each point a little | Know that symmetric eigenvalues are steady |
 | Interlacing | Each row in the gaps of the row above | Learn from a piece of the plate |
 | No symmetry | Height $\frac12$, eigenvalue 0 | Know where all this ends |

@@ -23,7 +23,7 @@ TEXT = {
         planes=['mặt số 1 và 2', 'mặt số 1 và 3', 'vector riêng 1 và 2', 'vector riêng 2 và 3'], yours='mặt phẳng của bạn', last='mặt phẳng ở dòng cuối', meet='hai đường tròn gặp nhau ở đây',
         dials=['ba mặt số', 'hai mặt số', 'một mặt số'],
         road=[('Vành trống', 'mỗi cú đẩy một độ cao'), ('Hai trục mới', 'vector riêng vuông góc'), ('Trung bình', 'cao nhất 3, thấp nhất 1'),
-              ('Chơi với mặt phẳng', 'trị riêng ở giữa'), ('Đám bụi đối xứng', 'không xô quá cỡ của nó'), ('Che một mặt số', 'số mới vào chỗ trống')],
+              ('Chơi với mặt phẳng', 'trị riêng ở giữa'), ('Bụi đối xứng', 'xô không quá cỡ hạt bụi'), ('Che một mặt số', 'số mới xen giữa số cũ')],
         titles=['Cái vành nhấp nhô phía trên một đường tròn trên sàn, cao 2 ở bốn chỗ, cao 3 ở 45 độ và cao 1 ở 135 độ. Con mèo ngủ ở chỗ cao nhất',
                 'Đường lượn sóng theo góc từ 0 đến 360 độ. Ở 0 độ là 2, ở 45 là 3, ở 90 là 2, ở 135 là 1, rồi lặp lại',
                 'Đường tròn với hai trục ở 45 và 135 độ, và mũi tên (0,6; 0,8) có phần dài dọc trục thứ nhất, phần ngắn dọc trục thứ hai',
