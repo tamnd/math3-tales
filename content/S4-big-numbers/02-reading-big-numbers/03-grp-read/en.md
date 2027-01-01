@@ -15,7 +15,7 @@ Oliver writes what he hears: a 5, and then 207. He pushes the paper over the tab
 
 Alice comes in and reads it aloud. "Five thousand, two hundred and seven."
 
-The million is gone! Oliver takes a new sheet and puts a 0 behind the 5. Alice reads again. "Fifty thousand, two hundred and seven."
+The million is gone! Oliver takes a new sheet and puts a 0 behind the 5. Now Alice reads fifty thousand, two hundred and seven.
 
 ![Oliver's two sheets. Is the 5 worth five million on one of them?](figs/02-en.svg)
 
