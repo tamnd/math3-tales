@@ -1,275 +1,179 @@
 ---
-title: Đọc lại lần nữa
+title: Cụng ly mấy lần?
+form: 2
+quote: "Tôi đến, tôi cụng, tôi bị đếm."
+by: "Vị khách thứ bảy, lúc ra về"
 ---
 
-::: riddle
-| Muốn gì tôi nói rõ ràng,
-| người nghe gật gật, vội vàng chạy ngay.
-| Đáp xong, đáp đúng, mới hay
-| đáp cho câu khác, câu này vẫn trơ.
+Phố Thách Đố đứng trên những chiếc chân gỗ cắm xuống biển. Đó là một con phố dài lát ván, lợp mái kính, bên trái sáu gian, bên phải sáu gian. Ở tận cuối, nơi hết ván để bước, có một căn phòng tròn kê đúng một cái bàn. Đàn thùng quay réo rắt, đâu đó có người đang rán bánh, ánh đèn màu loang trên sàn gỗ ướt. Lúc triều lên, biển gõ vào sàn từ bên dưới. Trong tất cả khách đến đây, chỉ có biển là không được mời vào. Trên cửa treo một dãy mười hai ngọn đèn, và có một ngọn đang tối.
 
-*Chương 1. Bức tường bài toán*
+![Hình 1. Phố Thách Đố nhìn từ trên cao. Bên trái là đất liền, ba phía còn lại là biển.](figs/01-vi.svg)
+
+Qua khỏi cửa là phòng vé. Vé không mất tiền, nhưng ông bán vé tự hào về nghề của mình nên vẫn đếm tiền thừa trả khách đàng hoàng. Cô bé Alice, cậu Oliver và giáo sư Abel nhận vé rồi đứng trước một bức tường. Từ sàn lên đến mái, tường gắn kín những tấm thẻ, mỗi tấm là một câu đố. Một người cao lênh khênh mặc áo đỏ đang đi đi lại lại phía trước. Ông phải lấy một ngón tay giữ mũ, vì chiếc mũ ấy vốn may cho một cái đầu to hơn. Đó là Talbrisk, chủ phố. "Thẻ nào cũng miễn phí, đáp án sai nào cũng được đón tiếp, và không ai phải vội!" ông hô. Câu gì ông cũng hô ba lần, còn sách này chỉ in một.
+
+Tấm thẻ cạnh cửa bán vé do chính ông bán vé viết. Alice gỡ xuống đọc.
+
+*Vợ chồng tôi mời bốn cặp vợ chồng đến ăn tối. Trước món súp, mọi người cụng ly rộn ràng. Không ai cụng ly với vợ hay chồng mình, và không có hai người nào cụng với nhau quá một lần. Sau món súp, tôi hỏi từng người trong chín người còn lại: "Anh chị đã cụng ly mấy lần?" Tôi nhận được chín con số khác nhau. Hỏi vợ tôi đã cụng ly mấy lần?*
+
+Mỗi lần cụng ly phải có hai người, và lần ấy tính cho cả hai.
+
+![Hình 2. Năm cặp quanh bàn ăn. Dấu hỏi là vợ ông bán vé.](figs/02-vi.svg)
+
+Đến đây bạn có thể gấp sách lại một lúc. Lấy mười đồng xu, xếp thành năm cặp, gọi một cặp là vợ chồng ông bán vé. Cứ kẻ một nét chì nối hai đồng xu là một lần cụng ly. Bạn có vẽ được bữa tối nào ra chín con số khác nhau không?
+
+## Tấm thẻ viết thiếu?
+
+Cả tấm thẻ chỉ có một con số đáng kể, là bốn cặp khách. Ở Phố Thách Đố người ta hay giúp đỡ nhau, nên chỉ một loáng đã có đám đông vây quanh Alice mà mách nước. Làm sao mà biết được, một người kêu. Tám lần, người khác kêu, vì bà chủ nhà thì phải cụng với tất cả. Bốn lần, một ông cầm túi khoai rán quả quyết, vì số nào ở giữa cũng đáng tin hơn.
+
+Oliver không kêu gì. Cậu định xét hết mọi bữa tối có thể xảy ra, từng bữa một. Mỗi người trong mười người ghép cặp được với chín người khác. Đếm như thế thì cặp nào cũng bị đếm hai lần, nên có $10\cdot9:2=45$ cặp. Năm cặp vợ chồng không cụng ly với nhau, còn lại $40$ cặp. Mỗi cặp hoặc có cụng, hoặc không. Vì vậy cứ thêm một cặp thì số bữa tối lại gấp đôi, và bốn mươi cặp cho $2^{40}$ bữa tối, hơn một nghìn tỉ. Nếu mỗi giây xem xong một bữa, cậu sẽ xong việc sau chừng $35\,000$ năm. Lúc ông khoai rán ăn hết túi khoai, cậu vẽ được mười một bữa.
+
+Ở đây, cách làm hỏng không bị vứt vào sọt rác. Người ta ghim lên tường, kèm mảnh giấy ghi chỗ bị gãy. Mười một bữa tối của Oliver cũng được treo lên, với dòng chữ: "Không sai chỗ nào, chỉ có điều tôi không sống lâu đến thế." Bên cạnh là số tám và số bốn. Dưới cả hai con số đều ghi mấy chữ: "Sao lại là bà ấy?"
+
+## Ba dòng chữ trước mọi phép tính
+
+Alice vẫn chưa tính gì cả. Cô xin ông bán vé một chiếc phong bì cũ và viết ba dòng lên mặt sau. Trước khi viết mỗi dòng, cô lại đọc tấm thẻ từ đầu đến cuối.
+
+| | Alice ghi |
+|---|---|
+| Đã cho | Mười người, năm cặp vợ chồng. Vợ chồng không cụng với nhau, không hai người nào cụng quá một lần. Chín người được hỏi, chín con số đều khác nhau |
+| Phải tìm | Con số của một người trong chín người ấy, là người vợ |
+| Có thể là | Ít nhất là 0. Nhiều nhất là 8, vì trong mười người phải bỏ ra chính mình và vợ hoặc chồng mình |
+
+Cô nhìn dòng thứ ba một lúc. Từ $0$ đến $8$ có chín con số. Chín người đã nói ra chín con số khác nhau. Vậy không con số nào bị bỏ sót: mỗi số từ $0$ đến $8$ đều có người nói, và có đúng một người nói.
+
+Một phút trước, tấm thẻ chỉ có một con số. Bây giờ có thêm chín, mà chẳng ai viết thêm chữ nào. Chúng vẫn nằm sẵn ở đó, trong mấy chữ "khác nhau" và "vợ hay chồng mình". Hai chữ "còn lại" cũng có việc của chúng. Nếu kể cả ông bán vé vào số người được hỏi thì sẽ có mười người mà chỉ có chín con số, thế nào cũng có hai người trùng nhau.
+
+Cái ta có trong tay gọi là **điều đã cho**, cái ta muốn biết gọi là **điều phải tìm**. Giữa hai điều ấy, Alice chen thêm một câu hỏi: *đáp án có thể là những số nào?* Với tấm thẻ này, chính câu hỏi ấy mở được đường.
+
+## Hai người phải về cùng nhau
+
+Hãy nhìn hai đầu của dãy số. Có người nói $8$. Người này đã cụng với tất cả mọi người, trừ vợ hoặc chồng mình, nên tám người kia ai cũng có ít nhất một lần cụng ly. Nhưng lại có người nói $0$. Người chưa cụng lần nào chỉ còn một chỗ để đứng. Người số $0$ phải là vợ hoặc chồng của người số $8$.
+
+![Hình 3. Người số 8 cụng với tất cả, trừ một người. Vì thế chỉ người ấy mới có thể mang số 0.](figs/03-vi.svg)
+
+::: {.verse}
+**Chừa lại một người**
+
+| Người kia cụng khắp phòng,
+| Tám lần, tay đã mỏi.
+| Người này đứng bên song,
+| Chẳng cụng ai, chẳng nói.
+|
+| Luật bắt anh chừa một:
+| Người cùng anh tới đây.
+| Cô mà là người khác,
+| Thì chừa hai, sai ngay!
 :::
 
-::: sofar
-**Chuyện đã qua.** Hồi ở Quần đảo Những Cây Cầu, Oliver và Alice đếm cả một thành phố, và có một đồng thẻ theo đường bưu điện tìm đến hai anh em. Nó bằng đồng thau, to bằng quả óc chó. Mặt này ghi PHỐ THÁCH ĐỐ, mặt kia ghi CHỈ DÙNG TRONG THÁNG MƯỜI. Từ đó đến nay họ sống ở Vương quốc May Rủi, nơi chẳng ai chắc chắn điều gì. Ngày ba mươi họ xếp hành lý. Hôm nay là mồng một tháng Mười, gần sáu giờ chiều, và chuyến phà đang cập hòn đảo cuối cùng.
+Một trong hai người này có thể là vợ ông bán vé không? Nếu thế thì người kia là ông bán vé. Nhưng ông là người đi hỏi, ông không nói con số nào, còn số $8$ và số $0$ đều nằm trong những con số ông nghe được. Vậy hai người này là khách, và là một cặp vợ chồng.
+
+Alice cho họ ra về, ở trong đầu thôi, và mang theo tất cả những lần cụng ly của họ. Với những người ở lại thì có gì thay đổi? Ai cũng đã cụng với người số $8$ đúng một lần, và chưa cụng với người số $0$ lần nào. Vậy con số của mỗi người giảm đi một. Những người đã nói từ $1$ đến $7$ bây giờ có từ $0$ đến $6$. Khách còn ba cặp, vẫn không ai cụng với vợ hay chồng mình, và bảy người được hỏi vẫn mang bảy con số khác nhau.
+
+Cô đặt phong bì cạnh tấm thẻ rồi so từng dòng. Vẫn là câu đố cũ, chỉ bớt đi một cặp khách.
+
+Thế thì cứ làm lại như trước, với đúng những lý lẽ ấy. Bây giờ số lớn nhất là $6$, ban đầu là $7$. Số nhỏ nhất là $0$, ban đầu là $1$. Họ là một cặp, và họ ra về. Rồi đến cặp sau, rồi cặp sau nữa.
+
+| Ai ra về (gọi theo số ban đầu) | Số mới của những người được hỏi còn ở lại | Người vợ đã mất mấy lần |
+|---|---|---:|
+| Chưa có ai | 0, 1, 2, 3, 4, 5, 6, 7, 8 | 0 |
+| 8 và 0 | 0, 1, 2, 3, 4, 5, 6 | 1 |
+| 7 và 1 | 0, 1, 2, 3, 4 | 2 |
+| 6 và 2 | 0, 1, 2 | 3 |
+| 5 và 3 | 0 | 4 |
+
+![Hình 4. Bốn cặp khách lần lượt ra về. Mỗi lượt, ai ở lại cũng mất một lần cụng ly.](figs/04-vi.svg)
+
+Đến dòng cuối, khách đã về hết, trong phòng chỉ còn vợ chồng ông bán vé. Bà không được cụng với chồng, nên con số của bà là $0$. Đã bốn lượt có người mang đi của bà một lần cụng ly. Vậy lúc đầu bà có $4$.
+
+"Bốn," có tiếng nói sau ô cửa bán vé. Vợ ông bán vé ngồi đan áo ở đó từ nãy đến giờ, cách đám đông hai bước chân. Không ai nghĩ đến chuyện hỏi bà.
+
+## Có bữa tối như thế không?
+
+Tìm ra đáp án rồi, lần nào Alice cũng ngoái lại nhìn một lượt. Cô mới chỉ ra rằng người vợ có $4$ lần, *nếu* quả thật có một bữa tối như thế. Nhưng có thể có bữa tối ấy không? Trên một tấm thẻ thì viết gì chẳng được.
+
+Cô gọi mỗi người bằng con số của họ. Ông bán vé cũng mất một lần cụng ly mỗi khi có một cặp ra về, và cuối cùng chẳng còn lần nào, nên ông cũng có $4$. Rồi cô cho hai người cụng ly nếu họ không phải vợ chồng và hai con số của họ cộng lại được ít nhất $9$. Chẳng hạn người số $5$ cụng với $6$, $7$, $8$ và với cả hai người số $4$, thế là năm lần.
+
+![Hình 5. Một bữa tối đúng như tấm thẻ. Ở mỗi người, số nét nối bằng đúng con số của người ấy.](figs/05-vi.svg)
+
+Còn nếu khách đông hơn hoặc ít hơn? Bớt một cặp khách thì bớt một lượt ra về.
+
+| Số cặp khách | Những con số có thể | Người vợ có |
+|---:|---|---:|
+| 1 | 0, 1, 2 | 1 |
+| 2 | từ 0 đến 4 | 2 |
+| 3 | từ 0 đến 6 | 3 |
+| 4 | từ 0 đến 8 | 4 |
+
+Quả nhiên lần nào cũng là số ở giữa, và ông khoai rán được tặng một túi khoai mới. Mảnh giấy của ông thì vẫn ở trên tường. Ông nói đúng con số, nhưng vẫn chưa nói được vì sao con số ấy là của bà.
+
+## Một tấm thẻ viết thiếu thật
+
+Làm sao nhận ra loại thẻ này? Đó là khi câu hỏi có vẻ thiếu dữ kiện. Lúc ấy việc đầu tiên không phải là tính. Hãy viết ra đáp án có thể là những số nào, rồi xem lời trên thẻ có lấp đầy danh sách ấy không.
+
+Có khi không lấp đầy được. Giả sử chỉ có hai cặp khách, và năm người còn lại nói $1$, $2$, $2$, $3$, $4$. Số lớn nhất có thể là $4$, vậy có người đã cụng với tất cả, trừ vợ hoặc chồng mình. Nhưng không ai nói $0$, lại có hai người nói giống nhau. Danh sách bị thủng một chỗ, và chẳng có cặp nào buộc phải ra về.
+
+![Hình 6. Hai bữa tối cho cùng năm câu trả lời 1, 2, 2, 3, 4. Bên trái người vợ có 1, bên phải có 3.](figs/06-vi.svg)
+
+Gặp bữa này thì ông bán vé nghĩ bao lâu cũng vô ích. Hai bữa tối cho ông nghe cùng năm con số, mà vợ ông ở bữa này có $1$, ở bữa kia có $3$. Điều tấm thẻ không quyết định thì người thông minh mấy cũng không quyết định thay được. Câu trả lời đúng là: chừng này dữ kiện chưa đủ để biết.
+
+## Con đường đã đi
+
+![Hình 7. Từ tấm thẻ có một con số đến đáp án có thể kiểm tra.](figs/07-vi.svg)
+
+Ông bán vé giữ lại chiếc phong bì và viết lên mặt trước:
+
+::: {.verse}
+**Nhà vắng dần**
+
+| Số 0, số tám chia ly,
+| Ai còn ở lại bớt đi một lần.
+| Bảy cùng số một theo chân,
+| Rồi hai và sáu tới gần cửa ra.
+| Ba, năm khoác áo về nhà,
+| Bốn lần bà bớt, giờ là số 0.
+| Bốn lần cộng lại là xong,
+| Bà ngồi đan áo bên trong gật đầu.
 :::
 
-Chưa thấy khu phố đâu, người ta đã nghe thấy nó.
-
-Đầu tiên là tiếng đàn thùng quay tay, rồi đến mùi dầu rán, rồi đến một trăm người cùng hét một trăm thứ khác nhau. Sau cùng mới là ánh đèn. Một cầu cảng dài chạy từ đảo ra mặt biển tối, và trên đó là cả một dãy phố bằng gỗ, mái bằng kính. Nó hắt ánh đỏ, xanh, vàng xuống những tấm ván ướt, và mặt biển bên dưới cũng sáng theo.
-
-Ở đầu cầu phía bờ có một cánh cửa. Cửa đóng.
-
-Oliver tìm thấy một cái khe cạnh tay nắm. Đồng thẻ vừa khít, và đâu đó bên trong có vật gì nặng đổ đánh rầm. Cửa mở, và tiếng ồn ập ra như một con sóng.
-
-"Đừng đứng đấy!" có tiếng người kêu. "Đừng đứng đấy! Đừng đứng đấy! Các vị đang đứng dưới dàn đèn!"
-
-Họ ngẩng lên.
-
-## Một ngọn đèn
-
-Trên cửa treo mười hai ngọn đèn thành một hàng. Mười một ngọn đang sáng. Chỉ có ngọn thứ năm là tối.
-
-Dưới dàn đèn có mười cái cần gạt, tay cầm bằng đồng, và bên cạnh là một tấm bảng.
-
-> **THẮP SÁNG CẢ MƯỜI HAI**
-
-Sau chữ cuối cùng là một vệt sơn rộng. Sơn còn ướt. Giáo sư Abel nhìn vệt sơn qua cặp kính, lâu hơn hẳn lúc ông nhìn mấy chữ kia.
-
-"Ai làm được điều ghi trên bảng thì thắng cả khu phố này!" giọng nói ấy lại kêu lên. Đó là một người đàn ông cao và gầy, mặc áo đỏ khuy đồng. Chiếc mũ của ông rộng quá, và ông phải lấy một ngón tay giữ lại. "Thắng cả khu phố! Thắng cả khu phố! Tôi là Talbrisk, chủ trò của các vị. Năm mươi năm nay chưa ai làm được. Năm mươi năm! Năm mươi năm!"
-
-"Có một ngọn đèn," Oliver nói. Cậu nhìn Alice. "Có *một ngọn* thôi mà. Mình sẽ về kịp bữa tối."
-
-![Hình 1. Cánh cửa của Phố Thách Đố vào ngày mồng một tháng Mười. Chỉ có ngọn đèn thứ năm là tối. Tấm bảng ghi: thắp sáng cả mười hai.](figs/1-door.svg)
-
-Alice nhìn những sợi dây. Từ mỗi cần gạt có ba sợi chạy lên. Cần thứ nhất nối với đèn một, hai và ba. Cần thứ hai nối với đèn hai, ba và bốn, và cứ thế, cho đến cần thứ mười, nối với đèn mười, mười một và mười hai. "Sáng thì tắt, tối thì sáng," Talbrisk nói, ba lần.
-
-Những cần nào với tới ngọn đèn thứ năm? Bạn hãy nhìn xem, trước khi đọc tiếp.
-
-"Cần thứ ba, thứ tư và thứ năm," Alice nói. "Nhưng cần nào cũng với tới hai đèn khác nữa, mà hai đèn ấy đang sáng. Chữa được một thì hỏng mất hai."
-
-"Thì mình gạt cần khác, thế là chữa được hai cái kia," Oliver nói. "Rồi lại cần khác nữa. Cứ thử là ra."
-
-"Không có thử!" Talbrisk kêu. "Không có thử! Không có thử! Mỗi tối chỉ mở một gian. Ai thắng gian ấy thì được gạt một cần, một lần. Rồi tất cả đi ngủ."
-
-Bên những cần gạt có một người mặc bộ đồ trắng. Người ấy mảnh khảnh, đứng thẳng tắp, đeo găng, chống gậy, và trên màu trắng không có lấy một vết bẩn. Một bàn tay đặt trên tay cầm thứ nhất, như thể nó vẫn nằm ở đó từ xưa đến giờ. Câu "một ngọn thôi mà" Oliver nói hơi to. Người mặc đồ trắng chẳng buồn quay lại.
-
-"Ai đấy ạ?" Alice hỏi.
-
-"Nhà vô địch," đám đông đáp. Đó là điều duy nhất mà đám đông cùng nói giống nhau.
-
-## Cái gì cũng ba lần
-
-Gian đầu tiên là phòng vé. Một bức tường bằng bần chạy từ đầu này sang đầu kia, và trên tường ghim bốn mươi tờ phiếu.
-
-Talbrisk trèo lên một cái ghế đẩu và đọc luật chơi. "Bốn mươi bài toán! Bốn mươi bài toán! Bốn mươi bài toán! Mỗi đội lấy ba bài!" Việc ấy mất khá nhiều thời gian. Mười một giờ thì bỏ bài vào hòm. Trả lời đúng được bảy điểm. Trả lời đúng được bảy điểm. Đến đây Oliver thôi không nghe nữa, vì cậu đã thuộc rồi.
-
-Lần thứ ba Talbrisk nói nhỏ hơn, và câu ấy dài hơn một chút. Lúc đó ai cũng đang chạy về phía bức tường. Chỉ còn con mèo ngồi lại.
-
-"Giấy riêng thì gửi ở đây," bà bán vé nói. Bà người tròn, tóc hoa râm búi thành một búi, và bà chìa tay qua ô cửa nhỏ. Alice đưa cuốn sổ tay cho bà, và cô phải cố lắm mới buông ra được. "Các cháu được mười tờ. Đến nửa đêm chỉ có ngần ấy giấy thôi. Mà giấy mỏng, mực thấm qua. Mỗi tờ chỉ viết được một mặt."
-
-"Những mười tờ!" Oliver nói. "Cho có ba bài. Thừa thì mình gấp mũ."
-
-Nhà vô địch gỡ ba tờ phiếu trên tường. Người ấy đọc từng tờ, từ trên xuống dưới. Rồi người ấy đọc lại từng tờ, vẫn chậm như thế. Sau đó người ấy ghim cả ba về chỗ cũ, không bỏ gì vào hòm, và đi ra ngắm biển. Đồng hồ trên cầu cảng chỉ sáu giờ năm phút.
-
-## Mười tám
-
-Oliver lấy ba tờ phiếu gần nhất. Đây là tờ đầu tiên.
-
-> *Có năm cặp cùng ăn tối: chủ nhà với người đi cùng ông, và bốn cặp nữa. Trong mười người ấy có những người bắt tay nhau. Không ai bắt tay người đi cùng mình, và không hai người nào bắt tay nhau hai lần. Cuối buổi, chủ nhà hỏi chín người kia mỗi người đã bắt mấy bàn tay. Ông nhận được chín câu trả lời khác nhau.*
->
-> *Người đi cùng chủ nhà đã bắt mấy bàn tay?*
-
-Nếu thích, bạn có thể thử ngay bây giờ. Mọi thứ cần dùng đều có trên phiếu.
-
-Oliver đã viết rồi. Không ai tự bắt tay mình, cậu viết, và không ai bắt tay người đi cùng mình. Vậy không ai có quá tám. Chín người với chín con số khác nhau, không số nào quá tám: thế thì phải là không, một, hai, ba, bốn, năm, sáu, bảy và tám, mỗi số đúng một lần.
-
-Cậu vẽ mười người có tay, thế là hết một tờ. Cậu cộng chín con số lại, thế là hết tờ thứ hai. Tổng là 36.
-
-"Mỗi cái bắt tay có hai bàn tay, nên nó bị đếm hai lần," cậu nói. "Hôm ở tòa thị chính mình đã biết rồi. Vậy lấy một nửa!" Cậu chép lại cho sạch, đóng khung cẩn thận, và đó là tờ thứ ba. Trên đó ghi **18**.
-
-Từ lúc cậu bắt đầu mới có hai phút. Cậu chạy đến ô cửa.
-
-Bà bán vé đặt tờ giấy bên cạnh tờ phiếu. "Tôi không biết nó có đúng không," bà nói. "Tôi chẳng bao giờ biết cả. Tôi chỉ xem nó có phải là câu trả lời không thôi." Bà cầm một trong hai con dấu to, và con dấu sập xuống như một cánh cửa.
-
-**CHO CÂU HỎI KHÁC**
-
-![Hình 2. Bức tường bần với bốn mươi tờ phiếu. Ở ô cửa là tờ giấy thứ ba của Oliver, và bà bán vé có hai con dấu. Dấu đỏ ghi: cho câu hỏi khác.](figs/1-wall.svg)
-
-"Nhưng đúng là mười tám mà!" Oliver nói. "Đúng *là* mười tám! Đó là số cái bắt tay!"
-
-"Có thể lắm," bà bán vé nói. "Thế ai muốn biết điều đó?"
-
-Oliver đọc tờ phiếu, lần này đọc cho hết. Chẳng có ai muốn biết điều đó.
-
-"Không làm được đâu!" một bà trong đám đông hét lên. "Mười người mà có chín con số! Thiếu mất một!"
-
-## Đọc bằng ngón tay
-
-"Còn bảy tờ," Oliver nói. "Phải để dành thôi."
-
-"Em không cần tờ nào," Alice nói. Cô đặt ngón tay lên tờ phiếu.
-
-"Họ cho mình biết gì nào?" Cô đưa ngón tay theo từng dòng, từng chữ một. Năm cặp. Không ai bắt tay người đi cùng mình. Chủ nhà hỏi, và có *chín* người được hỏi. Vậy là bà trong đám đông nói sai, chẳng thiếu số nào cả: chủ nhà không tự hỏi mình. Chín câu trả lời khác nhau.
-
-"Họ muốn gì?" Ngón tay đi xuống dòng cuối. Một con số. Không phải của tất cả khách, mà của một người trong số đó, người duy nhất có bạn đi cùng chưa nói con số nào.
-
-"Và câu trả lời có thể là gì?" Alice nghĩ. "Một số từ không đến tám. Không phải một trăm khả năng. Chỉ có chín."
-
-"Cái đó anh có rồi," Oliver nói.
-
-"Anh có rồi, và anh chạy vượt qua nó," Alice nói. "Ai là người có tám?"
-
-## Muối và tiêu
-
-Cạnh bức tường là một quầy bán khoai tây rán. Mua một túi khoai, họ được ông chủ quầy cho mượn năm đôi lọ muối và lọ tiêu. Mỗi lọ muối đi cùng một lọ tiêu. Có một lọ muối bị sứt miệng, nên nó làm chủ nhà.
-
-Họ xếp chín lọ còn lại thành một hàng, và Alice đặt khoai trước mặt từng lọ, mỗi miếng thay cho một bàn tay mà lọ ấy đã bắt. Lọ đầu tiên không có gì. Lọ thứ hai được một miếng, cứ thế tăng lên, và lọ cuối cùng có cả đống tám miếng. Thế là hết sạch túi khoai, ba mươi sáu miếng, và Oliver thấy bữa tiệc này thật không công bằng.
-
-![Hình 3. Chín cái lọ và câu trả lời của chúng: S là muối, P là tiêu. Chủ nhà bị sứt miệng đứng riêng một bên, vì chưa ai hỏi ông. Ngồi sau hàng lọ là Euclid.](figs/1-chips.svg)
-
-"Lọ này," Alice nói và chạm vào lọ có tám miếng. "Có mười người. Nó *chưa* bắt tay những ai?"
-
-"Chính nó," Oliver nói. "Và người đi cùng nó. Còn lại thì bắt hết."
-
-"Bắt hết," Alice nói. "Cả lọ kia nữa à?" Cô chỉ vào lọ chẳng có gì trước mặt.
-
-Hai anh em cùng nhìn nó. Chưa một ai bắt tay nó, không một người nào. Vậy lọ có tám cũng chưa. Nhưng lọ có tám chỉ bỏ sót đúng một người khách.
-
-Ai đi cùng lọ có tám?
-
-"Họ là vợ chồng!" Oliver kêu to đến nỗi có hai người vỗ tay. "Lọ tám và lọ không. Nhất định là thế. Họ đến cùng nhau, rồi một người gặp ai cũng bắt tay, còn người kia ngồi trong góc."
-
-Cậu nhấc cả hai khỏi bàn, và cậu ăn luôn tám miếng khoai.
-
-Trên bàn còn tám lọ, tính cả chủ nhà. Lúc ấy Euclid đi dọc theo hàng, từ đầu này đến đầu kia. Trước mỗi lọ nó dừng lại và lấy một miếng. Không chỗ nào nó lấy hai, và nó không bỏ sót ai.
-
-Alice định mắng nó. Rồi cô nhìn lại hàng lọ.
-
-Trước lọ đầu tiên không có gì. Trước lọ tiếp theo có một miếng. Rồi đến hai, ba, bốn, năm, và lọ cuối cùng có sáu.
-
-"Lại vẫn bữa tối ấy," cô nói chậm rãi. "Chỉ nhỏ hơn thôi. Ai cũng đã bắt tay lọ tám một lần. Mà lọ tám thì về rồi."
-
-![Hình 4. Từng cặp một ra về. Mỗi lần như thế, ai còn lại cũng mất một, và hàng số lại bắt đầu từ không.](figs/1-home.svg)
-
-"Vậy lọ sáu đi cùng lọ không!" Oliver nói. "Lúc nãy họ là lọ bảy và lọ một. Mời ra!" Euclid đi dọc hàng lần thứ hai. Sau đó đến lọ vốn là sáu và lọ vốn là hai, rồi lọ vốn là năm và lọ vốn là ba, và lần nào nó cũng quay lại.
-
-Bây giờ chỉ còn một lọ đứng bên ông chủ nhà sứt miệng. Trước mặt nó không có gì. Euclid liếm chân.
-
-"Đây là người cuối cùng," Alice nói, "vì người đi cùng cô ấy là chủ nhà, mà ông ấy đã nói số nào đâu. Trước khi con mèo đến thì cô ấy đã bắt mấy bàn tay?"
-
-"Mỗi lần mèo đến là một bàn tay," Oliver nói và đếm trên ngón tay. "Một với lọ tám. Một với lọ bảy, một với lọ sáu, một với lọ năm. *Bốn.*"
-
-Họ viết số 4 vào dòng dưới cùng của tờ phiếu, và chẳng tốn tờ giấy nào. Bà bán vé nhìn từ câu hỏi sang câu trả lời rồi nhìn ngược lại. Rồi bà cầm con dấu kia.
-
-**CHO CÂU HỎI NÀY**
-
-"Tôi không bảo là nó đúng đâu nhé," bà nói. "Mười một giờ người ta mới nói. Nhưng tôi thích khi có người trả lời đúng điều mình hỏi."
-
-"Mà mười tám của anh cũng sai nốt," Alice nói với Oliver trên đường quay lại. "Chủ nhà cũng bắt bốn bàn tay nữa. Phải là hai mươi."
-
-"Vậy đó là câu trả lời sai cho một câu hỏi sai," Oliver nói. "Thế thì cũng phải đáng được cái gì chứ."
+Ở tấm thẻ này, câu đố tự nhỏ lại, vì khách lần lượt ra về. Tấm thẻ kế bên nói về một chiếc vòng gỗ cắm cọc, trong đó có một con số to tướng, chẳng có ý định đi đâu cả. Mình có được phép tự tay làm cho con số ấy nhỏ lại không?
 
 ## Bí mật toán học
 
-Trước khi tính bất cứ thứ gì, bạn hãy hỏi ba câu, và chỉ tay vào những chữ trả lời chúng.
+> **Trước phép tính đầu tiên:** viết ra điều đã cho, điều phải tìm, và đáp án có thể là những gì.
+>
+> **Bữa tối:** hai vợ chồng chủ nhà mời $n$ cặp vợ chồng, với $n$ ít nhất là $1$. Không ai cụng ly với vợ hay chồng mình, không có hai người nào cụng quá một lần. Nếu $2n+1$ người, không kể ông chủ nhà, nói ra $2n+1$ con số khác nhau thì đó là các số $0,1,\dots,2n$, và bà chủ nhà có $n$.
+>
+> **Vì sao:** người có $2n$ và người có $0$ là một cặp khách. Khi họ ra về, con số của mỗi người còn lại giảm $1$, và ta được đúng bữa tối ấy với $n-1$ cặp khách. Sau $n$ lượt, bà chủ nhà còn $0$.
 
-1. **Cho gì?** Những đồ vật, những con số và những điều kiện.
-2. **Hỏi gì?** Một con số, mọi con số thuộc một loại nào đó, một chứng minh, hay một cách để thắng?
-3. **Câu trả lời có dạng gì?** Ở đây nó là một trong các số $0, 1, \ldots, 8$.
+Hãy đọc $2n+1$ là "mỗi cặp khách hai người, thêm bà chủ nhà". Ba dấu chấm thay cho mọi số nguyên ở giữa. Truyện này cũng cho thấy bốn phần của việc giải một bài toán: *hiểu đề*, *tìm hướng*, *thực hiện*, *nhìn lại*. Bốn phần ấy không phải bốn bậc thang đi một chiều. Ai mắc ở phần thứ ba thì quay về phần thứ nhất, đọc lại đề một lần nữa, và hầu như lần nào cũng thấy một chữ mình chưa dùng đến.
 
-Câu hỏi thứ ba chính là bước đầu tiên của lời giải. Có chín câu trả lời khác nhau mà chỉ có chín số có thể, nên mỗi số xuất hiện đúng một lần.
+## Sổ tay của Alice
 
-Đây là toàn bộ câu chuyện với số khách tùy ý. *Chủ nhà và người đi cùng mời $n$ cặp, và $2n + 1$ người kia đưa ra $2n + 1$ câu trả lời khác nhau. Khi đó người đi cùng chủ nhà đã bắt $n$ bàn tay.*
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đã cho, phải tìm, có thể | Ba dòng chữ trên phong bì | Thấy đề bài có những gì trước khi tính |
+| Danh sách được lấp đầy | Chín người, chín con số | Nhận ra "khác nhau" có khi nghĩa là "mỗi số đúng một lần" |
+| Hai đầu của dãy số | Người số 8 và người số 0 ra về cùng nhau | Bắt đầu từ nơi ít lựa chọn nhất |
+| Câu đố cũ, nhỏ hơn | Trong nhà bớt một cặp khách | Lặp lại một bước, khỏi phải tìm bước mới |
+| Nhìn lại | Bữa tối có 20 nét nối | Kiểm tra xem điều ấy có thật không, và lý lẽ còn cho thêm gì |
+| Danh sách bị thủng | Hai bữa tối, cùng những câu trả lời | Nhận ra khi đề bài chưa đủ để trả lời |
 
-Với $n = 0$ thì chỉ có hai người, và họ không bắt tay nhau. Vậy con số là $0$. Bây giờ cho $n$ ít nhất là $1$. Không ai bắt được quá $2n$ bàn tay, nên các câu trả lời là $0, 1, \ldots, 2n$, mỗi số một lần. Người có $2n$ chỉ bỏ sót đúng một người khách, là người đi cùng mình. Người có $0$ thì bị mọi người bỏ sót. Vậy hai người này là một cặp. Người đi cùng chủ nhà không nằm trong cặp ấy, vì chủ nhà không đưa ra câu trả lời nào.
+## Thử nghĩ xem
 
-Hãy cho cặp này ra về. Mỗi người còn lại mất đúng một cái bắt tay, là cái với người có $2n$. Bây giờ các câu trả lời là $0, 1, \ldots, 2n - 2$, vẫn khác nhau cả, và bớt đi một cặp. Theo quy nạp, trong bữa tối nhỏ hơn người đi cùng chủ nhà có $n - 1$ bàn tay. Trong bữa tối lớn, người ấy có thêm một, thành $n$. Với $n = 4$ thì được $4$.
+1. Một bữa tối khác có ba cặp khách, và ông chủ nhà nghe được bảy con số khác nhau từ bảy người còn lại. Vợ ông cụng ly mấy lần? Những con số nào thuộc về một cặp vợ chồng?
+2. Cộng chín con số của chín người lại. Mỗi lần cụng ly được hai người cùng đếm. Vậy chỉ riêng tổng này đã cho biết gì về con số của ông bán vé?
+3. Oliver sửa tấm thẻ: "Tôi nhận được chín câu trả lời, trong đó chỉ có tám con số khác nhau." Dòng thứ ba của Alice có còn được lấp đầy không?
 
-![Hình 5. Bữa tối ấy. Con số là số bàn tay đã bắt. Hai người đi cùng nhau thì đứng cạnh nhau. Hai người khách bắt tay nhau đúng khi họ không đi cùng nhau và hai số của họ có tổng từ chín trở lên. Chủ nhà tính là bốn.](figs/1-party.svg)
-
-::: verse
-| Cho gì, viết xuống tờ này.
-| Hỏi gì, viết xuống ngay đây một dòng.
-| Đáp là số, hay có, không?
-| Đọc thêm lần nữa cho xong hẵng làm.
-
-*Ai đó đã khắc mấy câu này lên bức tường bần, ở tít dưới thấp, đúng chỗ người ta cúi xuống khi đánh rơi cái ghim.*
+::: {.answers}
+**Lời giải.** 1. Bà có $3$. Các cặp là $6$ với $0$, $5$ với $1$, $4$ với $2$. 2. Tổng là $36$. Cộng thêm con số của ông bán vé thì phải được hai lần số lần cụng ly, nên con số của ông là số chẵn. Đó là $4$, cộng vào được $40$, khớp với $20$ nét nối trong hình. 3. Không. Có một số được nói hai lần, nên trong các số từ $0$ đến $8$ thiếu mất một số. Nếu thiếu số $0$ hoặc số $8$ thì ngay cặp đầu tiên cũng không tìm ra được bằng cách này.
 :::
 
-## Thử tại nhà: một phút chậm rãi
+## Ghi chú lịch sử
 
-Bạn cần hai người và một quyển sách bài tập. Một người đọc to một bài toán, chỉ một lần. Sau đó suốt một phút không ai được tính gì. Người kia nói xem bài cho gì, hỏi gì, và câu trả lời có dạng gì. Mở sách ra và so lại. Bạn đã bỏ sót điều gì?
+**Bốn nhà xuất bản lắc đầu.** Trước khi sang Mỹ, George Pólya đã có bản thảo tiếng Đức của cuốn "How to Solve It" (Giải bài toán như thế nào). Bốn nhà xuất bản từ chối in, và năm 1945 sách ra mắt ở nhà xuất bản Đại học Princeton. Sách bán được hơn một triệu bản và được dịch ra 17 thứ tiếng. Trong lời tựa, Pólya nhớ lại thời mình còn là sinh viên ngồi nghe giảng. Có một câu hỏi cứ quấy rầy ông mãi: lời giải này có vẻ ổn, có vẻ đúng, nhưng làm sao người ta nghĩ ra được một lời giải như thế? Chương sách bạn vừa bắt đầu cũng xoay quanh câu hỏi ấy.
 
-Rồi hãy diễn lại bữa tối bằng ba đôi thìa và nĩa, lấy cúc áo làm bàn tay. Năm người kia có 0, 1, 2, 3 và 4. Người đi cùng chủ nhà có mấy?
+*Nguồn: [MacTutor, George Pólya](https://mathshistory.st-andrews.ac.uk/Biographies/Polya/) và [lời tựa của cuốn sách](https://mathshistory.st-andrews.ac.uk/Extras/Polya_How_to_solve_it/).*
 
-::: {.play #salt-pepper}
-![](figs/play-still.svg)
+**Nửa giờ để hỏi.** Ở kỳ thi Olympic Toán học Quốc tế, mỗi ngày thi có ba bài toán và bốn tiếng rưỡi để làm. Trong nửa giờ đầu, thí sinh có thể viết câu hỏi gửi lên ban giám khảo, và ban giám khảo quyết định trả lời thế nào. Sau đó thì đề bài phải tự nói lấy. Vậy ở kỳ thi này, thì giờ để đọc đề cũng nằm ngay lúc đầu.
 
-**Muối và tiêu.** Trước hết hãy nói tờ phiếu muốn biết điều gì. Rồi chạm vào hai lọ chắc chắn là một cặp, và cho họ ra về. Có một tờ phiếu bị viết sai. *Trên giấy: vẽ một hàng vòng tròn ghi các số từ 0 đến 8. Gạch số lớn nhất và số không, bớt 1 ở mỗi số còn lại, và làm lại như thế đến khi chỉ còn một vòng tròn.*
-:::
-
-## Câu đố
-
-1. Ở một bữa tối khác có bốn cặp, và chủ nhà là một trong tám người. Ông hỏi bảy người kia và nhận được bảy câu trả lời khác nhau. Người đi cùng ông đã bắt mấy bàn tay? Và ai đi cùng người đã nói 5?
-2. Một tờ phiếu trên tường viết: *"Đồng hồ trên cầu cảng cần năm giây để đánh sáu giờ, tính từ tiếng đầu đến tiếng cuối. Nó cần mấy giây để đánh mười hai giờ?"* Có người đã viết 10 vào đó. Người ấy đã không đọc điều gì?
-3. Hãy bỏ một điều kiện trên tờ phiếu: bây giờ hai người đi cùng nhau được phép bắt tay nhau. Chỉ có hai cặp. Chủ nhà hỏi ba người kia và nhận được ba câu trả lời khác nhau. Hãy dùng hai bữa tối khác nhau để cho thấy rằng không ai biết được người đi cùng ông đã nói số nào.
-
-::: answers
-**1.** Người ấy đã bắt 3 bàn tay. Các câu trả lời là từ 0 đến 6. Các cặp là 6 và 0, 5 và 1, 4 và 2, nên người đi cùng số 5 là người đã nói 1. **2.** Giữa sáu tiếng chuông có năm khoảng, nên mỗi khoảng dài một giây. Giữa mười hai tiếng có mười một khoảng, và thế là 11 giây. Tờ phiếu có ghi "tính từ tiếng đầu đến tiếng cuối". **3.** Ba người kia là P, người đi cùng chủ nhà, và cặp A với B. Nếu A bắt tay P và chủ nhà thì A có 2, P có 1 và B có 0. Nếu P bắt tay A và chủ nhà thì P có 2, A có 1 và B có 0. Ở cả hai bữa tối, ba câu trả lời đều khác nhau, nhưng một lần P nói 1, một lần P nói 2.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Alice và Oliver đã chứng minh rằng người đi cùng chủ nhà đã bắt 4 bàn tay, *nếu* có một bữa tối như thế. Họ chưa chứng minh rằng có. Biết đâu trên đời chẳng có bữa tối nào cho ra chín câu trả lời khác nhau, và khi ấy tờ phiếu chỉ là một trò đùa. Hình 5 là một bữa tối như thế, và bạn có thể đếm các nét nối ở từng người khách. Tối nay chưa ai ở bàn nghĩ đến điều này, và đến mười một giờ sẽ có người nghĩ đến.
-
-Còn mèo thì không đi lấy mỗi chỗ một miếng khoai. Mèo bắt đầu từ đống to nhất, và ở luôn tại đó.
-
-## Trên bến tàu
-
-Bên hông cầu cảng có mấy bậc thang dẫn xuống mặt nước, tới một cái bến cho thuyền nhỏ. Giáo sư ngồi đó với cái túi không.
-
-"Lần thứ ba nói gì?" ông hỏi. "Ông chủ trò cái gì cũng nói ba lần. Hai lần đầu thì ông nghe rồi."
-
-"Vẫn thế thôi ạ," Oliver nói. "Lần nào chẳng như lần nào."
-
-"À," giáo sư nói. Ông nhìn Euclid, còn Euclid nhìn mặt nước.
-
-Phía trên họ, đồng hồ của cầu cảng bắt đầu điểm. Nó đánh bảy tiếng, và mỗi tiếng lại làm những tấm ván rung lên một chút. Trên đầu gối Alice là tờ phiếu thứ hai. *Một trăm người đứng thành vòng tròn,* phiếu viết. Cô đọc đến hết, rồi cô đọc lại lần nữa.
-
-"Em đọc chưa?" Oliver hỏi.
-
-"Hai lần rồi."
-
-"Tốt," Oliver nói, và cậu rút một tờ trong bảy tờ giấy. "Vậy thì anh bắt đầu từ người số một được rồi."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Nửa giờ để hỏi**
-
-Olympic Toán học Quốc tế là cuộc thi cho học sinh từ khắp nơi trên thế giới. Cuộc thi có hai ngày, mỗi ngày ba bài toán, làm trong bốn tiếng rưỡi. Trong nửa giờ đầu của mỗi ngày, thí sinh được viết câu hỏi ra giấy. Câu hỏi được chuyển đến hội đồng giám khảo, và hội đồng quyết định trả lời thế nào. Nửa giờ ấy không phải để giải toán. Nó dành cho người đã đọc bài và chưa chắc bài muốn nói gì.
-
-*Nguồn: Quy chế chung của Olympic Toán học Quốc tế, bản năm 2025, imo-official.org.*
-:::
-
-::: card
-**Đến mà xem · Cầu cảng có đường sắt**
-
-Năm 1830, ở Southend nước Anh, người ta mở một cầu cảng bằng gỗ để thuyền cập được thị trấn cả khi nước lên lẫn khi nước xuống. Nó ngắn quá: nước xuống thì không dùng được. Ba năm sau nó dài gấp ba, và năm 1846 nó dài hơn một dặm Anh một chút. Cầu cảng bằng sắt ngày nay hoàn thành năm 1889. Nó dài 1,33 dặm, tức là hơn hai ki-lô-mét, và tự gọi mình là cầu cảng dạo chơi dài nhất thế giới. Muốn ra tới cuối cầu thì đi bộ hoặc đi tàu. Đường sắt chạy điện dọc cầu đã có từ năm 1890.
-
-*Nguồn: các trang giới thiệu và lịch sử cầu cảng, southendpier.co.uk.*
-:::
-
-::: links
-**Truyện sau:** 1.2, *Thử với ba trước đã*, nơi một trăm người đứng thành vòng tròn và tất cả phải đi, trừ một người.
-
-**Quay lại:** D1 1.6, *Chín người và số bàn tay lẻ*. Ở đó mỗi cái bắt tay có hai bàn tay, và tổng gấp đôi số cái bắt tay. Oliver đã dùng lại điều ấy ở đây. Nó đúng, chỉ có điều chẳng ai hỏi đến nó.
-
-**Bưu thiếp từ ga D3** (Lý thuyết đồ thị): *"Alice thân mến, chúng tôi vẽ mỗi người khách một chấm, mỗi cái bắt tay một nét. Trong nhóm nào có từ hai người trở lên cũng có hai người bắt số bàn tay bằng nhau. Ở nhóm của cháu, người có bốn thứ hai là chủ nhà. Edmund & Sons, Sợi và Chấm."*
-
-**Trong Math3 Handbook:** D11, mục 1.1, ví dụ `ex:atk-handshake`, mệnh đề `prop:atk-handshake`, cạm bẫy `pit:atk-wrong-question` và chú ý `rem:atk-answer-exists`.
-:::
+*Nguồn: [Olympic Toán học Quốc tế, Quy chế chung](https://www.imo-official.org/documents/RegulationsIMO.pdf), mục 6.8 và điều khoản về kỳ thi.*
