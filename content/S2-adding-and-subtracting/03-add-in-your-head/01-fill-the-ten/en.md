@@ -27,7 +27,7 @@ Alice looks at the gaps. She looks into the tall basket. Then she reaches in.
 
 ![Who is moving house here?](figs/03-en.svg)
 
-Three yellow apples move house. They take no luggage.
+Three yellow apples move house. From now on they live with the red ones. They take no luggage.
 
 Now the fifth small basket is full too. Ten, twenty, thirty, forty, fifty! They all go back into the round basket.
 
@@ -35,13 +35,15 @@ Oliver finds a pencil and writes a new label for the round basket. Then he reads
 
 "Fifty and eight," he says. "That is fifty-eight!"
 
-![Look into the tall basket. What does Oliver's label say?](figs/04-en.svg)
+![Count the apples in the tall basket. What does the label on the tall basket say?](figs/04-en.svg)
 
 Jonas pushes his cap to the back of his head. Has somebody brought an apple? No. Has somebody eaten one? Everybody looks at Euclid. No, he does not like apples.
 
 *None came and none went.*
 
-And still Oliver has too many. Three apples sit in the round basket, and he has counted them in the tall one as well. But nobody can live in two houses.
+And still Oliver has too many. Do you see how that happened?
+
+Oliver looks from one basket to the other. He counts the yellow apples in the tall one. Three of them sit in the round basket now, and he has counted them in both. But nobody can live in two houses.
 
 Oliver crosses out the 8 and writes a 5.
 
@@ -64,20 +66,20 @@ At once his nose itches.
 
 | Three places free in basket one,
 | three apples jump, and it is done.
-| No apple came, no apple went,
-| and none of them is paying rent.
+| They took no bag, they took no bed.
+| "We are the same," the apples said.
 | The sum is what it was before:
 | fifty and five, and not one more.
 :::
 
 ## Now you
 
-Take 22 clothes pegs, or 22 other things that are all alike and not small. Take two sheets of paper. With a grown-up, draw ten squares on each one. A peg must fit into a square.
+Take 17 clothes pegs and then 5 more. Bottle tops or building bricks will do as well. In the picture the last five are blue. Take two sheets of paper. With a grown-up, draw ten squares on each one. A peg must fit into a square.
 
 ![Where will the blue pegs go?](figs/07-en.svg)
 
 1. Put 17 pegs into the squares, one in each. Fill the first sheet, and then go on with the second.
-2. Put the other 5 pegs on a plate.
+2. Put the 5 pegs on a plate.
 3. Move pegs from the plate to the second sheet, until it has no gap.
 
 How many pegs have moved house? How many are still on the plate? Now say how many there are together, and do not count from one.
@@ -92,10 +94,10 @@ For "together" we write **+**, and for "as many as" we write **=**. So 47 + 8 = 
 
 1. There are 38 apples in the round basket and 5 in the tall one. How many move house to fill the ten? How many are there together?
 2. Alice says: "Only two apples may move, because the third one is asleep." Is the number of apples different then? How do you know?
-3. Now it goes backwards. Jonas has 43 apples and gives away 5. First he gives 3. Where is he now, and how many must still go?
+3. Now some apples go away. Jonas has 43 apples and gives away 5. First he gives only 3. How many has he now, and how many must still go?
 
 ::: {.answers}
-**Answers.** *Now you.* Three pegs move, and two stay on the plate. Twenty and two is 22. 1. Two move. Then it is 40 and 3, and that is 43. 2. No. Now there are 49 and 6, and none came and none went. It is still 55, but it takes longer to say. 3. He is at 40. Two more must go, and 38 stay.
+**Answers.** *Now you.* Three pegs move, and two stay on the plate. Twenty and two is 22. 1. Two move. Then it is 40 and 3, and that is 43. 2. No. Now there are 49 and 6, and none came and none went. It is still 55, but it takes longer to say. 3. He has 40, and all his small baskets are full. Two more must go, and 38 stay.
 :::
 
 ## For the grown-up
@@ -108,6 +110,6 @@ For "together" we write **+**, and for "as many as" we write **=**. So 47 + 8 = 
 
 ## History notes
 
-**The boy who made pairs.** Carl Friedrich Gauss was seven years old when he came to school in Germany, more than two hundred years ago. This story is told about him. The teacher wanted to know how much all the numbers from 1 to 100 are together. Gauss knew it at once. He had made pairs: 1 and 100 is 101, and 2 and 99 is 101 too. One side gets one more, the other side gets one less, and the sum stays. There are 50 such pairs. His teacher was amazed.
+**The boy who made pairs.** Carl Friedrich Gauss was seven years old when he came to school in Germany, more than two hundred years ago. This story is told about him. The teacher wanted to know how much all the numbers from 1 to 100 are together. Gauss knew it at once. He had made pairs: 1 and 100 is 101, and 2 and 99 is 101 too. One number gets one bigger, the other gets one smaller, and the sum stays. There are 50 such pairs. So it is fifty times 101, and that is 5050. His teacher was amazed.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Johann Carl Friedrich Gauss", MacTutor History of Mathematics, University of St Andrews, opened on 1 January 2027.*

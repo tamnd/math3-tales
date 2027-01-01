@@ -3,6 +3,7 @@ and the board with a thumb on it.
 
 Red apples belong to the round basket and yellow ones to the tall basket, in the whole chapter.
 """
+import re
 from math import cos, pi, sin
 
 import kit
@@ -41,10 +42,56 @@ def grass(s, edge=True):
                    extra='stroke-linecap="round"')
 
 
-def jonas(x, y, k, look=1, labels=('', ''), apples=(3, 2)):
-    """Jonas as the lane draws him, with yellow apples in the tall basket."""
-    person = guest('jonas', x, y, k, look, apples=(apples[0], 0), labels=(labels[0], labels[1]))
-    return person + basket(x + 53 * k, y - 16 * k, .46 * k, 'tall', heaped=apples[1], label=labels[1], colour=GOLD)
+def gilded(svg, n):
+    """The last n red apples of a drawing turn yellow."""
+    parts = svg.rsplit(f'fill="{RED}"', n) if n else [svg]
+    assert len(parts) == n + 1
+    return f'fill="{GOLD}"'.join(parts)
+
+
+def jonas(x, y, k, look=1, labels=('', ''), apples=(3, 2), mood='smile', yellow=0, eyes='open'):
+    """Jonas as the lane draws him, with yellow apples in the tall basket and a hand on each handle, so that no hand is free.
+
+    mood: smile, flat or oh. yellow: so many of the apples that look out of the round basket are yellow. eyes: open, shut or peep."""
+    g = gilded(guest('jonas', x, y, k, look, apples=(apples[0], 0), labels=(labels[0], labels[1])), yellow)
+    mouth = '<path d="M4 -110 q4 3 8 0" fill="none" stroke="#fff" stroke-width="2"/>'
+    change = [('L-47 -85 L-53 -107', 'L-38 -84 L-52 -95', 2), ('<circle cx="-54" cy="-110" r="5.4"', '<circle cx="-53" cy="-96" r="5.4"', 1)]
+    if mood != 'smile':
+        other = {'flat': '<path d="M4 -109.5 h8" fill="none" stroke="#fff" stroke-width="2"/>',
+                 'oh': '<ellipse cx="8" cy="-107.5" rx="3.6" ry="4.4" fill="#5a1f14" stroke="#fff" stroke-width="1.6"/>'}[mood]
+        change.append((mouth, other, 1))
+    for cx in {'open': (), 'shut': (4, 12), 'peep': (4,)}[eyes]:
+        change.append((f'<circle cx="{cx}" cy="-123" r="1.8" fill="{INK}"/>',
+                       f'<path d="M{cx - 3} -124 q3 3.5 6 0" fill="none" stroke="{INK}" stroke-width="1.8"/>', 1))
+    for old, new, times in change:
+        assert g.count(old) == times, old
+        g = g.replace(old, new)
+    g += basket(x + 53 * k, y - 16 * k, .46 * k, 'tall', heaped=apples[1], label=labels[1], colour=GOLD)
+    for hx, hy in ((-53, -97), (53, -110)):                 # the fingers round the handles
+        g += ''.join(f'<path d="M{x + (hx + d) * k:.1f} {y + (hy - 4) * k:.1f} v{8 * k:.1f}" stroke="{kit.SKIN}" stroke-width="{3.6 * k:.1f}" stroke-linecap="round"/>'
+                     for d in (-5, 0, 5))
+    return g
+
+
+MOUTHS = dict(flat='<path d="M4.5 {0} h6" fill="none" stroke="{1}" stroke-width="1.6" stroke-linecap="round"/>',
+              sad='<path d="M4 {2} q4 -3.5 7 0" fill="none" stroke="{1}" stroke-width="1.6" stroke-linecap="round"/>',
+              oh='<ellipse cx="7.5" cy="{2}" rx="2.8" ry="3.6" fill="#7d1f1f" stroke="{1}" stroke-width="1"/>')
+
+
+def child(name, x, y, k=1.0, look=1, arm=None, mood='smile'):
+    """Oliver or Alice with a face that fits the story. mood: smile, flat (thinking), sad or oh (calling, or amazed)."""
+    g = kit.person(name, x, y, k, look, arm)
+    if mood == 'smile':
+        return g
+    g, n = re.subn(r'<path d="M4 (-[0-9.]+) q4 3\.5 7 0"[^>]*/>',
+                   lambda m: MOUTHS[mood].format(float(m[1]) + 1, INK, float(m[1]) + 2), g)
+    assert n == 1
+    return g
+
+
+def on_mark(name, x, y, k=1.0, look=1, arm=None, mood='smile'):
+    """The same child with both feet on the mark at x of a line at the height y."""
+    return child(name, x - 3.5 * k * look, y - 2, k, look, arm, mood)
 
 
 def nose(x, y, k, look=1):
@@ -154,4 +201,4 @@ def puff(s, x, y, k=1.0):
 
 
 __all__ = ['GRASS', 'CLOTH', 'RED', 'GOLD', 'INK', 'RUST', 'WOOD', 'apple_tree', 'grove', 'grass',
-           'jonas', 'nose', 'flats', 'hops', 'tag', 'board', 'thumb', 'peg', 'plate', 'grid', 'table_top', 'ribbon', 'puff']
+           'gilded', 'jonas', 'child', 'on_mark', 'nose', 'flats', 'hops', 'tag', 'board', 'thumb', 'peg', 'plate', 'grid', 'table_top', 'ribbon', 'puff']
