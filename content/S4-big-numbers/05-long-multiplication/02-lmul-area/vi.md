@@ -9,7 +9,7 @@ by: "Một tấm ván sàn"
 
 Ông còn kẻ hai đường phấn qua sàn. Thế là 24 tách thành 20 và 4, còn 15 tách thành 10 và 5.
 
-![Em đặt ngón tay vào số 4 rồi kéo thẳng xuống hết gian sảnh. Ngón tay đi ngang qua những số nào ở bên trái?](figs/01-vi.svg)
+![Em đặt ngón tay vào số 4 rồi kéo thẳng xuống hết gian sảnh. Ngón tay đi ngang qua những số nào ở mép sàn?](figs/01-vi.svg)
 
 Cần bao nhiêu viên gạch? Ở đây chẳng ai thuộc 24 nhân 15, nên Alice tính từng mảnh một.
 
@@ -19,9 +19,9 @@ Cô bé viết hai dòng lên một mảnh giấy.
 
 ![Mảnh nào của gian sảnh là 20 nhân 10? Mảnh nào là 4 nhân 5?](figs/02-vi.svg)
 
-Hai trăm hai mươi viên. Giấy ghi sao, ông William lát vậy, không bớt một viên, chẳng thêm một viên. Lát xong, ông đút mảnh giấy vào túi rồi đi ăn trưa.
+Hai trăm hai mươi viên. Giấy ghi sao, ông William lát đúng như vậy. Lát xong, ông đút mảnh giấy vào túi rồi đi ăn trưa.
 
-Lúc ấy có một vị khách không ai mời bước vào. Đó là mèo Euclid. Mèo ta không ưa gạch, vì gạch lạnh cả chân. Mèo ta rón rén đi qua sàn mới như đi qua vũng nước, đến chỗ nào êm êm, ấm ấm thì ngồi xuống.
+Lúc ấy có một vị khách không ai mời bước vào. Đó là mèo Euclid. Mèo ta không ưa gạch, vì gạch lạnh cả chân. Euclid rón rén đi qua sàn mới như đi qua vũng nước, đến chỗ nào êm êm, ấm ấm thì ngồi xuống.
 
 ![Mèo Euclid ngồi ở đâu? Gian sảnh đã lát xong chưa?](figs/03-vi.svg)
 
@@ -29,38 +29,38 @@ Lúc ấy có một vị khách không ai mời bước vào. Đó là mèo Eucl
 
 Đúng là gỗ. Mà ở góc bên kia cũng còn gỗ. Hai mảnh đã có gạch, hai góc còn trống.
 
-Alice quỳ xuống cạnh con mèo, lấy ngón tay lần theo số 4. Ở phía dưới, 4 đi cùng với 5. Chỗ ấy có hai mươi viên gạch của cô bé. Nhưng ở phía trên, 4 còn đi cùng với 10, mà chỗ ấy chỉ có ván gỗ và một con mèo.
+Alice quỳ xuống cạnh con mèo, lấy ngón tay lần theo dải sàn rộng bốn viên. Ở phía dưới, cạnh số 5, có hai mươi viên gạch của cô bé. Nhưng dải ấy còn chạy qua cả số 10, mà chỗ ấy chỉ có ván gỗ và một con mèo.
 
 "Số 4 phải nhân với cả số 10 nữa," Alice nói.
 
-*Đủ bốn góc mới là xong.*
+*Mỗi phần bên này gặp đủ các phần bên kia.*
 
-Lúc cộng, gạch xếp nối nhau thành một hàng dài, mỗi viên đếm một lượt là hết. Lát sàn thì khác. Cột gạch nào cũng chạy từ trên xuống dưới, qua đủ mười lăm hàng, qua cả số 10 lẫn số 5.
+Khi Alice cộng 24 với 15, hai hàng gạch chỉ việc nối đuôi nhau, phần nào cũng đếm một lần là xong. Lát sàn thì khác. Cột gạch nào cũng chạy từ trên xuống dưới, qua đủ mười lăm hàng, qua cả số 10 lẫn số 5.
 
-![Mỗi góc trống cần bao nhiêu viên gạch? Hai cạnh của góc đã ghi sẵn cho em.](figs/04-vi.svg)
+![Mỗi mảnh trống cần bao nhiêu viên gạch? Hai cạnh của từng mảnh đã ghi sẵn cho em.](figs/04-vi.svg)
 
-Oliver tính góc dài. 20 đã nhân với 10 rồi, nhưng chưa nhân với 5.
+Oliver tính mảnh dài ở phía dưới. 20 đã nhân với 10 rồi, nhưng chưa nhân với 5.
 
 Alice viết thêm hai dòng. Bốn nhân mười bằng bốn mươi. Hai mươi nhân năm bằng một trăm. Ông William ăn trưa về, đọc xong, chẳng nói gì, lẳng lặng đi đẩy xe gạch.
 
 ::: {.verse}
 **Sàn bốn mảnh**
 
-| Hai mươi nhân với mười ra
-| Mảnh to nhất sảnh, thật là thênh thang.
-| Bốn nhân mười, đứng nghiêm trang,
-| Hai mươi nhân năm, dải ngang nằm chờ.
-| Bốn nhân năm, bé không ngờ,
-| Đủ bốn mảnh ấy, bây giờ mới xong.
+| Hai mươi nhân với mười đây:
+| Mảnh to nhất sảnh, xếp đầy hai trăm.
+| Bốn nhân mười, chỗ mèo nằm,
+| Rồi hai chục ấy nhân năm, dải ngang.
+| Bốn nhân năm, góc cuối hàng.
+| Thiếu đi một mảnh, mèo sang ngồi liền.
 :::
 
-*Đủ bốn góc mới là xong.*
+*Mỗi phần bên này gặp đủ các phần bên kia.*
 
-Hai trăm, bốn mươi, một trăm và hai mươi: tất cả là ba trăm sáu mươi viên gạch. Mảnh giấy đầu tiên thiếu mất một trăm bốn mươi viên.
+Giờ Alice cộng lại. 200 thêm 40 là 240, thêm 100 là 340, thêm 20 nữa là 360. Tất cả là ba trăm sáu mươi viên gạch. Mảnh giấy đầu tiên thiếu mất một trăm bốn mươi viên.
 
-![Cả sàn đây rồi. Mỗi dòng Alice viết nằm ở mảnh nào?](figs/05-vi.svg)
+Mảnh ván ấm sát tường lát lâu nhất, vì ông William phải lát vòng quanh một kẻ đang ngồi. Viên cuối cùng đặt đúng vào chỗ cái đuôi vừa nằm. Mèo Euclid nhìn viên gạch, nhấc từng chân lên, rồi bỏ đi tìm một gian sảnh khác, nơi có người vừa mới bắt đầu làm tính nhân.
 
-Góc màu xanh dương lát lâu nhất, vì ông William phải lát vòng quanh một kẻ đang ngồi. Viên cuối cùng đặt đúng vào chỗ cái đuôi vừa nằm. Mèo Euclid nhìn viên gạch, nhấc từng chân lên, rồi bỏ đi tìm một gian sảnh khác, nơi có người vừa mới bắt đầu làm tính nhân.
+![Cả sàn đây rồi. Mỗi phép nhân của Alice nằm ở mảnh nào?](figs/05-vi.svg)
 
 ## Đến lượt em
 
@@ -79,22 +79,22 @@ Xong rồi em làm với 13 × 12. Lần này chỉ cần vẽ phác, không c�
 
 > Tách mỗi cạnh thành chục và đơn vị, sàn nhà sẽ có bốn mảnh. Phần nào của cạnh này cũng nhân với từng phần của cạnh kia. Phải đủ cả bốn.
 
-Mỗi số trong bốn số ấy gọi là một tích riêng: 24 × 15 = 200 + 40 + 100 + 20 = 360.
+Bốn số ấy là bốn tích nhỏ: 24 × 15 = 200 + 40 + 100 + 20 = 360.
 
 ## Thử nghĩ xem
 
-1. Trong hai góc trống, góc nào cần nhiều gạch hơn? Em có nhìn ra trước khi tính không?
+1. Trong hai mảnh trống, mảnh nào cần nhiều gạch hơn? Em có nhìn ra trước khi tính không?
 2. Ông William tách 24 thành 10, 10 và 4, tách 15 thành 10 và 5. Bây giờ sàn có mấy mảnh? Có cần thêm gạch không?
 3. Có những gian sảnh chỉ cần hai mảnh là kín, chẳng thiếu viên nào. Em nghĩ ra được một gian như thế không?
 
 ::: {.answers}
 **Trả lời.** Ở hình đầu tiên, ngón tay đi ngang qua số 10 và số 5. Ở nhà, 13 × 12 có bốn mảnh 100, 30, 20 và 6, tất cả là 156.
 
-1. Góc dài ở phía dưới. Góc ấy cần 100 viên, góc kia cần 40 viên. Góc phía trên có 10 hàng, nhưng mỗi hàng chỉ 4 viên. Góc dài có 5 hàng, mà mỗi hàng tới 20 viên.
+1. Mảnh dài ở phía dưới. Mảnh ấy cần 100 viên, mảnh kia cần 40 viên. Mảnh phía trên có 10 hàng, nhưng mỗi hàng chỉ 4 viên. Mảnh dài có 5 hàng, mà mỗi hàng tới 20 viên.
 
 2. Sáu mảnh: 100, 100, 40, 50, 50 và 20. Cộng lại vẫn là 360, vì kẻ thêm một đường phấn thì gian sảnh đâu có rộng ra.
 
-3. Ví dụ 20 × 15. Số 20 không có đơn vị lẻ nào, nên chỉ có 20 × 10 và 20 × 5, tức là 200 và 100. Tất cả là 300 viên. Phần nào cũng đã nhân với từng phần của cạnh kia.
+3. Ví dụ 20 × 15. Số 20 không có đơn vị lẻ nào, nên chỉ có 20 × 10 và 20 × 5, tức là 200 và 100. Tất cả là 300 viên. Phần nào cũng đã gặp đủ các phần bên kia.
 :::
 
 ## Dành cho người lớn

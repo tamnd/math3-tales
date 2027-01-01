@@ -22,16 +22,16 @@ assert PART == {(0, 0): 200, (1, 0): 40, (0, 1): 100, (1, 1): 20} and sum(PART.v
 assert PART[0, 0] + PART[1, 1] == 220 and PART[1, 0] + PART[0, 1] == 140
 
 TEXT = {
-    'en': dict(bare='A bare hall from above: two chalk lines cut its length into 20 and 4 and its width into 10 and 5', note="Alice's note with 20 times 10 is 200 and 4 times 5 is 20, and beside it the bare hall",
+    'en': dict(bare='A bare hall from above: two chalk lines cut its length into 20 and 4 and its width into 10 and 5, written at both sides', note="Alice's note with 20 times 10 is 200 and 4 times 5 is 20, and beside it the bare hall",
                cat='The hall with two pieces of tiles; a cat has walked over the large piece and sits in a corner of bare boards', corner='The two bare corners, one with the sides 4 and 10, the other with the sides 20 and 5', full='The hall full of tiles in four colours, and the cat walks away over the boards',
                home='A rectangle of squared paper, 24 squares by 15, with two lines, a pencil and scissors'),
-    'vi': dict(bare='Gian sảnh chưa lát nhìn từ trên xuống: hai đường phấn chia chiều dài thành 20 và 4, chia chiều rộng thành 10 và 5', note='Mảnh giấy của Alice ghi 20 nhân 10 bằng 200 và 4 nhân 5 bằng 20, bên cạnh là gian sảnh chưa lát',
+    'vi': dict(bare='Gian sảnh chưa lát nhìn từ trên xuống: hai đường phấn chia chiều dài thành 20 và 4, chia chiều rộng thành 10 và 5, ghi ở cả hai bên', note='Mảnh giấy của Alice ghi 20 nhân 10 bằng 200 và 4 nhân 5 bằng 20, bên cạnh là gian sảnh chưa lát',
                cat='Gian sảnh mới lát hai mảnh; con mèo đã đi qua mảnh lớn và ngồi ở một góc còn trơ ván gỗ', corner='Hai góc còn trống, một góc có hai cạnh là 4 và 10, góc kia có hai cạnh là 20 và 5', full='Gian sảnh đã lát kín bằng gạch bốn màu, con mèo bỏ đi trên sàn gỗ',
                home='Một hình chữ nhật bằng giấy kẻ ô, dài 24 ô, rộng 15 ô, có hai đường kẻ, một chiếc bút chì và một chiếc kéo'),
 }
 
 
-def hall(s, x=X, y=Y, a=A, laid=(), numbers=True, size=28):
+def hall(s, x=X, y=Y, a=A, laid=(), numbers=True, size=28, right=False):
     """The hall with its chalk lines. laid: the parts that have tiles."""
     w, h = 24 * a, 15 * a
     boards(s, x, y, w, h)
@@ -42,6 +42,9 @@ def hall(s, x=X, y=Y, a=A, laid=(), numbers=True, size=28):
     s.rect(x, y, w, h, 'none', INK, 4)
     if numbers:
         sides(s, x, y, a, size)
+    if right:
+        for j, n in enumerate(DOWN):
+            s.text(x + w + 14, y + a * (sum(DOWN[:j]) + n / 2) + size * .36, n, at='start', size=size, bold=True)
 
 
 def sides(s, x, y, a, size=28):
@@ -55,7 +58,7 @@ def draw(lang, t, num):
     # 1: the bare hall
     s = Sheet(700, 430)
     s.rect(0, 0, 700, 430, '#f6ead0')
-    hall(s)
+    hall(s, right=True)
     s.add(above('william', 400, 236, 1.1, 20), above('oliver', 200, 350, 1, 180), above('alice', 300, 350, 1, 200))
     s.save('01', lang, t['bare'])
 

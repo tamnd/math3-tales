@@ -19,7 +19,7 @@ She writes two lines on a note.
 
 ![Which piece of the hall is 20 by 10? And which one is 4 by 5?](figs/02-en.svg)
 
-Two hundred and twenty tiles. William lays what is written, not one tile less and not one tile more. Then he puts the note in his pocket and goes to lunch.
+Two hundred and twenty tiles. William lays what is written, and nothing else. Then he puts the note in his pocket and goes to lunch.
 
 Now somebody comes in who has not been asked. It is Euclid the cat. He does not think much of tiles, because they are cold under a paw. He crosses the new floor as if it were a puddle, and where it is nice and warm he sits down.
 
@@ -29,38 +29,38 @@ Now somebody comes in who has not been asked. It is Euclid the cat. He does not 
 
 He does, and there is more wood at the other end. Two pieces have their tiles, and two corners are bare.
 
-Alice kneels down beside the cat and goes along the four with her finger. At the bottom the four runs beside the 5. There lie her twenty tiles. But it runs beside the 10 as well, all the way, and there is nothing except boards and a cat.
+Alice kneels down beside the cat. Her finger goes down the strip that is four tiles wide. At the bottom, beside the 5, lie her twenty tiles. But the strip runs beside the 10 as well, and there is nothing except boards and a cat.
 
 "The four needs the ten too," says Alice.
 
 *Each part with each part.*
 
-When one adds, the tiles lie in one long row, and each tile is counted after one trip. On a floor it is different. Each of the twenty-four columns goes down past all fifteen rows, past the 10 and past the 5.
+When Alice adds 24 and 15, they are two rows of tiles, laid end to end. So each part is counted once. On a floor it is different. Each of the twenty-four columns goes down past all fifteen rows, past the 10 and past the 5.
 
-![How many tiles does each bare corner need? Each one shows you its two sides.](figs/04-en.svg)
+![How many tiles does each bare piece need? Each one shows you its two sides.](figs/04-en.svg)
 
-Oliver takes the long corner. The 20 has met the 10, but it has not met the 5 yet.
+Oliver takes the long piece at the bottom. The 20 has met the 10, but it has not met the 5 yet.
 
-Alice writes two more lines. Four times ten is forty. Twenty times five is a hundred. When William comes back from lunch, he reads them, says nothing, and fetches his cart.
+Alice writes two more lines. Four times ten is forty. Twenty times five is a hundred. When William comes back from lunch, he reads them, says nothing, and fetches his barrow.
 
 ::: {.verse}
 **Four Pieces of Floor**
 
 | Twenty by ten is the largest of all.
 | Four by the ten goes right up to the wall.
-| Twenty by five is a long narrow strip.
-| Four by the five is a small corner chip.
+| Twenty by five is a strip, long and low.
+| Four by the five fills the end of the row.
 | Leave one of them out, and the cat will sit there.
 | He likes a warm board, and he has time to spare.
 :::
 
 *Each part with each part.*
 
-Two hundred and forty, and a hundred, and twenty: that is three hundred and sixty tiles. With the first note, a hundred and forty were missing.
+Now Alice adds. The 200 and the 40 make 240. The 100 makes it 340, and the 20 makes it 360. That is three hundred and sixty tiles. With the first note, a hundred and forty were missing.
 
-![Here is the whole floor. Which line of the sum lies where?](figs/05-en.svg)
+The piece by the wall, where the boards are warm, takes the longest, because William has to lay it round somebody. The last tile goes in where a tail was. Euclid looks at it, lifts one paw after the other, and walks out to see if there is another hall in which somebody has just begun to multiply.
 
-The blue corner takes the longest, because William has to lay it round somebody. The last tile goes in where a tail was. Euclid looks at it, lifts one paw after the other, and walks out to see if there is another hall in which somebody has just begun to multiply.
+![Here is the whole floor. Which of the four sums lies where?](figs/05-en.svg)
 
 ## Now you
 
@@ -83,14 +83,14 @@ Each of the four numbers is called a partial product: 24 × 15 = 200 + 40 + 100 
 
 ## Think about it
 
-1. Which of the two bare corners needs more tiles? Can you see it before you calculate?
+1. Which of the two bare pieces needs more tiles? Can you see it before you calculate?
 2. William cuts the 24 into 10, 10 and 4, and the 15 into 10 and 5. How many pieces does the floor have now? Does it need more tiles?
 3. There are halls for which two pieces are enough, and nothing is missing. Can you think of one?
 
 ::: {.answers}
 **Answers.** In the first picture the finger passes the 10 and the 5. At home, 13 × 12 has the pieces 100, 30, 20 and 6, and that is 156.
 
-1. The long one at the bottom. It needs 100 tiles, and the other one needs 40. The upper corner is 4 wide and 10 high. The long one is 5 high, but it has 20 tiles in each row.
+1. The long one at the bottom. It needs 100 tiles, and the other one needs 40. The upper one has 10 rows, but only 4 tiles in each row. The long one has 5 rows, and 20 tiles in each row.
 
 2. Six pieces: 100, 100, 40, 50, 50 and 20. That is 360 again, because one line of chalk more does not make the hall larger.
 

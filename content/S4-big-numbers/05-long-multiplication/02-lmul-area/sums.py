@@ -9,6 +9,7 @@ def parts(a, b):
 
 if __name__ == '__main__':
     assert parts(24, 15) == [200, 40, 100, 20] and sum(parts(24, 15)) == 360 == 24 * 15
+    assert 200 + 40 == 240 and 240 + 100 == 340 and 340 + 20 == 360
     assert 20 * 10 + 4 * 5 == 220 and 40 + 100 == 140 == 360 - 220
     assert (20 + 10) + (4 + 5) == 24 + 15 == 39                                    # why Alice trusts her way: it is right for adding
     assert parts(13, 12) == [100, 30, 20, 6] and sum(parts(13, 12)) == 156 == 13 * 12
