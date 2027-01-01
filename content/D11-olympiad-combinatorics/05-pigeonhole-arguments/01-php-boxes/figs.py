@@ -6,7 +6,7 @@ from sums import HOOKS, SEVEN, SIX, hook, pairs
 
 WOOD, TEAL = '#b08a5b', '#2f7f6f'
 TEXT = {
-    'en': dict(bet='The bet', rule=['two of the seven tickets', 'sum or difference', 'ends in 0'], empty='empty', last='last digit', ring='sum 10', alone='alone', hooks='Six hooks', sums='sum', diffs='difference',
+    'en': dict(bet='The bet', rule=['two of the seven tickets', 'sum or difference', 'ends in 0'], empty='empty', last='ticket', ring='sum 10', alone='alone', hooks='Six hooks', sums='sum', diffs='difference',
                groups='groups', boxes='possible sums', ten='ten tickets', nine='nine tickets',
                road=[('"Two of them must"', 'the sign'), ('What are the things?', 'coats, tickets, groups'), ('What are the boxes?', 'what fits together'),
                      ('Count', 'more things than boxes?'), ('Two in one box', 'but not which two'), ('One thing fewer', 'an example that fails')],
@@ -14,20 +14,20 @@ TEXT = {
                        'Ten hooks with the labels 0 to 9. Seven of them hold one ticket, and 0, 2 and 9 are empty',
                        'The digits 0 to 9 in a ring. Lines join 1 and 9, 2 and 8, 3 and 7, 4 and 6',
                        'Six hooks with seven tickets. The hook 3 or 7 and the hook 4 or 6 hold two tickets each',
-                       'A table of six by six: sums of two different digits from 0 to 5 above the diagonal, differences below it',
+                       'A table of six by six for the tickets 10 to 15: sums above the diagonal, differences below it',
                        'Bars: 1023 groups and 936 sums for ten tickets, 511 groups and 846 sums for nine tickets',
                        'Six steps: the sign, the things, the boxes, the count, two in one box, and one thing fewer']),
-    'vi': dict(bet='Luật chơi', rule=['hai trong bảy phiếu', 'tổng hoặc hiệu có', 'chữ số cuối là 0'], empty='trống', last='chữ số cuối', ring='tổng bằng 10', alone='một mình', hooks='Sáu móc', sums='tổng', diffs='hiệu',
+    'vi': dict(bet='Luật chơi', rule=['hai trong bảy phiếu', 'tổng hoặc hiệu có', 'chữ số cuối là 0'], empty='trống', last='phiếu', ring='tổng bằng 10', alone='một mình', hooks='Sáu móc', sums='tổng', diffs='hiệu',
                groups='số nhóm', boxes='số tổng có thể có', ten='mười phiếu', nine='chín phiếu',
-               road=[('"Thế nào cũng có hai"', 'dấu hiệu'), ('Món đồ là gì?', 'áo, phiếu, nhóm phiếu'), ('Hộp là gì?', 'gom thứ hợp nhau'),
+               road=[('"Thế nào cũng có hai"', 'dấu hiệu'), ('Món là gì?', 'áo, phiếu, nhóm phiếu'), ('Hộp là gì?', 'gom thứ hợp nhau'),
                      ('Đếm', 'món có nhiều hơn hộp?'), ('Hai món một hộp', 'nhưng không rõ hai món nào'), ('Bớt đi một món', 'ví dụ bị hỏng')],
-               titles=['Một cái tô và bảy tấm phiếu mang số 18, 45, 61, 73, 134, 156 và 207, bên cạnh là luật chơi',
+               titles=['Một cái bát và bảy tấm phiếu mang số 18, 45, 61, 73, 134, 156 và 207, bên cạnh là luật chơi',
                        'Mười móc ghi từ 0 đến 9. Bảy móc treo mỗi móc một phiếu, các móc 0, 2 và 9 trống',
                        'Các chữ số từ 0 đến 9 xếp vòng tròn. Đoạn thẳng nối 1 với 9, 2 với 8, 3 với 7, 4 với 6',
                        'Sáu móc và bảy phiếu. Móc 3 hoặc 7 và móc 4 hoặc 6 mỗi móc treo hai phiếu',
-                       'Bảng sáu hàng sáu cột: phía trên đường chéo là tổng của hai chữ số khác nhau từ 0 đến 5, phía dưới là hiệu',
+                       'Bảng sáu hàng sáu cột cho các phiếu từ 10 đến 15: phía trên đường chéo là tổng, phía dưới là hiệu',
                        'Các cột ngang: mười phiếu có 1023 nhóm và 936 tổng, chín phiếu có 511 nhóm và 846 tổng',
-                       'Sáu bước: dấu hiệu, món đồ, hộp, đếm, hai món chung một hộp, và bớt đi một món']),
+                       'Sáu bước: dấu hiệu, món, hộp, đếm, hai món chung một hộp, và bớt đi một món']),
 }
 
 
@@ -76,18 +76,18 @@ def second(s, t):
 
 
 def third(s, t):
-    cx, cy, r = 350, 165, 108
-    at = {d: (cx + r * sin(radians(36 * d)), cy - r * cos(radians(36 * d))) for d in range(10)}
+    cx, cy, r = 350, 185, 108
+    at = {d: (cx + (r if d % 5 else 138) * sin(radians(36 * d)), cy - (r if d % 5 else 138) * cos(radians(36 * d))) for d in range(10)}
     s.ring(cx, cy, r, colour=PALE, width=2, dash='')
     for a, b in ((d for d in h) for h in HOOKS if len(h) == 2):
         s.line(*at[a], *at[b], BLUE, 5)
     for d, (x, y) in at.items():
         s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="18" fill="{"#fff" if d % 5 else SAND}" stroke="{INK}" stroke-width="2"/>')
         s.text(x, y + 6, d, bold=True, size=18)
-    s.text(cx, 27, t['alone'], size=15)
-    s.text(cx, 313, t['alone'], size=15)
-    s.line(520, 165, 556, 165, BLUE, 5)
-    s.text(566, 170, t['ring'], at='start', size=15)
+    s.text(cx + 28, 52, t['alone'], at='start', size=15)
+    s.text(cx + 28, 328, t['alone'], at='start', size=15)
+    s.line(520, 185, 556, 185, BLUE, 5)
+    s.text(566, 190, t['ring'], at='start', size=15)
 
 
 def fourth(s, t, lang):
@@ -112,15 +112,14 @@ def fourth(s, t, lang):
 def fifth(s, t):
     x0, y0, w, h = 196, 58, 52, 34
     for i, n in enumerate(SIX):
-        s.text(x0 + w * i + w / 2, y0 - 10, n % 10, bold=True, size=17)
-        s.text(x0 - 16, y0 + h * i + 23, n % 10, bold=True, size=17)
+        s.text(x0 + w * i + w / 2, y0 - 10, n, bold=True, size=17)
+        s.text(x0 - 18, y0 + h * i + 23, n, bold=True, size=17)
         for j, m in enumerate(SIX):
-            a, b = n % 10, m % 10
             x, y = x0 + w * j, y0 + h * i
             if i == j:
                 s.rect(x + 2, y + 2, w - 4, h - 4, PALE, r=4)
             else:
-                s.cell(x + 2, y + 2, w - 4, h - 4, a + b if j > i else a - b, BLUE if j > i else ORANGE, .16)
+                s.cell(x + 2, y + 2, w - 4, h - 4, n + m if j > i else n - m, BLUE if j > i else ORANGE, .16)
     s.text(x0 + w * 3, 26, t['last'], size=15)
     s.rect(540, 86, 22, 22, BLUE, r=4, opacity=.16)
     s.text(572, 103, t['sums'], at='start', size=15)
@@ -146,7 +145,7 @@ def seventh(s, t):
 def draw(lang, t, num):
     global lang_is_en
     lang_is_en = lang == 'en'
-    for k, (paint, high) in enumerate(((first, 290), (second, 150), (third, 328), (lambda s, t: fourth(s, t, lang), 245), (fifth, 280), (sixth, 226), (seventh, 214))):
+    for k, (paint, high) in enumerate(((first, 290), (second, 150), (third, 370), (lambda s, t: fourth(s, t, lang), 245), (fifth, 280), (sixth, 226), (seventh, 214))):
         s = Sheet(700, high)
         paint(s, t)
         s.save(f'0{k + 1}', lang, t['titles'][k])
