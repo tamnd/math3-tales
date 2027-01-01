@@ -71,7 +71,7 @@ Oliver hỏi nếu có người gọi từ cạnh con ốc sên thì sao. Tảng
 
 ## Quy tắc nào cũng được, tảng đá nào cũng được
 
-Ta mới dùng rất ít điều riêng của hai con số Sevlumma nghĩ ra. Hãy lấy một quy tắc bất kỳ biến $n$ số thành $n$ số, và một chỗ mà định thức của bảng độ dốc khác $0$. Ở đó ta lật ngược được cái bảng, rồi viết ra cùng quy tắc "nhìn, so, đi" ấy. Ngay tại chỗ này hệ số của nó là $0$. Nếu các độ dốc thay đổi liên tục thì trong một hình tròn nào đó, có thể nhỏ, hệ số vẫn không quá $\frac12$. Phần còn lại là việc của nguyên lý ánh xạ co: mỗi cặp số gần cặp cũ ứng với đúng một chỗ gần chỗ cũ.
+Ta mới dùng rất ít điều riêng của hai con số Sevlumma nghĩ ra. Hãy lấy một quy tắc bất kỳ biến $n$ số thành $n$ số, và một chỗ mà định thức của bảng độ dốc khác $0$. Ở đó ta lật ngược được cái bảng, rồi viết ra cùng quy tắc "nhìn, so, đi" ấy. Ngay tại chỗ này hệ số của nó là $0$. Nếu các độ dốc thay đổi liên tục thì trong một hình tròn nào đó, có thể nhỏ, hệ số vẫn không quá $\frac12$. Phần còn lại là việc của nguyên lý ánh xạ co: mỗi bộ số gần bộ cũ ứng với đúng một chỗ gần chỗ cũ.
 
 Đó là **định lý hàm ngược**, và đây cũng là lý do mà câu chuyện đầu còn nợ ta. Một cái bảng tại một tảng đá quyết định được quanh tảng đá ấy có đường về hay không. Về cả bãi đá thì nó không nói gì.
 

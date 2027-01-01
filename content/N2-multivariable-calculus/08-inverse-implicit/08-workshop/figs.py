@@ -15,11 +15,11 @@ TEXT = {
                 'Two pictures of a curve with a mirror across it. Left the image makes a corner, right it does not',
                 'Height lines round the summit, and a straight path that passes the summit on one side']),
     'vi': dict(
-        semi='; ', strip='dải giấy khi mở ra', ruler='thước', pin='kim', crease='nếp gấp', on='chỗ trên dải giấy', at='chỗ trên thước', moor='vùng đồi', two='hai con số',
-        pole='cột', hat='mũ', snail='ốc sên', mirror='gương', breaks='đường cong bị gãy', good='không gãy chỗ nào', summit='đỉnh', hut='nhà gỗ', path='đường đi', axes=('đông', 'bắc'),
+        semi='; ', strip='dải giấy khi mở ra', ruler='thước', pin='kim', crease='nếp gấp', on='chỗ trên dải giấy', at='chỗ trên thước', moor='bãi đá', two='hai con số',
+        pole='cọc', hat='mũ', snail='ốc sên', mirror='gương', breaks='đường cong bị gãy', good='không gãy chỗ nào', summit='đỉnh', hut='nhà gỗ', path='đường đi', axes=('đông', 'bắc'),
         titles=['Một dải giấy có nếp gấp ở 10 và 14, và dải giấy đã gấp thành ba lớp trên cây thước, với một cây kim ở 8',
                 'Một đường đi lên đến 10, xuống 6 rồi lên 16. Đường đứt nét ở mức 8 gặp nó ba lần',
-                'Bên trái mười sáu vòng nhỏ trên đường tròn quanh cột, bên phải tám điểm đánh số trên đường tròn quanh số 0',
+                'Bên trái mười sáu vòng nhỏ trên đường tròn quanh cọc, bên phải tám điểm đánh số trên đường tròn quanh số 0',
                 'Hai hình vẽ một đường cong có tấm gương đặt ngang qua. Bên trái ảnh trong gương tạo thành góc, bên phải thì không',
                 'Các đường mức quanh đỉnh, và một đường đi thẳng lướt qua một bên đỉnh']),
 }

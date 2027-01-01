@@ -115,7 +115,7 @@ Tất cả những hướng chẳng tốn gì ấy làm thành một mặt phẳ
 
 Oliver ra tận chỗ mà xem. Đôi ủng của cậu đứng giữa vũng nước, và mỗi chiếc lại đựng một vũng riêng.
 
-Bữa tối có trứng, nhưng tủ thức ăn đã khóa. "Chìa khóa nằm dưới sàn," Sevlumma nói, rồi đọc trong cuốn sổ của nhà gỗ: "Từ góc bếp lò đến đó là hai bước dài theo đường thẳng. Còn số bước về đông nhân với số bước về bắc thì bằng một." Đó là hai quy tắc, và mỗi quy tắc là một đường trên sàn nhà. Chúng cắt nhau ở đâu thì phải cạy sàn ở đó. Chỗ ấy có những con số nào?
+Bữa tối có trứng, nhưng tủ thức ăn đã khóa. "Chìa khóa nằm dưới sàn," Sevlumma nói, rồi đọc trong cuốn sách của nhà gỗ: "Từ góc bếp lò đến đó là hai bước dài theo đường thẳng. Còn số bước về đông nhân với số bước về bắc thì bằng một." Đó là hai quy tắc, và mỗi quy tắc là một đường trên sàn nhà. Chúng cắt nhau ở đâu thì phải cạy sàn ở đó. Chỗ ấy có những con số nào?
 
 ## Bí mật toán học
 

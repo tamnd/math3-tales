@@ -43,14 +43,14 @@ Giờ hãy vò một tấm bản đồ thật, ép cho phẳng rồi châm kim. 
 
 ### Thí nghiệm thứ hai: hãy đi theo tôi
 
-Thí nghiệm này cần vùng đồi của truyện thứ nhất. Một chỗ cách cột $x$ về đông và $y$ về bắc, tính bằng trăm bước, có hai con số $x^2-y^2$ và $2xy$. Alice ngồi ở tảng đá có mũ $(1;\ 0{,}5)$, hai con số ở đó là $0{,}75$ và $1$. Con ốc sên của Oliver ở $(-1;\ -0{,}5)$, và chỗ ấy cũng có đúng hai con số này.
+Thí nghiệm này cần bãi đá của truyện thứ nhất. Một chỗ cách cọc $x$ về đông và $y$ về bắc, tính bằng trăm bước, có hai con số $x^2-y^2$ và $2xy$. Alice ngồi ở tảng đá có mũ $(1;\ 0{,}5)$, hai con số ở đó là $0{,}75$ và $1$. Con ốc sên của Oliver ở $(-1;\ -0{,}5)$, và chỗ ấy cũng có đúng hai con số này.
 
 Bây giờ có người thay đổi hai con số một chút, và Alice đi đến chỗ có hai con số mới. Có hai chỗ như vậy, lần nào cô cũng chọn chỗ gần hơn. Rồi hai con số lại thay đổi, và cứ thế. Cô không hề nhảy.
 
 Nhiệm vụ là: *dắt hai con số đi một vòng rồi trở về $0{,}75$ và $1$, sao cho Alice tới được chỗ con ốc sên.* Bạn có nghĩ là làm được không? Nếu chẳng có gì nhảy cả, thì khi các con số về nhà, Alice chẳng phải cũng về nhà sao?
 
 ::: {.play #follow-me}
-![Hình 3. Bên trái là vùng đồi với cái cột ở giữa, tảng đá có mũ, con ốc sên và Alice. Bên phải là hai con số, vẽ thành một điểm. Điểm ấy có tám trạm trên một đường tròn, và ứng với mỗi trạm là hai chỗ trên vùng đồi, vẽ thành vòng nhỏ.](figs/03-vi.svg)
+![Hình 3. Bên trái là bãi đá với cây cọc ở giữa, tảng đá có mũ, con ốc sên và Alice. Bên phải là hai con số, vẽ thành một điểm. Điểm ấy có tám trạm trên một đường tròn, và ứng với mỗi trạm là hai chỗ trên bãi đá, vẽ thành vòng nhỏ.](figs/03-vi.svg)
 
 Làm trên giấy: tám trạm bên phải được đánh số. Hãy bắt đầu từ tảng đá có mũ. Với trạm 1, hãy nhìn hai vòng nhỏ mang số 1, đánh dấu vòng gần Alice hơn, rồi từ đó đi tiếp sang trạm 2. Sau trạm 7 lại đến trạm 0, tức là hai con số ban đầu. Bây giờ cô ấy đứng ở đâu? Sau đó hãy tự chọn một vòng khác. Nếu hai con số ở khoảng cách $r$ và góc $\alpha$, tính từ hướng đông, thì hai chỗ tương ứng ở khoảng cách $\sqrt r$ và ở các góc $\frac\alpha2$ và $\frac\alpha2+180^\circ$.
 :::
@@ -83,7 +83,7 @@ Cuối cùng hãy vẽ một hình số tám thật to và đặt gương lên c
 
 ## Câu đố
 
-1. Trên vùng đồi có người hô hai con số $3$ và $4$. Người ấy có thể ở hai chỗ nào? Người ấy nói thêm rằng mình nghe thấy tiếng con ốc sên thở. Vậy là chỗ nào?
+1. Trên bãi đá có người hô hai con số $3$ và $4$. Người ấy có thể ở hai chỗ nào? Người ấy nói thêm rằng mình nghe thấy tiếng con ốc sên thở. Vậy là chỗ nào?
 2. Một dải giấy gấp bị châm kim một lần, đâu đó giữa hai đầu của nó. Nó có bốn lỗ. Bạn biết gì về cây kim?
 3. Một bản sao thu nhỏ còn ba phần tư của tấm bản đồ được đặt tùy ý lên chính tấm bản đồ ấy, vốn có đường chéo dài $60$ cm. Hãy chỉ vào một chỗ bất kỳ, tìm chỗ ấy trên bản sao, rồi chỉ vào chỗ nằm ngay dưới nó, cứ thế mãi. Sau bao nhiêu bước thì chắc chắn bạn cách điểm nằm trên chính nó không quá $1$ mm?
 4. Ở một tảng đá, hai con số là $5$ và $2$, bảng độ dốc tại đó có các hàng $(3;\ 1)$ và $(2;\ 1)$. Có người ở gần tảng đá này hô $5{,}1$ và $2{,}1$. Trước hết bạn nhìn về hướng nào để tìm?
@@ -104,7 +104,7 @@ Cuối cùng hãy vẽ một hình số tám thật to và đặt gương lên c
 7. Mũi tên là $(3x^2-3;\ 2y)$, và nó bằng $0$ tại $(1;\ 0)$ và $(-1;\ 0)$. Độ cao ở đó là $-2$ và $2$. Tại $(1;\ 0)$ có một chỗ trũng, và đường mức ở đó có một điểm đơn độc. Tại $(-1;\ 0)$ có một cái đèo, và ở đó đường mức của độ cao $2$ tự cắt mình.
 8. Do tính đối xứng, hai phần của bước bằng nhau, và $4h-h=-2$. Ta tới $(\frac43;\ \frac43)$, rồi $(\frac{16}{15};\ \frac{16}{15})$, và cứ thế tiến về $(1;\ 1)$. Tại $(\frac12;\ \frac12)$, bảng có các hàng $(1;\ -1)$ và $(-1;\ 1)$, định thức bằng $0$.
 
-*Hãy đi theo tôi.* Nếu hai con số đi một vòng quanh $0$ thì Alice tới chỗ con ốc sên, vì góc của cô bằng nửa góc của hai con số. Thêm một vòng nữa thì cô về nhà. Vòng nào không đi quanh $0$ thì đưa cô về nhà, dù vòng ấy lớn đến đâu. Còn nếu hai con số đi đúng qua $0$ thì Alice đứng ở chân cột, và ở đó không ai nói được lối nào trong hai lối là của cô.
+*Hãy đi theo tôi.* Nếu hai con số đi một vòng quanh $0$ thì Alice tới chỗ con ốc sên, vì góc của cô bằng nửa góc của hai con số. Thêm một vòng nữa thì cô về nhà. Vòng nào không đi quanh $0$ thì đưa cô về nhà, dù vòng ấy lớn đến đâu. Còn nếu hai con số đi đúng qua $0$ thì Alice đứng ở chân cọc, và ở đó không ai nói được lối nào trong hai lối là của cô.
 :::
 
 ## Sổ tay của cả chương

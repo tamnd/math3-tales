@@ -71,7 +71,7 @@ Oliver asked what happens if somebody shouts from beside the snail. His rock on 
 
 ## Any rule, any rock
 
-We have used very little of what is special about Sevlumma's numbers. Take any rule that makes $n$ numbers out of $n$ numbers, and a place where the determinant of the table of slopes is not $0$. There the table can be turned round, and the same rule "look, compare, go" can be written down. At the place itself its factor is $0$. If the slopes change continuously, then the factor is still at most $\frac12$ in some disc, perhaps a small one. Then the contraction principle does the rest: each pair of numbers near the old ones belongs to exactly one place near the old place.
+We have used very little of what is special about Sevlumma's numbers. Take any rule that makes $n$ numbers out of $n$ numbers, and a place where the determinant of the table of slopes is not $0$. There the table can be turned round, and the same rule "look, compare, go" can be written down. At the place itself its factor is $0$. If the slopes change continuously, then the factor is still at most $\frac12$ in some disc, perhaps a small one. Then the contraction principle does the rest: each list of numbers near the old one belongs to exactly one place near the old place.
 
 This is the **inverse function theorem**, and here is the reason which the first tale owed us. One table at one rock decides whether there is a way back near this rock. It says nothing about the whole moor.
 
