@@ -76,14 +76,14 @@ TEXT = {
                t1='A sheet with seven rows of seven boxes hangs on the stable door. At the end of the third row is a chick, after the fourth a duck, after the seventh a flag. The donkey looks at it',
                t2='The first four rows of the sheet, with a chick at the end of the third row and a duck at the end of the fourth',
                t3='A page of a notebook: 5 times 7 is 35, 6 times 7 is 42, then a yellow stain, and below it 8 times 7 is 56',
-               t4='Alice stands beside eight bundles, each with seven carrots', t5='The sheet with five green rows and two yellow rows. 5 times 7 is 35, 2 times 7 is 14, 7 times 7 is 49',
+               t4='Alice stands beside eight bundles, each with seven carrots', t5="The sheet with five green rows and two yellow rows, and Alice's arm lies between them. 5 times 7 is 35, 2 times 7 is 14, 7 times 7 is 49",
                t6='All boxes of the sheet have a cross. The donkey stands in front of the last bundle of seven carrots, and Quin is beside it',
                t7='Seven rows of boxes, and a blue book covers the last row'),
     'vi': dict(lines=['7 × 5 = 35', '7 × 6 = 42', '7 × 7 = 49', '7 × 8 = 56'], two='7 × 2 = 14',
                t1='Tờ giấy có bảy hàng, mỗi hàng bảy ô, treo trên cửa chuồng lừa. Cuối hàng thứ ba có gà con, cuối hàng thứ tư có vịt, cuối hàng thứ bảy có lá cờ. Con lừa đứng nhìn',
                t2='Bốn hàng đầu của tờ lịch, cuối hàng thứ ba có gà con, cuối hàng thứ tư có vịt',
                t3='Một trang vở: 7 nhân 5 bằng 35, 7 nhân 6 bằng 42, rồi một vết vàng, bên dưới là 7 nhân 8 bằng 56',
-               t4='Alice đứng cạnh tám bó cà rốt, mỗi bó bảy củ', t5='Tờ lịch có năm hàng xanh và hai hàng vàng. 7 nhân 5 bằng 35, 7 nhân 2 bằng 14, 7 nhân 7 bằng 49',
+               t4='Alice đứng cạnh tám bó cà rốt, mỗi bó bảy củ', t5='Tờ lịch có năm hàng xanh và hai hàng vàng, cánh tay Alice đặt ở giữa. 7 nhân 5 bằng 35, 7 nhân 2 bằng 14, 7 nhân 7 bằng 49',
                t6='Ô nào trên tờ lịch cũng có dấu chéo. Con lừa đứng trước bó cà rốt cuối cùng có bảy củ, bác Quin đứng bên cạnh',
                t7='Bảy hàng ô vuông, quyển sách xanh che mất hàng cuối'),
 }
@@ -129,7 +129,15 @@ def draw(lang, t, num):
         a, b = 32 + first * size + 4, 32 + last * size - 4
         s.path(f'M378 {a} H390 V{b} H378 M390 {(a + b) / 2} H404', stroke=INK, width=3.4, opacity=0)
         label(s, 496, (a + b) / 2, words, 26, 176)
-    label(s, 590, 214, t['lines'][2], 30, 196)
+    s.arrow(540, 166, 556, 190, INK, 3)
+    s.arrow(540, 272, 556, 244, INK, 3)
+    label(s, 574, 217, t['lines'][2], 30, 196)
+    cut = 32 + KNOWN * size                                        # Alice's arm, just below the fifth row
+    s.path(f'M262 {cut - 4} q10 -20 20 -17 q7 3 -2 20 Z', fill=kit.SKIN, stroke=DARK, width=2, opacity=1)
+    s.path(f'M238 {cut - 9} H300 q9 1 8 5 q9 1 7 6 q5 5 -5 7 q0 6 -12 5 H238 Z', fill=kit.SKIN, stroke=DARK, width=2, opacity=1)
+    s.path(f'M308 {cut - 4} H284 M314 {cut + 2} H286 M310 {cut + 9} H284', stroke=DARK, width=1.4, opacity=0)
+    s.path(f'M-10 {cut - 15} Q120 {cut - 17} 236 {cut - 13} V{cut + 18} Q110 {cut + 26} -10 {cut + 42} Z', fill='#d9a41c', stroke=DARK, width=2.2, opacity=1)
+    s.rect(232, cut - 15, 14, 35, '#f2d27a', DARK, 2, r=4)
     s.save('05', lang, t['t5'])
 
     s = Sheet(700, 390)

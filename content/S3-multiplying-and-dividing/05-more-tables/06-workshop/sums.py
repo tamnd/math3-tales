@@ -55,6 +55,10 @@ if __name__ == '__main__':
     fields = [n for row in BOARD for n in row if n]
     assert len(fields) == len(set(fields)) == 23 and set(fields) == {a * b for a in FACTORS for b in FACTORS}
     assert all(sum(BOARD[r][c] == 0 for r, c in line) < 2 for line in lines())   # no line has both china eggs
+    moves = [(3, 9), (3, 4), (3, 6), (3, 8), (2, 8), (6, 8)]                 # picture 3: bean and button in turn, and only one arrow moves each time
+    assert all((set(a) & set(b)) and a != b for a, b in zip(moves, moves[1:], strict=False)) and [a * b for a, b in moves] == [27, 12, 18, 24, 16, 48]
+    spots = [{(r, c) for r, row in enumerate(BOARD) for c, n in enumerate(row) if n in [a * b for a, b in moves[k:5:2]] or not n} for k in (0, 1)]
+    assert not any(set(line) <= spot for line in lines() for spot in spots)  # nobody has won yet
     rng = random.Random(5)
     games = [play(rng) for _ in range(300)]
     assert max(turns for _, turns in games) <= 23 and {winner for winner, _ in games} >= {0, 1}     # each game ends, and 12 beans are enough
