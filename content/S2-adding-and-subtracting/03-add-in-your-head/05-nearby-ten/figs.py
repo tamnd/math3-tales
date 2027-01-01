@@ -4,11 +4,11 @@ from pathlib import Path
 
 import kit
 from landing import duck
-from lane import BLUE, INK, RUST, WOOD, apple, open_line, ten_basket
+from lane import BLUE, DARK, INK, RUST, WOOD, apple, open_line, ten_basket
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from orchard import grass, grove, hops, peg, plate, table_top, tag  # noqa: E402
+from orchard import bow, child, grass, grove, hops, on_mark, plate, table_top, tag  # noqa: E402
 
 HAD, WANTED, GIVEN = 52, 19, 20
 assert divmod(HAD, 10) == (5, 2) and HAD - GIVEN == 32 and GIVEN - WANTED == 1
@@ -22,12 +22,12 @@ TREES = ((60, .95), (640, 1.0))
 TEXT = {
     'en': dict(first='Professor Abel with a fishing rod, five small baskets with ten apples each and two single apples; Oliver and Alice stand beside them', two='Two small baskets with ten apples each stand beside the professor; three small baskets and two single apples stand beside Oliver',
                more='The professor has his two full small baskets, and Alice holds out one more apple to him', home='An apple rolls from the professor to Oliver, and in one of his small baskets there is now a free place',
-               line='The line in the dust: from 52 a hop of 20 to the left, and then a hop of 1 to the right, with a question mark under it', fish='Professor Abel stands at the water with a fishing rod, and a red apple hangs on the hook',
-               table='Three plates with ten clothes pegs each and four single pegs; a toy duck waits beside an empty plate'),
+               line='The line in the dust: from 52 a hop of 20 to the left, and then a hop of 1 to the right, and there Oliver stands; under his mark lies a card with a question mark', fish='Professor Abel sits in a boat with a fishing rod, and a red apple hangs on the hook; two small baskets with ten and with eight apples stand in the boat; Oliver, Alice and the cat watch from the shore',
+               table='Three plates with ten bottle tops each and four single bottle tops; a toy duck waits beside an empty plate'),
     'vi': dict(first='Ông Abel cầm cần câu, năm giỏ nhỏ, mỗi giỏ mười quả táo, và hai quả táo lẻ; Oliver và Alice đứng bên cạnh', two='Bên ông Abel có hai giỏ nhỏ, mỗi giỏ mười quả táo; bên Oliver có ba giỏ nhỏ và hai quả lẻ',
                more='Ông Abel đã có hai giỏ nhỏ đầy, Alice lại chìa thêm một quả nữa cho ông', home='Một quả táo lăn từ chỗ ông Abel về phía Oliver, trong một giỏ của ông bây giờ có một chỗ trống',
-               line='Đường kẻ trên đất: từ 52 nhảy lùi 20 sang trái, rồi nhảy tới 1 sang phải, ở dưới có dấu hỏi', fish='Ông Abel đứng câu bên bờ nước, lưỡi câu móc một quả táo đỏ',
-               table='Ba cái đĩa, mỗi đĩa mười cái kẹp quần áo, và bốn cái kẹp lẻ; con vịt đồ chơi đợi bên một cái đĩa không'),
+               line='Đường kẻ trên đất: từ 52 nhảy lùi 20 sang trái, rồi nhảy tới 1 sang phải, Oliver đứng ở đó; ngay dưới vạch có tấm thẻ ghi dấu hỏi', fish='Ông Abel ngồi câu trên thuyền, lưỡi câu móc một quả táo đỏ; trên thuyền có hai giỏ nhỏ đựng mười quả và tám quả táo; Oliver, Alice và con mèo đứng xem trên bờ',
+               table='Ba cái đĩa, mỗi đĩa mười cái nắp chai, và bốn cái nắp chai lẻ; con vịt đồ chơi đợi bên một cái đĩa không'),
 }
 
 
@@ -36,6 +36,12 @@ def fishing_rod(s, x1, y1, x2, y2, drop, end=None):
     s.line(x2, y2, x2, drop, INK, 1.8)
     if end:
         s.add(end)
+
+
+def cap(x, y, r=12):
+    """A bottle top from above."""
+    return (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#5f8fc9" stroke="#2b4f7f" stroke-width="2"/>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * .6:.1f}" fill="#8fb5e0" stroke="none"/>')
 
 
 def sides(s, left, loose):
@@ -64,39 +70,43 @@ def draw(lang, t, num):
 
     s = Sheet(700, 264)
     sides(s, (10, 10), 2)
-    s.add(kit.person('oliver', 332, 236, 1.35, -1, 20))
+    s.add(child('oliver', 332, 236, 1.35, -1, 20))
     s.save('02', lang, t['two'])
 
     s = Sheet(700, 264)
     sides(s, (10, 10), 1)
-    s.add(kit.person('alice', 346, 236, 1.35, -1, 10), apple(296, 158, 1.3))
+    s.add(child('alice', 346, 236, 1.35, -1, 10, 'flat'), apple(296, 158, 1.3))
     s.save('03', lang, t['more'])
 
     s = Sheet(700, 290)
     sides(s, (10, 9), 2)
-    s.path('M196 232 Q230 262 290 258', stroke=RUST, width=3.6, opacity=0, extra='stroke-linecap="round" stroke-dasharray="1 8"')
-    s.poly([(322, 258), (302, 248), (302, 268)], fill=RUST)
-    s.add(kit.person('oliver', 350, 222, 1.35, -1, -20), apple(276, 256, 1.3))
+    bow(s, (222, 232), (236, 260), (276, 259), RUST, 4, 17)
+    s.add(child('oliver', 356, 250, 1.35, -1, -20, 'flat'), apple(298, 256, 1.3))
     s.save('04', lang, t['home'])
 
-    s = Sheet(700, 320)
+    s = Sheet(700, 350)
     grove(s, 110, TREES)
-    at = open_line(s, 60, 225, 560, 31, 53, {52: 52, 32: '', 33: ''}, 30)
+    at = open_line(s, 60, 225, 580, 29, 52.4, {52: 52, 32: '', 33: ''}, 30)
+    s.add(on_mark('oliver', at(33), 225, 1.1, 1, -88))
     hops(s, at, [52, 32], 225, BLUE)
     hops(s, at, [32, 33], 225, RUST, under=True, height=18)
-    tag(s, at(33) + 52, 266, '?', 32)
-    s.add(kit.cat(300, 300, 1.0, '#26241f', 1), kit.person('oliver', 655, 218, 1.2, -1))
+    s.line(at(33), 236, at(33), 284, DARK, 2.4, '3 6')
+    tag(s, at(33), 306, '?', 32)
+    s.add(child('alice', 520, 342, .98, -1, None, 'flat'), kit.cat(420, 334, 1.0, '#26241f', -1))
     s.save('05', lang, t['line'])
 
     s = Sheet(700, 360)
-    grove(s, 120, ((80, 1.0), (250, .8)))
-    s.path('M330 360 Q350 250 470 226 T700 208 V360 Z', fill='#a9d3e6')
-    for x, y in ((450, 300), (600, 262), (560, 335), (650, 320)):
-        s.path(f'M{x - 20} {y} q10 -7 20 0 t20 0', stroke='#5f9fbd', width=3, opacity=0, extra='stroke-linecap="round"')
-    s.add(kit.person('abel', 290, 330, 1.5, 1, 30), kit.cat(214, 336, 1.1, '#26241f', 1))
-    fishing_rod(s, 318, 164, 520, 92, 236, apple(520, 250, 1.3))
+    grove(s, 120, ((70, 1.0), (215, .8)))
+    s.path('M236 360 Q262 262 380 222 T700 196 V360 Z', fill='#a9d3e6')
+    s.add(kit.person('abel', 604, 322, 1.4, -1, 25))
     for i in range(2):
-        s.add(ten_basket(90, 260 + 56 * i, .66, (10, 8)[i]))
+        s.add(ten_basket(430 + 104 * i, 224, .62, (10, 8)[i]))
+    s.path('M352 244 H688 Q676 322 626 326 H424 Q374 322 352 244 Z', fill='#b5713a', stroke=DARK, width=4, opacity=1)
+    s.path('M364 268 H682 M380 294 H668', stroke=DARK, width=2.6, opacity=0)
+    for x, y in ((300, 318), (330, 344), (560, 346), (668, 344), (450, 344)):
+        s.path(f'M{x - 20} {y} q10 -7 20 0 t20 0', stroke='#5f9fbd', width=3, opacity=0, extra='stroke-linecap="round"')
+    s.add(child('oliver', 52, 322, 1.2, 1, None, 'flat'), child('alice', 128, 326, 1.2, 1, 20, 'oh'), kit.cat(196, 340, 1.0, '#26241f', 1))
+    fishing_rod(s, 562, 170, 312, 84, 262, apple(312, 276, 1.3))
     s.save('06', lang, t['fish'])
 
     s = Sheet(700, 310)
@@ -105,9 +115,9 @@ def draw(lang, t, num):
         x = 96 + 156 * i
         s.add(plate(x, 92, 74))
         for j in range(10):
-            s.add(peg(x - 32 + 16 * (j % 5), 74 + 38 * (j // 5), .66))
+            s.add(cap(x - 42 + 21 * (j % 5), 81 + 23 * (j // 5), 9.6))
     for i in range(4):
-        s.add(peg(60 + 30 * i, 230, .95))
+        s.add(cap(60 + 32 * i, 234))
     s.add(plate(500, 236, 66), duck(618, 250, 1.4, -1, '#f2c230'))
     s.save('07', lang, t['table'])
 
