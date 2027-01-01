@@ -35,7 +35,7 @@ The question of the chapter: what does a walk round a field know about its insid
 | 13.5 | Clockwise gives the negative area, and a fence that crosses itself can give 0 | The formula always gives the area | The bow tie |
 | 13.5 | A wheel that rolls square to an arm and slides along it notes area divided by the length of the arm | An instrument must see the inside | The wheel on the arm |
 | 13.6 Flux | Along the fence: circulation. Across the fence: flux, outward is plus | The two farmers must find the same number | Alice counts along and Oliver across |
-| 13.6 | The scalar curl at a place is the circulation round a small square, divided by its area | Only a wind that goes in circles turns things | The wind $(y,0)$ turns the small wheel |
+| 13.6 | The scalar curl at a place is the circulation round a small square, divided by its area | Only a wind that goes in circles turns things | The wind $(y,0)$ turns a cross of two straws |
 | 13.6 | Flux form: $\oint P\,dy-Q\,dx=\iint(P_x+Q_y)\,dA$. It is the first law for the wind turned by a right angle | A new law needs a new proof | The flag is turned by a right angle |
 | 13.6 | The divergence at a place: what goes out of a small square, divided by its area | A strong wind has a large divergence | The wind $(x,y)$ gives 2 |
 | 13.6 | Curl and divergence do not depend on each other | No turn means no wind | A table with four winds |
@@ -49,7 +49,7 @@ The question of the chapter: what does a walk round a field know about its insid
 | 13.3 | Two walkers at one hedge | Each says that the other one goes backwards | How crooked may a fence be? |
 | 13.4 | A great-grandfather who walked round each puddle | A goat that looks equally satisfied on both sides | Can the walker also find the size of the field? |
 | 13.5 | The rent for a field where nobody may walk | A boot that slides sideways on wet grass gives the idea | The wind also goes across the fence. What does that count? |
-| 13.6 | Two questions about cut hay | A wind that goes straight and turns the wheel | Try it with two books and a lid |
+| 13.6 | Two questions about cut hay | A wind that goes straight and turns a straw cross | Try it with two books and a lid |
 | Workshop | An evening at the kitchen table of the farm | The lid between two books | How does one measure a cloth that is bent? |
 
 ## Facts that stay the same
