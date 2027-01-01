@@ -20,4 +20,7 @@ if __name__ == '__main__':
     assert 18 // 3 == 6 and 4 * 5 == 20 and 28 // 7 == 4
     assert sorted((7 // 1, 0 // 7, 7 // 7)) == [0, 1, 7]
     assert 12 // 4 + 1 == 12 // 3 == 4 and 0 * 5 == 0 * 8 == 0
-    assert 13 % 4 and 5 * 5 == 25
+    assert 13 % 4 and max(a * b for a in range(1, 7) for b in range(1, 7)) == 36
+    for a in range(1, 7):                       # the back of a card: four facts, or two for equal numbers
+        for b in range(1, 7):
+            assert len({(a, b, '*'), (b, a, '*'), (a * b, a, '/'), (a * b, b, '/')}) == (2 if a == b else 4)

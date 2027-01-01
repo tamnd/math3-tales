@@ -28,6 +28,14 @@ def child(i, x, y, k=1.0, look=-1):
     return gosling(x, y, k, look) + f'<g transform="translate({x} {y}) scale({k * look} {k})">{mark}</g>'
 
 
+def sleeper(x, y, k=1.0):
+    """The smallest gosling, asleep: it lies on the ground, its head is down, its eye is closed."""
+    return (f'<g transform="translate({x} {y}) scale({-k} {k})" stroke="{INK}" stroke-width="2" {FEATHER}><path d="M-30 -12 Q-22 -28 -2 -28 Q20 -28 24 -12 Q20 0 -4 0 Q-26 0 -30 -12 Z" fill="#f3d867"/>'
+            f'<path d="M-24 -13 Q-10 -24 8 -18 Q4 -5 -8 -5 Q-18 -6 -24 -13 Z" fill="#b6a561" stroke="none"/><path d="M35 -10 L46 -5 L34 -2 Z" fill="#e58a2e"/><circle cx="24" cy="-12" r="13" fill="#f3d867"/>'
+            '<path d="M22 -13 q5 5 9 0" fill="none"/></g>'
+            f'<path d="M{x - 30 * k:.0f} {y - 36 * k:.0f} h9 l-9 10 h9 M{x - 46 * k:.0f} {y - 58 * k:.0f} h13 l-13 14 h13" fill="none" stroke="#35506b" stroke-width="2.8" {FEATHER}/>')
+
+
 def above(x, y, w, h, turn=0):
     """The goose from above on her tray, with both wings spread: w x h, her middle at (x, y). Her head is at the top before the turn."""
     a, b = w / 2, h / 2
@@ -78,14 +86,16 @@ def sign(s, kind, x, y, k=1.0):
 
 
 TEXT = {
-    'en': dict(d='÷', back=('6 × 3 = 18', '3 × 6 = 18', '18 ÷ 3 = 6'), plates='Professor Abel and Oliver stand behind a table with two plates of cherries, and the goose has her neck out', two='Twelve eggs in a heap, and below them three empty baskets beside one basket with three eggs',
+    'en': dict(d='÷', back=('6 × 3 = 18', '3 × 6 = 18', '18 ÷ 3 = 6'), plates='Professor Abel and Oliver stand behind a table with two plates of cherries, and the goose has her neck out', two='Twelve eggs in a heap, and below them three empty baskets beside one empty basket in which three places are marked',
                card='The front of a card with 18, 3 and 6 in its corners, and its back with three facts and an empty line', thumb='A card with three corners. A thumb covers the upper corner, and below stand 5 and 6',
                leaves='Four goslings with six, two, four and four leaves', notes='Twelve eggs, three baskets, and three notes with the sun, the moon and the star', orders='Sun: four baskets with six eggs each. Moon: six baskets with four eggs each',
-               tray='The goose sits across a tray. One row of six nests is free, and the label says 30', ink='Three cards with three corners, each with a spot of ink on one corner', four='Four notes on a string: 7 ÷ 1, 0 ÷ 7, 7 ÷ 0 and 7 ÷ 7', door='Thirteen eggs and four empty plates on a table'),
-    'vi': dict(d=':', back=('3 × 6 = 18', '6 × 3 = 18', '18 : 3 = 6'), plates='Giáo sư Abel và Oliver đứng sau chiếc bàn có hai đĩa anh đào, cô ngỗng vươn cổ', two='Một đống mười hai quả trứng, bên dưới là ba chiếc giỏ trống và một chiếc giỏ có ba quả trứng',
+               tray='The goose sits on a tray with her wings spread. One row of six nests is free, and the label says 30', ink='Three cards with three corners, each with a spot of ink on one corner', four='Four notes on a string: 7 ÷ 1, 0 ÷ 7, 7 ÷ 0 and 7 ÷ 7', sleeper='Four goslings with three leaves each. The smallest one lies fast asleep',
+               door='Thirteen boiled eggs and four empty plates on a table'),
+    'vi': dict(d=':', back=('3 × 6 = 18', '6 × 3 = 18', '18 : 3 = 6'), plates='Giáo sư Abel và Oliver đứng sau chiếc bàn có hai đĩa anh đào, cô ngỗng vươn cổ', two='Một đống mười hai quả trứng, bên dưới là ba chiếc giỏ trống và một chiếc giỏ trống có vẽ sẵn chỗ cho ba quả',
                card='Mặt trước tấm thẻ có 18, 3 và 6 ở ba góc, mặt sau có ba phép tính và một dòng trống', thumb='Một tấm thẻ ba góc. Ngón tay cái che góc trên, hai góc dưới là 5 và 6',
                leaves='Bốn chú ngỗng con có sáu lá, hai lá, bốn lá và bốn lá', notes='Mười hai quả trứng, ba chiếc giỏ và ba mẩu giấy có hình mặt trời, mặt trăng, ngôi sao', orders='Mặt trời: bốn giỏ, mỗi giỏ sáu quả trứng. Mặt trăng: sáu giỏ, mỗi giỏ bốn quả trứng',
-               tray='Cô ngỗng ngồi xoay ngang trên chiếc khay. Chỉ hở một hàng sáu ổ, nhãn ghi 30', ink='Ba tấm thẻ ba góc, mỗi tấm bị một vết mực che mất một góc', four='Bốn mẩu giấy kẹp trên dây: 7 : 1, 0 : 7, 7 : 0 và 7 : 7', door='Mười ba quả trứng và bốn chiếc đĩa trống trên bàn'),
+               tray='Cô ngỗng ngồi trên chiếc khay, xòe cánh che gần hết. Chỉ hở một hàng sáu ổ, nhãn ghi 30', ink='Ba tấm thẻ ba góc, mỗi tấm bị một vết mực che mất một góc', four='Bốn mẩu giấy kẹp trên dây: 7 : 1, 0 : 7, 7 : 0 và 7 : 7', sleeper='Bốn chú ngỗng con, trước mặt mỗi chú có ba lá. Ngỗng út nằm ngủ say',
+               door='Mười ba quả trứng luộc và bốn chiếc đĩa trống trên bàn'),
 }
 
 
@@ -115,7 +125,9 @@ def draw(lang, t, num):
     for i, ribbon in enumerate(list(RIBBONS)[:3]):
         s.add(basket(86 + 112 * i, 360, ribbon, 0, .98))
     s.line(412, 220, 412, 372, DARK, 2.4)
-    s.add(basket(530, 360, 'green', 3, .98))
+    s.add(basket(530, 360, 'green', 0, .98))
+    for a, b in ((-24, 2), (0, 5), (24, 2)):     # three marked places, so that there are twelve eggs and no more
+        s.add(f'<ellipse cx="{530 + a}" cy="{311 + b}" rx="9" ry="12" fill="none" stroke="{CREAM}" stroke-width="2.4" stroke-dasharray="4 3.4"/>')
     s.save('02', lang, t['two'])
 
     # 3: the front and the back of a card
@@ -166,12 +178,12 @@ def draw(lang, t, num):
     cloth(s)
     names = list(RIBBONS)
     for i in range(4):
-        s.add(basket(96 + 138 * (i % 2), 168 + 130 * (i // 2), names[i], 6, 1))
+        s.add(basket(96 + 134 * (i % 2), 168 + 130 * (i // 2), names[i], 6, .94))
     for i in range(6):
-        s.add(basket(404 + 108 * (i % 3), 168 + 130 * (i // 3), names[i], 4, 1))
-    s.line(322, 30, 322, 410, DARK, 2.4)
-    sign(s, 'sun', 165, 370, 1.3)
-    sign(s, 'moon', 512, 370, 1.3)
+        s.add(basket(392 + 116 * (i % 3), 168 + 130 * (i // 3), names[i], 4, .94))
+    s.line(310, 30, 310, 410, DARK, 2.4)
+    sign(s, 'sun', 163, 370, 1.3)
+    sign(s, 'moon', 508, 370, 1.3)
     s.save('07', lang, t['orders'])
 
     # 8: puzzle 4
@@ -203,7 +215,17 @@ def draw(lang, t, num):
         s.rect(x - 6, 54, 12, 42, '#e0b878', DARK, 2, r=3)
     s.save('10', lang, t['four'])
 
-    # 11: the next door
+    # 11: puzzle 7
+    s = Sheet(700, 300)
+    hall(s, 130, posts=(24,), behind=False)
+    for i in range(4):
+        x = 130 + 145 * i
+        s.add(child(i, x, 160, 1.15) if i < 3 else sleeper(x, 160, 1.05))
+        for j in range(3):
+            s.add(leaf(x - 24 + 48 * (j % 2), 206 + 48 * (j // 2), 1, (-7, 9, 5)[j]))
+    s.save('11', lang, t['sleeper'])
+
+    # 12: the next door
     s = Sheet(700, 330)
     cloth(s)
     for i in range(13):
@@ -212,7 +234,7 @@ def draw(lang, t, num):
     for i in range(4):
         x = 104 + 164 * i
         s.add(f'<ellipse cx="{x}" cy="240" rx="70" ry="48" fill="#fff" stroke="#7d8790" stroke-width="2.4"/><ellipse cx="{x}" cy="240" rx="52" ry="34" fill="#f1f4f5" stroke="#cfd6d9" stroke-width="1.6"/>')
-    s.save('11', lang, t['door'])
+    s.save('12', lang, t['door'])
 
 
 if __name__ == '__main__':

@@ -30,11 +30,11 @@ Each tale has its own machine: two attempts and then the rounds (6.1), a note th
 - 6.2: the heap and the hooks; the note 6 ÷ 18; eighteen things in a row; the note above the real things; the note 18 ÷ 6 above the same things; three in each; the line 18 ÷ 6 = 3 and six threes back in the straw; home.
 - 6.3: two tables with 15 eggs; Alice's three baskets; Oliver's five baskets; the goose at both tables; one block of 15 cut in rows and in columns; Rufus calls once more, now 18 and 3; home.
 - 6.4: the goose on the tray, with one column and the label in sight; five fives on one hand; seven fives on two hands; the tray without the goose; the goose the other way round; the card with three numbers; the egg in the nest; home.
-- 6.5: one basket; eight bags with one egg each; the goose at eight empty bags; the empty hooks; the tied bags and the eight eggs; the note 8 ÷ 0; home. Rufus carries the empty bags away at the end, and the last line is the sentence of the tale.
+- 6.5: one basket; eight bags with one egg each; the goose at eight empty bags, and the eggs on a small table beside them; the empty hooks; the tied bags and the eight eggs; the note 8 ÷ 0; home. Rufus carries the empty bags away at the end, and the last line is the sentence of the tale.
 
 ## The workshop
 
-The play `two-ways`: choose the eggs, the number and the way (share among n, or n in each), guess, then press. The same number comes both ways. Game: hide a corner of a card with three numbers. Thing to make: the cards. Eight puzzles. It opens with the professor, who shares cherries in a way that only sounds fair. The next door shows thirteen eggs and four plates.
+The play `two-ways`: choose the eggs, the number and the way (share among n, or n in each), guess, then press. The same number comes both ways. Game: hide a corner of a card with three numbers; the cards come out of a bag, because the facts stand on their backs. Thing to make: the cards, with numbers from 1 to 6, so 36 beans are enough. Eight puzzles; the one with the sleeping gosling has a picture. It opens with the professor, who shares cherries in a way that only sounds fair, and who gives three back in the end. All cases of the play stand in a table for the grown-up. The next door shows thirteen eggs and four plates.
 
 ## Sources
 
