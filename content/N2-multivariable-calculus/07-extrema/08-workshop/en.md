@@ -11,12 +11,12 @@ Since Professor Abel fetches the water, there is time at the Round Hut. He keeps
 
 ### 1. Five cards
 
-In the last tale each walker chose one stride and kept it. Now you may choose anew before each step. The valley is the same: you start at $(4,1)$, one unit is $100$ metres, and you stand $130$ metres above the well. You have five cards with the strides $0.05$, $0.1$, $0.2$, $0.5$ and $1$, and you may use each as often as you like. After ten steps it is dark.
+In the last tale each walker chose one stride and kept it. Now you may choose anew before each step. The valley is the same: you start at $(4,1)$, one unit is $100$ metres, and you stand $130$ metres above the well. On the map the lines lie $5$, $20$, $45$, $80$ and $125$ metres above the well. You have five cards with the strides $0.05$, $0.1$, $0.2$, $0.5$ and $1$, and you may use each as often as you like. After ten steps it is dark.
 
 ::: {.play #card-walk}
 ![](figs/01-en.svg)
 
-**With how few steps can you come exactly to the well, and which card is of no use at all?** Say both guesses aloud before you choose the first card.
+**With how few steps can you come exactly to the well, and which cards could you throw away?** Say both guesses aloud before you choose the first card.
 
 On paper it goes like this. Write the five strides on five slips and write down your place, $x=4$ and $y=1$. For each step, choose a slip $t$, multiply $x$ by $1-t$ and $y$ by $1-10t$, and mark the new place on squared paper. Two people can play against each other. Whoever needs fewer steps wins.
 :::
@@ -32,6 +32,8 @@ This is what comes out. Read it after your guess.
 | $1$ and then $0.1$ | $(0,0)$ | 0 m |
 
 Two steps are enough, and the card that looked like the worst is one of the two. The stride $0.1$ has the factor $1-10\cdot0.1=0$ for $y$, so it finishes the steep direction at once. The stride $1$ has the factor $1-1=0$ for $x$, so it finishes the gentle one. After that a zero stays a zero, whatever comes later. One step is never enough, because no number $t$ makes both factors $0$.
+
+So the cards that you could throw away are the other three. With $0.05$, $0.2$ and $0.5$ no factor is ever $0$. They bring you nearer at best, but never exactly to the well, and every walk that ends there has used both $0.1$ and $1$.
 
 It is worth looking at the second of these walks from above. With the card $1$ first, one lands at $(0,-9)$, and there one stands $4050$ metres above the well. The next step leads straight into it. A stride that would ruin everything if one kept it can be right for a single step.
 
@@ -69,18 +71,18 @@ This is what comes out. Read it after you have tried, and before somebody eats t
 | across | the middle, and both ends are free | negative |
 | slanted, twice | the whole length | 0 |
 
-![Figure 2. The skewer in three directions, and below each the cut along the skewer.](figs/03-en.svg)
+![Figure 2. The skewer in three directions, and below each the cut along the skewer. The black dots show where the two touch: at both ends, in the middle, or all along.](figs/03-en.svg)
 
 While the skewer turns, the bend under it goes from a positive number to a negative one. It does not jump, so somewhere on the way it must be $0$. For a pure square form, the height along a walk through the middle is $t^2$ times a fixed number, and if this number is $0$, the whole walk is level and straight. On the other side of the long direction the same happens again. So each saddle that is a pure square form has exactly two such directions, and a bowl has none. In the second tale the soup escaped between these two directions, on the low side. A real crisp is a square form only roughly, so a small gap may stay.
 
 ## Puzzles
 
-The first three need a pencil. For the last two, also take one of the crisps that are left.
+The first three need only a pencil, and the next five some patience. The ninth is much harder than the rest and uses the secret of the seventh tale, so you may well leave it for another day.
 
 1. Three grounds have the height $0$ at $(0,0)$: $x^2+4xy+y^2$, $3x^2+2xy+y^2$ and $-x^2+xy-y^2$. Which one is a cap, which a bowl and which a saddle?
 2. Find the two level places of $x^3-3x+y^2$, and say what kind each one is. Is the lower one the lowest place of all?
 3. The goat stands on a round pasture with the radius $1$ and the height $x^2+xy+y^2$. Where is it lowest, and where is it highest? On the fence you may write $x=\cos u$ and $y=\sin u$, and $\cos u\,\sin u=\frac12\sin2u$.
-4. Four poles stand on the corners of a square. At $(0,0)$ the height is $1$, at $(1,0)$ and $(0,1)$ it is $2$, and at $(1,1)$ it is $5$. Find the best board $a+bx+cy$. What strikes you in the four misses?
+4. Four poles stand on the corners of a square. At $(0,0)$ the height is $1$, at $(1,0)$ and $(0,1)$ it is $2$, and at $(1,1)$ it is $5$. Find the best board $p+qx+ry$. What strikes you in the four misses?
 5. Find the level places of $x^4+y^4-4xy$ and their kinds. Then show without any bend that the height is nowhere below $-2$. A hint: try the squares of $x^2-1$, $y^2-1$ and $x-y$.
 6. The goat gets a feed box without a lid. It must hold $32$ litres, and it should need as little wood as possible. How long, how wide and how high is it? A litre is a cube with sides of $1$ decimetre.
 7. In three directions, $f(x,y,z)=x^2+2y^2+3z^2+2xy+2yz-2z$. Find the lowest value and its place. Squares are enough.
@@ -91,14 +93,34 @@ The first three need a pencil. For the last two, also take one of the crisps tha
 **Answers.**
 
 1. The number $ac-b^2$ decides, where $a$ and $c$ stand in front of the squares and $b$ is half of the number in front of $xy$. It is $1-4=-3$, so the first is a saddle. For the second it is $3-1=2$ with $a=3>0$, a bowl. For the third it is $1-\frac14=\frac34$ with $a=-1<0$, a cap.
-2. The slopes are $3x^2-3$ and $2y$, so the places are $(1,0)$ and $(-1,0)$. The bends are $6x$, $2$ and $0$ for the mixed one. At $(1,0)$ their product is $12$, and it is a hollow with the height $-2$. At $(-1,0)$ it is $-12$, a saddle with the height $2$. The hollow is not the lowest place of all: at $(-3,0)$ the height is $-18$, and farther west it falls without end.
+2. The slopes are $3x^2-3$ and $2y$, so the places are $(1,0)$ and $(-1,0)$. The bends are $a=6x$ to the east and $c=2$ to the north, and the mixed one is $b=0$. So $ac-b^2=12x$.
+
+   At $(1,0)$ this is $12$ with $a=6>0$, a hollow with the height $-2$. At $(-1,0)$ it is $-12$, a saddle with the height $2$.
+
+   The hollow is not the lowest place of all: at $(-3,0)$ the height is $-18$, and farther west it falls without end.
 3. Inside, the slopes $2x+y$ and $x+2y$ are both $0$ only at $(0,0)$, and there the height is $0$. On the fence the height is $1+\frac12\sin2u$, from $\frac12$ to $\frac32$. So the lowest place is the middle, and the highest are the two places of the fence with $\sin2u=1$, that is $x=y=\frac1{\sqrt2}$ and $x=y=-\frac1{\sqrt2}$. Both have the height $\frac32$.
-4. The board is $\frac12+2x+2y$. The misses, pole minus board, are $\frac12,-\frac12,-\frac12,\frac12$, with the sum of squares $1$. They are all equally large. The misses must stand at right angles to $(1,1,1,1)$, $(0,1,0,1)$ and $(0,0,1,1)$, and only the multiples of $(1,-1,-1,1)$ do so. This is the same for all heights of the four poles.
-5. The slopes $4x^3-4y$ and $4y^3-4x$ are $0$ if $y=x^3$ and $x=y^3$, so $x=x^9$ and $x$ is $0$, $1$ or $-1$. At $(0,0)$ the number is $0\cdot0-(-4)^2=-16$, a saddle. At $(1,1)$ and $(-1,-1)$ it is $12\cdot12-16=128$, and both are hollows with the height $-2$. And $(x^2-1)^2+(y^2-1)^2+2(x-y)^2-2$ gives the same formula. Three squares are never negative, so the height is at least $-2$.
-6. With the sides $x$ and $y$ the height of the box is $32/(xy)$, and the wood is $xy+64/x+64/y$. The slopes are $0$ if $y=64/x^2$ and $x=64/y^2$, and this gives $x=y=4$ and the height $2$. The wood is $48$ square decimetres. The bends are $2$ and $2$, the mixed one is $1$, and $4-1=3>0$, so it is a hollow. It is also the lowest place of all. Keep only the places at which none of $xy$, $64/x$ and $64/y$ is larger than $100$. This set is closed and bounded, so it has a lowest place. On its edge and outside it the wood is at least $100$, so this place lies inside, and there is only one level place.
+4. The board is $\frac12+2x+2y$. The misses, pole minus board, are $\frac12,-\frac12,-\frac12,\frac12$, with the sum of squares $1$. They are all equally large, and only the signs differ.
+
+   This is no accident. Take the poles in the order $(0,0)$, $(1,0)$, $(0,1)$, $(1,1)$ and call the misses $m_1,m_2,m_3,m_4$. As in the sixth tale, the best board is the one that no lifting and no tilting can improve. Lifting gives $m_1+m_2+m_3+m_4=0$. Tilting to the east moves only the poles with $x=1$ and gives $m_2+m_4=0$. Tilting to the north gives $m_3+m_4=0$.
+
+   So $m_2=m_3=-m_4$, and then $m_1=m_4$. The misses are always a multiple of $(1,-1,-1,1)$, whatever the heights of the four poles are.
+5. The slopes $4x^3-4y$ and $4y^3-4x$ are $0$ if $y=x^3$ and $x=y^3$, so $x=x^9$ and $x$ is $0$, $1$ or $-1$.
+
+   At $(0,0)$ the number $ac-b^2$ is $0\cdot0-(-4)^2=-16$, a saddle. At $(1,1)$ and $(-1,-1)$ it is $12\cdot12-16=128$ with $a=12>0$, and both are hollows with the height $-2$.
+
+   And $(x^2-1)^2+(y^2-1)^2+2(x-y)^2-2$ gives the same formula. Three squares are never negative, so the height is at least $-2$.
+6. With the sides $x$ and $y$ the height of the box is $32/(xy)$, and the wood is $xy+64/x+64/y$. The slopes are $0$ if $y=64/x^2$ and $x=64/y^2$, and this gives $x=y=4$ and the height $2$. The wood is $48$ square decimetres. The bends are $2$ and $2$, the mixed one is $1$, and $4-1=3>0$, so it is a hollow.
+
+   It is also the lowest place of all. Keep only the places at which none of $xy$, $64/x$ and $64/y$ is larger than $100$. This set is closed and bounded, so it has a lowest place. On its edge and outside it the wood is at least $100$, so this place lies inside, and there is only one level place.
 7. The formula is $(x+y)^2+(y+z)^2+2(z-\frac12)^2-\frac12$. The lowest value is $-\frac12$. All squares are $0$ only for $z=\frac12$, $y=-\frac12$, $x=\frac12$.
 8. Every place on it is also lowest. A rope between the two is level, at the lowest height. The ground between them is not above the rope, and it cannot be below the lowest height. So it lies exactly at the rope.
-9. Both squares are $0$ at $(1,1)$, and the height there is $0$. The greatest and the smallest bend, over all directions, are the eigenvalues of the matrix with the rows $(802,-400)$ and $(-400,200)$. Their sum is $1002$ and their product is $802\cdot200-400^2=400$, so they are about $1001.6$ and $0.4$. A fixed stride has to be smaller than $2/1001.6$, about $0.002$. The best one leaves the factor $(1001.6-0.4)/1002$, about $0.9992$, at each step, and then it takes about $870$ steps to halve the way. All this holds for the bowl that follows the ground at $(1,1)$, so for the ground itself it is right only near this place.
+9. Both squares are $0$ at $(1,1)$, and the height there is $0$.
+
+   The greatest and the smallest bend, over all directions, are the eigenvalues of the matrix with the rows $(802,-400)$ and $(-400,200)$. Their sum is $1002$ and their product is $802\cdot200-400^2=400$, so they are about $1001.6$ and $0.4$.
+
+   A fixed stride has to be smaller than $2/1001.6$, about $0.002$. The best one leaves the factor $(1001.6-0.4)/1002$, about $0.9992$, at each step, and then it takes about $870$ steps to halve the way.
+
+   All this holds for the bowl that follows the ground at $(1,1)$, so for the ground itself it is right only near this place.
 :::
 
 ## The notebook of the chapter
@@ -117,12 +139,12 @@ The first three need a pencil. For the last two, also take one of the crisps tha
 **What the Board Did Not Say**
 
 | The board lies level on the ground
-|     And tells me nothing more.
-| I turn the stick the whole way round
-|     And feel what lies before.
+|     And gives no more away.
+| I ask the bends the whole way round,
+|     And most times they can say.
 |
-| All ways go down: I'm on the top.
-|     All up: I'm in the bowl.
+| If all bend down, it is the top.
+|     If all bend up, the bowl.
 | Some up, some down: the mule won't stop,
 |     The pass has been his goal.
 |

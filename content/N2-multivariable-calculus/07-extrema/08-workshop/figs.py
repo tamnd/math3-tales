@@ -109,6 +109,10 @@ def crisp(t, num):
         s.curve(pts, CRISP, 6)
         up = 5.5 / 34
         s.line(*p(-rim, ends[0][1] + up - .02), *p(rim, ends[1][1] + up - .02), WOOD, 5)
+        for r in ((-1, 1), (0,), (-1, -.5, 0, .5, 1))[k]:
+            z = 1 if k == 0 else 0
+            s.dot(*sp(r * cos(u), r * sin(u), z + .03), INK, 4.5)
+            s.dot(p(r, 0)[0], p(0, z + up / 2)[1], INK, 4.5)
         s.text(cx, 336, touch, size=15)
     return s
 

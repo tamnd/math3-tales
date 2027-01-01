@@ -52,6 +52,7 @@ if __name__ == '__main__':
     assert round(float(height(*a[1])), 1) == 64.8 and height(*b[1]) == 4050
     ways = {n: sum(walk(c)[-1] == (0, 0) for c in product(CARDS, repeat=n)) for n in (1, 2, 3)}
     assert ways[1] == 0 and ways[2] == 2, ways
+    assert [5 * z for z in (1, 4, 9, 16, 25)] == [5, 20, 45, 80, 125] and round(float(height(1, 0))) == 5    # the lines of the map
     assert all((walk(c)[-1] == (0, 0)) == (CARDS[1] in c and CARDS[4] in c) for c in product(CARDS, repeat=4))
 
     assert [tray(*t) for t in TRAYS] == [(6, 7, 2), (10, 13, 4), (30, 49, 20)]
@@ -81,6 +82,10 @@ if __name__ == '__main__':
     miss = {p: z - (F(1, 2) + 2 * p[0] + 2 * p[1]) for p, z in poles.items()}
     assert list(miss.values()) == [F(1, 2), F(-1, 2), F(-1, 2), F(1, 2)] and sum(v * v for v in miss.values()) == 1
     assert sum(miss.values()) == sum(v * p[0] for p, v in miss.items()) == sum(v * p[1] for p, v in miss.items()) == 0
+    for heights in product(range(3), repeat=4):                     # any four poles: the misses are a multiple of (1, -1, -1, 1)
+        m = F(heights[0] - heights[1] - heights[2] + heights[3], 4)
+        rest = [h - v for h, v in zip(heights, (m, -m, -m, m), strict=True)]
+        assert rest[1] - rest[0] == rest[3] - rest[2]               # what is left is a board
     # puzzle 5
     def f5(x, y): return x ** 4 + y ** 4 - 4 * x * y
     assert f5(1, 1) == f5(-1, -1) == -2
