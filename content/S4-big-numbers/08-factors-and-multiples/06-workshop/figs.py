@@ -13,9 +13,9 @@ FLOOR, BOARD = '#dcb98a', '#c49b66'
 
 TEXT = {
     'en': dict(t1='One row of 6 mirrors and a stack with the other 14', t2='A card with 24, and a list with the pairs 1 and 24, 3 and 8', t3='A strip of paper with the numbers 1, 2, 3, 4, 6 and 12, and below it the strip half folded', t4='The white sides of five photos with the seconds 18, 26, 30, 44 and 60',
-               t5='An empty place on the wall beside a staircase, 6 mirrors wide and 6 mirrors high, and a stack of 20 mirrors', t6='A strip with the numbers 1, 2, a brown spot, 6, 9, a brown spot', t7='Euclid lies on four slips, and only the last digits 5, 0, 2 and 7 can be seen', t8='Five music boxes with the numbers 40, 49, 56, 64 and 72', t9='Two ribbons above a ruler, 16 cm and 24 cm long', sec='{} s', more='14 more', all='20 mirrors'),
+               t5='An empty place on the wall beside a staircase, 6 mirrors wide and 6 mirrors high, and a stack of 20 mirrors', t6='A strip with the numbers 1, 2, a brown spot, 6, 9, a brown spot', t7='Euclid lies on four slips, and only the last digits 5, 0, 2 and 7 can be seen', t8='Five music boxes with the numbers 40, 49, 56, 64 and 72', t9='Two ribbons above a ruler, 16 cm and 24 cm long', sec='second', cm='cm', more='14 more', all='20 mirrors'),
     'vi': dict(t1='Một hàng 6 tấm gương và một chồng 14 tấm còn lại', t2='Tấm thẻ số 24 và danh sách có hai đôi 1 và 24, 3 và 8', t3='Một băng giấy ghi 1, 2, 3, 4, 6 và 12, bên dưới là băng giấy đang gấp dở', t4='Mặt sau của năm tấm ảnh, ghi giây thứ 18, 26, 30, 44 và 60',
-               t5='Một chỗ trống trên tường cạnh cầu thang, rộng 6 tấm gương, cao 6 tấm gương, và một chồng 20 tấm gương', t6='Một băng giấy ghi 1, 2, một vết ố, 6, 9, một vết ố', t7='Euclid nằm trên bốn tờ giấy, chỉ thấy các chữ số cuối 5, 0, 2 và 7', t8='Năm chiếc hộp nhạc mang số 40, 49, 56, 64 và 72', t9='Hai dải ruy băng trên một cây thước, dài 16 cm và 24 cm', sec='giây {}', more='còn 14 tấm', all='20 tấm gương'),
+               t5='Một chỗ trống trên tường cạnh cầu thang, rộng 6 tấm gương, cao 6 tấm gương, và một chồng 20 tấm gương', t6='Một băng giấy ghi 1, 2, một vết ố, 6, 9, một vết ố', t7='Euclid nằm trên bốn tờ giấy, chỉ thấy các chữ số cuối 5, 0, 2 và 7', t8='Năm chiếc hộp nhạc mang số 40, 49, 56, 64 và 72', t9='Hai dải ruy băng trên một cây thước, dài 16 cm và 24 cm', sec='giây', cm='cm', more='còn 14 tấm', all='20 tấm gương'),
 }
 
 
@@ -74,7 +74,7 @@ def draw(lang, t, num):
     s.line(350, 20, 350, 114, RED, 3, '8 6')
     strip(s, 110, 222, names[:3], 80, 66)
     for i in range(3):                                                      # the right half comes over; one sees its white back
-        x0, x1, y0, y1 = 350 - 46 * i, 350 - 46 * (i + 1), 222 - 26 * i, 222 - 26 * (i + 1)
+        x0, x1, y0, y1 = 350 - 16 * i, 350 - 16 * (i + 1), 222 - 34 * i, 222 - 34 * (i + 1)
         s.poly([(x0, y0), (x1, y1), (x1, y1 + 66), (x0, y0 + 66)], '#efe7d2', DARK, 2.2)
     s.path('M470 250 Q500 150 372 140', stroke=RED, width=5, opacity=0)
     s.poly([(374, 126), (350, 138), (374, 154)], RED, RED, 1)
@@ -84,7 +84,7 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 180, NIGHT)
     for i, n in enumerate((18, 26, 30, 44, 60)):
         x = 76 + i * 137
-        s.add(f'<g transform="translate({x} 90) rotate({(-5, 4, -2, 6, -4)[i]})"><rect x="-54" y="-62" width="108" height="122" rx="4" fill="#fff" stroke="{DARK}" stroke-width="2.2"/><text x="0" y="12" font-size="27" font-weight="600" text-anchor="middle" fill="{INK}">{t["sec"].format(n)}</text></g>')
+        s.add(f'<g transform="translate({x} 90) rotate({(-5, 4, -2, 6, -4)[i]})"><rect x="-54" y="-62" width="108" height="122" rx="4" fill="#fff" stroke="{DARK}" stroke-width="2.2"/><text x="0" y="-12" font-size="25" text-anchor="middle" fill="{INK}">{t["sec"]}</text><text x="0" y="32" font-size="38" font-weight="600" text-anchor="middle" fill="{INK}">{n}</text></g>')
     s.save('04', lang, t['t4'])
 
     s = Sheet(700, 360)                                                     # the place beside the stairs
@@ -94,7 +94,6 @@ def draw(lang, t, num):
     for i in range(1, 6):
         s.line(x0 + i * a, y0, x0 + i * a, y0 + 6 * a, '#cdbb97', 1.6, '5 5')
         s.line(x0, y0 + i * a, x0 + 6 * a, y0 + i * a, '#cdbb97', 1.6, '5 5')
-    glass(s, x0 + 2, y0 + 5 * a + 2, a - 4)
     s.size(x0, y0 - 2, x0 + 6 * a, y0 - 2, '', gap=10)
     s.text(x0 + 3 * a, y0 - 16, '6', size=26, bold=True)
     s.text(x0 - 26, y0 + 3 * a + 9, '6', size=26, bold=True)
@@ -139,6 +138,7 @@ def draw(lang, t, num):
         s.line(x + i * u, 150, x + i * u, 172 if i % 4 == 0 else 162, INK, 2)
         if i % 4 == 0:
             s.text(x + i * u, 200, i, size=23)
+    s.text(x + 2 * u, 200, t['cm'], size=23)
     s.save('09', lang, t['t9'])
 
 

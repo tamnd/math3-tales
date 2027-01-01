@@ -14,21 +14,21 @@ The five tales do not have the same form. In 1 a picture goes wrong and the chil
 
 **The numbers and the mistakes.**
 
-1. The lamp flashes each 6 seconds. 20 is dark (18 and 2 more), 42 is light (7 flashes), 50 is dark (48 and 2 more), 54 is light. Oliver takes 20 because it is a round number. Alice wants 50. "Six, and six more." / "Sáu, rồi thêm sáu nữa."
+1. The lamp flashes every 6 seconds. 20 is dark (18 and 2 more), 42 is light (7 flashes), 50 is dark (48 and 2 more), 54 is light. Oliver takes 20 because it is a round number. Alice wants 50. "Six, and six more." / "Sáu, rồi thêm sáu nữa."
 2. 24 = 2 × 12 = 3 × 8 = 4 × 6 = 1 × 24. Rows of 5 leave 4. Alice says that there are three frames. "Full rows, and nothing left over." / "Hàng nào cũng đủ, không thừa tấm nào."
-3. 36: 1 and 36, 2 and 18, 3 and 12, 4 and 9, 6 and 6: nine dancers. 5, 7 and 8 have no partner. Oliver finds that one may stop. "Who is your partner?" / "Ai nhảy với bạn?"
+3. 36: 1 and 36, 2 and 18, 3 and 12, 4 and 9, 6 and 6: nine dancers. 5, 7 and 8 have no partner. As many dancers climb out of the box as its number says. Oliver finds that one may stop. "Who is your partner?" / "Ai nhảy với bạn?"
 4. 3475 = 5 × 695, and 3475 = 2 × 1737 + 1. A number with 8 at the end: pairs, not fives. Alice tries 13 and threes: 4 threes and 1 more. "The tens make no trouble." / "Chục nào cũng chia gọn."
 5. The quay lamp at 4, 8, 12 and the big lamp at 6, 12, 18. Both: 12, 24, 36. Oliver says 24, which is true and not the first. "Look in both rows." / "Nhìn cả hai hàng."
 
 **The pictures with their questions.**
 
-1. What number is on the camera? / The flash on the sheet / Where is the cat? / The seconds from 0 to 24: what does the lamp do at second 20? / The hops of six with empty cards / The picture of second 42 / The picture of second 54.
-2. The washed mirrors / Rows of five / Two frames of Alice, and one that waits / The row with Euclid in it / The long frame on the long wall / 18 paper squares.
-3. The box and the dancers / Two pairs / 5 has tea / 6 waits / The bridges from number to number / The whole ball / The list for 28.
+1. The camera and the lamp / The flash on the sheet / Where is the cat? / The seconds from 0 to 24: what does the lamp do at second 20? / The hops of six with empty cards / The picture of second 42 / The picture of second 54.
+2. The washed mirrors / Rows of five / Two frames of Alice, and one that waits / The frame turned on its side / The row along the wall / The long frame on the long wall / 18 paper squares.
+3. The box and the dancers / Two pairs / Who dances with the 3? / 5 has tea / 6 waits / The bridges from number to number / The whole ball / The list for 28.
 4. The slip and the pencil / The cat on the slip / The thumb / Ten mirrors in pairs and in fives / 13 in threes / The cards for the thumb.
 5. Two shadows / One shadow, and one on the other side / The bridge of seconds for both lamps / Oliver looks at his sheet / The two rows / The ribbons.
 
-**Left out.** Common factors are in Now you of tale 5 (ribbons of 12 cm and 18 cm), not in its story. The test for 3 is only a question in tale 4. The lamp flashes first at second 6 in tale 1, and in tale 5 both flash at second 0.
+**Left out.** Common factors are only a small scene at the end of tale 5 (ribbons of 12 cm and 18 cm) and a task in Now you. The test for 3 is only a question in tale 4. The lamp flashes first at second 6 in tale 1, and in tale 5 both flash at second 0.
 
 **The house and the lamp.** Nobody looks into the lamp, and the text says so. At home the child claps and lays paper. Nobody climbs, and no food is needed.
 

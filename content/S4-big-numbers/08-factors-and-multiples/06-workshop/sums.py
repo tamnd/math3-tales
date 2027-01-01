@@ -1,4 +1,5 @@
 """Each number of the workshop of S4 chapter 8."""
+from pathlib import Path
 
 
 def factors(n):
@@ -10,7 +11,7 @@ def frames(n):
 
 
 if __name__ == '__main__':
-    assert divmod(20, 6) == (3, 2) and 20 - 6 == 14 and divmod(12, 5) == (2, 2)
+    assert divmod(20, 6) == (3, 2) and 20 - 6 == 14 and divmod(12, 5) == (2, 2) and divmod(36, 8) == (4, 4)
     assert frames(12) == [(1, 12), (2, 6), (3, 4)] and frames(16) == [(1, 16), (2, 8), (4, 4)] and frames(20) == [(1, 20), (2, 10), (4, 5)]
     assert frames(30) == [(1, 30), (2, 15), (3, 10), (5, 6)] and frames(36) == [(1, 36), (2, 18), (3, 12), (4, 9), (6, 6)]
     for n in (12, 16, 20, 30, 36):                                          # the reason of the play: the next short side is too long
@@ -37,4 +38,9 @@ if __name__ == '__main__':
     both = [k for k in factors(16) if 24 % k == 0]
     assert both == [1, 2, 4, 8] and 16 // 8 + 24 // 8 == 5
     assert [n for n in range(1, 50) if n % 2 == n % 3 == n % 5 == 0] == [30]
-    assert frames(23) == [(1, 23)]
+    assert frames(23) == [(1, 23)] and 5 * 5 > 23
+    here = Path(__file__).parent                                            # the list of pairs in the answers
+    for lang, word, glass in (('en', 'and', 'the mirror'), ('vi', 'với', 'gương')):
+        text = (here / f'{lang}.md').read_text()
+        for n in cards:
+            assert f'\n- {n}: ' + ', '.join(f'{a} {word} {glass if a == b else b}' for a, b in frames(n)) + '\n' in text
