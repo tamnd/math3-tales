@@ -7,13 +7,13 @@ by: "Dunmirra, forewoman of the Dark Works"
 
 In the Dark Works lunch is brought by address, because nobody can see who is hungry. The Dark Works are the halls that the First Surveyors cut into the rock under the Valley of Engines. There are few lamps down there, and each one shows about three steps.
 
-Alice and Oliver had come down with Professor Abel and a question. Is there a part of a machine that never asks the other parts anything? Dunmirra, the forewoman, thought about it with her eyes shut. She always shuts them when she listens to a machine, and she saw no reason to treat visitors differently. A good question, she said. But before you ask what the parts of a thing do, you must be able to say which part is which. And they could practise that while they carried the lunch.
+Alice and Oliver had come down with Professor Abel and a question. Is there a part of a machine that never asks the other parts anything? Dunmirra, the forewoman, thought about it with her eyes shut. She always shuts them when she listens to a machine, and she does the same with visitors. A good question, she said. But before you ask what the parts of a thing do, you must be able to say which part is which. And they could practise that while they carried the lunch.
 
 She took them to the hall with the fire doors. It has a wide flat floor, and one lamp in the middle. Two strips of pale tiles run through the lamp and on into the dark, on both sides. They are called corridors, though they have no walls. (Walls would be wasted where nobody can see them.) Somewhere out there people sat and waited for soup. How do you tell a visitor the way to a person he cannot see?
 
 ## An address is a walk
 
-You give him a slip of paper with two numbers. Corridor A runs along $(1,0)$, one step to the right. Corridor B runs along $(0,1)$, one step forward. A minus sign means that you go the other way. The slip "3 and 2" says: walk 3 times A, then 2 times B, and you stand at the place $(3,2)$. The lamp is the place $(0,0)$.
+You give him a slip of paper with two numbers. Corridor A runs along $(1,0)$, one step to the right. Corridor B runs along $(0,1)$, one step forward. A minus sign means that you go the other way. The slip "3 and 2" says: walk 3 times A, then 2 times B, and you stand at the place $(3,2)$. After the steps along A you are no longer on the tiles of B. That does not matter: you walk beside B, in the same direction. The lamp is the place $(0,0)$.
 
 There is nothing holy about A and B. The hall has another corridor, C, which runs aslant, along $(1,1)$. Suppose that only A and C are lit today. Which slip leads to $(3,2)$? Alice looked at the second number first. A walk along A never changes it, so C must do all the work, and C must be walked 2 times. This gives $(2,2)$. One step is missing, and A supplies it:
 
@@ -37,7 +37,7 @@ At noon all three corridors were lit. Oliver was to write the slips, with three 
 
 "No two corridors share a place, so nothing can be mixed up. Each place has one address."
 
-It sounds so sensible that you might like to stop here and look for a hole in it.
+It sounds sensible. You might like to stop here and look for a hole in it.
 
 The fitter who sat at $(1,1)$ had ordered one bowl of soup. He got two. One boy came with the slip "1, 1, 0": one step along A, one along B. The other boy came with the slip "0, 0, 1": one step along C. Each of them was sure that the other one was lost. Oliver walked both slips himself, and he arrived twice at the same astonished fitter.
 
@@ -76,21 +76,21 @@ This also shows the hole in Oliver's reasoning. He had compared C with A, and C 
 
 ## Three ramps
 
-Oliver was now ready to believe that three corridors are always one too many. Dunmirra led him to a shaft at the side of the hall, where a place has three numbers, and the third one is the height above the floor. In the shaft there are three ramps. The first runs along $(1,0,0)$, the second along $(1,1,0)$, and the third along $(1,1,1)$. Is the address unique here?
+Oliver was now ready to believe that three corridors are always one too many. Dunmirra led him to a shaft at the side of the hall, where a place has three numbers, and the third one is the height above the floor. In the shaft there are three ramps, though two of them are level. The first runs along $(1,0,0)$, the second along $(1,1,0)$, and the third along $(1,1,1)$. Is the address unique here?
 
 They tried the place $(2,3,5)$. Only the third ramp goes up, so it must be walked 5 times. Take $(5,5,5)$ away from $(2,3,5)$, and $(-3,-2,0)$ is left. Of the two other ramps only the second one changes the second number, so it must be walked $-2$ times. Now $(-1,0,0)$ is left, and that is $-1$ times the first ramp:
 
 $$(2,3,5)=(-1,0,0)+(-2,-2,0)+(5,5,5)$$
 
-Nobody chose anything. Each number was forced, and it would be forced for any other place too. So this time Oliver was right: each place has one address.
+Each number was forced, and it would be forced for any other place too. So this time Oliver was right: each place has one address.
 
 ![Figure 4. The three ramps in space, drawn from the side. The place (3, 2, 1) is reached with each ramp once, and no other slip leads there.](figs/04-en.svg)
 
-The reason can be seen if one lights the ramps one after another. The first reaches a line. The second leaves this line, and the two reach a flat plane. The third leaves the plane. In the hall the third corridor had nowhere to go.
+The reason can be seen if one lights the ramps one after another. The first reaches a line. The second leaves this line, and the two reach a flat plane. The third leaves the plane. In the hall the third corridor reached nothing new.
 
 ![Figure 5. Light the corridors one after another. In space each new one leaves what was reached before. On the floor the third one does not.](figs/05-en.svg)
 
-It works for any number of subspaces: the sum is direct if and only if each new one shares only the vector $\mathbf 0$ with the sum of all the earlier ones. Suppose there is a walk home that does something, and look at the last corridor in which it moves. What it does there must be undone by the earlier ones. So this last corridor has a place, other than the lamp, that the earlier ones reach too.
+It works for any number of subspaces: the sum is direct if and only if each new one shares only the vector $\mathbf 0$ with the sum of all the earlier ones. There are two directions to check. Suppose that a new corridor shares a place with the earlier ones, and that it is not the lamp. Then this place has two slips at once, one that uses the new corridor and one that uses only the earlier ones. So the sum is not direct. Now suppose that the sum is not direct. Then there is a walk home that does something. Look at the last corridor in which it moves. What it does there must be undone by the earlier ones. So this last corridor has a place, other than the lamp, that the earlier ones reach too.
 
 ## Count the sizes
 
@@ -110,37 +110,37 @@ Why does the count work? Choose a basis for each part, that is, a set of rods wh
 
 ## The drawer of slips
 
-In the evening the slips went into a drawer. Slips can be added and stretched, number by number, so the drawer is itself a space. In it nothing is ever mixed up, since two different slips are two different slips. If one has some subspaces, or even spaces that have nothing to do with each other, all the lists with one entry from each of them form a new space, the **external direct sum**. Its size is always the sum of the sizes.
+In the evening the slips went into a drawer. Slips can be added and stretched, number by number, so the drawer is itself a space. One can build such a drawer for any spaces, as long as they use the same numbers, for example the real ones. The spaces need not lie in one hall. Take one entry from each of them and write a list. All these lists form a new space, the **external direct sum**. Its size is always the sum of the sizes.
 
-And the walk is a linear map, from the drawer to the hall. For A, B and C the drawer has size 3 and the floor has size 2. A map from size 3 to size 2 must forget a direction (Chapter 2), and we have met the one that is forgotten: "1, 1, −1". The sum is direct if and only if the walk forgets nothing.
+The walk is a linear map from the drawer to the hall. For A, B and C the drawer has size 3 and the floor has size 2. A map from size 3 to size 2 must forget a direction (Chapter 2). Here it forgets "1, 1, −1". The sum is direct if and only if the walk forgets nothing.
 
 ![Figure 6. The walk sends slips to places. Slips that differ by a multiple of (1, 1, −1) arrive together.](figs/06-en.svg)
 
-What is it all for? A direct sum lets you cut a large space into small ones and lose nothing: each vector falls into its parts in one way, and the parts give it back. Machines supply such cuts. An eigenvector is an arrow that a machine only stretches, by a number that is called its eigenvalue (A1, Chapter 8). Say that $\mathbf u$, $\mathbf v$ and $\mathbf w$ are stretched by 1, 2 and 3, and that $\mathbf u+\mathbf v+\mathbf w=\mathbf 0$ is a walk home. Let the machine run once:
+What is it all for? A direct sum lets you cut a large space into small ones and lose nothing: each vector falls into its parts in one way. Machines supply such cuts. An eigenvector is an arrow that a machine only stretches, by a number that is called its eigenvalue (A1, Chapter 8). Say that $\mathbf u$, $\mathbf v$ and $\mathbf w$ are stretched by 1, 2 and 3, and that $\mathbf u+\mathbf v+\mathbf w=\mathbf 0$ is a walk home. Let the machine run once:
 
 $$\mathbf u+2\mathbf v+3\mathbf w=\mathbf 0$$
 
-Take the first equation away, and $\mathbf v+2\mathbf w=\mathbf 0$ is left. Run the machine again: $2\mathbf v+6\mathbf w=\mathbf 0$. Take away twice the line before, and $2\mathbf w=\mathbf 0$ is left. So $\mathbf w$ is $\mathbf 0$, then $\mathbf v$ is, then $\mathbf u$ is. The only walk home is to stand still. Eigenvectors for different numbers never mix, and the same subtraction works for any finite number of different eigenvalues. If such arrows together reach the whole space, they give a basis of eigenvectors, and the machine is called diagonalizable.
+Take the first equation away, and $\mathbf v+2\mathbf w=\mathbf 0$ is left. Run the machine again: $2\mathbf v+6\mathbf w=\mathbf 0$. Take away twice the line before, and $2\mathbf w=\mathbf 0$ is left. So $\mathbf w$ is $\mathbf 0$, then $\mathbf v$ is, then $\mathbf u$ is. The only walk home is to stand still, and the same subtraction works for any finite number of different eigenvalues. If such arrows together reach the whole space, they give a basis of eigenvectors, and the machine is called diagonalizable.
 
 ## The road so far
 
-![Figure 7. How to find out whether some subspaces have a direct sum.](figs/07-en.svg)
+![Figure 7. Is the sum direct? Any one of the three tests is enough.](figs/07-en.svg)
 
 The fitter kept the second bowl warm on a pipe and had it for supper. Dunmirra hung this over the counter where the slips are written:
 
 ::: {.verse}
 **For Those Who Write the Slips**
 
-| Two paths that only share the light
-| Will give each place one slip to write.
-| A third may cross them nowhere new
+| Two paths that meet but at the light
+| Leave every guest one slip to write.
+| A third may meet them nowhere new
 | And still be walked by using two.
-| So ask of each, before you start:
-| Does it leave what the old ones chart?
-| Then try the lamp. If none can roam
+| So light them up in turn, and ask:
+| Can all the old ones do its task?
+| Or try the lamp. If none can roam
 | Through any path and still come home,
-| Then each place reached has one address,
-| No more than one, and never less.
+| Each guest you reach has just one slip.
+| So bring the soup, and do not drip.
 :::
 
 Alice still had the slip for $(3,2)$ in her hand, the one with "1 and 2". She folded it so that only the 1 could be seen. A slip that keeps one of its numbers and throws the other away still leads somewhere. Where does it lead, and what happens if you fold it a second time?
@@ -160,7 +160,7 @@ Alice still had the slip for $(3,2)$ in her hand, the one with "1 and 2". She fo
 > 4. $\dim(V_1+\dots+V_k)=\dim V_1+\dots+\dim V_k$;
 > 5. bases of $V_1,\dots,V_k$, joined to one list, are a basis of the sum.
 >
-> **External direct sum:** all lists $(\mathbf v_1,\dots,\mathbf v_k)$ with $\mathbf v_j\in V_j$, added entry by entry. The map $\sigma(\mathbf v_1,\dots,\mathbf v_k)=\mathbf v_1+\dots+\mathbf v_k$ is one-to-one if and only if the sum is direct.
+> **External direct sum:** all lists $(\mathbf v_1,\dots,\mathbf v_k)$ with $\mathbf v_j\in V_j$, added entry by entry. It can be built for any vector spaces over the same field $F$. For subspaces of $V$ the map $\sigma(\mathbf v_1,\dots,\mathbf v_k)=\mathbf v_1+\dots+\mathbf v_k$ is one-to-one if and only if the sum is direct.
 >
 > **Eigenspaces** of an operator for different eigenvalues have a direct sum. On a finite-dimensional $V$ the operator is diagonalizable if and only if this sum is all of $V$.
 
@@ -189,10 +189,10 @@ Read $\in$ as "lies in" and $\cap$ as "what both have in common". The set $\{\ma
 
 ## History notes
 
-**A schoolteacher with too many directions.** Hermann Grassmann, a schoolteacher in Stettin, printed his theory of extension in 1844. In it he defined subspaces, independence, dimension, and the join and the meet of subspaces. He also saw that nothing forces us to stop at three directions. In space, he wrote, there are only three independent ones, but in the pure theory of extension "their quantity can increase up to infinity". August Möbius did not see what the book was worth, and he declined to write a review of it.
+**A schoolteacher with too many directions.** Hermann Grassmann, a schoolteacher in Stettin, printed his theory of extension in 1844, and in 1862 a new version of it. In this work one finds subspaces, independence, dimension, and also the sum of two subspaces and what they have in common. He also saw that nothing forces us to stop at three directions. In space, he wrote, there are only three independent ones, but in the pure theory of extension "their quantity can increase up to infinity". August Möbius did not see what the book was worth, and he declined to write a review of it.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Hermann Günter Grassmann", MacTutor, University of St Andrews.*
 
-**A second trade.** The book was largely ignored. Grassmann printed a new version in 1862, and it fared no better. Disappointed, he turned again to Sanskrit and Gothic. For his work on languages he was elected to the American Oriental Society, and the University of Tübingen gave him an honorary degree. The count of sizes in this tale is his as well: he proved that the size of a sum of two subspaces is the sum of their sizes less the size of what they have in common.
+**A second trade.** The book of 1844 was largely ignored, and the version of 1862 fared no better. Disappointed, he turned again to Sanskrit and Gothic. For his work on languages he was elected to the American Oriental Society, and the University of Tübingen gave him an honorary degree. The count of sizes in this tale is his as well: he proved that the size of a sum of two subspaces is the sum of their sizes less the size of what they have in common.
 
 *Source: the same page.*

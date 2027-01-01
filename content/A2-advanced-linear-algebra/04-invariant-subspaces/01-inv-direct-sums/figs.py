@@ -9,28 +9,32 @@ TEXT = {
         ab='with A and B', ac='with A and C', slip='slip', lamp='lamp', place='the fitter', and_='and', sep=', ', up='height', right='right', forward='forward',
         reach='reached so far', line='a line', plane='a plane', space='all of space', new='new', same='nothing new', floor='On the floor', shaft='In the shaft',
         first='first ramp', second='second ramp', third='third ramp', drawer='the drawer of slips', hall='places in the hall', walk='the walk',
-        road=[('Some subspaces', 'corridors through 0'), ('Finite sizes?', 'then add and compare'), ('Or go one by one', 'does each one leave?'),
-              ('Or ask at the lamp', 'any walk home?'), ('Direct', 'one slip per place'), ('Eigenspaces', 'always direct')],
+        start=('Some subspaces', 'through the lamp'), choose='choose one test', yes='yes', no='no',
+        tests=[('At the lamp', 'the only walk home is', 'to stand still?'), ('One by one', 'does each new one leave', 'what the old ones reach?'),
+               ('Count (finite sizes)', 'the sizes add up to the size', 'of what is reached?')],
+        ends=[('Direct', 'one slip for each place'), ('Not direct', 'places with many slips')],
         titles=['Two floor plans with the place (3, 2): on the left 3 steps along A and 2 along B, on the right 1 step along A and 2 along C',
                 'Three corridors through the lamp and two walks from the lamp to the place (1, 1)',
                 'A triangle: one step along A, one along B and one backwards along C, back to the lamp',
                 'Three ramps in space, and the walk with one step along each of them from the lamp to (3, 2, 1)',
                 'Two rows of three boxes: in space the reached part grows from a line to a plane to all of space, on the floor it stays a plane at the third step',
                 'Slips on the left and places on the right: four slips with arrows to (3, 2) and two with arrows to (1, 1)',
-                'Six boxes: some subspaces, finite sizes, one by one, ask at the lamp, direct, eigenspaces']),
+                'Some subspaces, then one of three tests: at the lamp, one by one, or count. Yes leads to direct, no leads to not direct']),
     'vi': dict(
         ab='theo A và B', ac='theo A và C', slip='giấy ghi', lamp='đèn', place='bác thợ', and_='và', sep='; ', up='độ cao', right='sang phải', forward='tới trước',
         reach='phần đã tới được', line='đường thẳng', plane='mặt phẳng', space='cả không gian', new='có chỗ mới', same='không có gì mới', floor='Trên mặt sàn', shaft='Trong giếng thang',
         first='đường dốc 1', second='đường dốc 2', third='đường dốc 3', drawer='ngăn kéo đựng giấy', hall='các chỗ trong phòng', walk='chuyến đi',
-        road=[('Vài không gian con', 'các hành lang qua 0'), ('Cỡ hữu hạn?', 'cộng lại rồi so'), ('Hoặc thêm dần', 'có ra khỏi chỗ cũ?'),
-              ('Hoặc hỏi ở đèn', 'có đường về không?'), ('Tổng trực tiếp', 'mỗi chỗ một tờ'), ('Không gian riêng', 'luôn trực tiếp')],
+        start=('Vài không gian con', 'cùng qua ngọn đèn'), choose='chọn một cách thử', yes='có', no='không',
+        tests=[('Hỏi ở chân đèn', 'muốn về đèn thì chỉ có', 'cách đứng yên?'), ('Thêm dần', 'đường mới có ra khỏi nơi', 'các đường cũ tới được?'),
+               ('Đếm (cỡ hữu hạn)', 'tổng các cỡ bằng cỡ', 'của nơi tới được?')],
+        ends=[('Trực tiếp', 'mỗi chỗ một mẩu giấy'), ('Không trực tiếp', 'có chỗ nhiều mẩu giấy')],
         titles=['Hai sơ đồ mặt sàn có chỗ (3; 2): bên trái đi 3 bước dọc A và 2 bước dọc B, bên phải đi 1 bước dọc A và 2 bước dọc C',
                 'Ba hành lang chạy qua ngọn đèn và hai chuyến đi từ đèn tới chỗ (1; 1)',
                 'Một tam giác: một bước dọc A, một bước dọc B, lùi một bước dọc C rồi về lại đèn',
                 'Ba đường dốc trong không gian và chuyến đi mỗi đường một bước, từ đèn tới (3; 2; 1)',
                 'Hai hàng, mỗi hàng ba ô: trong không gian phần tới được lớn dần từ đường thẳng, mặt phẳng đến cả không gian, còn trên mặt sàn thì bước thứ ba vẫn là mặt phẳng',
                 'Bên trái là các mẩu giấy, bên phải là các chỗ: bốn mẩu giấy cùng dẫn tới (3; 2), hai mẩu giấy cùng dẫn tới (1; 1)',
-                'Sáu ô: vài không gian con, cỡ hữu hạn, thêm dần, hỏi ở đèn, tổng trực tiếp, không gian riêng']),
+                'Vài không gian con, rồi một trong ba cách thử: hỏi ở chân đèn, thêm dần, hoặc đếm. Có thì trực tiếp, không thì không trực tiếp']),
 }
 
 
@@ -69,8 +73,8 @@ def two_plans(t, num):
 
 
 def three_corridors(t, num):
-    s = Sheet(700, 380)
-    p = s.plane(270, 230, 105, (-1, 2), (-1, 1), numbers=False, grid=False)
+    s = Sheet(700, 420)
+    p = s.plane(270, 265, 122, (-1, 2), (-1, 1), numbers=False, grid=False)
     for v, colour, a, b in (((1, 0), BLUE, -1.2, 2.5), ((0, 1), ORANGE, -1.1, 1.75), ((1, 1), GREEN, -1.1, 1.75)):
         strip(s, p, v, a, b, colour, 22)
     for word, x, y in (('A', 2.62, -.05), ('B', 0, 1.88), ('C', 1.88, 1.8)):
@@ -81,7 +85,10 @@ def three_corridors(t, num):
     s.dot(*p(1, 1), INK, 9)
     s.text(p(1, 1)[0] + 20, p(1, 1)[1] + 20, f"{t['place']} {name(t, (1, 1))}", at='start', bold=True)
     s.text(p(1, 0)[0] + 16, p(0, .45)[1], f"{t['slip']} 1{t['sep']}1{t['sep']}0", at='start')
-    s.text(p(0, 0)[0] - 24, p(0, .72)[1], f"{t['slip']} 0{t['sep']}0{t['sep']}1", at='end')
+    x, y = p(.56, .56)  # along the green arrow, so that it cannot be taken for a label of corridor B
+    s.add(f'<g transform="translate({x - 13:.1f} {y - 13:.1f}) rotate(-45)">')
+    s.text(0, 0, f"{t['slip']} 0{t['sep']}0{t['sep']}1", size=15)
+    s.add('</g>')
     lamp(s, *p(0, 0), 11)
     s.text(p(0, 0)[0] - 20, p(0, 0)[1] + 32, t['lamp'], at='end')
     return s
@@ -115,10 +122,8 @@ def ramps(t, num):
         x, y, z = v
         return 110 + 108 * x + 52 * y, 290 - 40 * y - 124 * z
 
-    for i in range(5):
-        s.line(*at((i, 0, 0)), *at((i, 2, 0)), PALE, 1)
-        if i < 3:
-            s.line(*at((0, i, 0)), *at((4, i, 0)), PALE, 1)
+    s.line(*at((4, 0, 0)), *at((4, 2, 0)), PALE, 1)
+    s.line(*at((0, 2, 0)), *at((4, 2, 0)), PALE, 1)
     for v, word, dx, dy, side in (((4.1, 0, 0), t['right'], 0, 22, 'middle'), ((0, 2.6, 0), t['forward'], 6, -8, 'middle'), ((0, 0, 1.6), t['up'], 0, -8, 'middle')):
         s.arrow(*at((0, 0, 0)), *at(v), GREY, 1.5, head=8)
         x, y = at(v)
@@ -129,7 +134,7 @@ def ramps(t, num):
     x, y = at((0, 0, 1))
     s.text(x - 10, y + 5, 1, GREY, at='end', size=14)
     here = (0, 0, 0)
-    for v, colour, word, dx, dy in zip(RAMPS, (BLUE, ORANGE, GREEN), (t['first'], t['second'], t['third']), (0, -8, -14), (24, -16, -4), strict=True):
+    for v, colour, word, dx, dy in zip(RAMPS, (BLUE, ORANGE, GREEN), (t['first'], t['second'], t['third']), (0, -8, -14), (42, -12, -4), strict=True):
         there = tuple(a + b for a, b in zip(here, v, strict=True))
         a, b = at(here), at(there)
         s.arrow(*a, *b, colour, 4, head=14)
@@ -181,8 +186,25 @@ def drawer(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'])
+    s = Sheet(700, 330)
+    s.rect(12, 131, 150, 68, SAND, INK, r=9)
+    s.text(87, 160, t['start'][0], bold=True, size=15)
+    s.text(87, 182, t['start'][1], size=14)
+    s.arrow(166, 165, 190, 165, INK, 2)
+    s.rect(196, 14, 262, 302, 'none', GREY, r=12)
+    s.text(327, 38, t['choose'], GREY, size=15)
+    for i, (title, first, second) in enumerate(t['tests']):
+        y = 50 + 88 * i
+        s.rect(210, y, 234, 78, SAND, INK, r=9)
+        s.text(327, y + 24, title, bold=True, size=15)
+        s.text(327, y + 46, first, size=14)
+        s.text(327, y + 65, second, size=14)
+    for y, word, colour, (title, line) in ((88, t['yes'], BLUE, t['ends'][0]), (242, t['no'], ORANGE, t['ends'][1])):
+        s.arrow(462, y, 510, y, colour, 2.5)
+        s.text(485, y - 9, word, colour, bold=True, size=15)
+        s.rect(516, y - 34, 172, 68, colour, colour, r=9, opacity=.14)
+        s.text(602, y - 5, title, bold=True)
+        s.text(602, y + 17, line, size=14)
     return s
 
 
