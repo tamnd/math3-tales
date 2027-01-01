@@ -21,15 +21,15 @@ assert list(range(COLUMNS, EGGS + 1, COLUMNS)) == [7, 14, 21] and len(range(ROWS
 
 TEXT = {
     'en': dict(hall='Mina and Oliver stand at a round table with a tray of eggs, she behind it and he at its end, and two hens sleep on a perch above the black cat',
-               above='The table from above with a tray of 21 eggs; Mina stands at the long side and Oliver at the short side', two='The same tray is drawn twice: with a line round each of the rows that Mina sees, and with a line round each of the rows that Oliver sees',
+               above='The table from above with a tray of 21 eggs; Mina stands at the long side and Oliver at the short side', two='One of Mina’s rows has seven eggs, and one of Oliver’s rows has three eggs; each of the two stands beside their own row',
                cat='The black cat stands on the edge of the table, and the table with the tray has begun to turn', after='The table from above after a quarter turn: the red dot is now at the top right, and the short side of the tray is before Mina',
                count='The tray before and after the turn: three rows with the numbers 7, 14 and 21, and seven rows with the numbers 3, 6, 9, 12, 15, 18 and 21', home='A baking tray with a cloth, 12 large beans in rows and a red clothes peg in one corner',
-               mina='Mina’s rows', oliver='Oliver’s rows', fact='3 × 7 = 7 × 3'),
+               mina='One of Mina’s rows', oliver='One of Oliver’s rows', fact='3 × 7 = 7 × 3'),
     'vi': dict(hall='Bà Mina và Oliver đứng bên chiếc bàn tròn có khay trứng, bà ở phía sau bàn, cậu ở đầu bàn, hai cô gà ngủ trên sào, mèo đen ngồi bên dưới',
-               above='Chiếc bàn nhìn từ trên xuống, trên bàn là khay 21 quả trứng; bà Mina đứng ở cạnh dài, Oliver đứng ở cạnh ngắn', two='Cùng một chiếc khay được vẽ hai lần: một lần khoanh từng hàng bà Mina nhìn thấy, một lần khoanh từng hàng Oliver nhìn thấy',
+               above='Chiếc bàn nhìn từ trên xuống, trên bàn là khay 21 quả trứng; bà Mina đứng ở cạnh dài, Oliver đứng ở cạnh ngắn', two='Một hàng của bà Mina có bảy quả trứng, một hàng của Oliver có ba quả trứng; mỗi người đứng cạnh hàng của mình',
                cat='Mèo đen đứng trên mép bàn, mặt bàn và khay trứng bắt đầu xoay', after='Chiếc bàn nhìn từ trên xuống sau khi xoay một phần tư vòng: chấm đỏ nay ở góc trên bên phải, cạnh ngắn của khay ở trước mặt bà Mina',
                count='Chiếc khay trước và sau khi xoay: ba hàng với các số 7, 14, 21, và bảy hàng với các số 3, 6, 9, 12, 15, 18, 21', home='Khay nướng bánh lót khăn, 12 hạt đậu to xếp thành hàng và chiếc kẹp phơi đồ màu đỏ ở một góc',
-               mina='Hàng của bà Mina', oliver='Hàng của Oliver', fact='7 × 3 = 3 × 7'),
+               mina='Một hàng của bà Mina', oliver='Một hàng của Oliver', fact='7 × 3 = 3 × 7'),
 }
 
 
@@ -59,20 +59,15 @@ def draw(lang, t, num):
     from_above(s, 0)
     s.save('02', lang, t['above'])
 
-    # 3: the same tray twice, with the rows of each
+    # 3: one row of each, and nobody has counted yet
     s = Sheet(700, 330)
     cloth(s)
-    for x, who in ((168, 'mina'), (480, 'oliver')):
-        at = tray(s, x, 190, ROWS, COLUMNS, .86)
-        if who == 'mina':
-            for row in range(1, ROWS + 1):
-                frame(s, at, (row, 1), (row, COLUMNS), .86, PLUM, pad=19)
-        else:
-            for column in range(1, COLUMNS + 1):
-                frame(s, at, (1, column), (ROWS, column), .86, BLUE, pad=19)
-    s.add(above('mina', 168, 74, 1, 0), above('oliver', 666, 190, .9, 90))
-    s.text(168, 300, t['mina'], size=20, bold=True)
-    s.text(480, 300, t['oliver'], size=20, bold=True)
+    for y, who, n, colour in ((72, 'mina', COLUMNS, PLUM), (222, 'oliver', ROWS, BLUE)):
+        x = 180 + (n * 44 + 32) * .6
+        at = tray(s, x, y, 1, n, 1.2, dot=False)
+        frame(s, at, (1, 1), (1, n), 1.2, colour, pad=19)
+        s.add(above(who, 98, y, 1.2, -90))
+        s.text(178, y + 72, t[who], size=20, bold=True, at='start')
     s.save('03', lang, t['two'])
 
     # 4: the cat
@@ -118,7 +113,8 @@ def draw(lang, t, num):
     places = [(350 + (c - 2.5) * 88, 190 + (r - 2) * 74) for r in range(1, HOME[0] + 1) for c in range(1, HOME[1] + 1)]
     assert len(places) == 12
     beans(s, places, 1.35)
-    s.add(f'<g transform="translate(150 58) rotate(-38)" stroke="{INK}" stroke-width="2" stroke-linejoin="round"><path d="M-34 -9 H30 L36 -3 H-34 Z" fill="#d92d20"/><path d="M-34 9 H30 L36 3 H-34 Z" fill="#b8231a"/><path d="M-4 -12 V12" stroke-width="5"/></g>')
+    leg = '<path d="M40 -1 V-9 L0 -11 L-38 -22 L-41 -13 L0 -1 Z" fill="#d92d20"/>'
+    s.add(f'<g transform="translate(146 52) rotate(38) scale(1.15)" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round">{leg}<g transform="scale(1 -1)">{leg}</g><circle r="6.5" fill="#c9ccc9"/><path d="M-5 -4 L5 4" stroke-width="2.4"/></g>')
     s.save('07', lang, t['home'])
 
 

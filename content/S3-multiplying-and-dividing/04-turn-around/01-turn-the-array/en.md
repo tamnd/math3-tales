@@ -9,7 +9,7 @@ One can quarrel in a whisper. It only takes longer.
 
 At the egg market everybody whispers, because the hens are asleep. At least, the hens say so.
 
-In the middle of the market hall stands a round table, and on it lies a tray of eggs. Behind the table stands Mina, the mistress of the market. She is small, her ring of keys is large, and she likes short answers. Oliver stands at the end of the tray.
+In the middle of the market hall stands a round table, and on it lies a tray of eggs with a red dot in one corner. Behind the table stands Mina, the mistress of the market. She is small, and she likes short answers. Oliver stands at the end of the tray.
 
 "Three rows of seven," whispers Mina.
 
@@ -23,21 +23,25 @@ Now look from above. A row goes from your left hand to your right hand. Put your
 
 ![Where are Mina's rows, and where are Oliver's?](figs/02-en.svg)
 
-Which of the two cannot count? What do *you* say?
+"You are counting my columns," whispers Mina.
 
-Oliver thinks that there are more eggs on his side, because seven rows are more than three. Mina thinks that there are more on hers, because her rows are longer.
+"What is a column for you is a row for me," whispers Oliver.
 
-![This is one tray, drawn twice. Count the rows of each.](figs/03-en.svg)
+So nobody has counted wrongly. But who has more eggs? What do *you* say?
 
-Euclid the cat has no rows at all. He only wants to see what is so interesting up there. So he jumps.
+Oliver thinks that he has more, because seven rows are more than three. Mina thinks that she has more, because her rows are longer.
 
-The table can turn. That is what it is made for.
+![Whose row is longer? And who has more of them?](figs/03-en.svg)
+
+Euclid the cat has no rows at all. He only wants to see what is so interesting up there. So he jumps. He lands on the rim, and under his paws the table begins to turn.
+
+It can do that. It is a turning table.
 
 ![The table has begun to turn. Where will the red dot be when it stops?](figs/04-en.svg)
 
 Click!
 
-The table stands still. It has made a quarter turn. The eggs rock in their nests, and then they lie still too.
+A brass pin catches the rim, and the table stands still. It has made a quarter turn, and the tray has turned with it. The eggs rock in their nests, and then they lie still too. The cat jumps down. He likes floors that stay where they are.
 
 *Nobody put one in, nobody took one out.*
 
@@ -57,9 +61,9 @@ The red dot has moved to another corner. Every row has turned with the tray. And
 
 *Nobody put one in, nobody took one out.*
 
-So Mina counts on her keys. First she counts in sevens, as the tray lay before. Then she counts in threes, as it lies now.
+So Mina counts, and very softly. First she counts in sevens, as the tray lay before. Then she counts in threes, as it lies now.
 
-![The tray before the click, and after it. Go down the numbers. Where does each side end?](figs/06-en.svg)
+![The tray before the click, and after it. Go down the numbers. At which number does each count end?](figs/06-en.svg)
 
 Three sevens are twenty-one. Seven threes are twenty-one.
 

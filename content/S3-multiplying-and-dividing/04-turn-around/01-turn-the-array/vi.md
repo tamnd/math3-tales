@@ -5,11 +5,11 @@ quote: "Họ cãi nhau mà cứ thì thà thì thào. Tôi chưa bao giờ mất
 by: "Cô gà mái nâu"
 ---
 
-Cãi nhau thì thào cũng được. Chỉ có điều lâu xong hơn.
+Cãi nhau thì thào cũng được. Chỉ có điều mãi mới xong.
 
 Ở chợ trứng ai cũng nói thì thào, vì gà đang ngủ. Ấy là mấy cô gà bảo thế.
 
-Giữa chợ có một chiếc bàn tròn, trên bàn là một khay trứng. Đứng sau bàn là bà Mina, bà chủ chợ. Người bà nhỏ, chùm chìa khoá của bà thì to, và hỏi gì bà cũng chỉ muốn nghe trả lời thật ngắn. Oliver đứng ở đầu khay.
+Giữa chợ có một chiếc bàn tròn, trên bàn là một khay trứng có chấm đỏ ở một góc. Đứng sau bàn là bà Mina, bà chủ chợ. Người bà nhỏ nhắn, và hỏi gì bà cũng chỉ muốn nghe trả lời thật ngắn. Oliver đứng ở đầu khay.
 
 "Ba hàng, mỗi hàng bảy quả," bà Mina thì thào.
 
@@ -19,25 +19,29 @@ Giữa chợ có một chiếc bàn tròn, trên bàn là một khay trứng. Đ
 
 Hai bà cháu nhìn lại. Hai bà cháu đếm lại. Vẫn thế.
 
-Bây giờ em nhìn từ trên xuống nhé. Hàng ngang thì đi từ tay trái sang tay phải. Em đặt ngón tay vào chỗ bà Mina, rồi đi dọc một hàng của bà. Sau đó xoay trang sách cho Oliver lên phía trên, và đi dọc một hàng của cậu.
+Bây giờ em nhìn từ trên xuống nhé. Một hàng thì đi từ tay trái sang tay phải. Em đặt ngón tay vào chỗ bà Mina, rồi đi dọc một hàng của bà. Sau đó xoay trang sách cho Oliver lên phía trên, và đi dọc một hàng của cậu.
 
 ![Hàng của bà Mina ở đâu, hàng của Oliver ở đâu?](figs/02-vi.svg)
 
-Vậy ai đếm sai? Em nói thử xem.
+"Cháu đang đếm cột của bà đấy," bà Mina thì thào.
 
-Oliver nghĩ bên cậu nhiều trứng hơn, vì bảy hàng thì hơn ba hàng. Bà Mina lại nghĩ bên bà nhiều trứng hơn, vì hàng của bà dài hơn.
+"Cái bà gọi là cột thì cháu gọi là hàng ạ," Oliver thì thào.
 
-![Vẫn một chiếc khay ấy, vẽ hai lần. Em đếm hàng của từng người nhé.](figs/03-vi.svg)
+Vậy là chẳng ai đếm sai. Nhưng bên nào nhiều trứng hơn? Em nói thử xem.
 
-Mèo Euclid chẳng có hàng nào. Mèo ta chỉ muốn biết trên bàn có gì mà hai người nhìn mãi. Thế là phốc một cái, mèo ta nhảy lên.
+Oliver nghĩ bên cậu nhiều hơn, vì bảy hàng thì hơn ba hàng. Bà Mina lại nghĩ bên bà nhiều hơn, vì hàng của bà dài hơn.
 
-Mà chiếc bàn này thì xoay được. Người ta làm ra nó để xoay mà.
+![Hàng của ai dài hơn? Còn ai có nhiều hàng hơn?](figs/03-vi.svg)
+
+Mèo Euclid chẳng có hàng nào. Mèo ta chỉ muốn biết trên bàn có gì mà hai người nhìn mãi. Thế là phốc một cái, mèo ta nhảy lên. Chân mèo vừa chạm mép bàn, bàn liền xoay.
+
+Bàn này sinh ra là để xoay mà.
 
 ![Mặt bàn bắt đầu xoay. Lúc bàn dừng, chấm đỏ sẽ ở đâu?](figs/04-vi.svg)
 
 Cạch!
 
-Bàn đứng yên. Bàn đã quay ngang chiếc khay, tức là xoay khay một phần tư vòng. Trứng lắc lư trong ổ, rồi cũng nằm yên.
+Một chiếc chốt đồng giữ mép bàn lại, bàn đứng yên. Bàn vừa xoay một phần tư vòng, khay cũng xoay theo. Trứng lắc lư trong ổ, rồi cũng nằm yên. Mèo ta nhảy xuống. Mèo ta thích đứng chỗ nào không biết xoay hơn.
 
 *Không ai thêm vào, không ai lấy ra.*
 
@@ -49,7 +53,7 @@ Bà Mina vẫn đứng chỗ cũ. Oliver cũng vẫn đứng chỗ cũ. Cả hai
 
 "Ba hàng, mỗi hàng bảy quả!" Oliver thì thào cùng một lúc.
 
-Thế là hai bà cháu lại cãi nhau, chỉ khác là người nọ cãi lời của người kia.
+Thế là hai bà cháu lại cãi nhau, có điều lần này ngược hẳn lại.
 
 Đang nói dở, bà Mina bỗng im bặt. Câu bà vừa nói chính là câu lúc nãy của Oliver.
 
@@ -57,9 +61,9 @@ Chấm đỏ đã sang góc khác. Hàng nào cũng xoay theo khay. Còn trứng
 
 *Không ai thêm vào, không ai lấy ra.*
 
-Bà Mina lần chùm chìa khoá mà đếm. Đầu tiên bà đếm thêm bảy, như lúc khay chưa xoay. Rồi bà đếm thêm ba, như lúc này.
+Bà Mina đếm, đếm thật khẽ. Đầu tiên bà đếm thêm bảy, như lúc khay chưa xoay. Rồi bà đếm thêm ba, như lúc này.
 
-![Chiếc khay lúc chưa xoay và lúc đã xoay. Em đọc các số từ trên xuống. Mỗi bên dừng ở số nào?](figs/06-vi.svg)
+![Chiếc khay lúc chưa xoay và lúc đã xoay. Em đọc các số từ trên xuống. Mỗi lần đếm dừng ở số nào?](figs/06-vi.svg)
 
 Bảy được lấy ba lần là hai mươi mốt. Ba được lấy bảy lần cũng là hai mươi mốt.
 
@@ -84,7 +88,7 @@ Trên sào, cô gà mái nâu nhắm mắt lại. Lát nữa ai hỏi, cô sẽ 
 
 ## Đến lượt em
 
-Em xin người lớn một chiếc khay nướng bánh, một cái khăn bếp, 12 hạt đậu thật to và một chiếc kẹp phơi đồ. Trải khăn lên khay cho đậu khỏi lăn.
+Em xin người lớn một chiếc khay nướng bánh hoặc khay trà hình chữ nhật, một cái khăn bếp, 12 hạt đậu thật to và một chiếc kẹp phơi đồ. Trải khăn lên khay cho đậu khỏi lăn.
 
 ![Em sẽ xoay chiếc khay này. Cái gì sẽ đổi, cái gì sẽ không đổi?](figs/07-vi.svg)
 
@@ -93,7 +97,7 @@ Em xin người lớn một chiếc khay nướng bánh, một cái khăn bếp,
 3. Xoay khay từ từ, đến khi cạnh bên tay phải nằm ngay trước mặt em. Nói lại xem bây giờ có mấy hàng, mỗi hàng mấy hạt.
 4. Em để ý ba điều nhé. Chiếc kẹp ở đâu rồi? Các hàng bây giờ thế nào? Có bao nhiêu hạt đậu?
 
-Rồi em rủ một người ngồi ở cạnh bàn bên kia góc. Hai người cùng nói về hàng của mình một lúc, nhớ nói thì thào. Chơi xong, em đếm đậu trả vào túi, vì đậu không phải để cho em bé ngậm.
+Rồi em rủ một người ngồi ở cạnh bàn ngay bên phải em. Hai người cùng lúc nói hàng của mình, nhớ nói thì thào. Chơi xong, em đếm đậu cất vào túi, kẻo em bé nhặt bỏ vào miệng.
 
 ## Bí mật toán học
 
@@ -113,11 +117,11 @@ Trong phép nhân, đổi chỗ hai số cho nhau thì tích không đổi: 7 ×
 
 ## Dành cho người lớn
 
-**Ý chính.** Ba hàng bảy quả và bảy hàng ba quả trông chẳng giống nhau, nên với bé, hai bên bằng nhau không phải là chuyện đương nhiên. Chiếc khay cho bé thấy lý do: khay xoay, mà không quả nào thêm vào, không quả nào mất đi. Ở trường, ý này gọi là tính chất giao hoán của phép nhân. Sau này bé học bảng nhân sẽ đỡ được gần một nửa, vì thuộc một phép tính là có luôn phép tính thứ hai.
+**Ý chính.** Ba hàng bảy quả và bảy hàng ba quả trông chẳng giống nhau, nên với bé, hai bên bằng nhau không phải là chuyện đương nhiên. Chiếc khay cho bé thấy lý do: khay xoay, mà không quả nào thêm vào, không quả nào mất đi. Ở trường, ý này gọi là tính chất giao hoán của phép nhân. Sau này bé học bảng nhân sẽ đỡ được gần một nửa, vì thuộc một phép nhân là biết luôn phép nhân đổi chỗ của nó.
 
 **Khi bé nhầm.** Bé có thể bảo bảy hàng thì phải nhiều hơn ba hàng, hoặc hàng bảy quả thì phải nhiều hơn hàng ba quả. Cả hai lần bé mới nhìn có một số. Đừng sửa ngay. Hãy xoay khay về chỗ cũ rồi hỏi: "Lúc khay xoay, có hạt đậu nào chui thêm vào không?" Nếu bé lẫn các hàng, hãy để bé đưa ngón tay từ trái sang phải theo từng hàng.
 
-**Ngày mai.** Cùng bé tìm một khung cửa sổ nhiều ô kính, một vỉ sữa chua hay một thanh sô cô la. Một người nói có mấy hàng, mỗi hàng mấy ô. Người kia nghiêng đầu sang một bên rồi nói lại xem bây giờ các hàng thế nào.
+**Ngày mai.** Cùng bé tìm một khung cửa sổ nhiều ô kính, một vỉ trứng mười quả hay một thanh sô cô la. Một người nói có mấy hàng, mỗi hàng mấy ô. Người kia nghiêng đầu sang một bên rồi nói lại xem bây giờ các hàng thế nào.
 
 ## Ghi chú lịch sử
 
