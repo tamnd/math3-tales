@@ -1,254 +1,174 @@
 ---
 title: Với họ một mặt số, với ta hai
+form: 2
+quote: "Gửi ca ngày: lại có ai hào phóng với cái giỏ của chúng tôi. Xin thôi cho."
+by: "Ca đêm, mảnh giấy cài trên quai giỏ"
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm nay là thứ Bảy, và đúng trưa thì người chở dầu đến. Năm kệ đã có con số của mình. Kệ thứ sáu bày những cái bảng có mặt số, và nó có tới hai con số. Forsolk đếm được hai, bốn và sáu bảng ở hàng đầu, còn người coi kho trên thì viết là một, hai và ba. Thế mà hôm qua Alice vừa chứng minh rằng không ai đếm một cái kệ ra số khác được.
+Tấm thẻ đổi là vì vừa đổi ca. Ở Xưởng Tối lúc nào cũng tối, nên ca đêm muốn bắt đầu lúc nào thì bắt đầu, và thường là sau bữa trưa. Sáng nào ca ngày cũng treo lên cửa tấm thẻ ghi số 2, trưa nào ca đêm cũng gỡ xuống rồi treo tấm thẻ ghi số 1, và hai bên đã bực nhau vì chuyện ấy từ nhiều năm nay.
+
+Sau cánh cửa là những số có dạng $a+bi$, chẳng hạn $3+2i$, với $i\cdot i=-1$. Ở trường người ta gọi đó là số phức, còn ca đêm gọi là số xoay. Ca đêm có một mặt số dành cho loại số này, kim của mặt số chỉ vào đâu trên mặt phẳng cũng được. Một mặt số, một cây kim, một tấm thẻ ghi số 1.
+
+Ca ngày không biết loại mặt số ấy. Họ tính bằng số thực thông thường, và với cùng chiếc kệ này họ cần hai mặt số. Một mặt cho biết sang phải bao nhiêu, một mặt cho biết lên trên bao nhiêu. Với $3+2i$, hai mặt số chỉ 3 và 2.
+
+![Hình 1. Giữa trưa. Ca ngày mang số 2, ca đêm mang số 1, mà chỉ có một cây đinh.](figs/01-vi.svg)
+
+Rắc rối nhất là cái giỏ cạnh cửa, nơi cất cơ sở của chiếc kệ. Buổi tối trong giỏ có một lọ, nhãn ghi 1. Buổi sáng ca ngày bỏ thêm lọ $i$ vào. Buổi trưa ca đêm lại lấy lọ ấy ra. Oliver biết ngay là lỗi của ai. Trong bóng tối thì đếm dễ nhầm, vậy là ca đêm đã bỏ sót.
+
+Trong hai ca, ca nào đã nhầm?
+
+## Hai mảnh giấy, một cái giỏ
+
+![Hình 2. Cùng một số 3 + 2i, trên một mặt số của ca đêm và trên hai mặt số của ca ngày.](figs/02-vi.svg)
+
+Trước hết Alice nhờ ca đêm lấy $3+2i$ mà chỉ dùng lọ 1. Chỉ một thoáng là xong. Lấy một lượng bằng $3+2i$ từ lọ ấy, vì $(3+2i)\cdot1=3+2i$. Cứ thế thì số nào trên kệ cũng lấy được, và thêm lọ thứ hai là thừa. Lọ $i$ chẳng thêm được gì, vì đó là $i$ lần lọ 1.
+
+Rồi cô nhờ ca ngày làm đúng việc ấy. Họ được lấy 3 lần lọ 1, hoặc một nửa, hoặc $-2$ lần. Nhưng tất cả đều nằm trên một đường thẳng, mà $3+2i$ thì không nằm trên đó. Ở đây lọ $i$ không phải là bội của lọ 1, vì $i$ không có trong những số mà ca ngày được dùng. Với cả hai lọ thì họ với tới tất cả: $3\cdot1+2\cdot i$. Và $a\cdot1+b\cdot i$ chỉ bằng 0 khi cả $a$ lẫn $b$ bằng 0, nên hai lọ độc lập tuyến tính.
+
+![Hình 3. Những gì với tới được chỉ bằng lọ 1. Ca đêm với tới cả mặt phẳng, ca ngày chỉ tới được một đường thẳng.](figs/03-vi.svg)
+
+| Ca | Số được dùng làm lượng | Cơ sở | Số chiều |
+|---|---|---|---|
+| đêm | mọi số $a+bi$ | 1 | 1 |
+| ngày | các số thực | 1 và $i$ | 2 |
+
+Không ai nhầm cả. Đồ vật trên kệ vẫn là những thứ ấy, cộng với nhau vẫn theo cách ấy. Chỉ có điều những số được dùng làm lượng thì ít hơn, mà ít lượng hơn thì cần nhiều lọ hơn. Không gian có số chiều *trên một trường*, và ai quên nói tên trường thì mới nói được một nửa. Vì thế người ta ghi trường ở bên dưới:
+
+$$\dim_{\mathbb C}\mathbb C=1,\qquad\dim_{\mathbb R}\mathbb C=2$$
+
+Chuyển từ trường lớn về trường nhỏ hơn được gọi là **thu hẹp vô hướng**. Vô hướng là những số được dùng làm lượng. Không điều luật nào trong tám điều bị phạm vì việc này, bởi điều gì đúng với mọi $a+bi$ thì cũng đúng với các số thực nằm trong đó.
+
+::: {.verse}
+**Hai mảnh giấy trên một cái giỏ**
+
+| Ca đêm viết: lọ i thừa,
+| Vì i lần một là vừa ra i.
+| Ca ngày viết: thiếu lọ i,
+| Một mình lọ một nằm lì đường ngang.
+|
+| Hai ca tính rất đàng hoàng,
+| Kệ đồ vẫn thế, chẳng mang đi gì.
+| Số ngày dùng chẳng nhiều chi:
+| Đêm cần một lọ, ngày thì cần hai.
 :::
 
-Người coi kho trên xuống đến nơi, trên khuyết áo cài một bông hoa.
+Nếu ca đêm đủ dùng với $n$ lọ thì bên cạnh mỗi lọ $e$, ca ngày đặt thêm lọ $ie$. Chẳng hạn không gian các cặp số phức, $\mathbb C^2$, ban ngày có cơ sở
 
-"Để mọi người thấy là trên đời có thứ này," ông nói, và đưa bông hoa lại gần đèn thêm một chút. Ông gầy và rất thẳng, giống hệt nét chữ của ông. Ông mang theo nến riêng, và ông nhìn quanh nhà kho như người ta nhìn vào tủ bếp nhà khác. "Tối thật," ông nói.
+$$(1,0),\quad(i,0),\quad(0,1),\quad(0,i),$$
 
-"Lúc đầu thôi," Forsolk nói. "Về sau thì quen với việc chẳng thấy gì."
+và $(1+i,2)$ ban ngày có các lượng 1, 1, 2, 0. Ban đêm số chiều là $n$ thì ban ngày là $2n$. Nhân tiện, máy tính thuộc về ca ngày. Máy tính ghi mỗi số phức bằng hai số thông thường, nên một tín hiệu gồm 1000 số phức cần 2000 chỗ.
 
-Đã mười một giờ hai mươi. Sáng nay Alice không phải xỏ giày. "Bác với ông đếm giúp cháu ạ," cô nói. "Cả hai người. Cùng một kệ, và đếm to lên ạ."
+## Cỗ máy chỉ một ca công nhận
 
-Mỗi bảng trên kệ có ba mặt số. Trên mỗi mặt số có một cây kim, muốn kéo dài bao nhiêu cũng được và muốn đặt theo hướng nào cũng được. Cộng hai bảng thì cộng từng mặt số: đặt kim này nối vào đầu kim kia, như những mũi tên hồi hè.
+Ca đêm có một cỗ máy nhân với $1+i$. Tấm biển của máy chỉ có đúng một số, $1+i$. Ca ngày thì xem hai lọ của mình biến thành gì: 1 thành $1+i$, còn $i$ thành $i\cdot(1+i)=-1+i$. Đó là hai cột của tấm biển ca ngày:
 
-Người trên đếm trước. Ông lấy một cái bảng có kim thứ nhất dài đúng một và chỉ sang phải, còn hai kim kia nằm ở số không. "Một," ông nói. Rồi y như thế với mặt số thứ hai. "Hai." Rồi mặt số thứ ba. "Ba. Từ ba bảng này tôi làm ra bảng nào cũng được. Không thiếu, không thừa." Ông lau mấy ngón tay.
+$$\begin{pmatrix}1&-1\\1&1\end{pmatrix}$$
 
-Forsolk thì đọc thuộc lòng. "Mặt số thứ nhất, sang phải. Mặt số thứ nhất, lên trên. Mặt số thứ hai, sang phải. Mặt số thứ hai, lên trên. Mặt số thứ ba cũng vậy. Sáu. Không thiếu, không thừa."
+Máy này quay mọi thứ đi 45 độ và kéo giãn $\sqrt2$ lần, vì $1+i$ nằm trên đường chéo của hình vuông cạnh 1. Với thừa số $a+bi$, cũng làm như vậy thì được tấm biển có hai hàng là $a,\ -b$ và $b,\ a$.
 
-Hai người nhìn nhau. Trông là biết họ đã làm việc này qua thư suốt hai mươi năm.
+![Hình 4. Nhân với 1 + i. Hình vuông nét đứt có các đỉnh 0, 1, 1 + i và i được quay 45 độ và to ra.](figs/04-vi.svg)
 
-"Thế nào cũng phải có một người sai chứ ạ," Oliver nói, đầy hy vọng.
+Trên tấm biển kiểu ấy, hàng dưới chép lại hàng trên, chỉ đổi chỗ và đổi một dấu. Nhưng ca ngày muốn ghi gì lên biển mà chẳng được. Vì vậy họ có những cỗ máy mà ca đêm không công nhận. Nổi tiếng nhất là tấm gương. Gương biến $a+bi$ thành $a-bi$, và tấm biển ca ngày của gương có hai hàng là $1,\ 0$ và $0,\ {-1}$. Gương giữ nguyên phép cộng, và giữ nguyên phép nhân với số thực.
 
-Alice đã lắng tai tìm chỗ sai. Trong số ba không có. Trong số sáu cũng không có. Thế mới gay.
+Ca đêm đem số $i$ của mình ra thử. Gương biến 1 thành 1. Vậy nếu gương tuyến tính đối với ca đêm thì $i\cdot1$ phải thành $i$ lần 1, tức là thành $i$. Nhưng gương lại biến $i$ thành $-i$. Do đó gương tuyến tính trên $\mathbb R$ mà không tuyến tính trên $\mathbb C$. Máy nào tuyến tính đối với ca đêm thì cũng tuyến tính đối với ca ngày, còn ngược lại thì không.
 
-## Hai cái núm
+![Hình 5. Hai đường đi từ z = 3 + 2i. Nhân với i trước rồi soi gương thì tới phía dưới bên trái, soi gương trước rồi nhân với i thì tới phía trên bên phải.](figs/05-vi.svg)
 
-"Nhỏ hơn nữa đi ạ," cô nói. "Một mặt số thôi. Với một đơn hàng."
+## Lọ pha từ lọ
 
-"Sang phải ba, lên trên hai," Oliver nói.
+Chuyện ấy cũng xảy ra với các độ dài ở truyện 1.4. Các số $a+b\sqrt2$ với $a$, $b$ là phân số làm thành một trường, $\mathbb Q(\sqrt2)$. Trên trường số hữu tỉ, trường này có cơ sở $1,\sqrt2$ và số chiều 2. Giờ hãy lấy các số $u+v\sqrt3$, trong đó $u$ và $v$ lấy từ $\mathbb Q(\sqrt2)$. Trên trường ấy, cơ sở là $1,\sqrt3$. Quả thật $\sqrt3$ chưa có sẵn trong đó: $(a+b\sqrt2)^2=a^2+2b^2+2ab\sqrt2$ chỉ bằng 3 khi $ab=0$, và khi ấy $3=a^2$ hoặc $3=2b^2$, mà không phân số nào làm được.
 
-Người trên lấy một cái bảng có cây kim dài đúng một, chỉ sang phải. Ông rút trong túi áo gi lê ra một cái núm nhỏ và gắn vào lưng bảng. Ông kéo cho kim dài ra, dài ra nữa. Rồi ông *xoay*, cây kim quay lên và dừng đúng chỗ Oliver muốn. "Hàng đầu một bảng, và một con số cho nó," ông nói. "Ba cộng hai *i*."
+Còn trên trường số hữu tỉ? Lúc này chính mỗi lượng $u$ cũng phải pha từ 1 và $\sqrt2$. Vậy cần đến các tích:
 
-"Đấy là hai con số mà," Oliver nói.
+| nhân | $1$ | $\sqrt2$ |
+|---|---|---|
+| $1$ | $1$ | $\sqrt2$ |
+| $\sqrt3$ | $\sqrt3$ | $\sqrt6$ |
 
-"Một thôi," người trên nói. "Nó biết phải đi bao xa, và biết phải đi hướng nào. Chữ *i* là quay trái một phần tư vòng. Con số nào của tôi cũng biết quay. Số mà không biết quay thì còn ra số gì nữa?"
+Bốn lọ. Bốn lọ này với tới tất cả, vì $u+v\sqrt3$ tách được ra theo chúng. Và chúng độc lập tuyến tính: nếu có một cách pha cho ra 0 thì ta gom lại theo 1 và $\sqrt3$. Dấu ngoặc đứng trước mỗi lọ trong hai lọ ấy là một số của $\mathbb Q(\sqrt2)$ và phải bằng 0. Khi đó trong mỗi dấu ngoặc, cả hai lượng đều bằng 0.
 
-"Số của tôi," Forsolk nói.
+![Hình 6. Tòa tháp gồm ba trường. Mỗi bậc thang có số chiều 2, cả tòa tháp có số chiều 2 · 2.](figs/06-vi.svg)
 
-Cái núm của bác to và đã mòn. Alice gắn nó vào chính cái bảng ấy. Kim dài ra, kim ngắn lại, kim đi qua số không rồi thò sang phía bên kia. Sang phải ba thì chẳng khó gì. Nhưng lên trên thì nó không chịu, cô dỗ thế nào cũng không. Nó cứ chạy qua chạy lại như nằm trên đường ray.
+Trong lập luận này chẳng có gì riêng của $\sqrt2$. Nếu một trường nhỏ nằm trong một trường lớn hơn, và trường lớn có số chiều $k$ trên trường nhỏ, thì không gian có số chiều $n$ trên trường lớn sẽ có số chiều $k\cdot n$ trên trường nhỏ. Đó là **quy tắc tháp**. Với 2 và 2 thì không thấy được phải nhân hay phải cộng. Với $\mathbb C^3$ thì thấy: ban đêm là 3, ban ngày là 6 chứ không phải 5.
 
-"Số thường mà," Forsolk nói. "Nó không rời đường ray đâu."
+## Đơn đặt số sáu
 
-"Vậy là hàng đầu còn thiếu một cái," Alice nói. "Một cái đứng thẳng." Cô lấy thêm một bảng có kim chỉ lên trên. Thế là được: ba lần bảng thứ nhất và hai lần bảng thứ hai.
+Gần tối có người đặt một trường gồm sáu số. Ông Forsolk chẳng cần giở sổ ra tra.
 
-$$3 + 2i = 3 \cdot 1 + 2 \cdot i$$
+Một trường chỉ có hữu hạn số thì có đặc số là một số nguyên tố $p$, như ở truyện 1.1: cứ cộng thêm 1 mãi, sau $p$ bước sẽ về 0. Vậy đồng hồ $p$ giờ nằm ngay trong trường ấy. Hãy thu hẹp vô hướng về chiếc đồng hồ này. Khi đó trường là một không gian trên đồng hồ, có số chiều hữu hạn $n$ nào đó, và theo truyện 1.5 thì có $p^n$ phần tử. Nhưng 6 không phải là lũy thừa của một số nguyên tố, 10 cũng không.
 
-![Hình 1. Vẫn một cây kim ấy, đếm hai lần. Bên trái, một cây kim ở hàng đầu được một con số vừa kéo dài vừa xoay. Bên phải không có gì xoay được, nên cần hai cây kim và hai con số.](figs/7-dial.svg)
+Số 4 thì phải, vì $4=2^2$. Vậy một trường bốn phần tử sẽ là một không gian có số chiều 2 trên đồng hồ hai giờ, với cơ sở $1,w$ và các phần tử $0,1,w,w+1$. Chỉ còn thiếu một điều: $w\cdot w$ bằng bao nhiêu. Ta quy ước $w\cdot w=w+1$, thế là đủ:
 
-Cô gắn lại cái núm của người trên và xoay cây kim thứ nhất một phần tư vòng. Nó đứng thẳng lên. Trông nó giống hệt cái bảng thứ hai của Forsolk.
+| nhân | $1$ | $w$ | $w+1$ |
+|---|---|---|---|
+| $1$ | $1$ | $w$ | $w+1$ |
+| $w$ | $w$ | $w+1$ | $1$ |
+| $w+1$ | $w+1$ | $1$ | $w$ |
 
-"Vì thế nên ông mới bảo bác ấy viết cái gì cũng hai lần," cô nói chậm rãi. "Với *ông* thì cái thứ hai là đồ thừa. Ông làm ra nó từ cái thứ nhất, chỉ cần xoay một phần tư vòng. Còn bác ấy thì không xoay được. Bác ấy phải có nó." Cô nhìn từ cái núm nhỏ sang cái núm to. "Bác ấy viết hai lần vì *trong đó* có hai con số! Mỗi con số của ông chứa hai con số của bọn cháu. Sang phải bao nhiêu, và lên trên bao nhiêu."
+Hàng nào cũng có số 1, nên chia được cho mọi số khác 0. Các luật khác của trường cũng đúng, có thể kiểm tra từng trường hợp một. Đây chính là trường bốn phần tử đã nhắc ở truyện 1.1. Với mỗi lũy thừa của một số nguyên tố đều có một trường như thế, điều này ta tạm tin. Chứng minh cần biết nhiều hơn về các công thức, và nằm ở tập A4.
 
-"Mặt số nào cũng thế," Oliver nói. "Một mặt số thì hai. Hai mặt số thì bốn. Ba mặt số..."
+![Hình 7. Trường bốn phần tử. Nhân với w thì đi một vòng, từ 1 đến w, đến w + 1 rồi trở về 1.](figs/07-vi.svg)
 
-"Sáu," Alice nói. "Lúc nào cũng *gấp đôi*. Có nhầm đâu. Chẳng ai nhầm cả."
+## Con đường đã đi
 
-Thật khó nói trong hai người ai thất vọng hơn.
+![Hình 8. Con đường của truyện này. Đồ vật giữ nguyên, chỉ những số dùng làm lượng là thay đổi.](figs/08-vi.svg)
 
-![Hình 2. Ở trên thì ba bảng là đủ, vì trên đó xoay được. Ở dưới, bên cạnh mỗi bảng phải có thêm bảng thứ hai, với cây kim xoay thêm một phần tư vòng.](figs/7-double.svg)
+::: {.verse}
+**Đơn đặt số sáu**
 
-"Mà bài chứng minh của em vẫn đúng," Alice nói, và nghe giọng thì biết với cô chuyện này còn quan trọng hơn dầu đèn. "Em đổi lọ. Từ đầu đến cuối em chỉ đổi *lọ* thôi. Em có đổi cái núm đâu! Con số ấy không phải của riêng cái kệ. Nó là của cái kệ cùng với những con số mà mình đem ra đếm." Cô kéo tờ khai lại và tìm dòng của mấy cái bảng. "*Kệ này đếm bằng những con số nào?* Chỗ này để trống mà!"
+| "Bán trường sáu phần tử!"
+| Thủ kho đáp rằng không:
+| "Có bốn, năm, bảy, tám,
+| Có chín nữa, xếp chồng.
+|
+| Hai chỉ nhân với hai,
+| Ba chỉ nhân cùng ba.
+| Sáu đòi cả hai thứ,
+| Kho nào tìm cho ra?"
+:::
 
-"Cái đó thì ai chẳng biết," Forsolk và người trên nói cùng một lúc.
-
-Đó là điều đầu tiên hai người đồng ý với nhau trong hai mươi năm.
-
-Alice lật tờ khai lại. "*Người trên đếm nửa là xong, mà không nói dối.*"
-
-Người trên đã đeo kính lên và đang đọc qua vai cô. "*Không nói dối*," ông nói. "Rất chính xác."
-
-"Đằng trước còn một câu nữa ạ," Oliver nói.
-
-"Tôi đọc thế là đủ rồi," người trên nói.
-
-"Thế nếu trên kho của ông lại có một kho nữa thì sao?" giáo sư Abel hỏi. "Một kho có những con số mà mỗi số chứa hai con số của ông?"
-
-"Trên tôi chẳng có gì," người trên nói. "Trên tôi là mái nhà."
-
-"Câu ấy đúng hơn ông tưởng đấy," giáo sư nói, và trông ông rất khoái chí.
-
-## Bốn cái thùng
-
-Cạnh kệ có bốn cái thùng đóng đinh kín. Thùng nào cũng dán nhãn *Kho trên*, và trên thùng nào Forsolk cũng lấy phấn ghi những thứ trong đó cần mấy cái ở hàng đầu. Cái gì bác cũng ghi như thế. *4*, rồi *2*, rồi *6*, rồi *5*.
-
-"Đếm bằng núm của tôi," bác nói. "Hồi mùa xuân."
-
-"Mấy thùng này tôi tìm mãi," người trên nói. "Tôi mang lên luôn."
-
-"Cả bốn thùng ạ?" Oliver hỏi.
-
-Bạn dừng ở đây một lát nhé. Nhãn ghi rằng cả bốn thùng đều từ kho trên xuống, mà ở trên ấy thứ gì cũng kéo được bằng cái núm nhỏ, cái núm biết xoay. Forsolk thì đếm bằng cái núm to, và bác đếm giỏi. Bạn có tin mấy cái nhãn không?
-
-Oliver đặt một chân lên cái thùng cuối cùng. "Thùng này không phải của ông đâu ạ," cậu nói.
-
-"Trên thùng ghi thế mà," người trên nói.
-
-"Trên thùng còn ghi *năm* nữa. Nếu núm của ông dùng được cho nó thì ở trên ấy nó phải có mấy cái ở hàng đầu. Một, hai hay ba, mấy cũng được. Xuống dưới này thì gấp đôi. Bốn là hai cái của ông. Hai là một, sáu là ba. Thế còn năm ạ?"
-
-Người trên xòe tay ra đếm. Ông đếm được đến hai. Rồi ông nhìn ngón tay thứ ba một lúc lâu.
-
-"Hai rưỡi," ông nói, rồi im bặt.
-
-"Mà cháu còn chưa mở nó ra đấy," Oliver nói. Với cậu thì chuyện này mới thật là lạ.
-
-Rồi họ vẫn mở, vì cậu vẫn muốn xem. Trong thùng là năm cái đồng hồ đo nhỏ xếp thành một hàng, kim nào cũng chạy lên chạy xuống trong một cái khe. Người trên gắn núm của ông vào một cái. Kéo thì được, nhưng ông vừa định xoay thì cây kim vướng vào mép khe và đứng im tại chỗ.
-
-"Chín năm," có người nói sau lưng họ. Đó là Dunmirra, bà đến lấy đèn. "Tôi tìm mấy cái này chín năm rồi."
-
-"Chắc hồi ấy hết nhãn khác," Forsolk nói.
-
-![Hình 3. Bốn cái thùng dán cùng một thứ nhãn. Người trên đang tính xem năm thì bằng mấy cái ở hàng đầu của ông.](figs/7-crates.svg)
-
-## Bảy ngọn đèn
-
-Đúng trưa thì nghe tiếng con lừa. Nó không thích cái thang máy, và nó nói điều đó suốt mười một phút.
-
-Người chở dầu nhỏ thó, đeo cái tạp dề không một vết bẩn. "Chưa đổ giọt nào bao giờ," bác nói thay cho lời chào, rồi chìa tay xin tờ khai. Bác đọc từng dòng. Đến dòng của mấy cái bảng thì bác dừng lại.
-
-"Trên kia ghi ba," bác nói.
-
-"Ba cũng đúng ạ," Alice nói. Mặt cô nóng bừng. "Bằng số biết quay. Nhưng ở đây bọn cháu đếm bằng số thường, nên là sáu. Ở cột đầu có ghi rồi ạ. À, bây giờ mới có."
-
-Bác nhìn cô lâu hơn một chút. Rồi bác gật đầu, một cái. Về sau Forsolk kể rằng ngần ấy năm bác chưa thấy thế bao giờ.
-
-Trên mỗi kệ có treo một ngọn đèn. Không ai bảo hai anh em, vì có ai nhìn thấy chúng đâu. Người chở dầu leo lên thang bảy lần và leo xuống thang bảy lần. Bác không đổ giọt nào, và bác nhắc điều đó bảy lần. Dunmirra cầm lửa đi sau, và ánh sáng đi từ kệ này sang kệ kia. Hóa ra nhà kho cũng có tường. Ít nhất là ba bức. Ở phía thứ tư, kệ công thức vẫn còn chạy tiếp.
-
-Đầu mỗi kệ có một con số: *vô tận* với *vô tận*, một, ba, sáu, rồi lại sáu.
-
-Forsolk nhìn xuống sàn. Chỗ bác đứng từ mùa xuân có hai mảng sạch trong lớp bụi, hình hai chiếc giày. Bác ngắm chúng một lúc. Rồi bác bước một bước. Đó là một bước chân hết sức bình thường, và ai cũng lịch sự nhìn đi chỗ khác.
-
-"Thừa một cái kệ," Oliver nói.
-
-Dưới ngọn đèn thứ bảy là một cái kệ trống không. Nhưng đầu kệ đã ghi số tám.
-
-"Nó làm sao nằm vừa trên đó được ạ," Oliver nói.
-
-"Không vừa," Forsolk nói. "Nhưng chỗ của nó là ở đấy."
-
-![Hình 4. Nhà kho hôm thứ Bảy, quá trưa một chút. Trên sàn còn thấy chỗ Forsolk từng đứng.](figs/7-store.svg)
-
-Người trên hắng giọng. "À, tôi nhớ ra," ông nói, và rút trong túi ngực một tờ giấy đã ngả vàng. "Lúc tôi nhận cái ngăn kéo thì tờ này đã nằm trong ngăn kéo. Tôi viết thư cho kho dưới về nó mười chín lần rồi."
-
-Đó là một tờ hóa đơn. *Tấm biển của Số Tám. Khắc số: 64. Dấu phẩy: không có. Gạch phân số: không có. Xin vui lòng thanh toán.*
-
-"Nó có *tấm biển* ạ?" Alice hỏi.
-
-"Bên cạnh mặt số cuối cùng," Dunmirra nói. "Dưới tấm vải dầu. Từ ngày kéo phanh đến giờ chưa ai giở ra." Bà nhìn mặt hai anh em. "Và cứ để yên đấy. Người ta đang ngủ thì không ai giật chăn."
-
-"Sáu mươi tư," Oliver nói. "Tám nhân tám. Hai bên đều tám thì có đúng ngần ấy đôi."
-
-"Mà không có dấu phẩy," Alice nói. "Thợ khắc thì cái gì cũng tính tiền. Hóa đơn không có dấu phẩy thì trên tấm biển cũng không có. Phân số cũng không." Cô lấy tấm thẻ trong túi ra. Dưới câu thứ nhất vẫn còn chỗ, và cô viết thật chậm, để hai câu đứng cạnh nhau cho đẹp.
-
-*Cần tám con số, và bảy thì không đủ. Mọi con số trên tấm biển đều là số nguyên.*
-
-"Thế là mình biết hai điều về nó rồi," cô nói, "mà mình còn chưa nhìn thấy nó."
-
-"Với phần lớn người ta thì còn biết ít hơn thế," Dunmirra nói.
+Từ tối hôm ấy, trên cây đinh treo một tấm thẻ mới do Alice viết: *1 trên trường số phức, 2 trên trường số thực.* Hai ca đều đọc và đều gật đầu, mỗi bên gật với nửa của mình. Ông Forsolk thì không thuộc ca nào, hoặc thuộc cả hai, vì chiếc ghế của ông kê đúng trên ngưỡng cửa. Ông đẩy qua mặt quầy cái tay quay của ổ khóa cũ, kèm ba đồng xu và một tờ giấy kẻ ô. Ai muốn tự tay thử mọi chuyện mà không cần đến ông?
 
 ## Bí mật toán học
 
-Giả sử trường $F$ nằm trong một trường lớn hơn $K$, như các số thực $\mathbb{R}$ nằm trong các số phức $\mathbb{C}$. Khi đó không gian nào đếm bằng $K$ thì cũng đếm được bằng $F$: ta chỉ việc dùng một phần các con số thôi. Việc ấy gọi là *thu hẹp vô hướng*. Các vector vẫn là các vector cũ, nhưng số chiều thì đổi.
+> Cho $K$ là một trường, $F$ là một trường nhỏ hơn nằm trong $K$, và $V$ là một không gian vector trên $K$.
+>
+> **Thu hẹp vô hướng:** vẫn tập hợp $V$ với phép cộng cũ, nhưng chỉ các số của $F$ được dùng làm lượng. Đó là một không gian vector trên $F$. Mọi ánh xạ $K$-tuyến tính đều là $F$-tuyến tính, nhưng ngược lại thì không phải lúc nào cũng đúng.
+>
+> **Bậc của mở rộng:** $[K:F]=\dim_FK$.
+>
+> **Quy tắc tháp:** nếu $a_1,\dots,a_k$ là một cơ sở của $K$ trên $F$ và $v_1,\dots,v_n$ là một cơ sở của $V$ trên $K$ thì các tích $a_iv_j$ là một cơ sở của $V$ trên $F$. Do đó $\dim_FV=[K:F]\cdot\dim_KV$.
+>
+> **Ví dụ:** $\dim_{\mathbb R}\mathbb C^n=2n$, với cơ sở $e_1,ie_1,\dots,e_n,ie_n$.
+>
+> **Trường hữu hạn:** một trường hữu hạn có $p^n$ phần tử, trong đó số nguyên tố $p$ là đặc số và $n$ là số chiều trên đồng hồ $\mathbb F_p$.
 
-Chính trường $K$ là một không gian trên $F$. Số chiều của nó gọi là *bậc*, viết là $[K : F]$. Nó cho biết trong một con số ở trên có mấy con số ở dưới. Mỗi số phức là $a \cdot 1 + b \cdot i$ theo đúng một cách, nên $[\mathbb{C} : \mathbb{R}] = 2$. Nếu $V$ là một không gian trên $K$ thì
+Cách đọc các ký hiệu: $\mathbb R$ là trường số thực, $\mathbb C$ là trường số phức, $\mathbb Q$ là trường số hữu tỉ. Ký hiệu $[K:F]$ đọc là "bậc của $K$ trên $F$" và không liên quan gì đến phép chia. $K$-tuyến tính nghĩa là mọi số của $K$ đều đưa được ra ngoài ánh xạ.
 
-$$\dim_F V = [K : F] \cdot \dim_K V.$$
+## Sổ tay của Alice
 
-Muốn có một cơ sở ở dưới, ta lấy từng vector cơ sở ở trên nhân với từng số trong cơ sở của $K$. Vậy $\mathbb{C}^3$ có số chiều 3 ở trên và $2 \cdot 3 = 6$ ở dưới. Nếu đặt thêm một trường thứ ba lên trên nữa thì các bậc nhân với nhau, tầng này nhân tầng kia, và vì thế người ta gọi nó là *tháp trường*. Bên trên $\mathbb{C}$ thì không xây được tầng nào có bậc hữu hạn lớn hơn 1. Trên ấy chỉ còn mái nhà.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Số chiều trên một trường | Một cây đinh, hai tấm thẻ | Nói số chiều thì nói luôn được dùng những số nào |
+| Thu hẹp vô hướng | Vẫn chiếc kệ ấy, sang ca sau | Tính bằng số thực trong một không gian phức |
+| $K$-tuyến tính và $F$-tuyến tính | Tấm gương chỉ ca ngày công nhận | Hỏi xem một ánh xạ tuyến tính đối với ai |
+| Quy tắc tháp | Lọ pha từ lọ | Tìm số chiều qua hai bước |
+| $p^n$ phần tử | Đơn đặt số sáu | Biết trường hữu hạn nào không thể có |
 
-Nhân với một số biết quay, nhìn từ dưới lên, là một cỗ máy, và nó có một bảng số. Với $3 + 2i$ thì bảng ấy là
+## Thử nghĩ xem
 
-$$\begin{bmatrix} 3 & -2 \\ 2 & 3 \end{bmatrix}.$$
+1. Với vector $(2-i,3i)$ trong $\mathbb C^2$, ca ngày cần bốn lượng nào? Và ban ngày $\mathbb C^5$ có số chiều bao nhiêu?
+2. Tấm biển ca ngày của phép "nhân với $2-3i$" trông thế nào? Hãy thử lại với số $1+i$.
+3. Một trường 8 phần tử có chứa được trường 4 phần tử không?
 
-Và bây giờ là lời hứa từ truyện 1.1: vì sao không có trường nào có sáu con số? Trong một trường hữu hạn, ta cứ đếm $1$, $1 + 1$, $1 + 1 + 1$, cứ thế, và đến một lúc nào đó thì về lại số không. Vậy trong trường có một chiếc đồng hồ $p$ giờ, và $p$ là số nguyên tố. Thế thì cả trường là một không gian đếm bằng chiếc đồng hồ ấy. Nếu hàng đầu có $n$ lọ thì có $p \cdot p \cdots p = p^n$ đơn hàng, và mỗi con số của trường là đúng một đơn hàng. Bốn, tám và chín viết được như thế. Sáu và mười thì không.
-
-::: verse
-| Lọ nào đổi cũng được thôi,
-| con số cuối kệ vẫn ngồi chỗ xưa.
-| Chỉ xin hỏi trước: bạn đưa
-| số nào ra đếm cho vừa lòng nhau?
-
-*Viết bằng sơn trên cửa nhà kho. Forsolk viết, còn người coi kho trên thì sửa một dấu phẩy.*
+::: {.answers}
+**Lời giải.** 1. Trong cơ sở $(1,0),(i,0),(0,1),(0,i)$, các lượng là $2,-1,0,3$. Ban ngày $\mathbb C^5$ có số chiều $2\cdot5=10$. 2. Số 1 thành $2-3i$, còn $i$ thành $3+2i$, nên tấm biển là $\begin{pmatrix}2&3\\-3&2\end{pmatrix}$. Với $1+i$, ban ngày là $(1,1)$, tấm biển cho $(5,-1)$, và đúng là $(2-3i)(1+i)=5-i$. 3. Không. Nếu chứa được thì trường 8 phần tử là một không gian trên trường 4 phần tử, có số chiều $n$ nào đó, và có $4^n$ phần tử. Nhưng $4^1=4$ và $4^2=16$.
 :::
 
-## Thử tại nhà: hai cách đến một viên gạch
+## Ghi chú lịch sử
 
-Bạn cần một cái sàn lát gạch, một món đồ nhỏ làm kho báu và hai người giúp. Cả hai đứng trên cùng một viên gạch và nhìn về cùng một bức tường. Với người thứ nhất, bạn chỉ được nói một điều: đi bao xa, tiến hay lùi. Với người thứ hai, bạn được nói đi bao xa *và* phải xoay người bao nhiêu trước khi đi. Hãy đặt kho báu ở chỗ nào tùy thích. Người thứ hai bao giờ cũng đến nơi chỉ với một lời nhắn. Người thứ nhất thì không, trừ khi gặp may.
+**Bộ đôi và bộ ba.** Ngày 4 tháng 11 năm 1833, William Rowan Hamilton đọc trước Viện Hàn lâm Hoàng gia Ireland một bài báo, trong đó ông viết số phức thành cặp số thực. Như vậy ông đã đặt hai mặt số vào chỗ của một. Sau đó ông muốn nhân cả những bộ ba số. Sáng nào các con cũng hỏi ông đã nhân được chưa, và ông phải đáp rằng ông mới chỉ biết cộng và trừ. Ngày 16 tháng 10 năm 1843, ông tìm ra cách làm với bốn số. Đó là các quaternion, và với chúng thì thừa số nào đứng trước lại là chuyện quan trọng.
 
-Bây giờ cho người thứ nhất một người bạn nhìn sang bên trái, và để người bạn ấy xuất phát từ chỗ người thứ nhất dừng lại. Hai lời nhắn, và lần nào họ cũng đến nơi. Nếu người bạn cũng nhìn về bức tường ấy, hoặc về bức tường sau lưng, thì chẳng giúp được gì.
+**Bốn không chia hết cho ba.** Chỉ dùng thước thẳng và compa, có dựng được cạnh của hình lập phương có thể tích gấp đôi không? Năm 1837, Pierre Wantzel là người đầu tiên chứng minh rằng không. Nói theo truyện này: mỗi bước dựng bằng thước và compa dẫn tới một trường có số chiều nhiều nhất là 2 trên trường trước đó, nên sau mọi bước, số chiều là một lũy thừa của 2. Nhưng $\sqrt[3]2$ thuộc về một trường có số chiều 3, và theo quy tắc tháp thì 3 phải là ước của lũy thừa ấy. Chi tiết nằm ở tập A5.
 
-::: {.play #turning-knob}
-![](figs/play-still.svg)
-
-**Dùng núm nào?** Hãy đưa cây kim đến cái vòng, lúc thì bằng cái núm thường của Forsolk, lúc thì bằng cái núm biết xoay của người trên. Có năm việc, trong đó có hai việc không làm được. Nếu bạn cho là gặp phải việc như thế thì cứ nói ra. *Trên giấy: vẽ cây kim sang phải 3 và lên trên 2 trên giấy kẻ ô, rồi ghép nó từ những cây kim khác.*
-:::
-
-## Câu đố
-
-1. Một cái bảng có hai mặt số. Kim thứ nhất đứng ở $1 + i$, kim thứ hai đứng ở $2$. Người trên ghi hai con số. Forsolk thì ghi bốn con số nào?
-2. Bảng số của $3 + 2i$ có ở trên kia. Bảng số của $2 - 3i$ là bảng nào?
-3. Có một trường gồm bốn con số và có một trường gồm tám con số. Trường bốn số có nằm trong trường tám số được không?
-
-::: answers
-**1.** Bác ấy ghi 1, 1, 2, 0: với mỗi mặt số thì trước hết là sang phải bao nhiêu, rồi đến lên trên bao nhiêu. **2.** Cột thứ nhất là chỗ số 1 đi tới, tức là 2 và −3. Cột thứ hai là chỗ *i* đi tới: $i(2 - 3i) = 3 + 2i$, tức là 3 và 2. Vậy hàng trên là 2, 3 và hàng dưới là −3, 2. **3.** Không. Nếu nằm được thì trường tám số là một không gian đếm bằng bốn con số, và nó phải có 4, hoặc 4 · 4 = 16, hoặc nhiều hơn nữa. Trong đó không có tám.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Không phải lúc nào cũng gấp đôi. Ở đây gấp đôi vì hai kho này dùng đúng hai loại số này. Mà "số thường" của Forsolk cũng không phải kệ nào cũng như nhau. Với những thanh sắt thì đó chỉ là các phân số. Còn trên mặt số, cây kim dài bao nhiêu cũng được, nên ở đó là mọi số thực. Nếu có ai muốn đếm những cái bảng ấy chỉ bằng phân số thì sẽ chẳng có sáu mà cũng chẳng có ba. Câu trả lời sẽ là vô tận, như với những thanh sắt. Lẽ ra tờ khai phải hỏi kỹ hơn.
-
-## Trên bến tàu
-
-Tối hôm ấy có xúp. Lần đầu tiên người ta nhìn thấy trong xúp có gì, và Oliver thì thà đừng thấy.
-
-Người trên đã đi lên với ba cái thùng. Bông hoa của ông cắm trong cái bình năm lít dưới thang máy. Ông bảo là ông bỏ quên, và ông bảo thế hai lần.
-
-Ánh sáng từ cửa nhà kho hắt ra, qua bến tàu và lan một đoạn vào gian hầm. Nó hắt lên cả tờ lịch cạnh cửa. Lịch ghi tháng Mười Một, và bây giờ đang là tháng Mười Một. Sợi dây mảnh chạy từ tờ lịch vào trong tường. Alice ngậm cái thìa nhìn nó, rồi có người đưa bánh mì sang.
-
-Rồi có một tiếng động. Lúc đầu nó giống tiếng ấm nước ở phòng bên, nhưng không ai nhấc cái ấm ấy xuống. Nó to hơn cả con lừa, rồi to hơn cả thang máy. Trong kho, lọ nào cũng bắt đầu ngân lên, và Euclid bỗng ngồi trên mũ của Forsolk, còn Forsolk thì ở dưới cái mũ.
-
-Đèn vẫn cháy, cả bảy ngọn. Nhưng hết ngọn này đến ngọn khác nhợt đi, trước tiên là ngọn thứ bảy, rồi đến ngọn thứ sáu. Cái đang kéo đến không phải là bóng tối. Nó màu trắng.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Bố ơi, bố nhân được bộ ba chưa?**
-
-William Rowan Hamilton ở Dublin biết cách tính với những cặp hai số, như người coi kho trên. Ông muốn làm được như thế với ba số, và suốt mấy năm trời vẫn không ra. Năm 1842 thì đến các con ông cũng biết chuyện. Sáng nào chúng cũng hỏi: "Bố ơi, bố nhân được bộ ba chưa?" Và ông phải thú nhận là mình chỉ cộng và trừ được chúng thôi. Ngày 16 tháng 10 năm 1843, trong lúc đi bộ cùng vợ, ông hiểu ra rằng ba là chưa đủ. Ông cần số thứ tư.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "William Rowan Hamilton", MacTutor, Đại học St Andrews.*
-:::
-
-::: card
-**Đến mà xem · Cây cầu có công thức**
-
-Trong lần đi bộ ấy Hamilton không mang giấy. Thế là ông vạch công thức lên một phiến đá của cây cầu họ vừa đi tới, cầu Broome bắc qua kênh Royal ở Dublin: $i^2 = j^2 = k^2 = ijk = -1$. Trên cầu có một tấm biển kể lại chuyện này. Mỗi năm khoa Toán của Đại học Maynooth tổ chức một buổi Đi bộ Hamilton để nhớ ngày hôm ấy. Những con số có bốn phần được gọi là quaternion. Chúng phải trả giá cho phần thứ tư: với chúng thì nhân số nào trước, số nào sau là chuyện khác nhau.
-
-*Nguồn: C. M. Barry, "Quaternion Bridge", Irish Philosophy, 16 tháng 10 năm 2014; J. J. O'Connor và E. F. Robertson, "William Rowan Hamilton", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 2.1, *Chung một nan mành*, ở đó chẳng có gì để nhìn cả, mà cái chẳng có gì ấy thì nhiều vô kể.
-
-**Quay lại:** Truyện 1.1, *Chiếc đồng hồ năm giờ*, với cái vòi không bao giờ chảy dầu, và A1 4.7, ở đó cả một thế giới đếm chỉ bằng số không và số một.
-
-**Bưu thiếp từ ga A5** (Lý thuyết Galois): *"Alice thân mến, ở đây chúng tôi xây tháp bằng số, và nhân các tầng với nhau. Có khách đặt tháp cao ba, làm từ những tầng cao hai. Chúng tôi đã đếm hai lần. Edmund & Sons, chi nhánh Giàn Giáo."*
-
-**Trong Math3 Handbook:** A2, mục 1.7, các định nghĩa `def:fld-restriction-of-scalars` và `def:fld-extension-degree`, định lý `thm:fld-tower` và mệnh đề `prop:fld-finite-field-size`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "William Rowan Hamilton" và "Pierre Laurent Wantzel", MacTutor, University of St Andrews.*

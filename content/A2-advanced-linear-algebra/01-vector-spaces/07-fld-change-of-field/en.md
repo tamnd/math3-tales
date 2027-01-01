@@ -1,254 +1,174 @@
 ---
 title: One Dial for Them, Two for Us
+form: 2
+quote: "Dear day shift, somebody has been generous with our basket again. Please stop it."
+by: "A note from the night shift, pinned to the handle"
 ---
 
-::: sofar
-**The story so far.** It is Saturday, and at noon the oil carrier comes. Five shelves have their number. On the sixth one lie boards with dials, and it has two numbers. Forsolk counts two, four and six boards in front, and the clerk of the upper store has written that it is one, two and three. And yesterday Alice proved that nobody can count a shelf differently.
+The card had changed because the shift had changed. In the Dark Works it is always dark, and so the night shift begins when it likes, on most days after lunch. Each morning the day shift hangs a card with a 2 on the door, each noon the night shift takes it down and hangs up a 1, and both have been angry about it for years.
+
+Behind the door lie the numbers of the form $a+bi$, for instance $3+2i$, with $i\cdot i=-1$. At school they are called complex numbers, and the night shift calls them turning numbers. It has a dial for them whose hand may point anywhere in a plane. One dial, one hand, one card with a 1.
+
+The day shift does not know such dials. It counts with the usual real numbers, and for the same shelf it needs two dials. One says how far to the right and one says how far up. For $3+2i$ they stand at 3 and 2.
+
+![Figure 1. At noon. The day shift brings a 2, the night shift brings a 1, and there is only one nail.](figs/01-en.svg)
+
+Worst of all was the basket beside the door, in which the basis of the shelf is kept. In the evening there was one jar in it, with the label 1. In the morning the day shift put a jar $i$ beside it. At noon the night shift took it out again. Oliver knew at once who was to blame. In the dark one counts badly, so the night shift had overlooked something.
+
+Which of the two shifts has made a mistake?
+
+## Two notes on one basket
+
+![Figure 2. The same number 3 + 2i, on the one dial of the night shift and on the two dials of the day shift.](figs/02-en.svg)
+
+Alice first asked the night shift to fetch $3+2i$ with the jar 1 alone. That took a moment. One takes the amount $3+2i$ of it, for $(3+2i)\cdot1=3+2i$. In this way one gets each number on the shelf, and a second jar would be too many. The jar $i$ adds nothing, because it is $i$ times the jar 1.
+
+Then she asked the day shift the same. It may take 3 times the jar 1, or a half, or $-2$ times. But all that stays on one line, and $3+2i$ does not lie on it. The jar $i$ is no multiple of the jar 1 here, because $i$ is not among the numbers that the day shift has. With both jars it reaches everything: $3\cdot1+2\cdot i$. And $a\cdot1+b\cdot i$ is 0 only if $a$ and $b$ are both 0, so the two are independent.
+
+![Figure 3. What can be reached with the jar 1 alone. The night shift reaches the whole plane, the day shift only one line.](figs/03-en.svg)
+
+| Shift | Numbers allowed as amounts | Basis | Size |
+|---|---|---|---|
+| night | all $a+bi$ | 1 | 1 |
+| day | the real numbers | 1 and $i$ | 2 |
+
+Nobody had made a mistake. The things on the shelf are the same, and they are added in the same way. Only fewer numbers are allowed as amounts, and with fewer amounts one needs more jars. A space has its dimension over a field, and whoever leaves out the field has said only half. So one writes the field below:
+
+$$\dim_{\mathbb C}\mathbb C=1,\qquad\dim_{\mathbb R}\mathbb C=2$$
+
+Going over from the large field to the smaller one is called **restriction of scalars**. Scalars are the numbers that serve as amounts. None of the eight rules can break by it, because what holds for all $a+bi$ holds for the real numbers among them.
+
+::: {.verse}
+**Two Notes on One Basket**
+
+| "One jar too many," wrote the night,
+|     "For i is i times one."
+| "One jar too few," the day would write,
+|     "The work is half undone."
+|
+| The jars were good, the sums were right,
+|     And neither told a lie.
+| The day has fewer things than night
+|     To multiply them by.
 :::
 
-The clerk of the upper store came down with a flower in his buttonhole.
+If $n$ jars are enough for the night shift, then the day shift puts beside each jar $e$ the jar $ie$. So the pairs of complex numbers, $\mathbb C^2$, have the day basis
 
-"So that one sees that there is such a thing," he said, and he held it a little nearer to the lamp. He was thin and very upright, like his writing. He had brought his own candle, and he looked round the store as one looks into other people's cupboards. "Dark," he said.
+$$(1,0),\quad(i,0),\quad(0,1),\quad(0,i),$$
 
-"Only at first," said Forsolk. "Later one gets used to not seeing anything."
+and $(1+i,2)$ has the day amounts 1, 1, 2, 0. The size $n$ by night is $2n$ by day. Computers belong to the day shift, by the way. They store each complex number as two usual ones, and for a signal of 1000 complex numbers they keep 2000 places free.
 
-It was twenty past eleven. Alice had not needed to put her shoes on. "Please count," she said. "Both of you. The same shelf, and aloud."
+## A machine that only one shift knows
 
-The boards had three dials each. On each dial there was a hand, and one could pull it out as long as one liked and set it in any direction. One added two boards dial by dial: one hand was put at the tip of the other, like the arrows in the summer.
+The night shift has a machine that multiplies by $1+i$. Its plate has one single entry, $1+i$. The day shift looks at what becomes of its two jars: 1 becomes $1+i$, and $i$ becomes $i\cdot(1+i)=-1+i$. These are the two columns of the day plate:
 
-The clerk went first. He took a board on which the first hand was one long and pointed to the right, and the other two hands stood at nought. "One," he said. Then the same with the second dial. "Two." Then the third. "Three. From these I make you every board there is. Nothing missing, nothing double." He wiped his fingers.
+$$\begin{pmatrix}1&-1\\1&1\end{pmatrix}$$
 
-Forsolk did it from memory. "First dial, to the right. First dial, upwards. Second dial, to the right. Second dial, upwards. The third one, the same again. Six. Nothing missing, nothing double."
+It turns everything by 45 degrees and stretches it by $\sqrt2$, for $1+i$ lies on the diagonal of a square with side 1. For the factor $a+bi$ one finds in the same way the plate with the rows $a,\ -b$ and $b,\ a$.
 
-They looked at each other. It was clear that they had been doing this by post for twenty years.
+![Figure 4. Times 1 + i. The dashed square with the corners 0, 1, 1 + i and i is turned by 45 degrees and made larger.](figs/04-en.svg)
 
-"One of them must be wrong," said Oliver hopefully.
+On such a plate the lower row repeats the upper one, in another order and with one sign changed. But the day shift may write on a plate whatever it likes. Therefore it has machines that the night shift does not accept. The best known is the mirror. It turns $a+bi$ into $a-bi$, and its day plate has the rows $1,\ 0$ and $0,\ {-1}$. It keeps sums, and it keeps multiples with real numbers.
 
-Alice had listened for the mistake. There was none in the three, and there was none in the six. That was the worst of it.
+The night shift makes the test with its own number $i$. The mirror turns 1 into 1. So if it were linear for the night, it would have to turn $i\cdot1$ into $i$ times 1, that is, into $i$. But it turns $i$ into $-i$. So the mirror is linear over $\mathbb R$ and not over $\mathbb C$. What is linear for the night is linear for the day as well, but the other way round this does not hold.
 
-## Two knobs
+![Figure 5. Two ways from z = 3 + 2i. First times i and then the mirror leads to the lower left, first the mirror and then times i leads to the upper right.](figs/05-en.svg)
 
-"Smaller," she said. "Only one dial. And an order."
+## Jars out of jars
 
-"Three to the right and two up," said Oliver.
+The same happens with the lengths from tale 1.4. The numbers $a+b\sqrt2$ with fractions $a$, $b$ are a field, $\mathbb Q(\sqrt2)$. Over the fractions it has the basis $1,\sqrt2$ and the size 2. Now take the numbers $u+v\sqrt3$, where $u$ and $v$ may come from $\mathbb Q(\sqrt2)$. Over that field the basis is $1,\sqrt3$. For $\sqrt3$ is not already in it: $(a+b\sqrt2)^2=a^2+2b^2+2ab\sqrt2$ is 3 only if $ab=0$, and then $3=a^2$ or $3=2b^2$, which no fraction can do.
 
-The clerk took one board, with a hand that was one long and pointed to the right. From his waistcoat he drew a small knob and set it on the back. He pulled the hand out, longer and longer. Then he *turned* it, and it swung upwards and stood exactly where Oliver wanted it. "One board in front, and one number for it," he said. "Three plus two *i*."
+And over the fractions? There each amount $u$ must itself be mixed, from 1 and $\sqrt2$. So one needs the products:
 
-"That's two numbers," said Oliver.
+| times | $1$ | $\sqrt2$ |
+|---|---|---|
+| $1$ | $1$ | $\sqrt2$ |
+| $\sqrt3$ | $\sqrt3$ | $\sqrt6$ |
 
-"It's one," said the clerk. "It knows how far, and it knows which way. The *i* is a quarter turn to the left. All my numbers can turn. What sort of number would that be that can't?"
+Four jars. They reach everything, for $u+v\sqrt3$ falls apart into them. And they are independent: if a mixture of them is 0, one sorts it by 1 and $\sqrt3$. The bracket before each of the two is a number from $\mathbb Q(\sqrt2)$ and must be 0. Then in each bracket both amounts are 0.
 
-"Mine," said Forsolk.
+![Figure 6. A tower of three fields. Each step has the size 2, and the whole tower has the size 2 · 2.](figs/06-en.svg)
 
-His knob was large and worn. Alice put it on the same board. The hand grew longer, it grew shorter, it went through nought and came out on the other side. Three to the right was no trouble at all. But it would not go up, however much she coaxed it. It ran to and fro as if it lay on a rail.
+Nothing in this was about $\sqrt2$. If a small field lies in a larger one, and the larger field has size $k$ over the small one, then a space of size $n$ over the larger field has size $k\cdot n$ over the small one. This is the **tower law**. With 2 and 2 one cannot see whether one has to multiply or to add. With $\mathbb C^3$ one sees it: 3 by night, and by day 6 and not 5.
 
-"It's a plain number," said Forsolk. "It doesn't leave its rail."
+## An order for six
 
-"Then there's one missing in front," said Alice. "One that stands up." She fetched a board on which the hand pointed upwards. Then it worked: three of the first and two of the second.
+Towards evening somebody ordered a field with six numbers. Forsolk did not even look it up.
 
-$$3 + 2i = 3 \cdot 1 + 2 \cdot i$$
+A field with finitely many numbers has a prime $p$ as its characteristic, as in tale 1.1: if one adds 1 again and again, 0 comes after $p$ steps. So the clock with $p$ hours is inside the field. Restrict the scalars to this clock. Then the field is a space over it, with some finite size $n$, and as in tale 1.5 it has $p^n$ members. But 6 is no power of a prime, and neither is 10.
 
-![Figure 1. The same hand, counted twice. On the left one front hand is stretched and turned by one number. On the right nothing can turn, so it needs two front hands and two numbers.](figs/7-dial.svg)
+The number 4 is one, $2^2$. So a field with four members would be a space of size 2 over the clock with two hours, with the basis $1,w$ and the members $0,1,w,w+1$. Only one thing is missing, namely what $w\cdot w$ is. One agrees on $w\cdot w=w+1$, and that does it:
 
-She put the clerk's knob on again and gave the first hand a quarter turn. It stood up. It looked exactly like Forsolk's second board.
+| times | $1$ | $w$ | $w+1$ |
+|---|---|---|---|
+| $1$ | $1$ | $w$ | $w+1$ |
+| $w$ | $w$ | $w+1$ | $1$ |
+| $w+1$ | $w+1$ | $1$ | $w$ |
 
-"That's why you say that he writes everything twice," she said slowly. "For *you* the second one is a double. You make it from the first one, with a quarter turn. And he can't do that. He's got to have it." She looked from the small knob to the large one. "He writes it twice because there are two *in* it! In each of your numbers there are two of ours. How far to the right, and how far up."
+In each row there is a 1, so one can divide by everything except 0. The other rules of a field hold as well, which one can check case by case. This is the field with four members from tale 1.1. That there is one for each power of a prime we take on trust. The proof needs more about recipes, and it is in A4.
 
-"On each dial," said Oliver. "One dial, two numbers. Two dials, four. Three dials..."
+![Figure 7. The field with four members. Times w leads round in a circle, from 1 to w, to w + 1 and back to 1.](figs/07-en.svg)
 
-"Six," said Alice. "It's *always* double. It isn't a mistake at all. Nobody has made one."
+## The road so far
 
-It was hard to say which of the two men was more disappointed.
+![Figure 8. The road of this tale. The things stay, and the numbers for the amounts change.](figs/08-en.svg)
 
-![Figure 2. Three boards are enough above, because one can turn there. Below, each of them needs a second one beside it, with the hand a quarter turn further.](figs/7-double.svg)
+::: {.verse}
+**An Order for Six**
 
-"And my proof is still true," said Alice, and one could hear that this was more important to her than the oil. "I changed the jars. The whole time I only changed the *jars*. I never changed the knob! The number doesn't belong to the shelf alone. It belongs to the shelf and to the numbers that one counts with." She pulled the form towards her and looked for the line with the boards. "*With which numbers does this shelf count?* There's nothing there!"
+| "A field with six, please, if you can."
+|     The storeman shook his head.
+| "Take four, take five," the answer ran,
+|     "Or seven, sir, instead.
+|
+| It's twos with twos, it's threes with threes,
+|     Each prime with its own kind.
+| But six wants both. Go where you please,
+|     Such fields you will not find."
+:::
 
-"That goes without saying," said Forsolk and the clerk at the same moment.
-
-It was the first thing on which they had agreed in twenty years.
-
-Alice turned the form over. "*The clerk upstairs, who is honest and vain, counts only half of me. That is no tale.*"
-
-The clerk had put on his glasses and was reading over her shoulder. "*Honest*," he said. "Quite right."
-
-"It goes on," said Oliver.
-
-"I have read enough," said the clerk.
-
-"And if there were another store above yours?" asked Professor Abel. "With numbers of which each one is made of two of yours?"
-
-"There is nothing above me," said the clerk. "There is the roof."
-
-"That is truer than you would think," said the professor, and he looked very pleased.
-
-## Four crates
-
-Beside the shelf stood four crates, nailed shut. On each there was a label, *Upper store*, and on each Forsolk had written with chalk how many pieces had to stand in front for the things in it. He did this with everything. *4*, it said, and *2*, and *6*, and *5*.
-
-"Counted with my knob," he said. "In the spring."
-
-"I have been missing those," said the clerk. "I'll take them up with me."
-
-"All four?" asked Oliver.
-
-Stop here for a moment. The labels say that the four crates come from upstairs, where everything can be stretched with the small knob, the one that turns. Forsolk has counted with the large one, and he counts well. Do you believe the labels?
-
-Oliver put his foot on the last crate. "This one isn't yours," he said.
-
-"It says so on it," said the clerk.
-
-"It says *five* on it, too. If your knob worked on it, there'd be some number of pieces in front, upstairs. One, or two, or three, I don't care. And down here it's double. The four is two of yours. The two is one, and the six is three. And the five?"
-
-The clerk counted on his fingers. He got as far as two. Then he looked at the third finger for some time.
-
-"Two and a half," he said, and he fell silent.
-
-"I haven't even opened it," said Oliver. With him, this was the more surprising part.
-
-Then they opened it, for he wanted to see it all the same. There were five small gauges in a row, and each hand ran up and down in a slit. The clerk set his knob on one of them. It pulled, but when he wanted to turn it, the hand struck the edge of the slit and stayed where it was.
-
-"Nine years," said somebody behind them. It was Dunmirra, who had come for the lamp. "I have been looking for those for nine years."
-
-"There must have been no other labels left," said Forsolk.
-
-![Figure 3. Four crates with the same label. The clerk counts how many front pieces of his own the five would be.](figs/7-crates.svg)
-
-## Seven lamps
-
-At noon they heard the donkey. It did not like the lift, and it said so for eleven minutes.
-
-The oil carrier was a small man in an apron without a single spot. "Never spilled a drop," he said, in the place of a greeting, and he held out his hand for the form. He read it line by line. At the boards he stopped.
-
-"Upstairs they've got three," he said.
-
-"That's right too," said Alice. She had grown hot. "With turning numbers. But we count with plain ones here, so it's six. It says so in front. I mean, now it does."
-
-He looked at her a little longer. Then he nodded, once. Forsolk told them later that in all the years he had not seen that before.
-
-Above each shelf hung a lamp. Nobody had told them about it, because nobody had ever seen it. The oil carrier went up the ladder seven times and down the ladder seven times. He did not spill a drop, and he mentioned it seven times. Dunmirra went behind him with the flame, and the light moved on from shelf to shelf. The store had walls after all. At least it had three of them. On the fourth side the recipes went on.
-
-At the end of each shelf there was a number: *endless* and *endless*, one, three, six, and six again.
-
-Forsolk looked down at the floor. Where he had stood since the spring there were two clean places in the dust, in the shape of two shoes. He considered them for a while. Then he took a step. It was a perfectly ordinary step, and everybody was polite and looked somewhere else.
-
-"There's one shelf too many," said Oliver.
-
-Under the seventh lamp stood a shelf with nothing on it. But on its end there was an eight.
-
-"It would never fit on there," said Oliver.
-
-"No," said Forsolk. "But that's where it belongs."
-
-![Figure 4. The store on Saturday, a little after noon. On the floor one sees where Forsolk used to stand.](figs/7-store.svg)
-
-The clerk coughed. "That reminds me," he said, and he pulled a yellow sheet from his breast pocket. "This was in the drawer when I took over the drawer. I have written to you about it nineteen times."
-
-It was a bill. *For the plate of Number Eight. Numbers, engraved: 64. Points: none. Fraction strokes: none. Kindly pay.*
-
-"It's got a *plate*?" asked Alice.
-
-"Beside the last dial," said Dunmirra. "Under the oilcloth. That has not been off since the brake went on." She saw their faces. "And it stays on. One doesn't pull the blanket off somebody who is asleep."
-
-"Sixty-four," said Oliver. "Eight times eight. That's how many pairs there are when there are eight on both sides."
-
-"And no points," said Alice. "An engraver charges for everything. If there's no point on the bill, then there's none on the plate. And no fractions either." She took the card out of her pocket. Under the first sentence there was still room, and she wrote slowly, so that it would look good beside it.
-
-*Eight numbers are needed, and seven are not enough. All numbers on the plate are whole.*
-
-"Now we know two things about it," she said, "and we haven't even seen it."
-
-"Of most people one knows less," said Dunmirra.
+Since that evening there has been a new card on the nail, written by Alice: *1 over the complex numbers, 2 over the real numbers.* Both shifts read it, and both nodded, each at its own half. Forsolk belongs to neither shift, or to both, for his stool stands on the threshold. He pushed the crank of the old lock across the counter, and with it three coins and a sheet of squared paper. Who would like to try it all without him?
 
 ## The mathematical secret
 
-Suppose that a field $F$ lies in a larger field $K$, as the real numbers $\mathbb{R}$ lie in the complex numbers $\mathbb{C}$. Then each space that counts with $K$ also counts with $F$: one simply uses only some of the numbers. This is called *restriction of scalars*. The vectors stay the same, but the dimension changes.
+> Let $K$ be a field, $F$ a smaller field inside it, and $V$ a vector space over $K$.
+>
+> **Restriction of scalars:** the same set $V$ with the same addition, where only numbers from $F$ are allowed as amounts. It is a vector space over $F$. Each $K$-linear map is $F$-linear, but not always the other way round.
+>
+> **Degree:** $[K:F]=\dim_FK$.
+>
+> **Tower law:** if $a_1,\dots,a_k$ is a basis of $K$ over $F$ and $v_1,\dots,v_n$ is a basis of $V$ over $K$, then the products $a_iv_j$ are a basis of $V$ over $F$. So $\dim_FV=[K:F]\cdot\dim_KV$.
+>
+> **Example:** $\dim_{\mathbb R}\mathbb C^n=2n$, with the basis $e_1,ie_1,\dots,e_n,ie_n$.
+>
+> **Finite fields:** a finite field has $p^n$ members, where the prime $p$ is its characteristic and $n$ is its dimension over the clock $\mathbb F_p$.
 
-The field $K$ itself is a space over $F$. Its dimension is called the *degree* and is written $[K : F]$. It says how many numbers from below are in one from above. Each complex number is $a \cdot 1 + b \cdot i$ in exactly one way, so $[\mathbb{C} : \mathbb{R}] = 2$. If $V$ is a space over $K$, then
+How to read the signs: $\mathbb R$ is the field of the real numbers, $\mathbb C$ the field of the complex ones, and $\mathbb Q$ the field of the fractions. The sign $[K:F]$ is read "degree of $K$ over $F$" and has nothing to do with a division. $K$-linear means that numbers from all of $K$ may be taken out of the map.
 
-$$\dim_F V = [K : F] \cdot \dim_K V.$$
+## Alice's notebook
 
-For a basis below, one takes each basis vector from above times each basis number of $K$. So $\mathbb{C}^3$ has the dimension 3 above and $2 \cdot 3 = 6$ below. If one puts a third field on top, the degrees are multiplied, floor by floor, and so one calls it a *tower*. On top of $\mathbb{C}$ one cannot build a floor of any finite height greater than 1. There is only the roof.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Dimension over a field | One nail, two cards | To say with a size also which numbers are allowed |
+| Restriction of scalars | The same shelf on the next shift | To calculate with real numbers in a complex space |
+| $K$-linear and $F$-linear | The mirror that only the day accepts | To ask of a map for whom it is linear |
+| Tower law | Jars out of jars | To find a dimension in two steps |
+| $p^n$ members | An order for six | To know which finite fields cannot exist |
 
-To multiply by a turning number is a machine when seen from below, and it has a plate. For $3 + 2i$ it is
+## Think about it
 
-$$\begin{bmatrix} 3 & -2 \\ 2 & 3 \end{bmatrix}.$$
+1. Which four amounts does the day shift need for $(2-i,3i)$ in $\mathbb C^2$? And how large is $\mathbb C^5$ by day?
+2. What does the day plate for "times $2-3i$" look like? Check it with the number $1+i$.
+3. Can a field with 8 members contain the field with 4 members?
 
-And now the promise from tale 1.1: why is there no field with six numbers? In a finite field one counts $1$, $1 + 1$, $1 + 1 + 1$ and so on, and at some time one is back at nought. This gives a clock with $p$ hours in the field, and $p$ is prime. So the field is a space that counts with this clock. If there are $n$ jars in front, there are $p \cdot p \cdots p = p^n$ orders, and each number of the field is one of them. Four, eight and nine can be written like this. Six and ten cannot.
-
-::: verse
-| Change every jar upon the shelf,
-| the number stays the same.
-| But tell me what you're counting with
-| before you tell its name.
-
-*Painted over the door of the store. Forsolk wrote it, and the clerk corrected the comma.*
+::: {.answers}
+**Answers.** 1. In the basis $(1,0),(i,0),(0,1),(0,i)$ the amounts are $2,-1,0,3$. By day $\mathbb C^5$ has the size $2\cdot5=10$. 2. The number 1 becomes $2-3i$, and $i$ becomes $3+2i$, so the plate is $\begin{pmatrix}2&3\\-3&2\end{pmatrix}$. For $1+i$, which is $(1,1)$ by day, it gives $(5,-1)$, and indeed $(2-3i)(1+i)=5-i$. 3. No. The field with 8 members would be a space over the field with 4, of some size $n$, and would have $4^n$ members. But $4^1=4$ and $4^2=16$.
 :::
 
-## Try it at home: two ways to a tile
+## History notes
 
-You need a floor with tiles, a small treasure and two helpers. Both start on the same tile and look at the same wall. The first one may only be told one thing: how far to walk, forwards or backwards. The second one may be told how far, *and* how far to turn before setting off. Lay the treasure anywhere on the floor. The second helper always gets there with one message. The first one does not, except by luck.
+**Couples and triplets.** On 4 November 1833 William Rowan Hamilton read a paper to the Royal Irish Academy in which he wrote complex numbers as pairs of real numbers. So he put two dials in the place of one. After that he wanted to multiply triples as well. Every morning his children asked him whether he could do it yet, and he had to answer that he could only add and subtract them. On 16 October 1843 he found a way with four numbers. These are the quaternions, and in them it matters which factor comes first.
 
-Now give the first helper a friend who looks to the left, and let the friend start where the first one stops. Two messages, and they get there each time. It does not help if the friend looks at the same wall, or at the wall behind.
+**Three does not divide four.** Can one draw the side of a cube with twice the volume, using only ruler and compasses? In 1837 Pierre Wantzel was the first to prove that one cannot. In the language of this tale: each step with ruler and compasses leads at most to a field of size 2 over the one before, so after all steps the size is a power of 2. But $\sqrt[3]2$ belongs to a field of size 3, and by the tower law 3 would have to divide this power. The details are in A5.
 
-::: {.play #turning-knob}
-![](figs/play-still.svg)
-
-**With which knob?** Bring the hand to the ring, now with Forsolk's plain knob and now with the clerk's, which can turn. There are five jobs, and two of them cannot be done. If you think that you have found one of these, say so. *On paper: draw the hand 3 to the right and 2 up on squared paper, and build it from other hands.*
-:::
-
-## Puzzles
-
-1. A board has two dials. The first hand stands at $1 + i$ and the second one at $2$. The clerk writes down two numbers. Which four does Forsolk write down?
-2. The plate of $3 + 2i$ stands above. Which plate belongs to $2 - 3i$?
-3. There is a field with four numbers and there is one with eight. Can the one with four lie inside the one with eight?
-
-::: answers
-**1.** He writes 1, 1, 2, 0: for each dial first how far to the right and then how far up. **2.** The first column is where 1 goes, so 2 and −3. The second column is where *i* goes: $i(2 - 3i) = 3 + 2i$, so 3 and 2. Above stands 2, 3 and below −3, 2. **3.** No. Then the field with eight would be a space that counts with four numbers, and it would have 4, or 4 · 4 = 16, or still more. Eight is not among them.
-:::
-
-## Where the story is not quite true
-
-It is not always double. It is double because these two stores have these two kinds of numbers. And the "plain numbers" of Forsolk are not even the same on all shelves. For the rods they were only the fractions. On the dials a hand can have any length, so there they are all real numbers. If somebody wanted to count the boards with fractions alone, there would be no six and no three. The answer would be endless, as with the rods. The form should have asked more strictly.
-
-## On the landing
-
-In the evening there was soup. For the first time one could see what was in it, and Oliver would have preferred not to.
-
-The clerk had gone up again with three crates. His flower stood in the five-litre jug under the lift. He had forgotten it there, he had said, and he had said it twice.
-
-The light fell through the open door of the store, over the landing and a little way into the gallery. It fell on the calendar beside the door, too. The calendar showed November, and it was November. The thin wire ran from it into the wall. Alice looked at it with her spoon in her mouth, and then somebody passed the bread.
-
-Then there was a noise. It began like a kettle in the next room, but nobody took it off the stove. It became louder than the donkey and louder than the lift. In the store all the jars started to ring, and Euclid was suddenly sitting on Forsolk's hat, with Forsolk under it.
-
-The lamps burned on, all seven. But one after another they turned pale, first the seventh, then the sixth. It was not the dark that was coming. It was white.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Well, Papa, can you multiply triplets?**
-
-William Rowan Hamilton in Dublin knew how to calculate with pairs of numbers, as the clerk does. He wanted the same for three numbers, and for years it would not come out. In 1842 even his children knew about it. Every morning they asked: "Well, Papa can you multiply triplets?" And he had to admit that he could only add and subtract them. On 16 October 1843, on a walk with his wife, he understood that three are not enough. He needed a fourth one.
-
-*Source: J. J. O'Connor and E. F. Robertson, "William Rowan Hamilton", MacTutor, University of St Andrews.*
-:::
-
-::: card
-**Go and see · The bridge with the formula**
-
-On this walk Hamilton had no paper. So he scratched the formula into a stone of the bridge that they were just passing, Broome Bridge over the Royal Canal in Dublin: $i^2 = j^2 = k^2 = ijk = -1$. A plaque on the bridge tells of it. Each year the mathematics department of Maynooth University organises a Hamilton Walk in memory of that day. The numbers with four parts are called quaternions. They pay for the fourth part: with them it matters in which order one multiplies.
-
-*Source: C. M. Barry, "Quaternion Bridge", Irish Philosophy, 16 October 2014; J. J. O'Connor and E. F. Robertson, "William Rowan Hamilton", MacTutor.*
-:::
-
-::: links
-**Next tale:** 2.1, *All on One Slat*, in which there is nothing to see, and a great deal of it.
-
-**Look back:** Tale 1.1, *The Clock with Five Hours*, with the tap that never gives oil, and A1 4.7, in which a world counts with nought and one alone.
-
-**A postcard from the station A5** (Galois Theory): *"Dear Alice, we build towers of numbers here, and we multiply the floors. A customer wants the height three, from floors of height two. We have counted it twice. Edmund & Sons, Scaffolding Branch."*
-
-**In the Math3 Handbook:** A2, section 1.7, the definitions `def:fld-restriction-of-scalars` and `def:fld-extension-degree`, the theorem `thm:fld-tower` and the proposition `prop:fld-finite-field-size`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "William Rowan Hamilton" and "Pierre Laurent Wantzel", MacTutor, University of St Andrews.*
