@@ -65,7 +65,7 @@ def three(t, num):
     for k, h in enumerate((.5, .3, .1)):
         u = 69
         p = Plane(150 + 232 * k, 212, u)
-        bend(s, p, -1.55, 1.3)
+        bend(s, p, -1.55, 1.2)
         r, x, y = through_three(h)
         s.ring(*p(x, y), r * u, colour=ORANGE, width=2.5, dash='')
         for v in (.5 - h, .5, .5 + h):
