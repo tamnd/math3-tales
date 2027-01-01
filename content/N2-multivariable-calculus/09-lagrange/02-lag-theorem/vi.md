@@ -112,7 +112,7 @@ Hội nhận lại tiền và giữ con đường. Bác sửa đường đóng t
 | Đến khi tới đỉnh thì thành số không.
 :::
 
-Sáng hôm sau, dưới cửa lại có một lá thư thứ hai. Một cái tháp tròn sắp được lợp mái nghiêng, và người ta muốn biết chỗ cao nhất của đường viền nơi tường gặp mái. Đường viền ấy phải theo hai quy định cùng một lúc. Vậy con số sẽ thuộc về quy định nào?
+Sáng hôm sau, dưới cửa lại có một lá thư thứ hai. Có người đã cưa chéo một cái tháp tròn theo một tấm ván nghiêng, và bây giờ cần biết chỗ cao nhất của mép tháp. Mép tháp ấy phải theo hai quy định cùng một lúc. Vậy con số sẽ thuộc về quy định nào?
 
 ## Bí mật toán học
 

@@ -115,7 +115,7 @@ The Society got its money back and kept the path. The mender of paths nailed a n
 | It's nought, I must confess.
 :::
 
-On the next morning a second letter lay under the door. A round tower is to get a slanted roof, and somebody wants to know the highest place of the edge where wall and roof meet. That edge obeys two rules at the same time. Which of them gets the number?
+On the next morning a second letter lay under the door. Somebody has sawed off a round tower along a slanted board, and now the highest place of its edge is wanted. That edge obeys two rules at the same time. Which of them gets the number?
 
 ## The mathematical secret
 
