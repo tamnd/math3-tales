@@ -5,7 +5,7 @@ quote: "Sáng nay tôi còn là mười con số. Đến trưa tôi chỉ còn l
 by: "Tấm bảng đen ở gian thứ hai"
 ---
 
-Phấn dính trên tóc Oliver, trên cả hai khuỷu tay và, chẳng hiểu vì sao, trong chiếc giày bên trái. Cậu đã đứng nửa tiếng đồng hồ trước một tấm bảng đen, trong gian thứ hai của khu trò chơi cũ trên cầu tàu. Cô bé Alice ngồi trên một thùng chè bên cạnh, giữ danh sách những lần thử hỏng. Sau chiếc bàn dài có một người đàn ông sở hữu rất nhiều cốc, lúc nào cũng úp chúng xuống, và rất thích được hỏi bên dưới có gì. Ở đây ai cũng gọi ông là người giữ cốc. Chiều hôm ấy trước mặt ông chỉ có một chiếc cốc. Ông bảo dưới cốc là chìa khóa tủ bánh quy, và ai làm cho tấm bảng kết thúc bằng số 0 thì được nhấc cốc lên. Đến giờ danh sách đã có ba hàng, mà số 0 vẫn chưa thấy.
+Phấn dính trên tóc Oliver, trên cả hai khuỷu tay và, chẳng hiểu vì sao, trong chiếc giày bên trái. Cậu đã đứng nửa tiếng đồng hồ trước một tấm bảng đen, trong gian thứ hai của khu trò chơi cũ trên cầu tàu. Cô bé Alice ngồi trên một thùng trà bên cạnh, ghi lại từng lần thử hỏng. Sau chiếc bàn dài là một ông có rất nhiều cốc, cái nào cũng úp, và ông chỉ mong có người hỏi dưới cốc có gì. Ở đây ai cũng gọi ông là người giữ cốc. Chiều hôm ấy trước mặt ông chỉ có một chiếc cốc. Ông bảo dưới cốc là chìa khóa tủ bánh quy, và ai làm cho tấm bảng kết thúc bằng số 0 thì được nhấc cốc lên. Đến giờ trên giấy đã có ba hàng, mà số 0 vẫn chưa thấy.
 
 Là Oliver chưa làm được, hay là không ai làm được?
 
@@ -17,15 +17,15 @@ Trên bảng có các số từ $1$ đến $10$. Mỗi nước đi, người ch�
 
 Sau chín nước đi, trên bảng còn đúng một số. Số ấy có thể là $0$ không?
 
-Bạn hãy chơi thử trước khi đọc tiếp. Viết mười số lên mười mẩu giấy, để sẵn vài mẩu giấy trắng cho các hiệu. Chơi ba ván, mỗi ván chỉ cần ghi lại số cuối cùng. Chúng tôi chờ được. Ở đây có chè, tuy rằng chưa có bánh.
+Bạn hãy chơi thử trước khi đọc tiếp. Viết mười số lên mười mẩu giấy, để sẵn vài mẩu giấy trắng cho các hiệu. Chơi ba ván, mỗi ván chỉ cần ghi lại số cuối cùng. Chúng tôi chờ được. Ở đây có trà, tuy rằng chưa có bánh.
 
 Ván đầu của Oliver rất ngăn nắp. Cậu luôn chọn hai số đứng cạnh nhau: $10$ và $9$, rồi $8$ và $7$, cứ như vậy. Cậu được năm số $1$, sau đó là hai số $0$ cùng một số $1$, và cuối cùng là $1$.
 
 ![Hình 2. Ván đầu của Oliver. Mỗi ô là hiệu của hai ô ngay phía trên. Số cuối cùng là 1.](figs/02-vi.svg)
 
-Ván thứ hai, cậu ghép số lớn nhất với số nhỏ nhất, và kết thúc ở $3$. Ván thứ ba, cậu bắt đầu từ $10$ rồi lần lượt lấy hiệu với từng số còn lại trên bảng. Kết quả lại là $1$. Một bà cầm ô che nắng khuyên cậu ấn phấn mạnh tay hơn.
+Ván thứ hai, cậu luôn chọn hai số hơn kém nhau năm đơn vị: $10$ và $5$, rồi $9$ và $4$, cứ như vậy. Cậu được năm số $5$, sau đó là hai số $0$ cùng một số $5$, và cuối cùng là $5$. Ván thứ ba, cậu bắt đầu với $10$ và $1$, lấy số $9$ vừa viết ghép với $2$, lấy số $7$ mới ghép với $3$, và lần lượt như thế đến số $9$ cũ. Ván ấy kết thúc ở $7$. Một bà cầm ô che nắng khuyên cậu ấn phấn mạnh tay hơn.
 
-Vậy là ba ván, không ván nào ra $0$. Điều đó chứng minh được gì? Chẳng được gì cả. Nước đầu tiên có $45$ cách chọn hai số, nước thứ hai có $36$ cách, và ít dần cho đến nước cuối. Nhân tất cả lại thì có $2\,571\,912\,000$ ván khác nhau. Ai chơi mỗi phút một ván, suốt ngày đêm, sẽ cần chừng $4900$ năm. Danh sách những lần hỏng chỉ kể lại những gì chưa thành. Muốn nói "không ai làm được" thì phải có một lý do đúng cho tất cả các ván cùng một lúc.
+Vậy là ba ván, không ván nào ra $0$. Điều đó chứng minh được gì? Chẳng được gì cả. Nước đầu tiên có $45$ cách chọn hai số, nước thứ hai có $36$ cách, và ít dần cho đến nước cuối. Nhân tất cả lại thì có $2\,571\,912\,000$ ván khác nhau. Ai chơi mỗi phút một ván, suốt ngày đêm, sẽ cần chừng $4900$ năm. Những lần hỏng đã ghi chỉ kể lại những gì chưa thành. Muốn nói "không ai làm được" thì phải có một lý do đúng cho tất cả các ván cùng một lúc.
 
 ## Điều mà viên phấn không chạm tới
 
@@ -55,7 +55,7 @@ Phần mất đi bằng hai lần số nhỏ, và số ấy bao giờ cũng ch�
 
 Lấy một số lẻ trừ đi một số chẵn thì còn một số lẻ. Lúc đầu tổng là $1+2+\dots+10=55$. Sau một nước, tổng lẻ, vì thế sau hai nước tổng cũng lẻ, sau ba nước cũng vậy, và lần lượt như thế đến nước thứ chín. Khi chỉ còn một số thì số ấy chính là tổng. Vậy số cuối cùng là số lẻ, còn $0$ là số chẵn.
 
-Chuyện đến đây là xong. Chưa từng có ai đưa được tấm bảng về $0$, sau này cũng không ai đưa được, và chẳng ai phải ngồi chơi bốn nghìn chín trăm năm để biết điều đó.
+Chuyện đến đây là xong. Chẳng ai phải ngồi chơi bốn nghìn chín trăm năm mới biết rằng số $0$ không bao giờ xuất hiện.
 
 ::: {.verse}
 **Miếng bọt biển**
@@ -63,10 +63,10 @@ Chuyện đến đây là xong. Chưa từng có ai đưa được tấm bảng 
 | Bảy và bốn, xóa cả đôi,
 | Còn ba trên bảng, tám rơi xuống sàn.
 | Cặp nào cặp ấy đều tan,
-| Tổng còn một hạt lẻ đàn đứng đây.
-| Xóa cho chín lượt hôm nay,
-| Hạt không có bạn vẫn ngay chỗ ngồi.
-| Số 0 chia được thành đôi,
+| Tổng đang lẻ sẵn vẫn mang lẻ hoài.
+| Xóa cho chín lượt kéo dài,
+| Trơ ra số lẻ không ai sánh đôi.
+| Số 0 thì chẵn mất rồi,
 | Nên không xuất hiện ở nơi cuối cùng.
 :::
 
@@ -74,15 +74,15 @@ Chuyện đến đây là xong. Chưa từng có ai đưa được tấm bảng 
 
 Một điều mà không nước đi hợp lệ nào làm thay đổi được gọi là một **bất biến**. Ở đây bất biến không phải là tổng, vì tổng đi từ $55$ xuống tận $1$. Bất biến là câu trả lời cho câu hỏi "Tổng chẵn hay lẻ?", người ta gọi là **tính chẵn lẻ** của tổng.
 
-Có một bức tranh cho thấy bất biến làm được gì. Gọi mỗi tấm bảng có thể gặp trong ván chơi là một thế, rồi vẽ cho mỗi nước đi một mũi tên. Với mười số, bản đồ ấy sẽ phủ kín các bức tường của gian phòng, nên đây là bản đồ cho ba số $1$, $2$, $3$.
+Có một bức tranh cho thấy bất biến làm được gì. Gọi mỗi tấm bảng có thể gặp trong ván chơi là một **trạng thái**, rồi vẽ cho mỗi nước đi một mũi tên. Với mười số, bản đồ ấy sẽ phủ kín các bức tường của gian phòng, nên đây là bản đồ cho ba số $1$, $2$, $3$.
 
-![Hình 5. Tất cả các ván với ba số 1, 2 và 3. Cạnh mỗi thế là tổng của nó. Trên bản đồ này tổng nào cũng chẵn.](figs/05-vi.svg)
+![Hình 5. Tất cả các ván với ba số 1, 2 và 3. Cạnh mỗi trạng thái là tổng của nó. Trên bản đồ này tổng nào cũng chẵn.](figs/05-vi.svg)
 
-Bản đồ nhỏ bắt đầu với tổng $6$ và không bao giờ rời khỏi những thế có tổng chẵn. Ván của Oliver bắt đầu với $55$ và không bao giờ rời khỏi những thế có tổng lẻ. Bạn có thể hình dung hai căn phòng có một bức tường ở giữa, và bức tường ấy không có cửa. Muốn chứng minh rằng không có cửa, chỉ cần kiểm tra đúng hai điều: ván chơi bắt đầu ở phòng nào, và mỗi loại nước đi có ở lại trong phòng của mình không. Không cần theo một ván nào đến tận cuối.
+Bản đồ nhỏ bắt đầu với tổng $6$ và không bao giờ rời khỏi những trạng thái có tổng chẵn. Ván của Oliver bắt đầu với $55$ và không bao giờ rời khỏi những trạng thái có tổng lẻ. Bạn có thể hình dung hai căn phòng có một bức tường ở giữa, và bức tường ấy không có cửa. Muốn chứng minh rằng không thể tới đích, cần kiểm tra ba điều. Ván chơi bắt đầu ở phòng nào? Mỗi loại nước đi có ở lại trong phòng của mình không? Và đích có nằm ở phòng bên kia không? Ở đây câu trả lời là: ở phòng lẻ; có, vì mỗi nước lấy bớt $2b$; có, vì $0$ là số chẵn. Không cần theo một ván nào đến tận cuối.
 
 ## Điều mà bất biến không nói
 
-Oliver lập danh sách các số cuối cùng có thể gặp, gồm mọi số lẻ đến $9$, và khá hài lòng. Alice hỏi làm sao cậu biết số $9$ có thể xuất hiện. Cậu không biết. Tổng chỉ nói rằng $0$, $2$, $4$, $6$, $8$ và $10$ không thể xuất hiện. Về các số khác, tổng im lặng. Chưa có lý do để cấm một việc thì cũng chưa có nghĩa là đã có cách làm việc ấy.
+Oliver lập danh sách những số có thể còn lại sau cùng, gồm mọi số lẻ đến $9$, và khá hài lòng. Alice hỏi làm sao cậu biết số $9$ có thể xuất hiện. Cậu không biết. Tổng chỉ nói rằng $0$, $2$, $4$, $6$, $8$ và $10$ không thể xuất hiện. Về các số khác, tổng im lặng. Không bị cấm chưa có nghĩa là làm được.
 
 Vậy phải có người chỉ ra cách làm. Hãy giữ lại $10$ và $1$. Tám số kia ghép thành bốn cặp đứng cạnh nhau: $2$ và $3$, $4$ và $5$, $6$ và $7$, $8$ và $9$. Chúng cho bốn số $1$, bốn số này cho hai số $0$, và hai số này cho một số $0$. Bây giờ $10-1=9$, rồi $9-0=9$.
 
@@ -102,11 +102,11 @@ Số lớn hơn $10$ không thể xuất hiện, vì hiệu không bao giờ vư
 
 ![Hình 7. Những số cuối cùng mà ta có thể nghĩ tới. Tổng cấm cả hàng dưới, còn bảng vừa rồi chỉ cách đi đến từng số ở hàng trên.](figs/07-vi.svg)
 
-Đây là hai việc khác nhau. Bất biến đóng cửa, còn một cách làm cụ thể thì mở cửa. Mỗi khi đề bài viết "tìm tất cả", bạn cần cả hai.
+Đây là hai việc khác nhau, và mỗi khi đề bài viết "tìm tất cả", bạn cần cả hai.
 
 Còn với các số từ $1$ đến $8$ thì sao? Tổng của chúng là $36$, một số chẵn, nên bất biến không phản đối số $0$. Ở đây cũng phải chỉ ra một cách làm, và ván ngăn nắp của Oliver là đủ: $1;1;1;1$, rồi $0;0$, rồi $0$.
 
-Làm sao nhận ra một bài toán đang cần bất biến? Các nước đi được lặp lại bao nhiêu lần cũng được, và đề bài hỏi có *bao giờ* đến được một thế nào đó không. Gặp dấu hiệu ấy, bạn đừng chạy theo các nước đi. Hãy cộng một thứ gì đó, đếm một thứ gì đó, và tìm xem mỗi loại nước đi để yên điều gì.
+Làm sao nhận ra một bài toán đang cần bất biến? Chỉ có vài loại nước đi, được dùng theo thứ tự tùy ý, và đề bài hỏi có *bao giờ* gặp được một trạng thái nào đó không. Số ván nhiều đến mức không thể thử hết, dù mỗi ván chỉ có chín nước. Gặp dấu hiệu ấy, bạn đừng chạy theo các nước đi. Hãy cộng một thứ gì đó, đếm một thứ gì đó, và tìm xem mỗi loại nước đi để yên điều gì.
 
 ## Con đường đã đi
 
@@ -119,7 +119,7 @@ Alice ghim lên tường, bên cạnh những lần thử hỏng, một mảnh g
 
 | Ngàn lần thử chẳng nên công,
 | Vẫn chưa thể nói rằng không có đường.
-| Tìm xem mỗi bước bình thường
+| Hãy xem từng bước cho tường
 | Có gì giữ mãi, không nhường, không thay.
 | Đầu mang dấu ấy trong tay,
 | Đích mang dấu khác, lối này chẳng thông.
@@ -129,7 +129,7 @@ Trong lúc hai bạn ăn bánh, ông lấy thêm sáu chiếc cốc trên giá x
 
 ## Bí mật toán học
 
-> **Nếu thế ban đầu có một tính chất, và không nước đi hợp lệ nào làm mất tính chất ấy, thì mọi thế đến được đều có tính chất ấy. Vì vậy, một thế không có tính chất ấy thì không bao giờ đến được.**
+> **Nếu trạng thái ban đầu có một tính chất, và không nước đi hợp lệ nào làm mất tính chất ấy, thì mọi trạng thái đến được đều có tính chất ấy. Vì vậy, một trạng thái không có tính chất ấy thì không bao giờ đến được.**
 
 Trên tấm bảng, tính chất đó là "tổng là số lẻ". Viết bằng ký hiệu, với $a\ge b$ là hai số bị xóa:
 
@@ -139,16 +139,16 @@ $$
 
 Công thức này đọc như sau: tổng mới bằng tổng cũ, bỏ đi hai số cũ, thêm vào số mới, và như thế là tổng cũ trừ đi hai lần số nhỏ. Vì vậy $S_{\text{mới}}$ và $S$ cùng chẵn hoặc cùng lẻ.
 
-Câu trong khung chỉ dùng được theo một chiều. Một thế có tính chất ấy vẫn có thể không đến được. Với $1$, $3$, $5$, $7$ và $9$, ta đã phải tìm cách đi cho từng số.
+Câu trong khung chỉ dùng được theo một chiều. Một trạng thái có tính chất ấy vẫn có thể không đến được. Với $1$, $3$, $5$, $7$ và $9$, ta đã phải tìm cách đi cho từng số.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Bất biến | Hai căn phòng, ở giữa không có cửa | Chứng tỏ một thế không bao giờ đến được |
-| Hai điều phải kiểm tra | Bắt đầu ở phòng nào? Mỗi loại nước đi có ở lại phòng ấy không? | Thay cho việc xét mọi ván chơi |
+| Bất biến | Hai căn phòng, ở giữa không có cửa | Chứng tỏ một trạng thái không bao giờ đến được |
+| Ba điều phải kiểm tra | Bắt đầu ở phòng nào? Mỗi loại nước đi có ở lại phòng ấy không? Đích có ở phòng kia không? | Thay cho việc xét mọi ván chơi |
 | Tính chẵn lẻ của tổng | Những hạt đậu ra đi từng đôi | Cho những nước đi làm tổng thay đổi một số chẵn |
-| Một cách làm | Giữ lại $10$ và $1$, để các số kia tự triệt tiêu | Chứng tỏ một thế đến được |
+| Một cách làm | Giữ lại $10$ và $1$, để các số kia tự triệt tiêu | Chứng tỏ một trạng thái đến được |
 
 ## Thử nghĩ xem
 
@@ -166,6 +166,6 @@ Câu trong khung chỉ dùng được theo một chiều. Một thế có tính 
 
 ## Ghi chú lịch sử
 
-**Ai đặt ra từ này?** Đó là James Joseph Sylvester, năm 1851. Trong một bài báo trên tạp chí Philosophical Magazine, ông viết về hai biểu thức lập được từ các hệ số của một đa thức, và đề nghị từ nay gọi chúng là hai *Invariants*, tức là hai bất biến, của dạng ấy. Nước đi của ông không liên quan gì đến miếng bọt biển: người ta thay các chữ cũ bằng chữ mới, và sau đó đa thức trông khác hẳn. Nhưng ý tưởng vẫn là ý tưởng trên tấm bảng đen. Mọi thứ đều được viết lại, và ta tìm xem điều gì đi ra vẫn y như lúc đi vào.
+**Ai đặt ra từ này?** Đó là James Joseph Sylvester, năm 1851. Trong một bài báo trên tạp chí Philosophical Magazine, ông viết về hai biểu thức lập được từ các hệ số của một đa thức, và đề nghị từ nay gọi chúng là *Invariants*, tức là các bất biến. Nước đi của ông không liên quan gì đến miếng bọt biển: người ta thay các chữ cũ bằng chữ mới, và sau đó đa thức trông khác hẳn. Nhưng ý tưởng vẫn là ý tưởng trên tấm bảng đen. Mọi thứ đều được viết lại, và ta tìm xem cái gì còn nguyên như cũ.
 
 *Nguồn: Earliest Known Uses of Some of the Words of Mathematics, letter I, mục "Invariant", mathshistory.st-andrews.ac.uk.*

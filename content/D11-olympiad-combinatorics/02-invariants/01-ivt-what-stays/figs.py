@@ -21,7 +21,7 @@ TEXT = {
         before='trước', after='sau', gone='7 và 4 ra đi', new='3 đến thay', sum='tổng', moves='số nước đã đi', odd='đều là số lẻ',
         longrow='7', shortrow='4', out='bốn đôi rời khỏi bàn', stay='còn lại 3 hạt', start='bắt đầu với', yes='đã có cách làm', no='tổng luôn lẻ nên các số này không bao giờ xuất hiện',
         keep='giữ lại', rest='các số này tự triệt tiêu', last='số cuối cùng', ends='kết thúc',
-        road=[('Ba ván chơi', 'không có 0, chưa có lí do'), ('Cộng cả bảng', '55, 37, 23, ...'), ('Đậu đi từng đôi', 'phần mất đi là chẵn'),
+        road=[('Ba ván chơi', 'không có 0, chưa có lý do'), ('Cộng cả bảng', '55, 37, 23, ...'), ('Đậu đi từng đôi', 'phần mất đi là chẵn'),
               ('Bất biến', 'tổng vẫn là số lẻ'), ('Không bao giờ là 0', 'đúng cho mọi ván'), ('Chỉ cách làm', '1, 3, 5, 7, 9')],
         titles=['Tấm bảng có các số từ 1 đến 10. Sau một nước, 7 và 4 đã mất, một số 3 mới đứng ở cuối',
                 'Ván đầu vẽ thành cây các hiệu: mười số, năm số 1, rồi 0, 0 và 1, cuối cùng là 1',

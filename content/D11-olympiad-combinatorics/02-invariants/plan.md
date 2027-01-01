@@ -10,12 +10,12 @@ An invariant can only forbid. Each tale therefore has two parts: a reason why so
 
 | Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| 2.1 | Many tries without success prove nothing | After enough bad tries one knows that it cannot be done | Oliver ends with 1, 3 and 1. There are 2,571,912,000 games |
+| 2.1 | Many tries without success prove nothing | After enough bad tries one knows that it cannot be done | Oliver ends with 1, 5 and 7. There are 2,571,912,000 games |
 | 2.1 | One thing stays the same in each move: the sum is odd | The numbers jump too much, so nothing stays | Alice adds up the board after each move: 55, 37, 23, 13, 7 |
 | 2.1 | The sum falls by twice the smaller number, so by an even number | It was an accident of this one game | Seven beans and four beans leave the table in pairs, and three stay |
-| 2.1 | To prove a "never" one tests the start and each kind of move, and no whole game | One must go through all games | The map of the games with 1, 2, 3, and two rooms without a door between them |
+| 2.1 | To prove a "never" one makes three tests: the start, each kind of move, and the goal. One tests no whole game | One must go through all games | The map of the games with 1, 2, 3, and two rooms without a door between them |
 | 2.1 | What is not forbidden is not yet possible. A way is necessary | The sum is odd, so each odd number comes | Keep 10 and 1, let the other eight numbers go to 0, and get 9 |
-| 2.1 | The sign: moves that one may repeat, and a question with "ever" | One has to look for clever moves | The note on the wall, and the numbers 1 to 8, which can end with 0 |
+| 2.1 | The sign: a few kinds of move in any order, more games than one can try, and a question with "ever" | One has to look for clever moves | The note on the wall, and the numbers 1 to 8, which can end with 0 |
 | 2.2 | Two cups at a time change the number of upright cups by 2, 0 or -2 | The last cup needs only more speed or another end | Oliver has six cups upright again and again, and one is always left |
 | 2.2 | To be near the goal says nothing about the way to the goal | Six of seven is almost done | Stones in a stream, and each jump is two stones long |
 | 2.2 | The start decides which half of the positions one can reach | One cup more or less makes no difference | The trick of the man: he begins with one cup upright. The map of three cups has two parts |
@@ -26,7 +26,7 @@ An invariant can only forbid. Each tale therefore has two parts: a reason why so
 | 2.3 | In remainders by 3, one less and two more are the same step | The three colours do different things in a meeting | Three chairs in a ring. All three colours move back by one chair |
 | 2.3 | The chairs change, but three different chairs stay three different chairs | An invariant is always a number that stands still | The picture needs all colours on chair 0, and they sit on three chairs |
 | 2.3 | Two equal remainders permit an end, and then one must show the meetings | One lizard more cannot change much | An egg opens: 14, 15, 17 goes to 16, 14, 16 and then to 46 yellow ones |
-| 2.3 | The divisor comes from the differences between the possible changes | One has to guess the divisor | From -1 up to +2 is 3. Paper torn into four pieces gives 100 pieces and never 50 |
+| 2.3 | The divisor comes from the differences between the possible changes | One has to guess the divisor | The changes -1 and +2 differ by 3. Paper torn into four pieces gives 100 pieces and never 50 |
 | 2.4 | If each order gives the same end, some quantity stands still on each way | The order decides the price | The till of the tea stall gives 4 crowns for the order of Alice and for the order of Oliver |
 | 2.4 | The sum with the product is a rectangle with one corner missing: $(a+1)(b+1)-1$ | The rule is strange and has no form | Three strips of paper and a small square |
 | 2.4 | Each number wears a dress, and in the dress the rule is a plain sum or product | The invariant must be visible in the numbers themselves | Each bill borrows one crown. The product of the bills with the borrowed crown is always 5 |

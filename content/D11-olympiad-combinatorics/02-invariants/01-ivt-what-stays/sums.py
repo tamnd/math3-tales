@@ -16,10 +16,10 @@ def play(pairs, board=START):
     return boards
 
 
-# three games of Oliver: neighbours, the two ends, and one long chain from the top
+# three games of Oliver: neighbours, numbers that are five apart, and one long chain that takes 1, 2, 3 and so on to 9
 TRY1 = [(10, 9), (8, 7), (6, 5), (4, 3), (2, 1), (1, 1), (1, 1), (0, 0), (1, 0)]
-TRY2 = [(10, 1), (9, 2), (8, 3), (7, 4), (6, 5), (9, 1), (7, 5), (8, 2), (6, 3)]
-TRY3 = [(10, 9), (1, 8), (7, 7), (0, 6), (6, 5), (1, 4), (3, 3), (0, 2), (2, 1)]
+TRY2 = [(10, 5), (9, 4), (8, 3), (7, 2), (6, 1), (5, 5), (5, 5), (0, 0), (5, 0)]
+TRY3 = [(10, 1), (9, 2), (7, 3), (4, 4), (0, 5), (5, 6), (1, 7), (6, 8), (2, 9)]
 SUMS1 = [sum(b) for b in play(TRY1)]
 KINDS = [(10, 4), (9, 5), (8, 3)]  # both even, both odd, one of each
 
@@ -47,7 +47,7 @@ def ends(board):
 
 if __name__ == '__main__':
     assert sum(START) == 55
-    for game, last in ((TRY1, 1), (TRY2, 3), (TRY3, 1)):
+    for game, last in ((TRY1, 1), (TRY2, 5), (TRY3, 7)):
         boards = play(game)
         assert len(game) == 9 and boards[-1] == (last,)
         assert all(sum(b) % 2 == 1 for b in boards)
