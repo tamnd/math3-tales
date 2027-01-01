@@ -21,7 +21,7 @@ TEXT = {
                 'The plate K with the names of the rods beside its rows and above its columns; the six cells below the main diagonal are framed',
                 'A machine with eight dials and a button, with Alice on the left beside the button and Oliver on the right']),
     'vi': dict(
-        sep='; ', reading='độ lệch', left='kết quả nằm bên trái', right='kết quả nằm bên phải', angle='cây bút nghiêng bao nhiêu độ',
+        sep='; ', reading='độ lệch', left='kết quả nằm bên trái', right='kết quả nằm bên phải', angle='góc nghiêng của cây bút (độ)',
         start='lúc đầu', turn='xoay', flip='lật', needs='nhờ', button='một nhịp',
         titles=['Độ lệch của tấm biển A từ 0 đến 180 độ: đường cong bắt đầu ở 1, cắt mức 0 tại 45 và 135 độ, rồi kết thúc ở 1',
                 'Mặt phẳng với đường thẳng qua đèn theo (2; 1), một mũi tên xanh nằm trên đường ấy và một mũi tên cam ở bên trái',

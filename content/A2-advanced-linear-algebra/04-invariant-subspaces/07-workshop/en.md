@@ -7,7 +7,7 @@ by: "card on the laboratory door"
 
 Nobody could say any more how the two slices had lain, because Oliver had eaten them. A detective who eats the evidence must begin again with fresh toast. Dunmirra gave him a whole loaf, a pound of butter and the key to the laboratory, and asked him to shut the door quietly.
 
-The laboratory of the Dark Works is a long table with one lamp over it. Along the wall hang plates that have lost their machines. Machines that have lost their plates are said to stand farther back, where the light does not reach. Alice cleared one end of the table for the paper. Oliver cleared the other end for the butter. This page tells you what they tried, so that you can try it too.
+The laboratory of the Dark Works is a long table with one lamp over it. Along the wall hang plates that have lost their machines. Machines that have lost their plates are said to stand farther back, where the light does not reach. Alice cleared one end of the table for the paper, and Oliver the other end for the butter. This page tells you what they tried, so that you can try it too.
 
 ## The laboratory
 
@@ -15,7 +15,7 @@ The laboratory of the Dark Works is a long table with one lamp over it. Along th
 
 You need squared paper, a pencil to write with and a second one to lay down. Draw two axes, with the lamp in the middle at $(0,0)$. Lay the second pencil across the paper so that it runs through the lamp. It is now a line. Turn it slowly about the lamp. After half a turn it has been every line through the lamp.
 
-On the table lie five plates with two rows. The first is the polished plate of "A Corner Full of Zeros". The second got its cupboards in the tale after that. The machines of the three others are lost.
+On the table lie five plates with two rows. The first is the polished plate of "A Corner Full of Zeros". The second got its cupboards in the tale after that. The third is the crate machine of "Chalk on the Floor", but only what it does on the floor. The machines of the two others are lost.
 
 | Plate | First row | Second row | It sends $(2,1)$ to |
 |---|---|---|---|
@@ -33,19 +33,19 @@ For the test you need no ruler. Take a mark $(x,y)$ on the pencil, and let $(p,q
 
 For $A$ and $(2,1)$ the reading is $2\cdot4-1\cdot5=3$, so the answer is on the left. For $(1,2)$, which goes to $(4,5)$, it is $1\cdot5-2\cdot4=-3$, so the answer is on the right. Somewhere between these two lines the answer changes from one side to the other. At that moment it lies on the pencil, and there is a line that $A$ keeps. You know which one.
 
-![Figure 1. The reading of plate A during half a turn of the pencil, each time for the mark at distance 1 from the lamp. Where the curve meets the zero line, A keeps the line.](figs/01-en.svg)
+![Figure 1. The reading of plate A during half a turn of the pencil, each time for the mark at distance 1 from the lamp. For marks farther out it would rise higher and dip lower, but the sign would be the same. Where the curve meets the zero line, A keeps the line.](figs/01-en.svg)
 
 Such a curve can cross the zero line, touch it, stay away from it, or lie on it all the way. All four happen among the five plates. Which plate does which?
 
 ::: {.play #turning-line}
-![Figure 2. Plate A and the pencil along (2, 1). The blue arrow is the mark, the orange one is its answer. Both are drawn smaller than they are, so that they fit.](figs/02-en.svg)
+![Figure 2. Plate A and the pencil along (2, 1). The blue arrow is the mark, the orange one is its answer. Both are shortened in the same way, so that they fit.](figs/02-en.svg)
 
 On paper: sixteen positions of the pencil are enough to see it. Use the marks $(1,0)$, $(3,1)$, $(2,1)$, $(3,2)$, $(1,1)$, $(2,3)$, $(1,2)$, $(1,3)$, then $(0,1)$, $(-1,3)$, $(-1,2)$, $(-2,3)$, $(-1,1)$, $(-3,2)$, $(-2,1)$, $(-3,1)$. Calculate the reading for each and look for a 0, or for two neighbours with different signs. And one more question, for a long cup of tea: can a plate keep exactly three lines?
 :::
 
 ### Second experiment: toast
 
-You need two square slices of toast, with butter on the upper side. Lay both before you in the same way, and bite the same corner off both, the one at the upper right. Do not leave out the bite. Two things are now done to each slice.
+You need two square slices of toast, with butter on the upper side. Lay both before you in the same way, and bite the same corner off both, the one at the upper right. Do not leave out the bite. Two things are now done to each slice. Left and right are always yours, as you sit at the table, and not those of the toast.
 
 - *Turn:* give it a quarter turn to the left.
 - *Flip:* turn it over like the page of a book, so that left and right change places.
@@ -56,7 +56,7 @@ Both slices lie on their butter. But on the first the bite is at the upper right
 
 ![Figure 3. Two slices and two orders. The side with the butter is yellow, the other side is brown.](figs/03-en.svg)
 
-Without the bite you would see two square slices, both with the butter down, and swear that the order does not matter. A mark that looks the same after everything proves nothing.
+Without the bite you would see two square slices, both with the butter down, and swear that the order does not matter. A whole slice is too regular to show the difference.
 
 ::: {.verse}
 **The Bitten Slice**
@@ -68,13 +68,13 @@ Without the bite you would see two square slices, both with the butter down, and
 |
 | So next I bit a corner off
 |     And did it all once more.
-| The bites had gone to different ends,
-|     Which no one saw before.
+| One bite lay close to me this time,
+|     The other by the door.
 |
-| The cook came in. He saw the crumbs,
-|     The floor, and the appliance.
-| I wiped my chin and told him, "Sir,
-|     I did it all for science."
+| The cook came in and saw the floor.
+|     "What is all this?" he said.
+| "The order matters, Sir," said I.
+|     "You see it from the bread."
 :::
 
 Now fill in the rest of this table. *Flip forward* means: over the upper edge, so that the upper and the lower side change places.
@@ -94,7 +94,7 @@ You need four strips of paper, one for each of the rods $\mathbf e_1,\mathbf e_2
 
 $$K=\begin{bmatrix}3&0&4&0\\0&2&7&6\\0&0&1&0\\1&0&0&5\end{bmatrix},\qquad L=\begin{bmatrix}1&3&0&-1\\0&4&1&0\\0&0&6&0\\1&0&0&1\end{bmatrix}$$
 
-A column tells whom its rod needs for its answer. The first column of $K$ has a 3 in the first row and a 1 in the fourth, so $\mathbf e_1$ needs itself and $\mathbf e_4$. Write on each strip whom its rod needs. Then put the strips in a row, so that no rod needs one that sits behind it. With such an order the plate is upper triangular, and the cupboards stand one inside the other.
+A column tells whom its rod needs for its answer. The first column of $K$ has a 3 in the first row and a 1 in the fourth, so $\mathbf e_1$ needs itself and $\mathbf e_4$. Write on each strip whom its rod needs. Then put the strips in a row from left to right. The left end is the front. No rod may need one that sits behind it, farther to the right. With such an order the plate is upper triangular, and the cupboards stand one inside the other.
 
 ![Figure 4. Who needs whom on the plate K. That a rod needs itself is not drawn.](figs/04-en.svg)
 
@@ -135,11 +135,13 @@ On paper: copy the numbers into the new order with the strips. The number in the
 
 *The pencil that turns.* The readings of $(x,y)$ are $x^2-y^2$ for $A$, $-(x+y)^2$ for $B$, $x^2+y^2$ for $C$, 0 for $D$, and $(x-2y)(x+y)$ for $E$. So $A$ keeps two lines, along $(1,1)$ and $(-1,1)$. $B$ keeps one, along $(-1,1)$. There its curve only touches the zero line, and the answer is never on the left. $C$ keeps none, $D$ keeps all, and $E$ keeps two, along $(2,1)$ and $(-1,1)$.
 
-*Three lines.* No plate keeps exactly three. For the plate with the rows $a\ b$ and $c\ d$ the reading is $cx^2+(d-a)xy-by^2$. If $c\ne0$, the level line is not kept. On every other line we take the mark with $y=1$, and a quadratic equation has at most two roots. If $c=0$, the reading is $y\,((d-a)x-by)$. It is 0 on the level line and on at most one more line, unless $d=a$ and $b=0$. Then the plate stretches everything by the same number and keeps all lines.
+*Three lines.* No plate keeps exactly three. For the plate with the rows $a\ b$ and $c\ d$ the reading is $cx^2+(d-a)xy-by^2$. If $c\ne0$, the level line is not kept. On every other line we take the mark with $y=1$, and a quadratic equation has at most two roots.
+
+If $c=0$, the reading is $y\,((d-a)x-by)$. This is 0 on the level line and on at most one more line, unless $d=a$ and $b=0$. Then the plate stretches everything by the same number and keeps all lines.
 
 *Toast.* Half turn and flip: lower right, and lower right. Three quarter turns and flip: lower left, and upper right. Flip and flip forward: lower left both times. There the butter is on top again, and the two flips together are a half turn. The half turn keeps every line, the flip forward keeps both axes, and three quarter turns exchange the axes.
 
-*Who may sit in front?* For $K$ there is just one order, $\mathbf e_2,\mathbf e_4,\mathbf e_1,\mathbf e_3$. Only $\mathbf e_2$ needs nobody else, $\mathbf e_4$ needs $\mathbf e_2$, $\mathbf e_1$ needs $\mathbf e_4$, and $\mathbf e_3$ needs $\mathbf e_1$ and $\mathbf e_2$. On the diagonal stand 2, 5, 3, 1. For $L$ there is none, because $\mathbf e_1$ needs $\mathbf e_4$ and $\mathbf e_4$ needs $\mathbf e_1$. These two span a room of dimension 2, and in it works plate $C$ of the first experiment, which keeps no line. So other rods do not help either, as long as only real numbers are allowed.
+*Who may sit in front?* For $K$ there is just one order, $\mathbf e_2,\mathbf e_4,\mathbf e_1,\mathbf e_3$. Only $\mathbf e_2$ needs nobody else, $\mathbf e_4$ needs $\mathbf e_2$, $\mathbf e_1$ needs $\mathbf e_4$, and $\mathbf e_3$ needs $\mathbf e_1$ and $\mathbf e_2$. On the diagonal stand 2, 5, 3, 1. For $L$ there is none, because $\mathbf e_1$ needs $\mathbf e_4$ and $\mathbf e_4$ needs $\mathbf e_1$. These two span a room of dimension 2, and in it works plate $C$ of the first experiment. Other rods do not help either. By the block rule the characteristic polynomial of $L$ has the factor $x^2-2x+2$, which belongs to $C$. It is $(x-1)^2+1$, so it has no real root. But a triangular plate with real numbers needs a real root for each place on the diagonal.
 :::
 
 ## The notebook of the chapter
