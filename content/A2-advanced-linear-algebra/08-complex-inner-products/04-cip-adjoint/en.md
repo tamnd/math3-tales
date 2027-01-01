@@ -29,7 +29,7 @@ The third machine has the plate that we met in 8.1 as the conjugate transpose:
 
 $$T^*=\begin{pmatrix}1&0\\-i&2\end{pmatrix}.$$
 
-One right number is a hint and no proof. "I can't sell luck to a customer," said the ruler maker.
+One right number may be luck. "I can't sell luck to a customer," said the ruler maker.
 
 ![Figure 1. Above, the machine T works on the right arrow. Below, its partner works on the left arrow. The ruler shows the same number.](figs/01-en.svg)
 
@@ -41,7 +41,7 @@ Now let an unknown machine $S$ stand on the left. The rod $e_j$ becomes column $
 
 $$\overline{\text{row }k,\text{ column }j\text{ of }S}\;=\;\text{row }j,\text{ column }k\text{ of }T.$$
 
-This says: turn over and mirror. If the numbers agree for the rods, they agree for all arrows, because every arrow is a sum of multiples of rods and the ruler respects sums on both sides. So $T^*$ gives the right number every time, and no other machine does.
+This says: turn over and mirror. If the numbers agree for the rods, they agree for all arrows, because every arrow is a sum of multiples of rods, and on both sides of the ruler a sum gives the sum of the numbers. So $T^*$ gives the right number every time, and no other machine does.
 
 ::: {.verse}
 **Instructions for Porters**
@@ -51,23 +51,27 @@ This says: turn over and mirror. If the numbers agree for the rods, they agree f
 | Take every row and stand it up,
 | A column for each row.
 |
-| Then hold each number to the glass
+| Then mirror every number there
 | And write down what you see.
-| The ruler finds no difference,
-| Whichever side it be.
+| The ruler shows the same as then,
+| And now the seat is free.
 :::
 
 ## What the partner is
 
-The rule for the plate is good for the hands. For the head there is a better reason, and it needs no plate. Let $w$ lie on the left, and let the machine $T$ stand on the right. Bring an arrow $v$: a number comes out. A sum gives the sum of the numbers, a multiple the multiple. So $w$, the ruler and $T$ together are a gauge! From 8.3 we know what is in a gauge, if the space has finite dimension: exactly one arrow. This arrow is called $T^*w$. It satisfies
+There is also a reason that needs no plate. Let $w$ lie on the left, and let the machine $T$ stand on the right. Bring an arrow $v$: a number comes out. A sum gives the sum of the numbers, a multiple the multiple. So $w$, the ruler and $T$ together are a gauge! From 8.3 we know what is in a gauge, if the space has finite dimension: exactly one arrow. This arrow is called $T^*w$. It satisfies
 
 $$\langle T^*w,v\rangle=\langle w,Tv\rangle\qquad\text{for all }v\text{ and }w.$$
 
-Another $w$ gives another gauge with another arrow, and so $T^*$ is a machine that takes $w$ and gives $T^*w$. It is linear as well: a factor $c$ at $w$ is mirrored on the left side of both rulers, and it comes out of $T^*$ as $c$ again. This machine is called the **adjoint** of $T$. The Works say partner. In Chapter 3 each machine had a dual map that sends gauges backwards. The partner does the same, only that one looks at the arrows behind the glass.
+Another $w$ gives another gauge with another arrow, and so $T^*$ is a machine that takes $w$ and gives $T^*w$. It is linear as well. Put $cw$ on the left. The ruler mirrors the factor when it leaves the left side, and mirrors it again when it goes back:
+
+$$\langle T^*(cw),v\rangle=\langle cw,Tv\rangle=\bar c\,\langle T^*w,v\rangle=\langle c\,T^*w,v\rangle.$$
+
+So $T^*(cw)=c\,T^*w$, and sums go the same way without any mirror. This machine is called the **adjoint** of $T$. The Works say partner. In Chapter 3 the dual map of $T$ took a gauge and gave a new gauge: first $T$, then the old gauge. The partner does this too. If $w$ is the arrow behind the old gauge, $T^*w$ is the arrow behind the new one.
 
 ![Figure 2. The arrow w, the ruler and the machine T form one gauge. The arrow behind its glass is T*w.](figs/02-en.svg)
 
-The word *turned over* does not occur in this definition, and there is a good reason. If the ruler counts the second dial twice, the short rule for the plate is wrong. Take the machine that sends $(0,1)$ to $(1,0)$ and $(1,0)$ to $0$. With $(1,0)$ on the left and $(0,1)$ on the right the number is $1$. The plate that is turned over sends the left arrow to $(0,1)$, and this ruler shows $2\cdot1\cdot1=2$. The true partner sends it to $(0,\frac12)$. For this ruler $(0,1)$ is no rod, because its length is $\sqrt2$. The partner belongs to the machine and to the ruler. Its plate is the conjugate transpose if the axes are rods, and in general one must calculate.
+The word *turned over* does not occur in this definition, and there is a good reason. Give the second dial of the ruler the weight $2$, and the short rule for the plate is wrong. Take the machine that sends $(0,1)$ to $(1,0)$ and $(1,0)$ to $0$. With $(1,0)$ on the left and $(0,1)$ on the right the number is $1$. The plate that is turned over sends the left arrow to $(0,1)$, and this ruler shows $2\cdot1\cdot1=2$. The true partner sends it to $(0,\frac12)$. For this ruler $(0,1)$ is no rod, because its length is $\sqrt2$. The partner belongs to the machine and to the ruler. Its plate is the conjugate transpose if the axes are rods, and in general one must calculate.
 
 ## Two machines in a row
 
@@ -77,7 +81,7 @@ $$(ST)^*=T^*S^*.$$
 
 ![Figure 3. Two machines change sides. The one next to the ruler goes first, so the partners stand in the reversed order.](figs/03-en.svg)
 
-There are two smaller rules. A factor $c$ of the machine changes sides too, and there it is mirrored: $(cT)^*=\bar c\,T^*$. And if one turns over and mirrors twice, everything is as it was: $T^{**}=T$.
+There are two smaller rules. A factor $c$ of the machine changes sides too, and there it is mirrored: $(cT)^*=\bar c\,T^*$. If one turns over and mirrors twice, everything is as it was: $T^{**}=T$.
 
 ## What never comes out
 
@@ -87,7 +91,7 @@ $$T=\begin{pmatrix}1&i\\i&-1\end{pmatrix}.$$
 
 It makes $(v_1+iv_2,\ iv_1-v_2)$ of $v$, and this is $(v_1+iv_2)$ times $(1,i)$. So all that comes out is a multiple of $(1,i)$. Which arrows stand at a right angle to everything that ever comes out? Such an arrow $w$ satisfies $\langle w,Tv\rangle=0$ for all $v$. On the other side this reads $\langle T^*w,v\rangle=0$ for all $v$, and then $T^*w$ is orthogonal even to itself and so it is $0$. In short: the arrows orthogonal to the image of $T$ are the arrows that $T^*$ sends to $0$, its **kernel**.
 
-Here $T^*w=0$ says that $w_1-iw_2=0$, and its solutions are the multiples of $(1,-i)$. One arrow now checks each wish. The machine can make $b$ if and only if the ruler shows $0$ between $(1,-i)$ and $b$:
+Here $T^*w=0$ says that $w_1-iw_2=0$, and its solutions are the multiples of $(1,-i)$. One arrow now checks each wish $b$. If the ruler does not show $0$ between $(1,-i)$ and $b$, the machine cannot make $b$. And if it shows $0$? Then $b_1+ib_2=0$, so $b_2=ib_1$ and $b=b_1(1,i)$. The machine makes this from $(b_1,0)$. So the test never errs:
 
 | Wish $b$ | $\langle(1,-i),b\rangle$ | Can the machine make it? |
 |---|---|---|
@@ -98,15 +102,15 @@ Here $T^*w=0$ says that $w_1-iw_2=0$, and its solutions are the multiples of $(1
 
 After a "no" one can stop trying.
 
-![Figure 4. The same with real numbers. The machine with the plate 2 4 over 1 2 sends every arrow to the blue line, and its partner sends the orange line to 0.](figs/04-en.svg)
+![Figure 4. The same with real numbers. The machine sends (x, y) to (2x + 4y, x + 2y), which is always on the blue line. Its partner sends the whole orange line to 0.](figs/04-en.svg)
 
-One can also count. In a space of dimension $n$, let $r$ be the rank of $T$, the number of directions that come out. Then $n-r$ directions are orthogonal to them, and these are the ones that $T^*$ forgets. So $r$ directions come out of the partner too: a machine and its partner have the same rank.
+In general one counts. In a space of dimension $n$, let $r$ be the rank of $T$, the dimension of its image. Then the arrows orthogonal to the image have the dimension $n-r$. The arrows orthogonal to all of these have the dimension $r$ again, and the image is among them, so it is all of them. This is why the test works for every machine. The partner sends $n-r$ directions to $0$. What a machine sends to $0$ and what comes out of it always have the dimensions $n$ together, so $r$ directions come out of the partner too: a machine and its partner have the same rank.
 
-Even the great machine Number Eight has a partner. It has eight dials, and at each beat the eight numbers are changed by a fixed linear rule. The first three dials are a stair: at one beat the number on dial 3 goes to dial 2, the one on dial 2 to dial 1, and the one on dial 1 is gone. Its plate has only real numbers, so one just turns it over, and then the stair runs the other way.
+We can try this count on a large machine. At the bottom of the Works stands Number Eight, which we know since 1.2. It has eight dials, and at each beat a fixed linear rule changes the eight numbers. Dials 1 to 3 are a stair: the number on dial 3 goes to dial 2, the one on dial 2 to dial 1, and the one on dial 1 is gone. The number on dial 4 is gone too. Dials 5 to 8 mix their numbers and lose nothing. So one beat sends two directions to $0$, and the rank is $8-2=6$. Its plate has only real numbers, so for the partner one just turns it over, and then the stair runs the other way.
 
 ![Figure 5. The first four dials of Number Eight and of its partner in one beat. The other four dials are not shown.](figs/05-en.svg)
 
-After a beat Number Eight always shows $0$ on dials 3 and 4, whatever stood there. And what does its partner forget? Exactly what stands on dials 3 and 4.
+After a beat Number Eight always shows $0$ on dials 3 and 4, because no number goes there. So the partner sends the arrows with numbers on dials 3 and 4 only to $0$. These are two directions, and the count says that there are no more.
 
 ## The road so far
 
@@ -123,9 +127,9 @@ The porters came back in the evening and carried the stove away. They did not no
 | Upon the partner's floor.
 |
 | For all the partner brings to nought
-| Stands upright, straight and true,
-| On everything that ever came
-| Or ever will come through.
+| Stands square to great and small,
+| To everything that ever came
+| Or will come out at all.
 :::
 
 Alice sent the arrow $(1,0)$ first through the stove and then through its partner, and hoped that it would come back. It came back as $(1,-i)$. Is there a machine that is undone by its partner?

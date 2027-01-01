@@ -79,23 +79,26 @@ def draw(lang, t, num):
     s.save('01', lang, t['t1'])
 
     # 2: the gauge made of w, the ruler and T
-    s = Sheet(700, 216)
-    s.rect(14, 40, 306, 126, '#fff', INK, 3, r=16)
-    s.text(167, 26, t['one'], bold=True)
+    s = Sheet(700, 250)
+    s.rect(14, 40, 340, 126, '#fff', INK, 3, r=16)
+    s.text(184, 26, t['one'], bold=True)
     box(s, 26, 59, W, 30, 22, GREY)
-    s.text(200, 111, ',', size=26, bold=True)
-    s.matrix(222, 71, [[says(z) for z in row] for row in T], 38, 32, lambda i, j: (ORANGE, .28))
-    s.arrow(384, 110, 330, 110, INK, 2)
-    s.text(384, 192, t['bring'])
-    s.text(384, 78, 'v', size=20, italic=True)
-    s.arrow(384, 110, 438, 110, INK, 2)
-    s.dot(384, 110, INK, 5)
-    s.rect(448, 40, 222, 126, '#fff', INK, 3, r=16)
-    s.text(559, 26, t['two'], bold=True)
-    box(s, 460, 59, act(star(T), W), 30, 9, BLUE)
-    s.text(638, 111, ',', size=26, bold=True)
-    s.text(107, 192, 'w = (i, 1)')
-    s.text(541, 192, 'T*w = (i, 3)')
+    s.text(196, 111, ',', size=26, bold=True)
+    s.matrix(211, 71, [[says(z) for z in row] for row in T], 38, 32, lambda i, j: (ORANGE, .28))
+    s.text(384, 110, '=', size=26, bold=True)
+    s.rect(414, 40, 272, 126, '#fff', INK, 3, r=16)
+    s.text(550, 26, t['two'], bold=True)
+    box(s, 426, 59, act(star(T), W), 30, 9, BLUE)
+    s.text(600, 111, ',', size=26, bold=True)
+    s.text(107, 190, 'w = (i, 1)')
+    s.text(507, 190, 'T*w = (i, 3)')
+    for x in (328, 642):
+        s.add(f'<rect x="{x - 20}" y="78" width="40" height="50" rx="6" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="5 5"/>')
+        s.text(x, 110, 'v', size=20, italic=True)
+        s.line(484, 212, x, 212, INK, 2)
+        s.arrow(x, 212, x, 134, INK, 2)
+    s.dot(484, 212, INK, 5)
+    s.text(484, 238, t['bring'])
     s.save('02', lang, t['t2'])
 
     # 3: the reversed order
@@ -124,6 +127,10 @@ def draw(lang, t, num):
     # 4: image and kernel with real numbers
     s = Sheet(700, 340)
     p = s.plane(236, 196, 44, (-4, 7), (-3, 4), numbers=False)
+    for c in (-4, -2, 2, 4, 6):
+        s.text(p(c, 0)[0] + (0 if c > 0 else -4), p(c, 0)[1] + (19 if c > 0 else -8), num(c), GREY, size=14)
+    for c in (-2, 2):
+        s.text(p(0, c)[0] + (-10 if c < 0 else 10), p(0, c)[1] + 5, num(c), GREY, size=14, at='end' if c < 0 else 'start')
     s.line(*p(-4, -2), *p(7, 3.5), BLUE, 5)
     s.line(*p(-2, 4), *p(1.5, -3), ORANGE, 5)
     for v in ((1, 0), (0, 1), (1, 1), (-1, 0)):
