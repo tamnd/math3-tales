@@ -5,24 +5,24 @@ from sums import AB, BA, LESS_ONE, LESS_THREE, PUSH, READINGS, STEP, SWAP, WRONG
 TEXT = {
     'en': dict(
         push='push', one='after 1 beat', two='after 2 beats', times='times', total='sum', quiet='silence', hum='hums', oliver='Oliver', card='the card',
-        sofar='A² − 4A', line='line of (1, 1)', first='A − I', second='A − 3I', same='the order does not matter', other='the order matters',
+        sofar='A² − 4A', line='line of (1, 1)', makes='makes {0} of {1}', first='A − I', second='A − 3I', same='the order does not matter', other='the order matters',
         keep='kept: p(3) = 1', turn='turned around: p(1) = −1', x='dial 1', y='dial 2', xx='x', yy='y', zz='z', floor='floor: silenced by x² + 1', axis='axis: silenced by x − 1',
         road=[('Beats', 'a power of x counts them'), ('3 becomes 3I', 'the push as it is'), ('One machine', 'recipes commute'), ('A room', 'what a recipe silences')],
         titles=['Three columns: the push 1, 0, the reading 2, 1 and the reading 5, 4, multiplied by 3, −4 and 1. The sum is 0, 0',
                 'Two sums with matrices. With 3 in each entry the result is 0, 3, 3, 0. With 3 times the identity the result is 0 everywhere',
-                'A plane with the arrow (5, 1), an arrow from it to (6, 6) on the line of (1, 1), and an arrow from there to the origin',
+                'A plane with two arrows from the origin, the push (5, 1) and the push (6, 6) on the line of (1, 1). A dotted line joins their tips',
                 'Two rows. A − I and A − 3I give 0 in both orders. AB and BA are two different matrices',
                 'A plane with (1, 1), which stays, and (1, −1), which goes to (−1, 1)',
                 'A floor with a quarter turn on it and a vertical axis',
                 'Four boxes: beats, 3 becomes 3I, one machine, a room']),
     'vi': dict(
         push='cú đẩy', one='sau 1 nhịp', two='sau 2 nhịp', times='nhân', total='tổng', quiet='im lặng', hum='kêu ù ù', oliver='Oliver', card='tấm thẻ',
-        sofar='A² − 4A', line='đường thẳng của (1, 1)', first='A − I', second='A − 3I', same='thứ tự nào cũng thế', other='đổi thứ tự thì khác',
+        sofar='A² − 4A', line='đường thẳng của (1, 1)', makes='biến {1} thành {0}', first='A − I', second='A − 3I', same='thứ tự nào cũng thế', other='đổi thứ tự thì khác',
         keep='giữ nguyên: p(3) = 1', turn='lật ngược: p(1) = −1', x='mặt số 1', y='mặt số 2', xx='x', yy='y', zz='z', floor='sàn: x² + 1 làm im', axis='trục: x − 1 làm im',
         road=[('Nhịp máy', 'mũ của x đếm nhịp'), ('3 thành 3I', 'cú đẩy để nguyên'), ('Cùng một máy', 'đổi chỗ được'), ('Một phòng', 'những gì đã im')],
         titles=['Ba cột: cú đẩy 1, 0, số đọc 2, 1 và số đọc 5, 4, nhân với 3, −4 và 1. Tổng là 0, 0',
                 'Hai phép cộng ma trận. Cộng 3 vào từng ô thì được 0, 3, 3, 0. Cộng 3 lần ma trận đơn vị thì ô nào cũng bằng 0',
-                'Mặt phẳng có mũi tên (5, 1), một mũi tên từ đó đến (6, 6) trên đường thẳng của (1, 1), và một mũi tên từ đấy về gốc',
+                'Mặt phẳng có hai mũi tên từ gốc, cú đẩy (5, 1) và cú đẩy (6, 6) trên đường thẳng của (1, 1). Một đường chấm nối hai đầu mũi tên',
                 'Hai hàng. A − I và A − 3I theo thứ tự nào cũng cho 0. AB và BA là hai ma trận khác nhau',
                 'Mặt phẳng có (1, 1) đứng nguyên và (1, −1) chạy sang (−1, 1)',
                 'Mặt sàn có một phần tư vòng quay và một trục thẳng đứng',
@@ -68,18 +68,19 @@ def last_step(t, num):
 
 
 def two_steps(t, num):
-    s = Sheet(700, 400)
-    p = s.plane(130, 355, 48, xs=(-1, 8), ys=(0, 7), names=(t['x'], t['y']))
+    s = Sheet(700, 430)
+    p = s.plane(130, 390, 48, xs=(-1, 8), ys=(0, 7), names=(t['x'], t['y']))
     s.line(*p(0, 0), *p(7, 7), GREY, 1.5, '6 5')
     s.text(p(7, 7)[0] + 10, p(7, 7)[1] + 18, t['line'], '#666', at='start', size=15)
     s.arrow(*p(0, 0), *p(*PUSH), BLUE, 3)
     s.text(p(*PUSH)[0] + 10, p(*PUSH)[1] + 20, f'({PUSH[0]}, {PUSH[1]})', BLUE, at='start', size=17, bold=True)
-    s.arrow(*p(5.06, 1.3), *p(5.92, 5.7), ORANGE, 2.5)
-    s.text(p(5.6, 3.4)[0] + 14, p(5.6, 3.4)[1], t['first'], ORANGE, at='start', size=18, bold=True)
-    s.dot(*p(*STEP))
+    s.arrow(*p(0, 0), *p(*STEP), ORANGE, 3)
+    s.line(*p(5.06, 1.3), *p(5.94, 5.65), GREY, 2, '3 5')
+    s.text(p(5.6, 3.4)[0] + 14, p(5.6, 3.4)[1], t['first'] + ': ' + t['makes'].format(f'({STEP[0]}, {STEP[1]})', f'({PUSH[0]}, {PUSH[1]})'), at='start', size=15)
     s.text(p(*STEP)[0] - 14, p(*STEP)[1] - 6, f'({STEP[0]}, {STEP[1]})', ORANGE, at='end', size=17, bold=True)
-    s.arrow(*p(5.6, 5.9), *p(.1, .45), ORANGE, 2.5)
-    s.text(p(2.6, 3.4)[0] - 6, p(2.6, 3.4)[1], t['second'], ORANGE, at='end', size=18, bold=True)
+    s.dot(*p(0, 0), INK, 6)
+    s.text(p(0, 5.6)[0] + 14, p(0, 5.6)[1], t['second'] + ': ', at='start', size=15)
+    s.text(p(0, 5.6)[0] + 14, p(0, 5.6)[1] + 20, t['makes'].format('(0, 0)', f'({STEP[0]}, {STEP[1]})'), at='start', size=15)
     return s
 
 
@@ -87,12 +88,12 @@ def orders(t, num):
     s = Sheet(700, 330)
     zero = [[0, 0], [0, 0]]
     for x, a, b, names in ((10, LESS_ONE, LESS_THREE, ('A − I', 'A − 3I')), (365, LESS_THREE, LESS_ONE, ('A − 3I', 'A − I'))):
-        plate(s, x + 2, 50, a, num, w=40, h=34)
-        plate(s, x + 106, 50, b, num, w=40, h=34)
-        s.text(x + 213, 92, '=', size=20)
-        plate(s, x + 234, 50, zero, num, w=40, h=34)
-        s.text(x + 44, 34, names[0], size=15)
-        s.text(x + 148, 34, names[1], size=15)
+        plate(s, x + 10, 50, a, num, w=34, h=34)
+        plate(s, x + 116, 50, b, num, w=34, h=34)
+        s.text(x + 214, 92, '=', size=20)
+        plate(s, x + 238, 50, zero, num, w=34, h=34)
+        s.text(x + 46, 34, names[0], size=15)
+        s.text(x + 152, 34, names[1], size=15)
     s.text(350, 156, t['same'], BLUE, size=16, bold=True)
     s.line(30, 176, 670, 176, PALE, 2)
     for x, name, m in ((170, 'AB', AB), (410, 'BA', BA)):

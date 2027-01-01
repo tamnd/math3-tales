@@ -15,18 +15,18 @@ A plate is a matrix, and it tells what a beat does. If the dials show $(a,b)$, t
 
 ## Three readings and one sum
 
-On the table there was also a wooden box with a wire to each dial. This was the hummer. It hums as long as one of the numbers in front of it is not 0, and it is quiet only if all of them are 0. The draughtswoman needs quiet for her long lines, and so she loves each recipe that ends in it.
+On the table there was also a wooden box with a wire to each dial. This was the hummer. It hums as long as one of the numbers in front of it is not 0, and it is quiet only if all of them are 0. One can also lay a sheet of paper on the box, and then it listens to the numbers on the paper. The draughtswoman needs quiet for her long lines, and so she loves each recipe that ends in it.
 
-Alice gave the push $(1,0)$, which means that the first dial starts at 1 and the second at 0. She pressed the button twice and wrote down three readings. Then she did what the card says: once the reading after two beats, $-4$ times the one after one beat, 3 times the push itself.
+Alice gave the push $(1,0)$, which means that the first dial starts at 1 and the second at 0. She pressed the button twice and wrote down three readings. Then she did what the card says: 3 times the push itself, $-4$ times the reading after one beat, once the reading after two beats. She laid the sum on the box.
 
 | Push | After one beat | After two beats | The recipe |
 | --- | --- | --- | --- |
 | $(1,0)$ | $(2,1)$ | $(5,4)$ | $(5,4)-4\,(2,1)+3\,(1,0)=(0,0)$ |
 | $(0,1)$ | $(1,2)$ | $(4,5)$ | $(4,5)-4\,(1,2)+3\,(0,1)=(0,0)$ |
 
-![Figure 1. The recipe x² − 4x + 3 for the push (1, 0). The three readings are multiplied by 1, −4 and 3, and the sum is silent.](figs/01-en.svg)
+![Figure 1. The recipe x² − 4x + 3 for the push (1, 0). The three readings are multiplied by 3, −4 and 1, and the sum is silent.](figs/01-en.svg)
 
-The hummer stayed quiet both times. Now nobody has to try any other push. Each push is a mixture of $(1,0)$ and $(0,1)$, and each step of the recipe carries mixtures into mixtures. If these two are silenced, so are all.
+The hummer stayed quiet both times. Now nobody has to try any other push. Each push is a mixture of these two, for example $(5,2)=5\,(1,0)+2\,(0,1)$. A beat is linear: what it makes of this mixture is 5 times what it makes of $(1,0)$ plus 2 times what it makes of $(0,1)$. So the whole recipe gives $5\cdot0+2\cdot0$, and that is 0.
 
 ## The number without an x
 
@@ -59,9 +59,9 @@ $$A-I=\begin{pmatrix}1&1\\1&1\end{pmatrix}\qquad A-3I=\begin{pmatrix}-1&1\\1&-1\
 
 With numbers a product is 0 only if one of the factors is 0. Here neither factor is a plate of zeros. Yet one after the other they silence each push. Alice followed the push $(5,1)$. The machine makes $(11,7)$ of it, so $A-I$ gives $(11,7)-(5,1)=(6,6)$. The machine makes $(18,18)$ of $(6,6)$, so $A-3I$ gives $(18,18)-(18,18)=(0,0)$.
 
-![Figure 3. The push (5, 1) goes through both factors. The first one sends it to the line of (1, 1), and the second one sends this line to 0.](figs/03-en.svg)
+![Figure 3. The push (5, 1) goes through both factors. Each arrow is a push: A − I makes (6, 6) of (5, 1), and A − 3I makes (0, 0) of (6, 6).](figs/03-en.svg)
 
-It had to be so. The first factor turns $(a,b)$ into $(a+b,\ a+b)$, and this lies on the line of $(1,1)$. On this line the machine is "times 3", and so $A-3I$ gives 0 there. Each factor does its part, and the second one silences exactly what the first one lets through.
+It had to be so. The first factor turns $(a,b)$ into $(a+b,\ a+b)$, and this lies on the line of $(1,1)$. On this line the machine is "times 3", and so $A-3I$ gives 0 there. So the second factor silences whatever the first one lets through.
 
 ## In which order?
 
@@ -93,7 +93,7 @@ This is the swap of the two dials. Nobody would have looked for it in this machi
 
 ## What a silent push tells
 
-The last machine of the morning had three dials: a quarter turn on the first two, and the third stands still. One beat makes $(-y,x,z)$ of $(x,y,z)$, and two beats make $(-x,-y,z)$. The card $x^2+1$ gives $(-x,-y,z)+(x,y,z)=(0,0,2z)$. It silences exactly the pushes with $z=0$. The card $x-1$ gives $(-y-x,\ x-y,\ 0)$, and it silences exactly the pushes $(0,0,z)$: if $x+y$ and $x-y$ are both 0, then $x$ and $y$ are 0.
+The last machine of the morning had three dials with real numbers: a quarter turn on the first two, and the third stands still. One beat makes $(-y,x,z)$ of $(x,y,z)$, and two beats make $(-x,-y,z)$. The card $x^2+1$ gives $(-x,-y,z)+(x,y,z)=(0,0,2z)$. It silences exactly the pushes with $z=0$. The card $x-1$ gives $(-y-x,\ x-y,\ 0)$, and it silences exactly the pushes $(0,0,z)$: if $x+y$ and $x-y$ are both 0, then $x$ and $y$ are 0.
 
 The first set is the floor of the turn, the second its axis. Neither of them is ever left. They are two rooms, in the sense of Chapter 4: **invariant subspaces**.
 
@@ -111,9 +111,9 @@ One can put a machine into a recipe if the constant term becomes a multiple of t
 **Two Hums**
 
 | The first one hums if left alone,
-| The second hums no less.
+| The second one hums too.
 | But let the first one feed the next,
-| And both are motionless.
+| And not a hum comes through.
 |
 | Whatever leaves the first of them
 | Lies on one line alone,
@@ -148,16 +148,16 @@ It was quiet in the drawing office, and the draughtswoman used it for a line of 
 
 ## Think about it
 
-1. Compute $A^2+2I$ for the plate $A$ of this tale, and find its eigenvalues without any further sum.
-2. The machine $D$ makes of each recipe $a+bx+cx^2$ its derivative $b+2cx$. Which recipe in $D$ silences all of them?
+1. Compute $A^2+2I$ for the plate $A$ of this tale, and read off its eigenvalues from the eigenvalues 3 and 1 of $A$.
+2. The pushes of the machine $D$ are the polynomials $a+bt+ct^2$ over the fractions, and one beat makes the derivative $b+2ct$ of it. Here $t$ is only a letter in the push, and $x$ still stands for a beat. Which recipe silences $D$?
 3. A plate $C$ satisfies $C^2=I$. Must it be $I$ or $-I$?
 
 ::: {.answers}
-**Answers.** 1. $A^2+2I=\begin{pmatrix}7&4\\4&7\end{pmatrix}$. On $(1,1)$ it is $3^2+2=11$ and on $(1,-1)$ it is $1^2+2=3$. A test: $(7+4,\ 4+7)=(11,11)$. 2. The recipe $x^3$. One beat gives $b+2cx$, two beats give $2c$, three beats give 0. The recipe $x^2$ is not enough, because it leaves $2c$. 3. No. The swap $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ satisfies it. We have $(C-I)(C+I)=0$, but a product of plates can be 0 while both factors work.
+**Answers.** 1. $A^2+2I=\begin{pmatrix}7&4\\4&7\end{pmatrix}$. On $(1,1)$ it is $3^2+2=11$ and on $(1,-1)$ it is $1^2+2=3$. A test: $(7+4,\ 4+7)=(11,11)$. 2. The recipe $x^3$. One beat gives $b+2ct$, two beats give $2c$, three beats give 0. The recipe $x^2$ is not enough, because it leaves $2c$. 3. No. The swap $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ satisfies it. We have $(C-I)(C+I)=0$, but a product of plates can be 0 while both factors work.
 :::
 
 ## History notes
 
-**A gunner who sorted the rules.** François-Joseph Servois was a priest in Besançon when he left the church in 1793 and joined the army. He became an officer of the artillery, and on the campaigns he spent his free time with mathematics. In 1814 he published a paper in Gergonne's journal in which he asked why one may calculate with operations such as the derivative as if they were numbers. For this he needed names for two rules, and he took "commutative" and "distributive". He also gave examples of operations that do not commute. The recipes in one operator are among the things that do.
+**A gunner who sorted the rules.** François-Joseph Servois was a priest in Besançon when he left the church in 1793 and joined the army. He became an officer of the artillery, and on the campaigns he spent his free time with mathematics. In 1814 he published a paper in Gergonne's journal in which he asked why one may calculate with operations such as the derivative as if they were numbers. For this he needed names for two rules, and he took "commutative" and "distributive". He also gave examples of operations that do not commute.
 
 *Source: J. J. O'Connor and E. F. Robertson, "François-Joseph Servois", MacTutor History of Mathematics Archive.*

@@ -1,7 +1,7 @@
 ---
 title: Thả cỗ máy vào công thức
 form: 2
-quote: "Con số không kèm x nghĩa là: chẳng phải làm gì, nhưng phải chẳng làm gì to lên gấp bấy nhiêu lần."
+quote: "Con số không kèm x nghĩa là: cứ để yên, nhưng để yên to gấp bấy nhiêu lần."
 by: "Ghi bằng bút chì ở mặt sau một tấm thẻ"
 ---
 
@@ -15,18 +15,18 @@ Tấm biển là một ma trận, cho biết mỗi nhịp máy làm gì. Hai m�
 
 ## Ba lần đọc, một phép cộng
 
-Trên bàn còn một hộp gỗ, từ hộp có dây nối tới từng mặt số. Đó là hộp ù. Chỉ cần một con số trước hộp khác 0 là hộp kêu ù ù, phải tất cả bằng 0 thì hộp mới im. Bà họa viên cần yên tĩnh để kẻ những nét dài, nên công thức nào làm hộp im được thì bà quý lắm.
+Trên bàn còn một hộp gỗ, từ hộp có dây nối tới từng mặt số. Đó là hộp ù. Hễ còn một mặt số chưa về 0 là hộp còn kêu ù ù, tất cả về 0 thì hộp mới im. Đặt một tờ giấy lên hộp cũng được, khi ấy hộp nghe các con số trên giấy. Bà họa viên cần yên tĩnh để kẻ những nét dài, nên công thức nào làm hộp im được thì bà quý lắm.
 
-Alice đẩy một cú $(1,0)$, nghĩa là cho mặt số thứ nhất bắt đầu từ 1, mặt số thứ hai bắt đầu từ 0. Cô bé bấm nút hai lần và ghi lại ba lần đọc. Rồi cô làm đúng như tấm thẻ dặn: lấy 1 lần số đọc sau hai nhịp, $-4$ lần số đọc sau một nhịp, 3 lần chính cú đẩy.
+Alice đẩy một cú $(1,0)$, nghĩa là cho mặt số thứ nhất bắt đầu từ 1, mặt số thứ hai bắt đầu từ 0. Cô bé bấm nút hai lần và ghi lại ba lần đọc. Rồi cô làm đúng như tấm thẻ dặn: lấy 3 lần chính cú đẩy, $-4$ lần số đọc sau một nhịp, 1 lần số đọc sau hai nhịp. Cộng xong, cô đặt tờ giấy lên hộp.
 
 | Cú đẩy | Sau một nhịp | Sau hai nhịp | Theo công thức |
 | --- | --- | --- | --- |
 | $(1,0)$ | $(2,1)$ | $(5,4)$ | $(5,4)-4\,(2,1)+3\,(1,0)=(0,0)$ |
 | $(0,1)$ | $(1,2)$ | $(4,5)$ | $(4,5)-4\,(1,2)+3\,(0,1)=(0,0)$ |
 
-![Hình 1. Công thức x² − 4x + 3 với cú đẩy (1, 0). Ba lần đọc được nhân với 1, −4 và 3, và tổng thì im lặng.](figs/01-vi.svg)
+![Hình 1. Công thức x² − 4x + 3 với cú đẩy (1, 0). Ba lần đọc được nhân với 3, −4 và 1, và tổng thì im lặng.](figs/01-vi.svg)
 
-Cả hai lần hộp đều im. Giờ thì khỏi phải thử thêm cú đẩy nào. Cú đẩy bất kỳ đều pha được từ $(1,0)$ và $(0,1)$, mà mỗi bước của công thức lại biến một tổ hợp thành đúng tổ hợp ấy. Hai cú này đã im thì mọi cú khác cũng im.
+Cả hai lần hộp đều im. Giờ thì khỏi phải thử thêm cú đẩy nào. Cú nào cũng là một tổ hợp của hai cú này, chẳng hạn $(5,2)=5\,(1,0)+2\,(0,1)$. Mỗi nhịp máy là tuyến tính, nghĩa là ghép rồi mới bấm nút, hay bấm nút rồi mới ghép, cũng ra một kết quả. Vậy với $(5,2)$, công thức cho $5\cdot0+2\cdot0$, tức là 0.
 
 ## Con số không kèm x
 
@@ -45,7 +45,7 @@ $$p(x)=x^2-4x+3\qquad p(A)=A^2-4A+3I=\begin{pmatrix}0&0\\0&0\end{pmatrix}$$
 
 | Mũ hai thì bấm hai lần,
 | Riêng ba đứng lẻ, chẳng cần bấm chi.
-| Lấy nguyên cú đẩy cũ đi,
+| Cứ nguyên cú đẩy đem ghi,
 | Nhân ba rồi cộng, còn gì nữa đâu.
 :::
 
@@ -59,9 +59,9 @@ $$A-I=\begin{pmatrix}1&1\\1&1\end{pmatrix}\qquad A-3I=\begin{pmatrix}-1&1\\1&-1\
 
 Với các con số, tích bằng 0 thì phải có một thừa số bằng 0. Ở đây chẳng ma trận nào trong hai ma trận là ma trận 0. Thế mà nối tiếp nhau thì cú đẩy nào cũng im. Alice theo dõi cú đẩy $(5,1)$. Máy biến cú này thành $(11,7)$, vậy $A-I$ cho $(11,7)-(5,1)=(6,6)$. Máy biến $(6,6)$ thành $(18,18)$, vậy $A-3I$ cho $(18,18)-(18,18)=(0,0)$.
 
-![Hình 3. Cú đẩy (5, 1) đi qua cả hai nhân tử. Nhân tử thứ nhất đưa cú này về đường thẳng của (1, 1), nhân tử thứ hai đưa cả đường thẳng ấy về 0.](figs/03-vi.svg)
+![Hình 3. Cú đẩy (5, 1) đi qua cả hai nhân tử. Mỗi mũi tên là một cú đẩy: A − I biến (5, 1) thành (6, 6), rồi A − 3I biến (6, 6) thành (0, 0).](figs/03-vi.svg)
 
-Chuyện ấy có lý do. Nhân tử thứ nhất biến $(a,b)$ thành $(a+b,\ a+b)$, tức là luôn rơi vào đường thẳng của $(1,1)$. Trên đường thẳng này máy chỉ việc nhân 3, nên $A-3I$ cho 0. Mỗi bên làm một phần việc, và những gì lọt qua nhân tử thứ nhất thì nhân tử thứ hai dập tắt hết.
+Chuyện ấy có lý do. Nhân tử thứ nhất biến $(a,b)$ thành $(a+b,\ a+b)$, tức là luôn rơi vào đường thẳng của $(1,1)$. Trên đường thẳng này máy chỉ việc nhân 3, nên $A-3I$ cho 0. Những gì lọt qua nhân tử thứ nhất thì nhân tử thứ hai dập tắt hết.
 
 ## Cái nào trước?
 
@@ -69,7 +69,7 @@ Alice đổi chỗ hai nhân tử, hộp vẫn im. Đây không phải chuyện 
 
 $$p(T)\,q(T)=(pq)(T)=q(T)\,p(T)$$
 
-Có hai cỗ máy khác nhau thì không được làm thế nữa. Lấy thêm $B=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ mà xem.
+Với hai cỗ máy khác nhau thì không đổi chỗ như thế được nữa. Lấy thêm $B=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ mà xem.
 
 | $B$ trước, $A$ sau | $A$ trước, $B$ sau |
 | --- | --- |
@@ -93,13 +93,13 @@ $$p(A)=A^2-3A+I=\begin{pmatrix}0&1\\1&0\end{pmatrix}$$
 
 ## Cú đẩy im lặng cho biết điều gì
 
-Cỗ máy cuối cùng của buổi sáng có ba mặt số: hai mặt số đầu quay một phần tư vòng, mặt số thứ ba đứng yên. Một nhịp biến $(x,y,z)$ thành $(-y,x,z)$, hai nhịp thành $(-x,-y,z)$. Tấm thẻ $x^2+1$ cho $(-x,-y,z)+(x,y,z)=(0,0,2z)$, nên chỉ những cú đẩy có $z=0$ là im. Tấm thẻ $x-1$ cho $(-y-x,\ x-y,\ 0)$, nên chỉ những cú đẩy $(0,0,z)$ là im: nếu $x+y$ và $x-y$ cùng bằng 0 thì $x$ và $y$ đều bằng 0.
+Cỗ máy cuối cùng của buổi sáng có ba mặt số, và các con số ở đây là số thực. Hai mặt số đầu quay một phần tư vòng, mặt số thứ ba đứng yên. Một nhịp biến $(x,y,z)$ thành $(-y,x,z)$, hai nhịp thành $(-x,-y,z)$. Tấm thẻ $x^2+1$ cho $(-x,-y,z)+(x,y,z)=(0,0,2z)$, nên chỉ những cú đẩy có $z=0$ là im. Tấm thẻ $x-1$ cho $(-y-x,\ x-y,\ 0)$, nên chỉ những cú đẩy $(0,0,z)$ là im: nếu $x+y$ và $x-y$ cùng bằng 0 thì $x$ và $y$ đều bằng 0.
 
 Tập thứ nhất là mặt sàn nơi máy quay, tập thứ hai là trục quay. Đang ở sàn thì vẫn ở sàn, đang ở trục thì vẫn ở trục. Theo cách gọi của chương 4, đó là hai phòng, tức hai **không gian con bất biến**.
 
 ![Hình 6. Phép quay một phần tư vòng với trục đứng yên. Công thức x² + 1 làm im mặt sàn, công thức x − 1 làm im trục quay. Cả hai đều là phòng.](figs/06-vi.svg)
 
-Công thức nào cũng chỉ ra một phòng ư? Giả sử $p(T)$ làm im cú đẩy $v$. Thêm một nhịp nữa, cú đẩy là $Tv$, và $p(T)\,Tv=T\,p(T)v=T0=0$, vì $p(T)$ và $T$ đổi chỗ được cho nhau. Vậy $Tv$ cũng im. Tập hợp những gì $p(T)$ làm im, tức hạt nhân của $p(T)$, là một phòng của $T$. Phòng ấy có thể bé nhất, bên trong chỉ có vector 0, mà cũng có thể là cả ngôi nhà.
+Công thức nào cũng chỉ ra một phòng ư? Giả sử $p(T)$ làm im cú đẩy $v$. Thêm một nhịp nữa, cú đẩy là $Tv$, và $p(T)\,Tv=T\,p(T)v=T0=0$, vì $p(T)$ và $T$ đổi chỗ được cho nhau. Vậy $Tv$ cũng im. Tập hợp những gì $p(T)$ làm im, tức hạt nhân của $p(T)$, là một phòng của $T$. Phòng ấy có khi bé tí, chỉ chứa vector 0, có khi là cả ngôi nhà.
 
 ## Con đường đã đi
 
@@ -114,7 +114,7 @@ Thả máy vào công thức được, miễn là số hạng tự do trở thà
 | Nối nhau thì bỗng im ru cả phòng.
 | Máy đầu dồn hết vào trong
 | Một đường thẳng tắp, chẳng vòng đi đâu.
-| Đường kia gặp máy đằng sau,
+| Đường này gặp máy đằng sau,
 | Cú nào cú nấy cùng nhau im rồi.
 :::
 
@@ -140,21 +140,21 @@ Phòng vẽ yên ắng hẳn, và bà họa viên tranh thủ kẻ một nét d�
 | Số hạng tự do | 3 lần cú đẩy để nguyên | Khỏi viết bốn số 3 như Oliver |
 | Tích bằng 0 | Hai máy đều kêu ù, nối nhau thì im | Nhớ rằng không giản ước ma trận như số |
 | Giao hoán | $A$ chỉ gặp $A$ | Tách nhân tử cả khi đã thả máy vào |
-| $p(\lambda)$ | Đường thẳng mà trên đó máy là một con số | Tính công thức mà không cần ma trận |
+| $p(\lambda)$ | Trên đường thẳng ấy, máy chỉ nhân với một số | Tính công thức mà không cần ma trận |
 | Hạt nhân của $p(T)$ | Mặt sàn và trục quay | Bấm nút mà tìm ra phòng |
 
 ## Thử nghĩ xem
 
-1. Tính $A^2+2I$ với ma trận $A$ trong truyện, rồi tìm các trị riêng của kết quả mà không cần giải thêm phương trình nào.
-2. Máy $D$ biến mỗi công thức $a+bx+cx^2$ thành đạo hàm $b+2cx$. Công thức nào theo $D$ làm im tất cả?
+1. Tính $A^2+2I$ với ma trận $A$ trong truyện, rồi suy ra các trị riêng của kết quả từ hai trị riêng 3 và 1 của $A$.
+2. Cú đẩy của máy $D$ là các đa thức $a+bt+ct^2$ trên trường các phân số, và một nhịp biến cú đẩy thành đạo hàm $b+2ct$. Ở đây $t$ chỉ là một chữ trong cú đẩy, còn $x$ vẫn chỉ một nhịp máy. Công thức nào làm $D$ im lặng?
 3. Ma trận $C$ thỏa mãn $C^2=I$. Có phải $C$ chỉ có thể là $I$ hoặc $-I$?
 
 ::: {.answers}
-**Lời giải.** 1. $A^2+2I=\begin{pmatrix}7&4\\4&7\end{pmatrix}$. Trên $(1,1)$ kết quả là $3^2+2=11$, trên $(1,-1)$ là $1^2+2=3$. Thử lại: $(7+4,\ 4+7)=(11,11)$. 2. Công thức $x^3$. Một nhịp cho $b+2cx$, hai nhịp cho $2c$, ba nhịp cho 0. Công thức $x^2$ chưa đủ, vì còn lại $2c$. 3. Không. Phép đổi chỗ $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ cũng thỏa mãn. Ta có $(C-I)(C+I)=0$, nhưng tích hai ma trận có thể bằng 0 trong khi cả hai đều khác 0.
+**Lời giải.** 1. $A^2+2I=\begin{pmatrix}7&4\\4&7\end{pmatrix}$. Trên $(1,1)$ kết quả là $3^2+2=11$, trên $(1,-1)$ là $1^2+2=3$. Thử lại: $(7+4,\ 4+7)=(11,11)$. 2. Công thức $x^3$. Một nhịp cho $b+2ct$, hai nhịp cho $2c$, ba nhịp cho 0. Công thức $x^2$ chưa đủ, vì còn lại $2c$. 3. Không. Phép đổi chỗ $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ cũng thỏa mãn. Ta có $(C-I)(C+I)=0$, nhưng tích hai ma trận có thể bằng 0 trong khi cả hai đều khác 0.
 :::
 
 ## Ghi chú lịch sử
 
-**Người lính pháo binh đi sắp xếp các quy tắc.** François-Joseph Servois đang là linh mục ở Besançon thì năm 1793 rời nhà thờ, vào quân đội. Ông trở thành sĩ quan, và trên đường hành quân, hễ rảnh là ông học toán. Năm 1814, ông đăng trên tạp chí của Gergonne một bài báo hỏi vì sao ta tính toán được với những phép như lấy đạo hàm cứ như với các con số. Muốn nói cho gọn, ông cần tên cho hai quy tắc, và ông chọn hai chữ mà ngày nay ta dịch là "giao hoán" và "phân phối". Ông cũng nêu ví dụ về những phép không giao hoán. Còn các đa thức của cùng một toán tử thì luôn giao hoán.
+**Người lính pháo binh đi sắp xếp các quy tắc.** François-Joseph Servois đang là linh mục ở Besançon thì năm 1793 rời nhà thờ, vào quân đội. Ông trở thành sĩ quan, và trên đường hành quân, hễ rảnh là ông học toán. Năm 1814, ông đăng trên tạp chí của Gergonne một bài báo hỏi vì sao ta tính toán được với những phép như lấy đạo hàm cứ như với các con số. Muốn nói cho gọn, ông cần tên cho hai quy tắc, và ông chọn hai chữ mà ngày nay ta dịch là "giao hoán" và "phân phối". Ông cũng nêu ví dụ về những phép không giao hoán.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "François-Joseph Servois", MacTutor History of Mathematics Archive.*
