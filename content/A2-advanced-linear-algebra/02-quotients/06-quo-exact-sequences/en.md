@@ -5,7 +5,7 @@ quote: "I look after an empty room. Last week somebody stole the chair from it. 
 by: "The keeper of the small room on the left, in his yearly report"
 ---
 
-For a whole morning Oliver sent numbers into the first hall, and for a whole morning nothing came out in the last one.
+Four times Oliver sent a number into the first hall, and four times the dial in the last hall stayed at 0.
 
 It was Saturday, and he had gone through the back door of the store. Behind it lies a small room with nothing in it, then three halls, then again a small room with nothing in it. The first hall has one dial, the middle hall has two, and the last hall has one. Each dial has a knob, so one can also set it by hand. From hall to hall runs a pipe, and in each pipe sits a machine that passes on what it gets, in its own way.
 
@@ -43,17 +43,17 @@ With the machine "always $0$" the last dial also stands at 0 for all that Oliver
 
 $$\operatorname{im}f=\ker g$$
 
-At home "exact" is a word for clocks and for aunts. Here it describes a fit. The second machine forgets what the first one brings, no more and no less.
+The word describes a fit. The second machine forgets what the first one brings, no more and no less.
 
-![Figure 2. The plane of the middle hall, three times. Blue is what the first machine brings. Orange is what the second machine forgets. They agree in the first picture.](figs/02-en.svg)
+![Figure 2. The plane of the middle hall, three times, with x to the right and y upwards. Blue is what the first machine brings. Orange is what the second machine forgets. They agree in the first picture.](figs/02-en.svg)
 
 ::: {.verse}
 **The Last Dial**
 
 | He set the dial at three, at four,
-| At ninety-nine, and ran to see.
-| The last hall showed the nought it wore
-| Before he set the dial at three.
+| At ten, at ninety-nine, and ran.
+| The last hall's needle, as before,
+| Stood at the nought where it began.
 |
 | The middle hall had, side by side,
 | Two dials, and each one said the same.
@@ -79,7 +79,7 @@ $$0\to U\xrightarrow{\;f\;}V\xrightarrow{\;g\;}W\to0$$
 
 ## Two, five, three
 
-One floor lower, said Gessolk, there is another row, built and tested as exact. Its first hall has two dials and its last hall has three. Nobody has been in the middle hall for years, because the door is stuck. How many dials are behind the door?
+One floor lower, said Gessolk, there is another row, built and tested as exact. Its first hall has two dials and its last hall has three. Nobody has been in the middle hall for years, because the door is stuck. Each dial there can be set by itself, so the number of dials is the dimension. How many dials are behind the door?
 
 The halls on both sides know it. The first machine is injective, so it brings a space of dimension 2 into the middle hall. The second machine forgets this and no more, and it fills the last hall, which has dimension 3. What is forgotten and what is reached add up to the whole, as we saw on Wednesday. So there are $2+3=5$ dials. Gessolk put her shoulder to the door, and there they were, with half a sandwich in front of the fourth.
 
@@ -89,13 +89,17 @@ The count belongs to a stronger fact. The theorem of Wednesday says $V/\ker g\co
 
 $$0\to U\to V\to V/U\to0$$
 
-is a short exact sequence. The first map leaves each vector as it is, and the second is the quotient map of Tuesday. A short exact sequence is a subspace and its quotient, told from left to right.
+is a short exact sequence. The first map leaves each vector as it is, and the second is the quotient map of Tuesday.
 
 You know one from school. The slope of $a+bx+cx^2$ is $b+2cx$. It forgets the constants $a$ and nothing else, and every $b+cx$ is a slope, namely that of $bx+\tfrac12cx^2$. So the constants, the polynomials of degree at most 2 and those of degree at most 1 stand in a short exact sequence, and the sizes are 1, 3 and 2.
 
-And at the bottom of the Dark Works stands Number Eight, a machine with eight dials that nobody can draw. One beat of it is one use of a linear map on a space of dimension eight. After a beat, the dials can show a space of dimension 6. So one beat forgets a space of dimension $8-6=2$, and its plan says which one: the directions of dial 1 and dial 4.
+And at the bottom of the Dark Works stands Number Eight, a machine with eight dials. One beat of it is one use of a linear map $A$ on a space $V$ of dimension 8. Figure 4 shows a beat. On dials 5 to 8 one can find the old numbers from the new ones. So a beat forgets the settings in which only dials 1 and 4 are not at $0$, and no others. They form a space $K$ of dimension 2, and the row is
 
-![Figure 4. What one beat of Number Eight does to its dials, by its plan. What stood on 2 and 3 moves on. What stood on 1 and 4 is gone. Dials 5 to 8 work in pairs and lose nothing.](figs/04-en.svg)
+$$0\to K\to V\xrightarrow{\;A\;}\operatorname{im}A\to0.$$
+
+It is exact by the way it is built, so $\operatorname{im}A$ has the dimension $8-2=6$.
+
+![Figure 4. One beat of Number Eight. The number on dial 3 goes to dial 2, and the number on dial 2 goes to dial 1. What stood on 1 and 4 is gone. A double arrow joins two dials that work as a pair and lose nothing.](figs/04-en.svg)
 
 ## A longer row
 
@@ -114,7 +118,7 @@ What goes on from one hall is brought to the next, so it is a part of two neighb
 
 ## The way back is a choice
 
-The last dial of our first row shows 3. What stood in the middle hall? It may have been $(5,2)$ or $(3,0)$ or $(0,-3)$, or any other pair of their coset. But one may agree on a way back. Oliver proposed $s(t)=(t,0)$, and Alice proposed $r(t)=(0,-t)$. Both are linear, and if one applies $g$ afterwards, $t$ is there again. Such a linear map is called a **section** of $g$. (In a newspaper a section is a part that one can pull out. Here it is a way back.)
+The last dial of our first row shows 3. What stood in the middle hall? It may have been $(5,2)$ or $(3,0)$ or $(0,-3)$, or any other pair of their coset. But one may agree on a way back. Oliver proposed $s(t)=(t,0)$, and Alice proposed $r(t)=(0,-t)$. Both are linear, and if one applies $g$ afterwards, $t$ is there again. Such a linear map is called a **section** of $g$.
 
 With a way back one can take each pair apart. Oliver looks at $(5,2)$. The last dial shows 3, his way back leads to $(3,0)$, and what is missing to $(5,2)$ is $(2,2)$, a twin. Alice comes back to $(0,-3)$, and she is missing $(5,5)$, also a twin:
 
@@ -122,9 +126,15 @@ $$\begin{gathered}(5,2)=(2,2)+(3,0)\\(5,2)=(5,5)+(0,-3)\end{gathered}$$
 
 ![Figure 6. The same pair, taken apart in two ways. The blue line is the line of twins. The orange lines are the two ways back.](figs/06-en.svg)
 
-This works for any $v$ in the middle of any short exact sequence with a way back $s$. The difference $v-s(g(v))$ is sent by $g$ to $g(v)-g(v)=0$. So it is forgotten, and by exactness it came from $U$. Once $s$ is chosen, there is one way to do it: a vector $s(w)$ that is also forgotten has $0=g(s(w))=w$, so the two parts share the vector $0$ and no other. One writes $V=f(U)\oplus s(W)$ and says that the sequence **splits**. On Wednesday we called such a partner of $f(U)$ a complement.
+This works for any $v$ in the middle of any short exact sequence with a way back $s$. The difference $v-s(g(v))$ is sent by $g$ to $g(v)-g(v)=0$. So it is forgotten, and by exactness it came from $U$.
 
-Is there a way back for every short exact sequence of vector spaces? Yes. One takes a basis of $W$ and chooses for each basis vector one vector that $g$ sends to it. On a basis a linear map may be given freely, and the rest follows. In infinite dimension we take it on trust, as in Chapter 1, that $W$ has a basis. But somebody has chosen. At school this choice is the constant of integration. Who goes back from the slope $2x$ may take the curve that is $0$ at $0$, which is $x^2$, or the one that is $0$ at $1$, which is $x^2-1$. The quotient needs no such choice.
+Could Oliver take $(5,2)$ apart in a second way, with another twin and another pair from his own way back? His pairs $(t,0)$ have the second number $0$. So the twin must bring the whole 2, and it can only be $(2,2)$. There is one way.
+
+For two subspaces $A$ and $B$ of $V$ the same is true if they share only the vector $0$. Let $a+b=a'+b'$. Then $a-a'=b'-b$. This vector lies in $A$ and in $B$, so it is $0$, and $a=a'$ and $b=b'$. If in addition each vector of $V$ is such a sum, $V$ is called the **direct sum** of $A$ and $B$, written $V=A\oplus B$. Each of the two is a complement of the other, as we said on Wednesday.
+
+With a section $s$ we have $V=f(U)\oplus s(W)$. We have just seen that every $v$ is a sum. And if $s(w)$ also lies in $f(U)$, then $g$ forgets it, so $0=g(s(w))=w$ and $s(w)=0$. One says that the sequence **splits**.
+
+Is there a way back for every short exact sequence of vector spaces? Yes. One takes a basis of $W$ and chooses for each basis vector one vector that $g$ sends to it. On a basis a linear map may be given freely, and the rest follows. In infinite dimension we take it on trust, as in Chapter 1, that $W$ has a basis. But this way back is not given, and somebody has to choose it. At school this choice is the constant of integration. Who goes back from the slope $2x$ may take the curve that is $0$ at $0$, which is $x^2$, or the one that is $0$ at $1$, which is $x^2-1$. The quotient needs no such choice.
 
 ## A clock without a way back
 
@@ -132,17 +142,17 @@ Oliver thought that there is a way back wherever one can add. Alice took three c
 
 Now somebody wants a way back that respects adding. It must send 1 to an odd hour, 1 or 3. On the small clock $1+1=0$. On the big clock $1+1=2$, and $3+3=6$, which is 2 again. So what should go to 0 goes to 2, and there is no way back.
 
-![Figure 7. The three clocks. The blue hours are brought from the left and forgotten to the right. Nobody finds an odd hour that gives 0 if one doubles it.](figs/07-en.svg)
+![Figure 7. The three clocks. The blue hours are brought from the left and forgotten to the right. No odd hour gives 0 when it is doubled.](figs/07-en.svg)
 
-The hours of the big clock are no vector space over any field. There $2+2=0$ although $2$ is not $0$, and in a vector space this forces $v+v=0$ for every $v$. So they have no basis, and our proof has nothing to hold on to. Such things in which one only adds and subtracts are called abelian groups, and with them one must ask each time if a row splits.
+Did we not prove that there is always one? We proved it for vector spaces, and the hours of the big clock are no vector space over any field. Suppose they were. Let $v$ be the hour 2. It is not $0$, but $v+v=0$, that is $(1+1)v=0$. If the number $1+1$ of the field were not $0$, we could divide by it and get $v=0$. So $1+1=0$ in the field, and then every hour added to itself would give $0$. But the hour 1 gives $1+1=2$ on the clock, and the hour 2 is not the hour 0. So these hours have no basis, and our proof does not work for them. Such things in which one only adds and subtracts are called abelian groups, and with them one must ask each time if a row splits.
 
 ## The road so far
 
-![Figure 8. From an empty dial to the choice of a way back.](figs/08-en.svg)
+![Figure 8. From a dial at 0 to the choice of a way back.](figs/08-en.svg)
 
 In the evening Gessolk turned off the steam. On Sundays the boiler is cleaned, and then, for one day, one can see everything in the gallery and try it by hand: the lamp, the blind, the floor with its nail. She put a sheet of squared paper on the stool and gave Oliver a piece of chalk.
 
-Which rules for lines of light would you trust if two people try them out who do not trust each other?
+Two people stand at two places of one line of light, and both follow the same rule. For which rules do they always end on one line again?
 
 ## The mathematical secret
 
@@ -154,7 +164,7 @@ Which rules for lines of light would you trust if two people try them out who do
 >
 > **Longer rows.** If $0\to V_1\to V_2\to\dots\to V_n\to0$ is exact everywhere and all dimensions are finite, then $\dim V_1-\dim V_2+\dim V_3-\dots=0$.
 
-All spaces are vector spaces over one field $F$. The $0$ at each end is the space that holds the vector $0$ alone. The sign $\oplus$ is read "direct sum": each $v$ of $V$ is, in one way only, a vector of $f(U)$ plus a vector of $s(W)$.
+All spaces are vector spaces over one field $F$. The $0$ at each end is the space that holds the vector $0$ alone. The sign $\oplus$ means the direct sum: each $v$ of $V$ is, in one way only, a vector of $f(U)$ plus a vector of $s(W)$.
 
 ## Alice's notebook
 
@@ -165,7 +175,8 @@ All spaces are vector spaces over one field $F$. The $0$ at each end is the spac
 | $0\to U\to V\to V/U\to0$ | A subspace and its quotient in a line | Recognise a quotient |
 | $5=2+3$ | The stuck door | Count without a look inside |
 | $1-3+4-2=0$ | Parts that pass from bar to bar | Find a missing size |
-| Section | Two ways back from 3 | Take a vector apart, by a choice |
+| Section | Two ways back from 3 | Go back along $g$, by a choice |
+| Direct sum | $(5,2)=(2,2)+(3,0)$ | Take each vector apart in one way only |
 | A row that does not split | The clock with four hours | See what a basis is good for |
 
 ## Think about it

@@ -18,12 +18,12 @@ TEXT = {
                        'The pair (5, 2), reached from the twin (2, 2) with (3, 0) and from the twin (5, 5) with (0, −3)',
                        'Clocks with two, four and two hours and arrows from hour to hour',
                        'Six steps from a dial at 0 to the choice of a way back']),
-    'vi': dict(halls=('phòng đầu', 'phòng giữa', 'phòng cuối'), small='phòng nhỏ', zero='luôn cho 0', gone='mất', turn='từng đôi',
+    'vi': dict(halls=('gian đầu', 'gian giữa', 'gian cuối'), small='buồng nhỏ', zero='luôn cho 0', gone='mất', turn='từng đôi',
                sizes='số chiều', twins='sinh đôi', came='gửi đến', goes='đi tiếp', clocks=('hai giờ', 'bốn giờ', 'hai giờ'),
                doubles='nhân đôi', parity='chẵn hay lẻ',
-               road=[('Mặt số chỉ 0', 'chẳng có gì hỏng'), ('Khớp', 'im f = ker g'), ('Hai phòng nhỏ', 'đơn ánh, toàn ánh'),
+               road=[('Mặt số chỉ 0', 'chẳng có gì hỏng'), ('Khớp', 'im f = ker g'), ('Hai buồng nhỏ', 'đơn ánh, toàn ánh'),
                      ('Cửa bị kẹt', '5 = 2 + 3'), ('Dãy dài hơn', '1 − 3 + 4 − 2 = 0'), ('Đường về', 'một lựa chọn')],
-               titles=['Một phòng nhỏ, ba gian phòng có một, hai và một mặt số, rồi lại một phòng nhỏ. Các mặt số chỉ 3, rồi 3 và 3, rồi 0',
+               titles=['Một buồng nhỏ, ba gian lớn có một, hai và một mặt số, rồi lại một buồng nhỏ. Các mặt số chỉ 3, rồi 3 và 3, rồi 0',
                        'Mặt phẳng các cặp số, vẽ ba lần, với đường các cặp sinh đôi màu xanh và những gì máy thứ hai quên màu cam',
                        'Ba thanh cao 2, 5 và 3. Thanh ở giữa có một phần cao 2 và một phần cao 3',
                        'Tám mặt số xếp hàng. Số ở 3 sang 2, ở 2 sang 1, ở 1 và 4 thì mất, 5 với 6 và 7 với 8 chạy từng đôi',
@@ -86,7 +86,9 @@ def planes(t, num):
             s.text(p(5, 2)[0] - 4, p(5, 2)[1] + 22, '(5, 2)', at='end', size=16)
         if k == 2:
             s.dot(*p(3, 3), INK, 5)
-            s.text(p(3, 3)[0] + 4, p(3, 3)[1] + 24, '(3, 3)', at='middle', size=16)
+            s.text(p(3, 3)[0] + 6, p(3, 3)[1] + 20, '(3, 3)', at='start', size=16)
+        s.text(p(r, 0)[0] - 8, p(0, 0)[1] + 16, 'x', size=16, italic=True)
+        s.text(p(0, r)[0] + 17, p(0, r)[1] + 14, 'y', size=16, italic=True)
         s.text(p(0, 0)[0], 264, word, size=18, bold=True)
     return s
 
