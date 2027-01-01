@@ -20,8 +20,8 @@ TEXT = {'en': dict(brown='brown', white='white', title='Eggs on Wednesday', fork
         'vi': dict(brown='nâu', white='trắng', title='Trứng hôm thứ Tư', forks='nĩa', spoons='thìa')}
 
 
-def week(s, t, x, y, gap=21, marks=17, **more):
-    b = board(s, x, y, 2, marks, gap=gap, width=84, between=56, names=[t['brown'], t['white']], title=t['title'], **more)
+def week(s, t, x, y, gap=21, marks=17, width=84, between=56, **more):
+    b = board(s, x, y, 2, marks, gap=gap, width=width, between=between, names=[t['brown'], t['white']], title=t['title'], **more)
     b.bar(1, BROWN, D.BROWN)
     b.bar(2, WHITE, D.WHITE)
     return b
@@ -32,7 +32,7 @@ def ledge(s, x, y, crumbs):
     for row in range(4):
         h = y - 52 * row
         s.rect(x, h, 200, 9, WOOD, DARK, 2, r=3)
-        s.add(*[D.crumb(x + 28 + 48 * i, h - 9, 1.4, 37 * (i + 3 * row) % 50 - 25) for i in range(4) if 4 * row + i < crumbs])
+        s.add(*[D.crumb(x + 28 + 48 * i, h - 7, 1.0, 37 * (i + 3 * row) % 50 - 25) for i in range(4) if 4 * row + i < crumbs])
     s.line(x + 4, y + 30, x + 4, y - 190, DARK, 8)
     s.line(x + 196, y + 30, x + 196, y - 190, DARK, 8)
 
@@ -47,11 +47,12 @@ def draw(lang, t, num):
 
     s = Sheet(700, 520)
     cloth(s, '#dfe8d6')
-    b = week(s, t, 206, 454)
+    b = week(s, t, 176, 454, width=66, between=106)
     x, y = b.at(1, WHITE)
     edge = x + b.width / 2
-    s.line(b.at(2, 0)[0] - 46, y, edge + 40, y, '#c2410c', 4, '3 9')
-    s.add(D.ladybird(edge, y - 12, 1.25, -1, 90))
+    s.line(b.at(2, 0)[0] - 36, y, edge + 46, y, '#c2410c', 5, '3 9')     # her way along the line of the nine
+    s.add(D.ladybird(edge + 30, y, 1.1, -1))
+    s.add(kit.arrow(edge + 20, y - 40, edge + 20, y - 40 - 4 * b.gap, '#c2410c', 5, 20))
     s.save('02', lang, 'The ladybird has walked along the line of the 9 to the brown bar and wants to climb up')
 
     s = Sheet(700, 440)
@@ -79,15 +80,15 @@ def draw(lang, t, num):
     s.line(x + w / 2, y, b.at(2, 0)[0] - w / 2, y, '#c2410c', 4, '3 9')
     s.save('05', lang, 'The piece of the brown bar above the line of the 9 is yellow and has 7 steps')
 
-    s = Sheet(700, 560)
+    s = Sheet(700, 680)
     cloth(s, '#dfe8d6')
-    b = board(s, 240, 520, 1, BROWN + WHITE + 1, gap=17, width=110, between=70, numbers={n for n in range(0, 27, 5)}, title=t['title'])
+    b = board(s, 240, 636, 1, BROWN + WHITE + 1, gap=21.5, width=110, between=70, title=t['title'])
     x, y = b.at(1, BROWN)
     b.bar(1, BROWN, D.BROWN)
     s.rect(x - 55, y - WHITE * b.gap, 110, WHITE * b.gap, D.WHITE, INK, 2.2)
     s.text(x, y + 150, t['brown'], size=22, bold=True)
     s.text(x, y - 70, t['white'], size=22, bold=True)
-    s.save('06', lang, 'The white bar stands on the top of the brown bar, and the scale has marks for ones and numbers for fives')
+    s.save('06', lang, 'The white bar stands on the top of the brown bar, and the scale has a number at each line')
 
     s = Sheet(700, 430)
     cloth(s)

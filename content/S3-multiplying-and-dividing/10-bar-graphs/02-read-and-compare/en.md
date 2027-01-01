@@ -7,19 +7,19 @@ by: "Mina, with both hands on her hips"
 
 Nobody had invited the ladybird. She landed on the board by the door, folded her wings and sat down on top of the white bar.
 
-The board told about Wednesday's eggs. One bar was for the brown ones and one for the white ones. Mina had painted it, and since she rules the whole market, no painted line of hers is ever crooked.
+The board told about Wednesday's eggs. One bar was for the brown ones and one for the white ones. Mina had painted it, and her lines are never crooked.
 
 ![Who is sitting there? At which number is she sitting?](figs/01-en.svg)
 
 It was a fine place, with a view over the hall. But beside her there was something higher, and no ladybird can bear that.
 
-She let herself down a little, set her feet on the painted line and walked straight across. At the brown bar she stopped and looked up.
+She stepped off her bar, set her feet on the painted line of the nine and walked straight across. At the brown bar she stopped and looked up.
 
 ![She wants to get to the top. How many steps is that?](figs/02-en.svg)
 
 Alice had a piece of cake in her pocket. It had been there since Monday.
 
-"I'm going to put out one crumb for each step," she said. "The brown bar goes up to sixteen. So she needs sixteen crumbs."
+"I'm going to put one crumb on the shelf for each step," she said. "The brown bar goes up to sixteen. So she needs sixteen crumbs."
 
 "Are you sure?" asked Oliver.
 
@@ -39,9 +39,11 @@ Oliver went back to the place where the climb had started, and laid his finger o
 
 "She was at nine already," he said.
 
-Nine steps lay under her when she began. Nobody had climbed them, and nobody had eaten their crumbs.
+Nine steps lay under her when she began. She never climbed those nine, and so their nine crumbs were left.
 
 Now Alice did it once more without any cake. She started at nine and put up one finger for each step: ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen. She looked at her hands. Sixteen take away nine is seven.
+
+Oliver took the yellow chalk and coloured the seven steps.
 
 ![The yellow piece sticks out above the white bar. What does it tell you about the eggs?](figs/05-en.svg)
 
@@ -70,7 +72,7 @@ The ladybird had seen enough. Nothing on this board was higher than sixteen. She
 
 ## Now you
 
-Take a large sheet of paper and equal paper squares again, and a button. The button is your ladybird.
+You need a large sheet of paper, equal paper squares, ten beans and a button. The button is your ladybird. Button and beans must not get into the mouth of a small child.
 
 1. Fetch spoons and forks from the kitchen, and take more of one kind than of the other. Ten of a kind are enough. Put a bar of squares on the sheet for each kind, and both begin on the same line.
 2. Put the button on top of the lower bar. Say how many steps it has to climb, before it moves.
@@ -78,7 +80,7 @@ Take a large sheet of paper and equal paper squares again, and a button. The but
 
 ![The button is going from the forks to the spoons. How many beans will you need?](figs/07-en.svg)
 
-Check it with the real things. Lay a fork beside each spoon. How many spoons stay alone?
+Check it with the real things. Lay a fork beside each spoon, as long as there are forks. How many spoons stay alone?
 
 ## The mathematical secret
 
@@ -106,6 +108,6 @@ These steps are the **difference** of the two numbers. You can also work it out:
 
 ## History notes
 
-**Ladybirds for space.** In 1999 pupils from a girls' school in Santiago, in Chile, had a question. A ladybird hunts by climbing up a stalk, and the small aphids that she eats get away by dropping down. But in a spaceship nothing drops. What do they all do there? The University of Colorado took up the question and prepared a box with ladybirds, aphids and wheat for the space shuttle Columbia, and cameras that should watch them.
+**Ladybirds for space.** In 1999 pupils from a girls' school in Santiago, in Chile, had a question. A ladybird hunts by climbing up a stalk, and the small aphids that she eats get away by dropping down. But in a spaceship nothing drops. Who wins there? The University of Colorado helped them, and a box with ladybirds, aphids and wheat flew with the space shuttle Columbia. Cameras took pictures. They show fewer aphids on the wheat after the ladybirds had been let in, so ladybirds can hunt even where nothing falls.
 
-*Source: University of Colorado at Boulder, "CU-Boulder To Send Experiments Ranging From Ladybugs To Water Quality On NASA Shuttle", 15 July 1999, sciencedaily.com, opened on 1 January 2027.*
+*Source: University of Colorado at Boulder, "CU-Boulder To Send Experiments Ranging From Ladybugs To Water Quality On NASA Shuttle", 15 July 1999, sciencedaily.com, and Kevin K. Gifford, "Linux at the University", linuxjournal.com, 1 September 2000, both opened on 1 January 2027.*
