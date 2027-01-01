@@ -39,6 +39,9 @@ if __name__ == '__main__':
     u = F(1, 10)
     c = u / 3  # the place on the way: there the bends are -620
     assert -600 * (1 + c) == -620 and 1600 - 620 * u * u == h(1 + u, 1 + u)
+    # the gap under a level board: 0.3 mm after one metre, 3 m after 100 metres
+    assert [F(600, 2) * w * w for w in (F(1, 1000), F(1, 10))] == [F(3, 10000), 3]
+    assert (12 * F(1, 100) + 2 * 3 * F(2, 100) + 2 * F(4, 100)) / 2 == F(16, 100)
     assert bent(*SUMMIT, -2, -2) == -800 and h(-1, -1) == 800
     # the walk round the corner at the post
     a, b = F(1, 10), F(1, 5)

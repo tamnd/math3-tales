@@ -6,7 +6,7 @@ WOOD, SNOW = '#b9a27e', '#e9eef4'
 TEXT = {
     'en': dict(
         way='way', slope='slope', mean='the average: half of bt', wrong='Oliver took this rectangle', climb='climb = ½ · b · t²', summit='summit', pole='pole', flat='flat board', bent='bent board', true='mountain',
-        post='post', start='slope east 6, bend 12', corner='slope north: no longer 5, but 5.3', leg1='climbs 0.66', leg2='climbs 1.10', total='together 1.76', n='north', e='east',
+        step='step', post='post', start='slope east 6, bend 12', corner='slope north: no longer 5, but 5.3', leg1='climbs 0.66', leg2='climbs 1.10', total='together 1.76', n='north', e='east',
         joint='joint', b0='bend 0', b1='bend 1/2', run='run', sea='sea', hollow='hollow', hat='hat', bowl='bowl', saddle='saddle', places=['summit', 'hollow', 'pass'],
         road=[('Flat board', 'misses by a square'), ('Triangle', 'the one half'), ('Corner', 'the mixed term'), ('Taylor polynomial', 'height, slopes, bends'), ('Small mistake', 'if the bends do not jump'), ('Hat, bowl, saddle', 'where the slope is 0')],
         titles=['A straight line that grows from 0 to bt, the triangle under it, and the rectangle twice as large',
@@ -18,7 +18,7 @@ TEXT = {
                 'Six steps: flat board, triangle, corner, Taylor polynomial, small mistake, hat, bowl and saddle']),
     'vi': dict(
         way='quãng đường', slope='độ dốc', mean='trung bình: một nửa của bt', wrong='Oliver lấy cả hình chữ nhật', climb='mức lên = ½ · b · t²', summit='đỉnh', pole='cọc', flat='ván phẳng', bent='ván cong', true='mặt núi',
-        post='cột', start='dốc về đông 6, độ cong 12', corner='dốc về bắc: không còn 5, mà 5,3', leg1='lên 0,66', leg2='lên 1,10', total='tổng cộng 1,76', n='bắc', e='đông',
+        step='bước', post='cột', start='dốc về đông 6, độ cong 12', corner='dốc về bắc: không còn 5, mà 5,3', leg1='lên 0,66', leg2='lên 1,10', total='tổng cộng 1,76', n='bắc', e='đông',
         joint='chỗ nối', b0='độ cong 0', b1='độ cong 1/2', run='đường xe trượt', sea='mặt biển', hollow='chỗ trũng', hat='chiếc mũ', bowl='cái bát', saddle='yên ngựa', places=['đỉnh', 'chỗ trũng', 'đèo'],
         road=[('Ván phẳng', 'sai theo bình phương'), ('Hình tam giác', 'một phần hai'), ('Góc rẽ', 'số hạng hỗn hợp'), ('Đa thức Taylor', 'độ cao, dốc, cong'), ('Sai số nhỏ', 'nếu độ cong không nhảy'), ('Mũ, bát, yên ngựa', 'ở nơi độ dốc bằng 0')],
         titles=['Một đường thẳng đi từ 0 đến bt, hình tam giác bên dưới, và hình chữ nhật lớn gấp đôi',
@@ -73,10 +73,10 @@ def summit(t, num):
         s.line(x, top + 4, x, y, GREY, 1.5, '4 4')
         s.dot(x, y, INK, 5)
         s.text(x - 12, y + 24, num(h(1 + u, 1 + u), 1), at='end', bold=True)
-        s.text(x, top - 16, f'{int(u * 1000)} m', size=14)
-    s.text(675, top - 16, t['flat'], at='end', bold=True, size=15)
-    x, y = at(.21, 1600 - 600 * .21**2)
-    s.text(675, y - 14, t['bent'], at='end', bold=True, size=15)
+        s.text(x, top - 16, f"{t['step']} {int(u * 1000)} m", size=14)
+    x, y = at(us[-1], bent(*SUMMIT, us[-1], us[-1]))
+    s.text(x + 14, top + 5, t['flat'], BLUE, at='start', bold=True, size=15)
+    s.text(x + 14, y + 2, t['bent'], ORANGE, at='start', bold=True, size=15)
     s.text(300, 325, t['true'], bold=True, size=15)
     return s
 
@@ -153,7 +153,7 @@ def far(t, num):
     s.dot(x, y, INK, 6)
     s.dot(x, at(-2, -800)[1], ORANGE, 6)
     s.text(x - 8, y - 18, t['hollow'], at='start', bold=True)
-    s.text(x + 60, at(-2, -800)[1] + 6, t['bent'], at='start', bold=True)
+    s.text(x + 60, at(-2, -800)[1] + 6, t['bent'], ORANGE, at='start', bold=True)
     return s
 
 
@@ -175,6 +175,9 @@ def shapes(t, num):
         s.curve([at(x, 0) for x in fine], ORANGE if p < 0 else BLUE, 3.5)
         s.curve([at(0, y) for y in fine], ORANGE if q < 0 else BLUE, 3.5)
         s.dot(cx, cy, INK, 5)
+        for (a, b), word, side in (((1, 0), 'e', 'start'), ((0, 1), 'n', 'start')):
+            x, y = at(a, b)
+            s.text(x + 7, y + (5 if word == 'e' else -5), t[word], at=side, size=14)
         s.text(cx, 262, t[name], bold=True, size=17)
         s.text(cx, 282, t['places'][i], size=14)
     return s
