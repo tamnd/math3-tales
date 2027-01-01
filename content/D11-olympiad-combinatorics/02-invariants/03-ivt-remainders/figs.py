@@ -1,10 +1,11 @@
 """The eight pictures of D11 2.3, drawn from the boxes of sums.py."""
 from math import cos, radians, sin
 
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import MORE, NAMES, OLIVER, START, meet, rest, walk
 
-FILL = {'R': (ORANGE, .75), 'Y': (SAND, 1), 'B': (BLUE, .4)}
+RED, YELLOW = '#d11f2b', '#f5c400'  # only for the three colours of the story; a letter always stands beside them
+FILL = {'R': (RED, .62), 'Y': (YELLOW, .7), 'B': (BLUE, .45)}
 
 TEXT = {
     'en': dict(
@@ -148,6 +149,7 @@ def wish(t, num):
             s.line(x - 34, 130, x + 34, 130, INK, 4)
             s.line(x - 28, 130, x - 28, 172, INK, 3)
             s.line(x + 28, 130, x + 28, 172, INK, 3)
+            s.line(x - 33, 130, x - 38, 62, INK, 4)
             s.text(x, 162, n, bold=True, size=18)
             here = [c for c, v in zip(NAMES, left, strict=True) if v == n]
             for j, c in enumerate(here):

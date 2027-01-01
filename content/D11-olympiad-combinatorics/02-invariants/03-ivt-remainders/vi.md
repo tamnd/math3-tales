@@ -1,11 +1,11 @@
 ---
 title: Khi hai con thằn lằn gặp nhau
 form: 2
-quote: "Sáng tôi còn đỏ, trưa đã xanh, và đến giờ uống chè thì tôi thôi không mua khăn quàng nữa."
+quote: "Sáng tôi còn đỏ, trưa đã xanh, và đến giờ uống trà thì tôi thôi không mua khăn quàng nữa."
 by: "Một con thằn lằn ở góc ấm của chiếc hộp"
 ---
 
-Hai con thằn lằn gặp nhau trên một hòn đá hẹp thì thật khó xử, nhất là khi cả hai đều lịch sự. Giả sử một con đỏ và một con vàng. Chẳng con nào muốn giữ riêng cho mình một màu mà con kia không có. Thế là chúng cúi chào, và khi ngẩng lên thì cả hai đã thành xanh lam. Chúng sống trong một chiếc hộp kính lớn lót cát ấm. Chủ chiếc hộp là người giữ cốc, ông bày ấm chén quanh đó, vì lũ thằn lằn thích hơi ấm của chiếc ấm nước còn ông thì thích có bạn. Bên cạnh, từ mùa xuân đến giờ, có một họa sĩ ngồi trên chiếc ghế gấp. Người ta đã hẹn cho ông vẽ cả gia đình thằn lằn lên nắp hộp bánh quy, nhưng ông chỉ còn đúng một tuýp màu. "Tôi sẽ bắt đầu," ông bảo cô bé Alice và cậu bạn Oliver, "vào ngày tất cả chúng nó cùng một màu."
+Hai con thằn lằn gặp nhau trên một hòn đá hẹp thì thật khó xử, nhất là khi cả hai đều lịch sự. Giả sử một con đỏ và một con vàng. Chẳng con nào muốn giữ riêng cho mình một màu mà con kia không có. Thế là chúng cúi chào, và khi ngẩng lên thì cả hai đã thành xanh lam. Chúng sống trong một chiếc hộp kính lớn lót cát ấm. Chủ chiếc hộp là người giữ cốc, ông bày ấm chén quanh đó, vì lũ thằn lằn thích hơi nóng của siêu nước còn ông thì thích có bạn. Bên cạnh, từ mùa xuân đến giờ, có một họa sĩ ngồi trên chiếc ghế gấp. Người ta đã hẹn cho ông vẽ cả gia đình thằn lằn lên nắp hộp bánh quy, nhưng ông chỉ còn đúng một tuýp màu. "Tôi sẽ bắt đầu," ông bảo Alice và Oliver, hai người khách nhỏ hay sang xem, "vào ngày tất cả chúng nó cùng một màu."
 
 Sáng hôm ấy có $13$ con đỏ, $15$ con vàng và $17$ con xanh lam. Liệu có ngày nào ông được mở tuýp màu không?
 
@@ -32,9 +32,9 @@ Hai lần chỉ còn thiếu có $1$. "Có một thôi mà!" họa sĩ thì th�
 
 ## Chẵn và lẻ không có ý kiến
 
-Alice thử trước hết một câu hỏi hay giúp được trong những trò chơi như thế: số nào chẵn, số nào lẻ. Lúc đầu cả ba số đều lẻ. Trong bức tranh mà họa sĩ mong, ba số là $45$, $0$ và $0$, tức là một số lẻ và hai số chẵn. Rồi cô cho một con vàng gặp một con xanh lam, và cả hai thành đỏ. Bây giờ có $15$ con đỏ, $14$ con vàng và $16$ con xanh lam: một số lẻ và hai số chẵn. Đó chính là kiểu của bức tranh hoàn thành.
+Alice thử trước hết một câu hỏi hay giúp được trong những trò chơi như thế: số nào chẵn, số nào lẻ. Lúc đầu cả ba số đều lẻ. Trong bức tranh mà họa sĩ mong, ba số là $45$, $0$ và $0$, tức là một số lẻ và hai số chẵn. Rồi cô cho một con vàng gặp một con xanh lam, và cả hai thành đỏ. Bây giờ có $15$ con đỏ, $14$ con vàng và $16$ con xanh lam: một số lẻ và hai số chẵn. Bức tranh mà họa sĩ mong cũng đúng như vậy.
 
-Vậy chẵn và lẻ không phản đối gì. Điều đó chưa có nghĩa là làm được. Điều đó chỉ có nghĩa là câu hỏi này còn quá thô. Alice nhìn lại các hiệu trong bảng của Oliver: $2;5;2;2$. Rồi $2;-1;-1;2$. Rồi $4;4;1;4$. Mỗi hiệu hoặc giữ nguyên, hoặc nhảy đúng $3$. Ở đây số đang làm việc là *ba*, và hai thì được nghỉ.
+Vậy chẵn và lẻ không phản đối gì. Điều đó chưa có nghĩa là làm được. Điều đó chỉ có nghĩa là câu hỏi này còn quá thô. Alice nhìn lại các hiệu trong bảng của Oliver: $2;5;2;2$. Rồi $2;-1;-1;2$. Rồi $4;4;1;4$. Mỗi hiệu hoặc giữ nguyên, hoặc nhảy đúng $3$. Vậy số cần hỏi ở đây là *ba*.
 
 ## Ba chiếc ghế xếp vòng tròn
 
@@ -52,7 +52,7 @@ Vậy con nào gặp con nào cũng thế cả. Đây là ba loại cuộc gặp
 | đỏ và xanh lam | $-1$; $+2$; $-1$ | $1;0;2$ | $0;2;1$ |
 | vàng và xanh lam | $+2$; $-1$; $-1$ | $1;0;2$ | $0;2;1$ |
 
-Ở mỗi cuộc gặp, cả ba màu cùng nhau lùi một ghế. Những màu vừa ngồi trên ba chiếc ghế khác nhau thì lại ngồi trên ba chiếc ghế khác nhau.
+Ở mỗi cuộc gặp, cả ba màu cùng nhau lùi một ghế. Trước đó ba màu ngồi ba ghế khác nhau, nên sau đó vẫn là ba ghế khác nhau.
 
 ![Hình 4. Các ghế lúc đầu và sau những cuộc gặp tiếp theo. Đ, V và X là đỏ, vàng và xanh lam. Sau ba cuộc gặp, mỗi màu trở về chiếc ghế đầu tiên của mình.](figs/04-vi.svg)
 
@@ -68,7 +68,7 @@ Một điều mà không nước đi hợp lệ nào làm thay đổi được g
 | Vàng cùng đỏ gặp hôm qua,
 | Cúi chào, đổi áo, thế là thành xanh.
 | Ba màu ba ghế vòng quanh,
-| Mỗi lần có gặp, ba anh cùng dời.
+| Mỗi lần gặp gỡ, ba anh cùng dời.
 | Chẳng ai nán lại nghỉ ngơi,
 | Nên ba chỗ khác muôn đời khác nhau.
 | Đích là một ghế, ba màu,
@@ -83,24 +83,26 @@ Các số dư là $2$, $0$ và $2$. Đỏ và xanh lam ngồi chung một ghế,
 
 ![Hình 6. Thêm một con đỏ: 14, 15, 17, rồi 16, 14, 16, và sau mười sáu cuộc gặp nữa là 0, 46, 0.](figs/06-vi.svg)
 
-Trong một chiếc hộp nhỏ có $4$ con đỏ, $5$ con vàng và $7$ con xanh lam, mọi chuyện cũng vậy. Các số dư là $1$, $2$ và $1$, và chúng không cấm màu vàng điều gì. Vàng gặp xanh lam, được $6;4;6$, rồi sau sáu cuộc gặp nữa là $0;16;0$. Tất cả là bảy cuộc gặp. Bạn hãy lấy mười sáu chiếc cúc áo và làm thử.
+Trong một chiếc hộp nhỏ có $4$ con đỏ, $5$ con vàng và $7$ con xanh lam, mọi chuyện cũng vậy. Các số dư là $1$, $2$ và $1$, và chúng không ngăn cả hộp thành màu vàng. Vàng gặp xanh lam, được $6;4;6$, rồi sau sáu cuộc gặp nữa là $0;16;0$. Tất cả là bảy cuộc gặp. Bạn hãy lấy mười sáu chiếc cúc áo và làm thử.
 
-Cứ khi hai số dư bằng nhau thì lúc nào cũng làm được ư? Có người đã xét hết mọi chiếc hộp có nhiều nhất $30$ con thằn lằn với ít nhất hai màu. Trong chiếc hộp nào cũng vậy, một màu có thể thắng đúng khi hai màu kia có cùng số dư. Với những chiếc hộp lớn hơn, đó chưa phải là chứng minh, nhưng là lý do tốt để đi tìm một chứng minh.
+Cứ khi hai số dư bằng nhau thì lúc nào cũng làm được ư? Có người đã xét hết mọi chiếc hộp có nhiều nhất $30$ con thằn lằn với ít nhất hai màu. Trong chiếc hộp nào cũng vậy, một màu có thể thắng, nghĩa là cả hộp thành màu ấy, đúng khi hai màu kia có cùng số dư. Với những chiếc hộp lớn hơn, đó chưa phải là chứng minh, nhưng là lý do tốt để đi tìm một chứng minh.
 
 ## Nên hỏi số nào?
 
-Với những chiếc cốc được lật mỗi lần hai chiếc, ta hỏi chẵn hay lẻ, còn với thằn lằn, ta hỏi số ba. Làm sao biết được? Ta nhìn vào các thay đổi. Hãy viết ra một nước đi có thể làm gì với một con số, rồi tìm một số chia mà mọi thay đổi ấy đều để lại cùng một số dư. Nếu số dư ấy là $0$ thì chính con số giữ số dư của mình mãi mãi. Nếu là số dư khác thì mọi con số cùng nhau đi tiếp, như ba màu thằn lằn.
+Với những chiếc cốc được lật mỗi lần hai chiếc, ta hỏi chẵn hay lẻ, còn với thằn lằn, ta hỏi số ba. Làm sao biết được? Hãy viết ra mọi thay đổi mà một nước đi có thể gây ra cho một con số. Với những chiếc cốc, đó là $+2$, $0$ hoặc $-2$. Cả ba đều chia hết cho $2$, nên số dư khi chia cho $2$ giữ nguyên mãi mãi.
 
-| Nước đi | Một con số thay đổi | Chia cho |
-|---|---|---:|
-| lật hai chiếc cốc | $+2$, $0$ hoặc $-2$ | $2$ |
-| hai con thằn lằn gặp nhau | $-1$ hoặc $+2$ | $3$ |
-| xé một mảnh giấy làm bốn | $+3$ | $3$ |
-| lấy bốn hoặc năm chiếc kẹo trong túi | $-4$ hoặc $-5$ | chỉ $1$ là hợp |
+Với thằn lằn, đó là $-1$ hoặc $+2$, và chỉ có $1$ là ước của cả hai. Nhưng hai thay đổi ấy cách nhau $3$, nên trên vòng ba chiếc ghế chúng là cùng một bước. Số dư của mỗi màu có đổi, nhưng cả ba màu đổi cùng nhau. Vậy khi có nhiều con số, chỉ cần số chia là ước của mọi *khoảng cách* giữa các thay đổi.
 
-Từ $-1$ lên $+2$ là $3$, nên với thằn lằn thì số chia là $3$. Ở hàng cuối, hai thay đổi chỉ cách nhau $1$. Khi ấy các số dư im lặng, và ta cần một ý tưởng khác.
+| Nước đi | Một con số thay đổi | Chia cho | Vì sao |
+|---|---|---:|---|
+| lật hai chiếc cốc | $+2$, $0$ hoặc $-2$ | $2$ | là ước của mọi thay đổi |
+| hai con thằn lằn gặp nhau | $-1$ hoặc $+2$ | $3$ | là ước của khoảng cách |
+| xé một mảnh giấy làm bốn | $+3$ | $3$ | là ước của thay đổi duy nhất |
+| lấy bốn hoặc năm chiếc kẹo trong túi | $-4$ hoặc $-5$ | chỉ $1$ | khoảng cách là $1$ |
 
-Hàng thứ ba có thể thử ngay. Bạn lấy một tờ giấy và xé làm bốn mảnh. Lấy một mảnh bất kỳ, lại xé làm bốn, và cứ thế. Có lúc nào được đúng $100$ mảnh không? Còn $50$ mảnh? Mỗi lần xé, số mảnh tăng ba, vì một mảnh mất đi và bốn mảnh xuất hiện. Lúc đầu là $1$, nên số dư khi chia cho $3$ mãi mãi là $1$. Số $50=3\cdot16+2$ có số dư $2$, nên $50$ không bao giờ xuất hiện. Nhưng $100=1+3\cdot33$, và sau $33$ lần xé, bạn có đủ trăm mảnh, kèm theo một sàn nhà cần quét.
+Ở hàng cuối, các số dư im lặng, và ta cần một ý tưởng khác.
+
+Hàng thứ ba có thể thử ngay. Bạn lấy một tờ giấy và xé làm bốn mảnh. Lấy một mảnh bất kỳ, lại xé làm bốn, và cứ thế. Có lúc nào được đúng $100$ mảnh không? Còn $50$ mảnh? Mỗi lần xé, một mảnh mất đi và bốn mảnh xuất hiện. Lúc đầu là $1$, nên số dư khi chia cho $3$ mãi mãi là $1$. Số $50=3\cdot16+2$ có số dư $2$, nên $50$ không bao giờ xuất hiện. Nhưng $100=1+3\cdot33$, và sau $33$ lần xé, bạn có đủ trăm mảnh, kèm theo một sàn nhà cần quét.
 
 ![Hình 7. Giấy bị xé. Có 1, 4, 7, 10 mảnh, và mỗi số ấy nằm trên hàng có số dư 1.](figs/07-vi.svg)
 
@@ -114,46 +116,48 @@ Họa sĩ nhìn lại thì thấy tuýp của mình là màu vàng. Ông cúi ch
 **Hỏi ai bây giờ**
 
 | Hỏi hai, hai chỉ ngồi im,
-| Hỏi ba, ba bảo đừng tìm làm chi.
-| Chọn ai, hãy ngắm nước đi:
-| Hai nơi bớt một, nơi thì thêm hai.
-| Đáy lên tới đỉnh bao dài?
-| Đúng ba bậc thước, không sai bậc nào.
-| Số ba ta gọi mời vào,
-| Còn trò đoán mãi, xin chào từ đây.
+| Hỏi ba mới thấy điều tìm bấy lâu.
+| Chọn ai, hãy ngắm từ đầu:
+| Hai nơi bớt một, nơi sau thêm đôi.
+| Hai bên cách mấy, đo rồi:
+| Đúng ba bậc thước, hết hồi đoán mò.
+| Số ba ta gọi chuyện trò,
+| Những con số khác, khỏi lo hỏi nhầm.
 :::
 
-Rồi người giữ cốc mang hóa đơn tiền chè ra, và có tới bốn tờ: $1$ đồng, nửa đồng, một phần ba đồng và một phần tư đồng. Chiếc máy tính tiền cũ của ông mỗi lần chỉ gộp được hai tờ. Máy cộng hai tờ lại, và vì là một chiếc máy tham lam, máy cộng thêm cả tích của chúng. Alice và Oliver được tự chọn thứ tự. Thứ tự nào rẻ nhất?
+Rồi người giữ cốc mang hóa đơn tiền trà ra, và có tới bốn tờ: $1$ đồng, nửa đồng, một phần ba đồng và một phần tư đồng. Chiếc máy tính tiền cũ của ông mỗi lần chỉ gộp được hai tờ. Máy cộng hai tờ lại, và vì là một chiếc máy tham lam, máy cộng thêm cả tích của chúng. Alice và Oliver được tự chọn thứ tự. Thứ tự nào rẻ nhất?
 
 ## Bí mật toán học
 
 > **Nếu mọi thay đổi mà một nước đi tạo ra đều để lại cùng một số dư khi chia cho $m$, thì mọi số đếm cùng nhau đi qua các số dư, và hiệu của hai số đếm giữ số dư của mình mãi mãi.**
 
-Hai số có cùng số dư khi chia cho $3$ được gọi là đồng dư theo môđun $3$, và ta viết $x\equiv y\pmod 3$. Với thằn lằn, cả bí mật nằm trong một hàng:
+Hai số có cùng số dư khi chia cho $3$ được gọi là đồng dư theo môđun $3$, và ta viết $a\equiv b\pmod 3$. Với thằn lằn, cả bí mật nằm trong một hàng:
 
 $$
 -1\equiv2\pmod 3
 $$
 
-Gọi $r$, $y$ và $b$ là số con đỏ, số con vàng và số con xanh lam. Sau mỗi cuộc gặp
+Số dư của $-1$ là $2$, vì $-1=3\cdot(-1)+2$. Trên vòng ghế, lùi một bước từ ghế $0$ thì đến đúng ghế $2$.
+
+Gọi $d$, $v$ và $x$ là số con đỏ, số con vàng và số con xanh lam. Sau mỗi cuộc gặp
 
 $$
 \begin{gathered}
-r_{\text{mới}}\equiv r-1,\quad y_{\text{mới}}\equiv y-1,\\
-b_{\text{mới}}\equiv b-1\pmod 3
+d_{\text{mới}}\equiv d-1,\quad v_{\text{mới}}\equiv v-1,\\
+x_{\text{mới}}\equiv x-1\pmod 3
 \end{gathered}
 $$
 
-Ta đọc như sau: nếu chỉ nhìn số dư thì mỗi số trong ba số đều giảm $1$. Vì vậy $y-r$ giữ nguyên số dư, và $b-y$ cùng $b-r$ cũng thế. Nếu cuối cùng mọi con đều đỏ thì $y=b=0$, nên $b-y$ phải có số dư $0$ ngay từ đầu. Với $15$ và $17$, số dư ấy là $2$.
+Ta đọc như sau: nếu chỉ nhìn số dư thì mỗi số trong ba số đều giảm $1$. Vì vậy $v-d$ giữ nguyên số dư, và $x-v$ cùng $x-d$ cũng thế. Nếu cuối cùng mọi con đều đỏ thì $v=x=0$, nên $x-v$ phải có số dư $0$ ngay từ đầu. Với $15$ và $17$, số dư ấy là $2$.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Số dư | Những chiếc ghế xếp vòng tròn | Bỏ đi mọi thứ không có vai trò gì |
+| Số dư | Những chiếc ghế xếp vòng tròn | Bỏ đi mọi thứ không quan trọng |
 | Tiến hai là lùi một | Ba chiếc ghế, và ai cũng đi cùng một hướng | Thấy rằng mọi loại nước đi làm cùng một việc |
 | Ba chiếc ghế khác nhau | Họa sĩ với một tuýp màu | Chỉ ra rằng $13$, $15$, $17$ không bao giờ về một màu |
-| Số chia phù hợp | Từ bậc thấp nhất đến bậc cao nhất | Chọn $2$, $3$ hay một số khác |
+| Số chia phù hợp | Hai kiểu bước, cách nhau ba bậc | Chọn số chia: ước của mọi thay đổi, hoặc ít nhất là của mọi khoảng cách giữa hai thay đổi |
 | Không bị cấm chưa phải là có đường | Mười sáu cuộc gặp sau quả trứng | Nhớ rằng phải có người chỉ ra các nước đi |
 
 ## Thử nghĩ xem
@@ -172,6 +176,6 @@ Ta đọc như sau: nếu chỉ nhìn số dư thì mỗi số trong ba số đ�
 
 ## Ghi chú lịch sử
 
-**Trò chơi trên năm góc.** Bài thứ hai của kỳ thi Olympic Toán Hoa Kỳ năm 2011 là một trò chơi một người. Ở mỗi góc của một ngũ giác có một số, và tổng là $2011$. Mỗi lượt, người chơi bớt cùng một số nguyên $m$ ở hai góc kề nhau và thêm $2m$ vào góc đối diện. Thắng ở một góc nghĩa là cả $2011$ nằm ở góc ấy còn các góc khác là $0$. Đề bài yêu cầu chứng minh rằng với mỗi cách bắt đầu có đúng một góc thắng được. Bản lời giải nhìn vào số dư khi chia cho $5$: đánh số các góc từ $0$ đến $4$, nhân mỗi số với số của góc rồi cộng lại, và số dư của tổng này không đổi. Ba chiếc ghế của ta đã thành năm, và lại có người hỏi mỗi nước đi để yên điều gì.
+**Trò chơi trên năm góc.** Bài thứ hai của kỳ thi Olympic Toán Hoa Kỳ năm 2011 là một trò chơi một người. Ở mỗi góc của một ngũ giác có một số nguyên, và tổng là $2011$. Mỗi lượt, người chơi bớt cùng một số nguyên $m$ ở hai góc kề nhau và thêm $2m$ vào góc đối diện. Thắng ở một góc nghĩa là cả $2011$ nằm ở góc ấy còn các góc khác là $0$. Đề bài yêu cầu chứng minh rằng với mỗi cách bắt đầu có đúng một góc thắng được. Bản lời giải nhìn vào số dư khi chia cho $5$: đánh số các góc từ $0$ đến $4$, nhân mỗi số với số của góc rồi cộng lại, và số dư của tổng này không đổi. Đó lại là vòng ghế của chúng ta, lần này có năm chiếc.
 
 *Nguồn: Olympic Toán Hoa Kỳ 2011, Bài 2, cùng bản lời giải của Evan Chen, web.evanchen.cc.*

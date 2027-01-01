@@ -34,7 +34,7 @@ Twice only $1$ was missing. "Just one!" whispered the painter, with the cap of t
 
 Alice first tried what often helps with such games, the question of even and odd. At the start all three numbers are odd. In the picture of the painter they are $45$, $0$ and $0$, so one is odd and two are even. Then she let one yellow lizard meet a blue one, and both turned red. That made $15$ red, $14$ yellow and $16$ blue ones: one odd number and two even ones. That is the same pattern as in the finished picture.
 
-So even and odd have no objection. That does not mean that it works. It only means that this question was too coarse. Alice looked at the gaps in Oliver's table again: $2,5,2,2$. Then $2,-1,-1,2$. Then $4,4,1,4$. Each gap either stays or jumps by exactly $3$. Here *three* is at work, and not two.
+So even and odd have no objection. That does not mean that it works. It only means that this question was too coarse. Alice looked at the gaps in Oliver's table again: $2,5,2,2$. Then $2,-1,-1,2$. Then $4,4,1,4$. Each gap either stays or jumps by exactly $3$. So *three* is the number to ask about.
 
 ## Three chairs in a ring
 
@@ -91,22 +91,24 @@ The remainders are $2$, $0$ and $2$. Red and blue share a chair, and they will s
 
 The same happens in a small box with $4$ red, $5$ yellow and $7$ blue lizards. The remainders are $1$, $2$ and $1$, and they forbid nothing for yellow. Yellow meets blue, which makes $6,4,6$, and after six more meetings there are $0,16,0$. That is seven meetings in all. Take sixteen buttons and do it.
 
-Does it always work when two remainders are equal? Somebody has gone through all boxes with at most $30$ lizards in which at least two colours live. In each of them a colour could win exactly when the two others had the same remainder. For larger boxes this is no proof, but it is a good reason to look for one.
+Does it always work when two remainders are equal? Somebody has gone through all boxes with at most $30$ lizards in which at least two colours live. In each of them a colour could win, that is, take over the whole box, exactly when the two others had the same remainder. For larger boxes this is no proof, but it is a good reason to look for one.
 
 ## Which number does one ask?
 
-With cups that are turned two at a time one asks for even and odd, and with the lizards for threes. How does one know? One looks at the changes. Write down what one move can do to a number, and look for a divisor by which all these changes leave the same remainder. If that remainder is $0$, then the number itself keeps its remainder for ever. If it is another one, then all the numbers go on together, like the three colours.
+With cups that are turned two at a time one asks for even and odd, and with the lizards for threes. How does one know? Write down all that one move can do to a number. For the cups this is $+2$, $0$ or $-2$. All three can be divided by $2$, so the number keeps its remainder by $2$ for ever.
 
-| The move | A number changes by | One divides by |
-|---|---|---:|
-| turn two cups | $+2$, $0$ or $-2$ | $2$ |
-| two lizards meet | $-1$ or $+2$ | $3$ |
-| tear one piece of paper into four | $+3$ | $3$ |
-| take four or five sweets out of a bag | $-4$ or $-5$ | only $1$ fits |
+For the lizards it is $-1$ or $+2$, and only $1$ divides both. But these two changes are $3$ apart, so in the ring of three they are the same step. Each colour does change its remainder, but all of them change it together. So with several numbers it is enough if the divisor divides all the *gaps* between the changes.
 
-From $-1$ up to $+2$ it is $3$, and so $3$ is the divisor for the lizards. In the last row the two changes are only $1$ apart. There the remainders say nothing, and one needs another idea.
+| The move | A number changes by | One divides by | Why |
+|---|---|---:|---|
+| turn two cups | $+2$, $0$ or $-2$ | $2$ | divides each change |
+| two lizards meet | $-1$ or $+2$ | $3$ | divides the gap |
+| tear one piece of paper into four | $+3$ | $3$ | divides the only change |
+| take four or five sweets out of a bag | $-4$ or $-5$ | only $1$ | the gap is $1$ |
 
-The third row can be tried at once. Take a sheet of paper and tear it into four pieces. Take any one of the pieces and tear it into four, and so on. Can you get exactly $100$ pieces? And $50$? Each time there are three pieces more, for one goes and four come. Begin with $1$, and the remainder by $3$ is $1$ for ever. Now $50=3\cdot16+2$ has the remainder $2$, so $50$ never comes. But $100=1+3\cdot33$, and after $33$ tearings you have them, and the floor to sweep as well.
+In the last row the remainders say nothing, and one needs another idea.
+
+The third row can be tried at once. Take a sheet of paper and tear it into four pieces. Take any one of the pieces and tear it into four, and so on. Can you get exactly $100$ pieces? And $50$? Each time one piece goes and four come. Begin with $1$, and the remainder by $3$ is $1$ for ever. Now $50=3\cdot16+2$ has the remainder $2$, so $50$ never comes. But $100=1+3\cdot33$, and after $33$ tearings you have them, and the floor to sweep as well.
 
 ![Figure 7. Torn paper. There are 1, 4, 7, 10 pieces, and each of these numbers lies on the row with the remainder 1.](figs/07-en.svg)
 
@@ -125,9 +127,9 @@ The painter found that his tube was a yellow one. He bowed to the smallest lizar
 |     The counts get pushed about.
 |
 | Down one, down one, and up by two:
-|     From lowest push to top
-| Is three. So three's the man for you,
-|     And there the guesses stop.
+|     These steps are three apart.
+| So three's the one to ask, and you
+|     Now know with what to start.
 :::
 
 Then the owner of the box brought the bill for the tea, and it was four bills: for $1$ crown, for half a crown, for a third and for a quarter. His old till can only put two bills together at a time. It adds them, and because it is a greedy till, it also adds their product. Alice and Oliver were free to choose the order. Which order is the cheapest?
@@ -141,6 +143,8 @@ Two numbers that have the same remainder by $3$ are called congruent modulo $3$,
 $$
 -1\equiv2\pmod 3
 $$
+
+The remainder of $-1$ is $2$, because $-1=3\cdot(-1)+2$. In the ring this is the chair one step back from chair $0$.
 
 Let $r$, $y$ and $b$ be the three counts. After each meeting
 
@@ -160,7 +164,7 @@ One reads it so: each of the three counts is smaller by $1$, if one looks only a
 | Remainder | Chairs in a ring | To forget all that does not matter |
 | Two forward is one back | Three chairs, and everybody goes the same way | To see that all kinds of moves do the same |
 | Three different chairs | The painter with one tube | To show that $13$, $15$, $17$ never become alike |
-| The right divisor | From the lowest push to the highest | To choose $2$, $3$ or another number |
+| The right divisor | Two kinds of push, three steps apart | To choose the number: it divides each change, or at least each gap between two changes |
 | No objection is no way | The sixteen meetings after the egg | To remember that somebody must show the moves |
 
 ## Think about it
@@ -179,6 +183,6 @@ One reads it so: each of the three counts is smaller by $1$, if one looks only a
 
 ## History notes
 
-**A game on five corners.** In the USA Mathematical Olympiad of 2011 the second problem was a game of patience. At each corner of a pentagon stands a number, and the sum is $2011$. In a turn one takes the same whole number $m$ away from two neighbours and gives $2m$ to the corner opposite. One wins at a corner if the whole $2011$ stands there and $0$ everywhere else. One had to prove that for each start there is exactly one corner at which one can win. The solution notes look at remainders by $5$: number the corners from $0$ to $4$, multiply each number by that of its corner and add, and the remainder of this sum does not change. Our three chairs have become five, and again somebody asks what each move leaves alone.
+**A game on five corners.** In the USA Mathematical Olympiad of 2011 the second problem was a game of patience. At each corner of a pentagon stands a whole number, and the sum is $2011$. In a turn one takes the same whole number $m$ away from two neighbours and gives $2m$ to the corner opposite. One wins at a corner if the whole $2011$ stands there and $0$ everywhere else. One had to prove that for each start there is exactly one corner at which one can win. The solution notes look at remainders by $5$: number the corners from $0$ to $4$, multiply each number by that of its corner and add, and the remainder of this sum does not change. That is our ring of chairs again, with five chairs in it.
 
 *Source: USA Mathematical Olympiad 2011, Problem 2, with the solution notes of Evan Chen, web.evanchen.cc.*
