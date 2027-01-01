@@ -1,6 +1,10 @@
 \documentclass[$if(large)$17pt$else$11pt$endif$,openany]{$if(large)$extbook$else$book$endif$}
 \usepackage{tales}
 \talesaccent{$accent$}
+$if(large)$
+\captionsetup{font={normalsize,color=ink}}
+\renewcommand\taleverseshare{1}
+$endif$
 \hypersetup{pdftitle={$title$},pdfauthor={$author$},pdflang={$lang$}}
 \begin{document}
 \talescover{cover.pdf}

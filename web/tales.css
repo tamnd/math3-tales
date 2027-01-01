@@ -12,6 +12,7 @@ p{margin:.75rem 0}
 figure{margin:1.8rem 0}
 figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--rule);background:var(--card)}
 figcaption{font-size:.82rem;line-height:1.45;color:var(--soft);margin-top:.5rem}
+body.elementary figcaption{font-size:1rem;line-height:1.5;color:inherit;margin-top:.6rem}
 blockquote{margin:1.4rem 0;padding:.5rem 1.4rem;border-radius:12px;background:var(--tint)}
 pre{margin:1.4rem 0;padding:.8rem 1rem;overflow-x:auto;font:.8rem/1.55 ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;background:var(--card);border:1px solid var(--rule);border-radius:10px}
 pre code{font:inherit}

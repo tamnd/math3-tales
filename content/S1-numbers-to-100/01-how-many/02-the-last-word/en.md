@@ -82,12 +82,12 @@ A paper crown is too small for so many boats. So they take the longest rope on t
 ::: {.verse}
 **Start Where You Please**
 
-| Start at the lighthouse or start at the tree,
+| Start at the lighthouse, start at the tree,
 | start in the middle or far out at sea.
-| Euclid may bump them, now this way, now that:
-| no boat comes, no boat goes. Six boats. One cat.
-| One word for each boat, and when you are done,
-| the last word's for all of them, not just for one.
+| Euclid may bump them to this side and that,
+| but six boats are six, and a cat is a cat.
+| A word for each boat, and when that is done,
+| the last is for all, and not just for one.
 :::
 
 At the end of the landing Professor Abel is fishing.
