@@ -1,4 +1,4 @@
-"""The pictures of S1 3.1: six life jackets in a long row and seven people close together, and later the other way round.
+"""The pictures of S1 3.1: six life jackets in a long row and seven people close together, then all seven on board with a jacket each, and later the other way round.
 
 The people are data: PEOPLE has each one once, and WEARS says who has a jacket in each picture. The asserts compare them with the tale.
 """
@@ -64,9 +64,13 @@ def quay(s, edge=196):
 TEXT = {
     'en': dict(row='People stand close together on the landing, and in front of them life jackets lie in a long row with much room between them', some='Alice and the man with the hat wear a life jacket, and the other jackets still lie on the boards',
                none='No jacket lies on the boards any more, and the people stand there in orange jackets, but Oliver is in his striped shirt', cat='Euclid sleeps on something orange with two holes for the arms',
+               board='Seven people stand on the ferry in a row, and each one wears an orange life jacket',
+               hat='Euclid sleeps rolled up in a tall black hat that stands upside down, and his tail hangs over the brim',
                after='The jackets lie close together, and the people stand far apart along the whole landing', table='Cups stand close together on a table, and spoons lie in a long row'),
     'vi': dict(row='Mọi người đứng sát nhau trên bến, trước mặt là những chiếc áo phao xếp thành hàng dài, cái nọ cách cái kia một quãng xa', some='Alice và chú đội mũ đã mặc áo phao, những chiếc áo khác còn nằm trên sàn gỗ',
                none='Trên sàn hết áo phao, mọi người mặc áo màu cam, còn Oliver vẫn mặc áo kẻ sọc', cat='Euclid ngủ trên một thứ màu cam có hai lỗ xỏ tay',
+               board='Bảy người đứng thành hàng trên đò, ai cũng mặc áo phao màu cam',
+               hat='Euclid cuộn tròn ngủ trong chiếc mũ cao màu đen đặt ngửa, cái đuôi thò ra ngoài vành mũ',
                after='Áo phao nằm sát nhau, còn mọi người đứng rải rác khắp bến', table='Mấy chiếc cốc đứng sát nhau trên bàn, mấy chiếc thìa nằm thành hàng dài'),
 }
 
@@ -111,16 +115,42 @@ def draw(lang, t, num):
     s.add(sleeping_cat(330, 256, 1.75))
     s.save('04', lang, t['cat'])
 
-    # 5: after the race
+    # 5: on board, one jacket for each
+    s = Sheet(700, 360)
+    s.rect(0, 0, 700, 360, '#dff0f4')
+    s.add('<circle cx="86" cy="42" r="24" fill="#fbdc86"/>')
+    s.path('M0 124 Q120 82 250 112 T520 104 T700 120 V132 H0 Z', fill='#c6d9c0')
+    s.rect(0, 124, 700, 236, '#9dcbd8')
+    waves(s, ((20, 160), (330, 150), (640, 170), (20, 338), (300, 346), (560, 340)))
+    dressed = [*WEARS, 'oliver']
+    assert len(dressed) == LATE and set(dressed) == set(PEOPLE)                    # seven people and seven jackets
+    s.path('M52 224 H648 L640 280 H60 Z', fill='#8a6238')
+    for i, name in enumerate(names):
+        s.add(someone(name, 92 + 86 * i, 290, 1.24, 1 if i < 4 else -1, None if i % 3 else 40, dressed=True))
+    s.path('M30 262 H670 L640 332 H64 Z', fill=WOOD, stroke='#8a6238', width=3)
+    s.path('M36 278 H664 M44 300 H655', stroke='#8a6238', width=2, opacity=0)
+    s.path('M20 334 q25 -9 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0', stroke='#fff', width=4, opacity=0, extra='stroke-linecap="round"')
+    s.save('05', lang, t['board'])
+
+    # 6: after the race
     s = Sheet(700, 400)
     quay(s)
     for i, name in enumerate(reversed(names)):
         s.add(someone(name, 42 + 102 * i, 286, .98, -1 if i < 3 else 1, 50 if i in (0, 3, 6) else None))
     for i in range(LATE):
         s.add(jacket(185 + 54 * i, 352, .98))
-    s.save('05', lang, t['after'])
+    s.save('06', lang, t['after'])
 
-    # 6: now you
+    # 7: another bed
+    s = Sheet(700, 300)
+    s.rect(0, 0, 700, 300, '#e9dcc0')
+    s.rect(0, 150, 700, 150, '#d6b384')
+    for y in (150, 196, 250):
+        s.line(0, y, 700, y, '#b98f5e', 2.5)
+    s.add(hat_bed(350, 272))
+    s.save('07', lang, t['hat'])
+
+    # 8: now you
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#fbf3e2')
     s.add('<ellipse cx="350" cy="180" rx="340" ry="138" fill="#dcb98a"/><ellipse cx="350" cy="172" rx="340" ry="138" fill="#ecd2a8"/>')
@@ -130,7 +160,7 @@ def draw(lang, t, num):
         s.add(f'<g transform="translate({210 + 70 * i} 120)" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"><path d="M23 -12 C42 -15 41 15 19 11" fill="none" stroke-width="5.5"/><path d="M-24 -24 L-19 24 Q0 30 19 24 L24 -24 Z" fill="{c}"/><ellipse cy="-24" rx="24" ry="7" fill="{CREAM}"/></g>')
     for i in range(spoons):
         s.add(f'<g transform="translate({124 + 146 * i} 224)" stroke="{INK}" stroke-width="2.2" stroke-linecap="round"><path d="M-6 0 L58 0" stroke-width="10"/><path d="M-6 0 L58 0" stroke="#c98f4e" stroke-width="6"/><ellipse cx="-24" rx="22" ry="13" fill="#c98f4e"/></g>')
-    s.save('06', lang, t['table'])
+    s.save('08', lang, t['table'])
 
 
 def sleeping_cat(x, y, k):
@@ -139,6 +169,18 @@ def sleeping_cat(x, y, k):
     return (f'<g transform="translate({x} {y}) scale({k})"><path d="M-52 2 C-62 -40 -20 -54 10 -46 C40 -40 52 -10 44 2 Q0 12 -52 2 Z" fill="{c}"/><path d="M-50 -2 C-34 12 2 14 20 5" fill="none" stroke="{soft}" stroke-width="13" stroke-linecap="round"/>'
             f'<path d="M-50 -2 C-34 12 2 14 20 5" fill="none" stroke="{c}" stroke-width="10" stroke-linecap="round"/><path d="M19 -18 L17 -42 L31 -33 Z M41 -33 L54 -42 L53 -18 Z" fill="{c}" stroke="{soft}" stroke-width="1.6" stroke-linejoin="round"/>'
             f'<ellipse cx="36" cy="-16" rx="21" ry="18" fill="{c}" stroke="{soft}" stroke-width="1.6"/><path d="M24 -17 q4 4 8 0 M40 -17 q4 4 8 0" fill="none" stroke="{CREAM}" stroke-width="2" stroke-linecap="round"/><path d="M33.500 -9 h5 l-2.5 3 Z" fill="#d98a8a"/></g>')
+
+
+def hat_bed(x, y):
+    """The tall hat upside down, and the cat in it; (x, y) is the middle of its base."""
+    c, soft, felt = '#26241f', '#5a564a', '#57493f'
+    return (f'<g transform="translate({x} {y})" stroke-linejoin="round"><ellipse cy="-150" rx="128" ry="26" fill="{felt}" stroke="{INK}" stroke-width="3"/><ellipse cy="-152" rx="86" ry="15" fill="#2c241f"/>'
+            f'<path d="M-76 -152 C-70 -206 -10 -218 30 -206 C66 -196 82 -176 78 -150 Q0 -136 -76 -152 Z" fill="{c}"/>'
+            f'<path d="M14 -186 L10 -226 L35 -208 Z M54 -208 L78 -226 L77 -186 Z" fill="{c}" stroke="{soft}" stroke-width="2"/><ellipse cx="44" cy="-178" rx="37" ry="32" fill="{c}" stroke="{soft}" stroke-width="2"/>'
+            f'<path d="M22 -180 q7 7 14 0 M51 -180 q7 7 14 0" fill="none" stroke="{CREAM}" stroke-width="3" stroke-linecap="round"/><path d="M39.500 -166 h9 l-4.500 5 Z" fill="#d98a8a"/>'
+            f'<path d="M-86 -152 Q-82 -40 -70 -6 Q0 12 70 -6 Q82 -40 86 -152 Q0 -124 -86 -152 Z" fill="{felt}" stroke="{INK}" stroke-width="3"/><path d="M-84 -120 Q0 -92 84 -120 L82 -96 Q0 -68 -82 -96 Z" fill="#b98f5e"/>'
+            f'<path d="M-128 -150 Q0 -92 128 -150 Q118 -116 0 -118 Q-118 -116 -128 -150 Z" fill="{felt}" stroke="{INK}" stroke-width="3"/>'
+            f'<path d="M-62 -152 C-84 -176 -118 -160 -116 -122 C-114 -96 -128 -84 -140 -92" fill="none" stroke="{soft}" stroke-width="18" stroke-linecap="round"/><path d="M-62 -152 C-84 -176 -118 -160 -116 -122 C-114 -96 -128 -84 -140 -92" fill="none" stroke="{c}" stroke-width="14" stroke-linecap="round"/></g>')
 
 
 both(draw, TEXT)

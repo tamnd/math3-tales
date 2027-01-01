@@ -5,7 +5,7 @@ quote: "I was there the whole time. Somebody was lying on me."
 by: "Something orange"
 ---
 
-It is race day. Today the ferry stays at the landing, because one sees the race best from its benches. But the ferry has a rule. Without a life jacket nobody comes on board.
+It is race day, and there is more than one race. The ferry stays at the landing all day, because you see best from there. But the ferry has a rule. Without a life jacket nobody comes on board.
 
 So the life jackets lie ready in a row. The people stand close together, because they are talking about cake.
 
@@ -15,7 +15,7 @@ Oliver runs along the jackets, from one end to the other. He has to stop and bre
 
 Then he runs along the people. That takes four steps.
 
-"More jackets!" he calls. "We can even dress the lighthouse."
+"There are more jackets!" he calls. "We can even dress the lighthouse."
 
 Alice does not run. She picks up a jacket and puts it on. The man with the tall hat puts one on too.
 
@@ -37,66 +37,70 @@ It gets quiet on the landing. Everybody looks down at his own front. Even the ca
 
 It is Oliver.
 
-But the row was so long! He goes back and looks at it once more. Between the jackets there was a lot of landing. Nobody can wear a landing.
+But the row was so long! He goes back and looks at the place once more. Between the jackets there was nothing but boards. Nobody can wear a board.
 
 *A long row is not always more.*
 
 So Oliver may not go on board. But nobody wants to watch without him. They look everywhere. They look behind the crates and under the ropes.
 
-Euclid does not help. He is asleep.
+Euclid the cat does not help. He is asleep.
 
 ![What is Euclid lying on?](figs/04-en.svg)
 
-It takes some time until a cat gets up. First one paw, then the next, and then a long stretch for the tail.
+It takes some time until a cat gets up. First he puts out one paw. Then he has to think about it.
 
 Then Oliver has a warm jacket with black hairs on it.
 
 *One for each. Who has none?*
 
-Nobody! Now there are as many jackets as people, and they all go on board.
+![They all go on board. Go along them with your finger. Who has none?](figs/05-en.svg)
 
-After the race they all come back. They put the jackets down close together. Then they walk about, and wave, and go to look for the cake.
+Nobody! Now there are as many jackets as people.
 
-![And now? Are there more people, more jackets, or as many?](figs/05-en.svg)
+After the first race they all come back to the landing. They put the jackets down close together. Then they walk about, and wave, and go to look for the cake.
+
+![And now? Are there more people, more jackets, or as many jackets as people?](figs/06-en.svg)
 
 Oliver takes a deep breath, because he wants to run along them.
 
-Then he lets it out again. A moment ago each one of them still had a jacket on.
+Then he lets it out again. On board each one of them had a jacket on, and no jacket was left.
 
-"As many," he says.
+"As many jackets as people," he says.
 
 ::: {.verse}
 **A Jacket for You**
 
 | A jacket for you,
-| a jacket for me,
-| a jacket for all
-| who go out to sea.
-| The row may be long,
-| the row may be small:
-| just look for the one
-| with no jacket at all.
+| a jacket for me:
+| give one to each,
+| and then we shall see.
+| The row may be long
+| or short, never mind:
+| who stands without one
+| is the one we must find.
 :::
 
 Euclid looks for another bed. He finds a tall hat.
+
+![It is warm in there, and it has a wall all round.](figs/07-en.svg)
 
 ## Now you
 
 You need five cups and four spoons, and a grown-up who lays the table in a funny way: the cups close together, and the spoons in a long, long row.
 
-![Are there more cups or more spoons?](figs/06-en.svg)
+![Are there more cups or more spoons?](figs/08-en.svg)
 
-1. Do not count. Say what you think: more cups, more spoons, or as many?
+1. Do not count. Say what you think: more cups, more spoons, or as many spoons as cups?
 2. Put one spoon into each cup. Which cup has none?
-3. Fetch one more spoon for it. Now push the cups far apart, all over the table. Does each cup still have its spoon?
+3. Fetch one more spoon for it. Now take all the spoons out again and lay them far apart, all over the table. Are there still as many spoons as cups?
 
-If you like, play it again with socks and shoes.
+If you are not sure, put them in again. Then play it with socks and shoes.
 
 ## The mathematical secret
 
-> Give one to each. If some are left without a partner, there are more of those. If nobody is left, there are as many here as there. It does not matter how long the row is.
+> Give one to each. If some are left without a partner, there are more of those. If nobody is left, there are as many of one as of the other. It does not matter how long the row is.
 
-There are **more** people than jackets, and there are **fewer** jackets than people. When each one has a partner, there are **equally many**.
+At first there are **more** people than jackets, and **fewer** jackets than people. In the end each one has a partner. Then there are **as many** jackets **as** people.
 
 ## Think about it
 
@@ -112,7 +116,7 @@ There are **more** people than jackets, and there are **fewer** jackets than peo
 
 **The idea.** You can compare two groups before you can count them. You make pairs, and the group with something left over is the larger one. Later each comparison of numbers rests on this, and also the question "How many more?"
 
-**If it goes wrong.** At this age many children look at the length of a row, and they stay with it even when they can count both rows. So do not say "count again". Ask: "If each one gets one, who has none?" Then let the child do it with the hands.
+**If it goes wrong.** Your child may go by the length of a row, and may stay with it even after counting both rows. Do not say "count again". Ask: "If each one gets one, who has none?" Then let the child do it with the hands.
 
 **Tomorrow.** Let your child lay the table without a number. Ask: "Does each plate have a fork?" and wait until the last plate has been looked at.
 
