@@ -1,4 +1,4 @@
-"""The pictures of tale S4 8.5. The small lamp flashes each 4 seconds, the big one each 6, and the program draws each flash and each shadow from that."""
+"""The pictures of tale S4 8.5. The small lamp flashes every 4 seconds, the big one every 6, and the program draws each flash and each shadow from that."""
 # ruff: noqa: E501
 import sys
 from pathlib import Path
@@ -22,7 +22,7 @@ TEXT = {
 
 def lies(x, y, k, side):
     """The shadow on the stones; side 1: it lies to the right."""
-    return f'<g transform="matrix(.3 -.72 {-1.2 * side} -.3 {x:.1f} {y:.1f})">{shadow(0, 0, k, "#343945")}</g>'
+    return f'<g transform="matrix({-.1 * side} .74 {-1.3 * side} -.12 {x + 12 * k * side:.1f} {y + 2 * k:.1f})">{shadow(0, 0, k, "#343945")}</g>'
 
 
 def night(s, x, w, h, second, k=1.0, look=1, lamp_at=None, cat_at=None):
