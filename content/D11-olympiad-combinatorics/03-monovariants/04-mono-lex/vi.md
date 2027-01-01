@@ -58,7 +58,7 @@ Lỗi ở đây do phép cộng, dù ta có chọn trọng lượng khéo đến
 
 Alice thôi không cộng nữa. Cô bé viết ba số đếm cạnh nhau, số quả 3 trước, rồi đến số quả 2, cuối cùng là số quả 1. Lúc đầu là $(2,1,3)$. Sau đó cô so sánh những bộ ba như thế theo cách từ điển xếp các từ.
 
-Trong từ điển, từ *áy náy* đứng trước từ *ba*. Chữ cái y gần như ở cuối bảng chữ cái, nhưng chẳng ai để ý, vì hai chữ cái đầu là a và b đã quyết định xong. Chỉ khi chữ cái đầu giống nhau, người ta mới nhìn đến chữ cái thứ hai.
+Trong từ điển, từ *áy náy* đứng trước từ *ba*. Chữ cái y đứng tận cuối bảng chữ cái, nhưng chẳng ai để ý, vì hai chữ cái đầu là a và b đã quyết định xong. Chỉ khi chữ cái đầu giống nhau, người ta mới nhìn đến chữ cái thứ hai.
 
 Với các bộ số cũng vậy. **Đi từ trái sang phải đến chỗ đầu tiên mà hai bộ số khác nhau. Bộ nào có số nhỏ hơn ở chỗ ấy thì là bộ nhỏ hơn, phía sau có gì cũng mặc.** Cách so sánh này gọi là **thứ tự từ điển**.
 

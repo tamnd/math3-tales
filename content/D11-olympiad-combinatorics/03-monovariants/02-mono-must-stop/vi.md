@@ -77,7 +77,7 @@ Hãy nhìn dòng của cú nhảy thứ tư. C đã về đúng cái bát lúc �
 
 Con số $f$ là một **nửa bất biến**: một con số tính cho cả hai bát, và ở đây chỉ giảm, dù viên nào nhảy đúng luật. Nhưng một thứ chỉ giảm thì có nhất định phải dừng không?
 
-Ở đây thì có, nhờ hai lý do gộp lại. $f$ là số nguyên, và $f$ không thể xuống dưới $0$, vì chẳng ai có ít hơn số $0$ mối bất hòa. Từ $8$, một số nguyên chỉ bước xuống được nhiều nhất tám lần. Vậy với cách bày lúc đầu này, bác Corbren sẽ thấy nhiều nhất tám cú nhảy, viên nào đi trước cũng thế. Hôm nay có năm.
+Ở đây thì có, nhờ hai lý do gộp lại. $f$ là số nguyên, và $f$ không thể xuống dưới $0$, vì chẳng ai đếm được một số cặp âm. Từ $8$, một số nguyên chỉ bước xuống được nhiều nhất tám lần. Vậy với cách bày lúc đầu này, bác Corbren sẽ thấy nhiều nhất tám cú nhảy, viên nào đi trước cũng thế. Hôm nay có năm.
 
 Lý do ấy dùng được cả ở những nơi chẳng có viên bi nào:
 
