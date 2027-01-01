@@ -23,13 +23,13 @@ Vù! Sợi dây chạy tuột đi. Cả đội mũ nhọn ngã phịch xuống c
 
 Oliver đếm. Bên trái sáu, bên phải bốn. Đã hơn, cậu nghĩ, thì phải cộng vào.
 
-"Hơn mười người!" cậu nói.
+"Hơn nhau mười người!" cậu nói.
 
 Ai cũng ngó quanh tìm mười người ấy. Một đội có sáu người, làm sao hơn đội kia được mười người? Vậy mười người là những ai?
 
 Là tất cả mọi người trên bãi cỏ, mũ nhọn với mũ dẹt cộng lại.
 
-"À," Oliver nói, "thế thì mười là chuyện khác rồi."
+"À, mười là đếm tất cả mọi người," Oliver nói. "Cậu có hỏi thế đâu."
 
 Trước khi kéo lại, hai đội bắt tay nhau cho phải phép. Mỗi bạn mũ nhọn tìm một bạn mũ dẹt rồi nắm lấy tay bạn ấy.
 
@@ -39,7 +39,7 @@ Trước khi kéo lại, hai đội bắt tay nhau cho phải phép. Mỗi bạn
 
 Có bạn mũ nhọn đành tự bắt tay mình cho đỡ buồn. Lại có bạn chìa tay ra bắt tay với gió.
 
-"Hơn hai người!" Oliver reo lên. "Tớ nhìn thấy họ rồi!"
+"Hơn nhau hai người thôi!" Oliver reo lên. "Tớ nhìn thấy họ rồi!"
 
 Chẳng ai bỏ về cả. Sáu người vẫn đây, bốn người vẫn đây. Vậy mà sáu hơn bốn đúng hai người.
 
@@ -52,7 +52,7 @@ Chẳng ai bỏ về cả. Sáu người vẫn đây, bốn người vẫn đây
 | Tay nắm lấy tay.
 | Bốn cặp đứng đây,
 | Còn hai bạn lẻ.
-| Hai tay giơ nhẹ,
+| Giơ tay lên nhé,
 | Chẳng có ai cầm.
 | Em đếm chớ nhầm,
 | Chẳng ai về cả!
@@ -68,46 +68,48 @@ Lần này tay nào cũng gặp một bàn tay khác. Tưng!
 
 ![Lần này sợi dây sẽ chạy đi đâu?](figs/05-vi.svg)
 
-Hai đội kéo rung cả mũ. Dải ruy băng vẫn nằm ngay trên vạch trắng, chẳng nhích đi đâu. Chú Farlo kéo đàn hết một bài. Rồi chú kéo lại bài ấy, chậm hơn một chút.
+Hai đội kéo đến rung cả mũ. Dải ruy băng vẫn nằm ngay trên vạch trắng, chẳng nhích đi đâu. Chú Farlo kéo đàn hết một bài. Rồi chú kéo lại bài ấy, chậm hơn một chút.
 
 ![Ai thích sợi dây này nhỉ?](figs/06-vi.svg)
 
-Một con chim sẻ bay tới. Chim đậu ngay giữa dây, nghiêng đầu sang một bên, rồi ngủ khì.
+Một con chim sẻ bay tới. Chim đậu ngay trên dải ruy băng vàng, nghiêng đầu sang một bên, rồi ngủ khì.
 
 ## Đến lượt em
 
 Thìa đấu với nĩa nào! Em xếp sáu chiếc thìa thành một hàng. Đó là đội mũ nhọn. Lấy bốn chiếc nĩa làm đội mũ dẹt.
 
-![Trước mặt những chiếc nào còn trống?](figs/07-vi.svg)
+![Chiếc thìa nào chưa có nĩa?](figs/07-vi.svg)
 
 1. Em cho mỗi chiếc thìa một chiếc nĩa, xếp một với một, đến khi hết nĩa.
 2. Hỏi: "Thìa nào không có nĩa?" Đếm những chiếc thìa ấy. Thìa nhiều hơn nĩa bấy nhiêu chiếc.
-3. Bây giờ em làm cho hai hàng dài bằng nhau. Có hai cách đấy. Em tìm được cả hai không?
+3. Bây giờ em làm cho hai hàng dài bằng nhau. Em tìm được mấy cách?
 4. Chơi với người lớn. Mỗi người nhắm mắt bốc mấy chiếc kẹp phơi quần áo trong giỏ ra. Xếp hai hàng cạnh nhau. Ai có nhiều hơn, nhiều hơn mấy chiếc?
 
 Em nhìn vào cuối hàng dài hơn. Điều em muốn biết nằm ở đấy.
 
 ## Bí mật toán học
 
-> Xếp một với một. Những ai còn lẻ cho em biết bên này nhiều hơn bên kia bao nhiêu.
+> Xếp một với một. Đếm những ai còn lẻ, em biết bên này hơn bên kia mấy người.
 
-Ta cũng viết bằng dấu trừ: $6 - 4 = 2$. Mũ nhọn **nhiều hơn** mũ dẹt 2 bạn, mũ dẹt **ít hơn** mũ nhọn 2 bạn. Chẳng ai đi đâu cả.
+Ta cũng viết bằng dấu trừ, mà chẳng ai phải bỏ về. Trong sáu bạn, em bớt đi bốn bạn đã có đôi. Còn hai bạn: $6 - 4 = 2$. Số 2 cũng là **hiệu**. Mũ nhọn **nhiều hơn** mũ dẹt 2 bạn, mũ dẹt **ít hơn** mũ nhọn 2 bạn.
 
 ## Thử nghĩ xem
 
 1. Có bảy bạn nhỏ mà chỉ có bốn chiếc ghế. Bạn nào cũng muốn ngồi. Mấy bạn phải đứng?
 2. Trên bàn có tám cái cốc và năm cái đĩa lót. Đĩa lót có đủ không? Thiếu mấy cái, sao em biết?
-3. Oliver có chín vỏ sò, nhiều hơn Alice hai vỏ. Alice có mấy vỏ sò? Cẩn thận nhé: ở đây cứ thấy chữ "nhiều hơn" là cộng vào à?
+3. Oliver có chín vỏ sò, nhiều hơn Alice hai vỏ. Em xếp chín chiếc thìa cho Oliver, rồi cho mỗi chiếc một chiếc nĩa, chỉ chừa lại hai chiếc. Alice có mấy vỏ sò? Có chữ "nhiều hơn" thì có phải cộng không?
 
 ::: {.answers}
 **Trả lời.** 1. Ba bạn, vì $7 - 4 = 3$. 2. Không đủ. Đặt mỗi đĩa lót một cốc thì còn ba cốc không có đĩa: $8 - 5 = 3$. 3. Bảy vỏ. Alice có ít hơn Oliver nên ở đây phải trừ: $9 - 2 = 7$. Bảy với hai lại là chín.
+
+**Thìa và nĩa.** Có ba cách. Em thêm hai chiếc nĩa, hoặc bớt hai chiếc thìa. Hoặc cho một chiếc thìa sang hàng nĩa, thế là mỗi bên có năm.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Bé quen dấu trừ qua những chuyện có ai đó đi mất. Ở đây không ai đi cả. Hai nhóm đứng cạnh nhau, phần không ghép được đôi chính là phần nhiều hơn. Hai chuyện dùng cùng những con số, nhưng nhìn thì khác hẳn, nên hãy để bé bày cả hai ra bàn.
+**Ý chính.** Bé quen dấu trừ qua những chuyện có ai đó đi mất. Ở đây không ai đi cả. Hai nhóm đứng cạnh nhau, phần không ghép được đôi chính là phần nhiều hơn. Vẫn dùng được dấu trừ, vì ta bớt đi tất cả những ai đã có đôi. Hai chuyện dùng cùng những con số, nhưng nhìn thì khác hẳn, nên hãy để bé bày cả hai ra bàn.
 
-**Khi bé nhầm.** Có bé nghe chữ "hơn" là cộng ngay. Khi ấy đừng giảng nghĩa của chữ. Hãy xếp hai hàng cạnh nhau rồi hỏi: "Ai không có bạn?" Có bé lại trả lời là sáu, tức là số lớn hơn. Bé đã nói đúng bên nào nhiều hơn rồi. Hãy hỏi thêm một câu: nhiều hơn mấy?
+**Khi bé nhầm.** Có khi bé nghe chữ "hơn" là cộng ngay. Khi ấy đừng giảng nghĩa của chữ. Hãy xếp hai hàng cạnh nhau rồi hỏi: "Ai không có bạn?" Cũng có khi bé trả lời là sáu, tức là số lớn hơn. Bé đã nói đúng bên nào nhiều hơn rồi. Hãy hỏi thêm một câu: nhiều hơn mấy?
 
 **Ngày mai.** Dọn cơm, hãy cố ý đặt thiếu vài đôi đũa. Hỏi bé còn thiếu mấy đôi, rồi mới đi lấy thêm.
 
