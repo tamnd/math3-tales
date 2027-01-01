@@ -5,7 +5,7 @@ from math import cos, radians, sin
 from pathlib import Path
 
 import yaml
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, paw, person, suitcase
+from kit import BLUE, GOLD, GREEN, HULL, INK, PAPER, RED, WOOD, arrow, boat, cat, line, paw, person, suitcase
 
 ROOT = Path(__file__).resolve().parent.parent
 W, H = 1200, 1800

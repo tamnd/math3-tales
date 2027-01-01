@@ -86,3 +86,4 @@ a{color:var(--accent)}
 .index li{margin:.3rem 0}
 math[display=block],table{max-width:100%;overflow-x:auto}
 @media (max-width:640px){table{display:block;width:max-content;font-size:.82rem}th,td{padding-left:.3rem;padding-right:.3rem}}
+@media (max-width:640px){body.elementary .verse{padding-inline:1rem}body.elementary .verse .line-block{font-size:min(1em,4.2vw)}}
