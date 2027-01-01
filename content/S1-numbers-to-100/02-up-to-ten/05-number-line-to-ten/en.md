@@ -7,13 +7,13 @@ by: "Two fishes under the jetty"
 
 Under the jetty hang two strings.
 
-On one of them hangs lunch. Professor Abel has tied it there, so that the gulls do not get it. He has also made himself a note. "Four jumps from the shore," says the note. It does not say anything about a second string.
+On one of them hangs lunch. Professor Abel has let it down into the water, where no gull can get it. He has also made himself a note. "Start on the first post at the shore. Then four jumps," says the note. It does not say anything about a second string.
 
-The professor cannot go himself. Something has just pulled at his line, or perhaps it was the wind. So he lends the note to Oliver and Alice.
+The professor cannot go himself. Something has just pulled at his line, or perhaps it was the wind. So he lends the note to Oliver and Alice, and he keeps an eye on them from the end of the jetty.
 
-![Which string is the right one? Jump with your finger.](figs/01-en.svg)
+![Which string is the right one? Put your finger on the first post, at the shore. Then jump.](figs/01-en.svg)
 
-Oliver goes first, for he is the hungry one. He puts both feet on the post at the shore.
+Oliver goes first, for he is the hungry one. He puts both feet on the first post.
 
 "One!" he says.
 
@@ -41,38 +41,44 @@ Now she bends her knees. She flies. Only when she has landed does she say a numb
 
 Alice is in no hurry. Two. Three. Each time she waits until both shoes are on the wood.
 
-And there she stands beside the other string! It is light, and it does not drip. On it hangs a red tin, and in the tin lies a sandwich with cheese.
+The wet string is right here, but she has one jump left. Four!
+
+And there she stands beside the other string. Up comes a red tin. It is wet outside, and it is shut so tightly that not one drop has got in. In the tin lies a sandwich with cheese.
+
+"But I said four too," says Oliver.
+
+![Oliver goes above, and Alice goes below. Look at the first post. What is different?](figs/06-en.svg)
 
 Oliver said his "one" too early. His feet had not done anything yet.
 
 *Count the jumps and not the posts.*
 
-He runs back to the shore and tries it again. *No jump yet: that is zero.* He whispers it, so that his feet do not start too soon. This time he lands beside the cheese.
+He runs back to the shore and tries it again. *No jump yet: that is zero.* He whispers it, so that his feet do not start too soon. This time he lands beside Alice and the cheese.
 
-In the afternoon they write a number on each post, so that nobody has to eat a newspaper. At the shore stands the 0.
+In the afternoon they write a number on each post, so that nobody pulls up the news again. The post at the shore gets the 0.
 
-![Put your finger on the 6. Make one jump towards the shore. Where are you?](figs/06-en.svg)
+![Put your finger on the 6. Make one jump towards the shore. Where are you?](figs/07-en.svg)
 
-To the left of the 0 nobody jumps. There is only mud.
+Behind the 0 nobody jumps. There is no post there, only grass.
 
 ::: {.verse}
-**Off I Go**
+**Both Feet Land**
 
-| On the shore my shoes stand still:
-| zero, for I wait until
-| off I go, and that is one,
-| two and three, and nearly done.
-| Four! I land with both my feet
-| where there's something good to eat.
+| On the shore my feet stand still.
+| Zero is my number, till
+| up I go. The jump is done:
+| both feet land, and that is one.
+| Two and three, and just one more:
+| here's my lunch, and here is four.
 :::
 
 The professor takes one bite of his sandwich. Then he asks if anybody has seen his newspaper.
 
 ## Now you
 
-Take eight shoes. Put them in a line on the floor, and begin at the door. From one shoe to the next it is always one small jump. Keep the floor free beside them.
+Take eight shoes. Put them in a line on the floor, and begin at the door. From one shoe to the next it is always one small jump. Keep the floor free beside them. Jump with bare feet, for socks slip.
 
-![Which shoe is the 0?](figs/07-en.svg)
+![Which shoe is the 0?](figs/08-en.svg)
 
 1. Close your eyes. A grown-up hides a spoon in one of the shoes, not in the one at the door. Then you hear how many jumps it is from the door.
 2. Stand beside the shoe at the door. What do you say there?
@@ -84,7 +90,7 @@ Then you hide the spoon, and the grown-up jumps. Listen well to what he or she s
 
 > Each number on the jetty says how many jumps it is from the 0. All the jumps are equally long.
 
-One jump away from the shore is one more, and one jump back is one less. A line with such numbers is called a **number line**.
+If some jumps were long and some were short, the note would be of no use: four jumps would end in a new place each time. One jump away from the shore is one more, and one jump back is one less. A line with such numbers is called a **number line**.
 
 ## Think about it
 
@@ -93,16 +99,18 @@ One jump away from the shore is one more, and one jump back is one less. A line 
 3. You stand on the 0 and make zero jumps. Where are you, and how tired are you?
 
 ::: {.answers}
-**Answers.** 1. On the 8, and on the 6. 2. On the 5, and he has made five jumps. His first word was no jump. 3. On the 0, and not at all tired. It is a good way to wait for lunch.
+**Answers.** *The pictures.* The right string is the one farther from the shore. On the first post Oliver begins with 1, and Alice begins with 0. From the 6 you jump back to the 5. The shoe at the door is the 0.
+
+*The questions.* 1. On the 8, and on the 6. 2. On the 5, and he has made five jumps. When he said "one", he had not jumped yet. 3. On the 0, and not at all tired. It is a good way to wait for lunch.
 :::
 
 ## For the grown-up
 
 **The idea.** On a number line a number is a distance from the 0. That is why the start has the number 0 and not the number 1. Rulers, scales and thermometers work in the same way. Later a child will add and take away with jumps on this line.
 
-**If it goes wrong.** Most children say "one" at the start, and then they always end one post too early. Do not correct the number. Stand on the 0 together and ask: "How many times have we jumped up to now?" It also helps to clap with each landing.
+**If it goes wrong.** Your child may say "one" at the start, as Oliver does, and then end one post too early. Do not correct the number. Stand on the 0 together and ask: "How many times have we jumped up to now?" It also helps to clap with each landing. The game belongs on the floor. On a real jetty, hold your child's hand.
 
-**Tomorrow.** In the lift or on the stairs, ask before you start: "How many floors have we gone?" Say zero together. Then count each floor only when you have arrived.
+**Tomorrow.** In the lift or on the stairs, ask before you start: "How many floors have we gone?" Say zero together. Then count a floor only when you have arrived there. Count the floors that you have gone, and do not read the number on the button: in many houses the lowest floor is already called 1.
 
 ## History notes
 

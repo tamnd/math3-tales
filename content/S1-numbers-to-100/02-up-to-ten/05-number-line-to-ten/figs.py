@@ -11,8 +11,10 @@ LUNCH = NOTE                                                                    
 PAPER = NOTE - 1                                                                   # Oliver says "one" before the first jump, so he makes one jump less
 STRINGS = [PAPER, LUNCH]
 SHOES = 8
+SAID, COUNTED = [1, 2, 3, 4], [0, 1, 2, 3, 4]                                      # what is said at the posts: by Oliver, and by Alice (the 0 in her head)
 
 assert STRINGS == [3, 4] and LUNCH - PAPER == 1
+assert (len(SAID) - 1, len(COUNTED) - 1) == (PAPER, LUNCH) and SAID[-1] == COUNTED[-1] == NOTE
 assert sum(1 for said in range(2, NOTE + 1)) == PAPER                              # he says 2, 3 and 4 in the air
 assert SHOES not in (LAST + 1, NOTE, PAPER, len(STRINGS))
 
@@ -52,11 +54,22 @@ def shoe(x, y, colour, k=1.0):
             '<path d="M-6 -32 l9 -5 M0 -24 l9 -5" stroke="#fff" stroke-width="3"/><path d="M-28 -42 Q-16 -36 -4 -42 Q-16 -47 -28 -42 Z" fill="#4a3a2c"/></g>')
 
 
+def paper(x, y):
+    """The wet newspaper, small, on its string."""
+    return (f'<g transform="translate({x} {y})" stroke="{INK}" stroke-width="2" stroke-linejoin="round"><path d="M-20 0 H20 V46 L10 46 L5 36 L-3 46 H-20 Z" fill="#f3efe2"/>'
+            '<path d="M-13 9 H13" stroke="#8d8a80" stroke-width="5"/><path d="M-13 19 H13 M-13 27 H13 M-13 35 H-2" stroke="#a7a294" stroke-width="3"/></g>')
+
+
+def tin(x, y):
+    """The red tin with the lunch, shut tightly."""
+    return (f'<g transform="translate({x} {y})" stroke="{INK}" stroke-width="2"><rect x="-27" y="0" width="54" height="36" rx="7" fill="#cf4a3c"/><path d="M-27 12 H27"/><rect x="-6" y="7" width="12" height="11" rx="2" fill="#edc03e"/></g>')
+
+
 TEXT = {
     'en': dict(one='One!', strings='A jetty from the side, with the shore at the left and two strings that hang into the water', says='Oliver stands on the first post at the shore, and he says: One!', paper='On the string hangs a wet newspaper, and two fishes look at it',
-               same='Alice stands on the first post at the shore', lands='Alice has jumped from the first post to the next one', numbers='The jetty with a number on each post', shoes='A row of shoes, and the first one stands at the door'),
+               same='Alice stands on the first post at the shore', lands='Alice has jumped from the first post to the next one', both='The jetty twice: above, Oliver says one on the first post and lands on the fourth post, beside the newspaper; below, Alice begins with zero on the first post and lands on the fifth post, beside the red tin', numbers='The jetty with a number on each post', shoes='A row of shoes, and the first one stands at the door'),
     'vi': dict(one='Một!', strings='Cầu tàu nhìn ngang, bờ ở bên trái, có hai sợi dây thả xuống nước', says='Oliver đứng trên chiếc cọc đầu tiên ở bờ và nói: Một!', paper='Đầu dây treo một tờ báo ướt, hai con cá đang nhìn',
-               same='Alice đứng trên chiếc cọc đầu tiên ở bờ', lands='Alice vừa nhảy từ chiếc cọc đầu tiên sang cọc bên cạnh', numbers='Cầu tàu, cọc nào cũng có số', shoes='Một dãy giày, chiếc đầu tiên đặt cạnh cửa'),
+               same='Alice đứng trên chiếc cọc đầu tiên ở bờ', lands='Alice vừa nhảy từ chiếc cọc đầu tiên sang cọc bên cạnh', both='Cầu tàu vẽ hai lần: hàng trên, Oliver nói một ở cọc đầu tiên và dừng ở cọc thứ tư, cạnh tờ báo; hàng dưới, Alice bắt đầu từ số 0 và dừng ở cọc thứ năm, cạnh hộp đỏ', numbers='Cầu tàu, cọc nào cũng có số', shoes='Một dãy giày, chiếc đầu tiên đặt cạnh cửa'),
 }
 
 
@@ -122,16 +135,37 @@ def draw(lang, t, num):
     s.text(at(0) + 34, 182, '1', size=32, bold=True)
     s.save('05', lang, t['lands'])
 
-    # 6: the numbers
+    # 6: above the way of Oliver, below the way of Alice, and over each post what is said there
+    s = Sheet(700, 560)
+    for top, who, end, words in ((0, 'oliver', PAPER, SAID), (280, 'alice', LUNCH, COUNTED)):
+        y = top + 176
+        s.rect(0, top, 700, 280, '#dff0f4')
+        s.rect(0, y - 40, 700, 280 - (y - 40 - top), '#9dcbd8')
+        waves(s, [(330, y - 26), (40, y + 92), (618, y + 84)])
+        at = jetty(s, 90, y, 118, 5, labels=False)
+        for n, thing in zip(STRINGS, (paper, tin), strict=True):
+            s.line(at(n), y + 6, at(n), y + 44, '#cf4a3c', 3)
+            s.add(thing(at(n), y + 44))
+        for n in range(end):
+            jump(s, at(n) + 4, at(n + 1) - 6 - 18 * (n + 1 == end), y - 16, 36)
+        s.add(kit.person(who, at(end) + 4, y - 14, .74, 1, -50))
+        for n, word in enumerate(words):
+            px = at(n) + (4 if n == end else 0)
+            s.rect(px - 20, top + 14, 40, 42, CREAM, RUST, 2.4, r=8)
+            s.text(px, top + 45, str(word), size=30, bold=True)
+    s.line(0, 280, 700, 280, '#fff', 6)
+    s.save('06', lang, t['both'])
+
+    # 7: the numbers
     s = Sheet(700, 360)
     coast(s, 230)
     at = jetty(s, 50, 230, 58, LAST, size=25)
-    s.add(kit.person('oliver', at(1) + 10, 230, 1.0, 1, 20), kit.person('alice', at(3) - 4, 230, 1.05, 1, 10), bucket(at(9), 230, .8), kit.person('abel', at(10), 230, 1.05, -1, -8))
-    s.rect(at(3) + 34, 158, 30, 20, '#cf4a3c', INK, 1.8, r=4)
-    s.line(at(3) + 34, 165, at(3) + 64, 165, INK, 1.4)
-    s.save('06', lang, t['numbers'])
+    s.add(kit.person('oliver', at(1) + 10, 230, 1.0, 1, 20), kit.person('alice', at(4) - 4, 230, 1.05, 1, 10), bucket(at(9), 230, .8), kit.person('abel', at(10), 230, 1.05, -1, -8))
+    s.rect(at(4) + 34, 158, 30, 20, '#cf4a3c', INK, 1.8, r=4)
+    s.line(at(4) + 34, 165, at(4) + 64, 165, INK, 1.4)
+    s.save('07', lang, t['numbers'])
 
-    # 7: now you
+    # 8: now you
     s = Sheet(700, 300)
     s.rect(0, 0, 700, 300, '#fbf3e2')
     s.rect(0, 200, 700, 100, '#dcb98a')
@@ -144,7 +178,7 @@ def draw(lang, t, num):
     s.dot(56, 112, '#edc03e', 5)
     for i in range(SHOES):
         s.add(shoe(58 + 82 * i, 262, ('#cf4a3c', '#3f78b5', '#5f8f5b', '#8161ab')[i // 2], .96))
-    s.save('07', lang, t['shoes'])
+    s.save('08', lang, t['shoes'])
 
 
 both(draw, TEXT)
