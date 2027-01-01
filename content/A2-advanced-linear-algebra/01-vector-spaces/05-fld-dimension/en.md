@@ -7,19 +7,19 @@ by: "Forsolk, about his door"
 
 Three lamps hung in the passage behind the store, and none of them had a switch of its own. The man who had put them up had only left three empty hooks. On each hook one could hang a cord, and each cord could be tied to as many lamps as one liked. Whoever pulled a cord changed all lamps on it: what was dark lit up, and what was lit went dark.
 
-On the door to the passage stood a large 3. "For the lamps," said Oliver. Forsolk shook his head. That number was older than the lamps, and it had also been right when only candles stood there. The other doors had numbers too, an 8 and an "endless", and until today nobody had asked what was being counted.
+On the door to the passage stood a large 3. "For the lamps," said Oliver. Forsolk shook his head. If one wired a fourth lamp so that it always did the same as lamp 1, he said, there would be four lamps, and the number on the door would still be 3. On the other doors stood an 8 and the word "endless", and until today nobody had asked what was being counted.
 
 Oliver took over the cords. He tied the first one to lamps 1 and 2, the second one to lamps 2 and 3, and the third one to lamps 1 and 3. In this way each lamp hung on two cords, he explained, which made it twice as safe. Then he wanted to light lamp 1 alone, to read his newspaper under it.
 
 ![Figure 1. Three lamps, three cords, and each cord changes two lamps. The cat has pulled the one on the left.](figs/01-en.svg)
 
-He pulled for a quarter of an hour. Two lamps he got at any time. One lamp he never got. Was he pulling in the wrong sequence, or can it not be done with these cords?
+He pulled for a quarter of an hour. Often two lamps were lit, sometimes none, and never lamp 1 alone. Was he pulling in the wrong sequence, or can it not be done with these cords?
 
 ## Two pulls are none
 
 Alice wrote a lit lamp as 1 and a dark one as 0. So "only lamp 1" is $(1,0,0)$, and with three lamps there are $2\cdot2\cdot2=8$ settings. A cord is such a list too: Oliver's first one is $(1,1,0)$. To pull it means to add its list, place by place, on the clock with two hours. There $1+1=0$: a lit lamp that is changed goes dark.
 
-So the settings are the vectors of $\mathbb F_2^3$, and Oliver's question is one from tale 1.3. Which vectors can be mixed from the three cords? The amounts may only be 0 or 1, for two pulls at the same cord cancel each other. The sequence does not matter either, since sums do not depend on it. Therefore there are only 8 ways to pull, and one can try them all.
+So the settings are the vectors of $\mathbb F_2^3$, the lists of three numbers from the clock with two hours, and Oliver's question is one from tale 1.3. Which vectors can be mixed from the three cords? The amounts may only be 0 or 1, for two pulls at the same cord cancel each other. The sequence does not matter either, since sums do not depend on it. Therefore there are only 8 ways to pull, and one can try them all.
 
 | Pull | Lamps that are lit |
 |---|---|
@@ -32,7 +32,7 @@ Four settings of eight, and each of them in two ways. The third cord is no help 
 
 ![Figure 2. Oliver's cords reach four of the eight settings, those with an even number of lit lamps. The cat may pull as long as she likes.](figs/02-en.svg)
 
-Oddly enough, with usual numbers the same three lists would be a basis. There one gets $(1,0,0)$ as half of $(1,1,0)-(0,1,1)+(1,0,1)$. But on the clock with two hours there is no half, because $2=0$. The field decides again.
+With usual numbers the same three lists would be a basis. There one gets $(1,0,0)$ as half of $(1,1,0)-(0,1,1)+(1,0,1)$, and the two other lamps in the same way, with the minus at another list. But on the clock with two hours there is no half, because $2=0$. The field decides again.
 
 ::: {.verse}
 **Three Cords**
@@ -54,43 +54,43 @@ Alice tied new cords: the first to lamp 1, the second to lamps 1 and 2, and the 
 
 ![Figure 3. Alice's cords (1, 0, 0), (1, 1, 0) and (1, 1, 1) reach all eight settings, each in one way only.](figs/03-en.svg)
 
-She wondered whether two cords would have been enough, if one was clever about it. No: with two cords there are $2\cdot2=4$ ways to pull, and so at most 4 settings. And four cords? There are 16 ways to pull and only 8 settings, so some setting comes out in two ways, and the cords are not independent. With $k$ cords that are a basis, each setting has exactly one way to pull, and therefore
+She wondered whether two cords would have been enough, if one was clever about it. No: with two cords there are $2\cdot2=4$ ways to pull, and so at most 4 settings. And four cords? There are 16 ways to pull and only 8 settings, so some setting comes out in two ways, and the cords are not independent. The reason is a count of free choices. A setting is three of them, lit or dark for each of three lamps. If $k$ cords are a basis, each setting comes from exactly one way to pull, and a way to pull is $k$ free choices, pulled or not for each cord. So there are as many ways to pull as settings:
 
 $$2^k=8,\qquad k=3.$$
 
-Whoever ties cords in this passage may tie them as he pleases. If they are a basis, there are three of them. *This* is the number on the door. It does not count lamps, and it does not count things on the shelf, of which there are 8. It counts the members of a basis, and it does not ask which basis. It is called the **dimension** of the space, written $\dim V$.
+Whoever ties cords in this passage may tie them as he pleases. If they are a basis, there are three of them. *This* is the number on the door: the number of members of a basis, the same for every basis. The fourth lamp that copies lamp 1 brings no free choice, so the number stays 3. It is called the **dimension** of the space, written $\dim V$.
 
-Over the fractions one cannot count like this, because each shelf except $\{\mathbf 0\}$ has endlessly many things on it. There one swaps. Let a family of $n$ old jars reach everything, and let somebody have new jars that are independent. Mix the first new jar from the old ones. Some old jar occurs in it with an amount that is not 0. Divide by this amount, and this old jar can be mixed from the new one and the remaining old ones. So it may go, and the new one takes its place, and still everything can be reached.
+Over the fractions one cannot count like this, because each shelf except $\{\mathbf 0\}$ has endlessly many things on it. There one swaps jars. Let a family of $n$ old jars reach everything, and let somebody have new jars that are independent. Mix the first new jar from the old ones. Some old jar occurs in it with an amount that is not 0. Divide by this amount, and this old jar can be mixed from the new one and the remaining old ones. So it may go, and the new one takes its place, and still everything can be reached.
 
 ![Figure 4. Each new jar sends away one old jar, and after each swap the row still reaches everything.](figs/04-en.svg)
 
-Go on in this way. For each new jar there is an old one that must go, since the new jars alone cannot be mixed from one another. So there are at most as many new jars as old ones. If both families are bases, the same holds the other way round, and the numbers are equal. The only tool was the division by a number that is not 0, and so this works over each field.
+Go on in this way. Mix the next new jar from the row as it stands now. At least one old jar must occur in it, because it cannot be mixed from the other new jars alone. So this old jar may go. For each new jar one old jar goes, and there are at most as many new jars as old ones. If both families are bases, the same holds the other way round, and the numbers are equal. The only tool was the division by a number that is not 0, and so this works over each field.
 
-And behind the doors with "endless"? There too, any two bases have the same size, in the sense of Volume F1: one can pair their members off. We take it on trust here, and the proof is in Section 1.5 of the handbook. But "endless" is not one size. The jars for the recipes can be numbered 1, 2, 3 and so on. The jars for the endless lists cannot, as Oliver found out. Forsolk sighed, took down the second sign and wrote on it: *even more endless*.
+And behind the door with "endless"? There too, any two bases of a space have the same number of members, in the sense of Volume F1: one can pair their members off. We take it on trust here. But there are different sizes of "endless". The jars for the recipes can be numbered 1, 2, 3 and so on. The jars for the endless lists cannot, as tale 1.3 has shown for fractions as amounts. Forsolk sighed, and under the word on the door he wrote: *one shelf even more so*.
 
 | Shelf | One basis | Dimension |
 |---|---|---|
 | Settings of the three lamps | $(1,0,0),(1,1,0),(1,1,1)$ | 3 |
 | Settings of Number Eight | one dial on 1, the others on 0 | 8 |
 | Recipes with powers up to $x^3$ | $1,x,x^2,x^3$ | 4 |
-| All recipes | $1,x,x^2,\dots$ | endless, can be numbered |
-| All endless lists over the fractions | exists | endless, cannot be numbered |
+| All recipes | $1,x,x^2,\dots$ | endless, the jars can be numbered |
+| All endless lists over the fractions | exists, not written down | endless, the jars cannot be numbered |
 
 ## A space that fits on a card
 
-A space with 8 points is small enough to know every one of its corners. What does a line through $\mathbf 0$ look like in it? The multiples of $v$ are $0v$ and $1v$, and that is all. So a line consists of $\mathbf 0$ and one other point, and there are 7 lines. A plane is made from two different points $u$ and $v$ besides $\mathbf 0$. It has the four points $\mathbf 0$, $u$, $v$ and $u+v$.
+A space with 8 points is so small that one can draw all of it. What does a line through $\mathbf 0$ look like in it? The multiples of $v$ are $0v$ and $1v$, and that is all. So a line consists of $\mathbf 0$ and one other point, and there are 7 lines. A plane is made from two different points $u$ and $v$ besides $\mathbf 0$. It has the four points $\mathbf 0$, $u$, $v$ and $u+v$.
 
-How many planes? For $u$ there are 7 choices and for $v$ then 6. But each plane has been counted several times, for among its three points there are $3\cdot2=6$ such choices. So there are $42:6=7$ planes. Seven lines and seven planes! One can draw this. Leave out $\mathbf 0$, make a dot for each of the seven lines and a stroke for each of the seven planes.
+How many planes? For $u$ there are 7 choices and for $v$ then 6. But each plane has been counted several times, for among its three points there are $3\cdot2=6$ such choices. So there are $42:6=7$ planes. Seven lines and seven planes! For the picture leave out $\mathbf 0$, make a dot for each of the seven lines and a stroke for each of the seven planes.
 
 ![Figure 5. The seven settings other than 000. Three dots lie on one stroke if their sum is 000. The seventh stroke is the circle. Oliver's cords 110, 011 and 101 lie on the circle.](figs/05-en.svg)
 
-Now one sees at once which cords are of any use: three dots that do **not** lie on one stroke. There are 35 ways to choose three dots of seven, and 7 of them are strokes, so 28 choices of cords are good. Oliver had met one of the seven bad ones.
+Now one sees at once which three cords are a basis: three dots that do **not** lie on one stroke. For on this clock a cord is pulled or not. One cord alone does not give $\mathbf 0$, and two different cords do not cancel. So three different cords can only give $\mathbf 0$ if all three are pulled and their sum is 000, and then they lie on one stroke. There are 35 ways to choose three dots of seven, and 7 of them are strokes, so 28 choices of cords are good. Oliver had met one of the seven bad ones.
 
-The picture is also a card game. Make a card from each stroke and draw on it the three things that belong to its dots. Any two cards then have exactly one thing in common.
+The picture is also a card game. Choose a sign for each dot, make a card from each stroke, and draw on it the signs of its three dots. Any two cards then have exactly one sign in common.
 
-![Figure 6. The seven strokes as cards. Take any two of them: one sign is on both, and only one.](figs/06-en.svg)
+![Figure 6. The signs of the seven dots, and the seven strokes as cards. Take any two cards: one sign is on both, and only one.](figs/06-en.svg)
 
-The reason is a matter of dimension. Two different planes in a space of dimension 3 meet in a space of dimension $2+2-3=1$, that is, in one line, and a line is one dot here. (The rule about the 2, the 2 and the 3 is from A1, and its proof there holds over each field.) In toy shops there is a well-known game with eight signs on each card, where one has to shout out the common sign of two cards. It follows the same plan, but on the clock with seven hours. There are $7^3-1=342$ points besides $\mathbf 0$, each line has 6 of them, and $342:6=57$. So 57 signs and 57 cards are possible.
+The reason is a matter of dimension. Two different planes in a space of dimension 3 meet in a space of dimension $2+2-3=1$, that is, in one line, and a line is one dot here. (The rule about the 2, the 2 and the 3 is from A1, and its proof there holds over each field.)
 
 ## The road so far
 
@@ -104,10 +104,10 @@ The reason is a matter of dimension. Two different planes in a space of dimensio
 | But count them up in both the rows:
 |     The number is the same.
 |
-| It is not painted on a jar,
-|     No single one is three.
-| It hangs outside, where door plates are,
-|     For all who come to see.
+| It is not written on a jar,
+|     But on the door outside.
+| It tells how many jars there are,
+|     Whoever may decide.
 :::
 
 Oliver read his newspaper under lamp 1 after all, with Alice's cords. The cat pulled the third one, and he read on under lamps 2 and 3. One door further on, something was humming. Behind it stood machines on a shelf, but the plate on the door was empty. Forsolk did not know which number belonged there. He was not even sure that machines may be added at all.
@@ -134,7 +134,7 @@ How to read the signs: the small $F$ in $\dim_F V$ names the numbers that may be
 |---|---|---|
 | Lamps and cords | Two pulls are none | To calculate in $\mathbb F_2^3$ with one's hands |
 | Exchange | One jar in, one jar out | To compare two families over any field |
-| Dimension | The number on the door | The size of a space, whichever basis one takes |
+| Dimension | The number on the door | How many amounts describe a vector, whichever basis one takes |
 | $q^n$ | 8 settings of three lamps | To count the points of a space over a finite field |
 | Seven dots, seven strokes | Cards with one common sign | All of $\mathbb F_2^3$ at one glance |
 

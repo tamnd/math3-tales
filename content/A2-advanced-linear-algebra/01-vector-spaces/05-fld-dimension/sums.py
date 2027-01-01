@@ -67,7 +67,8 @@ if __name__ == '__main__':
     assert set(a) == set(SETTINGS) and all(len(w) == 1 for w in a.values())
     assert a[0, 1, 0] == [(1, 1, 0)] and a[0, 0, 1] == [(0, 1, 1)]
     half = Fraction(1, 2)
-    assert tuple(half * (x - y + z) for x, y, z in zip(*OLIVER, strict=True)) == (1, 0, 0)
+    for signs, lamp in (((1, -1, 1), (1, 0, 0)), ((1, 1, -1), (0, 1, 0)), ((-1, 1, 1), (0, 0, 1))):
+        assert tuple(half * sum(s * a for s, a in zip(signs, c, strict=True)) for c in zip(*OLIVER, strict=True)) == lamp
     ps = planes()
     assert len(ps) == 7 == 7 * 6 // 6 and tuple(sorted(OLIVER)) in ps and len(DOTS) == 7
     good = [t for t in combinations(DOTS, 3) if len(pulls(t)) == 8]
@@ -75,11 +76,8 @@ if __name__ == '__main__':
     assert not {tuple(sorted(t)) for t in good} & set(ps)
     assert sum(len(pulls(t)) == 8 for t in permutations(DOTS, 3)) == 168
     assert all(len(set(x) & set(y)) == 1 for x, y in combinations(ps, 2))
-    # the game with 57 signs: a card is a plane ax + by + cz = 0 on the clock with seven hours
-    signs = points(7, 3)
-    cards = [{p for p in signs if sum(x * y for x, y in zip(p, c, strict=True)) % 7 == 0} for c in signs]
-    assert len(signs) == len(cards) == 57 == (7 ** 3 - 1) // 6 and {len(c) for c in cards} == {8}
-    assert all(len(x & y) == 1 for x, y in combinations(cards, 2))
+    # a fourth lamp that copies lamp 1 brings no new setting
+    assert len(pulls([(*c, c[0]) for c in ALICE])) == 8
     # the questions
     ring = pulls([(1, 1, 0, 0), (0, 1, 1, 0), (0, 0, 1, 1), (1, 0, 0, 1)])
     assert len(ring) == 8 and all(sum(v) % 2 == 0 for v in ring)

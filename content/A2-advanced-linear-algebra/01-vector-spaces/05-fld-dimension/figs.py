@@ -10,7 +10,7 @@ PLACE = {(1, 0, 0): (350, 34), (0, 1, 0): (160, 344), (0, 0, 1): (540, 344),
          (1, 1, 0): (255, 189), (1, 0, 1): (445, 189), (0, 1, 1): (350, 344), (1, 1, 1): (350, 240.7)}
 TEXT = {
     'en': dict(
-        cords='the cords', reached='{} of 8 settings', old='old jars', new='new jars',
+        cords='the cords', reached='{} of 8 settings', full='all 8 settings', old='old jars', new='new jars',
         road=[('Lamps and cords', 'two pulls are none'), ('Oliver', 'only 4 settings'), ('Alice', 'all 8, in one way'),
               ('The number', '2 · 2 · 2 = 8, so three'), ('Exchange', 'over each field'), ('Seven and seven', 'lines and planes')],
         titles=['Three lamps in a dark passage with three cords. Lamps 1 and 2 are lit. The cat hangs on the first cord, Oliver looks up with a newspaper',
@@ -18,17 +18,17 @@ TEXT = {
                 'Three cords, tied to lamp 1, to lamps 1 and 2, and to all three. All eight settings are marked',
                 'Four rows of three jars. In each row one more old jar a has been replaced by a new jar b',
                 'A triangle with seven dots: 100, 010 and 001 at the corners, 110, 101 and 011 in the middle of the sides, 111 in the centre. Six straight strokes and a circle',
-                'Seven round cards with three of the seven signs each', 'Six steps: lamps and cords, Oliver, Alice, the number, exchange, seven and seven']),
+                'A row with the seven signs and their dots, from 001 to 111. Below it seven round cards with three of the signs each', 'Six steps: lamps and cords, Oliver, Alice, the number, exchange, seven and seven']),
     'vi': dict(
-        cords='các dây', reached='{} trong 8 trạng thái', old='lọ cũ', new='lọ mới',
-        road=[('Đèn và dây', 'kéo hai lần là không'), ('Oliver', 'chỉ 4 trạng thái'), ('Alice', 'cả 8, một cách'),
-              ('Con số', '2 · 2 · 2 = 8, vậy là ba'), ('Đổi chỗ', 'trên trường nào cũng được'), ('Bảy và bảy', 'đường và mặt phẳng')],
+        cords='các dây', reached='{} trong 8 trạng thái', full='đủ 8 trạng thái', old='lọ cũ', new='lọ mới',
+        road=[('Đèn và dây', 'kéo hai lần là không'), ('Oliver', 'chỉ 4 trạng thái'), ('Alice', 'đủ 8, mỗi cái một cách'),
+              ('Con số', '2 · 2 · 2 = 8, vậy là ba'), ('Thế chỗ', 'trên trường nào cũng được'), ('Bảy và bảy', 'đường và mặt phẳng')],
         titles=['Ba ngọn đèn ở lối đi tối, có ba sợi dây. Đèn 1 và 2 đang sáng. Con mèo níu sợi dây thứ nhất, Oliver cầm tờ báo ngước nhìn',
                 'Ba sợi dây, buộc vào đèn 1 và 2, đèn 2 và 3, đèn 1 và 3. Trong tám trạng thái có bốn trạng thái được đánh dấu: 000, 110, 011, 101',
                 'Ba sợi dây, buộc vào đèn 1, vào đèn 1 và 2, và vào cả ba đèn. Cả tám trạng thái đều được đánh dấu',
                 'Bốn hàng, mỗi hàng ba lọ. Mỗi hàng có thêm một lọ cũ a được thay bằng lọ mới b',
                 'Tam giác có bảy chấm: 100, 010 và 001 ở các đỉnh, 110, 101 và 011 ở giữa các cạnh, 111 ở tâm. Có sáu nét thẳng và một vòng tròn',
-                'Bảy thẻ tròn, mỗi thẻ có ba trong bảy hình', 'Sáu bước: đèn và dây, Oliver, Alice, con số, đổi chỗ, bảy và bảy']),
+                'Một hàng ghi bảy hình và chấm của mỗi hình, từ 001 đến 111. Bên dưới là bảy thẻ tròn, mỗi thẻ có ba trong bảy hình', 'Sáu bước: đèn và dây, Oliver, Alice, con số, thế chỗ, bảy và bảy']),
 }
 
 
@@ -74,7 +74,7 @@ def reach(cords):
                     s.dot(x, y, ORANGE, 23)
                 lamp(s, x, y, False, 16, j + 1)
         s.line(290, 16, 290, 254, GREY, 1.2)
-        s.text(496, 26, t['reached'].format(len(ways)), bold=True)
+        s.text(496, 26, t['full'] if len(ways) == 8 else t['reached'].format(len(ways)), bold=True)
         for k, v in enumerate(SETTINGS):
             x, y = 312 + 190 * (k // 4), 46 + 54 * (k % 4)
             ok = v in ways
@@ -136,9 +136,12 @@ def sign(s, k, x, y, r=13):
 
 
 def cards(t, num):
-    s = Sheet(700, 290)
+    s = Sheet(700, 340)
+    for k, v in enumerate(DOTS):
+        sign(s, k, 32 + 97 * k, 24, 13)
+        s.text(54 + 97 * k, 30, ''.join(map(str, v)), at='start', bold=True)
     for i, plane in enumerate(planes()):
-        x, y = (90 + 173 * i, 76) if i < 4 else (177 + 173 * (i - 4), 214)
+        x, y = (90 + 173 * i, 126) if i < 4 else (177 + 173 * (i - 4), 264)
         s.add(f'<circle cx="{x}" cy="{y}" r="64" fill="{SAND}" stroke="{INK}" stroke-width="2"/>')
         for j, v in enumerate(plane):
             w = radians(90 + 120 * j + 25 * i)
