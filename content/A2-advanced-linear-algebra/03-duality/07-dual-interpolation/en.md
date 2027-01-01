@@ -1,248 +1,170 @@
 ---
 title: Three Lookouts
+form: 2
+quote: "Paint for the whole wall, please. I have seen it in three places and I feel I know it."
+by: "Order slip, paint store"
 ---
 
-::: sofar
-**The story so far.** Of the four hundred gauges on the wall thirteen may stay. The others lie in crates, and the cart is loading. But on the last page of the form there is one more meter. It stands in the channel, it is as large as a wardrobe, and it has no label. Under it is printed: "Quantity of water in the channel." The inspector needs a number. It is Friday, a little before noon.
+"Five," called Professor Abel in the dark, "and a bat."
+
+He was standing under the third lamp. Alice stood under the first one, Oliver under the second. The upper edge of the long wall is curved, and the boilerman wants the wall painted from one end to the other. But the lights were out. Only three lamps burned, and each of them lit a strip as wide as a hand. So each of the three called out how many ladders high the wall is at his own lamp. The meter reader wrote *1, 2, 5, bat*.
+
+Then he filled in the order slip for the paint. He did not ask for a fourth lamp, and he did not wait for the light. How can he know how much wall there is in the dark?
+
+## What the builder promised
+
+We count along the wall in pieces of ten steps. The lamps hang at $x=0$, $x=1$ and $x=2$, and the wall ends at the third lamp. The height $p(x)$ we count in ladders. So we know $p(0)=1$, $p(1)=2$, $p(2)=5$.
+
+![Figure 1. Three lamps, three lit strips, three heights. Everything else is dark.](figs/01-en.svg)
+
+Oliver didn't like the order slip. Between two lamps the wall can do what it wants, he said. It can have towers there, or a hole.
+
+He is right, if nobody has promised anything. But in the book of the meter reader lies the old plan, and on it the builder has written that the edge is a curve of degree 2 at most. This means $p(x)=ax^2+bx+c$ with three fixed numbers. Such curves can be added and stretched, so they form a vector space, and its dimension is 3. That changes everything. The question is no longer "What does the wall do in the dark?" but "Which three numbers are these?"
+
+![Figure 2. Many curves pass through the three heights. Only one of them has degree 2 at most, the thick one.](figs/02-en.svg)
+
+## What each lamp takes away
+
+A lamp is a gauge. It takes a curve and shows one number, the height at its place, and for sums and multiples it is fair. Let us see what the three lamps leave open. For this we look at the curves which have the height 0 under a lamp, that is, at what the lamp can't see.
+
+| Lamps that show 0 | Curves that remain | Dimension |
+|---|---|---:|
+| none | $ax^2+bx+c$ | 3 |
+| $x=0$ | $ax^2+bx$ | 2 |
+| $x=0$ and $x=1$ | $a\,x(x-1)$ | 1 |
+| all three | only $0$ | 0 |
+
+Each lamp takes one dimension away. A gauge that is not nailed can take no more than that, because it shows only one number. In the third row, $x(x-1)$ has the height 2 at the third lamp, so there $a$ must be 0, and nothing is left.
+
+Now let two curves of the promised kind have the same three heights. Their difference shows 0 at all three lamps, so it is 0. So there is at most one such curve. But is there one? And how does one find it without trying?
+
+## One curve for each lookout
+
+In the second tale of this chapter each gauge got a rod of its own, which only this gauge saw. Here the gauges are given, the three lamps. We look for the rods that belong to them, and in this space a rod is a curve. Alice's curve must have the height 1 at her lamp and 0 at the two others. A product that is 0 at 1 and at 2 is quickly written down, $(x-1)(x-2)$. At 0 it is 2, so one halves it. The other two are made in the same way:
+
+$$l_0=\frac{(x-1)(x-2)}{2},\qquad l_1=x(2-x),\qquad l_2=\frac{x(x-1)}{2}$$
+
+![Figure 3. Each lookout has a curve of his own. It is 1 at his lamp and 0 at the two others.](figs/03-en.svg)
+
+These three are a basis of the curves of degree 2 at most, and the lamps are its dual basis. One calls it the **Lagrange basis**. With it the wall needs no trying any more. Each lookout stretches his curve by the height that he sees, and the three curves are added:
+
+$$p=1\cdot l_0+2\cdot l_1+5\cdot l_2=x^2+1$$
+
+At Alice's lamp only Alice's curve counts, because the two others are 0 there, and so on. That is why the sum has the right heights. If one multiplies it out, the terms with $x$ cancel, and $x^2+1$ remains. At 0, 1, 2 it has the heights 1, 2, 5.
+
+![Figure 4. The three stretched curves and, thick, their sum: the edge of the wall.](figs/04-en.svg)
+
+It works with any number of lamps. Through $n+1$ heights at different places passes exactly one curve of degree $n$ at most, over every field.
+
+The professor had found a fourth lamp at $x=3$ and wanted to read it as well. He didn't need to. The height there can be calculated from the three others: $p(3)=p(0)-3p(1)+3p(2)=1-6+15=10$. Under the promise, the fourth gauge is a mixture of the first three. It takes no dimension away, because none is left.
+
+::: {.verse}
+**The Lookouts**
+
+| I call the height above my head,
+| And mine is all I know.
+| What stands between us, no one said,
+| And yet we have it, row by row.
+|
+| For each of us has got a curve
+| That bows at his own light
+| And lies down flat, to save its nerve,
+| Where others keep the night.
 :::
 
-"At four the driver goes," said Irmirk. "With the form or without it. I have never yet handed in a form with a hole in it."
+## How much paint?
 
-The wardrobe stood on iron legs in a niche beside the landing, up to its knees in water. Isolka had already wiped it. Its hand was as long as an arm, and it stood on 18.
+The area of the wall is a number for each curve, and areas add up. So the area is a gauge too. In the space of the promised curves the three lamps are a basis of all gauges. So the area *must* be a mixture of the three heights, with fixed amounts that do for every wall of this kind.
 
-"There we have the number," said Oliver.
+Which amounts? "Fair shares," said Oliver. The wall is 2 pieces long and there are three lookouts, so each gets $\frac23$. That makes $\frac23(1+2+5)=\frac{16}{3}$.
 
-"We have *a* number," said Irmirk. "This hand has stood on eighteen since I have known it. Perhaps it is right. Perhaps it is rusty. Eighteen what? And how does it know?"
+But we know better how to find the amounts of a mixture. One reads the gauge on the rods. Here this means that the amount of a lookout is the area under his own curve. Oliver's curve stands like a hill over the whole wall. The two others go below the floor for half of the way, and this part counts with a minus sign. The areas are $\frac13$, $\frac43$ and $\frac13$:
 
-Nobody could tell him that.
+$$\int_0^2p(x)\,dx=\frac{p(0)+4\,p(1)+p(2)}{3}$$
 
-The channel was cut into the rock, six paces wide, with a straight wall on each side. It ran away into the dark, always the same. So one needed only a slice, as with a loaf. How much water is in one slice? One counts it in squares, each one pace wide and one mark deep.
+| Lookout | Height | Fair shares | Area under his curve |
+|---|---:|---:|---:|
+| Alice, $x=0$ | 1 | $\frac23$ | $\frac13$ |
+| Oliver, $x=1$ | 2 | $\frac23$ | $\frac43$ |
+| the professor, $x=2$ | 5 | $\frac23$ | $\frac13$ |
+| the wall | | $\frac{16}{3}$ | $\frac{14}{3}$ |
 
-And the depth? In the water stood three posts of stone, one at the near wall, one in the middle and one at the far wall. Each had marks cut into it from top to bottom, and an iron seat on it, with a small roof against the drips.
+The area of $x^2+1$ from 0 to 2 is $\frac83+2=\frac{14}{3}$. So fair shares would have bought too much paint. The lookout in the middle counts four times as much as each of the two at the ends. This formula is called **Simpson's rule**.
 
-"The lookouts," said Dunmirra. "The First Surveyors put them there. When I was small a man still sat on each one. They read the depth and called it over."
+## A present, and its end
 
-Gerdisk fetched the boat. Then Alice sat on the near post, Oliver on the middle one, and Gerdisk on the far one with his feet in the air.
+Three numbers know everything about curves of degree 2. For degree 3 they know too little. The curve $c(x)=x(x-1)(x-2)$ is 0 under each lamp, and so the lookouts never see it. But look at its area. From 0 to 1 it forms a hill of $\frac14$, and from 1 to 2 a pit of $\frac14$. Together this is 0, and that is exactly what the rule says. So the rule is right for degree 2, it is right for $c$, and by sums and multiples it is right for each curve of degree 3 at most. The lookouts do not know the curve any more, but they know its area.
 
-"One!" called Alice.
+![Figure 5. The curve x(x − 1)(x − 2) is 0 under each lamp. Its hill and its pit are equally large.](figs/05-en.svg)
 
-"Four!" called Oliver.
+With degree 4 this is over. For $x^4$ the rule gives $\frac{0+4+16}{3}=\frac{20}{3}$, and the true area is $\frac{32}{5}$.
 
-"One," said Gerdisk, who never called.
+## More lamps?
 
-![Figure 1. A slice of the channel. The three lookouts read the depth: one, four, one. The hand of the wardrobe stands on 18, and nobody knows if one may believe it.](figs/1-channel.svg)
+Then take more lamps, and the amounts for curves of a higher degree. With 4 to 8 lamps at equal distances that goes well. With 9 lamps something odd happens: some amounts are negative. If a lookout at the third lamp sees more wall, less paint is ordered.
 
-## Twelve, in ink
+![Figure 6. Nine lamps at equal distances, and the amount of each one. Three of them count with a minus sign.](figs/06-en.svg)
 
-Oliver was back first, and he had done the sum in the boat. "One and four and one is six," he said. "Three lookouts, so on average the water is two marks deep. Six paces wide, two marks deep. Twelve squares!"
+The formula is still exact for curves of degree 8 at most. But with 21 lamps one lookout already counts about 166 times and another one $-180$ times. If such a lookout is wrong by the breadth of a finger, the error on the slip is that of a whole house wall. So for long walls one takes the small rule and uses it piece by piece. For $x^4$, two pieces of half the length give $\frac{77}{12}$, and the error is only a sixteenth of what it was.
 
-Irmirk had got twelve as well. That was how one did it in the Office. He wrote it into the form, in ink, and blew on it. "So the wardrobe is out of order," he said. "For forty years. I thought as much." He felt for a red slip.
+The area of a ship's hull at the water line has long been calculated in this way. One measures the breadth of the hull at places with equal distances, and Simpson's rule is used from piece to piece.
 
-Isolka stood before the wardrobe with her cloth and said nothing. But she did not step aside.
+## The road so far
 
-"Can one test it?" asked Alice.
+![Figure 7. From three heights in the dark to an order slip for paint.](figs/07-en.svg)
 
-"The wardrobe?"
+The meter reader wrote $\frac{14}{3}$ on the slip. One bucket is enough for one ladder by ten steps. The store sent five buckets, and with them a letter. Paint could be had at any time, it said, but for the bat they would have to wait.
 
-"The twelve."
+::: {.verse}
+**In the Middle**
 
-They tested it on the floor of the landing, with chalk. If the channel is one mark deep everywhere, the lookouts call one, one, one. The mean is one, and that makes six squares. Right. If the bottom slants, from nought to two, they call nought, one, two. The mean is one again, and it is six squares again, because what is missing on one side is too much on the other side. Right as well.
-
-"You see," said Oliver.
-
-Then Alice drew their own channel, one and four and one. She laid a board from the foot of the near post to the foot of the middle one, and a second board from there to the far one. She drew them with a ruler. "Suppose the bottom ran like this," she said. "Quite straight. How much water is above the boards?"
-
-Two slanting pieces, each three paces wide. Each is one mark deep at one end and four at the other, so two and a half in the middle.
-
-"Seven and a half," said Oliver, "and again seven and a half." He counted once more, on his fingers. "That's *fifteen*. That's more than we have in the whole channel!"
-
-"And below the boards there's even more," said Dunmirra. "The bottom is round. I have been in it."
-
-![Figure 2. The mean gives a box of two marks, that is twelve squares. But above two straight boards there are already fifteen, and the bed is still deeper than the boards.](figs/2-boards.svg)
-
-Irmirk looked at his ink. It was dry.
-
-## What a post is worth
-
-"The mean treats all three alike," said Oliver slowly. He had been the middle one, and he had seen it. "But Alice had the wall at her back. She had water on one side only. I had it left *and* right. So I must count for more."
-
-"How much more?" asked Alice.
-
-"Double?" That gave fifteen again, the straight boards. "So more than double. But how much, if we don't know how the bottom runs?"
-
-"But we do," said Gilmirk. He was lying on his stomach at the edge and held the lamp under his chin. "It's written here. On the middle post, right at the bottom."
-
-One had to read it upside down in the water. *BED CUT BY ONE RECIPE. NO POWER ABOVE THE SECOND.* The recipe itself had stood underneath, but the water had taken it. What was left was smooth.
-
-A recipe with a number, a multiple of $x$ and a multiple of $x^2$, and nothing else. It could be any one of them.
-
-"Then we need a rule that's right for *each* of them," said Alice. "Three numbers. What the near post is worth, what the middle one is worth and what the far one is worth. And then it doesn't matter which recipe it was."
-
-What do you think each post is worth? Three weights, and the sum must be right for each recipe without a power above the second. Try it before you read on.
-
-::: {.play #three-weights}
-![](figs/play-still.svg)
-
-**What is a post worth?** First set the depths at the three posts and watch the bed run through them. Can you find a bed that only one of the posts sees? Then set the three weights until the sum is right for all four channels. In the third job somebody has dug a hole that no lookout can see. On paper: draw a channel that is one mark deep at the middle post and nought at both walls, and count its squares.
+| The two who stand at either end
+| Each count for only one.
+| The one between has four to spend,
+| And most of it is done.
 :::
 
-## One for its own
-
-It was the drip that helped them. It fell on the roof of the middle post, *tock*, and then for a long time nothing fell on the others.
-
-"One for its own, nought for the rest," said Alice.
-
-"That was the pump," said Oliver.
-
-"It was the pump on Wednesday. Now it's the posts. I want a channel that only *you* can see. One mark deep where you sit, and at both walls the water just ends."
-
-Oliver knew how to make a nought. One takes a factor for it. "Nought at the near wall, that's $x$. Nought at the far wall, that's $6-x$. Times each other." He put in his own place, three paces from the wall. Three times three. "But then I call nine. So a ninth of it."
-
-"No power above the second," said Alice. "It counts."
-
-For the near post it went the same way. Nought at three and nought at six, and then divided until one came out at nought. The far post had the same channel turned round. Now there were three of them on the floor, side by side.
-
-| | Near post | Middle post | Far post |
-| --- | ---: | ---: | ---: |
-| First channel | 1 | 0 | 0 |
-| Second channel | 0 | 1 | 0 |
-| Third channel | 0 | 0 | 1 |
-
-"And ours is the first one once, the second one *four* times and the third one once," said Oliver. "At the posts it's right. One, four, one."
-
-"And between the posts?"
-
-"There too." He was quite sure of it all at once. "Take our real recipe and take that mixture away. What's left has no power above the second, and it's nought at three places. But such a thing has two noughts at most, if it isn't nothing at all. So it's nothing."
-
-They did not simply believe it. The mixture said that one pace from the wall the water is two marks and two thirds deep. Gerdisk held the boat, and Dunmirra put the pole in. Two marks and two thirds.
-
-![Figure 3. Three channels, and each one is seen by one lookout only. In the first one and the third one a sandbank stands a little out of the water, and it counts against. The squares are one, four and one.](figs/3-lookouts.svg)
-
-"So now only the squares," said Alice. "Of three channels. And then never again."
-
-The middle one was a hump upside down, six paces wide and one mark deep. "There is an old letter about that," said the professor. "Archimedes wrote it from Syracuse. Put a triangle into the hump, and take a third of the triangle more. Then you have it all."
-
-The triangle had three squares. A third of it was one. "Four," said Oliver.
-
-"And all three together?" said Alice. "At each post they add up to one. So together they're the channel that is one mark deep everywhere, and that has six squares. Four are yours. That leaves two, and we are the same, only turned round." She meant Gerdisk. "So one for him and one for me."
-
-One, four, one.
-
-"A post at the wall is worth one, and the middle one is worth *four*," said Oliver. He tried not to look too pleased. "So once one, and four times four, and once one."
-
-He did the sum. Then he did it again. Then he turned round, and all the others had turned round already.
-
-On the wardrobe the hand stood on 18.
-
-## The label
-
-For a time one heard only the water. Isolka laid her palm on the glass.
-
-"She wasn't out of order," she said.
-
-"No," said Irmirk. He took the cap off his pen. In forty years no form had left his hand with something struck out, and he did it with a ruler. *12*, and a line through it. Beside it he wrote *18*. And then, because there was room, he wrote underneath how one gets it.
-
-Isolka cut a strip of tin with three windows. Oliver hammered the numbers in: *1, 4, 1.* It was a label like all the others. Only the windows did not stand for three dials. They stood for three places in the water.
-
-"So a quantity of water is a gauge as well," said Oliver. "It asks the recipe something, and it's fair to sums. And so one can write it in posts!"
-
-"It is called an integral," said the professor. "Most people meet it as an area. Hardly anybody sees it with a label on."
-
-Irmirk still had the red slip in his hand, and he did not look at anybody. "Then it says only what three others together say," he said. "Rule four." He cleared his throat. "It has been right for forty years. I have to take it with me *because* it is right."
-
-It took six people to get the wardrobe out of the water. Isolka tied the label on it herself, with a double knot. "So that they know up there what she can do," she said.
-
-At five to four the cart drove off, with three hundred and eighty-six gauges and one wardrobe. Irmirk sat on top and held his hat. At the bend he turned round once more. They could not hear what he called, but it was a short number, and it was right.
+Now the chapter has all its gauges together, and there is a workshop where one can turn them by hand. Can you set a gauge so that it shows 1 for one rod and 0 for the other?
 
 ## The mathematical secret
 
-Let $\mathcal P_2$ be the recipes $a+bx+cx^2$, that is the polynomials of degree at most 2. It is a space of dimension 3. Reading a depth at the place $t$ is a linear functional on it: it takes the recipe $p$ and gives the number $p(t)$. For the places 0, 3 and 6 we look for the recipes that are one at their own place and nought at the others:
+> **Hyperplanes.** A subspace $H$ of $V$ has codimension 1 exactly when it is the kernel of a functional $\varphi\ne0$. Two functionals, both not 0, have the same kernel exactly when one is a multiple of the other.
+>
+> **Conditions.** If $\dim V=n$ and $r$ of the functionals $\varphi_1,\dots,\varphi_m$ are independent, but never more than $r$, then the $v$ with $\varphi_1(v)=\dots=\varphi_m(v)=0$ form a subspace of dimension $n-r$.
+>
+> **Interpolation.** Let $t_0,\dots,t_n$ be different elements of the field $F$. In the space of the polynomials of degree at most $n$, $l_i(x)=\prod_{k\ne i}\frac{x-t_k}{t_i-t_k}$ form a basis, and the values at $t_0,\dots,t_n$ are its dual basis. So $p=\sum_i p(t_i)\,l_i$ for each such $p$.
+>
+> **All functionals.** Each functional $\Lambda$ on this space is $\Lambda(p)=\sum_i\Lambda(l_i)\,p(t_i)$. For the area and three places at equal distances this is Simpson's rule, which is exact for degree 3 as well.
 
-$$l_0=\tfrac{(x-3)(x-6)}{18},\quad l_1=\tfrac{x(6-x)}{9},\quad l_2=\tfrac{x(x-3)}{18}$$
+The sign $\prod$ is for products what $\sum$ is for sums. Here one multiplies a factor for each place except the $i$-th. At $t_i$ each factor is 1, and at every other place one factor is 0. $\Lambda$ is the Greek capital letter "lambda".
 
-This is the **Lagrange basis**, and the three readings are its dual basis. So tale 3.2 gives two formulas at once. The first one builds each recipe from its three readings:
+## Alice's notebook
 
-$$p=p(0)\,l_0+p(3)\,l_1+p(6)\,l_2$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| One gauge, one dimension | The lamps leave 3, 2, 1, 0 | To count how many conditions are needed |
+| Lagrange basis | Each lookout has his own curve | To find a curve from single values |
+| The fourth lamp | The professor walks for nothing | To see when a measurement adds nothing |
+| Simpson's rule | One, four, one, divided by three | To find areas from three heights |
+| Exact for degree 3 | A hill and a pit of equal size | To know how far the rule can be trusted |
+| Many short pieces | No negative lookouts | To calculate long areas safely |
 
-The second one builds each functional $\Lambda$ on $\mathcal P_2$ from the three readings. One only has to know what it says to $l_0$, $l_1$ and $l_2$. The integral says 1, 4 and 1:
+## Think about it
 
-$$\int_0^6 p(x)\,dx=p(0)+4\,p(3)+p(6)$$
+1. A wall has a straight edge, so $p(x)=ax+b$. At $x=0$ it is 3 high and at $x=1$ it is 8 high. Write down the two curves of the lookouts and find $p$.
+2. What does the paint rule look like for a straight edge with two lamps, at the two ends of a wall from 0 to 1?
+3. On the clock with five hours one knows of a polynomial $p(x)=a+bx$ that $p(1)=4$ and $p(2)=2$. Find $p(0)$.
 
-This is **Simpson's rule**. For a piece of another length $h$ with the middle $m$ it is $\frac h6\bigl(p(a)+4p(m)+p(b)\bigr)$. With $n+1$ different places the same works for all polynomials of degree at most $n$.
-
-There is a present as well. The recipe $x(x-3)(x-6)$ is nought at all three posts, and its area is nought too, because what is too much on the left is missing on the right. So the rule is right for degree 3, and nobody has paid for it.
-
-And one thing about a single label. All settings at which it shows nought form a **hyperplane**: a room with one direction less than the whole. If two gauges show nought at exactly the same settings, then one label is a multiple of the other one. So a gauge is known by its noughts, up to its scale.
-
-## Puzzles
-
-1. The lookouts call *3, 2, 1*. How much water is it? And how much is it at *0, 3, 0*?
-2. For a recipe without any square, two posts are enough. They stand at 0 and at 1, and they call 3 and 8. What would a post at 2 call? Find the two weights that always give the call at 2.
-3. Three gauges have the labels *1, 2, −1* and *−2, −4, 2* and *1, 2, 1*. Which two of them show nought at exactly the same settings? And at which settings do all three show nought?
-
-::: answers
-**1.** Both times 12. It is $3+4\cdot2+1$, and it is $0+4\cdot3+0$. **2.** The lookout recipes are $1-x$ and $x$. At 2 they have the values $-1$ and $2$. So one takes twice the second call less the first one: $2\cdot8-3=13$. The recipe is $3+5x$. **3.** The first one and the second one, because the second label is the first one times $-2$. The settings are a plane. The third gauge cuts it. What is left is one direction: 2, −1, 0 and all its multiples.
+::: {.answers}
+**Answers.** 1. The curves are $1-x$ and $x$. So $p=3(1-x)+8x=3+5x$. 2. The area under $1-x$ is $\frac12$, and that under $x$ too. So the area is $\frac12p(0)+\frac12p(1)$. Here fair shares are right. 3. For degree 1, $p(0)=2p(1)-p(2)=8-2=6$, and that is 1 on the clock. Indeed $p(x)=1+3x$ gives $p(1)=4$ and $p(2)=7$, and 7 is 2.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A bed in real rock follows no recipe of degree two. Then the rule is not exact, but it is often good, and one makes it better with short pieces: three lookouts for each piece, and then all pieces together. It does not help much to put very many lookouts at equal distances and to ask for one recipe of high degree. With nine of them some weights are below nought already. With more of them the weights grow, and each small error in a reading grows with them.
-
-## On the landing
-
-There were thirteen left. Eight for Number Eight, three for the locked room, and two for the pump. Number seven still hung on the wall. The other one hung behind the oil mill, where Oliver had crawled, and Isolka had asked for that one herself. "She is the only one who can say from behind what goes on in front," she said. "And it is warm there." In the morning she would need one minute for the wall, and then she would lie down on her stomach.
-
-::: verse
-| A gauge hangs in the dark behind,
-| and no one lights it there.
-| It speaks of dials out in front,
-| and each has had its share.
-:::
-
-"The belts run backwards here," said Oliver. He said it quite without surprise, as one speaks of the weather.
-
-Gessolk had brought the soup to the water, for once. They sat on the edge, and only Gerdisk had rowed over and sat on his post again. He liked it there.
-
-"Two," he said after a while.
-
-Nobody understood him at first. Then Oliver held the lamp out. The middle post had one mark less above the water than at noon.
-
-"Two, five, two," said Alice.
-
-"Twenty-four," said Oliver, before he had put the spoon down. And then: "Where do six squares come from, in one afternoon?"
-
-They all listened. In the shaft, where it had always dripped, it ran.
-
-"It is warm up there," said Gessolk. "In the middle of December." She took off her hat and held it under the nearest drip. It did not take long.
-
-Dunmirra had shut her eyes. She stood like that for a long time, with her face towards the hall of Number Eight. Then she put her hand into the pocket of her apron, quite deep, below the chalk, and took out a thing with two ends for the ears.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The weaver and the devil**
-
-Thomas Simpson was born in 1710 in Market Bosworth. His father was a weaver, and he became one too. He taught himself mathematics and then taught it in Nuneaton. In 1733 he had to flee to Derby, because he or his assistant had dressed up as a devil at an astrology evening and had frightened a girl. In London he lectured in coffee houses, and later he taught at the military academy in Woolwich. The rule with 1, 4, 1 bears his name, but he said himself that he had learned it from Newton. In return he gave Newton's method for roots the form that we use today.
+**Lectures for a penny.** Thomas Simpson was the son of a weaver, began as a weaver himself and learned mathematics without a teacher. In 1733 he had to leave the town of Nuneaton in a hurry, because he or his assistant had dressed up as a devil at an astrology session and frightened a girl. Later he taught in the coffee houses of London. One paid a penny at the door, drank coffee and listened, and the houses were sometimes called Penny Universities. The rule that bears his name he had from Newton, and he said so himself. In return, the method that is called Newton's today for solving equations step by step owes its present form to Simpson.
 
 *Source: MacTutor History of Mathematics, "Thomas Simpson".*
-:::
 
-::: card
-**Whose theorem is it? · Sixteen years late**
+**A wedding with barrels.** In 1613 Johannes Kepler married for the second time. At the feast he saw how the wine merchant found the contents of a barrel: he pushed a rod through the bung-hole, aslant to the far edge, and read one single number. Kepler began to wonder how this could work, since barrels have different shapes. Two years later his book on the volumes of wine barrels was printed in Linz. He thought of the barrels as cut into very thin slices. This way of calculating was developed further by others, and it is one of the sources of the calculus of areas and volumes.
 
-The recipes that are one at their own place and nought at the others bear the name of Joseph-Louis Lagrange. But in 1779 Edward Waring, professor in Cambridge, had already printed the formula in London, in a paper with the title "Problems concerning interpolations". Lagrange published it sixteen years later and, it seems, did not know that paper. Erik Meijering has written a long history of interpolation, from ancient Babylon to the pictures of today. In it the formula bears both names, Waring first. In nearly all other books it still bears one name.
-
-*Source: E. Meijering, "A Chronology of Interpolation", Proceedings of the IEEE 90, 2002, pages 319 to 342.*
-:::
-
-::: links
-**Next tale:** 4.1, *Three Corridors in One Plane*, where it is not enough to ask in pairs.
-
-**Look back:** 3.2, *One for Its Own, Nought for the Rest*, where the rhyme comes from. And N1 4.1, *The Half, and the Half of the Half*, with the card about the triangles of Archimedes.
-
-**A postcard from the station N2** (Multivariable Calculus): *"Dear Oliver, our hill has nine lookouts, three by three. The one in the middle is worth sixteen times as much as one in a corner. Now nobody wants to sit in a corner. Edmund & Sons, Hill Branch."*
-
-**In the Math3 Handbook:** A2, section 3.7, propositions `prop:dual-hyperplane` and `prop:dual-lagrange`, definition `def:dual-lagrange-basis`, example `ex:dual-simpson`, pitfall `pit:dual-equal-nodes`.
-:::
+*Source: MacTutor History of Mathematics, "Johannes Kepler".*

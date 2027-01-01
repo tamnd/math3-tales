@@ -1,88 +1,93 @@
-"""Check the numbers of tale 3.7: the bed of the channel, the mean, the three lookout recipes, their areas, the cubic, the quartic and the puzzles."""
-from fractions import Fraction as F
-from math import comb
+"""The numbers of A2 3.7: three lamps, the curve between them, and the area of the wall from three heights."""
+from fractions import Fraction as Q
+
+LAMPS = (0, 1, 2)
+HEIGHTS = (1, 2, 5)
+WALL = (1, 0, 1)                                 # 1 + x^2, coefficients from the lowest power up
+FLAT = (0, 2, -3, 1)                             # x (x - 1) (x - 2)
+TIMES4 = (0, 0, 0, 0, 1)                         # x^4
 
 
-def mul(p, q):
-    r = [F(0)]*(len(p)+len(q)-1)
+def value(p, x):
+    return sum(c * x ** k for k, c in enumerate(p))
+
+
+def times(p, q):
+    out = [Q(0)] * (len(p) + len(q) - 1)
     for i, a in enumerate(p):
         for j, b in enumerate(q):
-            r[i+j] += a*b
-    return r
+            out[i + j] += a * b
+    return tuple(out)
 
 
-def add(*ps):
-    n = max(map(len, ps))
-    return [sum((F(p[i]) for p in ps if i < len(p)), F(0)) for i in range(n)]
+def plus(p, q, c=1):
+    n = max(len(p), len(q))
+    p, q = (*p, *[0] * (n - len(p))), (*q, *[0] * (n - len(q)))
+    return tuple(a + c * b for a, b in zip(p, q, strict=True))
 
 
-by = lambda c, p: [F(c)*a for a in p]
-at = lambda p, x: sum((a*F(x)**i for i, a in enumerate(p)), F(0))
-area = lambda p, b=6: sum((a*F(b)**(i+1)/(i+1) for i, a in enumerate(p)), F(0))
-X = lambda t: [F(-t), F(1)]
-
-
-def lookouts(ts):
-    """The recipe of each lookout: one at its own place, nought at the others."""
-    out = []
-    for i, t in enumerate(ts):
-        p = [F(1)]
-        for k, s in enumerate(ts):
+def own(places):
+    """For each place the curve that is 1 there and 0 at the other places."""
+    curves = []
+    for i, t in enumerate(places):
+        p = (Q(1),)
+        for k, u in enumerate(places):
             if k != i:
-                p = by(F(1, t-s), mul(p, X(s)))
-        out.append(p)
-    return out
+                p = times(p, (Q(-u) / (t - u), Q(1) / (t - u)))
+        curves.append(p)
+    return curves
 
 
-rule = lambda p: at(p, 0)+4*at(p, 3)+at(p, 6)
-BED = [F(1), F(2), F(-1, 3)]
-# the posts, the mean, the straight boards, and the water
-assert [at(BED, x) for x in (0, 3, 6)] == [1, 4, 1] and area(BED) == rule(BED) == 18
-assert F(1+4+1, 3)*6 == 12 and 2*3*F(1+4, 2) == 15
-assert F(3, 2)*1+3*4+F(3, 2)*1 == 15
-# flat bed and slanting bed: the mean is right
-for p in ([F(1)], [F(0), F(1, 3)]):
-    assert (at(p, 0)+at(p, 3)+at(p, 6))*2 == area(p) == rule(p) == 6
-# one for its own, nought for the rest
-L = lookouts((0, 3, 6))
-assert [[at(p, t) for t in (0, 3, 6)] for p in L] == [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
-assert L[0] == by(F(1, 18), mul(X(3), X(6))) and L[1] == by(F(-1, 9), mul(X(0), X(6))) and L[2] == by(F(1, 18), mul(X(0), X(3)))
-assert at(mul(X(3), X(6)), 0) == 18 and 3*(6-3) == 9
-assert [area(p) for p in L] == [1, 4, 1] and add(*L) == [1, 0, 0]
-# Archimedes: the triangle and a third of it more
-assert F(6*1, 2)*(1+F(1, 3)) == 4 and 6-4 == 2
-# the sandbank lies between the middle and the far wall
-assert at(L[0], F(9, 2)) == F(-1, 8) and all(at(L[0], F(k, 10)) < 0 for k in range(31, 60))
-# the bed is put together from the three, and the test one pace from the wall
-assert add(L[0], by(4, L[1]), L[2]) == BED
-assert [at(p, 1) for p in L] == [F(5, 9), F(5, 9), F(-1, 9)] and at(BED, 1) == F(8, 3)
-# the evening: one mark more
-assert rule([3-1, 2, F(-1, 3)]) == 24 and [at([2, 2, F(-1, 3)], x) for x in (0, 3, 6)] == [2, 5, 2]
-# degree three is a present, degree four is not
-C = mul(mul(X(0), X(3)), X(6))
-assert area(C) == 0 == rule(C)
-for k in range(4):
-    p = [F(0)]*k+[F(1)]
-    assert area(p) == rule(p)
-Q = by(F(1, 27), mul(mul(X(0), by(-1, X(6))), mul(X(3), X(3))))
-assert rule(Q) == 0 and area(Q) == F(12, 5) and max(at(add(BED, Q), F(k, 10)) for k in range(61)) < 5
-assert rule([0, 0, 0, 0, 1]) != area([0, 0, 0, 0, 1])
-# on the piece from 0 to 1 the weights are 1/6, 2/3, 1/6, and x^4 fails
-M = [area([F(c)*6**i for i, c in enumerate(p)], 1) for p in L]
-assert M == [F(1, 6), F(2, 3), F(1, 6)] and M[1]*F(1, 16)+M[2] == F(5, 24) != F(1, 5)
-# equal distances: up to eight lookouts all weights are above nought, with nine there are some below
-w = lambda n: [area(p, n) for p in lookouts(tuple(range(n+1)))]
-assert all(min(w(n)) > 0 for n in range(1, 8)) and min(w(8)) < 0 and sum(v < 0 for v in w(8)) == 3
-# puzzles
-assert 3+4*2+1 == 12 == 0+4*3+0
-A = lookouts((0, 1))
-assert [at(p, 2) for p in A] == [-1, 2] and -3+2*8 == 13 == at([3, 5], 2)
-say = lambda g, v: sum(a*b for a, b in zip(g, v, strict=True))
-G = [(1, 2, -1), (-2, -4, 2), (1, 2, 1)]
-assert tuple(-2*a for a in G[0]) == G[1] and all(say(g, (2, -1, 0)) == 0 for g in G)
-assert say(G[0], (1, 0, 1)) == say(G[1], (1, 0, 1)) == 0 and say(G[2], (1, 0, 1)) == 2
-# the postcard: nine lookouts on a square field
-assert 4*4 == 16*1*1 and comb(3, 1)**2 == 9
-# the wall
-assert 2+3+8 == 13 and 400-1-13 == 386
-print('sums of 3.7: ok')
+def area(p, a=0, b=2):
+    return sum(Q(c) * (Q(b) ** (k + 1) - Q(a) ** (k + 1)) / (k + 1) for k, c in enumerate(p))
+
+
+def weights(places, a=0, b=2):
+    return [area(p, a, b) for p in own(places)]
+
+
+def rule(p, a=0, b=2):
+    """Simpson's rule on the piece from a to b."""
+    return Q(b - a) / 6 * (value(p, Q(a)) + 4 * value(p, Q(a + b) / 2) + value(p, Q(b)))
+
+
+OWN = own(LAMPS)
+WEIGHTS = weights(LAMPS)
+NINE = weights([Q(k, 4) for k in range(9)])
+
+if __name__ == '__main__':
+    assert OWN == [(1, Q(-3, 2), Q(1, 2)), (0, 2, -1), (0, Q(-1, 2), Q(1, 2))]
+    assert [[value(p, t) for t in LAMPS] for p in OWN] == [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+    total = (0,)
+    for h, p in zip(HEIGHTS, OWN, strict=True):
+        total = plus(total, p, h)
+    assert total == WALL and tuple(value(WALL, t) for t in LAMPS) == HEIGHTS and value(WALL, Q(3, 2)) == Q(13, 4)
+    # the fourth lamp
+    assert [value(p, 3) for p in OWN] == [1, -3, 3] and 1 - 3 * 2 + 3 * 5 == 10 == value(WALL, 3)
+    # the paint
+    assert WEIGHTS == [Q(1, 3), Q(4, 3), Q(1, 3)]
+    assert sum(w * h for w, h in zip(WEIGHTS, HEIGHTS, strict=True)) == Q(14, 3) == area(WALL)
+    assert sum(Q(2, 3) * h for h in HEIGHTS) == Q(16, 3)
+    # the curve that is 0 under each lamp
+    assert times(times((0, 1), (-1, 1)), (-2, 1)) == FLAT and [value(FLAT, t) for t in LAMPS] == [0, 0, 0] and area(FLAT) == 0
+    assert area(FLAT, 0, 1) == Q(1, 4) == -area(FLAT, 1, 2)
+    assert all(value(FLAT, 1 - s) == -value(FLAT, 1 + s) for s in (Q(1, 4), Q(1, 2), Q(1)))
+    for a in range(-2, 3):
+        for b in range(-2, 3):
+            assert rule((a, b, 3, a - b)) == area((a, b, 3, a - b))
+    # degree 4 fails; two short pieces are better
+    assert rule(TIMES4) == Q(20, 3) and area(TIMES4) == Q(32, 5)
+    two = rule(TIMES4, 0, 1) + rule(TIMES4, 1, 2)
+    assert two == Q(77, 12) and Q(20, 3) - Q(32, 5) == Q(4, 15) == 16 * (two - Q(32, 5))
+    # nine lamps: negative amounts for the first time
+    for n in range(1, 9):
+        w = weights([Q(2 * k, n) for k in range(n + 1)])
+        assert sum(w) == 2 and (min(w) < 0) == (n == 8)
+    assert [i for i, w in enumerate(NINE) if w < 0] == [2, 4, 6] and [round(float(w), 2) for w in NINE] == [.07, .42, -.07, .74, -.32, .74, -.07, .42, .07]
+    many = weights([Q(k, 10) for k in range(21)])
+    assert round(float(max(many))) == 166 and round(float(min(many))) == -180
+    # the questions: lamps at 0 and 1; the area from 0 to 1 by two lamps; the clock with five hours
+    assert plus(times((3,), (1, -1)), times((8,), (0, 1))) == (3, 5) and weights((0, 1), 0, 1) == [Q(1, 2), Q(1, 2)]
+    lines = [(a, b) for a in range(5) for b in range(5) if (a + b) % 5 == 4 and (a + 2 * b) % 5 == 2]
+    assert lines == [(1, 3)] and (2 * 4 - 2) % 5 == 1
+    print('ok')

@@ -1,117 +1,143 @@
-"""The pictures of tale 3.7: the slice of the channel, the box of the mean and the two boards, and the three lookout channels."""
-from math import cos, radians, sin
+"""The seven pictures of A2 3.7: three lit strips on a dark wall, the lookouts' own curves, and the areas that become amounts."""
+from math import pi, sin
 
-from kit import BLUE, GOLD, INK, PAPER, RED, arrow, cat, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
+from sums import FLAT, HEIGHTS, LAMPS, NINE, OWN, WALL, area, value
 
-DARK, FLOOR, STEAM, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-ISOLKA = ('nell', dict(h=126, coat='#7b5a74', hair='#5b4634'))
-IRMIRK = ('dealer', dict(coat='#3f4f5c', hair='#35302c'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gauge(x, y, r, n, rim=INK, lo=-10, hi=10, size=None, show=True):
-    """A gauge with a hand. Nought is at the top when lo = -hi."""
-    a = radians(-130+260*(n-lo)/(hi-lo))
-    b = [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{max(2, r*.12):.1f}"')]
-    b += [line(x+(r*.76)*sin(t), y-(r*.76)*cos(t), x+(r*.88)*sin(t), y-(r*.88)*cos(t), INK, 1.1) for t in (radians(-130+260*k/10) for k in range(11))]
-    b += [line(x, y, x+r*.7*sin(a), y-r*.7*cos(a), INK, max(2, r*.07)), dot(x, y, max(2.5, r*.09), INK)]
-    return b+([text(x, y+r*.68, minus(n), size or r*.5, INK, 'middle', 'font-weight="700"')] if show else [])
-
-
-def tin(x, y, row, w=34, h=30, size=20, c=INK):
-    """A label: a strip of tin with one window for each dial. (x, y) is the middle."""
-    n = len(row); x0 = x-n*w/2
-    b = [rect(x0-7, y-h/2-5, n*w+14, h+10, TIN, f'rx="4" stroke="{INK}" stroke-width="1.6"')]
-    for i, v in enumerate(row):
-        b += [rect(x0+i*w+3, y-h/2, w-6, h, PAPER, f'stroke="{INK}" stroke-width="1.2"'), text(x0+i*w+w/2, y+size*.35, minus(v), size, c)]
-    return b
+GREEN = '#398d76'
+COLOURS = (ORANGE, BLUE, GREEN)
+NIGHT = '#39424e'
+TEXT = {
+    'en': dict(
+        x='place', h='height', promise='degree 2 at most', who=['Alice', 'Oliver', 'the professor'], area='area',
+        stretched=['1 · l₀', '2 · l₁', '5 · l₂'], total='sum', hill='hill', pit='pit', lamp='lamp number', amount='amount',
+        road=[('The promise', 'degree 2 at most'), ('Three lamps', 'dimension 3, 2, 1, 0'), ('Own curves', '1 here, 0 there'),
+              ('Area', 'it is a gauge too'), ('One, four, one', "Simpson's rule"), ('Long walls', 'many short pieces')],
+        titles=['A dark wall with three lit strips of the heights 1, 2 and 5. Alice, Oliver and the professor stand at the strips',
+                'Three curves through the points (0, 1), (1, 2) and (2, 5). One is drawn thick, the two others go up and down between the points',
+                "Three panels with the lookouts' curves. Each is 1 at one of the places 0, 1, 2 and 0 at the two others. The areas are 1/3, 4/3 and 1/3",
+                'The three stretched curves between 0 and 2 and their sum, which has the heights 1, 2 and 5',
+                'A curve which is 0 at 0, 1 and 2, with a hill between 0 and 1 and an equal pit between 1 and 2',
+                'Nine bars. The bars 3, 5 and 7 point down, the others up. The largest have the amount 0.74',
+                'Six steps: the promise, three lamps, own curves, area, one four one, long walls']),
+    'vi': dict(
+        x='chỗ', h='chiều cao', promise='bậc không quá 2', who=['Alice', 'Oliver', 'giáo sư'], area='diện tích',
+        stretched=['1 · l₀', '2 · l₁', '5 · l₂'], total='tổng', hill='gò', pit='hố', lamp='đèn thứ', amount='phần',
+        road=[('Lời hứa', 'bậc không quá 2'), ('Ba ngọn đèn', 'số chiều 3, 2, 1, 0'), ('Đường cong riêng', 'ở đây 1, ở kia 0'),
+              ('Diện tích', 'cũng là một đồng hồ'), ('Một, bốn, một', 'quy tắc Simpson'), ('Tường dài', 'nhiều đoạn ngắn')],
+        titles=['Bức tường tối với ba dải sáng cao 1, 2 và 5. Alice, Oliver và giáo sư đứng cạnh ba dải sáng',
+                'Ba đường cong qua các điểm (0; 1), (1; 2) và (2; 5). Một đường vẽ đậm, hai đường kia lên xuống giữa các điểm',
+                'Ba ô với đường cong của ba người gác. Mỗi đường bằng 1 ở một trong các chỗ 0, 1, 2 và bằng 0 ở hai chỗ kia. Diện tích là 1/3, 4/3 và 1/3',
+                'Ba đường cong đã kéo giãn từ 0 đến 2 và tổng của chúng, cao 1, 2 và 5',
+                'Một đường cong bằng 0 tại 0, 1 và 2, có gò giữa 0 và 1 và hố lớn bằng thế giữa 1 và 2',
+                'Chín cột. Các cột 3, 5 và 7 chúc xuống, các cột khác hướng lên. Cột lớn nhất là 0,74',
+                'Sáu bước: lời hứa, ba ngọn đèn, đường cong riêng, diện tích, một bốn một, tường dài']),
+}
 
 
-ROCK, WATER, STONE = '#b59a7a', '#9cc3dd', '#8b8f86'
-L = (lambda x: (x-3)*(x-6)/18, lambda x: x*(6-x)/9, lambda x: x*(x-3)/18)
+def points(p, c, a=0, b=2, n=60):
+    return [p(x, c(x)) for x in (a + (b - a) * k / n for k in range(n + 1))]
 
 
-def bed(d, x):
-    return sum(v*f(x) for v, f in zip(d, L, strict=True))
+def under(s, p, c, colour, a=0, b=2, opacity=.25):
+    s.poly([p(a, 0), *points(p, c, a, b), p(b, 0)], fill=colour, opacity=opacity)
 
 
-def channel(d, x0, y0, ux, uy, bottom, w=3, rock=ROCK):
-    """Water and rock of a slice. The surface lies at y0, one pace is ux wide and one mark is uy deep."""
-    p = [(x0+k*ux/10, y0+uy*bed(d, k/10)) for k in range(61)]
-    b = [poly([(x0, y0)]+[(x, max(y, y0)) for x, y in p]+[(x0+6*ux, y0)], WATER)]
-    return b+[poly([(x0, bottom)]+p+[(x0+6*ux, bottom)], rock, f'stroke="{INK}" stroke-width="{w}"'), line(x0, y0, x0+6*ux, y0, BLUE, w*.8)]
+def dark(t, num):
+    s = Sheet(700, 372)
+    s.rect(20, 10, 660, 310, NIGHT, r=4)
+    for x, h, who, look in zip((110, 340, 570), HEIGHTS, ('alice', 'oliver', 'abel'), (1, 1, -1), strict=True):
+        s.rect(x - 11, 320 - 56 * h, 22, 56 * h, SAND)
+        s.line(x - 11, 320 - 56 * h, x + 11, 320 - 56 * h, ORANGE, 4)
+        s.text(x - 20 * look, 325 - 56 * h if h > 1 else 300, num(h), '#fff', size=20, bold=True, at='end' if look == 1 else 'start')
+        s.text(x, 344, f'x = {LAMPS[HEIGHTS.index(h)]}', size=15)
+        s.add(kit.person(who, x + 34 * look, 320, .62, -look, 60))
+    s.line(20, 320, 680, 320, INK, 2)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the channel with the three lookouts
-    W, H = 760, 460
-    X0, Y0, UX, UY = 210, 232, 68, 42
-    b = [rect(0, 0, W, H, DARK), rect(0, Y0-22, X0, H, ROCK, f'stroke="{INK}" stroke-width="3"'), rect(X0+6*UX, Y0-22, W, H, ROCK, f'stroke="{INK}" stroke-width="3"')]
-    b += [f'<circle cx="{X0+3*UX}" cy="190" r="170" fill="{GOLD}" opacity=".13"/>']+channel((1, 4, 1), X0, Y0, UX, UY, H)
-    b[-2] = b[-2].replace('stroke-width="3"', 'stroke-width="3" stroke-linejoin="round"')
-    for x, v, who in ((0, 1, 'alice'), (3, 4, 'oliver'), (6, 1, ('officer', dict(h=146, coat='#3d4f6b', hair='#77736c')))):
-        px = X0+x*UX
-        b += [rect(px-13, Y0-52, 26, 52+UY*v, STONE, f'stroke="{INK}" stroke-width="2.4"')]
-        b += [line(px-13, Y0+UY*k, px+1, Y0+UY*k, INK, 2) for k in range(-1, v)]
-        b += [person(who, px, Y0-52, .82, -1 if x == 6 else 1, 0), rect(px-24, Y0-56, 48, 7, IRON, f'rx="3" stroke="{INK}" stroke-width="1.6"')]
-        b += [poly([(px-50, 34), (px+50, 34), (px, 12)], '#7b6257', f'stroke="{INK}" stroke-width="2"'), line(px-40, 34, px-28, Y0-52, INK, 2.4), line(px+40, 34, px+28, Y0-52, INK, 2.4)]
-        b += [dot(px+(44 if x < 6 else -44), Y0-86, 18, PAPER, f'stroke="{INK}" stroke-width="2"'), text(px+(44 if x < 6 else -44), Y0-78, str(v), 24, INK, 'middle', 'font-weight="700"')]
-    b += [rect(12, Y0-24, 124, 68, WATER, f'stroke="{INK}" stroke-width="3"'), rect(9, Y0-30, 130, 30, DARK), line(12, Y0, 136, Y0, BLUE, 2.4)]
-    b += [rect(22, 74, 104, 146, '#7b6257', f'rx="6" stroke="{INK}" stroke-width="3"'), rect(32, Y0-12, 8, 54, IRON), rect(108, Y0-12, 8, 54, IRON)]+gauge(74, 128, 40, 18, INK, 0, 24, 21)
-    b += [cat(166, Y0-20, .72)]
-    b += [arrow(X0+4, 440, X0+6*UX-4, 440, PAPER, 2.4, 9), arrow(X0+6*UX-4, 440, X0+4, 440, PAPER, 2.4, 9), text(X0+3*UX, 432, '6', 24, PAPER, 'middle', 'font-weight="700"')]
-    save('1-channel.svg', W, H, b, 'A slice of the channel, six paces wide. Three stone posts stand in the water, and on them sit Alice, Oliver and Gerdisk. The depths at the posts are 1, 4 and 1. On the left stands a meter as large as a wardrobe with its hand on 18, and the cat sits beside it')
+def many(t, num):
+    s = Sheet(700, 372)
+    p = s.plane(130, 330, 200, (0, 2), (0, 5), unit_y=56, names=(t['x'], t['h']), num=num)
+    for c, colour in ((lambda x: value(WALL, x) + 2.2 * value(FLAT, x), GREY), (lambda x: value(WALL, x) + .9 * sin(3 * pi * x), GREY)):
+        s.curve(points(p, c, n=120), colour, 2)
+    s.curve(points(p, lambda x: value(WALL, x)), BLUE, 5)
+    for x, h in zip(LAMPS, HEIGHTS, strict=True):
+        s.dot(*p(x, h), ORANGE, 8)
+    s.text(546, 120, t['promise'], BLUE, at='start', size=15, bold=True)
+    s.line(540, 115, p(1.75, value(WALL, 1.75))[0] + 6, p(1.75, value(WALL, 1.75))[1], BLUE, 1.5)
+    return s
 
-    # ---- 2: the box of the mean, and the two boards
-    W, H = 760, 330
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    for x0, k in ((40, 0), (420, 1)):
-        ux, uy, y0 = 50, 46, 60
-        b += channel((1, 4, 1), x0, y0, ux, uy, 276, 2.6)
-        pts = ((x0, y0), (x0, y0+2*uy), (x0+6*ux, y0+2*uy), (x0+6*ux, y0)) if k == 0 else ((x0, y0), (x0, y0+uy), (x0+3*ux, y0+4*uy), (x0+6*ux, y0+uy), (x0+6*ux, y0))
-        b += [poly(pts, (RED, BLUE)[k], f'fill-opacity=".28" stroke="{(RED, BLUE)[k]}" stroke-width="4" stroke-linejoin="round"')]
-        for x, v in ((0, 1), (3, 4), (6, 1)):
-            b += [dot(x0+x*ux, y0+v*uy, 7, INK, f'stroke="{PAPER}" stroke-width="2"'), text(x0+x*ux, 44, str(v), 23, INK, 'middle', 'font-weight="700"')]
-        if k == 0:
-            b += [text(x0+3*ux, y0+62, '6 · 2 = 12', 26, INK, 'middle', 'font-weight="700"')]
-        else:
-            b += [text(x0+(1.75+2.5*i)*ux, y0+56, '7½', 24, INK, 'middle', 'font-weight="700"') for i in (0, 1)]+[line(x0+3*ux, y0, x0+3*ux, y0+4*uy, BLUE, 2.4)]
-        b += [text(x0+3*ux, 314, ('12', '15')[k], 28, (RED, BLUE)[k], 'middle', 'font-weight="700"')]
-    save('2-boards.svg', W, H, b, 'The same slice of the channel twice, with the depths 1, 4, 1. On the left a flat box six paces wide and two marks deep lies on it, with 12 squares, and the box sticks into the rock at both walls. On the right two straight boards run from post to post, with 7½ and 7½ squares above them, and there is still water below the boards')
 
-    # ---- 3: three channels, each one seen by one lookout
-    W, H = 760, 450
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    for k, (d, a) in enumerate((((1, 0, 0), 1), ((0, 1, 0), 4), ((0, 0, 1), 1))):
-        x0, y0, ux, uy = 40, 66+k*140, 84, 62
-        b += channel(d, x0, y0, ux, uy, y0+74, 2.6)
-        for i, x in enumerate((0, 3, 6)):
-            on = d[i]; px = x0+x*ux
-            b += [line(px, y0-26, px, y0+uy*on, STONE, 9), dot(px, y0+uy*on, 6, RED if on else INK, f'stroke="{PAPER}" stroke-width="2"'), dot(px, y0-34, 16, GOLD if on else PAPER, f'stroke="{INK}" stroke-width="2.4"'), text(px, y0-27, str(on), 20, INK, 'middle', 'font-weight="700"')]
-        b += [rect(616, y0-22, 106, 84, TIN, f'rx="5" stroke="{INK}" stroke-width="2"'), rect(630, y0-10, 78, 60, PAPER, f'stroke="{INK}" stroke-width="1.6"'), text(669, y0+35, str(a), 42, RED, 'middle', 'font-weight="700"')]
-    save('3-lookouts.svg', W, H, b, 'Three channels, one below the other. The first one is one mark deep at the near post and nought at the two others, the second one at the middle post only, the third one at the far post only. In the first and the third one a low sandbank rises above the water. On a strip of tin beside them stand 1, 4 and 1')
+def three(t, num):
+    s = Sheet(700, 250)
+    for i, (c, colour, name) in enumerate(zip(OWN, COLOURS, t['who'], strict=True)):
+        p = s.plane(44 + 234 * i, 160, 80, (0, 2), (0, 1), numbers=False)
+        s.text(p(1, 0)[0], 20, f'{name}, l{"₀₁₂"[i]}', colour, bold=True)
+        under(s, p, lambda x, c=c: value(c, x), colour)
+        s.curve(points(p, lambda x, c=c: value(c, x)), colour, 3)
+        for x in LAMPS:
+            s.dot(*p(x, value(c, x)), colour if x == i else INK, 6 if x == i else 4.5)
+            s.text(p(x, 0)[0], 190, num(x), GREY, size=14)
+        s.text(p(0, 0)[0] - 10, p(0, 1)[1] + 5, num(1), GREY, at='end', size=14)
+        s.text(p(1, 0)[0], 228, f'{t["area"]} {area(c)}', size=16)
+    return s
 
-    # ---- the play
-    W, H = 460, 250
-    b = [rect(0, 0, W, H, '#f6f1e3')]+channel((1, 4, 1), 50, 74, 60, 34, 238, 2.6)
-    for x, v in ((0, 1), (3, 4), (6, 1)):
-        px = 50+x*60
-        b += [rect(px-6, 44, 12, 30+34*v, STONE, f'stroke="{INK}" stroke-width="1.6"'), dot(px, 74+34*v, 6, RED, f'stroke="{PAPER}" stroke-width="1.6"'), rect(px-19, 8, 38, 34, PAPER, f'rx="5" stroke="{INK}" stroke-width="2.4"'), text(px, 32, str(v), 20, INK, 'middle', 'font-weight="700"')]
-        b += [text(px+(0 if x == 3 else 34 if x == 0 else -34), 66 if x != 3 else 232, '· ?', 20, BLUE if x != 3 else PAPER, 'middle', 'font-weight="700"')]
-    save('play-still.svg', W, H, b, 'A slice of the channel with three posts. The depths are 1, 4 and 1, and beside each one stands a question mark')
+
+def added(t, num):
+    s = Sheet(700, 410)
+    p = s.plane(130, 340, 200, (0, 2), (0, 5), unit_y=58, names=(t['x'], t['h']), num=num)
+    for c, h, colour, name, place in zip(OWN, HEIGHTS, COLOURS, t['stretched'], ((.52, .6), (.62, 2.0), (1.85, 2.6)), strict=True):
+        s.curve(points(p, lambda x, c=c, h=h: h * value(c, x)), colour, 2.5)
+        s.text(*p(*place), name, colour, bold=True)
+    s.curve(points(p, lambda x: value(WALL, x)), INK, 5)
+    for x, h in zip(LAMPS, HEIGHTS, strict=True):
+        s.dot(*p(x, h), INK, 7)
+    s.text(p(1.6, 4.3)[0], p(1.6, 4.3)[1], f'{t["total"]}: x² + 1', at='end', bold=True)
+    return s
+
+
+def flat(t, num):
+    s = Sheet(700, 260)
+    p = Plane(130, 130, 200, 230)
+    s.arrow(110, 130, 560, 130, GREY, 1.5, head=8)
+    s.text(566, 135, t['x'], at='start', size=15)
+    for a, b, colour, sign, word, y in ((0, 1, ORANGE, '', t['hill'], .15), (1, 2, BLUE, '−', t['pit'], -.15)):
+        under(s, p, lambda x: value(FLAT, x), colour, a, b, .35)
+        s.text(*p(a + .46 if a == 0 else a + .54, y), sign + '1/4', bold=True)
+        s.text(*p(a + .46 if a == 0 else a + .54, y * 3.25 - .02), word, colour, bold=True)
+    s.curve(points(p, lambda x: value(FLAT, x)), INK, 3)
+    for x in LAMPS:
+        s.dot(*p(x, 0), INK, 6)
+        s.text(p(x, 0)[0] + (0 if x != 1 else -12), 156, num(x), GREY, size=15)
+    return s
+
+
+def nine(t, num):
+    s = Sheet(700, 320)
+    zero, unit = 190, 190
+    for k, w in enumerate(NINE):
+        x, h = 90 + 64 * k, float(w) * unit
+        s.rect(x, zero - max(h, 0), 42, abs(h), BLUE if w > 0 else ORANGE, r=2, opacity=.75)
+        s.text(x + 21, zero - h - 8 if w > 0 else zero - h + 19, num(round(float(w), 2)), size=15, bold=True)
+        s.text(x + 21, 294, num(k + 1), GREY, size=15)
+    s.line(74, zero, 660, zero, INK, 1.5)
+    s.text(66, zero + 5, '0', GREY, at='end', size=14)
+    s.text(74, 24, t['amount'], at='start', bold=True)
+    s.text(367, 314, t['lamp'], GREY, size=15)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((dark, many, three, added, flat, nine, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

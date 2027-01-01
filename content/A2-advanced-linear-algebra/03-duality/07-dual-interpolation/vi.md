@@ -1,248 +1,170 @@
 ---
 title: Ba trạm quan sát
+form: 2
+quote: "Cho sơn cả bức tường. Tôi đã nhìn thấy nó ở ba chỗ và có cảm giác là mình quen nó rồi."
+by: "Phiếu đặt hàng, kho sơn"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trong bốn trăm cái đồng hồ trên tường, mười ba cái được ở lại. Những cái khác đã nằm trong thùng, và người ta đang xếp lên xe. Nhưng ở trang cuối của tờ mẫu còn một cái máy đo nữa. Nó đứng ngoài kênh, to bằng cái tủ áo, và không có nhãn. Bên dưới in: "Lượng nước trong kênh." Ông thanh tra cần một con số. Bây giờ là gần trưa thứ Sáu.
+"Năm," giáo sư Abel gọi to trong bóng tối, "và một con dơi."
+
+Ông đứng dưới ngọn đèn thứ ba. Alice đứng dưới ngọn đèn đầu tiên, Oliver dưới ngọn thứ hai. Mép trên của bức tường dài là một đường cong, và bác thợ lò muốn sơn tường từ đầu này đến đầu kia. Nhưng điện đã tắt. Chỉ còn ba ngọn đèn cháy, mỗi ngọn rọi sáng một dải rộng bằng bàn tay. Thế là từ chỗ đèn của mình, mỗi người gọi to xem tường ở đó cao mấy chiếc thang. Bác ghi số viết *1, 2, 5, dơi*.
+
+Rồi bác điền phiếu đặt sơn. Bác không xin thêm ngọn đèn thứ tư, cũng không đợi có điện. Làm sao bác biết trong bóng tối có bao nhiêu tường?
+
+## Lời hứa của người thợ xây
+
+Dọc theo tường, ta đếm từng đoạn mười bước. Các ngọn đèn treo ở $x=0$, $x=1$ và $x=2$, và tường kết thúc ở ngọn đèn thứ ba. Chiều cao $p(x)$ thì đếm bằng thang. Vậy ta biết $p(0)=1$, $p(1)=2$, $p(2)=5$.
+
+![Hình 1. Ba ngọn đèn, ba dải sáng, ba chiều cao. Còn lại là bóng tối.](figs/01-vi.svg)
+
+Oliver không ưng tờ phiếu. Cậu bảo giữa hai ngọn đèn, bức tường muốn làm gì chẳng được. Ở đó có thể có mấy cái tháp, hoặc một lỗ thủng.
+
+Cậu nói đúng, nếu chưa ai hứa điều gì. Nhưng trong cuốn sổ của bác ghi số có kẹp bản vẽ cũ, và người thợ xây đã ghi trên đó rằng mép tường là một đường cong bậc không quá 2. Nghĩa là $p(x)=ax^2+bx+c$ với ba số cố định. Những đường cong như thế cộng được với nhau và kéo giãn được, nên chúng làm thành một không gian vector, có số chiều là 3. Lời hứa ấy làm mọi chuyện khác hẳn. Ta không còn phải hỏi "Bức tường làm gì trong bóng tối?" mà chỉ cần hỏi "Ba số ấy là những số nào?"
+
+![Hình 2. Nhiều đường cong đi qua ba chiều cao. Chỉ một đường có bậc không quá 2, là đường vẽ đậm.](figs/02-vi.svg)
+
+## Mỗi ngọn đèn lấy đi cái gì
+
+Mỗi ngọn đèn là một đồng hồ đo. Nó nhận một đường cong và chỉ một con số, là chiều cao ở chỗ của nó, và nó công bằng với tổng và bội. Ta hãy xem ba ngọn đèn còn để ngỏ những gì. Muốn vậy, ta nhìn các đường cong có chiều cao 0 ngay dưới đèn, tức là những gì đèn không thấy được.
+
+| Các đèn chỉ 0 | Những đường cong còn lại | Số chiều |
+|---|---|---:|
+| không đèn nào | $ax^2+bx+c$ | 3 |
+| $x=0$ | $ax^2+bx$ | 2 |
+| $x=0$ và $x=1$ | $a\,x(x-1)$ | 1 |
+| cả ba | chỉ có $0$ | 0 |
+
+Mỗi ngọn đèn lấy đi một chiều. Một đồng hồ không bị đóng đinh ở số 0 cũng chẳng lấy được nhiều hơn, vì nó chỉ cho một con số. Ở hàng thứ ba, $x(x-1)$ cao 2 dưới ngọn đèn thứ ba, nên ở đó $a$ phải bằng 0, và không còn gì nữa.
+
+Bây giờ giả sử hai đường cong đúng như lời hứa có cùng ba chiều cao. Hiệu của chúng làm cả ba ngọn đèn chỉ 0, vậy hiệu ấy bằng 0. Do đó có nhiều nhất một đường cong như thế. Nhưng có thật là có một đường không? Và làm sao tìm ra nó mà khỏi phải mò?
+
+## Mỗi người gác một đường cong
+
+Trong câu chuyện thứ hai của chương này, mỗi thanh nối có một đồng hồ riêng, chỉ nhìn thấy thanh ấy. Ở đây đồng hồ đã có sẵn, đó là ba ngọn đèn. Ta đi tìm những thanh nối thuộc về chúng, mà trong không gian này mỗi thanh nối là một đường cong. Đường cong của Alice phải cao 1 dưới đèn của cô và cao 0 dưới hai đèn kia. Một tích bằng 0 tại 1 và tại 2 thì viết ra được ngay, $(x-1)(x-2)$. Tại 0 nó bằng 2, nên ta chia đôi. Hai đường còn lại cũng làm như vậy:
+
+$$l_0=\frac{(x-1)(x-2)}{2},\qquad l_1=x(2-x),\qquad l_2=\frac{x(x-1)}{2}$$
+
+![Hình 3. Mỗi người gác có một đường cong riêng. Nó bằng 1 dưới đèn của người ấy và bằng 0 dưới hai đèn kia.](figs/03-vi.svg)
+
+Ba đường này là một cơ sở của các đường cong bậc không quá 2, và ba ngọn đèn là cơ sở đối ngẫu của nó. Người ta gọi đó là **cơ sở Lagrange**. Có nó rồi, ta không cần mò mẫm với bức tường nữa. Mỗi người gác kéo đường cong của mình lên theo chiều cao mình nhìn thấy, rồi cộng ba đường lại:
+
+$$p=1\cdot l_0+2\cdot l_1+5\cdot l_2=x^2+1$$
+
+Dưới đèn của Alice chỉ có đường cong của Alice được tính, vì hai đường kia ở đó bằng 0. Hai đèn còn lại cũng vậy, nên tổng có đúng ba chiều cao. Nhân ra thì các số hạng chứa $x$ triệt tiêu, còn lại $x^2+1$. Tại 0, 1, 2 nó cao 1, 2, 5.
+
+![Hình 4. Ba đường cong đã kéo giãn và tổng của chúng, vẽ đậm: mép của bức tường.](figs/04-vi.svg)
+
+Bao nhiêu ngọn đèn cũng làm được như thế. Qua $n+1$ chiều cao ở những chỗ khác nhau có đúng một đường cong bậc không quá $n$, trên mọi trường.
+
+Giáo sư tìm được ngọn đèn thứ tư ở $x=3$ và muốn đọc luôn cả nó. Chẳng cần. Chiều cao ở đó tính được từ ba chiều cao kia: $p(3)=p(0)-3p(1)+3p(2)=1-6+15=10$. Khi lời hứa được giữ, đồng hồ thứ tư là một tổ hợp của ba đồng hồ đầu. Nó không lấy đi chiều nào, vì không còn chiều nào để lấy.
+
+::: {.verse}
+**Những người gác đèn**
+
+| Đèn tôi soi một khoảng tường,
+| Cao bao nhiêu thước, tôi thường gọi to.
+| Khoảng đen ở giữa, đừng lo,
+| Ba người góp lại đủ cho một hình.
+|
+| Đường cong tôi giữ riêng mình,
+| Vươn lên dưới ngọn đèn xinh tôi cầm,
+| Sang đèn người khác, lặng thầm
+| Cúi đầu sát đất, êm nằm ngủ ngoan.
 :::
 
-"Bốn giờ là xe chạy," Irmirk nói. "Có tờ mẫu hay không cũng chạy. Mà tôi chưa bao giờ nộp tờ mẫu nào còn chỗ trống."
+## Bao nhiêu sơn?
 
-Cái tủ đứng trên mấy cái chân sắt, trong một hốc đá cạnh bến, nước ngập đến đầu gối nó. Isolka đã kịp lau rồi. Kim của nó dài bằng cánh tay, và đứng ở số 18.
+Diện tích bức tường là một con số ứng với mỗi đường cong, và cộng đường cong thì diện tích cũng cộng. Vậy diện tích cũng là một đồng hồ đo. Với không gian các đường cong đã hứa, ba ngọn đèn là một cơ sở của mọi đồng hồ. Thế nên diện tích *phải* là một tổ hợp của ba chiều cao, với những phần cố định dùng được cho mọi bức tường loại này.
 
-"Con số đây rồi còn gì ạ," Oliver nói.
+Phần của mỗi người là bao nhiêu? "Chia đều," Oliver nói. Tường dài 2 đoạn, có ba người gác, nên mỗi người được $\frac23$. Thành ra $\frac23(1+2+5)=\frac{16}{3}$.
 
-"Đây là *một* con số," Irmirk nói. "Từ hồi tôi biết nó đến giờ, cái kim này vẫn ở số mười tám. Có thể là nó đúng. Cũng có thể là nó gỉ. Mười tám cái gì? Mà làm sao nó biết?"
+Nhưng ta đã biết cách tìm các phần trong một tổ hợp. Cứ đem đồng hồ ấy đọc từng thanh nối. Ở đây, điều đó có nghĩa là phần của mỗi người gác bằng diện tích dưới đường cong của chính người ấy. Đường của Oliver như một quả đồi trùm suốt bức tường. Hai đường kia có nửa quãng đường chìm dưới mặt sàn, và phần chìm ấy mang dấu trừ. Các diện tích là $\frac13$, $\frac43$ và $\frac13$:
 
-Chẳng ai nói được.
+$$\int_0^2p(x)\,dx=\frac{p(0)+4\,p(1)+p(2)}{3}$$
 
-Con kênh đục vào đá, rộng sáu bước, hai bên là hai bức tường thẳng đứng. Nó chạy vào bóng tối, chỗ nào cũng giống chỗ nào. Vậy chỉ cần xem một lát là đủ, như cắt bánh mì. Một lát có bao nhiêu nước? Người ta đếm bằng ô, mỗi ô rộng một bước và sâu một vạch.
+| Người gác | Chiều cao | Chia đều | Diện tích dưới đường cong riêng |
+|---|---:|---:|---:|
+| Alice, $x=0$ | 1 | $\frac23$ | $\frac13$ |
+| Oliver, $x=1$ | 2 | $\frac23$ | $\frac43$ |
+| giáo sư, $x=2$ | 5 | $\frac23$ | $\frac13$ |
+| cả bức tường | | $\frac{16}{3}$ | $\frac{14}{3}$ |
 
-Còn sâu bao nhiêu? Dưới nước có ba cây cột đá, một cây sát tường gần, một cây ở giữa, một cây sát tường xa. Cột nào cũng khắc vạch từ trên xuống dưới, trên đầu có một cái ghế sắt, và trên ghế là một mái che nhỏ để nước khỏi nhỏ vào cổ.
+Diện tích dưới $x^2+1$ từ 0 đến 2 là $\frac83+2=\frac{14}{3}$. Vậy nếu chia đều thì đã mua thừa sơn. Người gác ở giữa được tính gấp bốn lần mỗi người ở hai đầu. Công thức này gọi là **quy tắc Simpson**.
 
-"Mấy trạm quan sát đấy," Dunmirra nói. "Những Người Đo Đất Đầu Tiên dựng lên. Hồi tôi còn bé, trên mỗi cột vẫn có một ông ngồi. Các ông ấy đọc độ sâu rồi hô sang."
+## Một món quà, và chỗ nó hết
 
-Gerdisk đi lấy thuyền. Lát sau Alice ngồi trên cột gần, Oliver trên cột giữa, còn Gerdisk trên cột xa, hai chân đung đưa.
+Với đường cong bậc 2, ba con số biết hết mọi chuyện. Với bậc 3, chúng biết chưa đủ. Đường cong $c(x)=x(x-1)(x-2)$ bằng 0 dưới cả ba ngọn đèn, nên người gác không bao giờ thấy nó. Nhưng hãy nhìn diện tích. Từ 0 đến 1 nó thành một gò $\frac14$, từ 1 đến 2 thành một hố $\frac14$. Cộng lại là 0, và quy tắc cũng nói đúng như vậy. Quy tắc đúng với bậc 2, đúng với $c$, nên nhờ tổng và bội, nó đúng với mọi đường cong bậc không quá 3. Người gác không còn biết đường cong, nhưng vẫn biết diện tích của nó.
 
-"Một!" Alice hô.
+![Hình 5. Đường cong x(x − 1)(x − 2) bằng 0 dưới mỗi ngọn đèn. Gò và hố của nó lớn bằng nhau.](figs/05-vi.svg)
 
-"Bốn!" Oliver hô.
+Đến bậc 4 thì hết. Với $x^4$, quy tắc cho $\frac{0+4+16}{3}=\frac{20}{3}$, còn diện tích thật là $\frac{32}{5}$.
 
-"Một," Gerdisk nói. Ông thì chẳng hô bao giờ.
+## Thêm đèn nhé?
 
-![Hình 1. Một lát cắt của con kênh. Ba trạm quan sát đọc độ sâu: một, bốn, một. Kim trên cái tủ chỉ 18, mà không ai biết có nên tin nó không.](figs/1-channel.svg)
+Vậy thì treo thêm đèn, và dùng những phần chia dành cho đường cong bậc cao hơn. Từ 4 đến 8 đèn cách đều, mọi chuyện êm đẹp. Với 9 đèn thì có chuyện lạ: một vài phần mang dấu âm. Người gác ở đèn thứ ba thấy nhiều tường hơn thì sơn lại được đặt ít đi.
 
-## Mười hai, viết bằng mực
+![Hình 6. Chín ngọn đèn cách đều và phần của từng ngọn. Ba phần trong số đó mang dấu trừ.](figs/06-vi.svg)
 
-Oliver về đến bến trước, và ngồi trên thuyền cậu đã tính xong. "Một, bốn, một cộng lại là sáu," cậu nói. "Có ba trạm, vậy trung bình nước sâu hai vạch. Rộng sáu bước, sâu hai vạch. Mười hai ô!"
+Công thức vẫn đúng tuyệt đối với đường cong bậc không quá 8. Nhưng với 21 đèn, có người gác được tính khoảng 166 lần, người khác $-180$ lần. Một người như thế chỉ cần đọc sai một đốt ngón tay là tờ phiếu sai cả một bức tường nhà. Vì vậy với tường dài, người ta lấy quy tắc nhỏ rồi dùng cho từng đoạn. Với $x^4$, hai đoạn dài bằng nửa cho $\frac{77}{12}$, và sai số chỉ còn một phần mười sáu.
 
-Irmirk cũng ra mười hai. Ở Sở người ta vẫn làm như vậy. Ông viết vào tờ mẫu, bằng mực, rồi thổi cho khô. "Vậy là cái tủ hỏng rồi," ông nói. "Hỏng bốn mươi năm nay. Tôi ngờ từ lâu mà." Ông sờ tay vào túi tìm một tờ giấy đỏ.
+Diện tích thân tàu ở ngang mực nước từ lâu đã được tính theo cách này. Người ta đo bề rộng thân tàu ở những chỗ cách đều nhau, rồi dùng quy tắc Simpson hết đoạn này sang đoạn khác.
 
-Isolka đứng trước cái tủ, tay cầm khăn, không nói gì. Nhưng bà cũng không tránh ra.
+## Con đường đã đi
 
-"Có thử được không ạ?" Alice hỏi.
+![Hình 7. Từ ba chiều cao trong bóng tối đến tờ phiếu đặt sơn.](figs/07-vi.svg)
 
-"Thử cái tủ à?"
+Bác ghi số viết $\frac{14}{3}$ vào phiếu. Một thùng sơn đủ cho một chiếc thang nhân mười bước. Kho gửi đến năm thùng, kèm một lá thư. Thư viết rằng sơn thì lúc nào cũng có, nhưng con dơi thì xin vui lòng đợi.
 
-"Thử số mười hai ạ."
+::: {.verse}
+**Người đứng giữa**
 
-Họ thử ngay trên sàn bến, bằng phấn. Nếu kênh chỗ nào cũng sâu một vạch thì ba trạm hô một, một, một. Trung bình là một, và ra sáu ô. Đúng. Nếu đáy dốc đều, từ không đến hai, thì ba trạm hô không, một, hai. Trung bình vẫn là một, vẫn sáu ô, vì bên này thiếu bao nhiêu thì bên kia thừa bấy nhiêu. Cũng đúng.
-
-"Em thấy chưa," Oliver nói.
-
-Rồi Alice vẽ chính con kênh của họ, một, bốn, một. Cô đặt một tấm ván từ chân cột gần đến chân cột giữa, rồi tấm nữa từ đó sang cột xa. Ván thì cô vẽ bằng thước kẻ. "Cứ cho là đáy chạy thế này," cô nói. "Thẳng băng. Thế thì trên ván có bao nhiêu nước?"
-
-Hai mảnh vát, mỗi mảnh rộng ba bước. Một đầu sâu một vạch, đầu kia sâu bốn, vậy trung bình là hai vạch rưỡi.
-
-"Bảy ô rưỡi," Oliver nói, "rồi lại bảy ô rưỡi." Cậu đếm lại trên đầu ngón tay. "Thế là *mười lăm*. Nhiều hơn cả con kênh của mình!"
-
-"Mà dưới ván thì vẫn còn nước," Dunmirra nói. "Đáy kênh tròn. Tôi từng xuống đấy rồi."
-
-![Hình 2. Lấy trung bình thì được một cái hộp sâu hai vạch, tức là mười hai ô. Nhưng chỉ riêng phần nước nằm trên hai tấm ván thẳng đã là mười lăm, mà đáy kênh còn sâu hơn ván.](figs/2-boards.svg)
-
-Irmirk nhìn chỗ mực của mình. Nó khô rồi.
-
-## Một cây cột đáng bao nhiêu
-
-"Lấy trung bình là coi ba cột như nhau," Oliver nói chậm rãi. Cậu đã ngồi ở giữa, và cậu đã thấy. "Nhưng Alice thì sau lưng là tường. Em ấy chỉ có nước một bên. Anh thì bên trái có, bên *phải* cũng có. Vậy anh phải được tính nhiều hơn."
-
-"Nhiều hơn bao nhiêu?" Alice hỏi.
-
-"Gấp đôi?" Thế thì lại ra mười lăm, lại là hai tấm ván. "Vậy phải hơn gấp đôi. Nhưng hơn bao nhiêu, khi mình không biết đáy kênh chạy thế nào?"
-
-"Biết chứ," Gilmirk nói. Ông đang nằm sấp ngoài mép bến, đèn kê dưới cằm. "Ghi ở đây này. Trên cột giữa, tít dưới đáy."
-
-Chữ phải đọc ngược, qua làn nước. *ĐÁY ĐỤC THEO MỘT CÔNG THỨC. KHÔNG CÓ LŨY THỪA NÀO TRÊN BẬC HAI.* Ngay bên dưới từng có cả công thức, nhưng nước đã lấy mất. Chỗ ấy bây giờ nhẵn thín.
-
-Một công thức gồm một con số, một bội của $x$, một bội của $x^2$, và hết. Còn là công thức nào thì chịu.
-
-"Thế thì mình cần một quy tắc đúng cho *tất cả* các công thức ấy," Alice nói. "Ba con số. Cột gần đáng bao nhiêu, cột giữa đáng bao nhiêu, cột xa đáng bao nhiêu. Khi ấy công thức nào cũng mặc kệ."
-
-Theo bạn thì mỗi cột đáng bao nhiêu? Ba trọng số, và tổng phải đúng cho mọi công thức không có lũy thừa trên bậc hai. Bạn hãy thử rồi mới đọc tiếp.
-
-::: {.play #three-weights}
-![](figs/play-still.svg)
-
-**Một cây cột đáng bao nhiêu?** Trước hết bạn chỉnh độ sâu ở ba cột và xem đáy kênh chạy qua chúng thế nào. Có con kênh nào mà chỉ một cột thấy được không? Rồi bạn chỉnh ba trọng số cho đến khi cả bốn con kênh đều tính đúng. Ở phần thứ ba, có người đã đào một cái hố mà không trạm nào thấy. Làm trên giấy thì vẽ một con kênh sâu một vạch ở cột giữa, còn sát hai tường thì bằng không, rồi đếm số ô.
+| Hai đầu, mỗi bạn một phần,
+| Riêng người đứng giữa bốn lần góp công.
+| Chia ba, cộng lại là xong:
+| Bức tường trong tối đủ thùng sơn xanh.
 :::
 
-## Của mình thì một
-
-Giúp họ là một giọt nước. Nó rơi xuống mái của cột giữa, *tách*, còn hai mái kia thì mãi chẳng có giọt nào.
-
-"Của mình thì một, của người thì không," Alice nói.
-
-"Đó là chuyện cái máy bơm mà," Oliver nói.
-
-"Hôm thứ Tư là máy bơm. Bây giờ là mấy cây cột. Em muốn một con kênh mà chỉ *anh* mới thấy. Chỗ anh ngồi thì sâu một vạch, còn sát hai tường thì vừa hết nước."
-
-Làm ra số không thì Oliver biết. Mỗi số không là một thừa số. "Bằng không ở tường gần thì lấy $x$. Bằng không ở tường xa thì lấy $6-x$. Nhân với nhau." Cậu thay chỗ của mình vào, cách tường ba bước. Ba lần ba. "Nhưng thế thì anh phải hô chín. Vậy lấy một phần chín thôi."
-
-"Không có lũy thừa trên bậc hai," Alice nói. "Được tính."
-
-Với cột gần cũng làm y như thế. Bằng không ở ba, bằng không ở sáu, rồi chia sao cho ở chỗ số không thì ra một. Con kênh của cột xa cũng là con kênh ấy, quay ngược lại. Bây giờ trên sàn có ba con kênh nằm cạnh nhau.
-
-| | Cột gần | Cột giữa | Cột xa |
-| --- | ---: | ---: | ---: |
-| Kênh thứ nhất | 1 | 0 | 0 |
-| Kênh thứ hai | 0 | 1 | 0 |
-| Kênh thứ ba | 0 | 0 | 1 |
-
-"Còn kênh của mình là một lần kênh thứ nhất, *bốn* lần kênh thứ hai và một lần kênh thứ ba," Oliver nói. "Ở ba cột thì khớp. Một, bốn, một."
-
-"Thế giữa các cột thì sao?"
-
-"Cũng khớp." Tự dưng cậu thấy chắc chắn. "Lấy công thức thật của mình, trừ đi cái vừa pha. Phần còn lại không có lũy thừa trên bậc hai, mà lại bằng không ở ba chỗ. Nhưng thứ như thế thì nhiều nhất chỉ có hai chỗ bằng không, trừ khi nó chẳng là gì cả. Vậy nó chẳng là gì cả."
-
-Họ không tin suông. Theo cách pha ấy thì cách tường một bước, nước sâu hai vạch và hai phần ba. Gerdisk giữ thuyền, Dunmirra cắm sào xuống. Hai vạch và hai phần ba.
-
-![Hình 3. Ba con kênh, mỗi con kênh chỉ một trạm thấy. Ở kênh thứ nhất và kênh thứ ba có một doi cát nhô lên khỏi nước một chút, và chỗ ấy bị trừ đi. Số ô là một, bốn và một.](figs/3-lookouts.svg)
-
-"Giờ chỉ còn đếm ô," Alice nói. "Của ba con kênh. Rồi từ đó về sau khỏi đếm nữa."
-
-Kênh ở giữa là một cái vòm lật úp xuống, rộng sáu bước, sâu một vạch. "Có một lá thư cổ nói về chuyện này," giáo sư nói. "Archimedes viết từ Syracuse. Đặt một tam giác vào trong vòm, rồi lấy thêm một phần ba tam giác ấy nữa. Thế là được cả cái vòm."
-
-Tam giác có ba ô. Một phần ba của nó là một ô. "Bốn," Oliver nói.
-
-"Còn cả ba kênh gộp lại?" Alice nói. "Ở cột nào chúng cộng lại cũng ra một. Vậy gộp lại thì là con kênh chỗ nào cũng sâu một vạch, và kênh ấy có sáu ô. Bốn ô là của anh. Còn hai ô, mà hai bác cháu em thì giống hệt nhau, chỉ quay ngược lại thôi." Cô nói cô với Gerdisk. "Vậy bác ấy một ô, em một ô."
-
-Một, bốn, một.
-
-"Cột sát tường đáng một, còn cột giữa đáng *bốn*," Oliver nói. Cậu cố không ra vẻ đắc ý. "Vậy là một lần một, bốn lần bốn, và một lần một."
-
-Cậu tính. Rồi cậu tính lại. Rồi cậu quay đầu lại, và mọi người đã quay từ trước rồi.
-
-Trên cái tủ, kim đứng ở số 18.
-
-## Cái nhãn
-
-Một lúc lâu chỉ nghe tiếng nước. Isolka áp lòng bàn tay lên mặt kính.
-
-"Cô ấy có hỏng đâu," bà nói.
-
-"Không hỏng," Irmirk nói. Ông mở nắp bút. Bốn mươi năm nay chưa tờ mẫu nào qua tay ông mà có chỗ gạch xóa, nên ông lấy thước ra gạch. *12*, và một đường ngang qua. Bên cạnh ông viết *18*. Rồi, vì vẫn còn chỗ, ông viết luôn bên dưới cách tính ra nó.
-
-Isolka cắt một thanh thiếc có ba ô. Oliver đóng số vào: *1; 4; 1.* Đó là một cái nhãn như mọi cái nhãn khác. Chỉ có điều ba ô ấy không ứng với ba mặt số. Chúng ứng với ba chỗ dưới nước.
-
-"Vậy lượng nước cũng là một cái đồng hồ," Oliver nói. "Nó hỏi công thức một câu, và nó cộng sòng phẳng. Thế nên mới viết được nó bằng mấy cây cột!"
-
-"Nó tên là tích phân," giáo sư nói. "Phần lớn người ta gặp nó dưới dạng diện tích. Ít ai được thấy nó đeo nhãn."
-
-Irmirk vẫn cầm tờ giấy đỏ, và ông không nhìn ai cả. "Vậy thì nó chỉ nói lại điều mà ba cái khác gộp lại đã nói," ông bảo. "Điều bốn." Ông hắng giọng. "Bốn mươi năm nay nó đúng. Và chính vì nó đúng nên tôi phải đem nó đi."
-
-Phải sáu người mới khiêng được cái tủ lên khỏi nước. Isolka tự tay buộc nhãn cho nó, thắt nút hai lần. "Để trên ấy người ta biết cô ấy làm được gì," bà nói.
-
-Bốn giờ kém năm, xe chạy, chở ba trăm tám mươi sáu cái đồng hồ và một cái tủ. Irmirk ngồi trên cùng, tay giữ mũ. Đến chỗ ngoặt ông còn quay lại một lần. Họ không nghe rõ ông gọi gì, nhưng đó là một con số ngắn, và nó đúng.
+Vậy là chương này đã có đủ đồng hồ, và có một xưởng thực hành để bạn tự tay vặn chúng. Bạn có chỉnh được một đồng hồ sao cho nó chỉ 1 với thanh nối này và chỉ 0 với thanh kia không?
 
 ## Bí mật toán học
 
-Gọi $\mathcal P_2$ là tập các công thức $a+bx+cx^2$, tức là các đa thức bậc không quá 2. Đó là một không gian ba chiều. Đọc độ sâu ở chỗ $t$ là một phiếm hàm tuyến tính trên không gian ấy: nó nhận công thức $p$ và trả về con số $p(t)$. Với ba chỗ 0, 3 và 6, ta tìm những công thức mà ở chỗ của mình thì bằng một, ở chỗ của người thì bằng không:
+> **Siêu phẳng.** Không gian con $H$ của $V$ có đối chiều 1 khi và chỉ khi nó là hạt nhân của một phiếm hàm $\varphi\ne0$. Hai phiếm hàm khác 0 có cùng hạt nhân khi và chỉ khi phiếm hàm này là bội của phiếm hàm kia.
+>
+> **Các điều kiện.** Nếu $\dim V=n$ và trong $\varphi_1,\dots,\varphi_m$ có $r$ phiếm hàm độc lập nhưng không bao giờ có nhiều hơn $r$, thì các $v$ thỏa mãn $\varphi_1(v)=\dots=\varphi_m(v)=0$ làm thành một không gian con có số chiều $n-r$.
+>
+> **Nội suy.** Cho $t_0,\dots,t_n$ là các phần tử khác nhau của trường $F$. Trong không gian các đa thức bậc không quá $n$, $l_i(x)=\prod_{k\ne i}\frac{x-t_k}{t_i-t_k}$ làm thành một cơ sở, và các giá trị tại $t_0,\dots,t_n$ là cơ sở đối ngẫu của nó. Vậy $p=\sum_i p(t_i)\,l_i$ với mọi $p$ như thế.
+>
+> **Mọi phiếm hàm.** Mỗi phiếm hàm $\Lambda$ trên không gian này là $\Lambda(p)=\sum_i\Lambda(l_i)\,p(t_i)$. Với diện tích và ba chỗ cách đều, đó là quy tắc Simpson, và quy tắc này đúng cả với bậc 3.
 
-$$l_0=\tfrac{(x-3)(x-6)}{18},\quad l_1=\tfrac{x(6-x)}{9},\quad l_2=\tfrac{x(x-3)}{18}$$
+Dấu $\prod$ đối với phép nhân cũng như $\sum$ đối với phép cộng. Ở đây ta nhân mỗi chỗ một thừa số, trừ chỗ thứ $i$. Tại $t_i$ mọi thừa số đều bằng 1, còn ở mỗi chỗ khác có một thừa số bằng 0. $\Lambda$ là chữ Hy Lạp viết hoa, đọc là "lam-đa".
 
-Đó là **cơ sở Lagrange**, và ba phép đọc là cơ sở đối ngẫu của nó. Nhờ thế truyện 3.2 cho ta ngay hai công thức. Công thức thứ nhất dựng lại mỗi đa thức từ ba con số đọc được:
+## Sổ tay của Alice
 
-$$p=p(0)\,l_0+p(3)\,l_1+p(6)\,l_2$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Một đồng hồ, một chiều | Các đèn để lại 3, 2, 1, 0 | Đếm xem cần bao nhiêu điều kiện |
+| Cơ sở Lagrange | Mỗi người gác có đường cong riêng | Tìm đường cong từ vài giá trị |
+| Ngọn đèn thứ tư | Giáo sư đi một chuyến công cốc | Biết khi nào phép đo không thêm được gì |
+| Quy tắc Simpson | Một, bốn, một, rồi chia ba | Tìm diện tích từ ba chiều cao |
+| Đúng đến bậc 3 | Gò và hố lớn bằng nhau | Biết tin quy tắc đến đâu |
+| Nhiều đoạn ngắn | Không có người gác mang dấu âm | Tính diện tích dài cho yên tâm |
 
-Công thức thứ hai dựng mọi phiếm hàm $\Lambda$ trên $\mathcal P_2$ từ ba phép đọc. Chỉ cần biết nó nói gì với $l_0$, $l_1$ và $l_2$. Tích phân thì nói 1, 4 và 1:
+## Thử nghĩ xem
 
-$$\int_0^6 p(x)\,dx=p(0)+4\,p(3)+p(6)$$
+1. Một bức tường có mép thẳng, nên $p(x)=ax+b$. Tại $x=0$ nó cao 3 và tại $x=1$ nó cao 8. Hãy viết hai đường của hai người gác rồi tìm $p$.
+2. Quy tắc tính sơn cho mép thẳng trông thế nào, nếu có hai đèn ở hai đầu một bức tường từ 0 đến 1?
+3. Trên đồng hồ năm giờ, người ta biết đa thức $p(x)=a+bx$ có $p(1)=4$ và $p(2)=2$. Hãy tìm $p(0)$.
 
-Đó là **quy tắc Simpson**. Với một đoạn dài $h$ bất kỳ có trung điểm $m$, nó là $\frac h6\bigl(p(a)+4p(m)+p(b)\bigr)$. Lấy $n+1$ chỗ khác nhau thì cũng làm được như thế cho mọi đa thức bậc không quá $n$.
-
-Lại còn được biếu thêm. Đa thức $x(x-3)(x-6)$ bằng không ở cả ba cột, mà diện tích của nó cũng bằng không, vì bên trái thừa bao nhiêu thì bên phải thiếu bấy nhiêu. Thế nên quy tắc đúng cả với bậc 3, mà chẳng ai phải trả đồng nào.
-
-Còn một điều về riêng một cái nhãn. Tất cả các vị trí mà nó chỉ không làm thành một **siêu phẳng**: một căn phòng kém cả không gian đúng một chiều. Nếu hai đồng hồ chỉ không ở đúng những vị trí như nhau, thì nhãn này là một bội của nhãn kia. Vậy chỉ cần biết những chỗ một đồng hồ chỉ không là biết được nó, sai khác một thừa số.
-
-## Câu đố
-
-1. Ba trạm hô *3; 2; 1*. Có bao nhiêu nước? Còn khi hô *0; 3; 0* thì sao?
-2. Với công thức không có bình phương thì hai cột là đủ. Chúng đứng ở 0 và ở 1, và hô 3 và 8. Một cột đứng ở 2 sẽ hô bao nhiêu? Bạn hãy tìm hai trọng số lúc nào cũng cho ra tiếng hô ở 2.
-3. Ba đồng hồ có nhãn *1; 2; −1*, *−2; −4; 2* và *1; 2; 1*. Hai cái nào chỉ không ở đúng những vị trí như nhau? Và ở những vị trí nào thì cả ba đều chỉ không?
-
-::: answers
-**1.** Cả hai lần đều là 12. Lần đầu là $3+4\cdot2+1$, lần sau là $0+4\cdot3+0$. **2.** Hai công thức của hai trạm là $1-x$ và $x$. Ở 2 chúng bằng $-1$ và $2$. Vậy lấy hai lần tiếng hô thứ hai trừ đi tiếng hô thứ nhất: $2\cdot8-3=13$. Công thức ấy là $3+5x$. **3.** Cái thứ nhất và cái thứ hai, vì nhãn thứ hai là nhãn thứ nhất nhân với $-2$. Các vị trí ấy làm thành một mặt phẳng. Đồng hồ thứ ba cắt mặt phẳng ấy. Còn lại một chiều: 2; −1; 0 và mọi bội của nó.
+::: {.answers}
+**Lời giải.** 1. Hai đường là $1-x$ và $x$. Vậy $p=3(1-x)+8x=3+5x$. 2. Diện tích dưới $1-x$ là $\frac12$, dưới $x$ cũng thế. Vậy diện tích là $\frac12p(0)+\frac12p(1)$. Ở đây chia đều lại đúng. 3. Với bậc 1, $p(0)=2p(1)-p(2)=8-2=6$, tức là 1 trên đồng hồ. Quả thật $p(x)=1+3x$ cho $p(1)=4$ và $p(2)=7$, mà 7 là 2.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Đáy một con kênh thật thì chẳng theo công thức bậc hai nào cả. Khi ấy quy tắc không đúng hẳn, nhưng thường là khá gần, và muốn gần hơn thì chia thành những đoạn ngắn: mỗi đoạn ba trạm, rồi cộng tất cả lại. Còn đặt thật nhiều trạm cách đều nhau rồi đòi một công thức bậc cao thì chẳng được lợi mấy. Mới chín trạm đã có trọng số âm. Thêm trạm nữa thì trọng số lớn dần, và mỗi sai số nhỏ khi đọc cũng lớn theo.
-
-## Trên bến tàu
-
-Còn lại mười ba. Tám cái của Số Tám, ba cái của căn phòng khóa, hai cái của máy bơm. Cái số bảy vẫn treo trên tường. Cái kia thì treo sau cối xay dầu, chỗ Oliver đã bò vào, và chính Isolka đã xin giữ nó. "Chỉ có cô ấy đứng đằng sau mà nói được chuyện đằng trước," bà bảo. "Với lại trong ấy ấm." Sáng mai bà sẽ chào bức tường trong một phút, rồi bà sẽ nằm sấp xuống.
-
-::: verse
-| Treo sau lưng máy tối om,
-| chẳng ai soi tới, chẳng dòm thấy ai.
-| Hỏi gì cũng đáp chẳng sai,
-| mặt nào đằng trước góp vài tiếng chung.
-:::
-
-"Ở đây dây đai chạy ngược," Oliver nói. Cậu nói tỉnh bơ, như người ta nói chuyện thời tiết.
-
-Lần này bà Gessolk đem súp ra tận mép nước. Họ ngồi trên bến, chỉ có Gerdisk là chèo sang ngồi lại trên cột của mình. Ông thích chỗ ấy.
-
-"Hai," lát sau ông nói.
-
-Thoạt đầu không ai hiểu. Rồi Oliver giơ đèn ra. Cột giữa nhô khỏi mặt nước ít hơn hồi trưa một vạch.
-
-"Hai, năm, hai," Alice nói.
-
-"Hai mươi tư," Oliver nói, cái thìa còn chưa kịp đặt xuống. Rồi cậu nói tiếp: "Mới có một buổi chiều, sáu ô ở đâu ra thế?"
-
-Mọi người cùng lắng nghe. Trong giếng thang, chỗ xưa nay vẫn nhỏ giọt, nước đang chảy.
-
-"Trên kia trời ấm," Gessolk nói. "Giữa tháng Mười Hai." Bà bỏ mũ ra, giơ xuống dưới chỗ nước gần nhất. Chẳng mấy chốc mũ đã đầy.
-
-Dunmirra nhắm mắt. Bà đứng như thế rất lâu, mặt hướng về phía gian phòng của Số Tám. Rồi bà thò tay vào túi tạp dề, sâu lắm, dưới cả mấy mẩu phấn, và lấy ra một vật có hai đầu để cho vào tai.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Ông thợ dệt và con quỷ**
-
-Thomas Simpson sinh năm 1710 ở Market Bosworth, nước Anh. Cha ông là thợ dệt, và ông cũng làm thợ dệt. Ông tự học toán rồi dạy toán ở Nuneaton. Năm 1733 ông phải trốn sang Derby, vì trong một buổi xem sao, ông hoặc người phụ việc đã hóa trang thành quỷ làm một cô gái khiếp sợ. Ở London ông giảng bài trong các quán cà phê, về sau thì dạy ở học viện quân sự Woolwich. Quy tắc 1; 4; 1 mang tên ông, nhưng chính ông nói là học được của Newton. Bù lại, phương pháp tìm nghiệm của Newton có được dạng ta dùng hôm nay là nhờ ông.
+**Nghe giảng với giá một xu.** Thomas Simpson là con một người thợ dệt, lúc đầu cũng làm thợ dệt và tự học toán, không có thầy. Năm 1733 ông phải vội vàng rời thị trấn Nuneaton, vì ông hoặc người phụ việc đã hóa trang thành quỷ trong một buổi chiêm tinh và làm một cô gái hoảng sợ. Về sau ông dạy học trong các quán cà phê ở London. Khách trả một xu ở cửa, uống cà phê và nghe giảng, nên có người gọi các quán ấy là Đại học Một xu. Quy tắc mang tên ông là ông học từ Newton, chính ông đã nói vậy. Ngược lại, phương pháp giải phương trình từng bước mà ngày nay mang tên Newton có được dạng hiện nay là nhờ Simpson.
 
 *Nguồn: MacTutor History of Mathematics, "Thomas Simpson".*
-:::
 
-::: card
-**Định lý này của ai? · Muộn mười sáu năm**
+**Đám cưới có thùng rượu.** Năm 1613 Johannes Kepler cưới vợ lần thứ hai. Trong tiệc cưới, ông để ý cách người bán rượu tính xem thùng chứa bao nhiêu: người ấy thọc một cây thước qua lỗ thùng, chếch tới mép xa nhất, rồi đọc đúng một con số. Kepler thắc mắc vì sao làm thế lại được, khi thùng có nhiều dáng khác nhau. Hai năm sau, cuốn sách của ông về thể tích thùng rượu được in ở Linz. Ông hình dung thùng rượu bị cắt thành những lát rất mỏng. Cách tính ấy được nhiều người khác phát triển thêm, và là một trong những nguồn gốc của phép tính diện tích và thể tích.
 
-Những công thức mà ở chỗ của mình thì bằng một, ở chỗ của người thì bằng không, nay mang tên Joseph-Louis Lagrange. Nhưng ngay từ năm 1779 Edward Waring, giáo sư ở Cambridge, đã cho in công thức ấy ở London, trong bài "Problems concerning interpolations". Mười sáu năm sau Lagrange mới công bố, và có vẻ như không biết bài kia. Erik Meijering đã viết một bản lịch sử dài về phép nội suy, từ Babylon cổ đại đến hình ảnh trên máy tính ngày nay. Trong bản ấy công thức mang cả hai tên, Waring đứng trước. Ở hầu hết các sách khác, nó vẫn chỉ mang một cái tên.
-
-*Nguồn: E. Meijering, "A Chronology of Interpolation", Proceedings of the IEEE 90, 2002, trang 319 đến 342.*
-:::
-
-::: links
-**Truyện sau:** 4.1, *Ba hành lang trên một mặt phẳng*, ở đó hỏi từng đôi một thì chưa đủ.
-
-**Quay lại:** 3.2, *Của mình thì một, của người thì không*, nơi có câu vè ấy. Và N1 4.1, *Một nửa, rồi một nửa của một nửa*, có tấm thẻ về những tam giác của Archimedes.
-
-**Bưu thiếp từ ga N2** (Giải tích nhiều biến): *"Oliver thân mến, ngọn đồi của chúng tôi có chín trạm quan sát, ba hàng ba cột. Trạm ở giữa đáng gấp mười sáu lần một trạm ở góc. Bây giờ chẳng ai chịu ngồi ở góc nữa. Edmund & Sons, chi nhánh Đồi."*
-
-**Trong Math3 Handbook:** A2, mục 3.7, mệnh đề `prop:dual-hyperplane` và `prop:dual-lagrange`, định nghĩa `def:dual-lagrange-basis`, ví dụ `ex:dual-simpson`, cạm bẫy `pit:dual-equal-nodes`.
-:::
+*Nguồn: MacTutor History of Mathematics, "Johannes Kepler".*
