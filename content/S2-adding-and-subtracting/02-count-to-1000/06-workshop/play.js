@@ -46,7 +46,7 @@ Tales.start('snail-line', (box, lang) => {
   function tell() {
     const n = asked.length;
     if (found) say.textContent = vi ? `Ốc sên ở đây, số ${at}. Em đã hỏi ${n} lần. Bấm “Ốc sên khác” để tìm tiếp.` : `Here it is, at ${at}. You asked ${n} ${n === 1 ? 'time' : 'times'}. Press “New snail” to look for another one.`;
-    else say.textContent = room() + (vi ? ` Em đang ở số ${at}. ` : ` You are at ${at}. `) + (asked.includes(at) ? (vi ? 'Em đi tới một số khác nhé.' : 'Go to another number.') : (vi ? 'Muốn hỏi số này thì bấm “Hỏi”.' : 'Press “Ask” to ask for this number.'));
+    else say.textContent = (asked.includes(at) ? (vi ? `Vạch sơn đáp: ${at < snail ? 'lớn hơn' : 'bé hơn'}. ` : `The line says: ${at < snail ? 'greater' : 'less'}. `) : '') + room() + (vi ? ` Em đang ở số ${at}. ` : ` You are at ${at}. `) + (asked.includes(at) ? (vi ? 'Em đi tới một số khác nhé.' : 'Go to another number.') : (vi ? 'Muốn hỏi số này thì bấm “Hỏi”.' : 'Press “Ask” to ask for this number.'));
     list.textContent = n ? (vi ? 'Các số em đã hỏi: ' : 'You asked for: ') + asked.join(', ') + '.' : '';
   }
   const button = (word, label, f) => el('button', { type: 'button', 'aria-label': label, onclick: f }, word);
@@ -68,6 +68,6 @@ Tales.start('snail-line', (box, lang) => {
     ask.disabled = found || asked.includes(at);
     draw(); tell();
   }
-  box.append(svg, say, el('div', { class: 'row' }, ...steps), el('div', { class: 'row' }, ask, fresh), list);
+  box.append(svg, say, el('div', { class: 'row' }, ...steps.slice(3)), el('div', { class: 'row' }, ...steps.slice(0, 3).reverse()), el('div', { class: 'row' }, ask, fresh), list);
   show();
 });

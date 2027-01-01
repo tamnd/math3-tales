@@ -45,7 +45,7 @@ Now Euclid wakes up after all, because somebody is talking about him. He stretch
 
 "Four hundred and twelve," reads Alice. "Three hundred and eighty-nine."
 
-They want to lift the crate onto the cart. Then the professor comes round the corner and pushes a third crate in front of him. He had forgotten it.
+They want to lift the crate with four hundred and twelve rods onto the cart. Then the professor comes round the corner and pushes a third crate in front of him. He had forgotten it.
 
 *Open the blue lid first.*
 

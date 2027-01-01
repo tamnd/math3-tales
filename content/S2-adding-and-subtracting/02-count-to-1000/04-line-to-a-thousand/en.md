@@ -7,7 +7,7 @@ by: "A snail on the low wall"
 
 Alice has met a snail, and she wants to visit it again tomorrow. So she needs to know where it lives.
 
-That should not be hard. The snail sits on the low wall, and along this wall runs the white line with its numbers, from 0 to 1000. Each hundred has a thick mark. Between two hundreds stand the thin marks, and each thin mark is ten more. Tiny ticks count the ones.
+The snail sits on the low wall, and along this wall runs the white line with its numbers, from 0 to 1000. Each hundred has a thick mark. Between two hundreds stand the thin marks, and each thin mark is ten more. Tiny ticks count the ones.
 
 But here ivy hangs over the wall. It has covered all the thin marks. One can only see a thick mark on the left and a thick mark on the right.
 
@@ -29,7 +29,7 @@ How wide are its steps? Under the ivy nobody can see that. Oliver walks along th
 
 ![How many more is one twig?](figs/03-en.svg)
 
-Alice counts the tiny ticks along the twig, slowly, with the tip of her finger. Ten!
+Alice counts the tiny ticks along the twig, slowly, with her finger. Ten!
 
 And this twig fits everywhere on the white line, also where one sees nothing.
 
@@ -51,11 +51,11 @@ So they do not stop at the snail. They lay the twig down again and again, until 
 
 This time the finger and the wall say it at the same place.
 
-Behind the wall comes Hanno the donkey. He puts his nose into the ivy, because he puts his nose into everything. The leaves tickle him. Hanno sneezes, and the ivy flies up like a blanket.
+Behind the wall comes Hanno the donkey. He puts his nose into the ivy, and the leaves tickle him. Hanno sneezes, and the ivy flies up like a blanket.
 
 ![Now the line is free. Count the thin marks up to the snail.](figs/06-en.svg)
 
-The snail has gone into its shell. It waits until the ivy has come down again. Then it puts out one eye, and the other eye, and creeps on.
+The snail has gone into its shell. When the ivy has come down again, it puts out one eye, and the other eye, and creeps on.
 
 Alice bends over it with the pencil in her hand.
 

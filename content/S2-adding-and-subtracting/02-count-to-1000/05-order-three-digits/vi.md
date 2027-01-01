@@ -45,7 +45,7 @@ Nghe nhắc tới mình mãi, cuối cùng Euclid cũng dậy. Mèo ta vươn va
 
 Alice đọc: "Bốn trăm mười hai. Ba trăm tám mươi chín."
 
-Hai bạn định khiêng thùng lên xe. Đúng lúc ấy, giáo sư Abel từ góc nhà đi ra, đẩy theo một thùng nữa. Ông để quên nó từ sáng.
+Hai bạn định khiêng thùng bốn trăm mười hai que lên xe. Đúng lúc ấy, giáo sư Abel từ góc nhà đi ra, đẩy theo một thùng nữa. Ông để quên nó từ sáng.
 
 *Mở nắp xanh trước đã.*
 

@@ -7,7 +7,7 @@ by: "Ốc sên trên bức tường thấp"
 
 Alice mới quen một con ốc sên. Mai cô bé muốn tới thăm nó lần nữa, nên phải biết nhà nó ở đâu.
 
-Chuyện này chắc không khó. Ốc sên đang bò trên bức tường thấp, mà dọc bức tường có vạch sơn trắng ghi số từ 0 tới 1000. Cứ mỗi trăm là một vạch to. Giữa hai vạch to có các vạch nhỏ, mỗi vạch nhỏ là thêm mười. Còn những vạch bé tí thì đếm từng một.
+Ốc sên đang bò trên bức tường thấp, mà dọc bức tường có vạch sơn trắng ghi số từ 0 tới 1000. Cứ mỗi trăm là một vạch to. Giữa hai vạch to có các vạch nhỏ, mỗi vạch nhỏ là thêm mười. Còn những vạch bé tí thì đếm từng một.
 
 Nhưng chỗ này dây thường xuân mọc trùm lên tường. Lá che hết các vạch nhỏ. Chỉ còn thấy một vạch to bên trái và một vạch to bên phải.
 
@@ -51,11 +51,11 @@ Thế nên tới chỗ ốc sên hai bạn chưa dừng. Hai bạn đặt cành 
 
 Lần này ngón tay và bức tường cùng nói năm trăm ở một chỗ.
 
-Phía sau tường, chú lừa Hanno đi tới. Hanno dúi mũi vào đám lá, vì thứ gì chú cũng phải dúi mũi vào. Lá làm chú nhột mũi. Hanno hắt hơi một cái, cả đám lá tung lên như tấm chăn.
+Phía sau tường, chú lừa Hanno đi tới. Chú dúi mũi vào đám lá, lá làm chú nhột mũi. Hanno hắt hơi một cái, cả đám lá tung lên như tấm chăn.
 
 ![Bây giờ thấy hết vạch rồi. Em đếm các vạch nhỏ tới chỗ ốc sên nhé.](figs/06-vi.svg)
 
-Ốc sên đã rụt vào vỏ. Nó đợi cho lá rủ xuống hết. Rồi nó thò một mắt ra, thò nốt mắt kia, và bò tiếp.
+Ốc sên đã rụt vào vỏ. Đợi lá rủ xuống hết, nó mới thò một mắt ra, thò nốt mắt kia, rồi bò tiếp.
 
 Alice cầm bút chì, cúi xuống nhìn.
 
