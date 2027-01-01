@@ -42,8 +42,8 @@ def draw(lang, t, num):
     cloth(s, BOARD)
     s.rect(155, 24, 390, 56, CREAM, DARK, 2.4, r=6)
     s.text(350, 60, t['order'], size=24, bold=True)
-    squares(s, 240, 216, FELT_ROWS, FELT_COLUMNS, 78)
-    squares(s, 560, 216, FELT_ROWS, FELT_COLUMNS, 22)
+    squares(s, 240, 216, FELT_ROWS, FELT_COLUMNS, 81)        # 4 1/2 times as long as the small ones, so this felt is 18 cm long
+    squares(s, 560, 216, FELT_ROWS, FELT_COLUMNS, 18)
     s.save('01', lang, t['a'])
 
     # the ruler, the square and the finger: 1 cm is 88 wide
@@ -64,12 +64,14 @@ def draw(lang, t, num):
     s.path('M524 214 q52 14 102 0', stroke='#6f4323', width=2.4, opacity=0)
     s.save('02', lang, t['b'])
 
-    s = Sheet(700, 280)
+    s = Sheet(700, 300)
     cloth(s, '#ead9bd')
-    c = 48
-    squares(s, 450, 140, FELT_ROWS, FELT_COLUMNS, c)
+    c = 42                                      # the egg is 5.7 cm high at this scale
+    squares(s, 450, 150, FELT_ROWS, FELT_COLUMNS, c)
+    s.add('<g transform="translate(-18 -6) scale(1.12)">')
     s.path('M190 32 C236 32 272 108 272 158 C272 210 238 246 190 246 C142 246 108 210 108 158 C108 108 144 32 190 32 Z', fill='#fdf0da', stroke='#9a7343', width=4)
     s.path('M150 100 Q162 66 184 56', stroke='#fff', width=10, opacity=0, extra='stroke-linecap="round"')
+    s.add('</g>')
     s.save('03', lang, t['c'])
 
     s = Sheet(700, 470)
@@ -94,7 +96,7 @@ def draw(lang, t, num):
         s.line(100, 54 + k * M, 100 + FLOOR_COLUMNS * M, 54 + k * M, '#fff', 4)
     s.rect(100, 54, FLOOR_COLUMNS * M, FLOOR_ROWS * M, 'none', JOINT, 5)
     patch(s, 104, 58)
-    s.add(kit.cat(160, 148, .75))
+    s.add('<circle cx="114" cy="65.5" r="6" fill="#fff" stroke="#3f78b5" stroke-width="1.6"/>', kit.cat(146, 112, .75, look=-1))     # the milk on its tablecloth
     s.save('06', lang, t['f'])
 
     s = Sheet(700, 270)

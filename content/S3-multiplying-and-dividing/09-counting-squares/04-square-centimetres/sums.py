@@ -13,5 +13,6 @@ if __name__ == '__main__':
     assert small == 10_000
     years = floor * small / patch / 365
     assert 1.8 < years < 2                             # "in about two years", if he works every morning
+    assert 660 < floor * small / patch < 700           # "almost seven hundred plates"
     assert 4 * 6 == 24 and 5 * 6 == 30                 # Now you 2, Think about it 1
     assert 2 * .1 == .2                                # History: two sheets of paper, 0.1 mm each
