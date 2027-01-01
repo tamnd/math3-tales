@@ -17,9 +17,11 @@ On the coast road a white stone stands after each thousand steps. There is a rul
 
 "At the stone," says Alice, and they let go of each other's hand.
 
-![The glass shows where they are. Which stone is nearer for Oliver? Which one is nearer for Alice?](figs/02-en.svg)
+The children cannot see the stones. We can, because we have a glass that looks through fog.
 
-It is a thousand steps from one stone to the next. Put a finger on each child, and count in hundreds if that helps you. Then let your fingers walk.
+![From one mark on the road to the next there are a hundred steps. Which stone is nearer for Oliver? Which one is nearer for Alice?](figs/02-en.svg)
+
+It is a thousand steps from one stone to the next. Put a finger on each child, and count the marks: a hundred, two hundred, three hundred. Then let your fingers walk.
 
 Oliver walks and counts. He can hear Alice's feet, and then he can hardly hear them, and then he cannot hear them at all. That is the fog, he thinks. It swallows everything.
 
@@ -33,52 +35,54 @@ A thousand steps of road lie between the bread and the cheese.
 
 Oliver counts again in his head. From 6499 back to 6000 it was 499 steps. On to 7000 it would have been 501. So he sits at the right stone.
 
-Alice counts again too. She stood at 6500, and that is exactly the middle. In the middle one goes up, as everybody has agreed. So she also sits at the right stone.
+Alice counts again too. She stood at 6500, and that is exactly the middle. In the middle one goes on to the greater number: people have agreed on that. So she also sits at the right stone.
 
 They walk towards each other until they meet. It is the place where they shook hands. Alice takes a stick, and they write their two numbers in the sand.
 
 ![Which digits of the two numbers are not the same?](figs/04-en.svg)
 
+Only the 6 is the same. And yet it was no more than one step!
+
 "But I had two nines," says Oliver. "No digit is greater than a nine! They nearly made me turn round and go the other way."
 
 Alice draws the road from stone to stone, and she cuts it into ten pieces of a hundred steps.
 
-![How many full hundreds has Oliver gone from the stone? How many has Alice?](figs/05-en.svg)
+![How many full hundreds has Oliver gone from the stone? How many has Alice? (Oliver's gap is drawn wider than it is, or nobody would see it.)](figs/05-en.svg)
 
 Oliver has four full hundreds and 99 steps. The two nines do what they can, but they do not fill the fifth hundred. So he is not yet in the middle. With one step more there are five full hundreds, and five hundreds *are* the middle.
 
 Whoever wants to go to a thousand needs only the hundreds. Four or less: go back. Five or more: go on.
 
-*Ask the next digit, and not the last one.*
+*Ask the digit right after the thousands, and not the last one.*
 
 ::: {.verse}
 **Two Nines in the Fog**
 
 | The nine at the end gives a shout, and it begs:
 | "I am a nine, so get up on your legs!"
-| Ask the next digit. A four says: "Turn back."
+| Ask only the hundreds. A four says: "Turn back."
 | A five says: "Walk on to the stone down the track."
 :::
 
-There is one more thing in the grass at step 6500. It is black, and it has waited there the whole time. Euclid the cat has not walked to any stone. He saw the cheese go away, and he was sure that it would come back.
+There is one more thing in the grass at step 6500. It is black, and it has waited there the whole time. Euclid the cat has not walked to any stone. He smelled how the cheese went away, and he was sure that it would come back.
 
 ![What did each of them bring to the sandwiches?](figs/06-en.svg)
 
 ## Now you
 
-You need a long strip of paper, a shorter one and a pencil. The long strip gets five boxes, and the short one gets three.
+You need two long strips of paper, a short one and a pencil. Each long strip gets five boxes, and the short one gets three. All the boxes have the same size.
 
 ![The number is 24 873, and you want to go to the nearest thousand. Which digit do you ask?](figs/07-en.svg)
 
-1. Write the digits 2, 4, 8, 7, 3 into the long strip. Write a 0 into each box of the short strip.
+1. Write the digits 2, 4, 8, 7, 3 into a long strip. Write a 0 into each box of the short strip.
 2. Fold the last three boxes to the back. Now you see only the thousands.
 3. Unfold one box, and only one. Ask its digit: back or on?
-4. If it says "on", write one thousand more. Then lay the short strip over the last three boxes, and read the new number aloud.
-5. Do the same with 24 399. Does the 9 at the end have anything to say?
+4. If it says "on", cross out the 24 and write 25 above it. If it says "back", the 24 stays. Then lay the short strip over the last three boxes, and read the new number aloud.
+5. Do the same with 24 399 on the other long strip. Does the 9 at the end have anything to say?
 
 ## The mathematical secret
 
-> You want to round to a place? Look at the digit just to the right of it. With 0, 1, 2, 3 or 4 you go down. With 5, 6, 7, 8 or 9 you go up.
+> You want to round to a place? Look at the digit just to the right of it. With 0, 1, 2, 3 or 4 you go back: you round down. With 5, 6, 7, 8 or 9 you go on: you round up.
 
 For the nearest thousand this is the hundreds digit. After that, zeros stand in the places on the right: 24 873 ≈ 25 000.
 
