@@ -36,7 +36,7 @@ This plan is for writers. It is not in the books. The handbook text is Chapter 3
 | 3.4 | The common zeros of the list are the room again | A list of zeros says nothing | Two planes meet in the shaft |
 | 3.4 | A gauge on the quotient is a gauge that is 0 on the room | | Two people use different places of one shadow |
 | 3.4 | The annihilator is not the orthogonal complement | It is the same as in A1 Chapter 10 | The line of (1, 1) on the clock with two hours |
-| 3.5 | The dual map takes a gauge at the exit to a gauge at the entrance | Backwards means undo | A belt, a cap, and a gauge that is y at the entrance |
+| 3.5 | The dual map takes a gauge at the exit to a gauge at the entrance | Backwards means undo | A belt, a cap on one of its hooks, and a gauge that is y at the entrance |
 | 3.5 | Its matrix is the transpose | The transpose is only a game with rows | The row (1 0 -1) times the plate |
 | 3.5 | Two machines: the last one comes first on the way back | | The gauge at the end of two machines |
 | 3.5 | The gauges that come back as 0 are the annihilator of the image; T is onto when T' loses nothing | | The gauge 2p - q - 2r |
@@ -46,8 +46,8 @@ This plan is for writers. It is not in the books. The handbook text is Chapter 3
 | 3.6 | The image of T' is the annihilator of the kernel, a test for mixtures of rows | | Can one still read x - y afterwards? |
 | 3.6 | Number Eight: 6 from the front and 6 from behind | | Eight dials before and after one beat |
 | 3.6 | Many gauges, few independent ones | Forty gauges say forty things | Forty gauges on two handles |
-| 3.7 | A room one dimension smaller is described by one gauge; m independent gauges take m dimensions, and a dependent one takes none | Each new reading helps | Lamps, one after the other, and a fourth lamp |
-| 3.7 | The Lagrange basis has the evaluations as its dual basis | Between the lamps anything can happen | Heights 1, 2, 5 |
+| 3.7 | A room one dimension smaller is described by one gauge; m independent gauges take m dimensions, and a dependent one takes none | Each new reading helps | Lamps, one after the other, and a fourth lamp in the coal store, where the wall goes on |
+| 3.7 | The Lagrange basis has the evaluations as its dual basis | Between the lamps anything can happen | Heights 1, 2, 5. At 3 the three curves show 1, -3 and 3, the amounts for the fourth lamp |
 | 3.7 | Each functional is a mixture of the evaluations: Simpson's rule | Equal shares | Paint for a wall |
 | 3.7 | Exact up to degree 3, not for degree 4; many equal steps are not better | More lamps are always better | The curve that is 0 under each lamp |
 
