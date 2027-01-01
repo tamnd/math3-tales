@@ -2,6 +2,7 @@
 
 What the whole volume shares is in figs/cakes.py.
 """
+# ruff: noqa: E501  (the lines hold SVG, as in figs.py)
 from math import cos, pi, radians, sin
 
 import kit

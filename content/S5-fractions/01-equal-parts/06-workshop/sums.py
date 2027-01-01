@@ -15,7 +15,7 @@ LETTERS = 'ABCDEFGH'
 
 def side(points, p):
     """Where p lies on the edge: the number of the side and how far along."""
-    for i, (a, b) in enumerate(zip(points, points[1:] + points[:1])):
+    for i, (a, b) in enumerate(zip(points, points[1:] + points[:1], strict=True)):
         if (b[0] - a[0]) * (p[1] - a[1]) == (b[1] - a[1]) * (p[0] - a[0]):
             t = Fraction((p[0] - a[0]) * (b[0] - a[0]) + (p[1] - a[1]) * (b[1] - a[1]), (b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2)
             if 0 <= t < 1:
@@ -41,13 +41,13 @@ def cut(name, one, two):
 
 
 def area(points):
-    return abs(sum(Fraction(a[0] * b[1] - b[0] * a[1]) for a, b in zip(points, points[1:] + points[:1]))) / 2
+    return abs(sum(Fraction(a[0] * b[1] - b[0] * a[1]) for a, b in zip(points, points[1:] + points[:1], strict=True))) / 2
 
 
 def middle(points):
     """The balance point of a piece."""
     x = y = w = Fraction(0)
-    for a, b in zip(points, points[1:] + points[:1]):
+    for a, b in zip(points, points[1:] + points[:1], strict=True):
         c = Fraction(a[0] * b[1] - b[0] * a[1])
         x, y, w = x + (a[0] + b[0]) * c, y + (a[1] + b[1]) * c, w + c
     return x / (3 * w), y / (3 * w)
@@ -91,7 +91,9 @@ def verdicts(name):
 
 
 def once_more(name, line, corner, a, b):
-    """Halves that do not cover each other: the piece with this corner is cut from a to b, the small bit is turned half round about b, and then it covers the other piece."""
+    """Halves that do not cover each other: the piece with this corner is cut from a to b.
+
+    The small bit is turned half round about b, and then it covers the other piece."""
     marks = CAKES[name][1]
     at = lambda c: marks[LETTERS.index(c)]
     both = cut(name, *line)

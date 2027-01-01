@@ -50,7 +50,7 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 344, OAK_TOP)
     a, b = cut('oblong', 'A', 'E')
     s.add(from_above([place(p) for p in a], 'vanilla', width=3.4), from_above([place(p) for p in b], 'rose', width=3.4))
-    for c, (x, y) in zip(LETTERS, marks):
+    for c, (x, y) in zip(LETTERS, marks, strict=True):
         px, py = place((x, y))
         s.add(f'<circle cx="{px}" cy="{py}" r="9" fill="{RUST if c in "AE" else INK}"/>')
         dx, dy = (0 if y in (0, 120) else (-1 if x == 0 else 1)), (-1 if y == 0 else 1 if y == 120 else 0)
@@ -102,7 +102,7 @@ def draw(lang, t, num):
     # 6 a number is missing
     s = Sheet(700, 330)
     shop(s, ground=900, rail=False, lamp=False)
-    for i, ((top, n), icing) in enumerate(zip(TAGS, ('rose', 'chocolate'))):
+    for i, ((top, n), icing) in enumerate(zip(TAGS, ('rose', 'chocolate'), strict=True)):
         y = 126 + 160 * i
         s.rect(0, y, 700, 14, OAK_TOP, DARK, 2.2)
         cake(s, 30, y, 540, n, here=top, k=1.25, icing=icing)

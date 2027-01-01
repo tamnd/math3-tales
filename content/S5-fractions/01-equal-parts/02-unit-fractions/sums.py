@@ -10,7 +10,7 @@ HOME = {n: Fraction(STRIP, n) for n in (2, 3, 4, 6, 8, 12)}  # squares for each 
 if __name__ == '__main__':
     assert [sum(COME[:i + 1]) for i in range(5)] == GUESTS
     assert [PIECE[n] for n in GUESTS] == [30, 20, 15, 10, 5]
-    assert all(a > b for a, b in zip(PIECE.values(), list(PIECE.values())[1:]))
+    assert all(a > b for a, b in zip(PIECE.values(), list(PIECE.values())[1:], strict=False))
     assert PIECE[2] / PIECE[12] == 6                         # so many twelfths are as long as the first piece of Oliver
     assert list(HOME.values()) == [12, 8, 6, 4, 3, 2]
     assert Fraction(CAKE, 5) == 12 and Fraction(CAKE, 8) < 12  # question 1
