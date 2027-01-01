@@ -20,9 +20,7 @@ Lần đầu tiên sau ba mươi năm, bác ghi số được nghỉ một buổ
 
 Trên giấy thì làm thế này. Vẽ hai thanh từ $(0;\ 0)$ trên giấy kẻ ô. Kẻ vạch 0 của đồng hồ dọc theo thanh 2, rồi kẻ một đường song song qua đầu mút thanh 1. Đó là vạch 1. Sau đó đọc xem đi một bước sang phải thì qua mấy vạch, và đi một bước lên trên thì qua mấy vạch. Hai con số ấy là $a$ và $b$.
 
-- Cặp A gồm hai thanh $(1;\ 2)$ và $(1;\ 1)$.
-- Cặp B gồm hai thanh $(1;\ 2)$ và $(2;\ 0)$.
-- Cặp C gồm hai thanh $(1;\ 2)$ và $(2;\ 4)$.
+Thanh 1 luôn là $(1;\ 2)$. Thanh 2 là $(1;\ 1)$ ở cặp A, $(2;\ 0)$ ở cặp B và $(2;\ 4)$ ở cặp C.
 :::
 
 Đây là kết quả. Đoán xong hãy đọc.

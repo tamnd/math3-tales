@@ -20,9 +20,7 @@ A gauge $ax+by$ has two screws, one for $a$ and one for $b$. Here are three pair
 
 On paper it goes like this. Draw the two rods from $(0,0)$ on squared paper. Draw line 0 of your gauge along rod 2 and a parallel line through the tip of rod 1. That one is line 1. Then read off how often the lines are crossed in one step to the right and in one step up. These two numbers are $a$ and $b$.
 
-- Pair A has the rods $(1,2)$ and $(1,1)$.
-- Pair B has the rods $(1,2)$ and $(2,0)$.
-- Pair C has the rods $(1,2)$ and $(2,4)$.
+Rod 1 is always $(1,2)$. Rod 2 is $(1,1)$ in pair A, $(2,0)$ in pair B and $(2,4)$ in pair C.
 :::
 
 This is what comes out. Read it after your guess.

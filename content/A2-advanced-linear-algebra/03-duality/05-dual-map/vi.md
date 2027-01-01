@@ -9,7 +9,7 @@ Cỗ máy hai tay gạt dài hơn người ta tưởng. Sau bức tường là m
 
 Mười lăm phút sau cậu về tới lối vào. Bác ghi số ngồi trên cái xô úp ngược, chìa mũ ra cho cậu. Chiếc mũ chỉ đi mất bốn phút. Nhưng Oliver lại nhìn vào quyển sổ. Trong đó có số chỉ của chiếc đồng hồ ở lối ra, đủ cho mọi cú đẩy tối nay, mà bác thì chưa hề rời cái xô.
 
-"Bác có ra đấy bao giờ," bác nói. "Bác đọc ngay ở đây."
+"Bác chẳng ra đấy bao giờ," bác nói. "Bác đọc ngay ở đây."
 
 Ở đây làm gì có chiếc đồng hồ nào như thế. Vậy bác đọc cái gì?
 
