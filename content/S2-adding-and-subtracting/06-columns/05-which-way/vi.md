@@ -17,7 +17,7 @@ Alice bèn viết ba tấm thẻ. Cô bé giơ tấm thứ nhất lên, còn ch�
 
 ![Em nhìn hai số trên thẻ nhé. Em thấy gì?](figs/01-vi.svg)
 
-Trên bức tường ngoài ngõ có một vạch sơn trắng ghi đủ các số. Oliver nhắm mắt, tìm hai số ấy trong đầu.
+Trên bức tường ngoài ngõ có một đường sơn trắng ghi đủ các số. Oliver nhắm mắt, tìm hai số ấy trong đầu.
 
 ![Từ 298 đến 300 có mấy bước?](figs/02-vi.svg)
 

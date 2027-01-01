@@ -116,4 +116,4 @@ Hai số ấy có tên. Trong phép nhân 6 × 3 = 18, **thừa số** là 6 và
 
 **Chữ "thừa" trong "thừa số".** Nhãn có hai thừa số mà chẳng thừa số nào cả. Chữ "thừa" này là một chữ Hán. Mở từ điển ra, em thấy trước hết chữ ấy có nghĩa là cưỡi ngựa, đi xe, đi thuyền. Đọc tiếp xuống dưới thì có thêm một nghĩa nữa là nhân: "thừa pháp" là phép tính nhân. Vậy thừa số là số đem nhân, không phải là số bị dư ra.
 
-*Nguồn: Từ điển Hán Nôm, mục chữ "thừa" (乘), hvdic.thivien.net, mở ngày 1 tháng 1 năm 2027.*
+*Nguồn: Từ điển Hán Nôm, mục chữ "thừa", hvdic.thivien.net, mở ngày 1 tháng 1 năm 2027.*
