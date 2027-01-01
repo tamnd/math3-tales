@@ -1,89 +1,177 @@
-"""The pictures of D11 4.2. The ropes, the friends and the net are the ones of sums.py."""
-from itertools import pairwise
+"""The pictures of D11 4.2: the ship with ten masts, Oliver's round trips, the longest way, the ring, four masts and the endless net."""
 from math import cos, radians, sin
 
-from kit import GOLD, GREEN, INK, RED, SKIN, line, person, save
-from sums import CORDS, FRIENDS, PEOPLE, ROPE, farthest
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import FOUR, ROPES, TRIANGLES, WAY, net, reach, ring, tree
 
-CORAL = '#a8202e'
-FOLK = dict(F=(20, '#5f8f6b'), E=(16, '#b0543a'), S=(13, '#c2410c'), C=(16, '#8b9096'), M=(16, '#35506e'), P=(15, '#8c5a78'), H=(15, '#c79a2b'), O=(15, '#6b6aa0'), T=(16, '#7a5230'), L=(14, '#3f7a4c'))
-
-
-def face(x, y, who, s=1.0, cross=False, body=34):
-    """One of the ten, head and shoulders; (x, y) is the middle of the head, body is the length of the coat below it."""
-    r, c = FOLK[who]
-    g = f'<path d="M{-r-7} {r+body} V{r+14} C{-r-7} {r-1} {r+7} {r-1} {r+7} {r+14} V{r+body} Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
-    if who == 'P': g += ''.join(f'<path d="M{d*12} -6 C{d*22} 2 {d*17} 14 {d*20} 26" fill="none" stroke="#7a5230" stroke-width="6" stroke-linecap="round"/><circle cx="{d*20}" cy="24" r="3.4" fill="{RED}"/>' for d in (-1, 1))
-    if who == 'O': g += '<circle cy="-17" r="7" fill="#b9b4a6" stroke="#8f8a7c"/>'
-    if who == 'T': g += f'<path d="M0 {r+3} L-7 {r+body} H7 Z" fill="#f6efe0"/><ellipse cx="-15" cy="1" rx="5" ry="7" fill="#e9e6de"/><ellipse cx="15" cy="1" rx="5" ry="7" fill="#e9e6de"/>'
-    g += f'<circle r="{r}" fill="{SKIN}" stroke="{INK}" stroke-width="1.4"/>'
-    if who == 'F': g += '<path d="M0 8 C-5 4 -11 7 -14 12 C-8 14 -3 13 0 10 C3 13 8 14 14 12 C11 7 5 4 0 8 Z" fill="#5a4632"/><path d="M-20 -4 C-18 -9 -16 -12 -14 -14 M20 -4 C18 -9 16 -12 14 -14" stroke="#5a4632" stroke-width="4"/>'
-    if who == 'E': g += '<path d="M-16 -2 C-18 -22 14 -24 16 -3 C8 -8 0 -9 -5 -10 C-8 -6 -12 -3 -16 -2 Z" fill="#8a4a2b"/>'
-    if who == 'S': g += f'<path d="M-13 -4 A13 13 0 0 1 13 -4 H21" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>'
-    if who == 'C': g += f'<path d="M-17 -6 C-16 -20 14 -20 17 -6 Z" fill="#5a5f66" stroke="{INK}" stroke-width="1.4"/><path d="M-19 -5 H21" stroke="{INK}" stroke-width="3.4" stroke-linecap="round"/><path d="M10 {r+11} L13 {r+27} H25 L28 {r+11} Z" fill="#fffdf4" stroke="{INK}" stroke-width="1.4"/><path d="M14 {r+11} V{r+4} M19 {r+11} V{r+2} M24 {r+11} V{r+5}" stroke="{GOLD}" stroke-width="3.4"/>'
-    if who == 'M': g += f'<path d="M-15 -7 H15 L17 -15 C8 -20 -8 -20 -17 -15 Z" fill="#fff" stroke="{INK}" stroke-width="1.4"/><path d="M-15 -7 H15" stroke="#35506e" stroke-width="4"/><path d="M-13 5 C-10 17 10 17 13 5 C6 9 -6 9 -13 5 Z" fill="#a9873a"/>'
-    if who == 'P': g += '<path d="M-15 0 C-16 -20 16 -20 15 0 C10 -7 4 -10 0 -12 C-4 -10 -10 -7 -15 0 Z" fill="#7a5230"/>'
-    if who == 'O': g += '<path d="M-15 -1 C-16 -19 16 -19 15 -1 C8 -9 -8 -9 -15 -1 Z" fill="#b9b4a6"/><g fill="none" stroke="#3b3a36" stroke-width="1.2"><circle cx="-5" cy="1" r="4.4"/><circle cx="5" cy="1" r="4.4"/></g>'
-    if who == 'H': g += f'<path d="M-9 -9 C-9 -19 9 -19 9 -9 Z" fill="#7a2f52" stroke="{INK}" stroke-width="1.4"/><path d="M-22 -8 H22" stroke="#7a2f52" stroke-width="5" stroke-linecap="round"/><path d="M8 -12 C14 -34 34 -34 36 -22 C28 -26 18 -18 8 -12 Z" fill="#4f9bb0" stroke="{INK}" stroke-width="1.1"/>'
-    if who == 'L': g += f'<path d="M-15 8 C-20 -20 20 -20 15 8 C12 -6 -12 -6 -15 8 Z" fill="{c}" stroke="{INK}" stroke-width="1.4"/><path d="M12 {r+5} C20 {r-3} 27 {r+3} 24 {r+10} C22 {r+18} 28 {r+20} 26 {r+26}" fill="none" stroke="#a8202e" stroke-width="5" stroke-linecap="round"/><circle cx="15" cy="{r+2}" r="1.3" fill="#fff"/>'
-    if cross: g += f'<path d="M-9 -5 L-2 -1 M9 -5 L2 -1" stroke="{INK}" stroke-width="2" stroke-linecap="round"/><path d="M-6 {r*.55+2:.1f} q3 -5 6 0 q3 5 6 0" fill="none" stroke="{INK}" stroke-width="1.8" stroke-linecap="round"/><circle cx="-5" cy="1" r="1.6" fill="{INK}"/><circle cx="5" cy="1" r="1.6" fill="{INK}"/>'
-    else: g += f'<circle cx="-5" cy="1" r="1.8" fill="{INK}"/><circle cx="5" cy="1" r="1.8" fill="{INK}"/>'+('' if who in 'FM' else f'<path d="M-4 {r*.5:.1f} q4 3 8 0" fill="none" stroke="{INK}" stroke-width="1.5" stroke-linecap="round"/>')
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})">{g}</g>'
-
-
-def room(h, floor):
-    return [f'<rect width="800" height="{h}" fill="#efdcb8"/><path d="M0 {floor} H800 V{h} H0 Z" fill="#9a7450"/>', *(line(0, y, 800, y, '#7d5c3e', 1.8) for y in range(floor+24, h, 32))]
+HULL = '#efe6d2'
+TEXT = {
+    'en': dict(bow='bow', back='{} back', step='1 step back', steps='{} steps back', last='last mast', new='a new mast?', longer='then the way would go on',
+               one='one place', third='the third rope', far='3 steps or more', four='4 masts, 3 ropes at each', round='a ring over all four', on='and so on', after=['1 step: {} masts', '2 steps: {} masts', '3 steps: {} masts'],
+               road=[('A longest way', 'finitely many ways'), ('Its last mast', 'nowhere new to go'), ('Three ropes back', 'one goes 3 steps or more'), ('The ring', 'at least 4 masts')],
+               titles=['A ship from above with masts A to J. Each small mast is joined to its partner, to A and to B',
+                       'The same ship with three triangles: A, C, D, then E, F, B, then I, J, A',
+                       'The eight masts C, D, A, E, F, B, G, H in a row. Three arcs lead from H back to G, B and A',
+                       'A row of masts. From the last one a dashed rope leads to a new mast',
+                       'The last mast and the masts one and two steps before it. The third rope reaches farther back',
+                       'The ship with the ring A, E, F, B, G, H', 'Four masts that are all joined, and a ring over all four',
+                       'A net that grows outward from one mast: 1, 3, 6 and 12 masts', 'Four boxes: a longest way, its last mast, three ropes back, the ring']),
+    'vi': dict(bow='mũi tàu', back='lùi {}', step='lùi 1 bước', steps='lùi {} bước', last='cột cuối', new='cột mới?', longer='thế thì còn đi tiếp được',
+               one='một chỗ', third='sợi dây thứ ba', far='từ 3 bước trở lên', four='4 cột, mỗi cột 3 sợi dây', round='một vòng qua cả bốn cột', on='cứ thế mãi', after=['1 bước: {} cột', '2 bước: {} cột', '3 bước: {} cột'],
+               road=[('Lối đi dài nhất', 'chỉ có hữu hạn lối'), ('Cột cuối', 'không còn cột mới'), ('Ba sợi dây lùi', 'một sợi lùi ít nhất 3 bước'), ('Vòng khép lại', 'ít nhất 4 cột')],
+               titles=['Con tàu nhìn từ trên xuống với các cột từ A đến J. Mỗi cột con nối với cột cùng đôi, với A và với B',
+                       'Vẫn con tàu ấy với ba tam giác: A, C, D, rồi E, F, B, rồi I, J, A',
+                       'Tám cột C, D, A, E, F, B, G, H xếp thành hàng. Ba cung dẫn từ H về G, B và A',
+                       'Một hàng cột. Từ cột cuối, một sợi dây nét đứt dẫn sang một cột mới',
+                       'Cột cuối và hai cột ngay trước nó. Sợi dây thứ ba lùi xa hơn',
+                       'Con tàu với vòng A, E, F, B, G, H', 'Bốn cột nối với nhau từng đôi một, và một vòng qua cả bốn cột',
+                       'Tấm lưới mọc ra từ một cột: 1, 3, 6 rồi 12 cột', 'Bốn chiếc hộp: lối đi dài nhất, cột cuối, ba sợi dây lùi, vòng khép lại']),
+}
+PLACE = {'A': (335, 62), 'B': (335, 318)} | {m: (83 + 72 * k, 190) for k, m in enumerate('CDEFGHIJ')}
 
 
-def knot(p, c='#b98a45', w=7):
-    """A rope through the points p, thick, with a lighter thread in the middle."""
-    d = f'M{p[0][0]:.1f} {p[0][1]:.1f}'
-    for (x1, y1), (x2, y2) in pairwise(p): d += f' Q{(x1+x2)/2:.1f} {(y1+y2)/2+12:.1f} {x2:.1f} {y2:.1f}'
-    return f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="{w+2}" stroke-linecap="round" stroke-linejoin="round"/><path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/><path d="{d}" fill="none" stroke="#e8d3a0" stroke-width="{w/3:.1f}" stroke-dasharray="5 6"/>'
+def ship(s, t, strong=(), pale=False, dim=()):
+    """The ship from above. strong has pairs (ropes, colour) that are drawn thick."""
+    s.path('M40 190C40 60 110 22 300 22C470 22 590 90 682 190C590 290 470 358 300 358C110 358 40 320 40 190z', HULL, GREY, 1.5)
+    for a, b in ROPES:
+        s.line(*PLACE[a], *PLACE[b], '#c9bfa6' if pale else GREY, 1.6)
+    for ropes, colour in strong:
+        for a, b in ropes:
+            s.line(*PLACE[a], *PLACE[b], colour, 6)
+    for m, (x, y) in PLACE.items():
+        s.dot(x, y, GREY if m in dim else INK, 19 if m in 'AB' else 15, m)
 
 
-def lizard(x, y, s=1.0, turn=0):
-    """The lizard, seen from above, red with a long tail."""
-    legs = ''.join(f'<path d="M{a} {b} q{c} {d} {e} {f}" fill="none" stroke="{CORAL}" stroke-width="4" stroke-linecap="round"/>' for a, b, c, d, e, f in ((10, 5, 4, 8, 12, 10), (10, -5, 4, -8, 12, -10), (-12, 5, -4, 8, -12, 9), (-12, -5, -4, -8, -12, -9)))
-    return f'<g transform="translate({x} {y}) rotate({turn}) scale({s})">{legs}<path d="M-14 0 C-34 -10 -40 12 -62 2" fill="none" stroke="{CORAL}" stroke-width="6" stroke-linecap="round"/><ellipse rx="20" ry="8" fill="{CORAL}" stroke="{INK}" stroke-width="1.4"/><path d="M16 -6 Q34 -8 38 0 Q34 8 16 6 Z" fill="{CORAL}" stroke="{INK}" stroke-width="1.4"/><circle cx="29" cy="-4" r="1.8" fill="{INK}"/><circle cx="29" cy="4" r="1.8" fill="{INK}"/><path d="M-10 0 h22" stroke="#e8c98a" stroke-width="2" stroke-dasharray="2 4"/></g>'
+def closed(way):
+    return [(way[i - 1], way[i]) for i in range(len(way))]
 
 
-if __name__ == '__main__':
-    # ---- 1: the rope goes round the mast from hand to hand
-    b = [*room(500, 330), '<path d="M0 0 H800 V54 H0 Z" fill="#bcd6de"/>', *(line(x, 0, x, 54, '#7f9aa3', 3) for x in range(40, 800, 80)), line(0, 54, 800, 54, '#7f9aa3', 5)]
-    b += ['<ellipse cx="420" cy="352" rx="118" ry="28" fill="#7d5c3e"/><path d="M400 0 H440 L444 352 H396 Z" fill="#a97c4b" stroke="#6b4526" stroke-width="2.4"/>', '<path d="M404 98 L448 88 L452 120 L408 130 Z" fill="#fffdf4" stroke="#6b4526" stroke-width="2"/>', f'<circle cx="427" cy="96" r="3.4" fill="{INK}"/>']
-    P = dict(E=(196, 252), M=(262, 356), S=(170, 390), C=(300, 440), O=(520, 440), F=(334, 246), T=(530, 250), H=(610, 350), P=(690, 264), L=(716, 420))
-    hand = lambda w: (P[w][0], P[w][1]+FOLK[w][0]+34)
-    b += [face(*P[w], w, 1.25, False, 52) for w in sorted(P, key=lambda w: P[w][1]) if P[w][1] < 300]
-    b += [knot([hand(w) for w in ROPE])]
-    b += [face(*P[w], w, 1.25, False, 52) for w in sorted(P, key=lambda w: P[w][1]) if P[w][1] >= 300]
-    b += [f'<circle cx="{hand(w)[0]}" cy="{hand(w)[1]}" r="7" fill="{SKIN}" stroke="{INK}" stroke-width="1.6"/>' for w in ROPE]
-    b += [person('oliver', 88, 490, 1.2, 1, 40), person('alice', 32, 492, 1.2, 1, 60)]
-    save('2-walk.svg', 800, 500, b, 'Eight people stand round the mast and hold one rope, which goes criss-cross from hand to hand. It ends at the woman with the feather hat. Two others stand on the right without a rope: the woman with two plaits and the lizard keeper')
+def problem(t, num):
+    s = Sheet(700, 380)
+    ship(s, t)
+    s.text(652, 272, t['bow'], size=15)
+    return s
 
-    # ---- 2: the rope laid out straight, and the five friends of the end
-    b, x, y = ['<rect width="800" height="330" fill="#fbf4e4"/>'], {w: 62+96*i for i, w in enumerate(ROPE)}, 236
-    b += [f'<path d="M{x["M"]-34} {y+66} V{y-190} H{x["H"]+44} V{y+66} Z" fill="#dfe8d2" stroke="{GREEN}" stroke-width="2" stroke-dasharray="7 6"/>']
-    for f in FRIENDS['H']:
-        if f == 'T': continue
-        far, d = f == farthest(ROPE), x['H']-x[f]
-        b += [f'<path d="M{x["H"]} {y-34} C{x["H"]-d*.12:.0f} {y-52-d*.27:.0f} {x[f]+d*.12:.0f} {y-52-d*.27:.0f} {x[f]} {y-26}" fill="none" stroke="{RED if far else GREEN}" stroke-width="{6 if far else 3}" stroke-linecap="round" {"" if far else "stroke-dasharray=\'2 8\'"}/>']
-    b += [knot([(x[w], y+34) for w in ROPE])]
-    b += [face(x[w], y, w, 1.15, False, 40) for w in ROPE]
-    b += [f'<circle cx="{x[w]}" cy="{y+37}" r="6.5" fill="{SKIN}" stroke="{INK}" stroke-width="1.6"/>' for w in ROPE]
-    save('2-stuck.svg', 800, 330, b, 'Eight people in a row hold a rope: the elder son, the sailor, the small son, the man with the chips, the old lady, the fat man, the cup turner and the woman with the feather hat. Dotted lines go from the last one back to her friends. The thick red line goes to the farthest of them, the sailor, and closes a ring of seven')
 
-    # ---- 3: Edmund's net
-    K = [(82, 92), (214, 150), (366, 178), (524, 132), (668, 70), (170, 286), (76, 356), (416, 306), (330, 392), (508, 392), (606, 236), (714, 330)]
-    b = ['<rect width="800" height="440" fill="#9a7450"/>', *(line(0, v, 800, v, '#7d5c3e', 1.8) for v in range(40, 440, 40))]
-    b += [knot([K[i], K[j]]) for i, j in CORDS]
-    b += [f'<circle cx="{u}" cy="{v}" r="13" fill="#b98a45" stroke="{INK}" stroke-width="2"/><path d="M{u-7} {v-3} q7 9 14 0" fill="none" stroke="#e8d3a0" stroke-width="3"/>' for u, v in K]
-    b += [lizard(708, 40, 1.15, -35)]
-    save('2-net.svg', 800, 440, b, 'A net of twelve knots and eleven cords lies on the floor. It branches, and nowhere do the cords make a ring. At one of its ends sits a red lizard')
+def triangles(t, num):
+    s = Sheet(700, 380)
+    ship(s, t, [(closed(way), colour) for way, colour in zip(TRIANGLES, (ORANGE, BLUE, ORANGE), strict=True)], pale=True)
+    return s
 
-    # ---- the still picture of the play
-    b, Q = ['<rect x="4" y="4" width="410" height="372" rx="8" fill="#efe3c6" stroke="#8a5a2b" stroke-width="3"/>'], {w: (209+152*sin(radians(36*i)), 178-128*cos(radians(36*i))) for i, w in enumerate(PEOPLE)}
-    b += [f'<circle cx="209" cy="190" r="12" fill="#a97c4b" stroke="{INK}" stroke-width="2"/>', knot([(u, v+14) for u, v in (Q[w] for w in 'EMSC')])]
-    b += [f'<circle cx="{Q[w][0]:.1f}" cy="{Q[w][1]+8:.1f}" r="35" fill="none" stroke="{GREEN}" stroke-width="4"/>' for w in FRIENDS['C'] if w not in 'EMSC']
-    b += [face(*Q[w], w, .95, False, 24) for w in PEOPLE]
-    save('play-still.svg', 418, 380, b, 'Ten people round a mast. A rope goes from the elder son to the sailor, the small son and the man with the chips. Round three of the others are green rings: they may get the rope next')
+
+def row(s, xs, y, names, colours=None):
+    for (x0, x1) in zip(xs, xs[1:], strict=False):
+        s.line(x0, y, x1, y, BLUE, 5)
+    for k, x in enumerate(xs):
+        s.dot(x, y, INK, 17, names[k] if names else None)
+
+
+def hop(s, x1, x2, y, height, colour=ORANGE, dash=''):
+    """A rope from x1 back to x2 that is drawn as a bow above the row."""
+    s.path(f'M{x1} {y}C{x1 - 8} {y - height} {x2 + 8} {y - height} {x2} {y}', stroke=colour, width=3, extra=f'stroke-dasharray="{dash}"' if dash else '')
+
+
+def straight(t, num):
+    s = Sheet(700, 250)
+    xs, y = [56 + 84 * k for k in range(8)], 190
+    back = reach(net(ROPES), WAY)
+    for b in back:
+        hop(s, xs[-1], xs[-1 - b], y, {1: 56, 2: 118, 5: 232}[b])
+    row(s, xs, y, WAY)
+    for b in back:
+        s.text(xs[-1 - b], y + 42, t['back'].format(b), size=15)
+    s.text(xs[-1], y + 42, t['last'], size=15)
+    return s
+
+
+def longer(t, num):
+    s = Sheet(700, 190)
+    xs, y = [60 + 90 * k for k in range(6)], 120
+    row(s, xs, y, None)
+    s.line(xs[-1] + 20, y - 4, 618, y - 44, ORANGE, 3.5, '9 8')
+    s.add(f'<circle cx="634" cy="{y - 48}" r="17" fill="#fff" stroke="{ORANGE}" stroke-width="3"/>')
+    s.text(634, y - 78, t['new'], size=15, bold=True)
+    s.text(xs[-1], y + 42, t['last'], size=15)
+    s.text(300, y - 62, t['longer'], size=17)
+    return s
+
+
+def count(t, num):
+    s = Sheet(700, 270)
+    y, xs = 170, [60, 150, 240, 330, 420, 510, 620]
+    s.rect(352, 136, 226, 106, BLUE, r=12, opacity=.13)
+    hop(s, xs[6], xs[5], y, 60)
+    hop(s, xs[6], xs[4], y, 120)
+    hop(s, xs[6], xs[2], y, 190, dash='9 7')
+    row(s, xs, y, None)
+    for k, words in ((4, t['steps'].format(2)), (5, t['step'])):
+        s.text(xs[k] - 8 if k == 4 else xs[k] + 8, y + 40, words, size=14)
+        s.text(xs[k] - 8 if k == 4 else xs[k] + 8, y + 60, t['one'], size=14)
+    s.text(xs[6], y + 40, t['last'], size=15)
+    s.text(195, y + 40, t['far'], size=15)
+    s.text(250, 40, t['third'], size=16, bold=True)
+    return s
+
+
+def found(t, num):
+    s = Sheet(700, 380)
+    ship(s, t, [(closed(ring(net(ROPES), WAY)), ORANGE)], pale=True, dim='CDIJ')
+    return s
+
+
+def four(t, num):
+    s = Sheet(700, 290)
+    place = {'P': (0, -105), 'Q': (-105, 75), 'R': (105, 75), 'S': (0, 15)}
+    for cx, strong, words in ((180, [], t['four']), (520, closed('PQSR'), t['round'])):
+        for a, b in FOUR:
+            s.line(cx + place[a][0], 125 + place[a][1], cx + place[b][0], 125 + place[b][1], GREY, 2)
+        for a, b in strong:
+            s.line(cx + place[a][0], 125 + place[a][1], cx + place[b][0], 125 + place[b][1], ORANGE, 6)
+        for x, y in place.values():
+            s.dot(cx + x, 125 + y, INK, 15)
+        s.text(cx, 262, words, size=17)
+    return s
+
+
+def endless(t, num):
+    s = Sheet(700, 440)
+    cx, cy, radii = 260, 215, (0, 62, 122, 178)
+    ropes = tree(3)
+    at, level = {0: (90.0, 360.0)}, {0: 0}
+    for a, b in ropes:
+        level[b] = level[a] + 1
+    for m in sorted(level):
+        kids = [b for a, b in ropes if a == m]
+        mid, wide = at[m]
+        for k, b in enumerate(kids):
+            at[b] = (mid - wide / 2 + wide * (k + .5) / len(kids), wide / len(kids))
+
+    def where(m, more=0):
+        r, a = radii[level[m]] + more, radians(at[m][0])
+        return cx + r * cos(a), cy - r * sin(a)
+    for a, b in ropes:
+        s.line(*where(a), *where(b), BLUE, 3)
+    for m in level:
+        if level[m] == 3:
+            for turn in (-5, 5):
+                a = radians(at[m][0] + turn)
+                s.line(*where(m), cx + 212 * cos(a), cy - 212 * sin(a), BLUE, 2, '4 5')
+        s.dot(*where(m), ORANGE if m == 0 else INK, 10 if m == 0 else 8)
+    for k, n in enumerate((4, 10, 22)):
+        s.text(510, 170 + 32 * k, t['after'][k].format(n), at='start', size=17)
+    s.text(510, 170 + 32 * 3, t['on'], at='start', size=17)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 222)
+    s.road(t['road'], each=2, w=280)
+    return s
+
+
+def draw(lang, t, num):
+    for k, make in enumerate((problem, triangles, straight, longer, count, found, four, endless, road)):
+        make(t, num).save(f'{k + 1:02}', lang, t['titles'][k])
+
+
+both(draw, TEXT)

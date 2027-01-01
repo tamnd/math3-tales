@@ -17,7 +17,7 @@ def wanted(heaps):
 
 def unhappy(heaps):
     """The chairs at which the rule fails, as (chair, sweets, wanted). Chairs count from 1."""
-    return [(i + 1, h, w) for i, (h, w) in enumerate(zip(heaps, wanted(heaps))) if h != w]
+    return [(i + 1, h, w) for i, (h, w) in enumerate(zip(heaps, wanted(heaps), strict=True)) if h != w]
 
 
 if __name__ == '__main__':
@@ -37,7 +37,7 @@ if __name__ == '__main__':
     assert [(a, 24 - a) for a in range(25) if a <= MOST and 24 - a <= MOST] == [(12, 12)]
 
     # the bench: each child has one more than the child on its left, and the rule holds everywhere
-    assert all(2 * b == a + c for a, b, c in zip(BENCH, BENCH[1:], BENCH[2:]))
+    assert all(2 * b == a + c for a, b, c in zip(BENCH, BENCH[1:], BENCH[2:], strict=False))
     # the same numbers on a floor, each tile carries the number of its column
     assert all(4 * x == (x - 1) + (x + 1) + x + x for x in range(-50, 50))
 

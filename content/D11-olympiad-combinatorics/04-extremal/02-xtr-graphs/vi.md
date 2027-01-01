@@ -1,231 +1,152 @@
 ---
-title: Sợi dây dài nhất cũng có đầu
+title: Lối đi giữa những dây chằng
+form: 2
+quote: "Áo nào đã ra khơi một lần thì về bờ phơi mãi chẳng khô. Áo còn đợi đi nữa."
+by: "Bác thủy thủ, nói về chuyện phơi phóng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ở gian thứ tư của Phố Thách Đố, mười người phải ngồi quanh một cây cột buồm, và không ai được ngồi cạnh người mình đang giận. Đến mười một giờ sẽ có một cái máy ảnh chụp họ, và tấm ảnh sẽ treo trên cửa suốt một năm. Nhà vô địch chỉ cần một phút rồi cho treo một tờ giấy gấp lên cột. Oliver và Alice mất cả một tiếng, và bây giờ mười cái đầu đã cao bằng nhau. Nhưng vẫn còn sáu chỗ giận nhau, và Oliver bắt đầu để ý đến mấy sợi dây thừng.
+Bác thủy thủ chưa bao giờ có được con tàu như ý, nên bác vẽ nó lên sàn nhà mà giữ. Bức vẽ bằng phấn trắng chiếm gần hết gian phòng. Không ai được giẫm lên tàu, vì vậy khách muốn đến bàn trà thì phải đi men theo tường.
+
+Đó là một con tàu để giặt giũ. Tàu khác, bác bảo, người ta tính chỗ chở hàng trước, còn áo thì gặp sợi dây nào vắt lên sợi ấy. Con tàu này có mười cột buồm, hai mươi sợi dây, và sợi nào cũng để phơi áo. Hai cây cột cái là $A$ và $B$. Tám cây cột con đứng thành từng đôi: $C$ và $D$, $E$ và $F$, $G$ và $H$, $I$ và $J$. Mỗi đôi có một sợi dây nối hai cột với nhau, thế là bốn sợi. Rồi từ mỗi cột con, một sợi chạy sang $A$ và một sợi chạy sang $B$, thêm mười sáu sợi nữa.
+
+![Hình 1. Con tàu mười cột, nhìn từ trên xuống. Các đoạn thẳng là hai mươi sợi dây.](figs/01-vi.svg)
+
+Bác thủy thủ định bưng thau áo ướt đi dọc theo dây, từ cột này sang cột kia, và cuối cùng trở về đúng cây cột lúc xuất phát. Giữa đường bác không được qua cột nào hai lần, vì áo phơi ở đó còn đang nhỏ nước. Ta gọi một chuyến đi khép kín như thế là một **vòng**. Ba cột thì không đủ chỗ cho thau áo của bác, nên vòng phải có ít nhất bốn cột.
+
+Mà không phải chỉ con tàu này. Mỗi mùa đông bác lại vẽ một con tàu mới, và bác muốn con tàu nào cũng có một vòng như thế. Khi vẽ, bác chỉ giữ ba điều luật. Mỗi sợi dây nối hai cột khác nhau. Giữa hai cột không bao giờ có hai sợi. Và ở mỗi cột có ít nhất ba sợi dây. Liệu bức vẽ nào theo đúng ba điều ấy cũng có một vòng đi qua ít nhất bốn cột?
+
+Muốn thử trước khi đọc tiếp, bạn hãy chấm sáu chấm hoặc nhiều hơn lên giấy, rồi kẻ sao cho chấm nào cũng có ít nhất ba đoạn thẳng. Sau đó tìm một vòng. Tìm được rồi thì thử vẽ một hình không có vòng nào.
+
+Các điểm, với những đoạn nối một số cặp điểm, gọi chung là một **đồ thị**. Cột là **đỉnh**, dây là **cạnh**, còn số sợi dây ở một cột là **bậc** của đỉnh ấy. Chữ "đỉnh" này không dính gì đến ngọn cột buồm.
+
+## Oliver về nhà quá sớm
+
+Oliver được phép đi trên bức vẽ, miễn là cởi giày. Cậu xuất phát từ $A$, sang $C$, rồi sang $D$. Một trong ba sợi dây ở $D$ dẫn về $A$, và cậu đi luôn sợi ấy, vì người ta đã dặn là phải về chỗ cũ. Được một vòng ba cột. Cậu bèn thử lại từ những chỗ khác.
+
+| Cậu đã đi | Sợi dây đưa cậu về | Số cột trong vòng |
+|---|---|---:|
+| $A$, $C$, $D$ | từ $D$ về $A$ | 3 |
+| $E$, $F$, $B$ | từ $B$ về $E$ | 3 |
+| $I$, $J$, $A$ | từ $A$ về $I$ | 3 |
+
+![Hình 2. Ba chuyến đi của Oliver. Chuyến nào cũng chỉ có ba cột.](figs/02-vi.svg)
+
+Trong lúc ấy, Alice đã nhìn ra chuyến đi $A$, $C$, $B$, $E$ rồi về $A$. Vòng này có bốn cột, vậy là con tàu này ổn. Nhưng đây mới là một con tàu. Mùa đông tới sẽ có con tàu khác, và một vòng tình cờ trông thấy trên sàn hôm nay chẳng nói gì về con tàu ấy. Cái ta cần là biết nhìn vào đâu trên mọi con tàu, kể cả những con tàu chưa vẽ.
+
+Lúc Oliver đứng ở $D$ vẫn còn một sợi dây sang $B$, mà $B$ thì cậu chưa ghé. Cậu đã quay về khi còn đi tiếp được. Vậy hãy để cậu đi tiếp chừng nào còn tới được một cột mới, và chỉ nghĩ đến đường về khi không còn cột nào như thế.
+
+## Lối đi dài nhất
+
+Ta gọi là một **lối đi** khi ai đó theo dây đi từ cột này sang cột kia mà không dùng cột nào hai lần. Sách vở gọi lối đi như thế là **đường đi đơn**, còn vòng thì gọi là **chu trình**. Ở bàn kẹo trong mục 4.1, Alice đã hỏi đứa nhiều kẹo nhất trước tiên, vì hai đứa bên cạnh không thể hơn nó. Lần này cô bé hỏi lối đi dài nhất, nghĩa là lối đi qua nhiều cột nhất.
+
+Có lối đi dài nhất không? Không cột nào được dùng hai lần, nên một lối đi có nhiều nhất mười cột. Vì thế chỉ có hữu hạn lối đi, mà trong hữu hạn con số thì bao giờ cũng có số lớn nhất. Ta không cần biết lối đi dài nhất là lối nào mà vẫn biết chắc là có.
+
+Trên con tàu này, ta còn chỉ ra được một lối: $C$, $D$, $A$, $E$, $F$, $B$, $G$, $H$. Lối ấy có tám cột, và không thể có nhiều hơn. Vì muốn đi từ một đôi cột con sang đôi khác thì phải qua $A$ hoặc $B$, mà mỗi cột cái chỉ dùng được một lần. Do đó một lối đi ghé được nhiều nhất ba đôi, tức là có nhiều nhất $3\cdot2+2=8$ cột.
+
+Giờ hãy nhìn vào cột cuối cùng, cột $H$. Ở đó có ba sợi dây. Ba sợi ấy dẫn đi đâu?
+
+![Hình 3. Lối đi dài nhất được kéo cho thẳng. Cả ba sợi dây ở cột cuối đều dẫn trở lại lối đi.](figs/03-vi.svg)
+
+Chúng dẫn về $G$, về $B$ và về $A$, và cả ba cột này đều đã nằm trên lối đi. Đó không phải chuyện tình cờ. Thử hình dung một sợi dây ở cột cuối dẫn tới một cột nằm ngoài lối đi. Khi ấy ta đi tiếp theo sợi dây đó, và lối đi dài thêm một cột. Nhưng đâu có lối nào dài hơn lối này. Cho nên trên bất cứ con tàu nào, cột cuối của lối đi dài nhất cũng chỉ có những sợi dây dẫn ngược trở lại.
+
+![Hình 4. Nếu cột cuối có dây sang một cột mới thì lối đi sẽ dài thêm. Lối đi dài nhất không có sợi dây như vậy.](figs/04-vi.svg)
+
+## Đếm ngược
+
+Phần còn lại là đếm, đếm từ cột cuối ngược về. Lùi một bước: có một cột. Lùi hai bước: cũng có một cột. Thế nhưng có tới ba sợi dây dẫn ngược, và chúng dẫn đến ba cột khác nhau, vì giữa hai cột không bao giờ có hai sợi. Hai sợi có thể kết thúc trong hai bước ấy. Sợi thứ ba thì phải lùi ít nhất ba bước.
+
+![Hình 5. Trong vòng hai bước chỉ có hai chỗ. Sợi dây thứ ba phải lùi xa hơn.](figs/05-vi.svg)
+
+Hãy lấy sợi dây lùi xa nhất và bắt đầu từ cây cột ở đầu kia của sợi ấy. Từ đó cứ theo lối đi cho tới cột cuối. Quãng này có ít nhất ba bước, nghĩa là ít nhất bốn cột. Rồi sợi dây đưa ta về chỗ cũ, và vòng khép lại. Trên con tàu của bác thủy thủ, sợi lùi xa nhất đi năm bước, từ $H$ về $A$, và ta được vòng $A$, $E$, $F$, $B$, $G$, $H$ gồm sáu cột.
+
+![Hình 6. Vòng mà cột cuối tìm ra. Hai cột C và D có trên lối đi nhưng không có trong vòng. Còn I và J thì lối đi không hề ghé.](figs/06-vi.svg)
+
+Ta chỉ dùng ba điều luật, và dùng việc số cột là hữu hạn. Vậy con tàu nào bác thủy thủ vẽ ra cũng có một vòng đi qua ít nhất bốn cột. Nếu đổi số dây, vẫn đếm y như thế.
+
+| Mỗi cột có ít nhất | Sợi xa nhất lùi ít nhất | Vòng có ít nhất |
+|---:|---:|---:|
+| 2 sợi | 2 bước | 3 cột |
+| 3 sợi | 3 bước | 4 cột |
+| 4 sợi | 4 bước | 5 cột |
+| $d$ sợi | $d$ bước | $d+1$ cột |
+
+Khi mỗi cột có ít nhất ba sợi, liệu có hứa được năm cột không? Không, và chỉ cần một con tàu nhỏ để thấy điều đó. Vẽ bốn cột rồi nối mỗi cột với cả ba cột kia. Cột nào cũng có ba sợi dây, mà không vòng nào có quá bốn cột, vì cả tàu chỉ có bốn. Cũng như vậy, $d+1$ cột nối với nhau từng đôi một cho thấy hàng cuối của bảng không thể hứa nhiều hơn.
+
+![Hình 7. Bốn cột, hai cột nào cũng có dây nối. Luật nào cũng được giữ, và không vòng nào có quá bốn cột.](figs/07-vi.svg)
+
+## Đi vào chỗ bí mà được việc
+
+Oliver đi lại trên bức vẽ một lần nữa. Cậu chẳng tìm lối đi dài nhất. Cậu chỉ sang cột mới chừng nào còn sang được: $A$, $C$, $B$, $D$. Tới đó cậu đứng co một chân và báo rằng mình bí rồi. Cả ba sợi dây ở $D$ đều dẫn về những cột cậu đã ghé. Bác thủy thủ bắt tay cậu.
+
+Bởi vì phép chứng minh chẳng có chỗ nào hỏi lối đi dài bao nhiêu. Ta chỉ cần lối đi không kéo dài được nữa ở cột cuối. Mà cứ sang cột mới mãi thì sớm muộn cũng đến lúc ấy, chậm nhất là khi đã dùng hết các cột. Thế là ta biết rằng có một vòng, và còn có hẳn một cách tìm: cứ sang cột mới cho tới khi bí, rồi theo sợi dây lùi xa nhất mà về. Từ $D$, đó là sợi dây về $A$, lùi ba bước, và vòng tìm được là $A$, $C$, $B$, $D$.
+
+::: {.verse}
+**Lời cây cột cuối**
+
+| Theo dây, hết cột này sang
+| Cột kia, cột mới, cả hàng chưa qua.
+| Tới cùng, dây buộc có ba,
+| Sợi nào cũng dẫn về nhà đã quen.
+| Dây đầu lùi cột kế bên,
+| Dây hai thì cột trước liền, hoặc xa.
+| Dây ba phải vượt hai nhà,
+| Bốn cây hoặc nữa, thành ra một vòng.
 :::
 
-"Hai mươi vụ giận nhau," Oliver nói. "Anh xếp hai người nào cạnh nhau cũng trúng một vụ. Mình nên hỏi ai *thích* ai thì hơn."
+Sao Alice không hỏi luôn vòng dài nhất? Nghe thế gọn hơn. Nhưng lúc đầu chưa ai biết là có vòng nào hay không, mà trong một cái hộp rỗng thì lấy đâu ra cái dài nhất. Còn lối đi thì lúc nào cũng có, vì chỉ một cây cột đứng một mình cũng đã là một lối đi.
 
-Thế là hai anh em lật mặt sau tấm bảng, và Alice đi hỏi từng người. Hỏi khá lâu, vì hầu như ai cũng kể về những người kia trước. Nhưng cuối cùng thì đâu vào đấy. Mỗi người trong mười người đang giận bốn người, vậy là mỗi người có năm người bạn.
+Có những thứ khác cũng đẩy tới tận cùng được. Hãy sơn mỗi cột màu đỏ hoặc màu xanh. Chỉ có hữu hạn cách sơn, nên có một cách cho nhiều dây nối đỏ với xanh nhất. Trong cách sơn ấy, ở cột nào cũng có ít nhất một nửa số dây dẫn sang màu kia. Vì nếu ở một cột có quá nửa số dây dẫn đến cột cùng màu, ta chỉ việc sơn cột ấy sang màu kia, và được một cách sơn tốt hơn cách tốt nhất.
 
-"Những năm cơ à!" bà cụ nói. "Bà cứ tưởng có một."
+## Tấm lưới dài ra mãi
 
-"Bây giờ một người cầm sợi dây," Oliver nói, "rồi đưa đầu dây cho một người bạn. Người bạn ấy lại đưa tiếp cho bạn mình. Thế thì ai đứng cạnh nhau trên dây cũng thích nhau, và mình chẳng phải nhìn bảng nữa."
+Việc số cột là hữu hạn cần cho chỗ nào? Hãy hình dung một con tàu không có chỗ tận cùng. Từ một cột ở giữa, ba sợi dây chạy ra ba cột mới. Từ mỗi cột này lại có hai sợi chạy ra hai cột mới nữa, rồi từ mỗi cột ấy lại hai sợi, cứ thế không dứt. Cột nào cũng có ba sợi dây, đúng như luật. Đi ra một bước thì có $4$ cột, hai bước thì $10$, rồi $22$, rồi $46$.
 
-"Mà không ai được cầm hai lần," Alice nói, "vì không ai ngồi được hai chỗ."
+![Hình 8. Tấm lưới chỉ mọc ra ngoài. Cột nào cũng có ba sợi dây, và chỉ một sợi trong số đó dẫn vào phía trong.](figs/08-vi.svg)
 
-Họ lấy sợi dây của giáo sư. Ông đã buộc nó vào cột buồm để xem nó có dài nhất cầu cảng không, và nó ngắn nhất. Ông bảo chắc nó cũng thích được đổi việc.
+Con tàu này không có vòng nào. Giả sử có một vòng, hãy nhìn vào cột xa tâm nhất trên vòng ấy. Vòng vào cột này theo một sợi dây và đi ra theo một sợi khác. Không sợi nào trong hai sợi dẫn ra xa hơn, nên cả hai đều dẫn vào trong. Thế nhưng mỗi cột chỉ có một sợi dẫn vào trong, riêng cột ở giữa thì chẳng có sợi nào. Vậy ở đây kết luận sai, và phép chứng minh không bắt đầu được: cứ đi ra ngoài mãi thì không bao giờ bí, và không có lối đi nào là dài nhất.
 
-Cậu con lớn cầm đầu dây. Cậu đưa đầu kia cho anh thủy thủ. Anh thủy thủ đưa cho cậu con nhỏ, cậu nhỏ đưa cho ông khoai rán. Từ đó dây sang bà cụ, bà ném qua cho ông béo, và ông béo cúi chào. Ông béo chuyền cho ông cụ lật cốc, và sợi dây chạy qua mấy ngón tay ông nhanh đến nỗi nhìn thành ba sợi. Rồi nó đến tay bà đội mũ cắm lông chim. Thế là tám người.
+## Con đường đã đi
 
-Bà nhìn quanh, và bà không đưa cho ai cả.
+![Hình 9. Bốn bước để tìm ra vòng.](figs/09-vi.svg)
 
-"Bà đưa tiếp đi ạ," Oliver nói.
+Dấu hiệu của loại câu đố này là ta có thể ghép dần từng mảnh một, thành một lối đi, một chuỗi hay một hàng, mà số mảnh thì hữu hạn. Khi đó hãy lấy một cái không kéo dài thêm được nữa và nhìn vào chỗ cuối của nó. Thứ mà ta định nối thêm vào hẳn đã có mặt ở đó rồi.
 
-"Bà chịu thôi," bà đáp.
-
-![Hình 1. Sợi dây của giáo sư đi từ người bạn này sang người bạn khác quanh cột buồm. Bà đội mũ cắm lông chim đang cầm đầu dây. Bà nuôi thằn lằn và cô tết bím thì tay không.](figs/2-walk.svg)
-
-## Kẹt
-
-Còn hai người chưa có dây là cô tết bím và bà nuôi thằn lằn. Nhưng con thằn lằn đã ăn mất cái lông chim trước, còn cô tết bím thì lúc nào cũng bị cái lông chim sau chọc vào mắt.
-
-"*Hai người ấy* thì không," bà đội mũ nói.
-
-"Thế là tại dây ngắn quá," Oliver nói. "Mình bắt đầu sai thôi. Mọi người thả ra ạ!"
-
-Họ bắt đầu từ ông béo. Lần này dây kẹt sau chín người. Họ bắt đầu từ bà nuôi thằn lằn, dây kẹt sau bảy người, và ông khoai rán ngồi phịch xuống sàn mà ăn. Oliver cuộn dây lần thứ ba. Tay cậu hằn những vệt đỏ.
-
-"Lần nào nó cũng dừng," cậu nói. "Bắt đầu từ đâu cũng thế. Giá mà nó *dài* hơn."
-
-"Anh làm lại lần đầu đi," Alice nói. "Em muốn xem nó dừng như thế nào."
-
-"Nó dừng vì bà ấy chẳng thích ai!"
-
-"Có chứ," Alice nói. "Bà ấy có năm người bạn. Bà vừa kể với em."
-
-Thế là họ làm lại lần đầu, và bà đội mũ lại đứng đó với đầu dây trong tay. Alice trèo lên ghế, chỗ nhìn được tất cả mọi người.
-
-Vì sao bà không đưa dây đi được, dù bà có năm người bạn? Và năm người ấy đang ở đâu?
-
-## Hãy hỏi đầu dây
-
-"Bà thích những ai ạ?" Alice hỏi.
-
-Bà đội mũ ngẫm nghĩ. "Cậu bé kia," bà nói. "Nó nghịch, nhưng gặp ai cũng chào. Ông khoai rán. Anh thủy thủ. Bà cụ. Và ông lật cốc, tay ông ấy sạch lắm."
-
-"Trong mấy người đó ai đang cầm dây ạ?"
-
-Oliver nhìn, đếm trên đầu ngón tay, rồi đếm lại bằng tay kia.
-
-"Tất cả," cậu nói. "Cả năm người đều cầm rồi."
-
-"*Phải* thế chứ," Alice nói. "Nếu có một người chưa cầm thì bà đã đưa cho người ấy rồi. Thế thì đây đâu phải đầu dây. Khi dây không đi tiếp được nữa, những người bà thích đều đã ở trên dây. Lúc nào cũng vậy. Mình không cần bắt đầu cho khéo hơn. Mình phải nhìn vào đầu dây."
-
-"Nhìn thì được gì? Họ có nhận được nữa đâu. Không ai được cầm hai lần."
-
-"Không ai cầm hai lần nếu nó đi *tiếp*," Alice nói chậm rãi. "Nhưng cái ghế làm gì có đầu. Nó vòng lại mà."
-
-Mọi người im đến mức nghe được tiếng dây thừng cọt kẹt trên cột buồm. Rồi Oliver cầm lấy đầu dây trong tay bà và nhìn dọc theo sợi dây. Ông cụ lật cốc đứng ngay cạnh bà, thế thì chẳng ích gì, vì hai người chưa thành vòng. Bà cụ đứng cách đó ba chỗ. Thế thì được vòng bốn người.
-
-"Trong năm người, ai cầm dây sớm nhất?" cậu hỏi.
-
-"Anh thủy thủ."
-
-"Vậy thì đưa cho anh ấy! Những ai cầm sau anh ấy đều ở trên vòng, và ai cũng thích người đằng trước với người đằng sau." Cậu cầm đầu dây chạy vòng quanh cột buồm và ấn vào bàn tay còn trống của anh thủy thủ. "Còn anh thì thả ra được rồi ạ," cậu nói với cậu con lớn đang đứng ở đầu kia. "Em xin lỗi."
-
-Bảy người đứng thành một vòng. Anh thủy thủ, cậu con nhỏ, ông khoai rán, bà cụ, ông béo, ông cụ lật cốc và bà đội mũ. Họ cứ thế ngồi xuống. Họ nhìn sang trái, nhìn sang phải, và không ai nhăn mặt.
-
-"*Cái này* thì," bà thợ ảnh nói từ dưới tấm vải, "đứng ở đây tôi chưa thấy bao giờ."
-
-![Hình 2. Vẫn sợi dây ấy, kéo thẳng ra. Cả năm người bạn của người cuối cùng đều ở phía sau bà. Nếu bà đưa đầu dây cho người xa nhất trong số họ thì được một vòng bảy người.](figs/2-stuck.svg)
-
-"Có phải may không?" giáo sư hỏi. "Nhỡ chỉ được vòng ba người thì sao."
-
-Alice lắc đầu. "Bà ấy có năm người bạn, và cả năm đều ở phía sau bà trên dây. Cháu lấy người xa nhất thì bốn người kia nằm ở giữa. Vậy tính cả bà là ít nhất sáu người. Lần nào cũng thế."
-
-"Nếu mỗi người có sáu người bạn?"
-
-"Ít nhất bảy ạ."
-
-"Còn nếu mỗi người chỉ có hai?"
-
-"Ba," Oliver nói. "Thế thì vòng bé. Nhưng vẫn là vòng."
-
-Giáo sư gật đầu, và nhìn sợi dây của mình có phần tự hào.
-
-## Tấm lưới không có vòng nào
-
-"Vòng dây là nguy hiểm lắm!" một giọng nói vọng lên từ bên dưới. Edmund đang ngồi dưới gầm ghế và buộc cái gì đó. "Khách thò chân vào là ngã lăn ra ngay. Vì thế tôi bán cái này. Lưới an toàn. Trong lưới không có lấy một vòng nào. Vòng nào tôi cũng tự tay cắt ra."
-
-Ông kéo một góc lưới ra khỏi túi, có một nút và ba sợi dây.
-
-"Cắt ra thì nó không tuột sợi ạ?" Oliver hỏi.
-
-"Đó là điểm hay thứ hai! Cũng không có đầu dây nào thả lỏng. Đầu lỏng thì tuột sợi, nên tôi cấm. Cứ thấy một đầu là tôi buộc nó vào một cái nút nào đó."
-
-"Thế ông làm xong chưa ạ?" Alice hỏi. Dạo này ông bán gì cô cũng hỏi câu ấy.
-
-"Coi như xong," Edmund nói. "Tôi cắt một ít, rồi tôi buộc một ít. Lạ lắm. Lúc nào cũng còn một chỗ."
-
-Bà nuôi thằn lằn đang rảnh, vì bà là một trong ba người chưa có chỗ. Bà để con thằn lằn bò xuống cánh tay mình. "Nó muốn đi thử trên lưới đấy," bà nói. "Nó không bao giờ quay đầu lại đâu. Nó không chịu được."
-
-"Hay quá," Alice nói. "Vậy nó bò theo một sợi dây đến một cái nút. Nếu không có đầu lỏng thì từ nút ấy có một sợi khác đi tiếp, và nó bò sang sợi đó. Đến nút sau cũng thế. Lúc nào nó cũng đi tiếp được."
-
-"Thì tôi đã bảo mà," Edmund nói. "Hàng tốt."
-
-"Lưới có bao nhiêu nút ạ?"
-
-"Mười hai."
-
-"Vậy muộn nhất là sau mười hai sợi dây, nó sẽ đến một cái nút nó đã đi qua. Mà nó không hề quay đầu. Thế là nó đã đi vòng quanh một cái gì đó."
-
-Edmund nhìn tấm lưới một lúc lâu. "Một cái vòng," ông nói.
-
-"Còn nếu không có vòng thì nó phải gặp một đầu lỏng. Ông có thể có lưới không vòng, hoặc lưới không đầu lỏng. Nhưng không được cả hai, trừ khi tấm lưới không bao giờ hết."
-
-"Loại không bao giờ hết thì tôi cũng có," Edmund nói. "Nó ở nhà. Tôi không lôi được nó qua cửa."
-
-Họ dốc cái túi ra sàn. Lần cuối ông vừa cắt xong, nên trong lưới không có vòng nào. Con thằn lằn chạy theo những sợi dây, rẽ trái một chút, rẽ phải một chút, và đến cuối sợi dây cuối cùng thì nó đứng lại, vẻ rất giận.
-
-![Hình 3. Lưới an toàn của Edmund, có mười hai nút. Trong lưới không có vòng nào. Nó có bao nhiêu đầu lỏng?](figs/2-net.svg)
-
-Alice viết vào trang của mình, dưới dòng về người cao nhất: *cái dài nhất: nhìn vào đầu của nó.*
+Bác thủy thủ xóa một sợi dây trên sàn rồi vẽ lại cho thẳng hơn một chút. Oliver đi tìm đôi giày ở phía sau cột buồm và gặp một cái thùng. Trong thùng đầy những miếng mút ngâm nước lạnh, ngoài thùng dán một tờ giấy, mời năm người đứng rải rác trong phòng rồi cùng một lúc ném vào người đứng gần mình nhất. Cậu quay lại, chân vẫn đi tất, vì có một điều cậu muốn biết trước đã. Có chắc là sẽ có một người khô không?
 
 ## Bí mật toán học
 
-Mỗi người là một **đỉnh**, và hai đỉnh được nối với nhau nếu hai người là bạn. Đó là một **đồ thị**. Sợi dây là một **đường đi**: nó đi theo những cặp bạn, và không ai ở trên dây hai lần. Số bạn của một người gọi là **bậc**.
+> **Từ lối đi dài nhất đến một chu trình.** Cho một đồ thị hữu hạn, mỗi đỉnh có bậc ít nhất là $d$, với $d\ge2$. Khi đó có một chu trình gồm ít nhất $d+1$ đỉnh.
+>
+> **Vì sao.** Lấy một đường đi đơn dài nhất. Mọi đỉnh kề với đỉnh cuối đều nằm trên đường đi, vì nếu không thì còn đi tiếp được. Có ít nhất $d$ đỉnh kề như vậy, ở những chỗ khác nhau, nên có một đỉnh cách đỉnh cuối ít nhất $d$ bước. Từ đỉnh ấy theo đường đi đến đỉnh cuối, rồi về bằng một cạnh, ta được một chu trình có
+>
+> $$\text{ít nhất } d+1 \text{ đỉnh}.$$
+>
+> **Không thể hứa nhiều hơn.** Nếu $d+1$ đỉnh được nối với nhau từng đôi một thì đỉnh nào cũng có bậc $d$, và không chu trình nào có quá $d+1$ đỉnh.
 
-Hãy lấy một đường đi dài nhất $v_0, v_1, \dots, v_m$. Khi ấy mọi người bạn của $v_0$ đều nằm trên đường đi. Vì nếu có một người không nằm trên đó, ta đặt người ấy vào trước $v_0$, và đường đi sẽ dài hơn đường dài nhất. Chỉ có hữu hạn đường đi, nên phải có một đường dài nhất, và chẳng ai cần tìm ra nó. Chứng minh này còn cần ít hơn thế: chỉ cần đường đi không kéo tiếp được ở đầu này.
+Cách đọc các ký hiệu: $d$ là số dây ít nhất ở mỗi cột. Các đỉnh kề với một đỉnh là những đỉnh ở đầu kia của các cạnh từ nó. Chỉ cần đường đi không kéo dài được nữa ở đỉnh cuối, không nhất thiết phải dài nhất trong tất cả. Với $d=2$, chu trình có ít nhất $3$ đỉnh. Với $d=1$ thì có khi chẳng có chu trình nào, chẳng hạn hai cột với một sợi dây.
 
-Bây giờ giả sử mỗi người có ít nhất $d$ người bạn, với $d \ge 2$. Các bạn của $v_0$ là ít nhất $d$ người khác nhau trong $v_1, \dots, v_m$. Người xa nhất là một $v_j$ nào đó, và từ đầu đến đấy phải đủ chỗ cho $d$ người bạn, nên $j \ge d$. Vậy
+## Sổ tay của Alice
 
-$$v_0,\ v_1,\ \dots,\ v_j,\ \text{rồi trở về } v_0$$
+| Tôi muốn gì | Tôi đẩy cái gì tới tận cùng | Cẩn thận |
+|---|---|---|
+| Một vòng | Lối đi dài nhất, rồi nhìn vào cột cuối | Số cột phải hữu hạn |
+| Một vòng mà tự tôi tìm được | Một lối đi đã bí | Chỉ sang cột mới, và về theo sợi dây lùi xa nhất |
+| Thật nhiều dây nối đỏ với xanh | Cách sơn có nhiều dây như thế nhất | Sơn lại một cột thì không được tốt hơn |
+| Đừng chọn | Vòng dài nhất | Đã biết là có vòng nào chưa? |
+| Chứng tỏ không hứa được quá bốn | Bốn cột nối với nhau từng đôi một | Một lời hứa cho mọi con tàu, và một con tàu không thể hơn |
 
-là một vòng, gọi là **chu trình**, có $j + 1 \ge d + 1$ người. Nói chung không thể hứa nhiều hơn. Nếu có $d + 1$ người thích nhau hết và không quen ai khác thì không có vòng nào lớn hơn.
+## Thử nghĩ xem
 
-Với $d = 2$, điều này nói rằng một đồ thị hữu hạn không có đầu lỏng thì có chu trình. Vậy một tấm lưới liền một mảnh mà không có chu trình, gọi là **cây**, phải có đầu lỏng. Các nhà toán học gọi đó là **lá**.
+1. Một bức vẽ có hữu hạn cột, có ít nhất một sợi dây, và không có vòng nào. Hãy chứng tỏ rằng có một cột mang đúng một sợi dây.
+2. Trên một con tàu, cột nào cũng có ít nhất hai sợi dây. Bạn hứa được gì về các vòng của nó? Có vẽ được một con tàu như thế với sáu cột mà không vòng nào có quá ba cột không?
+3. Trên một con tàu có ít nhất một sợi dây. Với mỗi cột, những cột ở đầu kia các sợi dây của nó luôn có số dây khác nhau từng đôi một. Hãy chứng tỏ rằng có một cột mang đúng một sợi dây. Gợi ý: trước hết hãy hỏi cột nhiều dây nhất.
 
-::: verse
-| Trao dây cho bạn, bạn trao,
-| đến người không biết đưa vào tay ai.
-| Đừng than sợi ngắn, sợi dài,
-| bạn người ấy đã đứng hoài phía sau.
-|
-| Tìm người xa nhất mà trao,
-| đầu dây gặp lại, khép vào thành vui.
-| Lưới không vòng khép thì thôi,
-| đi hoài cũng gặp một nơi cuối đường.
+::: {.answers}
+**Lời giải.** 1. Lấy một lối đi dài nhất. Lối ấy có ít nhất hai cột, vì có một sợi dây. Mọi sợi dây ở cột cuối đều dẫn trở lại lối đi. Nếu có hai sợi thì sợi xa hơn sẽ khép thành một vòng. Vậy chỉ có một sợi. 2. Có một vòng đi qua ít nhất ba cột, như trong bảng. Với sáu cột, hãy vẽ hai vòng rời nhau, mỗi vòng ba cột. Cột nào cũng có hai sợi dây, và ngoài hai vòng ấy không còn vòng nào khác. 3. Gọi $A$ là cột nhiều dây nhất, chẳng hạn có năm sợi. Năm cột ở đầu kia, mỗi cột có ít nhất một sợi và nhiều nhất năm sợi, vì không cột nào hơn $A$. Chúng mang năm số khác nhau lấy từ $1$, $2$, $3$, $4$, $5$, nên số nào cũng phải có mặt, kể cả số $1$. Thay năm bằng một số khác thì lý do vẫn thế.
 :::
 
-## Thử tại nhà: con rắn cắn vào mình
+## Ghi chú lịch sử
 
-Hãy vẽ mười điểm và nối chúng tùy thích, miễn là từ mỗi điểm có ít nhất ba đường đi ra. Rồi vẽ một con rắn: bắt đầu ở một điểm nào đó, đi theo các đường, và không đến điểm nào hai lần. Khi con rắn không đi tiếp được, hãy nhìn cái đầu. Mọi đường từ đó đều dẫn vào chính thân nó. Hãy để nó cắn vào chỗ xa nhất mà nó với tới. Lần nào bạn cũng được một vòng có ít nhất bốn điểm. Rồi đố ai vẽ được hình mà không như thế.
+**Một nửa số đỉnh.** Năm 1952, G. Dirac công bố bài báo "Some Theorems on Abstract Graphs" (Vài định lý về đồ thị trừu tượng) trong tập san của Hội Toán học London. Định lý mang tên ông nói về những đồ thị không có cạnh kép, với ít nhất ba đỉnh. Nếu mỗi đỉnh được nối với ít nhất một nửa số đỉnh của cả đồ thị thì có một chu trình đi qua tất cả các đỉnh. Với mười cột buồm, mỗi cột phải có ít nhất năm sợi dây. Cột con của bác thủy thủ chỉ có ba, và ở đó không thể có vòng nào đi qua cả mười cột, vì lối đi dài nhất cũng chỉ có tám. Ở đây cũng vậy, lời hứa dựa vào cây cột ít dây nhất.
 
-::: {.play #friendly-rope}
-![](figs/play-still.svg)
-
-**Sợi dây bạn bè.** Chạm vào người cầm đầu dây, rồi lần lượt chạm vào từng người bạn. Những người bạn còn nhận dây được thì có vòng xanh. Nếu không còn ai thì dây bị kẹt. Khi ấy hãy chạm vào một người bạn có vòng đỏ, dây sẽ khép lại, và ai không ở trong vòng thì thả ra. Bạn có làm được dây kẹt chỉ với sáu người không? Và vòng của bạn lớn được đến đâu? *Trên giấy: viết các chữ C, E, F, H, L, M, O, P, S, T thành vòng tròn và nối những người bạn. Các cặp giận nhau là FC, FP, FH, FL, ES, EH, EO, ET, SO, ST, SL, CM, CP, CL, MP, MO, MT, PH, HL và OT, còn lại đều là bạn.*
-:::
-
-## Câu đố
-
-1. Lưới của Edmund không có vòng nào. Vì sao nó phải có không chỉ một mà ít nhất hai đầu lỏng?
-2. Trong một lớp học, mỗi em có đúng ba người bạn trong lớp. Sợi dây đi từ bạn này sang bạn khác rồi bị kẹt. Ít nhất có bao nhiêu em đang cầm dây? Và vòng nhỏ nhất mà Alice chắc chắn có được là bao nhiêu em?
-3. Ở đây bạn có thể giỏi hơn Alice và Oliver. Cậu con lớn, bà nuôi thằn lằn và cô tết bím, cả ba đều thích nhau. Đứng một mình thì không ai trong ba người chen được vào khe nào của vòng bảy người. Anh thủy thủ thích cậu con lớn và bà nuôi thằn lằn, còn cậu con nhỏ thích cậu con lớn và cô tết bím. Thế thì sao?
-
-::: answers
-**1.** Lấy một đường đi dài nhất trong lưới. Nó có hai đầu, và không đầu nào đi tiếp được. Nếu ở một đầu có hai sợi dây thì sợi thứ hai phải dẫn trở lại đường đi, và thế là có vòng. Tấm lưới trong hình có sáu đầu lỏng. **2.** Bốn: em cuối cùng và ba người bạn, vì cả ba đều đang cầm dây rồi. Vòng cũng có ít nhất bốn em. **3.** Cho cả ba vào cùng một lúc, giữa anh thủy thủ và cậu con nhỏ: anh thủy thủ, cậu con lớn, bà nuôi thằn lằn, cô tết bím, cậu con nhỏ. Thế là cả mười người ngồi được, và không còn chỗ nào giận nhau. Xin đừng nói với ai. Bây giờ là tám giờ kém mười, và trong gian chưa ai nghĩ ra.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Tình bạn không phải là một nét gạch trên bảng. Trong truyện, ai thích ai thì người kia cũng thích lại, và chẳng ai hỏi thích đến mức nào. Chứng minh cần điều đó. Nếu anh thủy thủ thích bà đội mũ mà bà không thích anh thì sợi dây không khép lại ở đấy được.
-
-Và sợi dây bị kẹt chưa chắc là sợi dài nhất. Sợi thứ ba của Oliver dừng sau bảy người, trong khi có sợi đi qua cả mười. Tìm đường đi dài nhất trong một đồ thị lớn là một trong những bài khó đối với máy tính. Cái hay của chứng minh này là ở đó. Nó nói về đường đi dài nhất mà không bao giờ phải đi tìm.
-
-## Trên bến tàu
-
-Bảy người ngồi, ba người đứng. Cậu con lớn, cô tết bím và bà nuôi thằn lằn đi quanh vòng và thử từng khe. Có bảy khe, và ở khe nào cũng có người bên trái hoặc người bên phải hít vào một hơi.
-
-"Bảy là kỷ lục đấy," bà thợ ảnh nói. "Nhưng khung ảnh thì làm cho mười người."
-
-"Một tiếng nữa thôi ạ," Oliver nói. "Là đủ."
-
-Đồng hồ trên cầu cảng đánh tám tiếng. Cửa bật mở, và mùi kem thơm lừng. Một chiếc xe đẩy lăn vào, trên xe có mười một cái bánh kem xếp hai hàng, và phía sau Talbrisk đang lấy hơi thật sâu.
-
-"Tám giờ ném bánh!" ông kêu. "Tám giờ ném bánh! Tám giờ ném bánh, và ai cũng ném vào người gần mình nhất!"
-
-Bảy người quanh vòng nhìn nhau. Họ chưa bao giờ ngồi gần nhau đến thế.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đến mà xem · Ngôi nhà dài bằng sợi dây**
-
-Khi bện dây thừng, các tao dây phải căng dọc suốt ngôi nhà. Vì thế ngôi nhà phải dài. Ở xưởng tàu Chatham nước Anh, người ta làm dây thừng từ năm 1618. Nhà bện dây ở đó dài hơn 1.100 foot, khoảng 335 mét, và đến nay vẫn có người làm việc. Ngày trước người xe sợi quấn một bó xơ quanh bụng, móc một ít vào cái móc đang quay rồi đi giật lùi. Trong mười hai phút họ xe được tới 1.000 foot sợi. Xưởng làm dây cho tàu của hải quân, trong đó có tàu HMS Victory, con tàu cũng được đóng ở đấy.
-
-*Nguồn: The Historic Dockyard Chatham, trang giới thiệu của những người làm dây thừng, thedockyard.co.uk, xem ngày 29 tháng 12 năm 2026.*
-:::
-
-::: card
-**Chưa ai biết · Ba đường đi dài nhất**
-
-Trong một đồ thị liên thông, hai đường đi dài nhất bao giờ cũng gặp nhau ở một đỉnh. Năm 1966 Tibor Gallai hỏi: có phải *mọi* đường đi dài nhất đều cùng đi qua một đỉnh không? Câu trả lời là không, vì có những đồ thị không như thế. Nhưng nếu chỉ lấy ba đường thì sao? Người ta tin rằng ba đường đi dài nhất luôn có một đỉnh chung, và chưa ai chứng minh được. Năm 2020 có người đưa một chứng minh lên mạng. Bây giờ bên cạnh nó là lời ghi của chính tác giả: bài này sai, và viết kém. Nói được như vậy là can đảm, và có ích cho những người đến sau.
-
-*Nguồn: bài của S. Fujita, M. Furuya, R. Naserasr và K. Ozeki về giao của ba đường đi dài nhất, arXiv:1503.01219, 2015; lời ghi ở arXiv:2006.16245, bản thứ ba, 2024.*
-:::
-
-::: links
-**Truyện sau:** 4.3, *Hai điểm gần nhau nhất*. Mười một người có mười một cái bánh kem, và sẽ có người vẫn sạch.
-
-**Quay lại:** 4.1, *Phải có người cao nhất*. Ở đó người ta hỏi người cao nhất về hai người bên cạnh, còn ở đây hỏi người cuối dây về bạn bè.
-
-**Bưu thiếp từ ga D3** (Lý thuyết đồ thị): *"Oliver thân mến, đường sắt của chúng tôi không có vòng nào, nên không ai phải đi loanh quanh. Bây giờ tàu nào cũng đứng ở cuối đường và muốn quay về. Cháu có quen ai thừa một thanh ray không? Edmund & Sons, Cây và Lá."*
-
-**Trong Math3 Handbook:** D11, mục 4.2, với đầu của đường đi dài nhất ở `lem:xtr-end` và chu trình dài ở `prop:xtr-long-cycle`.
-:::
+*Nguồn: Eric W. Weisstein, MathWorld, "Dirac's Theorem", mở ngày 1 tháng 1 năm 2027.*
