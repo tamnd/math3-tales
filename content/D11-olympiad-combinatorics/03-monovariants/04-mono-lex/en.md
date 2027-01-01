@@ -142,7 +142,7 @@ He had known since noon that this would happen, and he had not been able to tell
 
 ## The mathematical secret
 
-> **Lexicographic order.** Let $a=(a_1,\ldots,a_k)$ and $b=(b_1,\ldots,b_k)$ be two different lists of the same length, and let $i$ be the first place with $a_i\neq b_i$. Then $a<b$ if $a_i<b_i$.
+> **Lexicographic order.** Let $a=(a_1,\ldots,a_k)$ and $b=(b_1,\ldots,b_k)$ be two different lists of the same length, and let $i$ be the first place with $a_i\neq b_i$. Then $a < b$ if $a_i<b_i$.
 >
 > **It must stop.** If all entries are whole numbers and none is negative, then no list of fixed length $k$ falls for ever in this order. The first entry never rises, so it falls only finitely often. After its last fall the same holds for the second entry, and so on to the last one. In the game of the bag a move is possible as long as a ball is there, so the last list is $(0,0,0)$.
 >

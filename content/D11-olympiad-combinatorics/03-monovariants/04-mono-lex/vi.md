@@ -139,7 +139,7 @@ Từ trưa ông đã biết thế nào cũng có lúc này, mà chẳng thể n�
 
 ## Bí mật toán học
 
-> **Thứ tự từ điển.** Cho hai bộ số khác nhau, dài bằng nhau $a=(a_1,\ldots,a_k)$ và $b=(b_1,\ldots,b_k)$. Gọi $i$ là chỗ đầu tiên có $a_i\neq b_i$. Khi đó $a<b$ nếu $a_i<b_i$.
+> **Thứ tự từ điển.** Cho hai bộ số khác nhau, dài bằng nhau $a=(a_1,\ldots,a_k)$ và $b=(b_1,\ldots,b_k)$. Gọi $i$ là chỗ đầu tiên có $a_i\neq b_i$. Khi đó $a < b$ nếu $a_i<b_i$.
 >
 > **Phải dừng.** Nếu mọi số trong bộ đều là số tự nhiên thì không bộ số nào có độ dài cố định $k$ giảm mãi được theo thứ tự này. Số thứ nhất không bao giờ tăng, nên chỉ giảm hữu hạn lần. Sau lần giảm cuối cùng của số thứ nhất, số thứ hai cũng như vậy, và cứ thế đến số cuối cùng. Với trò chơi chiếc túi, hễ còn bóng là còn nước đi, nên bộ số cuối cùng là $(0,0,0)$.
 >
