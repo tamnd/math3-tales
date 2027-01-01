@@ -85,9 +85,9 @@ def bundle(x, y, k=1.0, number='100'):
     return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">{g}</g>'
 
 
-def loose(x, y, n, k=1.0, step=3.2):
+def loose(x, y, n, k=1.0, step=3.2, line=INK):
     """n single newspapers on a pile, each one a line. (x, y) is the middle of the base."""
-    g = ''.join(f'<rect x="{-44 + (i * 7) % 5 - 2}" y="{-(i + 1) * step:.1f}" width="88" height="{step:.1f}" fill="#fffdf7" stroke="{INK}" stroke-width=".9"/>' for i in range(n))
+    g = ''.join(f'<rect x="{-44 + (i * 7) % 5 - 2}" y="{-(i + 1) * step:.1f}" width="88" height="{step:.1f}" fill="#fffdf7" stroke="{line}" stroke-width=".9"/>' for i in range(n))
     return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">{g}</g>'
 
 
