@@ -6,7 +6,7 @@ The asserts also try each hand of the game, and the turned numbers of the last p
 from itertools import combinations, permutations
 
 import kit
-from lane import CREAM, DARK, INK, RED, RUST, digits_of, euclid_asleep, room, squares, table
+from lane import CREAM, DARK, INK, RED, RUST, TINT, digits_of, euclid_asleep, room, squares, table
 from sheet import Sheet, both
 
 PAGES = [(526, '+', 319, 845, 1), (736, '−', 214, 522, 0), (275, '+', 349, 624, 2), (582, '−', 247, 335, 1), (243, '+', 125, 368, 0), (602, '−', 335, 267, 2)]
@@ -24,10 +24,10 @@ def best(hand):
 
 NO_FIT = [h for h in combinations(range(10), 6) if best(h) is None]
 assert NO_FIT == [(0, 4, 6, 7, 8, 9), (0, 5, 6, 7, 8, 9), (4, 5, 6, 7, 8, 9)]
-assert all(best(tuple(h[:-1]) + (new,)) is not None for h in NO_FIT for new in range(10) if new not in h)       # the largest card goes, and one swap is enough
+assert all(best(h[:-1] + (new,)) is not None for h in combinations(range(10), 6) for new in range(10) if new not in h)       # the largest card goes: one swap is enough for each hand
 HAND = (6, 1, 4, 2, 9, 7)
 assert 614 + 297 == 911 and best(HAND) == 983 == 719 + 264
-assert (250 + 31, 250 + 310) == (281, 560) and 356 + 279 == 635 and 564 - 238 == 326 and 500 - 237 == 263 and 373 + 237 == 610
+assert (250 + 31, 250 + 310) == (281, 560) and 356 + 279 == 635 and 564 - 238 == 326 and 400 - 156 == 244 and 354 + 156 == 510 and (10 - 6, 10 - 5, 4 - 1) == (4, 5, 3)
 WAYS = ('54 + 99', '348 + 276', '700 − 698')
 assert (54 + 99, 348 + 276, 700 - 698) == (153, 624, 2)
 LOT = (2, 11, 13)
@@ -60,6 +60,8 @@ def card(s, x, y, words, w, h, turn=0, size=38):
     s.rect(x - w / 2 + 3, y - h / 2 + 4, w, h, '#a87f54', r=8, opacity=.5)
     s.rect(x - w / 2, y - h / 2, w, h, '#fffdf7', DARK, 2.4, r=8)
     s.text(x, y + size * .35, words, size=size, bold=True)
+    if words in ('6', '9'):
+        s.line(x - size * .3, y + size * .52, x + size * .3, y + size * .52, INK, 4)
     s.add('</g>')
 
 
@@ -69,13 +71,13 @@ def number(s, x, y, i):
 
 
 TEXT = {
-    'en': dict(play='The counting table with six big bundles and two rods, and beside it a page with 602 minus 335', game='Six digit cards laid as 614 and 297, and a page with their sum 911',
-               make='Three steps: three folded sheets, a band round the fold, and a page with a blue, a red and a plain column', slid='A page with 250 and a paper strip 31 that lies too far to the left; the sum says 560',
-               lost='A page with 356 + 279 = 635 without small digits', cat='A page with 564 minus 2, a cat, 8 = 326', two='Two pages with 500 minus 237, one with 263 and one with 373', ways='Three cards: 54 + 99, 348 + 276 and 700 − 698',
+    'en': dict(play='The counting table with six big bundles and two rods, and beside it a page with 602 minus 335', game='Six digit cards laid as 614 and 297, with a line under the 6 and the 9, and a page with their sum 911',
+               make='Three steps: three folded sheets, a band round the fold, and the open book with a white, a blue, a red and a yellow column on the right page', slid='A page with 250 and a paper strip 31 that lies too far to the left; the sum says 560',
+               lost='A page with 356 + 279 = 635 without small digits', cat='A page with 564 minus 2, a cat, 8 = 326', two='Two pages with 400 minus 156, page A with 354 and page B with 244', ways='Three cards: 54 + 99, 348 + 276 and 700 − 698',
                heap='The counting table: two big bundles, nine bundles and two in front, nine rods and four in front', turn='Oliver holds 3, 2, 1 and Alice holds 1, 2, 3'),
-    'vi': dict(play='Bàn đếm có sáu bó to và hai que lẻ, bên cạnh là trang giấy có phép tính 602 trừ 335', game='Sáu thẻ chữ số xếp thành 614 và 297, bên cạnh là trang giấy ghi tổng 911',
-               make='Ba bước: ba tờ giấy gấp đôi, sợi dây quanh nếp gấp, và trang giấy có cột xanh, cột đỏ, cột để trắng', slid='Trang giấy ghi 250, băng giấy 31 nằm lệch sang trái; tổng ghi 560',
-               lost='Trang giấy 356 + 279 = 635 không có số nhớ', cat='Trang giấy 564 trừ 2, con mèo, 8 bằng 326', two='Hai trang giấy cùng phép tính 500 trừ 237, một trang ghi 263, một trang ghi 373', ways='Ba tấm thẻ: 54 + 99, 348 + 276 và 700 − 698',
+    'vi': dict(play='Bàn đếm có sáu bó to và hai que lẻ, bên cạnh là trang giấy có phép tính 602 trừ 335', game='Sáu thẻ chữ số xếp thành 614 và 297, số 6 và số 9 có gạch chân, bên cạnh là trang giấy ghi tổng 911',
+               make='Ba bước: ba tờ giấy gấp đôi, sợi dây quanh nếp gấp, và cuốn sổ mở ra, trang bên phải có cột trắng, cột xanh, cột đỏ, cột vàng', slid='Trang giấy ghi 250, băng giấy 31 nằm lệch sang trái; tổng ghi 560',
+               lost='Trang giấy 356 + 279 = 635 không có số nhớ', cat='Trang giấy 564 trừ 2, con mèo, 8 bằng 326', two='Hai trang giấy cùng phép tính 400 trừ 156, trang A ghi 354, trang B ghi 244', ways='Ba tấm thẻ: 54 + 99, 348 + 276 và 700 − 698',
                heap='Bàn đếm: hai bó to, chín bó và hai bó phía trước, chín que và bốn que phía trước', turn='Oliver cầm 3, 2, 1, còn Alice cầm 1, 2, 3'),
 }
 
@@ -108,8 +110,13 @@ def draw(lang, t, num):
     for i in (1, 2):
         s.line(402 + 4 * i, 94 + 3 * i, 402 + 4 * i, 262 + 3 * i, DARK, 2)
     s.path('M262 84 Q250 177 262 270 Q276 177 262 84 Z', stroke=RED, width=6, opacity=0)
-    at = squares(s, 486, 80, 4, 3, 45)
-    assert at(0, 0)[0] > at(0, 2)[0]
+    for side in (-1, 1):
+        for i in (2, 1, 0):
+            s.path(f'M567 {92 + 3 * i} Q{567 + side * 50} {78 + 3 * i} {567 + side * (112 + 3 * i)} {88 + 3 * i} V{242 + 3 * i} Q{567 + side * 50} {232 + 3 * i} 567 {246 + 3 * i} Z', fill='#fffdf7', stroke=DARK, width=2)
+    for i, fill in enumerate(('#fffdf7', TINT['blue'], TINT['red'], TINT['plain'])):
+        for j in range(4):
+            s.rect(578 + 24 * i, 100 + 32 * j, 24, 32, fill, '#a9b4bd', 1.3)
+    s.line(567, 80, 567, 262, RED, 6)
     s.save('03', lang, t['make'])
 
     # 4: the strip has slid again
@@ -139,8 +146,8 @@ def draw(lang, t, num):
     # 7: two pages
     s = Sheet(700, 300)
     s.rect(0, 0, 700, 300, '#ecd2a8')
-    for x, name, answer in ((90, 'A', 373), (440, 'B', 263)):
-        page(s, x, 52, 500, '−', 237, 52, lang, answer)
+    for x, name, answer in ((90, 'A', 354), (440, 'B', 244)):
+        page(s, x, 52, 400, '−', 156, 52, lang, answer)
         s.text(x + 104, 34, name, size=28, bold=True)
     s.save('07', lang, t['two'])
 

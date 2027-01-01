@@ -7,10 +7,10 @@ Tales.start('squared-page', (box, lang) => {
     plus: ['Buộc dây đỏ', 'Buộc dây xanh', 'Viết chữ số'], minus: ['Tháo dây đỏ', 'Tháo dây xanh', 'Bớt đi rồi viết'],
     askPlus: (a, b) => `${a} + ${b}. Que của cả hai số đã nằm trong khay. Em đoán xem: phải buộc mấy sợi dây?`, askMinus: (a, b) => `${a} − ${b}. Trong khay có ${a} que. Em đoán xem: phải tháo mấy sợi dây?`,
     go: 'Để rồi xem. Bắt đầu từ cột que lẻ nhé.',
-    tieRed: n => `Mười que lẻ buộc thành một bó, bó sang khay đỏ. Còn ${n} que lẻ. Trang giấy ghi nhớ 1 ở cột đỏ.`, tieBlue: n => `Mười bó buộc thành một bó to, sang khay xanh. Còn ${n} bó. Trang giấy ghi nhớ 1 ở cột xanh.`,
-    fewRods: n => `Có ${n} que lẻ thôi. Phải đủ mười que mới buộc được dây đỏ.`, fewBundles: n => `Có ${n} bó thôi. Phải đủ mười bó mới buộc được dây xanh.`, later: 'Khoan đã. Làm xong cột que lẻ trước nhé.',
+    tieRed: n => `Mười que lẻ buộc thành một bó, bó sang khay đỏ. Còn ${n} que lẻ. Trên trang giấy có thêm số 1 nhỏ ở cột đỏ.`, tieBlue: n => `Mười bó buộc thành một bó to, sang khay xanh. Còn ${n} bó. Trên trang giấy có thêm số 1 nhỏ ở cột xanh.`,
+    fewRods: n => `Chỉ có ${n} que lẻ. Phải đủ mười que mới buộc được dây đỏ.`, fewBundles: n => `Chỉ có ${n} bó. Phải đủ mười bó mới buộc được dây xanh.`, later: 'Khoan đã. Làm xong cột que lẻ trước nhé.',
     one: n => `Mỗi ô chỉ viết một chữ số, mà ở đây có tới ${n}. Phải buộc dây trước đã.`,
-    openRed: (r, l) => `Tách! Bớt một bó, còn ${r} bó. Thêm mười que, thành ${l} que lẻ. Trang giấy ghi nhớ 1 ở cột đỏ.`, openBlue: (b, r) => `Tách! Bớt một bó to, còn ${b}. Thêm mười bó, thành ${r} bó. Trang giấy ghi nhớ 1 ở cột xanh.`,
+    openRed: (r, l) => `Tách! Bớt một bó, còn ${r} bó. Thêm mười que, thành ${l} que lẻ. Trên trang giấy có thêm số 1 nhỏ ở cột đỏ.`, openBlue: (b, r) => `Tách! Bớt một bó to, còn ${b}. Thêm mười bó, thành ${r} bó. Trên trang giấy có thêm số 1 nhỏ ở cột xanh.`,
     nobody: 'Khay đỏ trống. Nhà này đi vắng, gõ cửa nhà bên.', stay: 'Không cần tháo dây này. Cột đang làm có đủ rồi.', other: 'Không phải dây này. Em nhìn khay ngay bên cạnh cột đang làm nhé.', few: (have, want) => `Ở đây có ${have}, mà phải bớt ${want}. Chưa đủ.`,
     column: ['Giờ đến cột đỏ.', 'Giờ đến cột xanh.'], wrote: d => `Viết ${d}.`, took: (a, b, d) => `${a} bớt ${b} còn ${d}. Viết ${d}.`,
     end: (sum, n, guess) => `${sum}. ${n} ${guess}`, yes: 'Đúng như em đoán.', no: g => `Lúc đầu em đoán ${g}.`,
@@ -56,11 +56,13 @@ Tales.start('squared-page', (box, lang) => {
     const row = (r, list) => list.forEach((d, p) => { if (d !== undefined) svg.append(text(mid(p), y0 + size * r + 38, d, 34)); });
     row(1, A); row(2, B); row(3, now.answer);
     svg.append(text(mid(3), y0 + size * 2 + (vi ? 10 : 38), sign, 34), el('line', { x1: x0 + 4, y1: y0 + 3 * size, x2: x0 + 4 * size - 2, y2: y0 + 3 * size, stroke: INK, 'stroke-width': 3.5 }));
-    if (plus) { if (now.red) svg.append(text(mid(1), y0 + 40, vi ? 'nhớ 1' : 1, vi ? 16 : 22, '#8f2d22')); if (now.blue) svg.append(text(mid(2), y0 + 40, vi ? 'nhớ 1' : 1, vi ? 16 : 22, '#1d4578')); }
-    else if (vi) { if (now.red) svg.append(text(mid(1), y0 + 2 * size + 9, 'nhớ 1', 15, '#8f2d22')); if (now.blue) svg.append(text(mid(2), y0 + 2 * size + 9, 'nhớ 1', 15, '#1d4578')); }
+    if (plus) { if (now.red) svg.append(text(mid(1), y0 + 40, 1, 22, '#8f2d22')); if (now.blue) svg.append(text(mid(2), y0 + 40, 1, 22, '#1d4578')); }
+    else if (vi) { if (now.red) svg.append(text(mid(1) - 17, y0 + 2 * size + 21, 1, 20, '#8f2d22')); if (now.blue) svg.append(text(mid(2) - 17, y0 + 2 * size + 21, 1, 20, '#1d4578')); }
     else {
       const over = [now.red ? A[0] + 10 : null, now.red || now.blue ? A[1] + (now.blue ? 10 : 0) - (now.red ? 1 : 0) : null, now.blue ? A[2] - 1 : null];
-      over.forEach((d, p) => { if (d !== null) svg.append(text(mid(p), y0 + 38, d, 22, RUST), el('line', { x1: mid(p) - 14, y1: y0 + size + 42, x2: mid(p) + 14, y2: y0 + size + 12, stroke: RUST, 'stroke-width': 3.5, 'stroke-linecap': 'round' })); });
+      const twice = now.red && now.blue, strike = (x1, y1, x2, y2, w) => el('line', { x1, y1, x2, y2, stroke: RUST, 'stroke-width': w, 'stroke-linecap': 'round' });
+      if (twice) svg.append(text(mid(1), y0 + 47, A[1] ? A[1] - 1 : 10, 20, RUST), strike(mid(1) - 14, y0 + 45, mid(1) + 14, y0 + 34, 2.4));       // the middle digit changes two times
+      over.forEach((d, p) => { if (d !== null) svg.append(text(mid(p), y0 + (p === 1 && twice ? 24 : 44), d, 22, RUST), strike(mid(p) - 14, y0 + size + 42, mid(p) + 14, y0 + size + 12, 3.5)); });
     }
     svg.setAttribute('aria-label', `${W.picture}: ${a} ${sign} ${b}. ${[...now.trays].reverse().join(', ')}.`);
   };
