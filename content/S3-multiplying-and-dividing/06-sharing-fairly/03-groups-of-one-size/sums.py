@@ -24,6 +24,7 @@ if __name__ == '__main__':
     assert share(15, 3) == pack(15, 3) == 5
     assert 3 + 2 == 5 and 6 - 3 == 3                    # Oliver: three baskets from the hooks and two without a ribbon
     assert share(12, 3) == pack(12, 3) == 4             # twelve and three
+    assert share(18, 3) == pack(18, 3) == 6             # the next order in picture 6, which nobody works out
     assert pack(12, 4) == 3                             # question 1
     assert share(20, 4) == 5 and pack(20, 4) == 5 and 5 != 4   # question 2: teams of 5, and then teams of 4
     assert pack(15, 15) == 1                            # question 3

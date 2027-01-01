@@ -1,6 +1,6 @@
 """The pictures of S3 6.3: fifteen eggs twice, shared among three baskets and packed in threes.
 
-The bubble of Rufus has only the two numbers that one could hear. Numbers need no language.
+The bubble of Rufus has only the two numbers that one could hear, 15 and 3, and later 18 and 3. Numbers need no language.
 """
 import kit
 from landing import CREAM, DARK, INK, RUST
@@ -9,7 +9,9 @@ from sheet import Sheet, both
 
 EGGS, THREE = 15, 3
 FIVE = EGGS // THREE
+NEXT = 18   # the next order, in picture 6: again one does not know what the three is
 NAMES = list(RIBBONS)
+assert NEXT % THREE == 0 and NEXT != EGGS
 assert THREE * FIVE == EGGS and FIVE == 5 and len(NAMES) - THREE == 3 and FIVE - 3 == 2   # Oliver has three baskets with a ribbon and two without
 
 
@@ -33,11 +35,11 @@ def heap(s, x, y, k, step):
             s.add(egg(x + (i - (m - 1) / 2 + (.3 if j == 3 else 0)) * step, y + (j - 1.5) * step * .86, k, 'plain', (17 * i + 31 * j) % 50 - 25))
 
 
-def call(s, x, y, tail):
-    """What one hears of an order: 15 and 3. The cackling of the hen lies over all the rest."""
+def call(s, x, y, tail, eggs=EGGS):
+    """What one hears of an order: the eggs and a three. The cackling of the hen lies over all the rest."""
     s.path(f'M{x - 130} {y - 38} H{x + 130} Q{x + 148} {y - 38} {x + 148} {y} Q{x + 148} {y + 38} {x + 130} {y + 38} H{x + tail + 26} L{x + tail} {y + 66} L{x + tail - 6} {y + 38} H{x - 130} Q{x - 148} {y + 38} {x - 148} {y} Q{x - 148} {y - 38} {x - 130} {y - 38} Z', fill='#fffdf6', stroke=INK, width=2.4)
     zig = lambda a, n: f'M{a} {y + 4} ' + ' '.join(f'l9 {-16 if i % 2 == 0 else 16}' for i in range(n))
-    s.text(x - 102, y + 13, EGGS, size=38, bold=True)
+    s.text(x - 102, y + 13, eggs, size=38, bold=True)
     s.path(zig(x - 66, 9), stroke='#b98a55', width=5, opacity=0, extra='stroke-linecap="round" stroke-linejoin="round"')
     s.text(x + 42, y + 13, THREE, size=38, bold=True)
     s.path(zig(x + 64, 7), stroke='#b98a55', width=5, opacity=0, extra='stroke-linecap="round" stroke-linejoin="round"')
@@ -59,13 +61,21 @@ def bean(x, y, turn=0):
     return f'<g transform="translate({x} {y}) rotate({turn})"><path d="M-13 2 C-14 -9 -4 -11 1 -7 C6 -11 15 -7 13 3 C11 11 -11 12 -13 2 Z" fill="#8a3b2c" stroke="#4d1d14" stroke-width="2"/></g>'
 
 
+def cup(x, y, beans=0):
+    """A wide cup that one looks into, 84 wide; it stands at (x, y)."""
+    o = f'stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"'
+    return (f'<path d="M{x - 42} {y - 56} Q{x - 38} {y} {x - 18} {y} H{x + 18} Q{x + 38} {y} {x + 42} {y - 56} Z" fill="#f6f1e4" {o}/><path d="M{x - 39} {y - 32} Q{x} {y - 12} {x + 39} {y - 32}" fill="none" stroke="#2f6fb3" stroke-width="5"/>'
+            f'<ellipse cx="{x}" cy="{y - 56}" rx="42" ry="24" fill="#f6f1e4" {o}/><ellipse cx="{x}" cy="{y - 55}" rx="36" ry="19" fill="#b9ab8c"/>'
+            + ''.join(f'<g transform="translate({x + a} {y + b}) scale(.8)">{bean(0, 0, c)}</g>' for a, b, c in ((-20, -56, 20), (1, -63, -30), (19, -52, 10))[:beans]))
+
+
 TEXT = {
     'en': dict(call='Rufus calls an order from the yard. In his bubble are the numbers 15 and 3, and the cackling of a hen covers the rest. Alice and Oliver stand at two heaps of eggs', alice='Alice stands behind three baskets with five eggs in each',
                oliver='Oliver stands behind five baskets with three eggs in each. Two of the baskets have no ribbon', goose='The goose stands between the two rows: three baskets with five eggs above, and five baskets with three eggs below',
-               block='Fifteen eggs in three rows and five columns. Each row has the ribbon of one basket of Alice, and each column has a line round it', again='Rufus calls again. Alice and Oliver lean forward, and the hen cackles over the order', home='On the left three cups and fifteen beans, on the right fifteen beans, and three of them lie together'),
+               block='Fifteen eggs in three rows and five columns. Each row has the ribbon of one basket of Alice, and each column has a line round it', again='Rufus calls again, and now the numbers are 18 and 3. Alice and Oliver lean forward, and the hen cackles over the order', home='On the left three cups and fifteen beans, on the right fifteen beans, and three of them lie in a cup'),
     'vi': dict(call='Rufus đứng ngoài sân gọi đơn hàng. Trong bóng nói có số 15 và số 3, phần còn lại bị tiếng gà cục tác che mất. Alice và Oliver đứng cạnh hai đống trứng', alice='Alice đứng sau ba chiếc giỏ, mỗi giỏ năm quả trứng',
                oliver='Oliver đứng sau năm chiếc giỏ, mỗi giỏ ba quả trứng. Hai chiếc không có nơ', goose='Cô ngỗng đứng giữa hai dãy giỏ: dãy trên ba giỏ, mỗi giỏ năm quả, dãy dưới năm giỏ, mỗi giỏ ba quả',
-               block='Mười lăm quả trứng xếp thành ba hàng ngang, năm cột dọc. Mỗi hàng mang nơ của một chiếc giỏ của Alice, mỗi cột có một đường khoanh', again='Rufus lại gọi. Alice và Oliver nhoài người ra nghe, chị gà mái cục tác át mất đơn hàng', home='Bên trái có ba chiếc cốc và mười lăm hạt đậu, bên phải có mười lăm hạt đậu, trong đó ba hạt nằm riêng một nhóm'),
+               block='Mười lăm quả trứng xếp thành ba hàng ngang, năm cột dọc. Mỗi hàng mang nơ của một chiếc giỏ của Alice, mỗi cột có một đường khoanh', again='Rufus lại gọi, lần này nghe được số 18 và số 3. Alice và Oliver nhoài người ra nghe, chị gà mái cục tác át mất đơn hàng', home='Bên trái có ba chiếc cốc và mười lăm hạt đậu, bên phải có mười lăm hạt đậu, trong đó ba hạt nằm trong một chiếc cốc'),
 }
 
 
@@ -133,7 +143,7 @@ def draw(lang, t, num):
     hall(s, 290, posts=(24,), behind=False)
     s.add(guest('rufus', 128, 350, 1.25, 1, 30), hen(330, 352, 1.25, -1, 'white'))
     cackle(s, 266, 281)
-    call(s, 262, 112, -88)
+    call(s, 262, 112, -88, NEXT)
     s.add(kit.person('alice', 520, 356, 1.3, -1, 25), kit.person('oliver', 626, 356, 1.3, -1, 25))
     s.save('06', lang, t['again'])
 
@@ -146,10 +156,10 @@ def draw(lang, t, num):
     for i, (a, b) in enumerate(left):
         s.add(bean(a, b, (i * 47) % 90 - 45))
     for i in range(THREE):
-        s.add(f'<circle cx="{84 + 92 * i}" cy="250" r="38" fill="#f6f1e4" stroke="{INK}" stroke-width="2.4"/><circle cx="{84 + 92 * i}" cy="250" r="30" fill="#cdbfa4" stroke="{DARK}" stroke-width="1.6"/>')
+        s.add(cup(78 + 98 * i, 292))
     for i, (a, b) in enumerate(left[:EGGS - THREE]):
         s.add(bean(a + 340, b, (i * 53) % 90 - 45))
-    s.add('<ellipse cx="430" cy="248" rx="58" ry="38" fill="#fff" fill-opacity=".6"/>', bean(402, 250, 20), bean(432, 236, -30), bean(458, 256, 10))
+    s.add(cup(430, 292, THREE))
     s.save('07', lang, t['home'])
 
 

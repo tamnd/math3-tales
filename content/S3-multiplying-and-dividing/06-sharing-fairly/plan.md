@@ -20,15 +20,15 @@ Each tale has its own machine: two attempts and then the rounds (6.1), a note th
 
 - 6.1: "One for each, and round again." / "Mỗi đứa một lá, rồi thêm một vòng."
 - 6.2: "First the heap, then the baskets." / "Trước là cả đống, sau là số giỏ."
-- 6.3: "Is the answer in the basket, or is it the baskets?" / "Đáp số nằm trong giỏ, hay là số giỏ?"
+- 6.3: "Five eggs, or five baskets?" / "Năm quả trứng, hay năm chiếc giỏ?"
 - 6.4: "Five in each, until thirty-five." / "Mỗi cột năm, cho đến ba mươi lăm."
 - 6.5: "And the eight eggs still lie on the table." / "Và tám quả trứng vẫn nằm trên bàn."
 
 ## The pictures
 
 - 6.1: the heap; handfuls of 7, 6, 4, 3; after the move 4, 6, 4, 6; the middle of a round; three rounds; five rounds as rows; breakfast; home.
-- 6.2: the heap and the hooks; the note 6 ÷ 18; eighteen things in a row; the note above the real things; the note 18 ÷ 6 above the same things; three in each; six threes back in the straw; home.
-- 6.3: two tables with 15 eggs; Alice's three baskets; Oliver's five baskets; the goose at both tables; one block of 15 cut in rows and in columns; Rufus calls once more; home.
+- 6.2: the heap and the hooks; the note 6 ÷ 18; eighteen things in a row; the note above the real things; the note 18 ÷ 6 above the same things; three in each; the line 18 ÷ 6 = 3 and six threes back in the straw; home.
+- 6.3: two tables with 15 eggs; Alice's three baskets; Oliver's five baskets; the goose at both tables; one block of 15 cut in rows and in columns; Rufus calls once more, now 18 and 3; home.
 - 6.4: the goose on the tray, with one column and the label in sight; five fives on one hand; seven fives on two hands; the tray without the goose; the goose across the tray; the card with three numbers; the egg in the nest; home.
 - 6.5: one basket; eight bags with one egg each; the goose at eight empty bags; the empty hooks; the tied bags and the eight eggs; the note 8 ÷ 0; home. Rufus carries the empty bags away at the end, and the last line is the sentence of the tale.
 

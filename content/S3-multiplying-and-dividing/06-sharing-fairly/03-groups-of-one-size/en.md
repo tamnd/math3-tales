@@ -37,21 +37,23 @@ They have done the same sum, and they have got the same answer. And nobody could
 
 Now the goose of the market comes along. She hisses when one basket has less than the basket beside it. Alice folds her arms and waits for that hiss.
 
-The goose looks into Alice's three baskets. She says nothing. She walks along Oliver's five baskets, from the first one to the last one. She says nothing there either.
+The goose looks into Alice's three baskets. She says nothing. She walks along Oliver's five baskets, from the first one to the last one. She says nothing there either. On each table every basket has as many as its neighbour, and no egg is left over.
 
 ![Show the five on Alice's table. Now show the five on Oliver's table.](figs/04-en.svg)
 
 "All right," says Alice. "Yours is not wrong." She says it very quietly, and then she thinks for a while. On her table the five is *in* a basket. On his table the five *is* the baskets.
 
-*Is the answer in the basket, or is it the baskets?*
+*Five eggs, or five baskets?*
 
 But why is it five both times?
 
-They lay fifteen eggs on a cloth. Alice puts one egg beside the red basket, one beside the blue basket and one beside the yellow basket. That is one round of hers, and it has used up three eggs. Oliver puts a line round these three eggs. That is one basket of his.
+Alice takes her eggs out again, and they lay them on a cloth. One egg goes beside the red basket, one beside the blue basket and one beside the yellow basket. That is one round of hers, and it has used up three eggs. Oliver puts a line round these three eggs. That is one basket of his. They go on like this until all fifteen eggs lie on the cloth.
 
 ![Where do you see one basket of Alice's? Where do you see one of Oliver's?](figs/05-en.svg)
 
-Each round of Alice takes three eggs from the heap. Each basket of Oliver takes three eggs too. So there are just as many rounds as baskets. Five rounds put five eggs into each of her baskets, and five times three eggs fill five baskets of his.
+Look along a row: those eggs go into one basket of Alice's. Look inside one line: those eggs go into one basket of Oliver's.
+
+Each round of Alice's takes three eggs. Each basket of Oliver's takes three eggs too. So there are just as many rounds as baskets: five.
 
 ::: {.verse}
 **Three of What?**
@@ -60,13 +62,15 @@ Each round of Alice takes three eggs from the heap. Each basket of Oliver takes 
 | then count the baskets, front to back.
 | Three baskets only? Round you go,
 | then look into one, and you will know.
-| Both times it is five, and both times it is right.
+| Five and five, and both are right.
 | Just say which five you have in sight.
 :::
 
-When Rufus comes back with his cart, they ask him what the order was. The order was three eggs in each basket. So it is Oliver's table that goes on to the cart. Alice takes her eggs out again. Her sum was right, but it was not what somebody had asked for.
+When Rufus comes back with his cart, they ask him what the order was. The order was three eggs in each basket. So it is Oliver's table that goes on to the cart. Alice's eggs go back into the straw. Her five was right too. But nobody had asked for five eggs in a basket.
 
 Rufus goes out into the yard for the next order. He calls. And the hen has laid one more egg.
+
+*Eighteen*, and a lot of cackling. *Three*, and more cackling.
 
 ![What must they ask him?](figs/06-en.svg)
 
@@ -78,16 +82,16 @@ Take 15 beans and some cups. You will do the same division twice.
 
 ![On the left and on the right, what does the three mean?](figs/07-en.svg)
 
-1. First the three is the number of cups. Put out 3 cups and share the 15 beans among them. Where is the answer, in a cup, or is it the cups? Show it with your finger.
+1. First the three is the number of cups. Put out 3 cups and share the 15 beans among them. Does the answer count beans, or does it count cups? Show it with your finger.
 2. Put all the beans back into one heap.
-3. Now the three is the number of beans in a cup. Put 3 beans into a cup, 3 into the next one, and go on. Where is the answer now?
-4. Say to somebody only "twelve" and "three". What does he or she have to ask you?
+3. Now the three is the number of beans in a cup. Put 3 beans into a cup, 3 into the next one, and go on. What does the answer count now?
+4. Say to somebody only "twelve" and "three". What must this person ask you?
 
 ## The mathematical secret
 
 > You can know how many groups there are, and look for how many are in each. Or you can know how many are in each, and look for how many groups there are. Both are the same division.
 
-To share, or to make groups of one size: we **divide** for both, and we write 15 ÷ 3 = 5 for both.
+To share, or to make groups of one size: we **divide** for both. The number is the same both times, and so one sign is enough: 15 ÷ 3 = 5.
 
 ## Think about it
 
@@ -96,12 +100,12 @@ To share, or to make groups of one size: we **divide** for both, and we write 15
 3. Oliver packs fifteen eggs with fifteen in a basket. What does his table look like?
 
 ::: {.answers}
-**Answers.** *With 15 beans.* First the answer is in the cup: 5 beans in each. Then the answer is the cups: 5 cups. *Twelve and three.* One has to ask: "Three cups, or three in each cup?" The number is 4 both times. 1. Three bags, 12 ÷ 4 = 3. 2. No. With four teams there are 5 children in each. In teams of 4 there are only 4 in each, and there are 5 teams. 3. There is one basket on it, and all the eggs are inside. 15 ÷ 15 = 1.
+**Answers.** *With 15 beans.* First the answer counts beans: 5 beans in each cup. Then it counts cups: 5 cups. *Twelve and three.* One has to ask: "Three cups, or three in each cup?" The number is 4 both times. 1. Three bags, 12 ÷ 4 = 3. 2. No. With four teams there are 5 children in each. In teams of 4 there are only 4 in each, and there are 5 teams. 3. There is one basket on it, and all the eggs are inside. 15 ÷ 15 = 1.
 :::
 
 ## For the grown-up
 
-**The idea.** A division answers two questions. In one of them your child knows the number of groups and finds the size. In the other one your child knows the size and finds the number of groups. On the table the two look quite different. The block of eggs shows why the number is the same: each round uses up three, and each group of three uses up three.
+**The idea.** A division answers two questions. In one of them your child knows the number of groups and finds the size. In the other one your child knows the size and finds the number of groups. On the table the two look quite different. The picture with the rows of eggs shows why the number is the same: each round uses up three, and each group of three uses up three.
 
 **If it goes wrong.** Your child may say the right number and then show the wrong thing, for example the three, which one knew from the start. Ask for the whole answer: five eggs, or five baskets? Let your child point at it. Take numbers that come out even for now. The eggs that are left over have a chapter of their own, the next one.
 
@@ -109,6 +113,6 @@ To share, or to make groups of one size: we **divide** for both, and we write 15
 
 ## History notes
 
-**Seven for each man.** A small clay tablet from the land of the Sumerians is thousands of years old, and a division is pressed into it. There is a store full of barley. Each man is to get 7 sila of it, and a sila was about a litre. How many men can one feed? The answer on the tablet is more than a hundred and sixty thousand men, and 3 sila are left over. The writer knew how much is in each share, and looked for how many shares there are. That is Oliver's way.
+**Seven for each man.** A small clay tablet from the land of the Sumerians is thousands of years old, and a division is pressed into it. There is a store full of barley. Each man is to get 7 sila of it, and a sila was about a litre. How many men can one feed? The answer on the tablet is a huge number, more men than there are people in many a town, and 3 sila are left over. The writer knew how much is in each share, and looked for how many shares there are. That is Oliver's way.
 
 *Source: "TSŠ 50: Introduction and Analysis", Active Math History, saalck.pressbooks.pub, opened on 1 January 2027.*
