@@ -56,6 +56,16 @@ def back(p):
     return next(n for n in range(1, 100) if power(p, n) == one(len(p)))
 
 
+def only(p, last=12):
+    """The beats after which the plate only multiplies every bag by one number, with this number."""
+    found = []
+    for n in range(1, last + 1):
+        q = power(p, n)
+        if q == tuple(tuple(q[0][0] * x for x in r) for r in one(len(p))):
+            found.append((n, q[0][0]))
+    return found
+
+
 def add(p, q, c=1):
     return tuple(tuple(a + c * b for a, b in zip(r, s, strict=True)) for r, s in zip(p, q, strict=True))
 
@@ -87,7 +97,10 @@ if __name__ == '__main__':
     assert old == ((12, 2), (18, 3)) and new == ((3, -15), (-2, 10))
     assert COUPLED == ((0, 0, 0, 1), (0, 0, -1, 1), (0, -1, 0, 0), (1, -1, 0, 0))
     assert put(COUPLED, column(old)) == column(new) == (3, -15, -2, 10)
-    assert mul(mul(A, old), turn(B)) == new
+    assert mul(mul(A, old), turn(B)) == new and mul(A, old) == ((-18, -3), (12, 2)) and turn(B) == ((0, 1), (-1, -1))
+    # a plate that only multiplies every bag: 2 on the left, 1/2 on the right; and the beats at which the two hands do so
+    assert couple(((2, 0), (0, 2)), ((F(1, 2), 0), (0, F(1, 2)))) == one(4)
+    assert only(A) == [(2, -1), (4, 1), (6, -1), (8, 1), (10, -1), (12, 1)] and only(B) == [(3, 1), (6, 1), (9, 1), (12, 1)]
     assert (back(A), back(B), back(COUPLED), back(side(A, B))) == (4, 3, 12, 12)
     assert back(couple(A, A)) == 2 and power(A, 2) == ((-1, 0), (0, -1))
     assert [n for n in range(1, 13) if one(2) in (power(A, n), power(B, n))] == [3, 4, 6, 8, 9, 12]
@@ -122,6 +135,8 @@ if __name__ == '__main__':
     # the table in the middle
     ones = ((1, 1), (1, 1))
     assert mul(S, ones) == ((2, 2), (2, 2)) and mul(ones, T) == ((1, 2), (1, 2)) and add(mul(S, ones), mul(ones, T)) == GOAL
+    corner = ((0, 1), (0, 0))
+    assert mul(S, corner) == corner and mul(corner, T) == ((0, 2), (0, 0))
     m = add(couple(S, one(2)), couple(one(2), turn(T)))
     assert put(m, column(ones)) == column(GOAL) and det(m) == 2 * 3 * 3 * 4
     m = add(couple(S, one(2)), couple(one(2), turn(BAD)))

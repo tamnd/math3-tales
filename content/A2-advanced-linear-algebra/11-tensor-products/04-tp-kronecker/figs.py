@@ -14,7 +14,7 @@ TEXT = {
                 'The plate A, the plate B, and the plate of size 4 that is cut into four blocks',
                 'Four rows with twelve dots each. Home after beats 4, 8, 12, after 3, 6, 9, 12, after 12, and after each second beat',
                 'Four square patterns of the sizes 4, 4, 5 and 6: two blocks on the diagonal, and one block in each entry',
-                'Twenty tiles for 2560000 multiplications and one tile for 128000',
+                'Twenty tiles for 2 560 000 multiplications and one tile for 128 000',
                 'The road of the tale in six boxes']),
     'vi': dict(
         first='kim thứ nhất, 4 nhịp', second='kim thứ hai, 3 nhịp', start='xuất phát', beat='nhịp', couple='máy ghép',
@@ -26,7 +26,7 @@ TEXT = {
                 'Tấm biển A, tấm biển B và tấm biển cỡ 4 chia thành bốn khối',
                 'Bốn hàng, mỗi hàng mười hai chấm. Về chỗ cũ sau nhịp 4, 8, 12, sau 3, 6, 9, 12, sau 12, và cứ hai nhịp một lần',
                 'Bốn hình vuông cỡ 4, 4, 5 và 6: hai khối trên đường chéo, và mỗi số là một khối',
-                'Hai mươi viên gạch cho 2560000 phép nhân và một viên cho 128000',
+                'Hai mươi viên gạch cho 2 560 000 phép nhân và một viên cho 128 000',
                 'Con đường của truyện trong sáu ô'])}
 
 
@@ -38,7 +38,11 @@ def hands(t, num):
     s = Sheet(700, 330)
     for x, plate, name, colour in ((185, A, 'first', BLUE), (525, B, 'second', ORANGE)):
         s.text(x, 26, t[name], colour, bold=True)
-        p = s.plane(x, 194, 94, (-1, 1), (-1, 1), num=num)
+        p = s.plane(x, 194, 94, (-1, 1), (-1, 1), numbers=False)
+        for n in (-1, 1):
+            s.text(p(n, 0)[0], 214, num(n), GREY, size=14)
+            s.text(x - 10, p(0, n)[1] + 5, num(n), GREY, at='end', size=14)
+        s.text(x + 10, 214, '0', GREY, at='start', size=14)
         v = (1, 0)
         places = [v]
         for _ in range(back(plate) - 1):
@@ -132,7 +136,7 @@ def work(t, num):
     s.rect(580, 60 + d / 2, d - 4, d - 4, ORANGE, INK, 1.2, 3, .6)
     for x, name, count in ((258, 0, SPLIT[0]), (600, 1, SPLIT[1])):
         s.text(x, 36, t['work'][name], size=16, bold=True)
-        s.text(x, 180, count, size=18, bold=True)
+        s.text(x, 180, f'{count:,}'.replace(',', '\u2009'), size=18, bold=True)
         s.text(x, 204, t['times'], size=15)
     return s
 
