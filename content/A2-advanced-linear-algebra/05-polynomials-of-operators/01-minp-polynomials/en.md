@@ -9,7 +9,7 @@ The drawer of the drawing office was eleven metres long, and the office was seve
 
 At the other end sat the draughtswoman of the Dark Works. She had a pencil behind each ear and a third one in her hand, and she drew plans of machines that nobody was allowed to open.
 
-Alice asked her in a low voice, as one does down there. In Chapter 4 she had seen that a machine can have rooms, and what is in a room stays in it. But she had no plan, only a button, and one press of it was one beat of the machine. Could one find the rooms by pressing a button?
+Alice asked her in a low voice, as one does down there. In Chapter 4 she had seen that a machine can have rooms, and what is in a room stays in it. But she had no plan, only dials and a button. She could set a number on each dial, and this was her push. One press of the button was one beat, and then the dials showed new numbers. Could one find the rooms in this way?
 
 "Yes," said the draughtswoman, "but you must first learn to cut a recipe."
 
@@ -35,7 +35,7 @@ So a recipe is the list of its coefficients. Two recipes are equal if and only i
 
 Two cards lay on the table, $x^3-1$ and $x^2-1$. Cards that share a piece were to stand behind the same tab. A piece is a **factor** of degree 1 or more: $x+1$ is a piece of $x^2-1$, because $x^2-1=(x+1)(x-1)$. Oliver held the two cards against the lamp, one behind the other, and saw mainly the lamp.
 
-"How do you divide 17 by 5?" asked Professor Abel. He had been sharpening the same pencil since breakfast, and it was now a very exact pencil.
+"How do you divide 17 by 5?" asked Professor Abel. He had been sharpening the same pencil since breakfast.
 
 You take 5 away three times, and 2 is left. Then you stop, because 2 is smaller than 5. With recipes "smaller" means "of smaller degree", and everything else stays as it was. We take $x$ times $x^2-1$ away, so that the highest power goes:
 
@@ -53,13 +53,13 @@ The degree of $x-1$ is 1, and the degree of $x^2-1$ is 2. So we stop.
 
 If the divisor begins with $2x^2$, one must divide by 2, and in a field one can. No other number is ever divided by. So this works over each field, and it always ends, because each step makes the degree smaller.
 
-Could Oliver get another result with the same two cards? Suppose $a=qb+r$ and also $a=q'b+r'$. Then $(q-q')\,b=r'-r$. If $q$ and $q'$ were different, the left side would have at least the degree of $b$. The right side has a smaller one. So $q=q'$, and then $r=r'$.
+Could Oliver get another result with the same two cards? Suppose $a=qb+r$ and also $a=q'b+r'$. Then $(q-q')\,b=r'-r$. In a product the degrees add up, because in a field the two leading coefficients never give 0. So if $q$ and $q'$ were different, the left side would have at least the degree of $b$. The right side has a smaller one. So $q=q'$, and then $r=r'$.
 
 ## What both cards share
 
 Look at the first division from the side of a piece. If a piece is in $x^3-1$ and in $x^2-1$, it is also in $x-1$, because $x-1$ is made of these two. And if a piece is in $x^2-1$ and in $x-1$, it is in $x^3-1=x\,(x^2-1)+(x-1)$. So the pair at the top and the pair below it share exactly the same pieces, and the pair below is smaller.
 
-The second division leaves 0. So the largest piece that both cards share is $x-1$. This is their **greatest common divisor**: the common factor of the highest degree, with leading coefficient 1.
+The second division leaves 0. Every recipe is a factor of 0, because 0 times it is 0. So the pair of $x-1$ and 0 shares just the pieces of $x-1$, and the largest piece that both cards share is $x-1$. This is their **greatest common divisor**: the common factor of the highest degree, with leading coefficient 1. (If the last card before the 0 were $2x-2$, one would divide it by 2.)
 
 "This is Euclid's method," said the professor. The cat raised its head and lowered it again.
 
@@ -68,8 +68,8 @@ The second division leaves 0. So the largest piece that both cards share is $x-1
 ::: {.verse}
 **Seventeen and Five**
 
-| Take three fives out of seventeen,
-| And two are left to lie.
+| Three fives go into seventeen,
+| And two are over. Why?
 | No five will fit in two, so stop
 | And put the scissors by.
 |
@@ -83,7 +83,7 @@ The first division also gives a line that Alice wanted to rub out, because it wa
 
 $$x-1=1\cdot(x^3-1)+(-x)\cdot(x^2-1)$$
 
-"Leave it," said the draughtswoman, and she copied it onto her cuff. The common divisor is a mixture of the two cards. If two cards share no piece, the number 1 is such a mixture. In 5.5 she will use this to cut a machine.
+"Leave it," said the draughtswoman, and she copied it onto her cuff. The common divisor is a mixture of the two cards. If two cards share no piece, the last card before the 0 is a number. Divided by itself it is 1, and so the number 1 is such a mixture. In 5.5 she will use this to cut a machine.
 
 ## One number in place of a division
 
@@ -97,7 +97,7 @@ Now put 2 in the place of $x$. The bracket $x-2$ is 0, so the whole product is 0
 
 ## A card in red pencil
 
-The next card said $x^2+1$. Oliver wanted to cut it over the fractions. A recipe of degree 2 can only fall into two factors of degree 1, and each of these brings a root. But the square of a fraction is not negative, so $c^2+1$ is at least 1 and never 0. There is no root and no cut. A recipe of degree 1 or more that is not a product of two recipes of smaller degree is called **irreducible**. "CANNOT BE CUT," wrote Oliver on the card, in red.
+The next card said $x^2+1$. Oliver wanted to cut it over the fractions. A recipe of degree 2 can only fall into two factors of degree 1, and each of these brings a root: $ax+b$ is 0 at $-b/a$. But the square of a fraction is not negative, so $c^2+1$ is at least 1 and never 0. There is no root and no cut. A recipe of degree 1 or more that is not a product of two recipes of smaller degree is called **irreducible**. "CANNOT BE CUT," wrote Oliver on the card, in red.
 
 Then Alice carried it to the shelf for the clock with five hours.
 
@@ -110,7 +110,7 @@ Then Alice carried it to the shelf for the clock with five hours.
 
 The hours 2 and 3 are roots. So $x-2$ and $x-3$ are factors, and on this clock they are the same as $x+3$ and $x+2$. The test: $(x+2)(x+3)=x^2+5x+6$, and here 5 is 0 and 6 is 1. The card came apart in Alice's hands. Oliver took the red pencil and wrote "OVER THERE" below his words, with an arrow to the fractions.
 
-So "irreducible" says something about a recipe and a field together. The card $x^4-1$ shows it too. Over the fractions it has three pieces. On the clock with five hours it has four, because the piece $x^2+1$ falls into two.
+So "irreducible" says something about a recipe and a field together. The card $x^4-1$ shows it too. Over the fractions it has three pieces. On the clock with five hours it has four, because the piece $x^2+1$ falls into two. (There $x+1$ is also $x-4$.)
 
 ![Figure 7. The recipe x⁴ − 1 cut as far as it goes, over the fractions and on the clock with five hours.](figs/07-en.svg)
 
@@ -132,10 +132,10 @@ Recipes can be divided like numbers, because each step takes the highest power a
 | "Two twos and one are nought," it said.
 | The card fell open at the knock.
 |
-| So write the numbers that you use
-| Beside the words "It can't be split".
-| There may be other clocks to choose,
-| With roots that come and open it.
+| So when you write "It can't be split",
+| Then write the field beside it too.
+| The five-hour clock has opened it
+| At hour three and hour two.
 :::
 
 The draughtswoman pushed the drawer shut, and in the boiler room something fell down softly. Then she put a small machine with two dials on the table and laid a card with an $x$ in front of it. Until now, only numbers had gone into the place of $x$. What happens if the machine goes in?
@@ -146,7 +146,7 @@ The draughtswoman pushed the drawer shut, and in the boiler room something fell 
 >
 > **Roots.** The remainder of $a$ by $x-c$ is $a(c)$. So $x-c$ divides $a$ if and only if $a(c)=0$.
 >
-> **Common divisor.** If $a$ and $b$ are not both 0, repeated division gives their greatest common divisor $d$, and there are polynomials $s$ and $t$ with $d=sa+tb$. If $d=1$, the two are called coprime.
+> **Common divisor.** If $a$ and $b$ are not both 0, repeated division gives their greatest common divisor $d$, if one divides the last remainder that is not 0 by its leading coefficient. There are polynomials $s$ and $t$ with $d=sa+tb$. If $d=1$, the two are called coprime.
 >
 > **Irreducible factors.** Over a field each polynomial of degree at least 1 is a number times irreducible factors with leading coefficient 1. The list of the factors is unique up to the order.
 
@@ -175,6 +175,6 @@ The sign $\deg r$ means the degree of $r$. To divide $a$ means to be a factor of
 
 ## History notes
 
-**Less than nothing, at nineteen.** Al-Samawal grew up in Baghdad and began to study mathematics seriously when he was about thirteen. At eighteen he had read almost all the mathematics that one could find, and at nineteen he wrote a book, *The Brilliant in Algebra*. In it he explains how one adds, subtracts, multiplies and divides polynomials, also with powers such as $x^{-1}$. To divide, he had to take away more than was there. His rule says that a positive number taken from an empty power leaves the same number, negative. He was also a doctor, and several rulers were among his patients. His rule still stands in each line of a division in which a power is missing.
+**Less than nothing, at nineteen.** Al-Samawal grew up in Baghdad and began to study mathematics seriously when he was about thirteen. At eighteen he had read almost all the mathematics that one could find, and at nineteen he wrote a book, *The Brilliant in Algebra*. In it he explains how one adds, subtracts, multiplies and divides polynomials, also with powers such as $x^{-1}$. To divide, he had to take away more than was there. His rule says that a positive number taken from an empty power leaves the same number, negative. He was also a doctor, and several rulers were among his patients.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Ibn Yahya al-Maghribi Al-Samawal", MacTutor History of Mathematics Archive.*

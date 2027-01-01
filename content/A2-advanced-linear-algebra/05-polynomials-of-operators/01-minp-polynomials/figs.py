@@ -24,15 +24,15 @@ TEXT = {
     'vi': dict(
         push='chính cú đẩy', one='sau 1 nhịp', two='sau 2 nhịp', times='lần', add='cộng lại', card='tấm thẻ',
         list='danh sách hệ số', at='giá trị tại giờ {}', zero='0', q='17 = 3 · 5 + 2', whole='đem chia', minus='x lần (x² − 1)', left='còn lại', deg='bậc {}',
-        a='lớn hơn', b='nhỏ hơn', rem='số dư', stop='không còn dư, vậy mảnh chung lớn nhất là x − 1',
-        x='x', y='giá trị', r2='số dư khi chia cho x − 2', r1='chia cho x − 1 thì hết',
+        a='lớn hơn', b='nhỏ hơn', rem='phần dư', stop='không còn dư, vậy mảnh chung lớn nhất là x − 1',
+        x='x', y='giá trị', r2='phần dư khi chia cho x − 2', r1='chia cho x − 1 thì hết',
         clock='x² + 1 tại từng giờ', root='nghiệm', q_field='trên các phân số', c_field='trên đồng hồ năm giờ', same='cũng là (x + 2)(x + 3)',
         road=[('Danh sách', 'không xét giá trị'), ('Phép chia', 'bỏ lũy thừa cao nhất'), ('Mảnh chung', 'cặp thẻ nhỏ dần'), ('Nghiệm', 'giá trị tại c bằng 0'),
               ('Mảnh cuối cùng', 'tùy theo trường')],
         titles=['Tấm thẻ ghi công thức 3 + 2x + x² và ba dòng: 3 lần cú đẩy, 2 lần số trên mặt số sau một nhịp, 1 lần sau hai nhịp',
                 'Hai tấm thẻ cho đồng hồ hai giờ: x² + x với danh sách 0, 1, 1 và tấm 0 với danh sách 0, 0, 0. Mọi giá trị đều là 0',
                 'Số 17 cắt thành ba đoạn 5 và một đoạn 2, bên dưới là x³ − 1 bớt đi x lần x² − 1 theo bốn cột, còn lại x − 1',
-                'Ba cặp công thức xếp từ trên xuống. Số dư của mỗi cặp bước sang cặp sau',
+                'Ba cặp công thức xếp từ trên xuống. Phần dư của mỗi cặp bước sang cặp sau',
                 'Đường cong của x³ − 1, cao 7 tại x = 2 và bằng 0 tại x = 1',
                 'Đồng hồ có các giờ từ 0 đến 4. Bên ngoài các giờ ghi 1, 2, 0, 0 và 2',
                 'Công thức x⁴ − 1 có ba mảnh trên các phân số và bốn mảnh trên đồng hồ năm giờ',
@@ -118,7 +118,10 @@ def ladder(t, num):
 
 def curve(t, num):
     s = Sheet(700, 445)
-    p = s.plane(150, 345, 130, xs=(-1, 3), ys=(-2, 8), unit_y=36, step=1, names=(t['x'], t['y']))
+    p = s.plane(150, 345, 130, xs=(-1, 3), ys=(-2, 8), unit_y=36, step=1, names=(t['x'], t['y']), grid=False, num=lambda v: '' if v == -1 else num(v))
+    s.text(p(-1, 0)[0], p(-1, 0)[1] + 20, num(-1), GREY, size=14)
+    s.text(p(0, -1)[0] + 12, p(0, -1)[1] + 12, num(-1), GREY, at='start', size=14)
+    s.line(*p(0, AT_TWO), *p(2, AT_TWO), GREY, 1, '4 4')
     s.curve([p(k / 40, value([-1, 0, 0, 1], k / 40)) for k in range(-40, 83)], BLUE, 3)
     s.line(*p(2, 0), *p(2, AT_TWO), ORANGE, 3)
     s.dot(*p(2, AT_TWO))
