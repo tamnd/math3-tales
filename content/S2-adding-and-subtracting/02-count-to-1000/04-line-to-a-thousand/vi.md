@@ -17,7 +17,7 @@ Alice bảo: "Để tớ nhảy bằng ngón tay là biết." Cô bé đặt ng�
 
 "Bốn trăm sáu mươi!"
 
-Đang vui, Alice nhảy tiếp. Bảy mươi, tám mươi, chín mươi, năm trăm. Ngón tay dừng lại, ở ngay giữa đám lá.
+Đang vui, Alice nhảy tiếp. Bảy mươi, tám mươi, chín mươi, năm trăm. Ngón tay dừng ngay giữa đám lá.
 
 ![Alice nói "năm trăm" ở đây. Còn trên tường, 500 ở đâu?](figs/02-vi.svg)
 
@@ -25,7 +25,7 @@ Thế là có tới hai số năm trăm, trong đó một số nằm trên lá.
 
 Alice nói: "Các bước của tớ đều nhau mà." Đúng vậy. Nhưng bước của cô bé có rộng bằng bước của đường sơn trắng không?
 
-Dưới lá thì chẳng ai nhìn thấy đường sơn có bước rộng chừng nào. Oliver đi dọc bức tường tới chỗ hết lá. Ở đó có một vạch nhỏ hiện ra rõ ràng. Cậu lấy trong túi ra một mẩu cành liễu, bẻ cho vừa đúng từ số năm trăm tới vạch nhỏ ấy.
+Dưới lá thì chẳng ai nhìn thấy đường sơn có bước rộng chừng nào. Oliver đi tới chỗ hết lá. Ở đó thấy rõ một vạch nhỏ. Cậu lấy trong túi ra một mẩu cành liễu, bẻ cho vừa đúng từ số năm trăm tới vạch nhỏ ấy.
 
 ![Một cành liễu là thêm mấy?](figs/03-vi.svg)
 
@@ -45,7 +45,7 @@ Bốn trăm mười. Bốn trăm hai mươi. Bốn trăm ba mươi!
 
 Alice hỏi: "Nhỡ cành liễu cũng sai thì sao?"
 
-Thế nên tới chỗ ốc sên hai bạn chưa dừng. Hai bạn đặt cành liễu thêm lần nữa, lần nữa, cho tới khi đếm được "năm trăm".
+Thế nên tới chỗ ốc sên hai bạn chưa dừng. Hai bạn cứ đặt tiếp cành liễu cho tới khi đếm được "năm trăm".
 
 ![Cành liễu thứ mười tới đâu?](figs/05-vi.svg)
 

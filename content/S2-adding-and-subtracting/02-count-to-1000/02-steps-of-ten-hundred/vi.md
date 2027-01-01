@@ -15,9 +15,9 @@ Trên bờ tường có một đường sơn trắng. Nó bắt đầu từ số
 
 Chiếc xe đứng nghỉ cạnh tường, trên xe có ba cái khay. Oliver đã xếp vào khay đúng số ấy: hai bó to, bốn bó đỏ, sáu que lẻ.
 
-Hanno gặm cỏ. Gặm xong, Hanno nhích một bước nhỏ sang bụi cỏ bên cạnh. Trên đường sơn trắng, cái mũi đi thêm đúng mười vạch bé tí.
+Hanno gặm cỏ, rồi nhích một bước nhỏ sang bụi cỏ bên cạnh. Trên đường sơn trắng, cái mũi đi thêm đúng mười vạch bé tí.
 
-Vậy phải xếp thêm mười que. Oliver định xếp từng que một. Cậu đọc "hai trăm bốn mươi bảy" rồi quay đi tìm que tiếp theo. Nhưng Alice đã cầm sẵn mười que trong tay, có dây đỏ buộc quanh.
+Oliver định xếp thêm mười que, từng que một. Cậu đọc "hai trăm bốn mươi bảy" rồi quay đi tìm que tiếp theo. Nhưng Alice đã cầm sẵn mười que trong tay, có dây đỏ buộc quanh.
 
 ![Một bó đỏ đang tới. Chữ số nào sẽ phải đổi?](figs/02-vi.svg)
 
@@ -25,7 +25,7 @@ Hai trăm năm mươi sáu.
 
 *Thêm một bó đỏ, que lẻ nằm yên.*
 
-Hanno gặm cỏ rồi lại nhích một bước. Thêm mười, thêm một bó đỏ. Hai trăm sáu mươi sáu. Gặm cỏ, nhích một bước. Hai trăm bảy mươi sáu. Hai trăm tám mươi sáu. Hai trăm chín mươi sáu.
+Hanno gặm cỏ rồi lại nhích một bước. Hai trăm sáu mươi sáu. Gặm cỏ, nhích một bước. Hai trăm bảy mươi sáu. Hai trăm tám mươi sáu. Hai trăm chín mươi sáu.
 
 ![Em đọc to các số này. Cuối mỗi số, em nghe thấy gì?](figs/03-vi.svg)
 
@@ -39,7 +39,7 @@ Hanno nhích thêm bước nữa. Alice nhón chân mang bó đỏ tới. Đến
 
 ![Khay đỏ đã có chín bó. Bó mới này để vào đâu bây giờ?](figs/04-vi.svg)
 
-"Hai trăm mười mươi sáu," Alice thì thầm. Nghe cứ là lạ thế nào ấy.
+"Hai trăm mười mươi sáu," Alice thì thầm. Nghe cứ là lạ.
 
 Oliver đếm bó đỏ. Cộng cả bó mới là đủ mười. Cậu rón rén buộc dây xanh quanh mười bó, rồi đặt bó to vào khay xanh.
 
@@ -49,7 +49,7 @@ Ba trăm linh sáu. Khay đỏ đầy, nên lần này khay xanh cũng thức.
 
 *Thêm một bó đỏ, que lẻ nằm yên.*
 
-Bỗng Hanno vểnh tai lên. Tít đằng xa, trên bờ tường, có một cây kế nở hoa tím. Cỏ ngon, nhưng cây kế còn ngon hơn. Hanno chạy! Các vạch nhỏ nối nhau vụt qua dưới mũi. Lúc Hanno dừng lại, cái mũi đã ở số bốn trăm linh sáu.
+Bỗng Hanno vểnh tai lên. Tít đằng xa, trên bờ tường, có một cây kế nở hoa tím. Cỏ ngon, nhưng cây kế còn ngon hơn. Hanno chạy! Lúc Hanno dừng lại, cái mũi đã ở số bốn trăm linh sáu.
 
 ![Hanno chạy từ 306 đến 406. Thế là thêm bao nhiêu?](figs/06-vi.svg)
 

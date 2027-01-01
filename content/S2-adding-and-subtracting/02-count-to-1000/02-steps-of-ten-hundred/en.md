@@ -17,7 +17,7 @@ The cart stands beside the wall without him, with the three trays on it. Oliver 
 
 Hanno eats. Then he takes a small step to the next grass. On the white line his nose goes ten tiny ticks further.
 
-Ten rods more must go into the trays. Oliver wants to lay them down one by one. He says "two hundred and forty-seven", and he looks for the next rod. But Alice already has ten rods in her hand, and round them is a red band.
+Oliver wants to lay ten more rods into the trays, one by one. He says "two hundred and forty-seven", and looks for the next rod. But Alice already has ten rods in her hand, and round them is a red band.
 
 ![One red bundle comes. Which digit has to change?](figs/02-en.svg)
 
@@ -25,7 +25,7 @@ Two hundred and fifty-six.
 
 *A red bundle came. Nobody touched the loose ones.*
 
-Hanno eats, and he takes a step. Ten again, and one red bundle. Two hundred and sixty-six. He eats, and he takes a step. Two hundred and seventy-six. Two hundred and eighty-six. Two hundred and ninety-six.
+Hanno eats, and he takes a step. Two hundred and sixty-six. He eats, and he takes a step. Two hundred and seventy-six. Two hundred and eighty-six. Two hundred and ninety-six.
 
 ![Read the numbers aloud. What do you hear at the end each time?](figs/03-en.svg)
 
@@ -49,7 +49,7 @@ Three hundred and six. The red tray was full, so the blue one woke up too.
 
 *A red bundle came. Nobody touched the loose ones.*
 
-Now Hanno lifts his ears. Far ahead on the wall a thistle is growing, and a thistle is better than grass. Hanno runs! He passes one thin mark after the other. When he stops, his nose is at four hundred and six.
+Now Hanno lifts his ears. Far ahead on the wall a thistle is growing, and a thistle is better than grass. Hanno runs! When he stops, his nose is at four hundred and six.
 
 ![Hanno ran from 306 to 406. How far is that?](figs/06-en.svg)
 
@@ -61,7 +61,7 @@ Only the blue tray woke up. The red tray sleeps, and the six sleeps.
 
 *Ten more wakes the red tray. A hundred more wakes the blue tray.*
 
-Nobody has told Euclid that he should whisper. Euclid is the cat. He has found six rods that roll, and he gives one of them a push.
+Nobody has told Euclid the cat that he should whisper. He has found six rods that roll, and he gives one of them a push.
 
 ![What do the trays say now?](figs/08-en.svg)
 

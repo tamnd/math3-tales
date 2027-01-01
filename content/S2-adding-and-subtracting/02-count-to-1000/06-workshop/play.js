@@ -37,7 +37,7 @@ Tales.start('snail-line', (box, lang) => {
     else kids.push(pointer(z, LOW - 22));
     kids.push(pointer(x, TOP - 24), el('rect', { x: cx - 48, y: 30, width: 96, height: 50, rx: 8, fill: '#fff', stroke: INK, 'stroke-width': 2.5 }), text(cx, 67, at, INK, 36));
     svg.replaceChildren(...kids);
-    svg.setAttribute('aria-label', vi ? `Vạch sơn trắng từ 0 tới 1000, mũi tên ở số ${at}. Hình dưới phóng to đoạn từ ${base} tới ${base + 100}.` : `The white line from 0 to 1000 with an arrow at ${at}. Below it the part from ${base} to ${base + 100} is drawn larger.`);
+    svg.setAttribute('aria-label', vi ? `Đường sơn trắng từ 0 tới 1000, mũi tên ở số ${at}. Hình dưới phóng to đoạn từ ${base} tới ${base + 100}.` : `The white line from 0 to 1000 with an arrow at ${at}. Below it the part from ${base} to ${base + 100} is drawn larger.`);
   }
   const room = () => low < 0 && high > 1000 ? (vi ? 'Ốc sên ở đâu đó từ 0 tới 1000.' : 'The snail is somewhere from 0 to 1000.')
     : low < 0 ? (vi ? `Số của ốc sên bé hơn ${high}.` : `The number of the snail is less than ${high}.`)
@@ -46,13 +46,13 @@ Tales.start('snail-line', (box, lang) => {
   function tell() {
     const n = asked.length;
     if (found) say.textContent = vi ? `Ốc sên ở đây, số ${at}. Em đã hỏi ${n} lần. Bấm “Ốc sên khác” để tìm tiếp.` : `Here it is, at ${at}. You asked ${n} ${n === 1 ? 'time' : 'times'}. Press “New snail” to look for another one.`;
-    else say.textContent = (asked.includes(at) ? (vi ? `Vạch sơn đáp: ${at < snail ? 'lớn hơn' : 'bé hơn'}. ` : `The line says: ${at < snail ? 'greater' : 'less'}. `) : '') + room() + (vi ? ` Em đang ở số ${at}. ` : ` You are at ${at}. `) + (asked.includes(at) ? (vi ? 'Em đi tới một số khác nhé.' : 'Go to another number.') : (vi ? 'Muốn hỏi số này thì bấm “Hỏi”.' : 'Press “Ask” to ask for this number.'));
+    else say.textContent = (asked.includes(at) ? (vi ? `Đường sơn đáp: ${at < snail ? 'lớn hơn' : 'bé hơn'} ${at}. ` : `The line says: ${at < snail ? 'greater' : 'less'} than ${at}. `) : '') + room() + (vi ? ` Em đang ở số ${at}. ` : ` You are at ${at}. `) + (asked.includes(at) ? (vi ? 'Em đi tới một số khác nhé.' : 'Go to another number.') : (vi ? 'Muốn hỏi số này thì bấm “Hỏi”.' : 'Press “Ask” to ask for this number.'));
     list.textContent = n ? (vi ? 'Các số em đã hỏi: ' : 'You asked for: ') + asked.join(', ') + '.' : '';
   }
   const button = (word, label, f) => el('button', { type: 'button', 'aria-label': label, onclick: f }, word);
   const STEPS = [-100, -10, -1, 1, 10, 100];
   const steps = STEPS.map(d => button(`${d < 0 ? '−' : '+'}${Math.abs(d)}`, vi ? `${d < 0 ? 'Lùi' : 'Tiến'} ${Math.abs(d)}` : `${Math.abs(d)} ${d < 0 ? 'back' : 'forward'}`, () => { if (!found && at + d >= 0 && at + d <= 1000) { at += d; show(); } }));
-  const ask = button(vi ? 'Hỏi' : 'Ask', vi ? 'Hỏi vạch sơn về số này' : 'Ask the line for this number', () => {
+  const ask = button(vi ? 'Hỏi' : 'Ask', vi ? 'Hỏi đường sơn về số này' : 'Ask the line for this number', () => {
     if (found || asked.includes(at)) return;
     asked = [...asked, at];
     if (at === snail) found = true;
