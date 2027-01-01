@@ -106,7 +106,7 @@ def ship(x, y, k=1.0, colour='#3a6f74', look=1):
 def box(x, y, a=30):
     """A small crate of paper fans, a wide and .8 a high. (x, y) is the middle of its lower edge."""
     h = a * .8
-    return f'<rect x="{x - a / 2:.1f}" y="{y - h:.1f}" width="{a}" height="{h:.1f}" fill="#dcbb8c" stroke="{DARK}" stroke-width="1.8"/><path d="M{x - a / 2:.1f} {y - h / 2:.1f} h{a}" stroke="{DARK}" stroke-width="1.2"/>'
+    return f'<rect x="{x - a / 2:.1f}" y="{y - h:.1f}" width="{a}" height="{h:.1f}" fill="#dcbb8c" stroke="{DARK}" stroke-width="1.8"/><path d="M{x - a * .32:.1f} {y - h:.1f} v{h:.1f} M{x + a * .32:.1f} {y - h:.1f} v{h:.1f}" stroke="{DARK}" stroke-width="1"/>'
 
 
 def captain(which, x, y, k=1.0, look=1, arm=None):
