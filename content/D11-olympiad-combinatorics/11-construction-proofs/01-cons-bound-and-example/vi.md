@@ -1,7 +1,7 @@
 ---
 title: Những ông vua không ưa nhau
 form: 2
-quote: "Tôi chẳng có gì ghét bác hàng xóm. Tôi chỉ mong bác ấy đứng cách tôi hai ô."
+quote: "Tôi có ghét bỏ gì bác hàng xóm đâu. Tôi chỉ mong bác ấy đứng cách tôi hai ô."
 by: "Một ông vua gỗ, nói với bác thợ mộc"
 ---
 
@@ -9,7 +9,7 @@ Dưới gầm cầu thang của Phố Thách Đố có một cánh cửa thấp 
 
 Phố Thách Đố là một khu trò chơi lợp kính dựng trên cầu tàu gỗ, bày đầy những câu đố ai thử cũng được. Món nào hỏng thì đưa xuống sau cánh cửa thấp cho bác thợ mộc Nolbren. Bác ít khi hứa hẹn. Hỏi bác một vật có làm được hay không, bác chẳng nói là được. Bác ra bàn thợ, và vài hôm sau đặt vật ấy lên bàn.
 
-Sáng nay trên bàn thợ chỉ toàn vua, và Alice với Oliver còn phải bước qua cả đống vua dưới sàn. Ở khu trò chơi, ai thua cờ thì được ném quân vua của mình qua cửa sổ xuống biển. Nghe nói làm vậy nhẹ cả người, và bác thợ mộc thì không lúc nào hết việc. (Trong truyện 9.2, vua là một người chơi trong giải đấu. Vua ở đây là quân cờ, dài bằng ngón tay cái, đẽo từ gỗ đoạn.)
+Sáng nay trên bàn thợ chỉ toàn vua, và Alice với Oliver còn phải bước qua cả đống vua dưới sàn. Ở khu trò chơi, ai thua cờ thì được ném quân vua của mình qua cửa sổ xuống biển. Nghe nói làm vậy nhẹ cả người, và bác thợ mộc thì không lúc nào hết việc. Mỗi ông dài bằng ngón tay cái, đẽo từ gỗ đoạn.
 
 Đẽo vua thì không khó. Khổ nhất là ban đêm. Bác Nolbren cất vua trên những bàn cờ cũ, mỗi ông một ô, mà vua gỗ thì không chịu được hàng xóm. Hai ông đứng ở hai ô chạm nhau, dù chỉ chạm ở một góc, là cãi cọ đến sáng, và sáng ra cả hai đều tróc sơn.
 
@@ -17,7 +17,7 @@ Sáng nay trên bàn thợ chỉ toàn vua, và Alice với Oliver còn phải b
 **Hai ông vua lúc nửa đêm**
 
 | Hai vua chung một góc bàn,
-| Nửa đêm cãi cọ, đòi tràn sang nhau.
+| Nửa đêm cãi cọ râm ran với nhau.
 | Thợ ra, mặt mũi càu nhàu,
 | Nhấc đi một vị, lùi sau một hàng.
 | Giữa hai ông một ô hoang,
@@ -38,7 +38,7 @@ Trong lúc đó Alice đã xếp xong bàn cờ của mình. Bàn của cô bé 
 
 ![Hình 2. Ba bàn cờ không thể thêm vua nào nữa. Mỗi ô trống đều chạm ít nhất một ông vua.](figs/02-vi.svg)
 
-Thế nghĩa là một bàn cờ hết chỗ cho ta biết rất ít. Câu "tớ không tìm được chỗ nào nữa" chỉ nói về một bàn cờ, còn bàn cờ sau có thể khá hơn. Cố xếp thêm cũng không giúp gì. Xếp xong một trăm bàn, ta biết được chuyện của một trăm bàn, trong khi số cách xếp nhiều đến mức không ai xếp cho hết. Biết đâu cách tốt nhất vẫn còn nằm ngoài kia.
+Thế nghĩa là một bàn cờ hết chỗ, tức là không thêm được vua nào nữa, cho ta biết rất ít. Câu "tớ không tìm được chỗ nào nữa" chỉ nói về một bàn cờ, còn bàn cờ sau có thể khá hơn. Cố xếp thêm cũng không giúp gì. Xếp xong một trăm bàn, ta biết được chuyện của một trăm bàn, trong khi số cách xếp nhiều đến mức không ai xếp cho hết. Biết đâu cách tốt nhất vẫn còn nằm ngoài kia.
 
 Giáo sư Abel viết hai câu lên một mảnh gỗ, bên cạnh mỗi câu ghi rõ muốn chứng tỏ câu ấy thì cần gì. Chữ $M$ thay cho con số ta đang tìm.
 
@@ -59,7 +59,7 @@ Bốn ô tạo thành sáu cặp. Bốn cặp chung nhau một cạnh, hai cặp
 
 Bây giờ hãy đặt khung lên bàn cờ nhiều lần, lần này sát lần kia, không hở cũng không đè lên nhau. Chiều ngang đặt được bốn lần, chiều dọc bốn lần, tất cả $4\cdot4=16$ lần. Mỗi ô của bàn cờ nằm trong đúng một khung, và mỗi khung chứa nhiều nhất một ông vua. Vậy trên bàn cờ có nhiều nhất $16$ ông vua.
 
-Hãy để ý những điều mà lý do này không hỏi tới. Nó không hỏi các vua đứng ở đâu, ai xếp, xếp bao lâu. Nó đúng cho bàn cờ của Oliver, cho bàn cờ của bạn, và cho mọi bàn cờ sẽ chẳng bao giờ có ai xếp. Một giới hạn như thế gọi là **chặn trên**.
+Hãy để ý những điều mà lý do này không hỏi tới. Nó không hỏi các vua đứng ở đâu. Nó đúng cho bàn cờ của Oliver, cho bàn cờ của bạn, và cho mọi bàn cờ sẽ chẳng bao giờ có ai xếp. Một giới hạn như thế gọi là **chặn trên**.
 
 ![Hình 4. Bàn cờ 14 vua đặt dưới 16 khung. Có hai khung trống. Không thể thêm vua vào đó, vì ô nào trong hai khung ấy cũng chạm một ông vua ở khung khác.](figs/04-vi.svg)
 
@@ -75,15 +75,15 @@ Chặn trên giống như trần nhà. Không ai vượt qua được trần, nh
 
 ## Khung chỉ chỗ cho người dựng
 
-Alice đọc ngược điều vừa tìm ra. Nếu có một bàn cờ $16$ vua, thì trong $16$ khung không khung nào được phép trống, vì mỗi khung có nhiều nhất một vua. Vậy khung nào cũng phải có đúng một ông. Điều đó chưa chứng tỏ là có bàn cờ như thế, nhưng đối với người thợ thì đó là một bản vẽ tốt. Cô thử cách đơn giản nhất hợp với bản vẽ: trong mỗi khung, đặt vua vào ô trên cùng bên trái.
+Alice đọc ngược điều vừa tìm ra. Nếu có một bàn cờ $16$ vua, thì trong $16$ khung không khung nào được phép trống, vì mỗi khung có nhiều nhất một vua. Vậy khung nào cũng phải có đúng một ông. Điều đó chưa chứng tỏ là có bàn cờ như thế, nhưng đối với người thợ thì đó là một bản vẽ tốt. Cô bé thử cách đơn giản nhất hợp với bản vẽ: trong mỗi khung, đặt vua vào ô trên cùng bên trái.
 
 ![Hình 5. Mười sáu ông vua. Các vua chỉ đứng ở các hàng 1, 3, 5, 7 và các cột 1, 3, 5, 7.](figs/05-vi.svg)
 
 Lúc này mọi vua đều đứng ở hàng lẻ và cột lẻ. Hãy lấy hai ông bất kỳ. Nếu họ khác hàng, giữa họ có một hàng trống. Nếu họ cùng hàng, giữa họ có một cột trống. Vậy không có hai ông nào chạm nhau, và mười sáu ông vua đang đứng trên bàn.
 
-Cuộc tìm kiếm dừng ở đây, và không phải vì có ai mệt. Không ai xếp được nhiều hơn $16$, và đây là $16$. Hai nửa đã gặp nhau ở cùng một số, nên $16$ là số lớn nhất.
+Cuộc tìm kiếm dừng ở đây. Không ai xếp được nhiều hơn $16$, và trên bàn đang có đúng $16$ ông. Hai nửa đã gặp nhau ở cùng một số, nên $16$ là số lớn nhất.
 
-Bàn cờ này không phải là bàn duy nhất. Một chương trình đã đếm và thấy có $281\,571$ bàn cờ $16$ vua. Con số ấy ta tạm tin mà không kiểm tra. Ta cũng không cần đến nó, vì nửa sau chỉ đòi một bàn cờ là đủ.
+Bàn cờ này không phải là bàn duy nhất. Một chương trình đã đếm và thấy có $281\,571$ bàn cờ $16$ vua. Con số ấy ta tạm tin mà không kiểm tra. Ta cũng không cần đến nó, vì muốn chứng tỏ xếp được $16$ vua thì một bàn cờ là đủ.
 
 Với bàn cờ có số hàng lẻ, vài khung sẽ thò ra ngoài mép. Điều đó không hại gì, vì khung thò ra ngoài cũng chỉ chứa được nhiều nhất một vua. Bàn cờ $7$ hàng $7$ cột cần bốn khung theo mỗi chiều, nên chặn trên lại là $16$, và các hàng, các cột $1$, $3$, $5$, $7$ đạt tới số đó.
 
@@ -95,15 +95,15 @@ Với bàn cờ có số hàng lẻ, vài khung sẽ thò ra ngoài mép. Điề
 
 Hộp bên cạnh đựng mã. Con mã nhảy hai ô theo một chiều và một ô theo chiều kia. Hai con mã cãi nhau khi con này nhảy được tới chỗ con kia. Oliver lập tức đặt khung lên bàn cờ, nhưng lần này khung chẳng giúp được gì. Bên trong khung không đủ chỗ cho một nước nhảy, nên bốn con mã ở chung vẫn yên ổn. Khung cho chặn trên $4\cdot16=64$, mà điều đó thì ta biết từ đầu.
 
-Khung giúp được với vua vì hai ô bất kỳ trong khung là hai ô cãi nhau. Với mã, ta cần một nhóm ô khác cũng có tính chất ấy. Nhóm nhỏ nhất là một cặp ô cách nhau một nước nhảy. Một tấm ván hai hàng bốn cột chia được thành bốn cặp như thế.
+Khung giúp được với vua vì hai vua đứng ở hai ô bất kỳ trong khung đều cãi nhau. Với mã, ta cần một nhóm ô khác cũng có tính chất ấy. Nhóm nhỏ nhất là một cặp ô cách nhau một nước nhảy. Một tấm ván hai hàng bốn cột chia được thành bốn cặp như thế.
 
 ![Hình 6. Bên trái: bốn con mã trong khung, không con nào nhảy tới con nào. Bên phải: tấm ván tám ô. Hai ô mang cùng một chữ cách nhau một nước nhảy.](figs/06-vi.svg)
 
-Mỗi cặp chứa nhiều nhất một con mã, nên mỗi tấm ván chứa nhiều nhất bốn con. Tám tấm ván phủ kín bàn cờ, vậy chặn trên là $8\cdot4=32$. Và ta xếp được đúng $32$ con. Mỗi nước nhảy của mã đi từ ô sáng sang ô tối, hoặc từ ô tối sang ô sáng. Thế nên cứ đặt mã lên cả $32$ ô tối, không con nào nhảy tới được con nào.
+Mỗi cặp chứa nhiều nhất một con mã, nên mỗi tấm ván chứa nhiều nhất bốn con. Tám tấm ván phủ kín bàn cờ, vậy chặn trên là $8\cdot4=32$. Và ta xếp được đúng $32$ con. Bước sang ô kề cạnh thì màu ô bao giờ cũng đổi. Một nước nhảy của mã bằng ba bước như thế, hai bước theo một chiều và một bước theo chiều kia: từ sáng sang tối, sang sáng, rồi sang tối. Vậy nhảy xong là mã đứng ở ô khác màu. Cứ đặt mã lên cả $32$ ô tối, con nào cũng chỉ nhảy được tới ô sáng, mà ở ô sáng thì không có ai.
 
 ![Hình 7. Bàn cờ chia thành tám tấm ván, mỗi ô tối có một con mã. Tất cả 32 con, và không nước nhảy nào nối hai con với nhau.](figs/07-vi.svg)
 
-Tối hôm ấy bác Nolbren xếp lên mỗi bàn cờ $16$ ông vua rồi đi ngủ, và từ đó đêm dưới gầm cầu thang yên tĩnh hẳn. Khi một bài toán hỏi số lớn nhất hay số nhỏ nhất, bạn đã biết cần tìm gì: những nhóm chỉ chứa được một, và một ví dụ có đúng một trong mỗi nhóm.
+Tối hôm ấy bác Nolbren xếp lên mỗi bàn cờ $16$ ông vua rồi đi ngủ, và từ đó đêm dưới gầm cầu thang yên tĩnh hẳn. Khi một bài toán hỏi xếp được nhiều nhất bao nhiêu thứ mà không thứ nào vướng thứ nào, bạn đã biết một cách tốt để bắt đầu. Hãy tìm những nhóm chỉ chứa nổi một quân, rồi tìm một ví dụ mà nhóm nào cũng có đúng một quân. Còn có những cách khác để tìm chặn trên, nhưng lúc nào cũng cần đủ cả chặn trên và ví dụ.
 
 ## Con đường đã đi
 
@@ -112,10 +112,10 @@ Tối hôm ấy bác Nolbren xếp lên mỗi bàn cờ $16$ ông vua rồi đi 
 ::: {.verse}
 **Hai nửa của một câu trả lời**
 
-| Tìm mãi chẳng thêm được,
-| Chưa hẳn đã hết vua.
+| Bàn này không thêm được,
+| Bàn khác chắc gì thua?
 | Khung bốn ô nói trước:
-| Quá mười sáu, xin thua.
+| Nhiều nhất mười sáu vua.
 |
 | Bác thợ im như gỗ,
 | Bày mười sáu ông ra.
@@ -152,12 +152,12 @@ Chặn trên này là một cách dùng nhỏ của nguyên lý Dirichlet, còn 
 
 ## Thử nghĩ xem
 
-1. Có người xếp $10$ ông vua lên bàn cờ $6$ hàng $6$ cột và bảo không có hai ông nào chạm nhau. Bạn chưa nhìn thấy bàn cờ ấy. Bạn có thể nói gì với họ?
+1. Có người xếp $10$ ông vua lên bàn cờ $6$ hàng $6$ cột và bảo không có hai ông nào chạm nhau. Bạn chưa nhìn thấy bàn cờ ấy. Bạn có thể nói gì với người ấy?
 2. Bàn cờ $5$ hàng $9$ cột xếp được nhiều nhất bao nhiêu ông vua?
 3. Oliver có một bàn cờ $14$ vua đã hết chỗ. Bàn cờ ấy chứng tỏ nửa nào trong hai nửa, và cho con số nào?
 
 ::: {.answers}
-**Lời giải.** 1. Rằng họ đã nhầm. Chín khung phủ kín bàn cờ, nên trong mười ông vua có hai ông chung một khung, và hai ông ấy chạm nhau. 2. $15$. Ba khung theo chiều dọc và năm khung theo chiều ngang phủ kín bàn cờ, nên có nhiều nhất $3\cdot5=15$ vua. Các hàng $1,3,5$ và các cột $1,3,5,7,9$ đạt tới số đó. 3. Bàn cờ ấy là nửa ví dụ cho số $14$: một bàn cờ xếp được chừng ấy vua. Nó không cho chặn trên nào, vì bàn cờ khác có thể nhiều hơn, và quả thật có bàn $16$ vua.
+**Lời giải.** 1. Người ấy đã nhầm. Chín khung phủ kín bàn cờ, nên trong mười ông vua có hai ông chung một khung, và hai ông ấy chạm nhau. 2. $15$. Ba khung theo chiều dọc và năm khung theo chiều ngang phủ kín bàn cờ, nên có nhiều nhất $3\cdot5=15$ vua. Các hàng $1,3,5$ và các cột $1,3,5,7,9$ đạt tới số đó. 3. Bàn cờ ấy là nửa ví dụ cho số $14$: một bàn cờ xếp được chừng ấy vua. Nó không cho chặn trên nào, vì bàn cờ khác có thể nhiều hơn, và quả thật có bàn $16$ vua.
 :::
 
 ## Ghi chú lịch sử

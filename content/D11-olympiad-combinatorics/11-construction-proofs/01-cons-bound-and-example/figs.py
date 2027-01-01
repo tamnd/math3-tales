@@ -134,7 +134,7 @@ def draw(lang, t, num):
     for k in SIXTEEN:
         king(s, *at(x, y, u, k), u)
     s.text(28, y + 4 * u + 5, t['rows'], size=15)
-    s.text(x + 4 * u, 14, t['columns'], size=15)
+    s.text(x + 8 * u + 8, y - 10, t['columns'], size=15, at='start')
     s.text(430, 130, t['kings'].format(len(SIXTEEN)), bold=True, at='start', size=20)
     s.text(430, 165, t['odd'], at='start')
     s.text(430, 195, t['gap'], at='start', size=15)

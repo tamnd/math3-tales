@@ -10,12 +10,12 @@ TEXT = {
     'en': dict(
         titles=['Three lamps with three switches show 011', 'The four pictures on the way from Boat 3 to Boat 4', 'The list of Oliver as a ring', 'The list for two lamps from the list for one lamp', 'The list for three lamps from the list for two lamps', 'The list for four lamps', 'A wheel with the eight pictures in three rings', 'Four pictures that are reached and four that are not', 'The road of this tale'],
         name='Nolbren', lamp='lamp', dark='0 = dark', lit='1 = lit', boat='Boat {}', switch='switch {}', three='3 switches', one='1 switch', hinge='hinge', paint='painted', print='print', new='new lamp', old='old lamps', olds='old lamp',
-        last='last line to first: {}', onward='switch for the next picture', rings='rings from inside: c, b, a', even='0 or 2 lit: reached', odd='1 or 3 lit: never reached', wheel='lit', wheel0='dark', start='start',
+        last='last line to first: {}', onward='switch for the next picture', rings='rings from inside: c, b, a', arm='the arm with 3 feelers', doubt='between 001 and 011', even='0 or 2 lit: reached', odd='1 or 3 lit: never reached', wheel='lit', wheel0='dark', start='start',
         road=[('Counting', 'up to 3 switches at once'), ('Trying', 'the ring does not close'), ('One lamp', 'the list 0, 1'), ('Paint and fold', 'the list and its print'), ('Check the joints', 'one switch at each'), ('Ten lamps', '1,024 lines, all right')]),
     'vi': dict(
         titles=['Ba ngọn đèn có ba công tắc đang hiện 011', 'Bốn hình trên đường từ tàu 3 sang tàu 4', 'Danh sách của Oliver xếp thành vòng', 'Danh sách hai đèn dựng từ danh sách một đèn', 'Danh sách ba đèn dựng từ danh sách hai đèn', 'Danh sách bốn đèn', 'Bánh xe có tám hình trên ba vòng', 'Bốn hình tới được và bốn hình không tới được', 'Con đường của truyện này'],
         name='bác Nolbren', lamp='đèn', dark='0 = tối', lit='1 = sáng', boat='tàu {}', switch='công tắc {}', three='3 công tắc', one='1 công tắc', hinge='bản lề', paint='phần vẽ', print='bản in', new='đèn mới', old='đèn cũ', olds='đèn cũ',
-        last='dòng cuối về dòng đầu: {}', onward='công tắc phải gạt để sang hình sau', rings='các vòng từ trong ra: c, b, a', even='0 hoặc 2 đèn sáng: tới được', odd='1 hoặc 3 đèn sáng: không tới được', wheel='sáng', wheel0='tối', start='bắt đầu',
+        last='dòng cuối về dòng đầu: {}', onward='công tắc phải gạt để sang hình sau', rings='các vòng từ trong ra: c, b, a', arm='cần có 3 đầu dò', doubt='đang ở giữa 001 và 011', even='0 hoặc 2 đèn sáng: tới được', odd='1 hoặc 3 đèn sáng: không tới được', wheel='sáng', wheel0='tối', start='bắt đầu',
         road=[('Đếm theo số', 'có lúc gạt 3 công tắc'), ('Thử từng bước', 'vòng không khép lại'), ('Một đèn', 'danh sách 0, 1'), ('Vẽ và gập ván', 'danh sách và bản in'), ('Xem chỗ nối', 'mỗi chỗ một công tắc'), ('Mười đèn', '1024 dòng, đều đúng')]),
 }
 
@@ -147,11 +147,17 @@ def draw(lang, t, num):
                    fill=ORANGE if on == '1' else '#fff', stroke=INK, width=1.5)
             m = (a + b) / 2
             s.text(cx + (r + q) / 2 * cos(m), cy + (r + q) / 2 * sin(m) + 6, on, '#fff' if on == '1' else INK, bold=True)
-    s.rect(470, 120, 30, 26, ORANGE, INK, 1.5)
-    s.text(512, 139, '1 = ' + t['wheel'], at='start')
-    s.rect(470, 164, 30, 26, '#fff', INK, 1.5)
-    s.text(512, 183, '0 = ' + t['wheel0'], at='start')
-    s.text(470, 228, t['rings'], at='start', size=15)
+    assert (words[1], words[2]) == ('001', '011')  # the arm points to the right, at the line between these two
+    s.line(cx + 62, cy, 462, cy, BLUE, 6)
+    for j in range(3):
+        s.dot(cx + (rings[j] + rings[j + 1]) / 2, cy, BLUE, 7)
+    s.text(470, 181, t['arm'], at='start', bold=True)
+    s.text(470, 203, t['doubt'], at='start', size=15)
+    s.rect(470, 62, 30, 26, ORANGE, INK, 1.5)
+    s.text(512, 81, '1 = ' + t['wheel'], at='start')
+    s.rect(470, 100, 30, 26, '#fff', INK, 1.5)
+    s.text(512, 119, '0 = ' + t['wheel0'], at='start')
+    s.text(470, 280, t['rings'], at='start', size=15)
     s.save('07', lang, next(names))
 
     s = Sheet(700, 270)

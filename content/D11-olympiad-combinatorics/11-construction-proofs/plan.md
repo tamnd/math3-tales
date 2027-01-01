@@ -25,7 +25,7 @@ The question of the chapter: how does one prove that something can be done, and 
 | 11.4 | A rule that seems to waste something can win, because it changes what the other rule can do | Exchange brings nothing | (1, 3, 0) gives 10 without exchange and 12 with it |
 | 11.4 | With rule one alone a weight stays, and so 15 is the largest number | 15 is the end | The worth of a coin: 8, 4, 2, 1 |
 | 11.4 | A machine shows that 28 can be reached. That 28 is the largest number comes only from a search of 275 positions | A good construction is the best one | The program in the cupboard of proofs |
-| 11.5 Sharp | If the bound and the example do not meet, one of them must move. Look where the bound gives something away | Something is wrong with the examples | Two red lamps are sure, each example has three |
+| 11.5 Sharp | If the bound and the example do not meet, one of them must move. Look where the bound gives something away | Something is wrong with the examples | Two red lamps are sure, the best example has three |
 | 11.5 | Write beside each lamp the best number of a walk to it. The sums of the rows grow by the largest number and one | One follows one good walker | The numbers 1, then 1 and 2, then 2, 2, 2 |
 | 11.5 | The row of six has a sum of at least 17, so one lamp with at least 3 | A list of examples proves it | The table of the sums 1, 3, 6, 9, 13, 17 |
 | 11.5 | An example with no walk of four: the places 1, 1, 3, 1, 3, 5 in three groups, and in each group a walk meets one red lamp | The example is checked by trying | The red lamp goes two places to the left from row to row, a walk at most one |

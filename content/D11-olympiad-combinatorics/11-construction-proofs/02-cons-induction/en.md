@@ -5,7 +5,7 @@ quote: "For two seconds it was my turn. I am a quick man."
 by: "The captain of Boat 7, in the complaints book"
 ---
 
-The complaints book at the ferry landing has four hundred pages, and last Monday alone filled six of them. All six were about three lamps, and the three lamps had been made by Nolbren.
+Last Monday alone filled six pages of the complaints book at the ferry landing. All six were about three lamps, and the three lamps had been made by Nolbren.
 
 They stand in a row on the roof of the arcade, where every ferry can see them. Eight boats go from the landing, and they have the numbers $0$ to $7$. They leave in this order, and after Boat 7 it is the turn of Boat 0 again. The lamps say whose turn it is. Each of them is dark or lit, and each has its own switch. We write $0$ for a dark lamp and $1$ for a lit one, so $011$ means: the left lamp is dark, the other two are lit. The first lamp can show two things, and so can the second and the third. That makes $2\cdot2\cdot2=8$ pictures, one for each boat.
 
@@ -62,7 +62,9 @@ One lamp is no trouble. Its list is $0,1$, and one switch leads on and back agai
 
 Now two lamps. Nolbren took a board that can be folded like a book, with the hinge across the middle. On the upper half he painted the list for one lamp in wet paint, one picture under the other: dark, lit. Then he folded the board and opened it. The paint had printed itself on the lower half, and the print was upside down: lit, dark. Now he painted a new lamp to the left of each line, dark above the hinge and lit below it. He read from top to bottom: $00$, $01$, $11$, $10$.
 
-![Figure 4. From one lamp to two. The list is painted above the hinge, the fold prints it backwards below, and the new lamp at the left is dark above and lit below.](figs/04-en.svg)
+To talk about the switches, Alice gave them letters. The switch of the lamp at the right is $a$, the next one to the left is $b$, and each new lamp at the left gets the next letter. So the way through the new list is: turn $a$, then $b$, then $a$, and $b$ once more to come back to the start.
+
+![Figure 4. From one lamp to two. The list is painted above the hinge, the fold prints it backwards below, and the new lamp at the left is dark above and lit below. The letter between two lines names the switch that is turned there.](figs/04-en.svg)
 
 He washed the brush and did the same again. Above the hinge came the finished list for two lamps, below the hinge its print, and at the left a new lamp, dark above and lit below.
 
@@ -70,7 +72,7 @@ $$000,\ 001,\ 011,\ 010\mid110,\ 111,\ 101,\ 100$$
 
 ![Figure 5. From two lamps to three. The letter between two lines names the switch that is turned there.](figs/05-en.svg)
 
-Is this list right? Alice checked it in the way in which one checks a piece of furniture, at the joints. She called the lamps $a$, $b$, $c$ from right to left, so that $c$ is the new one.
+Is this list right? Alice checked it in the way in which one checks a piece of furniture, at the joints. The new lamp now has the letter $c$.
 
 | Where | What is turned | Why |
 |---|---|---|
@@ -85,7 +87,7 @@ Boat 3 now has $010$ and Boat 4 has $110$, and between them only one switch is t
 
 ## Ten lamps without a look at the list
 
-Read Alice's check again and look for the number three. It is not there. She used only that the list for the old lamps is right. So whoever has a right list for three lamps gets a right list for four with the same brush and the same hinge, and then one for five, and so on.
+Does Alice's check hold only for three lamps? Read it again and say "the old lamps" in each place where it says "two lamps". Every line stays true. She used only that the list for the old lamps is right. So whoever has a right list for three lamps gets a right list for four with the same brush and the same hinge, and then one for five, and so on.
 
 ![Figure 6. The list for four lamps, read from left to right. Each column is one picture, and below it stands the switch for the next step.](figs/06-en.svg)
 
@@ -95,11 +97,11 @@ Read Alice's check again and look for the number three. It is not there. She use
 
 Each fold doubles the number of lines, and after nine folds the board for the harbour office has $1{,}024$ of them. Nobody has to go through these lines to know that they are right. The list for one lamp is right, and a right list always gives the next right list. A proof of this form, with a first case and a step that leads from each case to the next, is called **induction**. Here it does a second job. The step of the proof is also an instruction for the workshop: paint, fold, add a lamp.
 
-The letters in Figure 6 look like the marks on a folding rule, where the long marks are rare and the short ones stand everywhere. This has the same cause. The switch of the newest lamp is turned only at the hinge and at the end, and between these two places the old list runs once forwards and once backwards.
+Look at the letters in Figure 6. The $a$ stands at every second place, and the $d$ comes only twice. The switch of the newest lamp is turned only at the hinge and at the end, and between these two places the old list runs once forwards and once backwards.
 
-Gray codes are also good for a wheel that has to report how far it has been turned. Paint the pictures on eight sectors. If the wheel stops exactly between two sectors, the lamps may show the one or the other, but never a third one.
+Gray codes are also good for a wheel that has to report how far it has been turned. Paint the pictures on eight sectors, with one ring for each lamp: the inner ring for $c$, the middle one for $b$, the outer one for $a$. Beside the wheel stands an arm that does not turn. It has a feeler on each ring, and where the feeler touches colour, its lamp is lit. If the wheel stops with the arm exactly between two sectors, only one ring is in doubt. So the lamps show the one picture or the other, but never a third one.
 
-![Figure 7. The list for three lamps on a wheel. Two sectors side by side differ in one ring only.](figs/07-en.svg)
+![Figure 7. The list for three lamps on a wheel, read from the inside outwards. The arm stands between 001 and 011, and only the middle ring is in doubt.](figs/07-en.svg)
 
 ## Two switches at each step
 
@@ -115,7 +117,7 @@ There is no fourth case, and in all three an even number stays even. From $000$,
 
 ![Figure 8. With two switches at each step, the upper four pictures are reached from 000. The lower four have an odd number of lit lamps and are never reached.](figs/08-en.svg)
 
-So the construction with the hinge hangs on its rule. If the rule changes, one has to look again. On the next Monday the complaints book stayed shut. Captain Seven, they say, was a little sad about it.
+So the board with the hinge serves for one switch at each step, and for two switches there is no such list at all. On the next Monday the complaints book stayed shut. Captain Seven, they say, was a little sad about it.
 
 ## The road so far
 
@@ -128,29 +130,29 @@ So the construction with the hinge hangs on its rule. If the rule changes, one h
 | And anyone can see that's right.
 | Then paint it wet and fold the wood:
 | The print runs back, and back is good.
-| Above the fold the new lamp sleeps,
-| Below the fold its watch it keeps.
+| Above the fold the new lamp's dark,
+| Below the fold it is a spark.
 | Each joint has just one switch to turn,
 | The last one too, for the return.
-| And fold by fold the list will grow
-| To lengths that nobody will know.
+| And fold by fold the list will grow,
+| And all is right from top to toe.
 :::
 
 Here the workshop knew exactly what the next step had to be. Often one knows much less. Nolbren then has a simple habit: of all the pieces that fit, he takes the largest. Does that always lead to an end, and to a good one?
 
 ## The mathematical secret
 
-> **The list $L_d$ for $d$ lamps.** $L_1$ is $0,1$. To get $L_{d+1}$, write $L_d$ with a $0$ in front of each word, and after it $L_d$ backwards with a $1$ in front of each word.
+> **The list $L_n$ for $n$ lamps.** $L_1$ is $0,1$. To get $L_{n+1}$, write $L_n$ with a $0$ in front of each word, and after it $L_n$ backwards with a $1$ in front of each word.
 >
-> **Claim.** For each $d\ge1$ the list $L_d$ contains each of the $2^d$ words of $d$ digits exactly once. Two neighbours in the list differ in exactly one place, and so do the last word and the first word.
+> **Claim.** For each $n\ge1$ the list $L_n$ contains each of the $2^n$ words of $n$ digits exactly once. Two neighbours in the list differ in exactly one place, and so do the last word and the first word.
 >
 > **Base.** $L_1=0,1$ has these properties.
 >
-> **Step.** Suppose that $L_d$ has them. Inside each half of $L_{d+1}$ the first digit stays, and the rest changes in one place. At the middle and from the end to the start the rest stays, and only the first digit changes. Each word of $d$ digits comes once with $0$ and once with $1$ in front of it.
+> **Step.** Suppose that $L_n$ has them. Inside each half of $L_{n+1}$ the first digit stays, and the rest changes in one place. At the middle and from the end to the start the rest stays, and only the first digit changes. Each word of $n$ digits comes once with $0$ and once with $1$ in front of it.
 >
 > **Two switches.** If exactly two digits change at each step, the number of ones stays even or stays odd.
 
-How to read the signs: a word is a row of digits $0$ and $1$, and it is the same as a picture of the lamps. The number $2^d$ is the product of $d$ twos, so $2^3=8$ and $2^{10}=1024$. The letter $d$ is the number of lamps.
+How to read the signs: a word is a row of digits $0$ and $1$, and it is the same as a picture of the lamps. The letter $n$ is the number of lamps. The number $2^n$ is the product of $n$ twos, so $2^3=8$ and $2^{10}=1024$.
 
 ## Alice's notebook
 
