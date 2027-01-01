@@ -1,91 +1,57 @@
 # Plan: Here, Up Is That Way
 
-N2, Chapter 4, sections 4.1 to 4.6. This page is for writers. It tells the end. The plan of the volume fixes the plaster model, the benches, the rhyme of 4.6 and line 4 of the rim book. Chapter 3 took the third week of March, and this chapter takes the first four days of the fourth week.
+N2, Chapter 4, sections 4.1 to 4.6 and the workshop. This page is for writers. The place is the hut on the map of the volume. Edmund of the Summit Branch has his shop counter in it: a plaster mountain, boards to sit on, rubber stamps, certificates and signs.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Stone four lies behind the east shoulder. There is no path in sight, only a slope of snow |
-| Clock | The sun reaches the shoulder at nine. Before nine the snow holds a professor. After nine it does not hold a cat |
-| Mystery | Each morning before six a light goes along the shoulder, and it never goes up or down. Each morning it is nearer. When they call, a voice says "Here, up is that way", which is no help |
-| Low point | 4.4. The brass tube with the bubble slides off into the dark. Now nobody can measure a slope |
-| Rescue | Two lists of numbers in Sevlumma's brown book. They change without a jump, so she does not need the tube |
-| Tool | One slope for each direction, a board that fits, four numbers for each spot, two lists that do not jump, and an arrow |
-| Door riddle | It is printed over 4.1. The answer is the slope |
-| Way out | The red stake, at which they have stood for four mornings, is the back of a bench. The level path begins there |
+The question of the chapter: on a path there is one slope, so what is the slope of a mountain on which one may go in every direction? The answer: one flat board that fits the ground at this place. Its two tilts give all slopes, and one arrow says where up is. Each of these belongs to the place.
 
-## The place
+## The knowledge list
 
-The Round Hut is stone three, (9, 4) on the big map. North of it stands a round mountain, which is called the Knob. Its east side is the shoulder. On the shoulder a place has two numbers, in lengths of 100 metres to the east and to the north of the top of the Knob. The height of the snow, also in lengths, is
-
-$$h(x,y)=19.5-\frac{x^2+2y^2}{40}.$$
-
-| Place | East | North | In the story |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| The top of the Knob | 0 | 0 | 1,950 metres above the sea |
-| The red stake | 8 | −3 | 1,745 metres. Slope to the east −0.4, slope to the north +0.3. An hour from the hut |
-| The nose | 9.06 | 0 | The level path is farthest to the east here |
-| The end of the shoulder | 8 | 3 | 1,745 metres again. From here one sees stone four |
+| 4.1 Partial derivatives | A cut through the mountain is a curve, and a curve has one slope at each point. The partial derivative is the slope of the cut to the east or to the north | A mountain has one slope | The sign above the door says 300, and each guest complains |
+| 4.1 | One holds the other variable at its value and differentiates as in N1. The held variable can stay as a factor | The held variable disappears | The cut through the hut, then a box with the volume $xy^2$ at (2, 3) |
+| 4.1 | The directional derivative is the slope for one unit of way, so the direction is an arrow of length 1. An arrow five times as long gives five times the number | The step (3, 4) gives the slope 2100 | The third cut along (3/5, 4/5) gives 420 |
+| 4.1 | If a place has several numbers, each number gets its own slope | One slope must serve for all | The height and the depth of the snow |
+| 4.2 They are not enough | Both partial derivatives can be 0 where the ground has a jump. The slope along a diagonal then does not exist | Two slopes know all others | The plaster terrace of the head office, and a thimble of tea |
+| 4.2 | A slope along each straight line is still not enough. A bent way can stay high up to the last grain | All directions means all ways | The second model, and an ant on the parabola |
+| 4.2 | The slopes along the lines need not fit together: 0 and 0 are given, and the sum says 0, but the diagonal has 1 | Slopes always add | Edmund's stamp with the two slopes |
+| 4.3 Total derivative | A board fits if the gap divided by the distance goes to 0 for all ways at once. This board is the derivative | A board fits if the gap goes to 0 | The stamp FITS is on each board, also on a bad one |
+| 4.3 | For the height $xy$ at (2, 1) the gap after the step $(h,k)$ is exactly $hk$ | One must test each direction | Two tables with true height, board, gap, gap divided by distance |
+| 4.3 | There is at most one such board, and its tilts are the partial derivatives. On a board slopes add | Several boards can fit | Two boards at one stake |
+| 4.3 | A board gives continuity. Continuity does not give a board | No jump is enough | The tip of a tent |
+| 4.3 | Two layers of snow: the boards add. Several numbers: one board for each | Each new ground needs a new test | Fresh snow on the slope |
+| 4.4 Jacobian matrix | A map takes a place to a place. Each step on the cloth goes to a step on the table, and for small steps this is a matrix | A square stays a square | The rubber cloth on the round table |
+| 4.4 | A column says where one step goes. A row belongs to one number that comes out | Rows and columns can be exchanged | The four numbers at (1, 0.6) |
+| 4.4 | The determinant says how areas grow here. For the rings and rays it is $r$ | Each square has the same area on the table | Edmund sells the cloth by the square |
+| 4.4 | The shape of the matrix: a hill has one row, a path has one column. The matrix can be written down without a board | If there is a matrix, there is a derivative | A table of shapes, and the plaster terrace once more |
+| 4.5 Continuous partial derivatives | If both partial derivatives exist around the place and have no jump there, a board fits | One must test the gap in each direction | 41 posts and one afternoon |
+| 4.5 | The reason: walk first east and then north, and use the mean value theorem on each leg | The slopes at the post alone are enough | The step (0.1, 0.1) at the hut: 0.2 metres below the board |
+| 4.5 | The condition is enough and not needed | No certificate means no board | The ripples on the frozen pond |
+| 4.5 | The chain of the four properties, with an example against each way back | They all mean the same | A table of four rows |
+| 4.6 Gradient | The two slopes are one arrow. The slope in a direction is the product of the arrow with the direction | One arrow shows up everywhere | Edmund nails the same arrow on each post |
+| 4.6 | The arrow points to the steepest way up, and its length is the slope there. The proof is a shadow | The steepest way is found by trying | The wheel of directions |
+| 4.6 | Where the arrow is not 0 it stands square to the contour line | The arrow goes along the path | The benches |
+| 4.6 | The rule needs the board | An arrow of two numbers always works | The second plaster model |
+| 4.6 | The tangent plane, and the pole that is square to it | The arrow on the map leans on the mountain | The pole at the hut |
 
-In metres, with $a$ to the east and $b$ to the north of the stake, the height above the foot of the stake is
+## The scenes and the endings
 
-$$-0.4a+0.3b-\frac{a^2+2b^2}{4000}.$$
-
-All tales use this one shoulder. The board of 4.3, the lists of 4.5 and the arrow of 4.6 come from it. The post with the rope in 4.4 stands 50 metres from the stake, straight up the slope, at (−40, 30) metres.
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Tale | Way in | Odd event | Last question |
 | --- | --- | --- | --- |
-| Monday, seven to nine | 4.1 One Step East, One Step North | Barsev says that at the red stake it goes up. Darsev says it goes down. Both have been there. Alice asks which way they walked. They measure to the east and to the north, and Oliver's corner step gives a number that is too large, because his step is longer than a metre | but there are more directions than they can measure, and at nine Oliver goes in to the hip |
-| Monday afternoon | 4.2 Level Both Ways, and Yet a Cliff | Edmund brings a plaster model of the Seat, where he wants to build a hotel. It is level to the east and level to the north, and more he has not measured. Euclid walks across the corner and falls into the wool | so two level slopes do not make a floor, and a slope is not a matter of two strings |
-| Tuesday | 4.3 A Board That Fits the Slope | They lay the door of the woodshed on the snow. Each board touches at the stake. Alice sees that a gap which gets small proves nothing, and Oliver sees with what one has to compare it | so one board gives all directions at once, but only near the stake. At ten to nine they lift it off the stake for a moment, and it slides away. Edmund offers a new door for a lost cheese |
-| Wednesday, in the dark | 4.4 A Machine at Each Spot | A cheese of Edmund & Sons lies in the round field above the stake. Their map of the field is square, because paper comes in rectangles. Four numbers turn a step on the map into a step on the snow. Oliver uses the same four for the whole way. The cheese is 10 to the left of the stake and 32 up on the map. He comes to (11.2, 31.6) metres, and it lies at (0, 30), where Euclid sits | so they dig in the wrong place, and the spade knocks the brass tube off the edge of the hole. Its groove goes down nine metres and stops in the middle of the snow. The tale ends with a loss |
-| Thursday, six to eight | 4.5 Smooth Enough to Trust | Without the tube they have only the two lists in the brown book. First east, then north: on each leg one ordinary slope is enough. If the lists do not jump, the board fits | so they know the slope in each direction, and it is not nine yet |
-| Thursday, eight to nine | 4.6 The Path with the Benches | The two slopes make an arrow. It points up most steeply. Square to it nothing rises. There they meet the light, the voice, the tube and seven benches | so they walk level around the shoulder to stone four, and behind it hangs a cable |
+| 4.1 | A mountain that is for sale by the slice | Oliver finds a slope of 2100 | Do two slopes always know all the others? |
+| 4.2 | A parcel that was tested twice | A thimble of tea tips over on level ground | What must one lay on the ground to ask all ways at once? |
+| 4.3 | Edmund sells boards to sit on | Professor Abel slides away in the middle of a sentence | How does one write down the board if a place goes to a place? |
+| 4.4 | A square cloth for a round table | The price of a square | When can one save the test of the gap? |
+| 4.5 | 41 certificates | A certificate that refuses a pond on which people already sit | If two slopes are enough, can they become one sign? |
+| 4.6 | 41 arrows that all point the same way | Professor Abel follows an arrow down to the edge of the map | Try it at the kitchen table |
+| Workshop | The counter at night | The hidden arrow in the fog | How fast does the cold change for a person who moves? |
 
-The batons are a number for each direction (4.1), a plaster model (4.2), a board (4.3), an empty case for a tube (4.4), two lists (4.5) and a cable that hums (4.6).
+## The facts of the chapter
 
-## The benches
-
-There are seven benches, 100 metres apart, and the red stake is the back of the first. The light clears one bench of snow each morning before it is day and then goes home. On Monday it is at the fourth, on Tuesday at the third, on Wednesday at the second, and on Thursday it comes to the stake. On Monday Sevlumma looks at the light through her tube from the hut path, and Oliver writes down "always the same height". On Wednesday the light is 100 metres away, and the bubble stands in the middle. Nobody draws the conclusion before 4.6.
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 4.1 | Alice | Oliver, who divides by one step and forgets how long the step is |
-| 4.2 | Euclid falls, and Alice says why | Edmund, who sells what he has not measured |
-| 4.3 | Oliver | Alice at first, whose board touches and does not fit |
-| 4.4 | Alice, too late | Oliver, who keeps the four numbers of the first spot |
-| 4.5 | Oliver | The professor, who wants to measure all directions and has no tube |
-| 4.6 | Alice | Oliver, who thinks that the arrow points at the top of the Knob |
-
-## New people
-
-- **Felumm**, an old herder who keeps the benches. His knees do not climb. He has not been higher than 1,745 metres for eleven years, and not lower either. He is hard of hearing and answers the question that he expects. The name is made from *lumm*, "near", with the letter F. A search on 2026-12-29 found nobody with it in a book, a film or a game.
-- Edmund comes for the Summit Branch. Barsev, Darsev, Sevlumma and Euclid come from the chapters before. Barsev and Darsev stay at the Round Hut.
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 4.1 | The steepest street in the world, and where one must measure it · The round d |
-| 4.2 | The relief of Pfyffer in Lucerne · The cat that turns in the air |
-| 4.3 | Fréchet, who thought that he was the first · How far a flat board is from a round Earth, or another place where flat is good enough |
-| 4.4 | Why it is called a Jacobian · The arm of a robot, which needs new numbers for each position |
-| 4.5 | How a computer finds a slope from a grid of heights · Whether water stays smooth |
-| 4.6 | Lines of equal height · Cauchy goes downhill, 1847 |
-
-## Things that must agree
-
-- People on the shoulder say "here" in each second sentence. "Here, up is that way" is true where it is said and nowhere else.
-- The postcard of A1 1.4: "Dear Oliver, on our mountain there is a path where all your walking counts as nought. It runs square across the steepest way, and nobody on it ever gets any higher. We have put benches there. Edmund & Sons, Mountain Branch."
-- A slope is always metres up for one metre on the map, never along the snow.
-- The brass tube is Sevlumma's. It slides off in 4.4 and lies on the level path in 4.6, because everything that slides stops there. The hole of 4.4 lies 4.5 metres higher than the stake, so the groove is about nine metres long.
-- The plaster model is $20\,xy/(x^2+y^2)$ centimetres. It is level on both strings, 10 centimetres up on one diagonal and 10 down on the other. It comes back in 7.4.
-- In 4.4 one tooth of the ring is a fiftieth of the length of the rope. With 50 metres of rope one tooth is one metre. The four numbers at the stake are 0.8, 0.6, −0.6 and 0.8. Nobody says anything about the fifth number that one can make of them. That is 11.2.
-- Nobody enters the white patch or throws anything into it. It lies to the west, behind the Knob.
-- Rim book, line 4: stone at (8, 7) kilometres, stream after it +90 litres in a second, wind towards the northwest. The stream is 1.2 metres wide and 15 centimetres deep, and a crust goes half a metre in a second. It comes out.
-- Oliver says for the fourth time that they are lucky, because the wind is at their back. Nobody finds this odd. Nobody says that the rim book can answer the question of the herders.
-- Stone four gets a verse for the long song. It is in 4.6, after the rhyme of Felumm.
-- Chapter 5 begins with the cable. The last cabin of the season goes at four. The keeper is not named here.
+- Edmund & Sons is a firm with a shop in each land, and each shop has an Edmund. This Edmund has the Summit Branch. He measures everything twice. The name of the firm has no other story here.
+- The plaster mountain is 40 cm long and 40 cm wide. 10 cm are 1 km, and 1 cm of height is 100 m, so all slopes are true. Its foot is at 0 m, so it is between 8 and 16 cm high.
+- The two models of 4.2 come from the head office in one parcel. Their unit is 10 cm in all directions.
+- The slope of 4.3 is behind the hut and has its own stake. Its unit to the side is 10 m, and the height is in metres.
+- The round table of 4.4 has a radius of 2 feet. The cloth is 2 feet wide and $2\pi$ long.
+- The 41 posts of 4.5 and 4.6 are the same posts. The first one is at the hut.
+- The arrow in 4.6 is the gradient. It lies on the map and not on the mountain.

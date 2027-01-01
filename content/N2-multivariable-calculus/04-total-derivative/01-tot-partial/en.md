@@ -1,241 +1,180 @@
 ---
-title: One Step East, One Step North
+title: A Slice East, a Slice North
+form: 2
+quote: "The mountain is perfectly regular. It is only the customers who keep walking in different directions."
+by: "Edmund, of Edmund & Sons, Summit Branch"
 ---
 
-::: riddle
-| I lie at your feet, and I have no one name:
-| you turn on your heel, and I'm never the same.
-| To one I'm a climb and to one I'm a fall,
-| and some way between I am nothing at all.
+On the counter in the hut stood a mountain that was for sale by the slice.
 
-*Chapter 4. Here, Up Is That Way*
+It was made of plaster. It was forty centimetres long and forty wide, and it was a careful copy of the mountain outside, with a red bead at its middle for the hut. Behind the counter stood Edmund. The firm of Edmund & Sons has a shop in every country, and in every shop there is an Edmund, who measures everything twice and complains about the post. This one had the Summit Branch. He cut the plaster with a wire, like cheese, and wrapped each slice in paper.
+
+Above his door hung a sign: *Steepness of this mountain: 300 metres to the kilometre.* It was painted in gold, and no guest had ever come back without a complaint about it. The one who had gone east found that it was true only for the first steps. The one who had gone south had run all the way, and not because he was in a hurry. The one who had gone northwest had walked on the level with a full cup of tea, and wished to know where the steepness had been kept.
+
+"I measured it twice," said Edmund. That was so. He had measured it twice to the east.
+
+Alice and Oliver had come up by the mule path. On a path there is one slope at each place. But here one could step out of the door in every direction. What is the slope of a mountain?
+
+## A map for the plaster
+
+Before one cuts a thing, one should know where things are. So Edmund laid the map beside the plaster.
+
+![Figure 1. The plaster mountain and its map. On the map each line joins places of the same height, in metres. A is the hut at (0, 0), B is the summit at (1, 1), and C is the lowest place, the hollow at (−1, −1).](figs/01-en.svg)
+
+The hut is at $(0,0)$. The first number, $x$, counts the kilometres to the east, and the second, $y$, those to the north. On this mountain the height in metres follows one rule:
+
+$$h(x,y)=1200+100\,(3x-x^3)+100\,(3y-y^3)$$
+
+At the hut both brackets are $0$, and the height is $1200$ metres. Ten centimetres of plaster are one kilometre of mountain, in height as well as in width. So every slope on the counter is the same as the slope outside.
+
+## The cut to the east
+
+Edmund pulled his wire through the red bead, straight from west to east. He took the front half away, and Oliver bent down to look at the cut face. Its upper edge was a curve, as simple as a curve in an exercise book.
+
+![Figure 2. The cut through the hut from west to east. The heights are drawn three times too large. The blue line touches the curve at the hut and climbs 300 metres in one kilometre.](figs/02-en.svg)
+
+On this cut $y$ is $0$ everywhere, so the bracket with $y$ is $0$ too. The height is $1200+100\,(3x-x^3)$, and only $x$ is left to move. This is an old question: how steep is a curve at one point? One takes a way to the east, divides the rise by the way, and makes the way shorter. After $0.1$ kilometres, for example, $3x-x^3$ is $0.3-0.001=0.299$, so the height is $1229.9$ and the rise is $29.9$ metres.
+
+| Way to the east, in km | Height, in m | Rise, in m | Rise divided by way |
+|---:|---:|---:|---:|
+| 1 | 1400 | 200 | 200 |
+| 0.5 | 1337.5 | 137.5 | 275 |
+| 0.1 | 1229.9 | 29.9 | 299 |
+| 0.01 | 1202.9999 | 2.9999 | 299.99 |
+
+The last column goes to $300$. So the gold sign told the truth about one place and one direction.
+
+This number is called the **partial derivative** of the height with respect to $x$ at the hut: the slope that one finds when only $x$ changes and $y$ stays where it is. It is partial because it has heard only one part of the mountain, the thin edge of one cut. One writes it with a round d:
+
+![Figure 3. How to read the sign. The round d says that only the letter below it moves, and that all others stand still.](figs/03-en.svg)
+
+## The cut to the north
+
+Then Edmund took a second plaster mountain from the shelf and pulled the wire from south to north. Now $x$ stands still at $0$, and $y$ moves. In the rule of the height, $x$ and $y$ play the same part, so the table for the north has the same numbers. At the hut the partial derivative with respect to $y$ is $300$ as well.
+
+Nobody needs a new table for each place. On a cut to the east $y$ stands still, so everything that contains only $y$ is a fixed number, and the slope of a fixed number is $0$. What remains is the derivative of $300x-100x^3$, as in N1. For the north it is the other way round:
+
+$$\frac{\partial h}{\partial x}=300\,(1-x^2)\qquad\frac{\partial h}{\partial y}=300\,(1-y^2)$$
+
+These are slopes for each place, and the place must be named. At the hut they are $300$ and $300$. Half a kilometre to the east, at $(0.5,\ 0)$, they are $225$ and $300$. A whole kilometre to the east, at $(1,\ 0)$, they are $0$ and $300$: whoever stands there and looks east has level ground before his boots, while the slope to the north is as steep as at the hut.
+
+## The third cut
+
+Oliver asked for a slice that went neither east nor north. A direction can be given by an arrow on the map. He chose 3 to the east and 4 to the north, because then the arrow is exactly $5$ long, and he put $3t$ and $4t$ into the rule for the height. For a small $t$ he found a rise of $2100$ metres for each unit of $t$.
+
+He looked out of the window. He looked at the number. A slope of $2100$ metres for one kilometre is not a slope, it is a wall, and there was a cow on it.
+
+It was Alice who measured the way instead of the height. When $t$ grows by $1$, one walks along the whole arrow, and that is not one kilometre but five. So Oliver had counted the rise of five kilometres and divided by one. Divided by five, his wall became $420$, and the cow was safe.
+
+To be sure of it, they made the arrow $5$ times as short. The arrow $(\frac35,\frac45)$ is exactly one kilometre long, because $0.36+0.64=1$. Whoever goes $s$ kilometres along it is at $(0.6s,\ 0.8s)$. In the rule of the height, $3x+3y$ becomes $1.8s+2.4s=4.2s$, and $x^3+y^3$ becomes $0.216s^3+0.512s^3=0.728s^3$. So the edge of the third cut is
+
+$$1200+420\,s-72.8\,s^3$$
+
+After $0.1$ kilometres the height is $1241.9272$, which gives a slope of $419.272$. After $0.01$ kilometres it is $1204.1999272$, and that gives $419.99272$. The slope at the hut in this direction is $420$.
+
+![Figure 4. The third cut. On the left is the arrow on the map: 0.6 to the east and 0.8 to the north make a way of 1 kilometre. On the right are the edges of the cuts to the east and along the arrow, with the heights three times too large.](figs/04-en.svg)
+
+Edmund measured it a second time. To the east 300, to the north 300, and between the two a way that is steeper than both! He looked at his wire as if it had been drinking.
+
+The slope in any chosen direction is called the **directional derivative**: the rise for one unit of way, when one starts at the place and goes straight along an arrow of length $1$. The two partial derivatives are the directional derivatives for the arrows $(1,0)$ and $(0,1)$. If somebody uses an arrow that is five times as long, he gets a number that is five times as large, and he must say so.
+
+With a few more cuts the wheel was complete. To the northwest, for example, one goes as far to the west as to the north. What $x$ takes away, $y$ gives back, so the height stays $1200$ all the way. That was the guest with the tea.
+
+![Figure 5. The slope at the hut in eight directions, in metres for a kilometre. Orange goes up, blue goes down, and the grey way is level. The two numbers 424 are rounded.](figs/05-en.svg)
+
+::: {.verse}
+**The Sign above the Door**
+
+| The first went east and puffed uphill,
+|     The second south, and ran.
+| The third went northwest, tea in hand,
+|     As level as a pan.
+|
+| One number hung above the door,
+|     And each of them had read it.
+| It never asked them where they went,
+|     And so it got no credit.
 :::
 
-::: sofar
-**The story so far.** Barsev has come up to the Round Hut, on a rail, with both hands on it. He and his sister have walked around the hut after each other until one of them had the good idea to stand still. The roof has its rope, and stone three is in the brown book with a minus. Stone four is next. It lies on the other side of the big round mountain that begins behind the hut, and between here and there is nothing but snow.
-:::
+## When the other letter stays
 
-The peace between Barsev and Darsev held for a day and a half. Then Alice asked about the way.
+On the mountain, the letter that stood still dropped out of the sum. That is not always so. Edmund packed his slices in boxes with a square bottom. If the side of the square is $y$ and the height of the box is $x$, in decimetres, then the volume is $xy^2$. A box of height $2$ on a square with side $3$ holds $18$ cubic decimetres. In which direction should it grow?
 
-"One goes out by the shoulder," said Barsev. "Past the red stake. At the stake it goes up."
+If only the height grows, from $2$ to $2.01$, the volume becomes $2.01\cdot9=18.09$. That is $0.09$ more for $0.01$, so the slope is $9$. The square below it has stood still, but it stays in the answer as the factor $y^2=9$. If only the side grows, from $3$ to $3.01$, the volume becomes $2\cdot9.0601=18.1202$, and the slope comes near to $12$. Here the height stays as a factor:
 
-"Down," said Darsev.
+$$\frac{\partial(xy^2)}{\partial x}=y^2\qquad\frac{\partial(xy^2)}{\partial y}=2xy$$
 
-"Up. I had to stop for breath."
+![Figure 6. One box, two ways to grow. A little more height puts a thin plate of area 9 on the top. A little more side puts two thin plates of area 6 on two sides.](figs/06-en.svg)
 
-"I was there in autumn," said Darsev. "I let go of an apple at the stake, and it's still on its way."
+A letter that stands still is treated like a number. It may vanish, as on the mountain, or stay as a factor, as in the box, but it does not move.
 
-They looked at each other over the soup, and their eyebrows moved together in the same manner. Professor Abel said quickly that perhaps the mountain had settled in the meantime. Sevlumma, who had come with the mule on Sunday with her roll of paper on her back, said that mountains don't settle in a winter, and that she'd heard this kind of talk from people in two different valleys but never yet at one table.
+Sometimes a place has more than one number, for example the height of the ground and the depth of the snow on it. Then one cuts for each number separately, and each one has its own slopes.
 
-"It's one stake," said Oliver. "It's one place. It can't go up *and* down there. One of you is wrong."
+| What one asks | Where one walks | At the hut |
+|---|---|---:|
+| Partial derivative with respect to $x$ | along the cut with $y$ fixed | 300 |
+| Partial derivative with respect to $y$ | along the cut with $x$ fixed | 300 |
+| Directional derivative along $(\frac35,\frac45)$ | along the straight line in this direction | 420 |
+| Directional derivative along $(-1,0)$ | to the west, so against the first cut | −300 |
 
-Nobody said which one.
+## The road so far
 
-"You'll have to be quick about it," said Darsev. "The sun gets over the ridge at nine. Before nine the snow on the shoulder holds a professor. After nine it doesn't hold a cat."
+![Figure 7. From the sign to the wheel. A mountain has a slope only when one names a place and a direction.](figs/07-en.svg)
 
-## The light that lies down
+Edmund took the gold sign down. He painted a new one with an empty line for the direction and another for the place, and sold pencils beside it.
 
-So they went at six. It was dark, and it was so cold that the stars creaked. Behind the hut stood the mountain, which is called the Knob, and its east side, white and broad and without a single edge, was the shoulder.
+But while the paint dried, Oliver had been playing with the numbers of the third cut. He multiplied the slope to the east by $0.6$ and the slope to the north by $0.8$, and added:
 
-"There's a star on it," said Alice.
+$$0.6\cdot300+0.8\cdot300=180+240=420$$
 
-It wasn't a star, because it moved. A small yellow light went along the shoulder, high above them and far away. It didn't climb and it didn't sink. It went as if somebody pushed it along a shelf. Then it stood still for a while, and then it went out.
+The box did the same: $0.6\cdot9+0.8\cdot12=15$, and a third cut through the box gives $15$ too. So one could save the plaster! Two cuts would be enough, and all other slopes would follow from them on paper. Edmund was so pleased that he ordered a rubber stamp at once, with the words *Two slopes know everything*.
 
-Sevlumma had taken out her brass tube, in which a bubble stands in the middle when one looks along it dead level. She had pointed it at the light and followed it with her whole arm. "Always the same height," she murmured. "On a slope! Write that down, Oliver."
-
-"HELLO!" shouted Oliver, instead of writing. "WHICH WAY IS UP?"
-
-It took a while. Then a voice came back, thin and friendly, from nowhere in particular.
-
-"*Here, up is that way!*"
-
-"Thank you," said Oliver after a pause.
-
-## Two answers at one stake
-
-At seven it was light enough, and they stood at the red stake. It was as thick as an arm and came up to Oliver's belt. It smelled of old paint. Around it the snow lay smooth and hard and sloping, and that was all.
-
-"So. Up or down?" said Oliver.
-
-Alice walked once around the stake. When she had come all the way around, she had a very peculiar face.
-
-"Which way did Barsev come?" she asked.
-
-"From the hut," said Sevlumma. "From the south."
-
-"Then he was walking north. And Darsev's apple?"
-
-They all looked to the east, where the snow went down and down until it was blue.
-
-"The apple didn't walk north," said Alice.
-
-For a measure they had Darsev's iron stick, which was exactly one metre long. Sevlumma tied her tube on top of it. Alice put one end on the snow at the stake and pointed the other end to the east, and she held the stick so that the bubble stood in the middle. Under the far end there was air. Oliver measured how much.
-
-"Forty centimetres."
-
-"So one metre to the east costs us forty centimetres," said Alice. "Minus 0.4." She turned around on her heel until the stick pointed to the north. Now the far end would have been in the snow, so they turned the thing around: the end on the snow lay one metre to the north, and the air was at the stake.
-
-"Thirty," said Oliver. "Upwards."
-
-"Plus 0.3. They're both right. They were standing at one stake and *walking in two directions*." She thought of the soup. "They could have saved us a whole evening with one word."
-
-![Figure 1. The stick is held level each time. To the east there are 40 centimetres of air under its far end. To the north the snow is 30 centimetres higher after one metre.](figs/1-stick.svg)
-
-Professor Abel was delighted. "So the question was wrong! How steep is it *at the stake*? One cannot answer that at all. One can only answer: how steep is it at the stake *towards the east*. And look how comfortable this is. As long as I walk straight to the east, the number for north stands still. I don't need the mountain. I only need the line that the mountain draws when one cuts it along my way, like a cake. And this is an ordinary curve with an ordinary slope. We've had that since the train of N1."
-
-![Figure 2. Two cuts through one mountain, and both go through the red stake. Each cut has one ordinary slope.](figs/2-cuts.svg)
-
-"But is the stick short enough?" asked Oliver. He hadn't been the pupil of a clock for nothing. He took the string, and they measured again with ten metres and with a hundred.
-
-| Step | To the east | Per metre | To the north | Per metre |
-|---|---|---|---|---|
-| 100 metres | −42.5 m | −0.425 | +25 m | +0.25 |
-| 10 metres | −4.025 m | −0.4025 | +2.95 m | +0.295 |
-| 1 metre | −0.40025 m | −0.40025 | +0.2995 m | +0.2995 |
-
-"With a hundred metres you measure the shoulder," said Alice. "With one metre you measure the stake."
-
-## The corner
-
-Oliver put four pegs into the snow, one metre to the east, one metre to the north and so on, and looked at them. They stood there like the numbers of a clock on which somebody had saved.
-
-"And in between?" he said. "I'm not going to walk east. I'm not going to walk north either. I want to go *there*." He pointed between the two pegs.
-
-"Northeast," said Sevlumma. "Do it as you did before. One step."
-
-So he took one step to the east and one step to the north, and put a peg there, and measured. It was ten centimetres lower than the stake.
-
-"Minus 0.1," he said. "Northeast, one goes down one metre in ten. That's a nice way! That's nearly nothing."
-
-Is −0.1 the slope towards the northeast? Look at the pegs from above before you answer. For the east and for the north Oliver has measured one metre. What has he measured now?
-
-Alice lay down on her stomach, because then one sees a distance better. She laid the iron stick from the stake towards the new peg. The stick was too short. A good hand's breadth of snow was left over.
-
-"Your peg is too far away," she said.
-
-"One step east and one step north. That's a step."
-
-"That's a *walk*. One and one, around the corner. And straight across it's 1.41 metres, and for 1.41 metres you go down ten centimetres. For one metre you go down only seven." She pulled out the peg and put it where the stick ended. "Seven centimetres. Minus 0.07."
-
-"Then they must all stand on a circle," said Oliver slowly. He did it at once. He turned the stick around the stake and put in a peg wherever he liked. "One metre in every direction. Otherwise I'd pay for one and compare it with one and a half."
-
-![Figure 3. The pegs from above. The corner peg is 1.41 metres away. Only the pegs on the circle can be compared.](figs/3-pegs.svg)
-
-This went well for a time. Behind them, in the west, where it had to go up if it went down in the east, they found plus 0.4. In the south they found minus 0.3. "One turns around," said Alice, "and the number turns around too." For the northeast they had minus 0.07 and for the southwest plus 0.07. Then Oliver put a peg between north and northeast, and one between this one and the next.
-
-"How many of them are there?" asked the professor.
-
-"Directions?" Oliver stood there with a handful of pegs. He looked at the circle, and one could see him count. "There's always one more between two."
-
-"In the northeast it goes down a little," said Alice, "and in the north it goes up. So somewhere between them there must be one that"
-
-She did not get any further. A yellow stripe had appeared on the snow, right at the top. It came down the shoulder as fast as a man walks. It was the sun.
-
-"It's nine!" cried Sevlumma.
-
-"I only need the" said Oliver. He took one step towards his pegs, and the crust said *pf*. Then he was only half as tall as before.
-
-![Figure 4. One minute past nine.](figs/4-hip.svg)
-
-It took them twenty minutes to pull him out, and they needed until noon for the way that had taken them an hour. The pegs stayed up there. When Alice looked back from below, she could not see them any more. She saw only the stake, red and very small, and it stood there as if it were waiting for somebody.
-
-::: {.play #slope-clock}
-![](figs/play-still.svg)
-
-**The clock at the stake.** Turn the stick to any direction, and choose how long your step is. The picture below shows the cut through the mountain in this direction. There are three jobs.
-
-*On paper: with a step of one metre the slope is about −0.40 in the east, −0.07 in the northeast, +0.30 in the north, +0.49 in the northwest, +0.40 in the west. For the other directions change the sign of the number across. Draw the clock and write the numbers around it. Between which two does nothing happen?*
-:::
+Is that a law, or is this only a polite mountain? The answer came with the next post.
 
 ## The mathematical secret
 
-The height of the snow is a function of two numbers, $f(x,y)$. At one place such a function has no single slope. It has one for each direction, and for each of them one needs only the mathematics of one number.
+> Let $f$ give one number $f(x,y)$ to each place, and let $(a,b)$ be a place inside its map.
+>
+> **Partial derivatives:** hold one letter still and differentiate with respect to the other,
+>
+> $$\frac{\partial f}{\partial x}(a,b)=\lim_{t\to0}\frac{f(a+t,\,b)-f(a,b)}{t}$$
+>
+> $$\frac{\partial f}{\partial y}(a,b)=\lim_{t\to0}\frac{f(a,\,b+t)-f(a,b)}{t}$$
+>
+> **Directional derivative** along the arrow $\mathbf u=(u_1,u_2)$ of length $1$:
+>
+> $$D_{\mathbf u}f(a,b)=\lim_{t\to0}\frac{f(a+tu_1,\,b+tu_2)-f(a,b)}{t}$$
+>
+> For $\mathbf u=(1,0)$ and $\mathbf u=(0,1)$ these are the two partial derivatives. For an arrow $c\,\mathbf u$ the same limit is $c\,D_{\mathbf u}f(a,b)$.
 
-Hold $y$ still and move $x$. The slope of this cut is the **partial derivative** to $x$, written with a round d:
+How to read the signs: $\lim_{t\to0}$ is the number to which the quotient goes when the way $t$ becomes short, from both sides. $\frac{\partial f}{\partial x}$ is read "partial d f by d x", and many people write $f_x$ for it. The small $\mathbf u$ below the $D$ names the direction. A partial derivative can fail to exist, just as the slope of a curve can. With more than two letters one does the same: one letter moves, and all others stand still.
 
-$$\frac{\partial f}{\partial x}(a,b)=\lim_{t\to0}\frac{f(a+t,b)-f(a,b)}{t}.$$
+## Alice's notebook
 
-Hold $x$ still and move $y$, and you get $\partial f/\partial y$. To work it out you treat the other letter like a number that does not change. The shoulder has, in lengths of a hundred metres from the top of the Knob, the height
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Partial derivative | The edge of one cut, to the east or to the north | See how one letter alone changes the result |
+| The round d | All other letters stand still | Know who moves |
+| Directional derivative | A cut along an arrow of length 1 | Know the slope in any direction |
+| An arrow that is too long | A cow on a wall | Divide by the length |
+| A fixed letter as a factor | The bottom of the box | Do not lose it |
 
-$$h(x,y)=19.5-\frac{x^2+2y^2}{40},$$
+## Think about it
 
-so $\partial h/\partial x=-x/20$ and $\partial h/\partial y=-y/10$. The stake stands at $(8,-3)$, and there these are $-0.4$ and $0.3$.
+1. Walk one kilometre from the hut to the north, to $(0,1)$. What are the slopes to the east and to the north there?
+2. Let $f(x,y)=x^2+3xy$. Find both partial derivatives at $(1,2)$.
+3. At some place the directional derivative along $\mathbf u$ is $70$. What is it along the opposite arrow $-\mathbf u$, and why?
 
-For any other direction take a step $\mathbf u$ of length 1. The **directional derivative** is
-
-$$D_{\mathbf u}f(\mathbf a)=\lim_{t\to0}\frac{f(\mathbf a+t\mathbf u)-f(\mathbf a)}{t}.$$
-
-The length 1 is the whole point of Oliver's corner. If a step is $c$ times as long, the number becomes $c$ times as large, and it says something about the boots and not about the mountain.
-
-## Try it at home: the slope of a pillow
-
-Put a pillow on the table and stick a pin into it, not in the middle. Hold a ruler level so that one end touches the pillow at the pin, and measure with a second ruler how much air there is under the other end, or how far the pillow comes up. Turn the ruler by a quarter and measure again. Do it for eight directions and write the numbers around a circle. Two opposite numbers should be nearly equal with different signs. If they are not, your step was too long for this pillow. Take a match instead of the ruler.
-
-## Puzzles
-
-1. The height is $f(x,y)=xy^2$. Hold $y$ still, then hold $x$ still. What are the two slopes at the place $(1,2)$?
-2. Take the same place, and go in the direction $(3,4)$. How long is this step? Work out the height at $(1+3s,\,2+4s)$ and find the slope there for a step of length 1.
-3. At a certain place it goes up to the east with the slope 0.2. Somebody walks there to the west, somebody else to the east with steps of two metres, and he divides by the number of steps. Which numbers do they write down?
-
-::: answers
-**1.** With $y$ still, $f$ is 4 times $x$, so the slope is 4. With $x$ still at 1, $f$ is $y^2$, and its slope at 2 is also 4. **2.** The step $(3,4)$ has the length 5. The height is $(1+3s)(2+4s)^2=4+28s+\dots$, where the rest contains $s^2$ and $s^3$. That is 28 for five metres, so the slope is $\tfrac{28}5=5.6$. **3.** The first writes −0.2. The second goes up 40 centimetres with each step and writes 0.4. Both have told the truth about themselves.
+::: {.answers}
+**Answers.** 1. To the east $300\,(1-0)=300$, and to the north $300\,(1-1)=0$. 2. With $y$ fixed the derivative is $2x+3y$, which is $8$. With $x$ fixed it is $3x$, which is $3$. 3. It is $-70$. One walks on the same cut in the other direction, so each rise becomes a fall of the same size.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody measures snow to a quarter of a millimetre, and in the last row of Oliver's table there are such numbers. He got them from the formula that the professor wrote down later. With a stick, a tube and cold fingers he had 40 and 30 centimetres.
+**The round d.** The Marquis de Condorcet used the sign ∂ in a paper of 1770, but he let it mean sometimes one thing and sometimes another. In 1786 Adrien-Marie Legendre was the first to write $\frac{\partial u}{\partial x}$ as we do, "to avoid all ambiguity". Then he gave it up again. Carl Gustav Jacob Jacobi brought it back in 1841. Others put brackets round their partial derivatives, and he found that a heap of brackets is a burden for the reader and for the writer. So he kept the straight d for ordinary derivatives and took the round one for partial ones.
 
-A crust doesn't break at nine o'clock either. It gets soft bit by bit, and it depends on the night before and on the wind. But people who live with snow do say such times, and one does well to believe them.
+*Source: Jeff Miller, "Earliest Uses of Symbols of Calculus", MacTutor, University of St Andrews.*
 
-## On the landing
+**The steepest street.** In April 2020 Baldwin Street in Dunedin, New Zealand, became the steepest street in the world again. It had lost the title to Ffordd Pen Llech in Harlech, Wales. The team from Dunedin had compared the shapes of the two streets and found that one must say along which line one measures, or a straight street and a curved one cannot be compared fairly. The rule now names the middle line of the road. Along this line Baldwin Street has a slope of 34.8 percent, and Ffordd Pen Llech has 28.6 percent.
 
-"And?" said Barsev, when they sat by the stove and Oliver's trousers hung above it. "Up or down?"
-
-"You walked north," said Alice. "She walked east."
-
-Barsev thought about this. Darsev thought about it as well, with the same eyebrows.
-
-"You could have said that," they both said to each other.
-
-Oliver wrote the numbers in the brown book. There were six. There ought to have been one more between each two of them, and one more again, and between north and northeast there ought to have been one that was nought. He left some space there.
-
-"If only somebody sold the *whole* mountain," he said. "Then one could put it on the table and measure it in the warm."
-
-There was a knock at the door. It was the kind of knock that has a price list.
-
-::: verse
-| East is down, and north is up,
-| and south and west are the other way round.
-| Tell me which way your boots will go
-| before you ask me about the ground.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The steepest street in the world**
-
-Baldwin Street in Dunedin, New Zealand, was the steepest street in the world for more than ten years. In June 2019 it lost the title to Ffordd Pen Llech in Harlech, Wales. The people of Dunedin asked for a second look. Toby Stoff, who led the appeal, compared the shapes of the two streets. The street in Harlech bends, and in a bend the inner edge is steeper than the middle, because it climbs as high on a shorter way. So now there is a rule: one measures along the centre line. There Baldwin Street has a slope of 34.8 percent and Ffordd Pen Llech 28.6. In April 2020 the title went back.
-
-*Source: Guinness World Records, "Baldwin Street in New Zealand reinstated as the world's steepest street", 8 April 2020.*
-:::
-
-::: card
-**Where the word comes from · The round d**
-
-The sign ∂ was used by the Marquis de Condorcet in 1770. But he let it mean two different things, sometimes the one and sometimes the other. Adrien-Marie Legendre was the first to write $\partial u/\partial x$ as we do, in a paper of 1786, "to avoid all ambiguity", he said. Then he gave it up again. In 1841 Carl Gustav Jacob Jacobi brought it back. Other people put brackets around their partial derivatives, and he found that a heap of brackets is a nuisance to the reader and also to the writer. So he took the straight d for the ordinary ones and the round d for the partial ones. It has stayed like that.
-
-*Source: Jeff Miller, "Earliest Uses of Symbols of Calculus", MacTutor History of Mathematics, University of St Andrews.*
-:::
-
-::: links
-**Next tale:** 4.2, *Level Both Ways, and Yet a Cliff*. Somebody sells the whole mountain, in plaster.
-
-**Look back:** N1 7.1, where a slope was the number to which short steps lead. Here it is the same number, once for each direction. And N2 1.5, *One Arrow for a Whole Slope*, where the slope was as flat as a table and one arrow was enough for all of it.
-
-**A postcard from the station C1** (Numerical Analysis): *"Dear Oliver, we take a short step and divide too. Once we took it a million million times shorter, to be quite exact, and after that we measured nothing but the noise of our own machine. One metre is fine. Edmund & Sons, Branch for Small Differences."*
-
-**In the Math3 Handbook:** N2, section 4.1, definitions `def:partial-derivative` and `def:directional-derivative`.
-:::
+*Source: Guinness World Records, "Baldwin Street in New Zealand reinstated as the world's steepest street", April 2020.*
