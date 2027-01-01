@@ -20,7 +20,7 @@ The chapter before this one ended with this question: two sums were equal becaus
 | 7.2 | Bend the row to a wheel. Of five starts exactly one is good | One must look at each row by itself | The wheel with five places |
 | 7.2 | The reason: the good start is the last time the climb is at its lowest level, and each round ends one step higher | Five trials on one wheel are a proof | The climb over two rounds |
 | 7.2 | Count pairs of a row and a start: 10 rows, 5 starts, one good each, so 10 divided by 5 | One may divide only if the five turned rows look different | The ten rows on two wheels |
-| 7.2 | The same reason gives 35 : 7 = 5, and then the numbers 1, 2, 5, 14 | The method knows only the number five | Four up and three down |
+| 7.2 | The same reason gives 35 divided by 7 is 5, and then the numbers 1, 2, 5, 14 | The method knows only the number five | Four up and three down |
 | 7.2 | The sign: a condition that depends on where one begins. Nothing: two up and two down | Each wheel has one good start | The wheel that looks the same after half a turn |
 | 7.3 Who Dances Alone? | Even teams pay a coin and odd teams get one. Pairs that differ by one person cancel | One must add all the coins | Teams of at most two from four people |
 | 7.3 | The rule "with Alice, without Alice" is its own way back, and it changes the sign | Any pairing cancels | The eleven teams as dancers |
@@ -34,7 +34,7 @@ The chapter before this one ended with this question: two sums were equal becaus
 | 7.4 | The order of the pushing does not matter, because the heaps of each family end in one way only | The result depends on who pushes first | Nine heaps of one |
 | 7.4 | A machine without a way back shows only "at most" | One direction is half of a proof, so it gives half of the number | A machine that pushes two equal heaps together |
 | 7.5 Side by Side | More rows with a couple side by side than without, and no number is needed | One must count both lists | Two couples on a bench |
-| 7.5 | The first person goes to the own partner. Different rows stay different, because one can walk back | The step may send two rows to one | The eight rows and their eight pictures |
+| 7.5 | The first person goes to his or her partner. Different rows stay different, because one can walk back | The step may send two rows to one | The eight rows and their eight pictures |
 | 7.5 | Not each row is reached, so it is "more" and not only "at least as many" | One direction gives equality | The eight rows with both couples together |
 | 7.5 | The same step for three couples and for any number | The step needs four people | 480 of 720 rows |
 | 7.5 | The sign: the question is "more" or "at least as many". It does not give the 16 | The comparison has counted | The cleaner counts chairs and children |
