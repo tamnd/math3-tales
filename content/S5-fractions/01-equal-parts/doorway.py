@@ -57,20 +57,9 @@ def door(x, y, k=1.0, open_=False):
     return g + f'<rect x="-44" y="-188" width="88" height="188" fill="#4f7f6d"/><rect x="-32" y="-174" width="64" height="74" fill="#dff0f4"/><path d="M0 -174 V-100" /><rect x="-32" y="-84" width="64" height="70" fill="none" stroke="#3b6253"/><circle cx="34" cy="-92" r="5" fill="{GOLD}"/></g>'
 
 
-def roll(x, y, length, k=1.0, cuts=()):
-    """A small roll with seeds from the side; it lies on the height y, from x to x + length. cuts: where it is cut, as parts of its length."""
-    h, r = 34 * k, 15 * k
-    g = f'<path d="M{x:.1f} {y - r:.1f} Q{x:.1f} {y - h:.1f} {x + r * 1.4:.1f} {y - h:.1f} H{x + length - r * 1.4:.1f} Q{x + length:.1f} {y - h:.1f} {x + length:.1f} {y - r:.1f} Q{x + length:.1f} {y:.1f} {x + length - r:.1f} {y:.1f} H{x + r:.1f} Q{x:.1f} {y:.1f} {x:.1f} {y - r:.1f} Z" fill="#c98b45" stroke="{CUT}" stroke-width="2.6"/>'
-    n = max(2, round(length / (17 * k)))
-    g += '<path d="' + ''.join(f'M{x + r + (length - 2 * r) * (i + .5) / n:.1f} {y - h + (9 if i % 2 else 15) * k:.1f} l{5 * k:.1f} {2 * k:.1f}' for i in range(n)) + f'" stroke="{CREAM}" stroke-width="{3 * k:.1f}" stroke-linecap="round"/>'
-    for c in cuts:
-        g += f'<path d="M{x + length * c:.1f} {y - h:.1f} V{y:.1f}" stroke="{CREAM}" stroke-width="6"/><path d="M{x + length * c:.1f} {y - h:.1f} V{y:.1f}" stroke="{CUT}" stroke-width="2.4"/>'
-    return g
-
-
 def half_roll(x, y, length, k=1.0, left=True):
     """One half of the roll, length long, with the cut side at the right (left = True) or at the left."""
-    h, r, s = 34 * k, 15 * k, 1
+    h, r = 34 * k, 15 * k
     d = f'M{length:.1f} {-h:.1f} H{r * 1.4:.1f} Q0 {-h:.1f} 0 {-r:.1f} Q0 0 {r:.1f} 0 H{length:.1f} Z'
     n = max(1, round(length / (17 * k)))
     seeds = ''.join(f'M{r + (length - 1.6 * r) * (i + .5) / n:.1f} {-h + (9 if i % 2 else 15) * k:.1f} l{5 * k:.1f} {2 * k:.1f}' for i in range(n))

@@ -5,7 +5,7 @@ quote: "Tôi chỉ biết kêu leng keng. Người ta nghĩ gì thì đâu phả
 by: "Cái chuông trên cửa tiệm bánh"
 ---
 
-*Leng keng!* Cái chuông trên cửa tiệm bánh kêu lên. Cả ngày nó chỉ nói mỗi câu ấy. Nhưng chiều nay sẽ có người mong nó im đi cho.
+*Leng keng!* Cái chuông trên cửa tiệm bánh kêu lên. Cả ngày chuông chỉ nói mỗi câu ấy. Nhưng chiều nay sẽ có người mong chuông im đi cho.
 
 Trong tiệm còn đúng một chiếc bánh, dài 60 xentimét. Vào giờ này bác Berta có một luật: "Ai đang ở trong tiệm cũng được một miếng, và các miếng phải bằng nhau." Riêng bác thì không ăn. Làm bánh bốn mươi năm rồi, bác chỉ thèm dưa chuột muối.
 

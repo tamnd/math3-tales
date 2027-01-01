@@ -2,9 +2,9 @@
 import sys
 from pathlib import Path
 
-from cakes import BRASS, CREAM, DARK, GOLD, INK, OAK, OAK_TOP, PAPER_A, RUST, TIN, WOOD, cake, cloth, corner, guest, shop, tag
+from cakes import CREAM, DARK, INK, OAK, OAK_TOP, PAPER_A, RUST, TIN, WOOD, cake, cloth, corner, guest, shop, tag
 from sheet import Sheet, both
-from sums import CAKE, LEFT, ONE, PARTS, READ
+from sums import CAKE, ONE, PARTS, READ
 
 sys.path.append(str(Path(__file__).parents[1]))
 from doorway import who
