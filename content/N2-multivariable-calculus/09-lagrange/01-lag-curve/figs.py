@@ -109,7 +109,8 @@ def profile(t, num):
     for (x, y), height in zip(PLACES, HEIGHTS, strict=True):
         X, Y = q(float(x), float(height))
         s.dot(X, Y, ORANGE, 6)
-        s.text(X, Y + 26, num(float(height)), bold=height == 1475)
+        side = 22 * ((x == PLACES[1][0]) - (x == PLACES[3][0]))  # on the slope the number moves into the hill, away from the curve
+        s.text(X + side, Y + (37 if side else 26), num(float(height)), bold=height == 1475)
         s.text(X, ground + 24, f'({num(float(x))}{t["sep"]} {num(float(y))})', size=15)
     X, Y = q(.5, 1475)
     bench(s, X + 2, Y - 6, .9)
