@@ -27,13 +27,15 @@ The second lamp is for Alice. Edmund looks for her bucket. He looks on her left,
 
 ![What does Alice have with her?](figs/03-en.svg)
 
-It is a tin box, and it does not clank at all. Alice opens it and takes out the blue note with the 50.
+It is a tin box, and it does not clank at all. Edmund frowns. Is there a whole lamp in that little box?
 
-Oliver's rows are still lying there. Fifty, that is five full rows! Oliver pushes them back into the bucket. One thin note now lies in their place.
+Oliver's rows are still lying there. So they try it out. For each piece that Alice lays down, Oliver takes away as many coins as it is worth. They go back into the bucket.
 
-![Which piece out of the box should come next? It should send as many coins away as it can, but not more than are there.](figs/04-en.svg)
+Alice begins with the blue note. Fifty, that is five full rows!
 
-Edmund would like a second lighthouse. But only thirty-seven coins are left on the counter, and fifty is too much.
+![Which piece comes next? It should clear away a lot of coins, but not more than are there.](figs/04-en.svg)
+
+Edmund would like a second lighthouse. But only thirty-seven coins are left, and fifty is too much.
 
 *Take the biggest number that still fits.*
 
@@ -43,13 +45,13 @@ Alice looks into her box. Another ten would be too much. But a five fits, and th
 
 *Take the biggest number that still fits.*
 
-Now the counter is empty. No, not quite. Something is lying there.
+Now all the brown coins are gone. Only Alice's money is lying on the counter.
 
-![Every piece lies beside the coins that it sent away. With how many pieces has Alice paid?](figs/05-en.svg)
+![Beside each piece you see the coins that it cleared away. With how many pieces has Alice paid?](figs/05-en.svg)
 
-Edmund counts. Fifty. Seventy. Eighty. Eighty-five. Eighty-seven! Then he counts it again, and this time he is back at the end before the cat can close its eyes.
+Edmund counts. Fifty. Seventy. Eighty. Eighty-five. Eighty-seven! Then he counts it again, and he has finished before the cat can open one eye.
 
-Oliver has paid with eighty-seven pieces, and Alice with five. But neither of them has paid more than the other.
+Oliver has paid with eighty-seven pieces, and Alice with five. But both of them have paid the same.
 
 *Many ways to pay, one price.*
 
@@ -66,7 +68,7 @@ Oliver has paid with eighty-seven pieces, and Alice with five. But neither of th
 
 Oliver carries his lamp home. It is so light after the bucket that he nearly throws it into the air.
 
-And the brown coins? They belong to Edmund now. For weeks everybody in the lane gets brown coins as change. You can hear the people coming from far away. Clank. Clank. Clank.
+And the brown coins? They belong to Edmund now. For weeks everybody who goes shopping comes home with a pocket full of them. You can hear the people from far away. Clank. Clank. Clank.
 
 ## Now you
 

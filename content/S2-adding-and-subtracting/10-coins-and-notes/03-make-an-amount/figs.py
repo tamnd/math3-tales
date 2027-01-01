@@ -8,16 +8,18 @@ from itertools import combinations
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
-from lane import DARK, INK, guest, money, pay, price
+from lane import COINS, DARK, INK, guest, price
 from sheet import Sheet, both
-from shop import backdoor, board, bucket, counter, empty, fewest, lamp, least_count, spread
+from shop import backdoor, board, bucket, counter, empty, fewest, lamp, least_count, money, money_width, pay, spread
 
 PRICE = 87
 ALICE = [50, 20, 10, 5, 2]
+BOX = [50, 20, 10, 10, 5, 2, 1]                                                     # all that is in her box when the first note lies there: a second ten is there too
 SLIPS = [20, 20, 10, 10, 10, 5, 5, 2, 2, 1, 1, 1]
 HANDS = dict(A=[20, 5], B=[10, 10, 5], C=[5, 5, 5, 5], D=[10, 5, 5, 5])
 
 assert sum(ALICE) == PRICE and fewest(PRICE) == ALICE and least_count(PRICE) == 5
+assert not [v for v in ALICE[1:] if v not in BOX] and BOX.count(10) == 2
 assert divmod(PRICE, 10) == (8, 7) and PRICE - 50 == 37 and 37 - 20 == 17 and 17 - 10 == 7
 assert min(len(c) for n in range(1, 8) for c in combinations(SLIPS, n) if sum(c) == 43) == 4 == len([20, 20, 2, 1])
 assert sum([20, 10, 10, 2, 1]) == sum([10, 10, 10, 5, 5, 2, 1]) == 43
@@ -42,10 +44,10 @@ TIN = f'<g stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"><path d="M-
 
 TEXT = {
     'en': dict(one='Two blue lamps on the counter with the price 87. Oliver stands beside a bucket full of brown coins', two='Brown coins in rows of ten, and a last row that is not full',
-               three='Alice holds out a small tin box. Edmund bends forward and looks for a bucket behind her', four='The blue note lies beside five empty rows. Three full rows and seven coins are still there. In the tin box lie a 50, a 20, a 10, a 5, a 2 and a 1',
+               three='Alice holds out a small tin box. Edmund looks for a bucket behind her. On the counter lie the brown coins of Oliver in rows, and Oliver stands beside his lamp', four='The blue note lies beside five empty rows. Three full rows and seven coins are still there. In the tin box lie a 50, a 20, two 10s, a 5, a 2 and a 1',
                five='Five pieces of money, 50, 20, 10, 5 and 2, and beside each one as many brown coins as it is worth', six='A label with the price 43 and twelve slips of paper money', seven='Four plates with money, A, B, C and D'),
     'vi': dict(one='Hai cái đèn xanh trên quầy, giá 87. Oliver đứng cạnh một xô đầy xu nâu', two='Xu nâu xếp thành từng dãy mười đồng, dãy cuối còn thiếu',
-               three='Alice chìa ra một cái hộp sắt nhỏ. Ông Edmund rướn người tìm cái xô sau lưng cô', four='Tờ 50 nằm cạnh năm dãy trống. Còn lại ba dãy đầy và bảy đồng xu. Trong hộp sắt có 50, 20, 10, 5, 2 và 1',
+               three='Alice chìa ra một cái hộp sắt nhỏ. Ông Edmund rướn người tìm cái xô sau lưng cô bé. Trên quầy còn mấy dãy xu nâu của Oliver, Oliver đứng cạnh cái đèn của mình', four='Tờ 50 nằm cạnh năm dãy trống. Còn lại ba dãy đầy và bảy đồng xu. Trong hộp sắt có 50, 20, hai đồng 10, 5, 2 và 1',
                five='Năm mảnh tiền 50, 20, 10, 5 và 2, cạnh mỗi mảnh là từng ấy xu nâu', six='Nhãn giá ghi 43 và mười hai mảnh tiền giấy', seven='Bốn cái đĩa đựng tiền: A, B, C và D'),
 }
 
@@ -70,17 +72,20 @@ def draw(lang, t, num):
 
     s = Sheet(700, 440)
     shop(s, guest('edmund', 420, 326, 1.35, -1, -20))
-    s.add(lamp(600, 318, .95), price(470, 300, PRICE, 1.0))
-    s.add(kit.person('alice', 190, 404, 1.35, 1, 12))
-    s.add(f'<g transform="translate(262 300)">{TIN}</g>')
+    for i in range(PRICE):                                                                            # Oliver's rows still lie there
+        s.add(f'<circle cx="{334 + 13.4 * (i % 10):.1f}" cy="{253 + 10.3 * (i // 10):.1f}" r="5" fill="{COINS[1][1]}" stroke="{COINS[1][2]}" stroke-width="1.2"/>')
+    s.add(lamp(636, 322, .95), price(484, 302, PRICE, .95))
+    s.add(kit.person('oliver', 46, 410, 1.3, 1, -30), lamp(104, 420, .8))
+    s.add(kit.person('alice', 206, 404, 1.35, 1, 12))
+    s.add(f'<g transform="translate(272 300)">{TIN}</g>')
     s.save('03', lang, t['three'])
 
     s = Sheet(700, 410)
     board(s)
     s.add(money(50, 160, 24 + 2.5 * 36, 1.1), ones(300, 24, PRICE, 36, .52, 50))
     box(24, 222, 262, 164, s)
-    spread(s, [50, 20], 266, 42, 268, .78)
-    spread(s, [10, 5, 2, 1], 340, 48, 262, .78)
+    spread(s, BOX[:2], 266, 42, 268, .78)
+    spread(s, BOX[2:], 340, 40, 270, .74)
     s.save('04', lang, t['four'])
 
     s = Sheet(700, 500)
@@ -107,7 +112,7 @@ def draw(lang, t, num):
     board(s)
     for (name, pieces), (x, y) in zip(HANDS.items(), ((190, 96), (510, 96), (190, 264), (510, 264)), strict=True):
         s.add(f'<ellipse cx="{x}" cy="{y}" rx="140" ry="74" fill="#fdfaf0" stroke="{DARK}" stroke-width="2.6"/><ellipse cx="{x}" cy="{y}" rx="116" ry="58" fill="none" stroke="#d9cfb4" stroke-width="2"/>')
-        wide = sum(money(v, 0, 0) and {20: 132, 10: 38, 5: 54}[v] * .78 for v in pieces) + 10 * (len(pieces) - 1)
+        wide = sum(money_width(v, .78) for v in pieces) + 10 * (len(pieces) - 1)
         pay(s, x - wide / 2, y, pieces, .78, 10)
         s.text(x - 158, y - 50, name, size=30, bold=True)
     s.save('07', lang, t['seven'])

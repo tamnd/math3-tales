@@ -1,5 +1,5 @@
 ---
-title: Oliver mang cả xô tiền đi trả
+title: Oliver xách cả xô xu đi mua đèn
 form: 2
 quote: "Không có tôi thì cậu ấy phải may thêm tám mươi bảy cái túi."
 by: "Cái xô"
@@ -27,29 +27,31 @@ Cái đèn còn lại thì Alice mua. Ông Edmund tìm cái xô của cô bé. �
 
 ![Alice mang theo gì thế?](figs/03-vi.svg)
 
-Một cái hộp sắt, mà chẳng kêu loảng xoảng gì cả. Alice mở hộp, lấy ra tờ tiền xanh ghi số 50.
+Một cái hộp sắt, mà chẳng kêu loảng xoảng gì cả. Ông Edmund nhíu mày. Cái hộp bé thế kia mà đủ mua cả cái đèn sao?
 
-Mấy dãy xu của Oliver vẫn còn nằm đó. Năm mươi là đúng năm dãy đầy! Oliver gạt năm dãy ấy vào xô. Thế vào chỗ đó là một tờ tiền mỏng dính.
+Mấy dãy xu của Oliver vẫn còn nằm đó. Thế là cả ba cùng thử. Alice đặt xuống một mảnh tiền, mảnh ấy đáng bao nhiêu thì Oliver cất đi bấy nhiêu đồng xu. Xu cất lại vào xô.
 
-![Trong hộp, nên lấy mảnh nào tiếp theo? Lấy sao cho đuổi được nhiều xu nhất, nhưng đừng quá số xu còn lại.](figs/04-vi.svg)
+Alice đặt tờ 50 trước. Năm mươi là đúng năm dãy đầy!
 
-Ông Edmund thích thêm một ngọn hải đăng nữa. Nhưng trên quầy chỉ còn ba mươi bảy đồng xu, năm mươi thì quá mất rồi.
+![Tiếp theo nên lấy mảnh nào? Mảnh ấy phải dọn được thật nhiều xu, nhưng đừng quá số xu còn lại.](figs/04-vi.svg)
+
+Ông Edmund thích thêm một tờ hải đăng nữa. Nhưng chỉ còn ba mươi bảy đồng xu, năm mươi thì quá mất rồi.
 
 *Lấy số lớn nhất còn vừa.*
 
-Tờ hai mươi thì vừa. Hai dãy xu rào rào vào xô, còn mười bảy đồng. Đồng mười cũng vừa. Thêm một dãy nữa đi, còn bảy đồng.
+Tờ hai mươi thì vừa. Hai dãy xu rào rào vào xô, còn mười bảy đồng. Đồng mười cũng vừa. Thêm một dãy nữa biến mất, còn bảy đồng.
 
 Alice nhìn vào hộp. Thêm đồng mười nữa thì quá. Nhưng đồng năm thì vừa, rồi đến đồng hai.
 
 *Lấy số lớn nhất còn vừa.*
 
-Thế là quầy trống trơn. À quên, chưa trống hẳn. Vẫn còn mấy thứ nằm đó.
+Thế là xu nâu hết sạch. Trên quầy chỉ còn tiền của Alice.
 
-![Mỗi mảnh tiền nằm cạnh chỗ xu mà mảnh ấy đã đuổi đi. Alice trả bằng mấy mảnh tiền?](figs/05-vi.svg)
+![Cạnh mỗi mảnh tiền là những đồng xu mà mảnh ấy đã dọn đi. Alice trả bằng mấy mảnh tiền?](figs/05-vi.svg)
 
-Ông Edmund đếm. Năm mươi. Bảy mươi. Tám mươi. Tám mươi lăm. Tám mươi bảy! Rồi ông đếm thêm lượt nữa. Lần này con mèo chưa kịp nhắm mắt thì ông đã đếm xong.
+Ông Edmund đếm. Năm mươi. Bảy mươi. Tám mươi. Tám mươi lăm. Tám mươi bảy! Rồi ông đếm thêm lượt nữa. Con mèo chưa kịp hé một mắt thì ông đã đếm xong.
 
-Oliver trả bằng tám mươi bảy mảnh tiền, Alice trả bằng năm mảnh. Vậy mà chẳng ai trả nhiều hơn ai.
+Oliver trả bằng tám mươi bảy mảnh tiền, Alice trả bằng năm mảnh. Vậy mà hai bạn trả bằng nhau.
 
 *Trả nhiều cách, vẫn một giá.*
 
@@ -61,14 +63,14 @@ Oliver trả bằng tám mươi bảy mảnh tiền, Alice trả bằng năm m�
 | Hộp con mở khe khẽ,
 | Tờ năm mươi đi đầu.
 | Hai mươi, mười, năm, hai,
-| Năm mảnh là xong rồi!
+| Thế là trả xong rồi!
 | Hai cái đèn cùng sáng,
 | Cùng một giá mà thôi.
 :::
 
 Oliver xách đèn về nhà. Vừa xách cái xô xong nên cậu thấy đèn nhẹ bỗng, suýt nữa thì tung lên trời.
 
-Còn đống xu nâu? Bây giờ là của ông Edmund. Suốt mấy tuần sau, ai mua gì cũng nhận tiền trả lại toàn là xu nâu. Người còn ở đầu ngõ, cuối ngõ đã nghe tiếng. Loảng xoảng. Loảng xoảng. Loảng xoảng.
+Còn đống xu nâu? Bây giờ là của ông Edmund. Suốt mấy tuần sau, ai đi mua hàng về túi cũng đầy xu nâu. Người còn ở đầu ngõ, cuối ngõ đã nghe tiếng. Loảng xoảng. Loảng xoảng. Loảng xoảng.
 
 ## Đến lượt em
 
@@ -92,7 +94,7 @@ Hai nhóm tiền đáng giá như nhau thì có **giá trị bằng nhau**. Năm
 
 1. Có một đĩa không đủ 25 vỏ sò. Đó là đĩa nào?
 2. Alice làm mất hết tiền giấy rồi. Cô chỉ còn tiền xu, loại nào cũng có nhiều. Muốn trả 87 vỏ sò bằng ít đồng xu nhất thì trả thế nào?
-3. Một cái bánh giá 6 vỏ sò. Em có bao nhiêu đồng 1, đồng 2 và đồng 5 cũng được. Em tìm được mấy cách trả?
+3. Một cái bánh giá 6 vỏ sò. Đồng 1, đồng 2, đồng 5, loại nào em cũng có tha hồ. Em tìm được mấy cách trả?
 
 ![Bốn cái đĩa của câu 1. Em đọc số ghi trên xu nhé.](figs/07-vi.svg)
 
@@ -110,6 +112,6 @@ Hai nhóm tiền đáng giá như nhau thì có **giá trị bằng nhau**. Năm
 
 ## Ghi chú lịch sử
 
-**Xô tiền gặp luật.** Nước Anh cũng có những đồng xu nâu nhỏ: đồng một xu và đồng hai xu. Có một quy định thế này: khi trả nợ, hai loại xu ấy chỉ được tính là tiền hợp lệ đến hai mươi xu. Ai mang nhiều hơn thế thì người kia thích thì nhận, không thích thì thôi. Vậy là ông Edmund nào ở bên ấy cũng có quyền bảo cái xô: "Thôi, cảm ơn nhé." Còn ông Edmund của chúng ta thì ngồi đếm hai lượt.
+**Xô tiền gặp luật.** Nước Anh cũng có những đồng xu nâu nhỏ: đồng một xu và đồng hai xu. Có một quy định thế này: khi trả nợ, hai loại xu ấy chỉ được tính là tiền hợp lệ đến hai mươi xu. Mang nhiều hơn thế, người ta có quyền không nhận. Vậy là ông Edmund nào ở bên ấy cũng có quyền bảo cái xô: "Thôi, cảm ơn nhé." Còn ông Edmund của chúng ta thì ngồi đếm hai lượt.
 
 *Nguồn: Xưởng đúc tiền Hoàng gia Anh, "Legal tender guidelines", royalmint.com, mở ngày 1 tháng 1 năm 2027.*
