@@ -55,6 +55,12 @@ if __name__ == '__main__':
     assert EAST * 1 + NORTH * LEVEL == 0
     after = height(F('0.51'), F('-0.0075'))
     assert round(float(after), 3) == 1337.485 and height(F('0.51'), 0) == F('1339.7349')
+    # a tenth of the walk makes a hundredth of the mistake, about 0.15 millimetres
+    assert 1200 + 150 - F('12.5') == height(*SPOT)
+    short = height(F('0.501'), F('-0.00075')) - height(*SPOT)
+    assert round(float(short) * 1000, 2) == -.15 and round(float((after - height(*SPOT)) / short)) == 100
+    # the line of 1200 metres is a straight line and an oval
+    assert all(height(F(k, 4), -F(k, 4)) == 1200 for k in range(-8, 9))
     # the place where the path runs due north
     assert height(2, 1) == 1200 and slopes(2, 1) == (-900, 0) and 4 - 2 + 1 == 3
     # think about it

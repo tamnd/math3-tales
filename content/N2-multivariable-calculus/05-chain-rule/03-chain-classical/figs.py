@@ -12,28 +12,28 @@ TEXT = {
         mast='at a mast', cabin='in cabin 1', perdeg='degrees per minute', hut='hut', grad='gradient', path='level path', m='m', start='start',
         none=['slope to the north: 0', 'slope to the east: −900'], runs='the path runs due north',
         road=[('The tree', 'what hangs on what?'), ('Each way', 'multiply'), ('All ways', 'add, also the lid'),
-              ('Level path', 'the sum is 0'), ('Take care 1', 'which letter stands still?'), ('Take care 2', 'do not divide by 0')],
+              ('Take care 1', 'which letter stands still?'), ('Level path', 'the sum is 0'), ('Take care 2', 'do not divide by 0')],
         titles=['A crate on a floor with a few red apples in it and a raised lid. Beside it Oliver with a small bag, Alice and the keeper with a jug',
                 'A tree with z on top, x and y in the middle, and s and t below. The slopes are 12 and 9, then 1, 1 and 2, 1. The ways from z to s are coloured: 12 and 18',
                 'The crate from above: a square of side 3 with two thin strips of 0.1. The crate from the side: 3 wide, 2 high, with a strip of 0.2 on top',
                 'Two trees. For a mast the cold hangs on the time directly with minus 0.05. For the cabin there is a second way through the place with minus 0.6',
                 'A map round the hut with the level line of 1337.5 metres through (0.5, 0). The gradient (225, 300) is square to it',
-                'A map with the oval level line of 1200 metres. At (2, 1) it runs due north, and the gradient points due west',
-                'Six steps: the tree, each way, all ways, level path, and two places to take care']),
+                'A map with the level line of 1200 metres, an oval and a straight line. At (2, 1) it runs due north, and the gradient points due west',
+                'Six steps: the tree, each way, all ways, the letter that stands still, the level path, and do not divide by 0']),
     'vi': dict(
         sep=';', east='đông', north='bắc', brought='mang đến: 1,2 lít', room='chỗ mới: 3,142 lít', forgot='bị bỏ quên',
-        above='nhìn từ trên', side='nhìn từ bên cạnh', wall='tấm sát vách', lid='tấm dưới nắp', litre='lít', old='lúc đầu',
+        above='nhìn từ trên', side='nhìn từ bên cạnh', wall='lớp sát vách', lid='lớp dưới nắp', litre='lít', old='lúc đầu',
         mast='ở cột', cabin='trong cabin 1', perdeg='độ mỗi phút', hut='nhà gỗ', grad='gradient', path='đường bằng', m='m', start='xuất phát',
         none=['độ dốc về phía bắc: 0', 'độ dốc về phía đông: −900'], runs='đường chạy thẳng về bắc',
-        road=[('Cái cây', 'cái gì phụ thuộc cái gì?'), ('Từng đường', 'nhân'), ('Mọi đường', 'cộng, cả tấm nắp'),
-              ('Con đường bằng', 'tổng bằng 0'), ('Cẩn thận 1', 'chữ nào đứng yên?'), ('Cẩn thận 2', 'đừng chia cho 0')],
+        road=[('Cái cây', 'cái gì phụ thuộc cái gì?'), ('Từng đường', 'nhân'), ('Mọi đường', 'cộng, cả lớp dưới nắp'),
+              ('Cẩn thận 1', 'chữ nào đứng yên?'), ('Con đường bằng', 'tổng bằng 0'), ('Cẩn thận 2', 'đừng chia cho 0')],
         titles=['Chiếc thùng trên sàn có ít táo đỏ bên trong, nắp đã dâng cao. Bên cạnh là Oliver cầm một túi nhỏ, Alice và bác giữ cáp cầm ca',
                 'Cây có z ở trên cùng, x và y ở giữa, s và t ở dưới. Các độ dốc là 12 và 9, rồi 1, 1 và 2, 1. Hai đường từ z đến s được tô màu: 12 và 18',
                 'Thùng nhìn từ trên: hình vuông cạnh 3 với hai dải mỏng 0,1. Thùng nhìn từ bên cạnh: rộng 3, cao 2, có một dải 0,2 ở trên',
                 'Hai cái cây. Ở cột, nhiệt độ nối thẳng với thời gian bằng âm 0,05. Trong cabin có thêm một đường qua vị trí với âm 0,6',
                 'Bản đồ quanh nhà gỗ với đường mức 1337,5 mét đi qua (0,5; 0). Gradient (225; 300) vuông góc với đường ấy',
-                'Bản đồ với đường mức 1200 mét hình bầu dục. Tại (2; 1) đường ấy chạy thẳng về phía bắc, còn gradient chỉ thẳng về phía tây',
-                'Sáu bước: cái cây, từng đường, mọi đường, con đường bằng, và hai chỗ phải cẩn thận']),
+                'Bản đồ với đường mức 1200 mét gồm một hình bầu dục và một đường thẳng. Tại (2; 1) đường ấy chạy thẳng về phía bắc, còn gradient chỉ thẳng về phía tây',
+                'Sáu bước: cái cây, từng đường, mọi đường, chữ đứng yên, con đường bằng, và đừng chia cho 0']),
 }
 
 
@@ -207,6 +207,7 @@ def mule(t, num):
     s.text(p(.77, .36)[0], p(.77, .36)[1], f"{t['grad']} (225{t['sep']} 300)", at='start', size=16, bold=True)
     s.text(p(1.02, -.21)[0], p(1.02, -.21)[1] + 5, num(1337.5) + ' m', at='start', size=16, bold=True)
     s.text(p(1.02, 0)[0] + 6, a[1] + 5, 'km', at='start', size=14)
+    s.rect(a[0] - 78, a[1] + 13, 64, 20, '#fff')
     s.text(a[0] - 16, a[1] + 28, f"({num(.5)}{t['sep']} 0)", at='end', size=15, bold=True)
     s.arrow(630, 400, 630, 360, GREY, 2)
     s.text(630, 350, t['north'], size=14)
