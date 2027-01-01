@@ -17,7 +17,7 @@ Cửa sổ khép lại.
 
 "Tớ biết dùng cúc làm gì rồi," Alice nói. Cúc to là gà mẹ, cúc nhỏ là gà con.
 
-Ông Pim nói số năm trước. Thế là cô bé định xếp mỗi nhóm năm cái cúc nhỏ. Rồi ông nói số ba. Cô bé bèn lấy ba cái cúc to, cạnh mỗi cái xếp đủ năm cái cúc nhỏ.
+Số đầu tiên Alice nghe được là năm. Thế là cô bé định xếp mỗi nhóm năm cái cúc nhỏ. Số thứ hai là ba. Cô bé bèn lấy ba cái cúc to, cạnh mỗi cái xếp đủ năm cái cúc nhỏ.
 
 ![Alice xếp mấy cô gà mẹ? Mỗi cô có mấy chú gà con?](figs/02-vi.svg)
 
