@@ -19,7 +19,7 @@ TEXT = {
     'vi': dict(
         each='mỗi lượt nhân', start='lúc đầu', want='đơn đặt: 9', one='lượt 1', two='lượt 2', alice='Alice', oliver='Oliver', push='cú đẩy (1, −1)', after='sau 1 lượt', shows='đồng hồ', mirror='gương',
         before='trước', behind='sau căn bậc hai của P', average=['trung bình 1, 1 và 0', 'trung bình 5, 5 và 4'],
-        road=[('Đơn đặt hàng', 'P, trong hai lượt'), ('Số trên các thanh', '9 và 1'), ('Căn trên mỗi thanh', '3 hoặc −3, 1 hoặc −1'), ('Bốn cỗ máy', 'cái nào cũng đúng'), ('Không quay ngược', 'chỉ có số từ 0 trở lên'), ('Còn lại một', '3 và 1')],
+        road=[('Đơn đặt hàng', 'P, trong hai lượt'), ('Số trên các thanh', '9 và 1'), ('Căn trên mỗi thanh', '3 hoặc −3, 1 hoặc −1'), ('Bốn cỗ máy', 'cái nào cũng đúng'), ('Không đẩy lùi', 'chỉ có số từ 0 trở lên'), ('Còn lại một', '3 và 1')],
         titles=['Hai thước từ 0 đến 21. Các bước nhảy với 4,5 dừng ở 20,25, các bước nhảy với 3 dừng ở 9',
                 'Mặt phẳng có hai đường gấp khúc từ (1, 0) đến (5, 4), một đường qua (2, 1), một đường qua (1, 2)',
                 'Hai hình vẽ cú đẩy (1, −1). Bên trái câu trả lời là chính mũi tên ấy, bên phải là mũi tên ngược lại',
@@ -103,6 +103,7 @@ def mirrors(t, num):
         s.arrow(*m, a[0] + 9 * ux, a[1] + 9 * uy, GREY, 2)
         s.dot(*a, BLUE, 7)
         s.dot(*b, ORANGE, 7)
+        s.ring(x, y, 6, 6, INK, 2.5, '')
         s.text(x, 226, f"{t['mirror']}: {num(round(degrees(half)))}°", size=15)
     return s
 
@@ -115,6 +116,11 @@ def clouds(t, num):
         y, u = 176, 25
         s.line(x - 130 if x < 300 else x - 190, y, x + 130 if x < 300 else x + 200, y, GREY, 1)
         s.line(x, y - 168, x, y + 168, GREY, 1)
+        for k in (-3, 3):
+            s.line(x + u * k, y - 4, x + u * k, y + 4, GREY, 1.5)
+            s.line(x - 4, y - u * k, x + 4, y - u * k, GREY, 1.5)
+            s.text(x + u * k, y + 22, num(k), GREY, size=14)
+            s.text(x - 10, y - u * k + 5, num(k), GREY, 'end', 14)
         for v in cloud:
             a, b = run(m, v)
             if abs(a) < 7.2 and abs(b) < 6.5:

@@ -47,6 +47,8 @@ if __name__ == '__main__':
     one = [[1, 0], [0, 1]]
     assert [run(P, v) for v in RODS] == [(9, 9), (1, -1)]
     assert times(HALF, HALF) == [[F(41, 4), 10], [10, F(41, 4)]] and F(9, 2) ** 2 == F(81, 4) and run(HALF, (1, 1)) == (F(9, 2), F(9, 2))
+    assert run(HALF, (1, -1)) == (F(1, 2), F(-1, 2)) and averages([run(OLIVER, g) for g in GRAINS]) == P
+    assert all(averages([run(m, g) for g in GRAINS]) == P for m in ROOTS.values())
     assert times(ALICE, ALICE) == times(OLIVER, OLIVER) == P
     assert run(ALICE, (1, 0)) == (2, 1) and run(OLIVER, (1, 0)) == (1, 2) and run(ALICE, (2, 1)) == run(OLIVER, (1, 2)) == (5, 4)
     assert ROOTS[3, 1] == ALICE and ROOTS[3, -1] == OLIVER and ROOTS[-3, 1] == [[-1, -2], [-2, -1]] and ROOTS[-3, -1] == [[-2, -1], [-1, -2]]
