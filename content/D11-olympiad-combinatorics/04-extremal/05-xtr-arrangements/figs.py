@@ -5,13 +5,13 @@ from sums import RED, crossings, length
 
 CLAY = '#c0392b'
 TEXT = {
-    'en': dict(step='1 step', turn='exchange', steps='steps', old='the old strings', new='the new strings', metre='m', kilo='kg', total='sum', first='one way', second='the other way', each='2 + 2 = 4', far='3 + 1 = 4',
+    'en': dict(step='1 step', turn='exchange', steps='steps', old='the old strings', new='the new strings', walk='the ants', cut='a crossing', fresh='just exchanged', metre='m', kilo='kg', total='sum', first='one way', second='the other way', each='2 + 2 = 4', far='3 + 1 = 4',
                road=[('Choose a measure', 'here the length of the string'), ('Take the best one', 'there is one among finitely many'), ('Suppose it has a fault', 'two strings cross'), ('Exchange', 'it becomes better, and this cannot be')],
                titles=['A wall with three red and three blue hooks. Strings go from 1 to A, from 2 to B and from 3 to C', 'Three walls one after the other. The first two have one crossing each, the third has none',
                        'Strings from R to P and from S to Q cross at X. Dashed strings go from R to Q and from S to P', 'Three pegs one above the other. The coils of 3 and of 1 kilogram change places',
                        'Two lines with the hooks at 0, 1, 2 and 3, and the strings drawn a little beside the line', 'Four boxes: choose a measure, take the best one, suppose it has a fault, exchange']),
-    'vi': dict(step='1 bước', turn='đổi', steps='bước', old='hai dây cũ', new='hai dây mới', metre='m', kilo='kg', total='tổng', first='cách thứ nhất', second='cách thứ hai', each='2 + 2 = 4', far='3 + 1 = 4',
-               road=[('Chọn một đại lượng', 'ở đây là tổng độ dài dây'), ('Lấy cách tốt nhất', 'có, vì chỉ có hữu hạn cách'), ('Giả sử nó còn lỗi', 'hai dây cắt nhau'), ('Đổi chỗ', 'nó tốt hơn nữa, mà điều này không thể')],
+    'vi': dict(step='1 bước', turn='đổi', steps='bước', old='hai dây cũ', new='hai dây mới', walk='hai con kiến', cut='chỗ cắt nhau', fresh='vừa đổi xong', metre='m', kilo='kg', total='tổng', first='cách thứ nhất', second='cách thứ hai', each='2 + 2 = 4', far='3 + 1 = 4',
+               road=[('Chọn một đại lượng', 'ở đây là tổng độ dài dây'), ('Lấy cách tốt nhất', 'có, vì chỉ có hữu hạn cách'), ('Giả sử nó còn lỗi', 'hai dây cắt nhau'), ('Đổi chỗ', 'lại tốt hơn nữa, vô lý')],
                titles=['Bức tường có ba móc đỏ và ba móc xanh. Dây nối 1 với A, 2 với B và 3 với C', 'Ba bức tường nối tiếp nhau. Hai bức đầu mỗi bức có một chỗ cắt, bức thứ ba không có',
                        'Dây từ R đến P và dây từ S đến Q cắt nhau tại X. Hai dây nét đứt nối R với Q và S với P', 'Ba cái chốt ở ba độ cao. Cuộn 3 kilôgam và cuộn 1 kilôgam đổi chỗ cho nhau',
                        'Hai đường thẳng có móc ở 0, 1, 2 và 3, dây được vẽ lệch ra một chút', 'Bốn chiếc hộp: chọn một đại lượng, lấy cách tốt nhất, giả sử nó còn lỗi, đổi chỗ']),
@@ -57,14 +57,18 @@ def first_way(t, num):
 
 
 def repairs(t, num):
-    s = Sheet(700, 215)
-    for k, (way, fixed) in enumerate((('ABC', ()), ('ACB', (2, 3)), ('BCA', (1, 3)))):
-        x = 19 + 250 * k
-        wall(s, x, 162, 18, way, fixed)
-        s.text(x + 81, 184, f"{num(length(way, RED, HOOKS), 1)} {t['steps']}", bold=True)
-        if k:
-            s.arrow(x - 62, 95, x - 26, 95, INK, 2.5)
-            s.text(x - 44, 82, t['turn'], size=14)
+    s = Sheet(700, 470)
+    for x, y, way, fixed in ((30, 214, 'ABC', ()), (410, 214, 'ACB', (2, 3)), (410, 452, 'BCA', (1, 3))):
+        wall(s, x, y, 29, way, fixed)
+        s.text(x + 130, y - 4, f"{num(length(way, RED, HOOKS), 1)} {t['steps']}", bold=True)
+    s.arrow(314, 104, 386, 104, INK, 2.5)
+    s.text(350, 92, t['turn'], size=15)
+    s.arrow(640, 194, 640, 244, INK, 2.5)
+    s.text(630, 228, t['turn'], size=15, at='end')
+    s.ring(60, 330, 11, 11, INK, width=2, dash='')
+    s.text(90, 336, t['cut'], at='start')
+    s.line(40, 372, 80, 372, ORANGE, 3.5)
+    s.text(90, 378, t['fresh'], at='start')
     return s
 
 
@@ -84,7 +88,7 @@ def ants(t, num):
         s.text(cx + dx, cy + 6, name, bold=True, size=18)
     s.dot(*x, INK, 5)
     s.text(x[0] + 30, x[1] + 6, 'X', bold=True, size=18)
-    for left, colour, dash, words in ((200, GREY, '', t['old']), (400, BLUE, '9 6', t['new'])):
+    for left, colour, dash, words in ((70, GREY, '', t['old']), (290, BLUE, '9 6', t['new']), (510, ORANGE, '', t['walk'])):
         s.line(left, 302, left + 40, 302, colour, 3.5, dash)
         s.text(left + 50, 307, words, at='start', size=15)
     return s
