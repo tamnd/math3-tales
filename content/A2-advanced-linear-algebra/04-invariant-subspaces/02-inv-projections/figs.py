@@ -11,27 +11,29 @@ TEXT = {
         before='rods (1, 0) and (0, 1)', after='rods (1, 0) and (2, 1)', arrives='arrives at', slant='aslant', right='at a right angle', far='from the lamp: 2', near='from the lamp: 0',
         place='the place', total='the sum', onwall='along the wall', onrail='along the rail',
         road=[('P² = P', 'the second time: nothing'), ('Image', 'the wall'), ('Kernel', 'the rails'), ('Direct sum', 'image ⊕ kernel'),
-              ('Right angle?', 'only if Pᵀ = P'), ('Many parts', 'one machine for each')],
+              ('Many parts', 'one machine for each')],
+        aside=('Right angle?', 'only if Pᵀ = P'),
         titles=['A floor in front of a wall: bucket, chair and broom slide aslant to the wall, and a cat sits there already',
                 'A parallelogram: the arrow to the chair (3, 2) is the sum of (−1, 0) along the wall and (4, 2) along the rail',
                 'Two plates of one machine: rows 1 −2 and 0 0 with the usual rods, rows 1 0 and 0 0 with the rods (1, 0) and (2, 1)',
                 'A trunk at (2, 2) and four arrows from it to the wall, to −2, 0, 2 and 4',
                 'Two floors: on slanted rails the broom goes from (0, 1) to (−2, 0), at a right angle it goes to (0, 0)',
                 'The place (2, 3, 5) goes to three machines; they keep (−1, 0, 0), (−2, −2, 0) and (5, 5, 5), and the sum is (2, 3, 5)',
-                'Six boxes: P² = P, image, kernel, direct sum, right angle, many parts']),
+                'P² = P, image, kernel, direct sum, many parts; and beside this way the question of the right angle']),
     'vi': dict(
-        sep='; ', wall='bức tường', bucket='xô', chair='ghế', broom='chổi', cat='Euclid', trunk='rương', keeps='P giữ lại', takes='P lấy đi', rails='ray theo',
+        sep='; ', wall='bức tường', bucket='xô', chair='ghế', broom='chổi', cat='Euclid', trunk='rương', keeps='P giữ lại', takes='phần đẩy mất', rails='ray theo',
         before='hai thanh (1; 0) và (0; 1)', after='hai thanh (1; 0) và (2; 1)', arrives='về tới', slant='ray chéo', right='ray vuông góc', far='cách đèn: 2', near='cách đèn: 0',
         place='chỗ ban đầu', total='tổng', onwall='dọc theo tường', onrail='dọc theo ray',
         road=[('P² = P', 'lần hai: không đổi gì'), ('Ảnh', 'bức tường'), ('Hạt nhân', 'các đường ray'), ('Tổng trực tiếp', 'ảnh ⊕ hạt nhân'),
-              ('Góc vuông?', 'chỉ khi Pᵀ = P'), ('Nhiều phần', 'mỗi phần một máy')],
+              ('Nhiều phần', 'mỗi phần một máy')],
+        aside=('Góc vuông?', 'chỉ khi Pᵀ = P'),
         titles=['Mặt sàn trước một bức tường: xô, ghế và chổi trượt chéo về tường, còn con mèo thì ngồi sẵn ở đó',
                 'Hình bình hành: mũi tên tới cái ghế (3; 2) là tổng của (−1; 0) dọc theo tường và (4; 2) dọc theo đường ray',
                 'Hai tấm biển của cùng một cái máy: hai hàng 1 −2 và 0 0 với bộ thanh quen thuộc, hai hàng 1 0 và 0 0 với bộ thanh (1; 0) và (2; 1)',
                 'Cái rương ở (2; 2) và bốn mũi tên từ rương về tường, tới −2, 0, 2 và 4',
                 'Hai mặt sàn: trên đường ray chéo chổi đi từ (0; 1) tới (−2; 0), trên đường ray vuông góc chổi đi tới (0; 0)',
                 'Chỗ (2; 3; 5) đi vào ba cái máy; chúng giữ (−1; 0; 0), (−2; −2; 0) và (5; 5; 5), cộng lại được (2; 3; 5)',
-                'Sáu ô: P² = P, ảnh, hạt nhân, tổng trực tiếp, góc vuông, nhiều phần']),
+                'P² = P, ảnh, hạt nhân, tổng trực tiếp, nhiều phần; và bên cạnh đường ấy là câu hỏi về góc vuông']),
 }
 
 
@@ -103,7 +105,7 @@ def splitting(t, num):
 
 
 def two_plates(t, num):
-    s = Sheet(700, 250)
+    s = Sheet(700, 262)
     assert P == ((1, -2), (0, 0))
     for x, rows, words, tops in ((110, P, t['before'], (name(t, (1, 0)), name(t, (0, 1)))), (430, ((1, 0), (0, 0)), t['after'], (name(t, (1, 0)), name(t, (2, 1))))):
         s.text(x + 80, 30, words, bold=True)
@@ -112,10 +114,10 @@ def two_plates(t, num):
         for j, word in enumerate(tops):
             s.text(x + 40 + 80 * j, 78, word, size=15)
     s.arrow(300, 148, 396, 148, INK, 2.5)
-    s.text(470, 232, t['onwall'], size=14)
-    s.text(570, 232, t['onrail'], size=14, at='start')
-    s.line(470, 218, 470, 208, GREY, 1.5)
-    s.line(555, 208, 590, 218, GREY, 1.5)
+    s.text(470, 246, t['onwall'], size=14)
+    s.text(570, 246, t['onrail'], size=14, at='start')
+    s.line(470, 231, 470, 211, GREY, 1.5)
+    s.line(555, 211, 590, 231, GREY, 1.5)
     return s
 
 
@@ -125,7 +127,7 @@ def directions(t, num):
     for rail, colour, dash in zip(RAILS, (ORANGE, BLUE, GREEN, INK), ('', '', '8 5', '3 4'), strict=True):
         end = tidy(TRUNK, rail)
         s.arrow(*p(*TRUNK), *p(*end), colour, 3, dash, head=13)
-        where = {2: (12, 'start', .5), -2: (-14, 'end', .62), 0: (-12, 'end', .38), 4: (12, 'start', .5)}[end[0]]
+        where = {2: (12, 'start', .42), -2: (-26, 'end', .62), 0: (-22, 'end', .38), 4: (24, 'start', .5)}[end[0]]
         k = where[2]
         x, y = p(TRUNK[0] * k + end[0] * (1 - k), TRUNK[1] * k)
         s.text(x + where[0], y + 5, name(t, rail), at=where[1], bold=True)
@@ -170,6 +172,10 @@ def family(t, num):
 def road(t, num):
     s = Sheet(700, 215)
     s.road(t['road'])
+    s.rect(12, 132, 196, 68, 'none', GREY, r=9)  # a question of its own, beside the way
+    s.text(110, 161, t['aside'][0], bold=True)
+    s.text(110, 183, t['aside'][1], size=14)
+    s.arrow(110, 86, 110, 128, GREY, 2, '5 5')
     return s
 
 
