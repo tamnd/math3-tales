@@ -123,7 +123,8 @@ def stars(s, low, n=30):
     for i in range(n):
         row, column = divmod(i, columns)
         a, b = (i * 37 + 11 * row * row) % 53 / 53, (i * 29 + 17 * column) % 47 / 47
-        s.dot(round(s.w / columns * (column + .12 + .76 * a), 1), round(low * columns / n * (row + .12 + .76 * b), 1), '#fdf3d0', (1.5, 2.1, 1.8, 2.7)[(i * 7 + row) % 4])
+        x, y = s.w / columns * (column + .12 + .76 * a), low * columns / n * (row + .12 + .76 * b)
+        s.dot(round(x, 1), round(y, 1), '#fdf3d0', (1.5, 2.1, 1.8, 2.7)[(i * 7 + row) % 4])
 
 
 def open_tin(x, y, k=1.0):
@@ -183,7 +184,9 @@ def bag(x, y, k=1.0, note=None, shut=False):
         g += (f'<path d="M{128 * i - 56} -94 Q{128 * i} -78 {128 * i + 56} -94 V-25 Q{128 * i + 56} -16 {128 * i + 47} -16 '
               f'H{128 * i - 47} Q{128 * i - 56} -16 {128 * i - 56} -25 Z" fill="#c98f5e" stroke="#5b3a1e" stroke-width="2.4"/>')
     if shut:
-        g += ('<path d="M-204 -196 Q-204 -210 -190 -210 H190 Q204 -210 204 -196 V-60 Q204 -36 180 -36 H-180 Q-204 -36 -204 -60 Z" fill="#b57f52" stroke="#5b3a1e" stroke-width="3"/>'
+        g += ('<path d="M-204 -196 Q-204 -210 -190 -210 H190 Q204 -210 204 -196 V-60 Q204 -36 180 -36 H-180 Q-204 -36 -204 -60 Z" '
+              'fill="#b57f52" stroke="#5b3a1e" stroke-width="3"/>'
               '<path d="M-190 -64 Q-190 -50 -176 -50 H176 Q190 -50 190 -64" fill="none" stroke="#e0b98c" stroke-width="2.4" stroke-dasharray="9 7"/>'
-              '<rect x="-26" y="-64" width="52" height="46" rx="7" fill="#d9a41c" stroke="#5b3a1e" stroke-width="3"/><path d="M-8 -42 H8" stroke="#5b3a1e" stroke-width="5"/>')
+              '<rect x="-26" y="-64" width="52" height="46" rx="7" fill="#d9a41c" stroke="#5b3a1e" stroke-width="3"/>'
+              '<path d="M-8 -42 H8" stroke="#5b3a1e" stroke-width="5"/>')
     return _at(x, y, k, g)
