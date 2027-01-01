@@ -173,7 +173,13 @@
 % The second \nopagebreak comes after the colour, because TeX may end a page after a change of the colour.
 \newenvironment{talesource}{\par\nopagebreak\begingroup\footnotesize\color{soft}\raggedright\setlength{\parskip}{2pt}\nopagebreak}{\par\endgroup\addvspace{13pt}}
 \newtcolorbox{talesofar}{blanker,breakable,borderline west={2pt}{0pt}{rule},left=10pt,before skip=8pt,after skip=14pt,fontupper=\small\color{soft}}
-\newtcolorbox{taleplay}{colback=paper,colframe=rule,boxrule=0.6pt,arc=5pt,left=8pt,right=8pt,top=8pt,bottom=8pt,before skip=12pt,after skip=12pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\raggedright},parbox=false}
+% Only a play that is higher than a page is cut: the box is measured first.
+\tcbset{taleplay/.style={enhanced,colback=paper,colframe=rule,boxrule=0.6pt,arc=5pt,left=8pt,right=8pt,top=8pt,bottom=8pt,before skip=12pt,after skip=12pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlength{\intextsep}{0pt}\captionsetup{font={small,color=soft}}\raggedright},parbox=false}}
+\newsavebox\taleplaybox
+\NewDocumentEnvironment{taleplay}{+b}{%
+  \par\sbox\taleplaybox{\begin{minipage}{\linewidth}\begin{tcolorbox}[taleplay,before skip=0pt,after skip=0pt]#1\end{tcolorbox}\end{minipage}}%
+  \ifdim\dimexpr\ht\taleplaybox+\dp\taleplaybox>\textheight\begin{tcolorbox}[taleplay,breakable]#1\end{tcolorbox}%
+  \else\begin{tcolorbox}[taleplay]#1\end{tcolorbox}\fi}{}
 \newtcolorbox{talecard}{colback=paper,colframe=rule,boxrule=0.5pt,arc=1pt,left=10pt,right=10pt,top=9pt,bottom=7pt,before skip=10pt,after skip=10pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
 \newtcolorbox{talelinks}{colback=white,colframe=rule,boxrule=0.5pt,arc=4pt,left=9pt,right=9pt,top=7pt,bottom=7pt,before skip=14pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
 % program text is never cut by the end of a page

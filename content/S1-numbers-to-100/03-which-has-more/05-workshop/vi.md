@@ -62,14 +62,6 @@ Em cho đồ chơi đua với nhau đi. Kê một cuốn sách to lên gối cho
 
 ![Chiếc ô tô này về thứ mấy?](figs/03-vi.svg)
 
-### Dành cho người lớn
-
-**Một buổi chơi.** Mỗi tối chỉ cần chọn một trong ba trò, hoặc hai, ba câu đố. Với tấm ván, hãy bắt đầu bằng chồng thấp, chẳng hạn 3 và 1. Muốn dựng 9 và 9 thì cần mười tám khối gỗ.
-
-**Khi bé nhầm.** Có thể bé nhìn vào chỗ hai tấm ván chụm lại rồi bảo bên ấy nhiều hơn. Đừng nói ngay bên nào đúng. Để bé lấy ngón tay đi dọc hai tấm ván rồi hỏi: "Chỗ nào hai tấm ván xa nhau?" Còn với thẻ, với mũ, với đống đồ thì cách gỡ vẫn là một: xếp thành từng đôi.
-
-**Ai làm gì.** Người lớn cắt thẻ và giữ hai chồng cao lúc bắc ván. Bé vẽ chấm tròn, đoán trước rồi thả ô tô.
-
 ## Câu đố
 
 **1.** Bạn vịt nào cũng muốn có mũ. Có đủ mũ không?
@@ -93,6 +85,14 @@ Em cho đồ chơi đua với nhau đi. Kê một cuốn sách to lên gối cho
 **6.** Một chồng thùng của Oliver đổ mất rồi. Chồng ấy cao hơn chồng bốn chiếc, mà thấp hơn chồng tám chiếc. Chồng ấy có mấy chiếc thùng? Có nhiều câu trả lời đúng đấy.
 
 **7.** Người ta mang hết thùng đi rồi. Bên trái có 0 chiếc thùng, bên phải cũng có 0 chiếc, tấm ván trên nằm ngay lên tấm ván dưới. Oliver viết dấu gì lên bảng?
+
+## Dành cho người lớn
+
+**Một buổi chơi.** Mỗi tối chỉ cần chọn một trong ba trò, hoặc hai, ba câu đố. Với tấm ván, hãy bắt đầu bằng chồng thấp, chẳng hạn 3 và 1. Muốn dựng 9 và 9 thì cần mười tám khối gỗ.
+
+**Khi bé nhầm.** Có thể bé nhìn vào chỗ hai tấm ván chụm lại rồi bảo bên ấy nhiều hơn. Đừng nói ngay bên nào đúng. Để bé lấy ngón tay đi dọc hai tấm ván rồi hỏi: "Chỗ nào hai tấm ván xa nhau?" Còn với thẻ, với mũ, với đống đồ thì cách gỡ vẫn là một: xếp thành từng đôi.
+
+**Ai làm gì.** Người lớn cắt thẻ và giữ hai chồng cao lúc bắc ván. Bé vẽ chấm tròn, đoán trước rồi thả ô tô.
 
 ## Sổ tay của cả chương
 
