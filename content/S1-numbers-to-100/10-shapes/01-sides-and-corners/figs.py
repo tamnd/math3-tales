@@ -8,7 +8,28 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
 from landing import INK, guest, rope
-from loft import BLUE, GREEN, RED, SAIL, SHOW, WHITE, YELLOW, cap, cloth, corner_angles, finger, oliver, oliver_bent, ring, room, sail, sand, shadow, table, turned, walk
+from loft import (
+    BLUE,
+    GREEN,
+    RED,
+    SAIL,
+    SHOW,
+    WHITE,
+    YELLOW,
+    cap,
+    cloth,
+    corner_angles,
+    finger,
+    oliver,
+    oliver_bent,
+    ring,
+    room,
+    sail,
+    sand,
+    table,
+    turned,
+    walk,
+)
 from sheet import Sheet, both
 
 HANGS = [37, 96, 158, 214]                                                          # the four other ways to hang the sail, in degrees

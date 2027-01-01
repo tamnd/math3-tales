@@ -5,7 +5,31 @@ from math import cos, pi, sin
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from landing import INK
-from loft import BLUE, GREEN, RED, SAIL, SHOW, WHITE, YELLOW, ball, can, cloth, cone, corner_angles, cube, dent, print_circle, print_dot, print_square, print_stripe, ring, sail, sand, side_lengths, turned
+from loft import (
+    BLUE,
+    GREEN,
+    RED,
+    SAIL,
+    SHOW,
+    WHITE,
+    YELLOW,
+    ball,
+    can,
+    cloth,
+    cone,
+    corner_angles,
+    cube,
+    dent,
+    print_circle,
+    print_dot,
+    print_square,
+    print_stripe,
+    ring,
+    sail,
+    sand,
+    side_lengths,
+    turned,
+)
 from sheet import Sheet, both
 
 # The play: what each of the four things leaves when it stands up, lies down and rolls. The letters are those of the picture.

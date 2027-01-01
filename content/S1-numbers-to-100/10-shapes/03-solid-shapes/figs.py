@@ -8,7 +8,27 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
 from landing import INK, guest
-from loft import RED, SHOW, ball, can, can_lying, cat_asleep, cone, cube, dent, oliver, paws, print_circle, print_dot, print_square, print_stripe, rake, room, round_path, sand, shadow
+from loft import (
+    SHOW,
+    ball,
+    can,
+    can_lying,
+    cat_asleep,
+    cone,
+    cube,
+    dent,
+    oliver,
+    paws,
+    print_circle,
+    print_dot,
+    print_square,
+    print_stripe,
+    rake,
+    room,
+    round_path,
+    sand,
+    shadow,
+)
 from sheet import Sheet, both
 
 CRATE, FOOT, LONG, CONE = 70, 32, 84, 1.36                                          # the side of the crate, the round foot and the length of the can, the size of the cone

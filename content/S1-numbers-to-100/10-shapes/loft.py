@@ -1,3 +1,5 @@
+# ruff: noqa: E501
+# Drawings have long lines. The style file allows this for figs.py and for figs/*.py, and this shared module is the same kind of file.
 """The things of chapter 10: the sail loft, the striped sail, pieces of cloth, the corner of a page, prints in the sand and the four solids.
 
 A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet.
@@ -177,7 +179,7 @@ def oliver_bent(x, y, k=1.0):
     g += '<path d="M4 -66 Q-34 -84 -40 -44" fill="none" stroke="#2f6f8f" stroke-width="25"/>'
     g += '<path d="M-16 -87 Q-14 -74 -20 -64 M-31 -80 Q-26 -68 -32 -59 M-47 -66 Q-38 -60 -30 -52" fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".75"/>'
     g += '<path d="M8 -64 L-4 -3 h-8" fill="none" stroke="#4a4a55" stroke-width="11"/><circle cx="8" cy="-64" r="12" fill="#4a4a55"/>'
-    g += f'<path d="M-38 -50 L-8 -30" stroke="#fbf1dc" stroke-width="10"/><path d="M-38 -50 L-8 -30" stroke="#2f6f8f" stroke-width="7"/><circle cx="-6" cy="-29" r="4.6" fill="#f0cba8"/>'
+    g += '<path d="M-38 -50 L-8 -30" stroke="#fbf1dc" stroke-width="10"/><path d="M-38 -50 L-8 -30" stroke="#2f6f8f" stroke-width="7"/><circle cx="-6" cy="-29" r="4.6" fill="#f0cba8"/>'
     g += f'<g transform="translate(-42 -25) scale(1 -1)"><circle r="15.5" fill="#f0cba8"/><path d="M-16.5 3 C-20 -20 12 -26 15.5 -4 C6 -3 -2 -8 -6 -9 C-8 -3 -11 2 -16.5 3 Z" fill="#8a5a2b"/><circle cx="4" cy="-1" r="1.8" fill="{INK}"/><circle cx="11" cy="-1" r="1.8" fill="{INK}"/><path d="M4 6 q4 3.5 7 0" fill="none" stroke="{INK}" stroke-width="1.5"/></g>'
     return g + '</g>'
 
