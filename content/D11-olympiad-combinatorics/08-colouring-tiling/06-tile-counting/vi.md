@@ -13,7 +13,7 @@ Hôm ấy là mồng một tháng Năm. Mùa lạnh, hành lang trải thảm v�
 
 ## Mỗi sáng một kiểu mới
 
-Hành lang có ba hàng, mỗi hàng tám ô, tất cả là $24$ ô. Mỗi tấm ván phủ hai ô có chung một cạnh, nên cần mười hai tấm. Tấm nào cũng có thể nằm dọc hành lang hoặc nằm ngang. Mỗi cách lát kín hành lang ta gọi là một **kiểu lát**. Chỉ cần một tấm ván nằm ở chỗ khác thì đã là hai kiểu khác nhau. Một kiểu lát và hình soi gương của nó tính là hai, vì người khách bước trên đó vẫn thấy khác.
+Hành lang có ba hàng, mỗi hàng tám ô, tất cả là $24$ ô. Mỗi tấm ván phủ hai ô có chung một cạnh, nên cần mười hai tấm. Tấm nào cũng có thể nằm dọc hành lang hoặc nằm ngang. Dọc là theo chiều dài hành lang, trên hình là từ trái sang phải. Ngang là chắn ngang lối đi, trên hình là dựng đứng. Mỗi cách lát kín hành lang ta gọi là một **kiểu lát**. Chỉ cần một tấm ván nằm ở chỗ khác thì đã là hai kiểu khác nhau. Một kiểu lát và hình soi gương của nó tính là hai, vì người khách bước trên đó vẫn thấy khác.
 
 Không kiểu nào được dùng hai lần. Liệu có đủ kiểu cho đến ngày trải thảm không?
 
@@ -33,11 +33,15 @@ Hai bạn đặt các hình vẽ cạnh nhau. Chín hình tìm được bạn si
 
 ![Hình 2. Tất cả mười một kiểu lát của hành lang dài bốn ô. Ở hai kiểu có khung đậm, ván nằm vắt qua vạch giữa.](figs/02-vi.svg)
 
-Oliver đã đếm đúng thứ mà cậu đếm: tất cả các kiểu không có tấm ván nào vắt qua vạch. Nhưng có ai cấm ván nằm ở đó đâu.
+Chín kiểu của Oliver đều đúng, nhưng đó chỉ là những kiểu không có tấm ván nào vắt qua vạch. Cậu đã bỏ sót các kiểu còn lại, mà có ai cấm chúng đâu.
 
-Liệu loại này có nhiều hơn hai kiểu không? Bên trái vạch có $6$ ô. Những tấm nằm trọn bên trái phủ một số chẵn ô trong đó. Vậy số tấm vắt qua vạch là số chẵn, mà chỉ có ba hàng, nên không tấm nào hoặc đúng hai tấm. Nếu hai tấm vắt qua ở hàng $1$ và hàng $3$ thì ô nằm giữa chúng trong cột thứ hai chỉ còn chung ván được với ô bên trái, và cột thứ nhất còn lại hai ô lẻ loi. Bên phải cũng vậy. Nếu hai tấm vắt qua ở hàng $1$ và $2$, hoặc ở hàng $2$ và $3$, thì phần còn lại ở mỗi bên chỉ có đúng một cách lát.
+Liệu loại này có nhiều hơn hai kiểu không? Bên trái vạch có $6$ ô. Những tấm nằm trọn bên trái phủ một số chẵn ô trong đó. Vậy số tấm vắt qua vạch là số chẵn, mà chỉ có ba hàng, nên không tấm nào hoặc đúng hai tấm. Với hai tấm thì có ba cách chọn hàng, và Hình 3 vẽ cả ba.
 
 ![Hình 3. Hai tấm ván vắt qua vạch giữa. Ở hàng 1 và 2 hoặc hàng 2 và 3 thì được, ở hàng 1 và 3 thì không.](figs/03-vi.svg)
+
+Ở hàng $1$ và $2$, hoặc ở hàng $2$ và $3$, phần còn lại ở mỗi bên có đúng một cách lát.
+
+Ở hàng $1$ và $3$ thì hỏng. Hãy nhìn ô nằm giữa hai tấm ván, ngay bên trái vạch. Nó chỉ còn ô bên trái để chung một tấm ván. Đặt tấm ấy vào rồi thì phía trên còn một ô lẻ, phía dưới còn một ô lẻ, mà ván hai ô không vừa một ô. Bên phải vạch cũng vậy.
 
 Vậy có $9+2=11$ kiểu. Bây giờ thì chắc chắn rồi, nhưng vất vả quá, mà hành lang còn dài gấp đôi. Với chiều dài tám ô ta có thể kẻ ba vạch, và ván có thể vắt qua vạch thứ nhất, thứ hai, thứ ba, hoặc vài vạch cùng lúc. Oliver bắt đầu liệt kê các trường hợp ấy, rồi đặt bút chì xuống.
 
@@ -45,16 +49,16 @@ Vậy có $9+2=11$ kiểu. Bây giờ thì chắc chắn rồi, nhưng vất v�
 **Chín và hai**
 
 | Nửa đầu ba kiểu, rõ ràng,
-| Nửa sau ba kiểu, vội vàng nhân ngay.
-| Chín rồi, còn sót hai này:
-| Ván nằm vắt vạch, hai tay hai bờ.
-| Vạch do ta kẻ, vu vơ,
-| Gỗ không trông thấy, bao giờ biết kiêng.
+| Nửa sau ba kiểu, vội vàng nhân nhau.
+| Chín rồi, còn sót ở đâu?
+| Ở hai kiểu ván bắc cầu hai bên.
+| Vạch là ta vẽ thêm lên,
+| Gỗ đâu nhìn thấy mà nên phải chừa.
 :::
 
 ## Chỉ nhìn cái mép
 
-Thầy dạy nhảy lát sàn từ trái sang phải, vì thầy phải quỳ trên phần đã xong. Thầy cũng chẳng nhìn vạch giữa nào. Thầy nhìn vào chỗ mặt sàn dừng lại và cái hố bắt đầu.
+Thầy dạy nhảy lát sàn từ trái sang phải, vì thầy phải quỳ trên phần đã xong. Thầy chẳng để ý đến vạch giữa nào cả. Thầy nhìn vào chỗ mặt sàn dừng lại và cái hố bắt đầu.
 
 Vậy ta hãy hỏi như thầy. Lúc đầu, hố có **mép nguyên**: trong cột đầu tiên của nó, cả ba ô đều hở. Cột này lấp kín được bằng những cách nào?
 
@@ -62,7 +66,7 @@ Cột có ba ô. Hoặc không tấm nào nằm ngang trong cột, khi ấy cả
 
 ![Hình 4. Ba cách bắt đầu ở mép nguyên, và phần còn lại của hố.](figs/04-vi.svg)
 
-Sau ba tấm nằm dọc, hai cột đã xong và mép lại nguyên như cũ. Ở hai cách kia thì có chuyện mới. Một cột đã xong, và trong cột kế tiếp có một ô ở góc đã được phủ. Ta gọi đó là **mép khuyết**: trong cột đầu tiên của hố có hai ô cạnh nhau còn hở, ô thứ ba ở trên cùng hoặc dưới cùng thì đã được phủ.
+Sau ba tấm nằm dọc, hai cột đã xong và mép lại nguyên như cũ. Hai cách kia thì khác. Một cột đã xong, và trong cột kế tiếp có một ô ở góc đã được phủ. Ta gọi đó là **mép khuyết**: trong cột đầu tiên của hố có hai ô cạnh nhau còn hở, ô thứ ba ở trên cùng hoặc dưới cùng thì đã được phủ.
 
 Từ đó lát tiếp thế nào? Hai ô hở có thể do một tấm nằm ngang phủ. Thế là xong cột ấy và mép lại nguyên. Hoặc mỗi ô nhận một tấm nằm dọc. Khi đó hãy nhìn sang cột kế tiếp. Hai ô của cột này ở hai hàng ấy đã được phủ, ô thứ ba đứng một mình. Bên trái nó, cũng như ngay trên hoặc ngay dưới nó, mọi ô đều đã có ván, nên tấm ván của nó buộc phải nằm dọc. Bây giờ hai cột đã xong, và mép lại khuyết ở đúng góc cũ.
 
@@ -80,13 +84,13 @@ Không bao giờ có dạng thứ ba. Hành lang dài đến đâu thì thầy d
 
 ## Mười một, bốn mươi mốt, rồi tiếp nữa
 
-Giờ chỉ còn việc cộng. Gọi $f_n$ là số cách lấp kín một cái hố có $n$ cột và mép nguyên, còn $g_n$ là số cách khi mép khuyết. Bảng trên cho ta
+Giờ chỉ còn việc cộng. Gọi $f_n$ là số cách lấp kín một cái hố có $n$ cột và mép nguyên. Ký hiệu này đọc là "f n", chữ $n$ nhỏ chỉ cho biết hố có bao nhiêu cột. Còn $g_n$ là số cách khi mép khuyết. Ở đây cột bị khuyết cũng được tính, nên $n$ ít nhất là $1$. Bảng trên cho ta
 
 $$f_n=f_{n-2}+2g_{n-1},\qquad g_n=f_{n-1}+g_{n-2}.$$
 
 Số $2$ đứng đó vì góc khuyết có thể ở trên hoặc ở dưới. Hai trường hợp là hình soi gương của nhau, nên có số cách bằng nhau.
 
-Ta bắt đầu từ những cái hố nhỏ nhất. Hố không có cột nào thì đã xong, và chỉ có một cách để chẳng làm gì cả, nên $f_0=1$. Mép khuyết với một cột có hai ô hở, vừa một tấm ván, nên $g_1=1$. Nếu số ô hở là số lẻ thì không có cách nào. Với mép nguyên, điều này xảy ra khi chiều dài lẻ. Với mép khuyết, điều này xảy ra khi chiều dài chẵn.
+Ta bắt đầu từ những cái hố nhỏ nhất. Hố không có cột nào thì đã xong, và chỉ có một cách để chẳng làm gì cả, nên $f_0=1$. Mép khuyết với một cột có hai ô hở, vừa một tấm ván, nên $g_1=1$. Nếu số ô hở là số lẻ thì không có cách nào. Với mép nguyên, điều này xảy ra khi chiều dài lẻ. Với mép khuyết, điều này xảy ra khi chiều dài chẵn. Trong bảng có một chỗ để trống, vì không có cột nào thì cũng không có mép khuyết.
 
 | Số cột | Mép nguyên | Mép khuyết |
 |---:|---|---|
@@ -114,15 +118,15 @@ Kiểu lát cuối cùng sẽ nằm đó vào ngày cuối cùng của tháng Ch
 
 ![Hình 7. Từ một nhát cắt ở giữa đến hai dạng của cái mép.](figs/07-vi.svg)
 
-Việc tô màu trả lời câu hỏi một mặt sàn có lát kín được không. Hỏi có bao nhiêu cách lát thì màu không biết nói gì. Ở đây ta nhìn vào mép của phần đã xong, vì mép chỉ có vài dạng, và phần việc còn lại chỉ phụ thuộc vào dạng ấy. Ba hàng thì có hai dạng. Nhiều hàng hơn thì nhiều dạng hơn, nhưng cách làm vẫn thế. Với bàn cờ quen thuộc tám hàng tám cột và những tấm ván hai ô, số kiểu lát là $12\,988\,816$, đủ cho các buổi sáng của hơn $35\,000$ năm.
+Màu có thể cho thấy một mặt sàn không lát kín được. Còn mặt sàn lát kín được thì có bao nhiêu kiểu, màu không đếm nổi. Ở đây ta nhìn vào mép của phần đã xong, vì mép chỉ có vài dạng, và phần việc còn lại chỉ phụ thuộc vào dạng ấy. Ba hàng thì có hai dạng. Nhiều hàng hơn thì nhiều dạng hơn, nhưng cách làm vẫn thế. Với bàn cờ quen thuộc tám hàng tám cột và những tấm ván hai ô, số kiểu lát là $12\,988\,816$, đủ cho các buổi sáng của hơn $35\,000$ năm.
 
 ::: {.verse}
 **Cái mép**
 
-| Chẳng cần nhìn cả sàn,
-| Chỉ nhìn ngay ở mép:
-| Hoặc nguyên như ban đầu,
-| Hoặc một ô đã khép.
+| Chẳng cần nhìn khắp sàn,
+| Nhìn mép thôi là đủ:
+| Hoặc nguyên vẹn ba ô,
+| Hoặc một ô đã phủ.
 |
 | Ba, mười một, rồi tiếp
 | Bốn mươi mốt, tăng nhanh.
@@ -130,7 +134,7 @@ Việc tô màu trả lời câu hỏi một mặt sàn có lát kín được k
 | Gió thu thổi loanh quanh.
 :::
 
-Trên đường về, giáo sư dừng lại bên sàn tập nhỏ cạnh cây đàn dương cầm. Ở đó có hai cây cột sắt đứng ở hai góc đối nhau. Trên bàn cờ, hai góc ấy cùng màu, nên chẳng ai lát kín được phần còn lại bằng ván hai ô. Giả sử cột dời đi được, và có bốn cây, hai cây trên ô đen, hai cây trên ô trắng. Khi ấy có phải lần nào cũng lát kín được sàn không? Phấn, bìa cứng và quân domino đang chờ trong phòng thí nghiệm.
+Trên đường về, giáo sư dừng lại bên sàn tập nhỏ cạnh cây đàn dương cầm. Ở đó có hai cây trụ sắt đứng ở hai góc đối nhau. Trên bàn cờ, hai góc ấy cùng màu, nên chẳng ai lát kín được phần còn lại bằng ván hai ô. Giả sử trụ sắt dời đi được, và có bốn cây, hai cây trên ô đen, hai cây trên ô trắng. Khi ấy có phải lần nào cũng lát kín được sàn không? Phấn, bìa cứng và quân domino đang chờ trong phòng thí nghiệm.
 
 ## Bí mật toán học
 
@@ -140,7 +144,6 @@ Trên đường về, giáo sư dừng lại bên sàn tập nhỏ cạnh cây �
 >
 > **Chỉ một quy tắc.** Từ chiều dài $4$ trở đi, $f_n=4f_{n-2}-f_{n-4}$.
 
-Ký hiệu $f_n$ đọc là "f n". Chữ $n$ nhỏ không phải là thừa số, nó cho biết hố còn bao nhiêu cột.
 
 Quy tắc cuối suy ra từ hai quy tắc kia. Ta có $f_n=f_{n-2}+2g_{n-1}$ và $g_{n-1}=f_{n-2}+g_{n-3}$, ghép lại thành $f_n=3f_{n-2}+2g_{n-3}$. Mà quy tắc đầu, dùng sớm hơn hai cột, nói rằng $2g_{n-3}=f_{n-2}-f_{n-4}$. Thay vào là mép khuyết biến mất. Thử lại rất nhanh: $4\cdot11-3=41$ và $4\cdot41-11=153$.
 

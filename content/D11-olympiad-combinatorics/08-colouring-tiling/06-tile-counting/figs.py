@@ -6,7 +6,7 @@ WOOD, DARK, SEA = '#e6c48f', '#c08a4a', '#d8ebf5'
 TEXT = {
     'en': dict(row='row', hole='3 rows of 8 squares, no floor yet', two='length 2: three patterns', cloak='cloakroom', line='the middle line', yes='works', no='four squares stay open',
                rows=['rows 1 and 2', 'rows 2 and 3', 'rows 1 and 3'], full='full edge', bitten='bitten edge', left='left:', fulls=['three along', 'one across, above', 'one across, below'],
-               bites=['one across', 'two along, and a third'], less=['two columns less', 'one column less'], columns='columns',
+               bites=['one across', 'two along, and a third'], less=['two columns less', 'one column less'], columns='columns', along='along the corridor',
                road=[('Length two', 'three patterns'), ('A cut in the middle', '3 · 3 = 9'), ('Over the line', '9 + 2 = 11'),
                      ('Only the edge', 'full or bitten'), ('Two rules', '3, 11, 41, 153'), ('Five months', '153 mornings')],
                titles=['A corridor of three by eight squares without boards, and the three patterns of a corridor of length two',
@@ -18,7 +18,7 @@ TEXT = {
                        'Six boxes: length two, a cut in the middle, over the line, only the edge, two rules, five months']),
     'vi': dict(row='hàng', hole='3 hàng, mỗi hàng 8 ô, chưa có ván', two='dài 2 ô: ba kiểu lát', cloak='phòng gửi áo', line='vạch giữa', yes='được', no='bốn ô vẫn hở',
                rows=['hàng 1 và 2', 'hàng 2 và 3', 'hàng 1 và 3'], full='mép nguyên', bitten='mép khuyết', left='còn lại:', fulls=['ba tấm dọc', 'một tấm ngang ở trên', 'một tấm ngang ở dưới'],
-               bites=['một tấm ngang', 'hai tấm dọc và tấm thứ ba'], less=['bớt hai cột', 'bớt một cột'], columns='số cột',
+               bites=['một tấm ngang', 'hai tấm dọc và tấm thứ ba'], less=['bớt hai cột', 'bớt một cột'], columns='số cột', along='chiều dọc hành lang',
                road=[('Dài hai ô', 'ba kiểu lát'), ('Nhát cắt ở giữa', '3 · 3 = 9'), ('Vắt qua vạch', '9 + 2 = 11'),
                      ('Chỉ nhìn cái mép', 'nguyên hoặc khuyết'), ('Hai quy tắc', '3, 11, 41, 153'), ('Năm tháng', '153 buổi sáng')],
                titles=['Hành lang ba hàng tám cột chưa có ván, và ba kiểu lát của hành lang dài hai ô',
@@ -120,7 +120,7 @@ def draw(lang, t, num):
     s.save('03', lang, next(titles))
 
     # 4: full edge
-    s, u = Sheet(700, 268), 42
+    s, u = Sheet(700, 306), 42
     opening = (([((r, 1), (r, 2)) for r in (1, 2, 3)], 0), ([((1, 1), (2, 1)), ((3, 1), (3, 2))], 1), ([((2, 1), (3, 1)), ((1, 1), (1, 2))], 1))
     for k, (boards, kind) in enumerate(opening):
         x, y = 22 + 234 * k, 46
@@ -129,10 +129,12 @@ def draw(lang, t, num):
         s.text(x + 2 * u, y + 3 * u + 30, t['left'], size=15)
         s.text(x + 2 * u, y + 3 * u + 52, t['bitten'] if kind else t['full'], size=16, bold=True)
         s.text(x + 2 * u, y + 3 * u + 74, t['less'][kind], size=15)
+    s.text(340, 290, t['along'], at='end', size=15)
+    s.arrow(352, 285, 452, 285, INK, 3)
     s.save('04', lang, next(titles))
 
     # 5: bitten edge
-    s, u = Sheet(700, 276), 46
+    s, u = Sheet(700, 314), 46
     forced = ((1, 2), (1, 3))
     for k, (boards, kind) in enumerate((([((2, 1), (3, 1))], 1), ([((2, 1), (2, 2)), ((3, 1), (3, 2)), forced], 0))):
         x, y = 76 + 320 * k, 46
@@ -141,6 +143,8 @@ def draw(lang, t, num):
         s.text(x + 2.5 * u, y + 3 * u + 30, t['left'], size=15)
         s.text(x + 2.5 * u, y + 3 * u + 52, t['full'] if kind else t['bitten'], size=16, bold=True)
         s.text(x + 2.5 * u, y + 3 * u + 74, t['less'][kind], size=15)
+    s.text(340, 300, t['along'], at='end', size=15)
+    s.arrow(352, 295, 452, 295, INK, 3)
     s.save('05', lang, next(titles))
 
     # 6: the numbers as a road

@@ -13,7 +13,7 @@ It was the first of May. In the cold months a carpet lies in the corridor, becau
 
 ## A new pattern every morning
 
-The corridor has three rows with eight squares each. That makes $24$ squares. A board covers two squares with a common side, so twelve boards are needed. Each of them may lie along the corridor or across it. We call a full covering of the corridor a **pattern**. Two patterns are different as soon as one board lies in another place. A pattern and its mirror image count as two, because a guest who walks over them sees a difference.
+The corridor has three rows with eight squares each. That makes $24$ squares. A board covers two squares with a common side, so twelve boards are needed. Each of them may lie along the corridor or across it. In our pictures a board along the corridor lies from left to right, and a board across stands upright. We call a full covering of the corridor a **pattern**. Two patterns are different as soon as one board lies in another place. A pattern and its mirror image count as two, because a guest who walks over them sees a difference.
 
 No pattern may be used twice. Will there be enough of them until the carpet comes back?
 
@@ -33,11 +33,15 @@ They put the drawings side by side. Nine times there was a twin. Two of Alice's 
 
 ![Figure 2. All eleven patterns of length four. In the two with the thick frame, boards lie over the middle line.](figs/02-en.svg)
 
-Oliver had counted correctly what he had counted: all patterns in which no board lies over the line. But nobody had forbidden the boards to lie there.
+Oliver's nine patterns are right, but they are only those in which no board lies over the line. He had left out the others, and nobody had forbidden them.
 
-Are there perhaps more than two of this kind? To the left of the line there are $6$ squares. The boards that lie wholly on the left cover an even number of them. So an even number of boards goes over the line, and since there are three rows, that is none or two. If they go over it in rows $1$ and $3$, the square between them in the second column has only its left neighbour to share a board with, and then two single squares are left in the first column. On the right it is the same. If they go over it in rows $1$ and $2$, or in rows $2$ and $3$, the rest can be filled in exactly one way on each side.
+Are there perhaps more than two of this kind? To the left of the line there are $6$ squares. The boards that lie wholly on the left cover an even number of them. So an even number of boards goes over the line, and since there are three rows, that is none or two. For two boards there are three choices of rows, and Figure 3 shows them.
 
 ![Figure 3. Two boards over the middle line. In rows 1 and 2 or in rows 2 and 3 it works, in rows 1 and 3 it does not.](figs/03-en.svg)
+
+In rows $1$ and $2$, or in rows $2$ and $3$, the rest can be filled in exactly one way on each side.
+
+In rows $1$ and $3$ it goes wrong. Look at the square between the two boards, just to the left of the line. Only its left neighbour is free to share a board with it. When this board lies there, one single square stays open above it and one below it, and no board fits on a single square. To the right of the line it is the same.
 
 So there are $9+2=11$ patterns. This is certain now, but it was hard work, and the corridor is twice as long. With length eight one could draw three lines, and boards could lie over the first, the second, the third, or over several of them. Oliver began a list of all these cases and then put the pencil down.
 
@@ -57,7 +61,7 @@ So there are $9+2=11$ patterns. This is certain now, but it was hard work, and t
 
 ## Only the edge
 
-The teacher lays his floor from the left to the right, because he kneels on the finished part. He does not look at a middle line either. He looks at the place where the floor ends and the hole begins.
+The teacher lays his floor from the left to the right, because he kneels on the finished part. He knows no middle line. He looks at the place where the floor ends and the hole begins.
 
 So let us ask as he does. At the beginning the hole has a **full edge**: in its first column all three squares are open. How can this column be filled?
 
@@ -83,13 +87,13 @@ A third form never comes. However long the corridor is, the teacher always kneel
 
 ## Eleven, forty-one, and on
 
-Now we only have to add. Let $f_n$ be the number of ways to fill a hole with $n$ columns and a full edge, and $g_n$ the same number for a bitten edge. The table says
+Now we only have to add. Let $f_n$ be the number of ways to fill a hole with $n$ columns and a full edge. One reads it "f n", and the small $n$ only says how many columns the hole has. Let $g_n$ be the same number for a bitten edge. Here the bitten column is counted too, so $n$ is at least $1$. The table says
 
 $$f_n=f_{n-2}+2g_{n-1},\qquad g_n=f_{n-1}+g_{n-2}.$$
 
 The number $2$ stands there because the corner can be bitten at the top or at the bottom. The two cases are mirror images, and so they have the same number of ways.
 
-We begin with the smallest holes. A hole with no columns is finished, and there is one way to do nothing, so $f_0=1$. A bitten edge with one column has two open squares, and one board fits, so $g_1=1$. If the number of open squares is odd, there is no way at all. This happens at a full edge for each odd length, and at a bitten edge for each even one.
+We begin with the smallest holes. A hole with no columns is finished, and there is one way to do nothing, so $f_0=1$. A bitten edge with one column has two open squares, and one board fits, so $g_1=1$. If the number of open squares is odd, there is no way at all. This happens at a full edge for each odd length, and at a bitten edge for each even one. One place in the table stays empty, because there is no bitten edge without a column.
 
 | Columns | Full edge | Bitten edge |
 |---:|---|---|
@@ -117,14 +121,14 @@ The last pattern will lie there on the last day of September, and the next morni
 
 ![Figure 7. From a cut in the middle to the two forms of the edge.](figs/07-en.svg)
 
-Colours answered the question whether a floor can be covered. To the question in how many ways they have no answer. Here it helped to look at the edge of what is done, for it has few forms, and the rest of the work depends on that form alone. With three rows there are two. With more rows there are more, but the method stays. For the usual chessboard of eight rows and eight columns the number of patterns with boards of two squares is $12{,}988{,}816$, and that would be enough mornings for more than $35{,}000$ years.
+Colours can show that a floor cannot be covered. They cannot count in how many ways another floor can be. Here it helped to look at the edge of what is done, for it has few forms, and the rest of the work depends on that form alone. With three rows there are two. With more rows there are more, but the method stays. For the usual chessboard of eight rows and eight columns the number of patterns with boards of two squares is $12{,}988{,}816$, and that would be enough mornings for more than $35{,}000$ years.
 
 ::: {.verse}
 **The Edge**
 
-| You need not see the whole long floor,
-|     Look at the edge: there'll be
-| Three open squares, as once before,
+| You need not watch the whole long floor.
+|     Look at the edge, and see
+| Three open squares, just as before,
 |     Or two squares out of three.
 |
 | Three and eleven, forty-one,
@@ -143,7 +147,6 @@ On the way back the professor stopped at the practice floor by the piano. There 
 >
 > **One rule alone.** From the length $4$ on, $f_n=4f_{n-2}-f_{n-4}$.
 
-The sign $f_n$ is read "f n". The small $n$ is no factor, it says how many columns the hole still has.
 
 The last rule comes from the two others. We have $f_n=f_{n-2}+2g_{n-1}$ and $g_{n-1}=f_{n-2}+g_{n-3}$, together $f_n=3f_{n-2}+2g_{n-3}$. But the first rule, used two columns earlier, says that $2g_{n-3}=f_{n-2}-f_{n-4}$. Put this in, and the bitten edge has disappeared. The test is quickly done: $4\cdot11-3=41$ and $4\cdot41-11=153$.
 
